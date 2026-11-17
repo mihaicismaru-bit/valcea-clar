@@ -1,9 +1,99 @@
 {
-  "updated_local": "2026-11-03T15:55:27+02:00",
+  "updated_local": "2026-11-17T22:54:47+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "cine-plateste-caldura-ramnicului-noiembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "priority": 2000005,
+      "headline": "De la cărbune la gaz: cine plătește căldura Râmnicului?",
+      "dek": "Guvernul a alocat 20 de milioane de lei pentru gaz. Separat, CET Govora trebuie să arate până la sfârșitul lui noiembrie cum a folosit ajutorul primit în octombrie.",
+      "paragraphs": [
+        "Râmnicu Vâlcea trece de la vechiul CET pe cărbune la cazane care folosesc gaz. Pe 10 noiembrie, Guvernul a alocat municipiului 20 de milioane de lei din fondul de rezervă pentru cumpărarea gazului. Explicația Guvernului: bugetul orașului nu poate susține singur încălzirea în iarna 2026–2027.",
+        "Banii din octombrie au altă destinație. Consiliul Local a aprobat atunci alocarea către CET Govora a 6.525.000 de lei primiți de la Consiliul Județean Vâlcea. Suma acoperă o parte din pierderile tehnologice ale sistemului de termoficare.",
+        "Ce se poate verifica mai departe: până la sfârșitul lui noiembrie, CET Govora trebuie să prezinte Primăriei situația folosirii celor 6.525.000 de lei. Hotărârea arată cât s-a aprobat; situația de cheltuieli va arăta cât și pentru ce s-a plătit."
+      ],
+      "sources": [
+        {
+          "name": "Guvernul României — comunicatul din 10 noiembrie, punctul 11, publicat de AGERPRES",
+          "url": "https://agerpres.ro/x/2026/11/10/x--1612796",
+          "tier": "T1"
+        },
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — hotărârea din octombrie, articolele 1 și 2 (PDF)",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/03A1C212DFD4E06EC2258E8B002AA51E/%24FILE/383.Alocare%20suma%20primita%20de%20la%20Consiliul%20Judetean%20pentru%20asigurarea%20continuitatii%20serviciului%20public%20de%20alimentare%20cu%20energie%20termica.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/cine-plateste-caldura-ramnicului-noiembrie-2026/",
+      "editorial_product": "CLARIFICĂM",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-11-17T22:54:47+02:00"
+    },
+    {
+      "id": "horezu-aida-frigura-lutul-din-dealul-ulmetului",
+      "section": "CULTURĂ",
+      "priority": 2000004,
+      "headline": "Farfuria Aidei Frigură începe cu un bulgăre de lut lăsat la ger",
+      "dek": "La Horezu, pregătirea unei farfurii începe cu luni înainte ca lutul să ajungă pe roată. Aida Frigură povestește cum îl pregătește și după ce semn știe că poate începe să-l decoreze.",
+      "paragraphs": [
+        "O farfurie de Horezu începe toamna, în Dealul Ulmetului. Într-un interviu acordat Alexandrei-Maria Ciucă și publicat în 2025, Aida Frigură povestește că de acolo ia lutul și îl lasă peste iarnă la degerat.",
+        "Apoi îl udă, îl taie cu cuțitoaia și îl trece de câteva ori prin malaxor. Abia când capătă consistența plastilinei îl poate modela.",
+        "Și decorul își are momentul lui. Vasul trebuie să se zvânte puțin după modelare, explică Aida Frigură. Dacă lutul se usucă prea tare, vopseaua se cojește."
+      ],
+      "sources": [
+        {
+          "name": "Alexandra-Maria Ciucă — interviul „Cocoșul de Hurez”, publicat în 2025 (PDF)",
+          "url": "https://magazines.ulbsibiu.ro/rac/wp-content/uploads/RAC2025-1.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/horezu-aida-frigura-lutul-din-dealul-ulmetului/",
+      "editorial_product": "PROFIL/OAMENI",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-11-17T22:54:47+02:00"
+    },
+    {
+      "id": "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
+      "section": "UTILITAR",
+      "priority": 2000003,
+      "headline": "Pe Valea Oltului, șoferii scapă de opririle pentru montarea plaselor",
+      "dek": "Din 16 noiembrie, traficul pe DN7 între Râmnicu Vâlcea și Râu Vadului nu mai este oprit pentru montarea plaselor și a barierelor care rețin pietrele.",
+      "paragraphs": [
+        "Echipele au terminat lucrările de protecție a versanților cu aproximativ nouă luni înainte de termenul din contract, potrivit Direcției Regionale de Drumuri și Poduri Craiova. Anunțul privește sectorul dintre Râmnicu Vâlcea și Râu Vadului.",
+        "Mai rămân de curățat rigolele și șanțurile și de strâns materialele de pe șantier. Ridicarea restricțiilor anunțate pentru montarea plaselor nu exclude opriri din alte cauze pe DN7."
+      ],
+      "sources": [
+        {
+          "name": "DRDP Craiova — precizările din 13 noiembrie, reproduse de Radio România",
+          "url": "https://www.radioromania.ro/stiri-locale/de-saptamana-viitoare-se-ridica-restrictiile-de-circulatie-pe-valea-oltului-intre-ramnicu-valcea-si-rau-vadului-id238587.html",
+          "tier": "T2"
+        },
+        {
+          "name": "TVR Info — lucrările rămase pe DN7, 16 noiembrie",
+          "url": "https://tvrinfo.ro/se-ridica-restrictiile-pe-valea-oltului-lucrarile-de-protejare-a-versantilor-incheiate-cu-noua-luni-mai-devreme/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valea-oltului-dn7-opriri-plase-versanti-16-noiembrie/",
+      "editorial_product": "PE SCURT",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-11-17T22:54:47+02:00"
+    },
     {
       "id": "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -3681,6 +3771,9 @@
     }
   ],
   "current_story_ids": [
+    "cine-plateste-caldura-ramnicului-noiembrie-2026",
+    "horezu-aida-frigura-lutul-din-dealul-ulmetului",
+    "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
     "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
     "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
     "ramnicu-piata-volanta-nord-program-noiembrie-2026"
