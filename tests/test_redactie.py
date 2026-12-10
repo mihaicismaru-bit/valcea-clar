@@ -147,7 +147,8 @@ class IntegreazaTests(unittest.TestCase):
         self.propuneri = self.root / 'propuneri'
         self.propuneri.mkdir()
         for p in (patch.object(integreaza, 'ARTICOLE', self.articole),
-                  patch.object(integreaza, 'PROPUNERI', self.propuneri)):
+                  patch.object(integreaza, 'PROPUNERI', self.propuneri),
+                  patch.object(integreaza, 'SOCIAL', self.root / 'social')):
             p.start()
             self.addCleanup(p.stop)
 
@@ -171,6 +172,9 @@ class IntegreazaTests(unittest.TestCase):
         c11 = next(a for a in doc['articles'] if a['id'] == 'c11')
         self.assertEqual(c11['archive_status'], 'archived')
         self.assertEqual(list(self.propuneri.glob('*.json')), [])
+        social = json.loads((self.root / 'social' / f'{art_id}.json').read_text())
+        self.assertEqual(social['url'], f'https://valceaclar.ro/stiri/{art_id}/')
+        self.assertEqual(social['facebook'], 'Apa se oprește luni la Horezu.')
 
     def test_propunerea_fara_sursa_e_refuzata_si_nimic_nu_se_schimba(self):
         art_id = self._propunere('fara sursa')

@@ -19,6 +19,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ARTICOLE = ROOT / 'content' / 'articles.json'
 PROPUNERI = ROOT / 'editorial' / 'propuneri'
+SOCIAL = ROOT / 'editorial' / 'social'
+SITE = 'https://valceaclar.ro'
 MAX_CURENTE = 12
 OBLIGATORII = ('id', 'section', 'headline', 'dek', 'paragraphs', 'sources', 'editorial_product')
 
@@ -91,6 +93,14 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
         articole.insert(0, art)
         curente.insert(0, art['id'])
         titluri.append(art['headline'])
+        social = p.get('social') or {}
+        if social.get('facebook') or social.get('instagram'):
+            SOCIAL.mkdir(parents=True, exist_ok=True)
+            (SOCIAL / f'{art["id"]}.json').write_text(json.dumps({
+                'id': art['id'], 'headline': art['headline'], 'dek': art['dek'], 'section': art['section'],
+                'url': f'{SITE}/stiri/{art["id"]}/', 'published': art['published'],
+                'facebook': social.get('facebook', ''), 'instagram': social.get('instagram', ''),
+            }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         f.unlink()
 
     dupa_id = {a['id']: a for a in articole}
