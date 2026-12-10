@@ -46,7 +46,7 @@ class TestFotoArticole(unittest.TestCase):
         isu = rez['isu-x']
         self.assertEqual(isu['image'], 'vc-isu-x.jpg')
         self.assertEqual(isu['image_fetch_url'], 'https://isuvl.igsu.ro/resources/f.jpeg')
-        self.assertEqual(isu['image_credit'], 'Foto: ISU Vâlcea')
+        self.assertEqual(isu['image_credit'], 'ISU Vâlcea')
         self.assertEqual(isu['image_provenance_status'], 'VERIFIED')
         self.assertFalse(isu['image_synthetic'])
         self.assertNotIn('image', {k for k, v in rez['fil-y'].items() if v})
