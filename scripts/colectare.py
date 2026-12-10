@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Colectorul VÂLCEA CLAR: urmărește paginile din editorial/surse.json.
+
+Pentru fiecare sursă descarcă pagina, extrage linkurile și le compară cu cele
+văzute deja. Un link nou devine un element în coada redacției (coada.json).
+Prima rulare pe o sursă doar memorează linkurile existente, fără să le pună în
+coadă, ca să nu inunde redacția cu arhiva.
+
+Nu folosește AI și nu publică nimic. Fluxul de scriere citește coada.
+
+    python3 scripts/colectare.py --stare DIR          # rulare normală
+    python3 scripts/colectare.py --proba               # raport, nu scrie nimic
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+import urllib.robotparser
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urldefrag, urljoin, urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+SURSE = ROOT / 'editorial' / 'surse.json'
+PAUZA = ROOT / 'sync' / 'pauza'
+USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
+TIMEOUT = 25
+MAX_VAZUTE_PE_SURSA = 5000
+MAX_COADA = 400
+
+EXCLUDE_IMPLICIT = re.compile(
+    r'(?i)(^mailto:|^tel:|^javascript:|facebook\.com|instagram\.com|twitter\.com|x\.com/|'
+    r'youtube\.com|linkedin\.com|tiktok\.com|whatsapp|/wp-login|/login|/cont/?$|/cart|'
+    r'\.(jpe?g|png|gif|webp|svg|css|js|ico)(\?|$)|/feed/?$|/tag/|/author/|/page/\d+)'
+)
+
+
+class _Linkuri(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.linkuri: list[tuple[str, str]] = []
+        self._href: str | None = None
+        self._text: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            href = dict(attrs).get('href')
+            if href:
+                self._href, self._text = href, []
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self._href is not None:
+            text = ' '.join(' '.join(self._text).split())
+            self.linkuri.append((self._href, text))
+            self._href = None
+
+
+def _acelasi_site(gazda: str, baza: str) -> bool:
+    """dm.primariavl.ro și www.primariavl.ro sunt același site; alt domeniu nu e."""
+    g, b = gazda.lower().removeprefix('www.'), baza.lower().removeprefix('www.')
+    return bool(g) and (g == b or g.endswith('.' + b) or b.endswith('.' + g))
+
+
+def extrage_linkuri(html: str, baza: str, include: str | None = None,
+                    exclude: str | None = None) -> list[dict]:
+    """Linkurile unice de pe pagină, absolute, fără fragment, filtrate."""
+    parser = _Linkuri()
+    parser.feed(html)
+    inc = re.compile(include) if include else None
+    exc = re.compile(exclude) if exclude else None
+    gazda_baza = urlparse(baza).hostname or ''
+    rezultat: dict[str, dict] = {}
+    for href, text in parser.linkuri:
+        href = href.strip()
+        if not href or href.startswith('#') or EXCLUDE_IMPLICIT.search(href):
+            continue
+        url = urldefrag(urljoin(baza, href))[0]
+        parsed = urlparse(url)
+        if parsed.scheme not in ('http', 'https'):
+            continue
+        if not _acelasi_site(parsed.hostname or '', gazda_baza):
+            continue
+        if url.rstrip('/') == baza.rstrip('/'):
+            continue
+        if inc and not inc.search(url) and not inc.search(text):
+            continue
+        if exc and exc.search(url):
+            continue
+        if url not in rezultat or len(text) > len(rezultat[url]['text']):
+            rezultat[url] = {'url': url, 'text': text[:300]}
+    return list(rezultat.values())
+
+
+def id_element(url: str) -> str:
+    return hashlib.sha1(url.encode('utf-8')).hexdigest()[:12]
+
+
+def _robots_permite(url: str, cache: dict) -> bool:
+    parsed = urlparse(url)
+    radacina = f'{parsed.scheme}://{parsed.netloc}'
+    if radacina not in cache:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            req = urllib.request.Request(radacina + '/robots.txt', headers={'User-Agent': USER_AGENT})
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                rp.parse(resp.read().decode('utf-8', 'replace').splitlines())
+        except urllib.error.HTTPError as err:
+            # 401/403: site-ul refuză roboții; alt cod (404, 5xx): fără reguli, totul e permis.
+            rp.parse(['User-agent: *', 'Disallow: /'] if err.code in (401, 403) else [])
+        except Exception:
+            rp.parse([])
+        cache[radacina] = rp
+    return cache[radacina].can_fetch(USER_AGENT, url)
+
+
+def descarca(url: str) -> tuple[int, str]:
+    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept-Language': 'ro'})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        brut = resp.read(3_000_000)
+        charset = resp.headers.get_content_charset() or 'utf-8'
+        return resp.status, brut.decode(charset, 'replace')
+
+
+def _citeste_json(path: Path, implicit):
+    try:
+        return json.loads(path.read_text(encoding='utf-8'))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return implicit
+
+
+def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str) -> list[dict]:
+    """Actualizează `vazute` și întoarce elementele noi pentru coadă."""
+    sid = sursa['id']
+    prima_data = sid not in vazute
+    cunoscute = vazute.setdefault(sid, [])
+    set_cunoscute = set(cunoscute)
+    noi = []
+    for link in linkuri:
+        if link['url'] in set_cunoscute:
+            continue
+        cunoscute.append(link['url'])
+        set_cunoscute.add(link['url'])
+        if prima_data:
+            continue
+        noi.append({
+            'id': id_element(link['url']),
+            'sursa': sid,
+            'sursa_nume': sursa['name'],
+            'url': link['url'],
+            'text': link['text'],
+            'tier': sursa['tier'],
+            'whitelist': bool(sursa.get('whitelist')),
+            'zona': sursa.get('area', ''),
+            'gasit': acum,
+            'stare': 'nou',
+        })
+    if len(cunoscute) > MAX_VAZUTE_PE_SURSA:
+        del cunoscute[:-MAX_VAZUTE_PE_SURSA]
+    return noi
+
+
+def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None) -> int:
+    if PAUZA.exists() and not proba:
+        print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
+        return 0
+    config = json.loads(SURSE.read_text(encoding='utf-8'))
+    acum = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    vazute = _citeste_json(stare / 'vazute.json', {}) if stare else {}
+    coada = _citeste_json(stare / 'coada.json', []) if stare else []
+    ids_coada = {e['id'] for e in coada}
+    robots: dict = {}
+    raport = []
+    total_noi = 0
+    for sursa in config['sources']:
+        if doar and sursa['id'] not in doar:
+            continue
+        if sursa.get('activ', True) is False and not doar:
+            continue
+        linie = {'sursa': sursa['id'], 'http': '-', 'linkuri': 0, 'noi': 0, 'eroare': ''}
+        try:
+            if not _robots_permite(sursa['url'], robots):
+                raise RuntimeError('robots.txt nu permite')
+            status, html = descarca(sursa['url'])
+            linie['http'] = status
+            linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
+            linie['linkuri'] = len(linkuri)
+            if not linkuri:
+                raise RuntimeError('niciun link găsit (pagină goală sau generată din JavaScript?)')
+            noi = proceseaza_sursa(sursa, linkuri, vazute, acum)
+            noi = [e for e in noi if e['id'] not in ids_coada]
+            ids_coada.update(e['id'] for e in noi)
+            coada.extend(noi)
+            linie['noi'] = len(noi)
+            total_noi += len(noi)
+        except urllib.error.HTTPError as err:
+            linie['http'] = err.code
+            linie['eroare'] = f'HTTP {err.code}'
+        except Exception as err:  # o sursă căzută nu oprește restul
+            linie['eroare'] = f'{type(err).__name__}: {err}'[:160]
+        raport.append(linie)
+        time.sleep(1)
+
+    print(f"{'sursa':28} {'http':>5} {'linkuri':>8} {'noi':>5}  eroare")
+    for r in raport:
+        print(f"{r['sursa']:28} {str(r['http']):>5} {r['linkuri']:>8} {r['noi']:>5}  {r['eroare']}")
+    cazute = [r for r in raport if r['eroare']]
+    print(f'\nSurse: {len(raport)}, căzute: {len(cazute)}, elemente noi: {total_noi}')
+
+    if stare and not proba:
+        stare.mkdir(parents=True, exist_ok=True)
+        coada = coada[-MAX_COADA:]
+        (stare / 'vazute.json').write_text(json.dumps(vazute, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
+        (stare / 'coada.json').write_text(json.dumps(coada, ensure_ascii=False, indent=1), encoding='utf-8')
+        (stare / 'ultima_rulare.json').write_text(json.dumps({'cand': acum, 'raport': raport}, ensure_ascii=False, indent=1), encoding='utf-8')
+    return 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--stare', type=Path, help='directorul cu vazute.json și coada.json')
+    ap.add_argument('--proba', action='store_true', help='doar raport, nu scrie nimic')
+    ap.add_argument('--sursa', action='append', help='rulează doar sursa cu acest id (se poate repeta)')
+    args = ap.parse_args(argv)
+    if not args.proba and not args.stare:
+        ap.error('dă --stare DIR sau --proba')
+    return ruleaza(args.stare, args.proba, set(args.sursa) if args.sursa else None)
+
+
+if __name__ == '__main__':
+    sys.exit(main())
