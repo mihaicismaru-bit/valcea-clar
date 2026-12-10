@@ -8,6 +8,16 @@ Din 30 octombrie 2026, `content/articles.json` este sursa editorială a site-ulu
 
 Workflow-urile Pages existente construiesc și verifică datele din acest repo. Sincronizarea CIVORA nu mai este executată: vechiul director Vâlcea Clar lipsește din CIVORA main. Scripturile istorice rămân în repo, dar nu trebuie reactivate fără verificarea proprietății și prevenirea suprascrierii datelor locale. O singură cale de publicare folosește grupul de concurență `valcea-clar-civora-public-sync`.
 
+## Redacția automată (în lucru)
+
+Planul: [Vâlcea Clar pe pilot automat](https://claude.ai/artifact/GHDStxYup7e7UEMFZdVknx).
+
+- `editorial/stil.md` — ghidul de stil, trimis modelelor la fiecare scriere și verificare.
+- `editorial/surse.json` — paginile urmărite; `whitelist` marchează sursele oficiale care, din Faza 2, se pot publica fără aprobare.
+- `scripts/colectare.py` — colectorul: un link nou pe o pagină-sursă devine un element în coadă. Nu folosește AI și nu publică. Probă locală: `python3 scripts/colectare.py --proba`.
+- `.github/workflows/colectare.yml` — rulează colectorul din oră în oră și ține coada pe ramura `redactie-stare`.
+- **Pauză:** un fișier `sync/pauza` pe main oprește tot fluxul automat până la ștergerea lui.
+
 ## Validare
 
 ```bash
