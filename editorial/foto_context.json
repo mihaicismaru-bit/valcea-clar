@@ -1,0 +1,17 @@
+{
+ "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă.",
+ "fotografii": [
+  {"id": "stadion-municipal-rmv", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal.jpg", "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2016", "loc": "Stadionul Municipal, Râmnicu Vâlcea", "cuvinte": ["stadionul municipal", "stadionului municipal"]},
+  {"id": "brezoi-panorama", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg", "credit": "Claudiupt / Wikimedia Commons, CC0",
+   "an": "2017", "loc": "Orașul Brezoi", "cuvinte": ["brezoi"]},
+  {"id": "salina-ocnele-mari", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202068.JPG",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2068.JPG", "credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2023", "loc": "Salina Ocnele Mari", "cuvinte": ["salina ocnele mari", "salinei ocnele mari", "salina de la ocnele mari"]},
+  {"id": "buila-vanturarita", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buila%2001.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Buila_01.jpg", "credit": "Petr Vodička / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2003", "loc": "Parcul Național Buila-Vânturarița", "cuvinte": ["buila", "vânturarița", "vanturarita"]}
+ ]
+}

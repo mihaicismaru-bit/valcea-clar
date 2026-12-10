@@ -57,6 +57,8 @@ jobs:
           git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
       - name: Desenează cardurile și le urcă
         if: steps.verif.outputs.are == 'da'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set -euo pipefail
           python3 scripts/social.py carduri --stare stare
