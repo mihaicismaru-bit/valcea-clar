@@ -1,9 +1,42 @@
 {
-  "updated_local": "2026-12-10T18:54:23+02:00",
+  "updated_local": "2026-12-10T21:05:13+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Concertul „Best of Vienna” vine luni la Casa de Cultură din Râmnicu Vâlcea",
+      "dek": "Johann Strauss Ensemble și Orchestra Filarmonicii cântă pe 14 decembrie, de la ora 19:00. Biletul costă 150 de lei.",
+      "paragraphs": [
+        "Filarmonica „Ion Dumitrescu” organizează pe 14 decembrie, de la ora 19:00, concertul „Best of Vienna”, la Casa de Cultură a Sindicatelor din Râmnicu Vâlcea, pe bulevardul Tudor Vladimirescu 25.",
+        "Pe scenă urcă Johann Strauss Ensemble, cu Russell McGregor solist și dirijor, alături de Orchestra Simfonică a Filarmonicii.",
+        "Biletul are un preț unic de 150 de lei și se cumpără online, de pe bilete.ro. Abonamentele Filarmonicii nu sunt valabile la acest concert.",
+        "Filarmonica nu a publicat programul detaliat al serii. Informații suplimentare se pot cere la telefon 0350 800 949."
+      ],
+      "sources": [
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — pagina evenimentului",
+          "url": "https://filarmonica-valcea.ro/eveniment/best-of-vienna-concert-eveniment/",
+          "tier": "T1"
+        },
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — calendarul evenimentelor",
+          "url": "https://filarmonica-valcea.ro/evenimente/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000008,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/best-of-vienna-filarmonica-valcea-14-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T21:05:13+02:00"
+    },
     {
       "id": "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
       "section": "URGENȚE",
@@ -3828,6 +3861,7 @@
     }
   ],
   "current_story_ids": [
+    "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
     "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
     "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
