@@ -51,8 +51,9 @@ def citeste_json(path: Path, implicit):
 def graph(metoda: str, cale: str, token: str, **parametri) -> dict:
     parametri['access_token'] = token
     date = urllib.parse.urlencode(parametri).encode()
-    if metoda == 'GET':
-        req = urllib.request.Request(f'{GRAPH}/{cale}?{date.decode()}', headers={'User-Agent': USER_AGENT})
+    if metoda in ('GET', 'DELETE'):
+        req = urllib.request.Request(f'{GRAPH}/{cale}?{date.decode()}', method=metoda,
+                                     headers={'User-Agent': USER_AGENT})
     else:
         req = urllib.request.Request(f'{GRAPH}/{cale}', data=date, method='POST', headers={'User-Agent': USER_AGENT})
     try:
@@ -214,6 +215,30 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
     return 0
 
 
+def inlocuieste(stare: Path, token: str, art_id: str) -> int:
+    """Șterge postările deja publicate ale unui articol, ca rularea `posteaza` să le refacă
+    cu cardul nou. Pe Instagram, dacă ștergerea nu merge, postarea veche rămâne și nu
+    se mai postează alta (fără dubluri)."""
+    postate = citeste_json(stare / 'postate.json', {})
+    evidenta = postate.get(art_id)
+    if not evidenta:
+        print(f'{art_id} nu a fost postat; nimic de înlocuit.')
+        return 0
+    _, token = deschide_pagina(token)
+    for retea in ('facebook', 'instagram'):
+        if not evidenta.get(retea):
+            continue
+        try:
+            graph('DELETE', evidenta[retea], token)
+            print(f'{retea}: postarea veche ștearsă.')
+            evidenta.pop(retea)
+        except RuntimeError as err:
+            print(f'{retea}: nu s-a putut șterge ({err}); rămâne postarea veche.')
+    evidenta['incercari'] = 0
+    (stare / 'postate.json').write_text(json.dumps(postate, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    return 0
+
+
 def verifica(token: str) -> int:
     """Arată ce pagină și ce cont de Instagram deschide tokenul, fără să posteze."""
     pagina, _ = deschide_pagina(token)
@@ -225,8 +250,9 @@ def verifica(token: str) -> int:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('etapa', choices=['carduri', 'posteaza', 'verifica'])
+    ap.add_argument('etapa', choices=['carduri', 'posteaza', 'verifica', 'inlocuieste'])
     ap.add_argument('--stare', type=Path)
+    ap.add_argument('--id', help='articolul de înlocuit (pentru inlocuieste)')
     args = ap.parse_args(argv)
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
@@ -241,6 +267,8 @@ def main(argv=None) -> int:
         return 0
     if args.etapa == 'verifica':
         return verifica(token)
+    if args.etapa == 'inlocuieste':
+        return inlocuieste(args.stare, token, args.id or '')
     return posteaza(args.stare, token, os.environ.get('GITHUB_REPOSITORY', 'mihaicismaru-bit/valcea-clar'))
 
 

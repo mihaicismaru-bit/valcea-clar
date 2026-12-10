@@ -133,6 +133,32 @@ class TestSocial(unittest.TestCase):
         feed = [p for m, c, p in apeluri if c == 'P1/feed'][0]
         self.assertEqual(feed['link'], 'https://valceaclar.ro/stiri/a1/')
 
+    def test_inlocuieste_sterge_si_permite_repostarea(self):
+        self.scrie(articol('a1'))
+        (self.stare / 'postate.json').write_text(json.dumps(
+            {'a1': {'incercari': 1, 'facebook': 'P1_99', 'instagram': 'M1'}}), encoding='utf-8')
+        sterse = []
+
+        def fals(metoda, cale, token, **p):
+            if cale == 'me/accounts':
+                raise RuntimeError('Graph 400: cod 100/None OAuthException')
+            if cale == 'me':
+                return {'id': 'P1', 'name': 'Vâlcea Clar'}
+            if metoda == 'DELETE' and cale == 'P1_99':
+                sterse.append(cale)
+                return {'success': True}
+            if metoda == 'DELETE' and cale == 'M1':
+                raise RuntimeError('Graph 400: cod 100/33 OAuthException')
+            raise AssertionError(cale)
+
+        with mock.patch.object(social, 'graph', fals):
+            social.inlocuieste(self.stare, 'tok', 'a1')
+        postate = json.loads((self.stare / 'postate.json').read_text())
+        self.assertEqual(sterse, ['P1_99'])
+        self.assertNotIn('facebook', postate['a1'])
+        self.assertEqual(postate['a1']['instagram'], 'M1')  # nu s-a putut șterge: nu dublăm
+        self.assertEqual([a['id'] for a in social.de_postat(postate, datetime.now(timezone.utc))], ['a1'])
+
     def test_asteapta_pagina_pe_site(self):
         self.scrie(articol('a1'))
         fals = mock.Mock(return_value={'id': 'P1', 'name': 'X'})
