@@ -120,5 +120,14 @@ class TestSocial(unittest.TestCase):
             g.assert_not_called()
 
 
+    def test_verifica_nu_posteaza(self):
+        fals = mock.Mock(return_value={'id': 'P1', 'name': 'Vâlcea Clar',
+                                       'instagram_business_account': {'id': 'IG1', 'username': 'valceaclar'}})
+        with mock.patch.dict('os.environ', {'META_PAGE_TOKEN': 't'}), mock.patch.object(social, 'graph', fals):
+            self.assertEqual(social.main(['verifica']), 0)
+        self.assertEqual(fals.call_count, 1)
+        self.assertEqual(fals.call_args.args[:2], ('GET', 'me'))
+
+
 if __name__ == '__main__':
     unittest.main()
