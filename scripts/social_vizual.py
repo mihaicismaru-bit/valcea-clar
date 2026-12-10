@@ -342,7 +342,7 @@ def card_instagram(art: dict, foto: tuple[bytes, dict] | None):
     d.text((W - M - d.textlength(sectiune, font=f_sec), sus + 6), sectiune, font=f_sec, fill=ALB)
     if meta.get('marcaj'):
         _eticheta(d, meta['marcaj'], M, sus + 58)
-    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 3, 78, 58)
+    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 3, 78, 46)
     f_dek = _font(SANS, 32)
     linii_dek = _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, 2)
     h_t, h_d = int(f_t.size * 1.10), int(f_dek.size * 1.3)
