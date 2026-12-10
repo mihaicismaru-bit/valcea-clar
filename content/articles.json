@@ -1,9 +1,42 @@
 {
-  "updated_local": "2026-12-10T21:05:13+02:00",
+  "updated_local": "2026-12-10T21:05:41+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "„Fantezie de Crăciun”: Filarmonica vâlceană pregătește spectacolul din 21 decembrie",
+      "dek": "Orchestra, Corul Euphonia, Phil Jazz Band și actori ai Teatrului Ariel urcă pe scena Casei de Cultură. Biletul costă 50 de lei.",
+      "paragraphs": [
+        "Filarmonica „Ion Dumitrescu” prezintă pe 21 decembrie, de la ora 19:00, spectacolul „Fantezie de Crăciun”, la Casa de Cultură a Sindicatelor din Râmnicu Vâlcea.",
+        "Dirijează Daniel Manasi, iar solistă este soprana Alina Ichim. Alături de Orchestra Simfonică a Filarmonicii cântă Corul Euphonia și Phil Jazz Band, cu actori ai Teatrului Ariel.",
+        "Regia este semnată de Cezar Ghioca, iar scenografia de Roxana Răduț.",
+        "Biletul costă 50 de lei și se cumpără online, de pe bilete.ro."
+      ],
+      "sources": [
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — pagina spectacolului",
+          "url": "https://filarmonica-valcea.ro/eveniment/fantezie-de-craciun/",
+          "tier": "T1"
+        },
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — calendarul evenimentelor",
+          "url": "https://filarmonica-valcea.ro/evenimente/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000009,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T21:05:41+02:00"
+    },
     {
       "id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
       "section": "EVENIMENTE",
@@ -3861,6 +3894,7 @@
     }
   ],
   "current_story_ids": [
+    "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
     "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
     "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
     "incendiu-autotren-gnl-dn7-bujoreni-2026",
