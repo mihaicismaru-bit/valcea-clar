@@ -1,0 +1,193 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+
+from scripts import integreaza, redactie
+
+
+def _raspuns(data, stop='end_turn', intrare=1000, iesire=200):
+    return SimpleNamespace(
+        stop_reason=stop,
+        content=[SimpleNamespace(type='thinking', thinking=''), SimpleNamespace(type='text', text=json.dumps(data))],
+        usage=SimpleNamespace(input_tokens=intrare, output_tokens=iesire,
+                              cache_creation_input_tokens=0, cache_read_input_tokens=0),
+    )
+
+
+ARTICOL = {
+    'publica': True, 'motiv_nepublicare': '', 'slug': 'Horezu: apă oprită luni',
+    'section': 'UTIL', 'editorial_product': 'PE SCURT',
+    'headline': 'Horezu: apa se oprește luni între 9:00 și 14:00',
+    'dek': 'Apavil anunță lucrări la rețea.', 'paragraphs': ['Paragraf unu.', ' ', 'Paragraf doi.'],
+    'sources': [{'name': 'Apavil — anunțul din 10 decembrie', 'url': 'https://apavil.ro/?p=1', 'tier': 'T1'}],
+    'risc': 'serviciu', 'facebook': 'Apa se oprește luni la Horezu.', 'instagram': 'Apa se oprește. #horezu',
+}
+VERIFICARE = {'ok': True, 'probleme': [], 'recomandare': 'publica', 'motiv': 'Totul corespunde sursei.'}
+
+
+class ClientFals:
+    """Imită clientul Anthropic: Haiku pentru triere, Sonnet (beta) pentru scriere și verificare."""
+
+    def __init__(self, triere, scriere, verificare):
+        self.apeluri = []
+        fals = self
+
+        class _Messages:
+            def create(self_inner, **kw):
+                fals.apeluri.append(kw)
+                return _raspuns(triere(kw))
+
+        class _Beta:
+            class messages:  # noqa: N801
+                @staticmethod
+                def create(**kw):
+                    fals.apeluri.append(kw)
+                    rol = kw['system'][1]['text']
+                    return _raspuns(scriere if rol.startswith('Ești redactor') else verificare)
+
+        self.messages = _Messages()
+        self.beta = _Beta()
+
+
+class RedactieTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.stare = self.root / 'stare'
+        self.stare.mkdir()
+        coada = [
+            {'id': 'a1', 'sursa': 'apavil', 'sursa_nume': 'Apavil', 'url': 'https://apavil.ro/?p=1',
+             'text': 'Întrerupere apă Horezu', 'tier': 'T1', 'whitelist': True, 'zona': 'județ',
+             'gasit': '2026-12-10T10:00:00+00:00', 'stare': 'nou'},
+            {'id': 'b2', 'sursa': 'apavil', 'sursa_nume': 'Apavil', 'url': 'https://apavil.ro/contact',
+             'text': 'Contact', 'tier': 'T1', 'whitelist': True, 'zona': 'județ',
+             'gasit': '2026-12-10T10:00:00+00:00', 'stare': 'nou'},
+        ]
+        (self.stare / 'coada.json').write_text(json.dumps(coada), encoding='utf-8')
+        self.propuneri = self.root / 'propuneri'
+        for p in (patch.object(redactie, 'PROPUNERI', self.propuneri),
+                  patch.object(redactie, 'PAUZA', self.root / 'pauza'),
+                  patch.object(redactie, 'descarca_sursa', return_value='Apavil anunță oprirea apei. ' * 20)):
+            p.start()
+            self.addCleanup(p.stop)
+
+    @staticmethod
+    def _triere(kw):
+        return {'elemente': [
+            {'id': 'a1', 'e_stire': True, 'din_valcea': True, 'risc': 'serviciu', 'prioritate': '1', 'motiv': 'apă'},
+            {'id': 'b2', 'e_stire': False, 'din_valcea': True, 'risc': 'altul', 'prioritate': '3', 'motiv': 'meniu'},
+        ]}
+
+    def test_flux_complet_produce_o_propunere_si_respinge_meniul(self):
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(coada['a1']['stare'], 'propus')
+        self.assertEqual(coada['b2']['stare'], 'respins')
+        fisiere = list(self.propuneri.glob('*.json'))
+        self.assertEqual(len(fisiere), 1)
+        p = json.loads(fisiere[0].read_text())
+        self.assertTrue(p['articol']['id'].startswith('horezu-apa-oprita-luni'))
+        self.assertEqual(p['articol']['paragraphs'], ['Paragraf unu.', 'Paragraf doi.'])
+        self.assertEqual(p['redactie']['verificare']['recomandare'], 'publica')
+        cost = json.loads((self.stare / 'cost.json').read_text())
+        self.assertGreater(sum(cost.values()), 0)
+        # ghidul de stil e primul bloc de sistem și e marcat pentru cache
+        self.assertIn('cache_control', client.apeluri[0]['system'][0])
+        self.assertEqual(client.apeluri[1]['model'], redactie.MODEL_SCRIERE)
+        self.assertEqual(client.apeluri[1]['fallbacks'], 'default')
+
+    def test_verificarea_care_respinge_nu_creeaza_propunere(self):
+        client = ClientFals(self._triere, ARTICOL, dict(VERIFICARE, ok=False, recomandare='respinge', motiv='ora greșită'))
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(coada['a1']['stare'], 'respins')
+        self.assertEqual(coada['a1']['motiv'], 'ora greșită')
+        self.assertFalse(self.propuneri.exists())
+
+    def test_plafonul_atins_opreste_apelurile(self):
+        luna = datetime.now(timezone.utc).strftime('%Y-%m')
+        (self.stare / 'cost.json').write_text(json.dumps({luna: 99.0}))
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        self.assertEqual(client.apeluri, [])
+
+    def test_refuzul_modelului_devine_eroare_nu_cadere(self):
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+        original = client.beta.messages.create
+        client.beta.messages.create = lambda **kw: _raspuns({}, stop='refusal')
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(coada['a1']['stare'], 'eroare')
+        self.assertIn('refuzat', coada['a1']['motiv'])
+        client.beta.messages.create = original
+
+    def test_html_in_text_ignora_meniul_si_scripturile(self):
+        text = redactie.html_in_text('<nav>Meniu</nav><script>x=1</script><h1>Titlu</h1><p>Corp  text</p>')
+        self.assertEqual(text, 'Titlu\nCorp text')
+
+
+class IntegreazaTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.articole = self.root / 'articles.json'
+        curente = [f'c{i}' for i in range(12)]
+        self.articole.write_text(json.dumps({
+            'updated_local': 'x',
+            'articles': [{'id': i, 'priority': 2000000 + 12 - n, 'archive_status': 'active'} for n, i in enumerate(curente)],
+            'current_story_ids': curente, 'archive_story_ids': ['vechi'],
+        }), encoding='utf-8')
+        self.propuneri = self.root / 'propuneri'
+        self.propuneri.mkdir()
+        for p in (patch.object(integreaza, 'ARTICOLE', self.articole),
+                  patch.object(integreaza, 'PROPUNERI', self.propuneri)):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def _propunere(self, art_id):
+        p = redactie.construieste_propunere(
+            {'id': 'e', 'sursa': 's', 'url': 'https://apavil.ro/?p=1', 'tier': 'T1', 'whitelist': True},
+            dict(ARTICOL, slug=art_id), VERIFICARE, datetime(2026, 12, 10, tzinfo=timezone.utc))
+        (self.propuneri / f'{p["articol"]["id"]}.json').write_text(json.dumps(p), encoding='utf-8')
+        return p['articol']['id']
+
+    def test_propunerea_devine_primul_articol_si_cel_mai_vechi_trece_in_arhiva(self):
+        art_id = self._propunere('apa horezu')
+        integreaza.integreaza(cand=datetime(2026, 12, 10, 12, tzinfo=timezone.utc))
+        doc = json.loads(self.articole.read_text())
+        self.assertEqual(doc['articles'][0]['id'], art_id)
+        self.assertEqual(doc['articles'][0]['priority'], 2000013)
+        self.assertEqual(doc['articles'][0]['published'], '2026-12-10T14:00:00+02:00')
+        self.assertEqual(doc['current_story_ids'][0], art_id)
+        self.assertEqual(len(doc['current_story_ids']), 12)
+        self.assertEqual(doc['archive_story_ids'][:2], ['c11', 'vechi'])
+        c11 = next(a for a in doc['articles'] if a['id'] == 'c11')
+        self.assertEqual(c11['archive_status'], 'archived')
+        self.assertEqual(list(self.propuneri.glob('*.json')), [])
+
+    def test_propunerea_fara_sursa_e_refuzata_si_nimic_nu_se_schimba(self):
+        art_id = self._propunere('fara sursa')
+        f = self.propuneri / f'{art_id}.json'
+        p = json.loads(f.read_text())
+        p['articol']['sources'] = []
+        f.write_text(json.dumps(p))
+        inainte = self.articole.read_text()
+        with self.assertRaises(SystemExit):
+            integreaza.integreaza()
+        self.assertEqual(self.articole.read_text(), inainte)
+        self.assertTrue(f.exists())
+
+    def test_ora_romaniei_vara_si_iarna(self):
+        self.assertEqual(integreaza.ora_romaniei(datetime(2026, 7, 1, 12, tzinfo=timezone.utc)).hour, 15)
+        self.assertEqual(integreaza.ora_romaniei(datetime(2026, 12, 1, 12, tzinfo=timezone.utc)).hour, 14)
+
+
+if __name__ == '__main__':
+    unittest.main()

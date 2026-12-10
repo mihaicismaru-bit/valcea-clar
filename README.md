@@ -16,6 +16,8 @@ Planul: [Vâlcea Clar pe pilot automat](https://claude.ai/artifact/GHDStxYup7e7U
 - `editorial/surse.json` — paginile urmărite; `whitelist` marchează sursele oficiale care, din Faza 2, se pot publica fără aprobare.
 - `scripts/colectare.py` — colectorul: un link nou pe o pagină-sursă devine un element în coadă. Nu folosește AI și nu publică. Probă locală: `python3 scripts/colectare.py --proba`.
 - `.github/workflows/colectare.yml` — rulează colectorul din oră în oră și ține coada pe ramura `redactie-stare`.
+- `scripts/redactie.py` + `.github/workflows/redactie.yml` — de 4 ori pe zi: triere cu Claude Haiku 5.5, scriere și verificare cu Claude Sonnet 5.5, apoi câte un pull request pentru fiecare articol propus (fișier în `editorial/propuneri/`). Cere secretul `ANTHROPIC_API_KEY`; plafon lunar `REDACTIE_LIMITA_USD` (45 $), costul ținut în `cost.json` pe ramura de stare.
+- `scripts/integreaza.py` + `.github/workflows/integrare.yml` — după merge, mută propunerea în `content/articles.json`, rulează build + verify și pornește publicarea.
 - **Pauză:** un fișier `sync/pauza` pe main oprește tot fluxul automat până la ștergerea lui.
 
 ## Validare
