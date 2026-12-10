@@ -16,6 +16,9 @@ on:
       asteapta:
         description: 'Minute de așteptat ca articolele să apară pe site'
         default: '0'
+      inlocuieste:
+        description: 'Id-ul unui articol deja postat: șterge postările vechi și le reface cu cardul actual'
+        default: ''
 
 concurrency:
   group: valcea-clar-redactie-social
@@ -64,6 +67,12 @@ jobs:
           set -euo pipefail
           python3 scripts/social.py carduri --stare stare
           bash scripts/salveaza_stare.sh stare "social: carduri"
+      - name: Șterge postările vechi (la cerere)
+        if: steps.verif.outputs.are == 'da' && inputs.inlocuieste != ''
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          ART_ID: ${{ inputs.inlocuieste }}
+        run: python3 scripts/social.py inlocuieste --stare stare --id "$ART_ID"
       - name: Postează
         if: steps.verif.outputs.are == 'da'
         env:
