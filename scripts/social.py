@@ -19,13 +19,15 @@ import argparse
 import json
 import os
 import sys
-import textwrap
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import social_vizual  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SOCIAL = ROOT / 'editorial' / 'social'
@@ -36,77 +38,12 @@ MAX_PE_RULARE = 3
 MAX_VECHIME_ORE = 72
 MAX_INCERCARI = 3
 
-HARTIE, CERNEALA, ACCENT, GRI = (245, 242, 236), (23, 22, 19), (140, 34, 48), (109, 105, 98)
-FONTURI = {
-    'serif_bold': ['/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'],
-    'sans': ['/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'],
-    'sans_bold': ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'],
-}
-
 
 def citeste_json(path: Path, implicit):
     try:
         return json.loads(path.read_text(encoding='utf-8'))
     except (FileNotFoundError, json.JSONDecodeError):
         return implicit
-
-
-def _font(tip: str, marime: int):
-    from PIL import ImageFont
-    for cale in FONTURI[tip]:
-        if Path(cale).exists():
-            return ImageFont.truetype(cale, marime)
-    return ImageFont.load_default(size=marime)
-
-
-def _rupe(text: str, font, latime: int, draw) -> list[str]:
-    cuvinte, linii, linie = text.split(), [], ''
-    for c in cuvinte:
-        proba = f'{linie} {c}'.strip()
-        if draw.textlength(proba, font=font) <= latime:
-            linie = proba
-        else:
-            if linie:
-                linii.append(linie)
-            linie = c
-    if linie:
-        linii.append(linie)
-    return linii
-
-
-def deseneaza_card(art: dict, destinatie: Path) -> Path:
-    """Card 4:5 pentru Instagram: bandă VÂLCEA CLAR, secțiune, titlu, șapou, adresa site-ului."""
-    from PIL import Image, ImageDraw
-    W, H, M = 1080, 1350, 88
-    img = Image.new('RGB', (W, H), HARTIE)
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 150], fill=ACCENT)
-    d.text((M, 75), 'VÂLCEA CLAR', font=_font('serif_bold', 64), fill=(255, 255, 255), anchor='lm')
-    d.text((M, 236), art.get('section', '').upper(), font=_font('sans_bold', 34), fill=ACCENT, anchor='ls')
-    y = 300
-    for marime in (84, 74, 64, 56):
-        f_titlu = _font('serif_bold', marime)
-        linii = _rupe(art['headline'], f_titlu, W - 2 * M, d)
-        if len(linii) <= 6:
-            break
-    for linie in linii[:7]:
-        d.text((M, y), linie, font=f_titlu, fill=CERNEALA)
-        y += int(marime * 1.18)
-    y += 36
-    d.line([M, y, M + 140, y], fill=ACCENT, width=6)
-    y += 40
-    f_dek = _font('sans', 38)
-    for linie in _rupe(art.get('dek', ''), f_dek, W - 2 * M, d)[:6]:
-        if y > H - 200:
-            break
-        d.text((M, y), linie, font=f_dek, fill=GRI)
-        y += 52
-    d.line([M, H - 130, W - M, H - 130], fill=(215, 209, 199), width=2)
-    d.text((M, H - 72), 'valceaclar.ro', font=_font('sans_bold', 40), fill=CERNEALA, anchor='ls')
-    d.text((W - M, H - 72), 'Ce se întâmplă. Ce știm. Ce contează.', font=_font('sans', 28), fill=GRI, anchor='rs')
-    destinatie.parent.mkdir(parents=True, exist_ok=True)
-    img.save(destinatie, 'JPEG', quality=90)
-    return destinatie
 
 
 # ---------------------------------------------------------------- Graph API
@@ -151,13 +88,23 @@ def asteapta_pagina(url: str, dormi=time.sleep) -> bool:
         dormi(30)
 
 
-def posteaza_facebook(pagina_id: str, token: str, art: dict) -> str:
+def _credit(art: dict) -> str:
+    c = art.get('credit_foto')
+    return f'\n\n{c}.' if c else ''
+
+
+def posteaza_facebook(pagina_id: str, token: str, art: dict, imagine_url: str | None = None) -> str:
+    """Postare cu card și link canonic, cum cere canonul; fără card, postare cu link."""
+    if imagine_url:
+        legenda = f'{art["facebook"]}\n\nCitește pe valceaclar.ro: {art["url"]}{_credit(art)}'
+        r = graph('POST', f'{pagina_id}/photos', token, url=imagine_url, caption=legenda)
+        return r.get('post_id') or r['id']
     r = graph('POST', f'{pagina_id}/feed', token, message=art['facebook'], link=art['url'])
     return r['id']
 
 
 def posteaza_instagram(ig_id: str, token: str, art: dict, imagine_url: str, asteapta=time.sleep) -> str:
-    legenda = f'{art["instagram"]}\n\nArticolul complet pe valceaclar.ro (link în bio).'
+    legenda = f'{art["instagram"]}{_credit(art)}\n\nArticolul complet pe valceaclar.ro (link în bio).'
     container = graph('POST', f'{ig_id}/media', token, image_url=imagine_url, caption=legenda)['id']
     for _ in range(12):
         stare = graph('GET', container, token, fields='status_code').get('status_code')
@@ -190,10 +137,15 @@ def de_postat(postate: dict, acum: datetime) -> list[dict]:
 def carduri(stare: Path) -> int:
     postate = citeste_json(stare / 'postate.json', {})
     for art in de_postat(postate, datetime.now(timezone.utc)):
-        cale = stare / 'carduri' / f'{art["id"]}.jpg'
-        if not cale.exists():
-            deseneaza_card(art, cale)
-            print(f'Card: {cale.name}')
+        meta_cale = stare / 'carduri' / f'{art["id"]}.json'
+        if meta_cale.exists():
+            continue
+        foto = social_vizual.alege_foto(art)
+        social_vizual.salveaza(social_vizual.card_facebook(art, foto), stare / 'carduri' / f'{art["id"]}-fb.jpg')
+        social_vizual.salveaza(social_vizual.card_instagram(art, foto), stare / 'carduri' / f'{art["id"]}-ig.jpg')
+        meta = foto[1] if foto else {'tip': 'tipografic', 'credit': ''}
+        meta_cale.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        print(f'Carduri: {art["id"]} ({meta["tip"]})')
     return 0
 
 
@@ -242,11 +194,15 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
             continue
         evidenta['incercari'] = evidenta.get('incercari', 0) + 1
         try:
+            baza = f'https://raw.githubusercontent.com/{repo}/redactie-stare/carduri/{art["id"]}'
+            meta = citeste_json(stare / 'carduri' / f'{art["id"]}.json', None)
+            if meta is not None:
+                art['credit_foto'] = meta.get('credit', '')
             if not evidenta.get('facebook') and art.get('facebook'):
-                evidenta['facebook'] = posteaza_facebook(pagina['id'], token, art)
+                evidenta['facebook'] = posteaza_facebook(pagina['id'], token, art, f'{baza}-fb.jpg' if meta else None)
                 print(f'Facebook: {art["headline"]}')
             if ig_id and not evidenta.get('instagram') and art.get('instagram'):
-                imagine = f'https://raw.githubusercontent.com/{repo}/redactie-stare/carduri/{art["id"]}.jpg'
+                imagine = f'{baza}-ig.jpg' if meta else f'{baza}.jpg'
                 evidenta['instagram'] = posteaza_instagram(ig_id, token, art, imagine)
                 print(f'Instagram: {art["headline"]}')
             evidenta.pop('eroare', None)

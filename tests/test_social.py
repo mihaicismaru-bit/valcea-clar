@@ -46,12 +46,53 @@ class TestSocial(unittest.TestCase):
         (self.social_dir / f'{art["id"]}.json').write_text(json.dumps(art), encoding='utf-8')
 
     @unittest.skipUnless(ARE_PIL, 'Pillow lipsește')
-    def test_card_1080x1350(self):
+    def test_carduri_canon_cu_si_fara_foto(self):
+        import io
         from PIL import Image
-        cale = social.deseneaza_card(articol('a1'), self.stare / 'carduri' / 'a1.jpg')
-        with Image.open(cale) as img:
-            self.assertEqual(img.size, (1080, 1350))
-            self.assertEqual(img.format, 'JPEG')
+        import social_vizual as sv
+        buf = io.BytesIO()
+        Image.effect_noise((1600, 1100), 80).convert('RGB').save(buf, 'JPEG')
+        foto = (buf.getvalue(), {'tip': 'context', 'credit': 'X / Wikimedia Commons, CC0', 'marcaj': 'FOTO DE CONTEXT · Brezoi, 2017'})
+        for f, marime in ((sv.card_facebook, (1200, 1500)), (sv.card_instagram, (1080, 1350))):
+            for x in (foto, None):
+                cale = sv.salveaza(f(articol('a1'), x), self.stare / 'c.jpg')
+                with Image.open(cale) as img:
+                    self.assertEqual(img.size, marime)
+
+    @unittest.skipUnless(ARE_PIL, 'Pillow lipsește')
+    def test_alege_foto_ordinea_si_ilustratia_doar_unde_e_voie(self):
+        import social_vizual as sv
+        art = dict(articol('a1'), whitelist=True, sursa_url='https://isu.ro/x', surse=[{'name': 'ISU Vâlcea — știrea', 'url': 'https://isu.ro/x'}])
+        html = '<meta property="og:image" content="/img/foto.jpg">'
+        self.assertEqual(sv.og_image(html, 'https://isu.ro/x'), 'https://isu.ro/img/foto.jpg')
+        self.assertIsNone(sv.og_image('<meta property="og:image" content="/logo.png">', 'https://isu.ro/'))
+        with mock.patch.object(sv, '_imagine_buna', return_value=True):
+            foto = sv.alege_foto(art, descarca=lambda u, *a: html.encode() if u.endswith('/x') else b'jpg',
+                                 genereaza=lambda a: self.fail('nu trebuia ilustrație'))
+        self.assertEqual(foto[1]['tip'], 'oficiala')
+        self.assertEqual(foto[1]['credit'], 'Foto: ISU Vâlcea')
+        urgenta = dict(articol('a2'), section='URGENȚE')
+        self.assertIsNone(sv.ilustratie(urgenta, cheie='k', trimite=lambda u, c: self.fail('nu trebuia apel')))
+        import base64
+        util = dict(articol('a3'), section='UTIL')
+        r = sv.ilustratie(util, cheie='k', trimite=lambda u, c: {'candidates': [{'content': {'parts': [
+            {'inlineData': {'data': base64.b64encode(b'img').decode()}}]}}]})
+        self.assertEqual(r[0], b'img')
+        self.assertEqual(r[1]['marcaj'], 'ILUSTRAȚIE')
+        self.assertIn('no people', sv.prompt_ilustratie(util))
+
+    def test_facebook_postare_cu_foto_si_link(self):
+        apeluri = []
+        def fals(metoda, cale, token, **p):
+            apeluri.append((cale, p))
+            return {'id': 'F1', 'post_id': 'P_F1'}
+        art = dict(articol('a1'), credit_foto='Foto: ISU Vâlcea')
+        with mock.patch.object(social, 'graph', fals):
+            self.assertEqual(social.posteaza_facebook('P1', 't', art, 'https://raw/x-fb.jpg'), 'P_F1')
+        cale, p = apeluri[0]
+        self.assertEqual(cale, 'P1/photos')
+        self.assertIn('https://valceaclar.ro/stiri/a1/', p['caption'])
+        self.assertIn('Foto: ISU Vâlcea', p['caption'])
 
     def test_de_postat_filtreaza(self):
         self.scrie(articol('nou'))
