@@ -139,6 +139,41 @@ def _citeste_json(path: Path, implicit):
         return implicit
 
 
+def element(sursa: dict, link: dict, acum: str) -> dict:
+    return {
+        'id': id_element(link['url']),
+        'sursa': sursa['id'],
+        'sursa_nume': sursa['name'],
+        'url': link['url'],
+        'text': link['text'],
+        'tier': sursa['tier'],
+        'whitelist': bool(sursa.get('whitelist')),
+        'zona': sursa.get('area', ''),
+        'gasit': acum,
+        'stare': 'nou',
+    }
+
+
+def amorseaza(sursa: dict, linkuri: list[dict], ids_coada: set, acum: str, cate: int) -> list[dict]:
+    """Primele `cate` linkuri cu titlu de articol (nu de meniu) din pagină, chiar dacă sunt deja văzute.
+
+    Folosit la pornire, ca redacția să aibă ce trage până apar știri noi. Trierea
+    și redactorul decid dacă sunt încă actuale.
+    """
+    alese = []
+    for link in linkuri:
+        if len(alese) >= cate:
+            break
+        if len(link['text'].strip()) < 25:
+            continue
+        el = element(sursa, link, acum)
+        if el['id'] in ids_coada:
+            continue
+        el['amorsare'] = True
+        alese.append(el)
+    return alese
+
+
 def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str) -> list[dict]:
     """Actualizează `vazute` și întoarce elementele noi pentru coadă."""
     sid = sursa['id']
@@ -153,24 +188,13 @@ def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str) 
         set_cunoscute.add(link['url'])
         if prima_data:
             continue
-        noi.append({
-            'id': id_element(link['url']),
-            'sursa': sid,
-            'sursa_nume': sursa['name'],
-            'url': link['url'],
-            'text': link['text'],
-            'tier': sursa['tier'],
-            'whitelist': bool(sursa.get('whitelist')),
-            'zona': sursa.get('area', ''),
-            'gasit': acum,
-            'stare': 'nou',
-        })
+        noi.append(element(sursa, link, acum))
     if len(cunoscute) > MAX_VAZUTE_PE_SURSA:
         del cunoscute[:-MAX_VAZUTE_PE_SURSA]
     return noi
 
 
-def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None) -> int:
+def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amorsare: int = 0) -> int:
     if PAUZA.exists() and not proba:
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
         return 0
@@ -200,6 +224,10 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None) -> in
             noi = proceseaza_sursa(sursa, linkuri, vazute, acum)
             noi = [e for e in noi if e['id'] not in ids_coada]
             ids_coada.update(e['id'] for e in noi)
+            if amorsare:
+                extra = amorseaza(sursa, linkuri, ids_coada, acum, amorsare)
+                ids_coada.update(e['id'] for e in extra)
+                noi.extend(extra)
             coada.extend(noi)
             linie['noi'] = len(noi)
             total_noi += len(noi)
@@ -231,10 +259,12 @@ def main(argv=None) -> int:
     ap.add_argument('--stare', type=Path, help='directorul cu vazute.json și coada.json')
     ap.add_argument('--proba', action='store_true', help='doar raport, nu scrie nimic')
     ap.add_argument('--sursa', action='append', help='rulează doar sursa cu acest id (se poate repeta)')
+    ap.add_argument('--amorsare', type=int, default=0, metavar='N',
+                    help='pune în coadă și primele N articole din fiecare sursă, chiar dacă sunt deja văzute')
     args = ap.parse_args(argv)
     if not args.proba and not args.stare:
         ap.error('dă --stare DIR sau --proba')
-    return ruleaza(args.stare, args.proba, set(args.sursa) if args.sursa else None)
+    return ruleaza(args.stare, args.proba, set(args.sursa) if args.sursa else None, args.amorsare)
 
 
 if __name__ == '__main__':

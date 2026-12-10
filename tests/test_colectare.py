@@ -108,5 +108,20 @@ class RuleazaTests(unittest.TestCase):
         self.assertFalse(stare.exists())
 
 
+
+class TestAmorsare(unittest.TestCase):
+    def test_alege_titluri_lungi_nedublate(self):
+
+        sursa = {'id': 's', 'name': 'S', 'tier': 1, 'area': 'x'}
+        linkuri = [{'url': 'https://a.ro/contact', 'text': 'Contact'},
+                   {'url': 'https://a.ro/1', 'text': 'Întrerupere de apă marți în cartierul Ostroveni'},
+                   {'url': 'https://a.ro/2', 'text': 'Hotărârea consiliului privind bugetul pe 2027'},
+                   {'url': 'https://a.ro/3', 'text': 'Avertizare de ceață pentru județul Vâlcea'}]
+        deja = {colectare.id_element('https://a.ro/2')}
+        alese = colectare.amorseaza(sursa, linkuri, deja, 't', 2)
+        self.assertEqual([e['url'] for e in alese], ['https://a.ro/1', 'https://a.ro/3'])
+        self.assertTrue(all(e['amorsare'] and e['stare'] == 'nou' for e in alese))
+
+
 if __name__ == '__main__':
     unittest.main()
