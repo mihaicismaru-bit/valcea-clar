@@ -92,7 +92,7 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
         return None
     # og:image întâi, apoi primele imagini mari din pagină (afișe, fotografii de eveniment).
     candidati = [c for c in [og_image(html, url)] if c]
-    for src in re.findall(r'<img[^>]+src=["\']([^"\']+\.(?:jpe?g|png|webp))', html, re.I):
+    for src in re.findall(r'(?:src|data-src|data-lazy-src|data-orig-file|href)=["\']([^"\'\s]+?\.(?:jpe?g|png|webp))(?:\?[^"\']*)?["\']', html, re.I):
         if not re.search(r'logo|sigla|favicon|icon|banner|flag|steag|preloader|sprite', src, re.I):
             candidati.append(urllib.parse.urljoin(url, src))
     vazute = set()
