@@ -218,20 +218,33 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
     return 0
 
 
+def verifica(token: str) -> int:
+    """Arată ce pagină și ce cont de Instagram deschide tokenul, fără să posteze."""
+    pagina = graph('GET', 'me', token, fields='id,name,instagram_business_account{id,username}')
+    ig = pagina.get('instagram_business_account') or {}
+    print(f'Pagina: {pagina.get("name")} ({pagina.get("id")})')
+    print(f'Instagram: @{ig["username"]} ({ig["id"]})' if ig else 'Instagram: nelegat de pagină')
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('etapa', choices=['carduri', 'posteaza'])
-    ap.add_argument('--stare', type=Path, required=True)
+    ap.add_argument('etapa', choices=['carduri', 'posteaza', 'verifica'])
+    ap.add_argument('--stare', type=Path)
     args = ap.parse_args(argv)
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
         return 0
+    if args.etapa != 'verifica' and args.stare is None:
+        ap.error('--stare e obligatoriu pentru carduri și posteaza')
     if args.etapa == 'carduri':
         return carduri(args.stare)
     token = os.environ.get('META_PAGE_TOKEN', '')
     if not token:
         print('Secretul META_PAGE_TOKEN lipsește; nu postez nimic.')
         return 0
+    if args.etapa == 'verifica':
+        return verifica(token)
     return posteaza(args.stare, token, os.environ.get('GITHUB_REPOSITORY', 'mihaicismaru-bit/valcea-clar'))
 
 
