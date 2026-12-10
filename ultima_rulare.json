@@ -1,0 +1,124 @@
+{
+ "cand": "2026-12-10T16:40:09+00:00",
+ "raport": [
+  {
+   "sursa": "primaria-rmv-autorizatii",
+   "http": 200,
+   "linkuri": 51,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cj-valcea",
+   "http": 200,
+   "linkuri": 121,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cj-valcea-hotarari",
+   "http": 200,
+   "linkuri": 310,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "isu-valcea-stiri",
+   "http": 200,
+   "linkuri": 18,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "isu-valcea-comunicate",
+   "http": 200,
+   "linkuri": 18,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "apavil",
+   "http": 200,
+   "linkuri": 71,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "anm-avertizari",
+   "http": 200,
+   "linkuri": 223,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "horezu",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "brezoi",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "calimanesti",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "filarmonica",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "teatrul-anton-pann",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "scm-program",
+   "http": 200,
+   "linkuri": 16,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "curierul-de-ramnic",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "se-intampla-in-valcea",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "opinia-valcea",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+  },
+  {
+   "sursa": "radio-oltenia",
+   "http": 200,
+   "linkuri": 63,
+   "noi": 0,
+   "eroare": ""
+  }
+ ]
+}
