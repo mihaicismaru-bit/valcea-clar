@@ -22,7 +22,7 @@
           "tier": "T1"
         }
       ],
-      "image": null,
+      "image": "vc-ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026.jpg",
       "editorial_product": "VÂLCEA AZI",
       "priority": 2000010,
       "canonical_source": "VÂLCEA CLAR",
@@ -30,7 +30,19 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T21:06:13+02:00"
+      "published": "2026-12-10T21:06:13+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/eb4cfb55-61c5-4c6d-80b0-d5c1f18f249a.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/eb4cfb55-61c5-4c6d-80b0-d5c1f18f249a.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880",
+      "image_credit": "Foto: ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
@@ -63,7 +75,8 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T21:05:41+02:00"
+      "published": "2026-12-10T21:05:41+02:00",
+      "image_cautat": "2026-12-10"
     },
     {
       "id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
@@ -96,7 +109,8 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T21:05:13+02:00"
+      "published": "2026-12-10T21:05:13+02:00",
+      "image_cautat": "2026-12-10"
     },
     {
       "id": "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
@@ -124,7 +138,8 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T18:54:23+02:00"
+      "published": "2026-12-10T18:54:23+02:00",
+      "image_cautat": "2026-12-10"
     },
     {
       "id": "incendiu-autotren-gnl-dn7-bujoreni-2026",
@@ -153,7 +168,8 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T18:53:44+02:00"
+      "published": "2026-12-10T18:53:44+02:00",
+      "image_cautat": "2026-12-10"
     },
     {
       "id": "cine-plateste-caldura-ramnicului-noiembrie-2026",
