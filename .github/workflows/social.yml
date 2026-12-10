@@ -33,6 +33,7 @@ jobs:
           python-version: '3.12'
       - name: Verifică tokenul (doar la pornire manuală)
         if: github.event_name == 'workflow_dispatch'
+        continue-on-error: true
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python3 scripts/social.py verifica
