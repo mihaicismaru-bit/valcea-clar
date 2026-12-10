@@ -107,6 +107,27 @@ jobs:
             fi
           fi
 
+          # A photo added to an existing story changes no story URL, so the
+          # story-set probe alone would call the site converged. Check that the
+          # current stories' verified photos are actually live.
+          if [ "$live_ok" = true ]; then
+            for name in $(python3 - <<'PY'
+          import json
+          from pathlib import Path
+          doc=json.loads(Path('content/articles.json').read_text(encoding='utf-8'))
+          cur=set(doc.get('current_story_ids') or [])
+          for row in doc.get('articles',[]):
+              if row.get('id') in cur and row.get('image') and row.get('image_provenance_status')=='VERIFIED':
+                  print(row['image'])
+          PY
+            ); do
+              if ! curl -fsSI --max-time 20 "https://valceaclar.ro/media/${name}" -o /dev/null; then
+                echo "live photo missing: ${name}"
+                live_ok=false
+              fi
+            done
+          fi
+
           history_expected="$(python3 scripts/history_projection.py --probe)"
           history_live_ok=true
           if [ -n "$history_expected" ]; then

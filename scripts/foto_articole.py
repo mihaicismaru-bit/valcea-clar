@@ -62,7 +62,7 @@ def campuri_imagine(art: dict, date: bytes, meta: dict) -> dict:
         'image_origin_url': meta['url_imagine'],
         'image_fetch_url': meta['url_imagine'],
         'image_source_url': (art.get('sources') or [{}])[0].get('url', '') if oficiala else meta.get('sursa', ''),
-        'image_credit': meta['credit'],
+        'image_credit': meta['credit'].removeprefix('Foto: ').removeprefix('Afiș: '),
         'image_rights_basis': 'official_press_material' if oficiala else 'creative_commons',
         'image_provenance_status': 'VERIFIED',
         'image_contextual_archive': not oficiala,
