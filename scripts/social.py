@@ -140,6 +140,17 @@ def pagina_live(url: str) -> bool:
         return False
 
 
+def asteapta_pagina(url: str, dormi=time.sleep) -> bool:
+    """Verifică pagina; cu SOCIAL_ASTEAPTA_MIN > 0 reîncearcă la 30 s, cât durează publicarea."""
+    termen = time.monotonic() + 60 * float(os.environ.get('SOCIAL_ASTEAPTA_MIN', '0') or 0)
+    while True:
+        if pagina_live(url):
+            return True
+        if time.monotonic() >= termen:
+            return False
+        dormi(30)
+
+
 def posteaza_facebook(pagina_id: str, token: str, art: dict) -> str:
     r = graph('POST', f'{pagina_id}/feed', token, message=art['facebook'], link=art['url'])
     return r['id']
@@ -226,7 +237,7 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
     print(f'Pagina: {pagina.get("name")} ({pagina["id"]}); Instagram: {ig_id or "nelegat"}')
     for art in lista:
         evidenta = postate.setdefault(art['id'], {})
-        if not pagina_live(art['url']):
+        if not asteapta_pagina(art['url']):
             print(f'Încă nu e pe site, aștept: {art["url"]}')
             continue
         evidenta['incercari'] = evidenta.get('incercari', 0) + 1
