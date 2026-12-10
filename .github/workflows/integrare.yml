@@ -48,3 +48,4 @@ jobs:
           git commit -q -m "Publică articolele aprobate de redacție"
           git push origin HEAD:main
           gh workflow run civora-sync.yml --ref main
+          gh workflow run social.yml --ref main -f asteapta=15

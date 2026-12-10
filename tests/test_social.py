@@ -152,5 +152,18 @@ class TestSocial(unittest.TestCase):
         self.assertNotIn('tok', json.dumps(postate))
 
 
+    def test_asteapta_pagina_reincearca(self):
+        raspunsuri = iter([False, False, True])
+        dormit = []
+        with mock.patch.dict('os.environ', {'SOCIAL_ASTEAPTA_MIN': '5'}), \
+                mock.patch.object(social, 'pagina_live', lambda u: next(raspunsuri)):
+            self.assertTrue(social.asteapta_pagina('u', dormi=dormit.append))
+        self.assertEqual(dormit, [30, 30])
+
+    def test_fara_asteptare_o_singura_proba(self):
+        with mock.patch.dict('os.environ', {}, clear=True), mock.patch.object(social, 'pagina_live', return_value=False):
+            self.assertFalse(social.asteapta_pagina('u', dormi=lambda s: self.fail('a dormit')))
+
+
 if __name__ == '__main__':
     unittest.main()
