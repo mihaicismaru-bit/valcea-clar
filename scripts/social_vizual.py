@@ -88,15 +88,25 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
         return None
     try:
         html = descarca(url, 3_000_000).decode('utf-8', 'replace')
-        img_url = og_image(html, url)
-        if not img_url:
-            return None
-        date = descarca(img_url)
     except Exception:
         return None
-    if not _imagine_buna(date):
-        return None
-    return date, {'tip': 'oficiala', 'credit': f'Foto: {_nume_sursa(art)}', 'sursa': img_url}
+    # og:image întâi, apoi primele imagini mari din pagină (afișe, fotografii de eveniment).
+    candidati = [c for c in [og_image(html, url)] if c]
+    for src in re.findall(r'<img[^>]+src=["\']([^"\']+\.(?:jpe?g|png|webp))', html, re.I):
+        if not re.search(r'logo|sigla|favicon|icon|banner|flag|steag|preloader|sprite', src, re.I):
+            candidati.append(urllib.parse.urljoin(url, src))
+    vazute = set()
+    for img_url in candidati[:6]:
+        if img_url in vazute:
+            continue
+        vazute.add(img_url)
+        try:
+            date = descarca(img_url)
+        except Exception:
+            continue
+        if _imagine_buna(date):
+            return date, {'tip': 'oficiala', 'credit': f'Foto: {_nume_sursa(art)}', 'sursa': img_url, 'url_imagine': img_url}
+    return None
 
 
 def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT) -> tuple[bytes, dict] | None:
@@ -113,7 +123,7 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT)
         except Exception:
             continue
         if _imagine_buna(date):
-            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa', f.get('url', '')),
+            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa', f.get('url', '')), 'url_imagine': f.get('url', ''),
                           'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
     return None
 

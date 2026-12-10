@@ -31,6 +31,10 @@ jobs:
           python-version: '3.12'
       - name: Integrează propunerile
         run: python3 scripts/integreaza.py
+      - name: Fotografii reale pentru articolele noi
+        run: |
+          pip install --quiet 'pillow>=11'
+          python3 scripts/foto_articole.py
       - name: Construiește și verifică site-ul
         run: |
           python3 -m unittest discover -s tests
