@@ -626,7 +626,9 @@ body.theme-editorial-2026{
     padding:0 14px;
     gap:18px;
     scroll-snap-type:x proximity;
+    scroll-padding-inline:14px;
   }
+  .theme-editorial-2026 .nav-label{display:none}
   .theme-editorial-2026 .nav a{
     min-height:42px;
     display:flex;
