@@ -205,6 +205,7 @@ PRODUCT_SLUGS = {
     'PAMFLET/SATIRĂ': 'pamflet-satira',
 }
 PRODUCT_DESCRIPTIONS = {
+    'VÂLCEA AZI': 'Știrile zilei din județ, cu sursa și contextul la vedere.',
     'PE SCURT': 'Informația esențială, verificată și pusă rapid în context.',
     'CLARIFICĂM': 'Explicăm ce rezultă din fapte și documente și separăm explicit ceea ce rămâne necunoscut.',
     'VERIFICAT': 'Afirmațiile și cifrele sunt confruntate cu sursele disponibile, iar limitele verificării rămân vizibile.',
@@ -293,7 +294,29 @@ def product_signpost(article):
     )
 
 
+# Public section taxonomy: the archive grew 22 overlapping labels (UTIL,
+# UTILITAR, UTILITATE...). Readers see these 8; old section URLs redirect.
+SECTION_ALIASES = {
+    'UTILITAR': 'UTIL', 'UTILITATE': 'UTIL', 'SERVICII': 'UTIL',
+    'MOBILITATE': 'UTIL', 'SĂNĂTATE': 'UTIL',
+    'BANI PUBLICI': 'ADMINISTRAȚIE',
+    'LOCURI DE MUNCĂ': 'ECONOMIE', 'ENERGIE': 'ECONOMIE',
+    'URGENȚE': 'SIGURANȚĂ',
+    'PATRIMONIU': 'CULTURĂ',
+    'WEEKEND CLAR': 'EVENIMENTE',
+    'JUDEȚ': 'ACTUALITATE', 'COMUNITATE': 'ACTUALITATE', 'MEDIU': 'ACTUALITATE',
+}
+
+
+def public_section(value):
+    section = str(value or 'ȘTIRI').strip()
+    return SECTION_ALIASES.get(section, section)
+
+
 article_payload = load('articles.json')
+for _row in article_payload['articles']:
+    if _row.get('section'):
+        _row['section'] = public_section(_row['section'])
 articles = sorted(
     article_payload['articles'],
     key=lambda a: (a.get('priority', 0), a.get('published', '')),
@@ -381,7 +404,7 @@ primary_product_links = ''.join(
 event_nav_link = f'<a class="nav-event-link" href="{u("/unde-iesim/")}">UNDE IEȘIM</a>'
 section_nav_order = [
     'ACTUALITATE', 'ADMINISTRAȚIE', 'ECONOMIE', 'SIGURANȚĂ',
-    'UTILITAR', 'CULTURĂ', 'SPORT', 'EVENIMENTE', 'JUDEȚ'
+    'UTIL', 'CULTURĂ', 'SPORT', 'EVENIMENTE'
 ]
 topic_links = ''.join(
     f'<a href="{u(section_path(section))}">{h(section.replace("_", " "))}</a>'
@@ -465,13 +488,29 @@ def stream_story(article):
     )
 
 
+# Each current story appears once on the homepage: lead, rail, the
+# "Pe scurt" strip (only when there are enough stories to fill it without
+# repeating), then the stream. Section blocks show only stories not yet shown.
 lead = current_articles[0] if current_articles else None
 rail_articles = current_articles[1:4]
-stream_articles = current_articles[4:] if len(current_articles) > 4 else current_articles[1:]
+_rest = current_articles[4:]
+strip_articles = _rest[:3] if len(_rest) >= 6 else []
+stream_articles = _rest[len(strip_articles):]
+home_shown_ids = {str(a.get('id') or '') for a in current_articles[:4] + strip_articles + stream_articles}
 latest_links = ''.join(
     f'<a href="{story_href(a)}"><span>{h(article_product(a))} · {h(a["section"])}</span>{h(a["headline"])}</a>'
-    for a in current_articles[1:4]
+    for a in strip_articles
 )
+
+
+def edition_status():
+    latest = parse_dt(current_articles[0].get('published')) if current_articles else None
+    fresh = bool(latest) and (datetime.now(LOCAL_TZ) - latest).days < 2
+    label = 'Ediție continuă' if fresh else 'Ultima ediție'
+    return (
+        f'<div class="status"><div><b>{label}</b> · tot județul Vâlcea</div>'
+        f'<div>Ultima actualizare: {h(pretty_date(current_articles[0].get("published")))}</div></div>'
+    )
 
 def local_today():
     return datetime.now(LOCAL_TZ).date().isoformat()
@@ -482,6 +521,7 @@ def next_event():
         event for event in events
         if str(event.get('status') or '').lower() not in {'cancelled', 'past'}
         and parse_dt(event.get('start'))
+        and parse_dt(event.get('start')) >= datetime.now(LOCAL_TZ)
         and str(event.get('category') or '').lower() != 'sport'
     ]
     rows.sort(key=lambda event: parse_dt(event.get('start')))
@@ -493,6 +533,7 @@ def next_sport():
         item for item in sports
         if str(item.get('status') or '').lower() == 'scheduled'
         and parse_dt(item.get('start'))
+        and parse_dt(item.get('start')) >= datetime.now(LOCAL_TZ)
     ]
     rows.sort(key=lambda item: parse_dt(item.get('start')))
     return rows[0] if rows else None
@@ -551,44 +592,37 @@ def home_local_life():
         title = str(first.get('film') or 'Program cinema')
         detail = f'{", ".join(first.get("times") or [])}' + (f' · +{more} filme' if more > 0 else '')
         tiles.append(('CINEMA AZI', title, detail, '/unde-iesim/cinema/'))
-    else:
-        tiles.append(('CINEMA', 'Programul cinematografelor', 'Filme și ore verificate', '/unde-iesim/cinema/'))
 
     if today_menus:
         first = today_menus[0]
         title = f'{first.get("restaurant")} · {first.get("price")}'
         detail = str(first.get('summary') or 'Meniu verificat azi')
         tiles.append(('MENIUL ZILEI', title, detail, '/unde-iesim/meniul-zilei/'))
-    else:
-        tiles.append(('MENIUL ZILEI', 'Ce mâncăm azi?', 'Afișăm numai meniuri verificate în aceeași zi', '/unde-iesim/meniul-zilei/'))
-
-    tiles.append(('RESTAURANTE', f'{len(restaurants)} locuri monitorizate', 'Ghid editorial, fără clasamente automate', '/unde-iesim/restaurante/'))
-    tiles.append(('FITNESS', f'{len(fitness)} săli monitorizate', 'Program, activități și clase când sunt verificate', '/unde-iesim/fitness/'))
 
     return (
         '<section class="home-local-life home-events" aria-label="Vâlcea, în oraș">'
         '<div class="home-local-life-head"><div><span>Agenda VÂLCEA CLAR</span><h2>Vâlcea, în oraș</h2></div>'
         f'<a href="{u("/unde-iesim/")}">Vezi ghidul complet →</a></div>'
-        '<div class="home-local-life-grid">'
-        + ''.join(
-            '<a class="home-life-tile" href="' + u(path) + '">'
-            f'<span>{h(label)}</span><strong>{h(title)}</strong><small>{h(detail)}</small></a>'
-            for label, title, detail, path in tiles
-        )
-        + '</div></section>'
+        + local_life_tabs(active='')
+        + ((
+            '<div class="home-local-life-grid">'
+            + ''.join(
+                '<a class="home-life-tile" href="' + u(path) + '">'
+                f'<span>{h(label)}</span><strong>{h(title)}</strong><small>{h(detail)}</small></a>'
+                for label, title, detail, path in tiles
+            )
+            + '</div>'
+        ) if tiles else '')
+        + '</section>'
     )
 
 
 if current_articles:
     home = (
         '<div data-layout="continuous-story-first">'
-        '<section class="mission-strip" aria-label="Promisiunea editorială">'
-        '<strong>VÂLCEA. CLAR.</strong><span>Ce se întâmplă.</span><span>Ce știm.</span><span>Ce contează.</span>'
-        '</section>'
-        '<div class="status"><div><b>Ediție continuă</b> · Redacție locală autonomă · tot județul Vâlcea</div>'
-        f'<div>Ultima actualizare: {h(pretty_date(current_articles[0].get("published")))}</div></div>'
-        f'<aside class="headline-strip" aria-label="Pe scurt"><span>Pe scurt</span>{latest_links}</aside>'
-        '<section class="lead-grid" aria-label="Principal">'
+        + edition_status()
+        + (f'<aside class="headline-strip" aria-label="Pe scurt"><span>Pe scurt</span>{latest_links}</aside>' if strip_articles else '')
+        + '<section class="lead-grid" aria-label="Principal">'
         '<article class="hero">'
         f'{image_html(lead, True)}'
         f'{product_kicker(lead)}'
@@ -606,7 +640,7 @@ if current_articles:
             (
                 f'<a class="product-tile" href="{u(product_path(product))}">'
                 f'<span>{h(product)}</span>'
-                f'<strong>{h(next(row["headline"] for row in articles if article_product(row) == product))}</strong>'
+                f'<strong>{h(PRODUCT_DESCRIPTIONS.get(product, product.title()))}</strong>'
                 f'<small>{sum(1 for row in articles if article_product(row) == product)} materiale</small>'
                 '</a>'
             )
@@ -615,20 +649,17 @@ if current_articles:
         )
         + '</div></section>'
         + home_local_life()
-        + '<section class="service-grid" aria-label="Informație utilă">'
-        '<div><b>TRAFIC</b><span>Drumuri, incidente, restricții</span></div>'
-        '<div><b>UTILITĂȚI</b><span>Apă, energie, termoficare</span></div>'
-        '<div><b>EVENIMENTE</b><span>Ce se întâmplă azi în județ</span></div>'
-        '<div><b>DE URMĂRIT</b><span>Subiecte deschise și ce urmează</span></div>'
-        '</section>'
-        '<section class="section latest-section">'
+        + '<section class="section latest-section">'
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
         '</section>'
     )
     
     for section in sections:
-        section_articles = [a for a in current_articles if a.get('section') == section]
+        section_articles = [
+            a for a in current_articles
+            if a.get('section') == section and str(a.get('id') or '') not in home_shown_ids
+        ]
         if not section_articles:
             continue
         home += (
@@ -650,9 +681,6 @@ if current_articles:
 else:
     home = (
         '<div data-layout="continuous-story-first" data-current-story-count="0">'
-        '<section class="mission-strip" aria-label="Promisiunea editorială">'
-        '<strong>VÂLCEA. CLAR.</strong><span>Ce se întâmplă.</span><span>Ce știm.</span><span>Ce contează.</span>'
-        '</section>'
         '<section class="zero-current-state" aria-label="Flux editorial curent">'
         '<div class="eyebrow">Flux editorial</div>'
         '<h1>Nicio știre curentă nu trece acum pragul editorial.</h1>'
@@ -991,6 +1019,21 @@ for section in sections:
         shell(f'{title} — VÂLCEA CLAR', archive_page(title, description, section_articles, 'Secțiune'), description, path),
     )
     section_routes.append((path, section_articles))
+
+# Old section URLs (before the taxonomy was merged) keep working as redirects.
+for old_section, new_section in SECTION_ALIASES.items():
+    if section_slug(old_section) == section_slug(new_section):
+        continue
+    target = route_url(section_path(new_section))
+    write_route(
+        section_path(old_section),
+        '<!doctype html><html lang="ro"><head><meta charset="utf-8">'
+        '<meta name="robots" content="noindex">'
+        f'<link rel="canonical" href="{h(target)}">'
+        f'<meta http-equiv="refresh" content="0; url={h(target)}">'
+        f'<title>{h(new_section.title())} — VÂLCEA CLAR</title></head>'
+        f'<body><a href="{h(target)}">{h(new_section.title())}</a></body></html>',
+    )
 
 
 for article in articles:

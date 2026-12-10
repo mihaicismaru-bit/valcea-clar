@@ -195,6 +195,7 @@ body.theme-editorial-2026{
   letter-spacing:-.01em;
 }
 .theme-editorial-2026 .status{
+  margin-bottom:22px;
   padding:8px 0 10px;
   font-size:10px;
   border-bottom:1px solid var(--line);

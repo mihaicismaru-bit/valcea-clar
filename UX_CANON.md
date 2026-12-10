@@ -22,11 +22,13 @@ VÂLCEA CLAR uses a **Washington Post–inspired editorial information architect
 ## Homepage order
 
 1. edition/update status
-2. short headline strip (“Pe scurt”)
+2. short headline strip (“Pe scurt”), only when there are enough current stories to fill it without repeating the lead or rail
 3. lead story + latest rail
 4. continuous local stream (“În Vâlcea, acum”)
 5. editorial section blocks
 6. footer/legal
+
+Each current story appears in only one homepage block. Section blocks show only stories not already on the page, and placeholder tiles (empty menus, counters, past events) are not shown.
 
 ## Article page order
 
