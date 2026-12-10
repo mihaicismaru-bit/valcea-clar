@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-11-17T22:54:47+02:00",
+  "updated_local": "2026-12-10T18:53:44+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "incendiu-autotren-gnl-dn7-bujoreni-2026",
+      "section": "URGENȚE",
+      "headline": "Bujoreni: un autotren alimentat cu gaz lichefiat a ars pe DN7",
+      "dek": "Pompierii au stins focul fără pericol de explozie. Șoferul a fost dus la spital pentru investigații, iar cauza probabilă e un scurtcircuit.",
+      "paragraphs": [
+        "Un autotren a luat foc pe DN7, în localitatea Bujoreni, a anunțat miercuri, 9 decembrie, ISU Vâlcea. Pompierii din Detașamentul Râmnicu Vâlcea au venit cu trei autospeciale și au localizat focul la scurt timp după sosire.",
+        "Camionul era alimentat cu gaz natural lichefiat. Echipajul CBRN a măsurat aerul din zonă și a găsit emisii de gaz, dar pompierii au stabilit că nu exista pericol de explozie.",
+        "Capul tractor a ars complet, la fel aproximativ 90% din semiremorcă. Au mai ars patru paleți cu covorașe de cauciuc, iar 32 de containere cu piese auto au fost avariate.",
+        "Șoferul s-a plâns de dureri la picioare și a fost dus de SMURD la UPU Vâlcea pentru investigații. Cauza probabilă, potrivit pompierilor, este un scurtcircuit electric. Comunicatul nu spune dacă traficul pe DN7 a fost oprit.",
+        "Pompierii le recomandă șoferilor să verifice periodic instalația electrică și stingătorul. La fum sau flăcări: oprire într-un loc sigur, pasagerii afară, apel la 112 și capota lăsată închisă."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știrea din 9 decembrie 2026",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autotren-pe-dn7-in-localitatea-bujoreni-883",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000006,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/incendiu-autotren-gnl-dn7-bujoreni-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T18:53:44+02:00"
+    },
     {
       "id": "cine-plateste-caldura-ramnicului-noiembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -3771,6 +3800,7 @@
     }
   ],
   "current_story_ids": [
+    "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
     "horezu-aida-frigura-lutul-din-dealul-ulmetului",
     "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
