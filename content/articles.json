@@ -67,7 +67,7 @@
           "tier": "T1"
         }
       ],
-      "image": null,
+      "image": "vc-fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026.png",
       "editorial_product": "CE URMEAZĂ",
       "priority": 2000009,
       "canonical_source": "VÂLCEA CLAR",
@@ -76,7 +76,18 @@
       "active_now": true,
       "archive_status": "active",
       "published": "2026-12-10T21:05:41+02:00",
-      "image_cautat": "2026-12-10"
+      "image_caption": "Afișul concertului, publicat de Filarmonica „Ion Dumitrescu”.",
+      "image_origin_url": "https://filarmonica-valcea.ro/wp-content/uploads/2026/11/21-dec-2026-wa-.png",
+      "image_fetch_url": "https://filarmonica-valcea.ro/wp-content/uploads/2026/11/21-dec-2026-wa-.png",
+      "image_source_url": "https://filarmonica-valcea.ro/eveniment/fantezie-de-craciun/",
+      "image_credit": "Afiș: Filarmonica „Ion Dumitrescu”",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
@@ -101,7 +112,7 @@
           "tier": "T1"
         }
       ],
-      "image": null,
+      "image": "vc-best-of-vienna-filarmonica-valcea-14-decembrie-2026.png",
       "editorial_product": "CE URMEAZĂ",
       "priority": 2000008,
       "canonical_source": "VÂLCEA CLAR",
@@ -110,7 +121,18 @@
       "active_now": true,
       "archive_status": "active",
       "published": "2026-12-10T21:05:13+02:00",
-      "image_cautat": "2026-12-10"
+      "image_caption": "Afișul concertului, publicat de Filarmonica „Ion Dumitrescu”.",
+      "image_origin_url": "https://filarmonica-valcea.ro/wp-content/uploads/2026/09/14-decembrie-2026-1.png",
+      "image_fetch_url": "https://filarmonica-valcea.ro/wp-content/uploads/2026/09/14-decembrie-2026-1.png",
+      "image_source_url": "https://filarmonica-valcea.ro/eveniment/best-of-vienna-concert-eveniment/",
+      "image_credit": "Afiș: Filarmonica „Ion Dumitrescu”",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
