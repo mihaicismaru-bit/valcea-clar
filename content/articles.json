@@ -1,9 +1,37 @@
 {
-  "updated_local": "2026-12-10T21:05:41+02:00",
+  "updated_local": "2026-12-10T21:06:13+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "După incendiul mortal de la Ionești, pompierii avertizează despre sobele pe butelie",
+      "dek": "Focul a pornit de la o sobă alimentată de butelie, lăsată nesupravegheată. ISU Vâlcea explică cum se folosesc în siguranță aceste aparate.",
+      "paragraphs": [
+        "Un bărbat a murit pe 5 decembrie într-un incendiu izbucnit la o casă veche din localitatea Ionești, a anunțat ISU Vâlcea. Pompierii din Detașamentul Drăgășani au intervenit cu două autospeciale și au găsit victima carbonizată în interior.",
+        "Casa, de aproximativ 50 de metri pătrați, a ars. Pompierii au scos din locuință o butelie. Cauza probabilă este o sobă alimentată de butelie, lăsată nesupravegheată.",
+        "ISU recomandă ca sobele pe butelie să nu rămână pornite când plecați de acasă sau în timpul somnului. Mobila, perdelele și așternuturile trebuie ținute la cel puțin un metru, un metru și jumătate de aparat, iar camera trebuie aerisită cât timp funcționează.",
+        "Racordurile, regulatorul și robinetul se verifică doar cu apă și săpun, niciodată cu flacără. Buteliile nu se țin lângă surse de căldură, nici în pivnițe, pentru că gazul e mai greu decât aerul și se strânge la nivelul solului, și nu se așază culcate."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știrea din 5 decembrie 2026",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000010,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T21:06:13+02:00"
+    },
     {
       "id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
       "section": "EVENIMENTE",
@@ -3894,6 +3922,7 @@
     }
   ],
   "current_story_ids": [
+    "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
     "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
     "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
     "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
