@@ -46,9 +46,16 @@ TAGLINE = 'Ce se întâmplă. Ce știm. Ce contează.'
 # ---------------------------------------------------------------- fotografii
 
 def _descarca(url: str, limita: int = 12_000_000) -> bytes:
-    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read(limita)
+    import urllib.error
+    browser = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+    for i, ua in enumerate((USER_AGENT, browser)):
+        req = urllib.request.Request(url, headers={'User-Agent': ua, 'Accept': '*/*'})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read(limita)
+        except urllib.error.HTTPError as exc:
+            if i == 1 or exc.code not in (403, 406, 415):
+                raise
 
 
 def _imagine_buna(date: bytes) -> bool:

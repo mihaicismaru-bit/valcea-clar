@@ -3,6 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 import base64
 import hashlib
 import ipaddress
@@ -14,6 +15,7 @@ SRC = ROOT / 'media_source'
 CONTENT = ROOT / 'content'
 MAX_REMOTE_BYTES = 12 * 1024 * 1024
 UA = 'VÂLCEA-CLAR-Public-Media-Mirror/1.0 (+https://valceaclar.ro/)'
+BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 LIVE_MEDIA_ROOT = 'https://valceaclar.ro/media/'
 
 
@@ -55,19 +57,25 @@ def _looks_like_image(data: bytes) -> bool:
 
 def _download_image(url: str) -> tuple[bytes, str]:
     _safe_remote_url(url)
-    req = Request(
-        url,
-        headers={
-            'User-Agent': UA,
-            'Accept': 'image/avif,image/webp,image/png,image/jpeg,image/*;q=0.8,*/*;q=0.1',
-            'Cache-Control': 'no-cache',
-        },
+    # Some servers (e.g. WordPress image optimizers) answer 415/406/403 to a
+    # picky Accept header or a bot User-Agent; retry once like a browser.
+    attempts = (
+        {'User-Agent': UA,
+         'Accept': 'image/avif,image/webp,image/png,image/jpeg,image/*;q=0.8,*/*;q=0.1'},
+        {'User-Agent': BROWSER_UA, 'Accept': '*/*'},
     )
-    with urlopen(req, timeout=45) as response:
-        final_url = response.geturl()
-        _safe_remote_url(final_url)
-        content_type = (response.headers.get('content-type') or '').lower()
-        data = response.read(MAX_REMOTE_BYTES + 1)
+    for i, headers in enumerate(attempts):
+        req = Request(url, headers={**headers, 'Cache-Control': 'no-cache'})
+        try:
+            with urlopen(req, timeout=45) as response:
+                final_url = response.geturl()
+                _safe_remote_url(final_url)
+                content_type = (response.headers.get('content-type') or '').lower()
+                data = response.read(MAX_REMOTE_BYTES + 1)
+            break
+        except HTTPError as exc:
+            if i == len(attempts) - 1 or exc.code not in (403, 406, 415):
+                raise
     if len(data) > MAX_REMOTE_BYTES:
         raise ValueError('media mirror exceeds size cap')
     if not data or (not content_type.startswith('image/') and not _looks_like_image(data)):
