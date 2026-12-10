@@ -10,6 +10,12 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import social  # noqa: E402
 
+try:
+    import PIL  # noqa: F401
+    ARE_PIL = True
+except ImportError:  # workflow-urile de publicare nu instalează Pillow; quality și PR validation da
+    ARE_PIL = False
+
 
 def articol(id_, ore_in_urma=1):
     pub = (datetime.now(timezone.utc) - timedelta(hours=ore_in_urma)).replace(microsecond=0)
@@ -39,6 +45,7 @@ class TestSocial(unittest.TestCase):
     def scrie(self, art):
         (self.social_dir / f'{art["id"]}.json').write_text(json.dumps(art), encoding='utf-8')
 
+    @unittest.skipUnless(ARE_PIL, 'Pillow lipsește')
     def test_card_1080x1350(self):
         from PIL import Image
         cale = social.deseneaza_card(articol('a1'), self.stare / 'carduri' / 'a1.jpg')
