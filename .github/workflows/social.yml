@@ -1,0 +1,63 @@
+name: Redacție — Facebook și Instagram
+
+# După ce un articol al redacției apare pe valceaclar.ro, îl postează pe pagina de
+# Facebook (text + link) și pe Instagram (card 1080x1350 + text). Evidența și
+# cardurile stau pe ramura `redactie-stare`. Fără secretul META_PAGE_TOKEN nu
+# postează nimic. Oprire: un fișier sync/pauza pe main.
+
+on:
+  workflow_run:
+    workflows: ['VÂLCEA CLAR — CIVORA Public Sync']
+    types: [completed]
+  schedule:
+    - cron: '7,37 5-21 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: valcea-clar-redactie-social
+  cancel-in-progress: false
+
+jobs:
+  social:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verifică dacă e ceva de postat
+        id: verif
+        run: |
+          if ls editorial/social/*.json >/dev/null 2>&1; then
+            echo "are=da" >> "$GITHUB_OUTPUT"
+          else
+            echo 'Niciun articol al redacției de postat.'
+          fi
+      - name: Instalează Pillow
+        if: steps.verif.outputs.are == 'da'
+        run: pip install --quiet 'pillow>=11'
+      - name: Deschide ramura de stare
+        if: steps.verif.outputs.are == 'da'
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+          git -C stare config user.name 'valcea-clar-bot'
+          git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
+      - name: Desenează cardurile și le urcă
+        if: steps.verif.outputs.are == 'da'
+        run: |
+          set -euo pipefail
+          python3 scripts/social.py carduri --stare stare
+          bash scripts/salveaza_stare.sh stare "social: carduri"
+      - name: Postează
+        if: steps.verif.outputs.are == 'da'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/social.py posteaza --stare stare
+      - name: Salvează evidența
+        if: always() && steps.verif.outputs.are == 'da'
+        run: |
+          bash scripts/salveaza_stare.sh stare "social: postări"
