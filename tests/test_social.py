@@ -68,6 +68,8 @@ class TestSocial(unittest.TestCase):
 
         def fals(metoda, cale, token, **p):
             apeluri.append((metoda, cale, p))
+            if cale == 'me/accounts':
+                raise RuntimeError('Graph 400: cod 100/None OAuthException')  # token de pagină
             if cale == 'me':
                 return {'id': 'P1', 'name': 'Vâlcea Clar', 'instagram_business_account': {'id': 'IG1'}}
             if cale == 'P1/feed':
@@ -95,7 +97,7 @@ class TestSocial(unittest.TestCase):
         fals = mock.Mock(return_value={'id': 'P1', 'name': 'X'})
         with mock.patch.object(social, 'graph', fals), mock.patch.object(social, 'pagina_live', return_value=False):
             social.posteaza(self.stare, 'tok', 'o/r')
-        self.assertEqual(fals.call_count, 1)  # doar /me
+        self.assertEqual(fals.call_count, 2)  # doar me/accounts și me
         postate = json.loads((self.stare / 'postate.json').read_text())
         self.assertNotIn('incercari', postate['a1'])
 
@@ -103,6 +105,8 @@ class TestSocial(unittest.TestCase):
         self.scrie(articol('a1'))
 
         def fals(metoda, cale, token, **p):
+            if cale == 'me/accounts':
+                return {'data': []}
             if cale == 'me':
                 return {'id': 'P1', 'name': 'X'}
             raise RuntimeError('Graph 400: cod 200/None OAuthException')
@@ -125,8 +129,27 @@ class TestSocial(unittest.TestCase):
                                        'instagram_business_account': {'id': 'IG1', 'username': 'valceaclar'}})
         with mock.patch.dict('os.environ', {'META_PAGE_TOKEN': 't'}), mock.patch.object(social, 'graph', fals):
             self.assertEqual(social.main(['verifica']), 0)
-        self.assertEqual(fals.call_count, 1)
-        self.assertEqual(fals.call_args.args[:2], ('GET', 'me'))
+        self.assertTrue(all(c.args[0] == 'GET' for c in fals.call_args_list))
+
+    def test_token_de_utilizator_alege_pagina(self):
+        self.scrie(articol('a1'))
+        folosite = []
+
+        def fals(metoda, cale, token, **p):
+            folosite.append((cale, token))
+            if cale == 'me/accounts':
+                return {'data': [{'id': 'P0', 'name': 'Altă pagină', 'access_token': 'tok-p0'},
+                                 {'id': 'P1', 'name': 'Vâlcea Clar', 'access_token': 'tok-p1'}]}
+            if cale == 'P1/feed':
+                return {'id': 'P1_5'}
+            raise AssertionError(cale)
+
+        with mock.patch.object(social, 'graph', fals), mock.patch.object(social, 'pagina_live', return_value=True):
+            social.posteaza(self.stare, 'tok-user', 'o/r')
+        self.assertIn(('P1/feed', 'tok-p1'), folosite)
+        postate = json.loads((self.stare / 'postate.json').read_text())
+        self.assertEqual(postate['a1']['facebook'], 'P1_5')
+        self.assertNotIn('tok', json.dumps(postate))
 
 
 if __name__ == '__main__':

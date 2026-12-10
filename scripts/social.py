@@ -186,13 +186,42 @@ def carduri(stare: Path) -> int:
     return 0
 
 
+def _simplu(text: str) -> str:
+    import unicodedata
+    return ''.join(c for c in unicodedata.normalize('NFKD', text.lower()) if c.isalnum())
+
+
+def deschide_pagina(token: str) -> tuple[dict, str]:
+    """Primește un token de pagină sau de utilizator; întoarce (pagina, tokenul paginii).
+
+    Cu un token de utilizator alege din me/accounts pagina VÂLCEA CLAR (sau
+    META_PAGE_ID, sau singura pagină) și folosește tokenul ei de pagină.
+    """
+    campuri = 'id,name,instagram_business_account{id,username}'
+    try:
+        conturi = graph('GET', 'me/accounts', token, fields=campuri + ',access_token').get('data') or []
+    except RuntimeError:
+        conturi = []
+    if not conturi:
+        return graph('GET', 'me', token, fields=campuri), token
+    dorita = os.environ.get('META_PAGE_ID', '')
+    alese = ([p for p in conturi if p['id'] == dorita] if dorita else []) \
+        or [p for p in conturi if 'valceaclar' in _simplu(p.get('name', ''))] \
+        or (conturi if len(conturi) == 1 else [])
+    if not alese:
+        nume = ', '.join(p.get('name', '?') for p in conturi)
+        raise RuntimeError(f'Tokenul vede mai multe pagini ({nume}); setează META_PAGE_ID.')
+    pagina = alese[0]
+    return pagina, pagina.pop('access_token')
+
+
 def posteaza(stare: Path, token: str, repo: str) -> int:
     postate = citeste_json(stare / 'postate.json', {})
     lista = de_postat(postate, datetime.now(timezone.utc))[:MAX_PE_RULARE]
     if not lista:
         print('Nimic de postat.')
         return 0
-    pagina = graph('GET', 'me', token, fields='id,name,instagram_business_account')
+    pagina, token = deschide_pagina(token)
     ig_id = (pagina.get('instagram_business_account') or {}).get('id')
     print(f'Pagina: {pagina.get("name")} ({pagina["id"]}); Instagram: {ig_id or "nelegat"}')
     for art in lista:
@@ -220,7 +249,7 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
 
 def verifica(token: str) -> int:
     """Arată ce pagină și ce cont de Instagram deschide tokenul, fără să posteze."""
-    pagina = graph('GET', 'me', token, fields='id,name,instagram_business_account{id,username}')
+    pagina, _ = deschide_pagina(token)
     ig = pagina.get('instagram_business_account') or {}
     print(f'Pagina: {pagina.get("name")} ({pagina.get("id")})')
     print(f'Instagram: @{ig["username"]} ({ig["id"]})' if ig else 'Instagram: nelegat de pagină')
