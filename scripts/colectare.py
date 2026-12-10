@@ -185,6 +185,8 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None) -> in
     for sursa in config['sources']:
         if doar and sursa['id'] not in doar:
             continue
+        if sursa.get('activ', True) is False and not doar:
+            continue
         linie = {'sursa': sursa['id'], 'http': '-', 'linkuri': 0, 'noi': 0, 'eroare': ''}
         try:
             if not _robots_permite(sursa['url'], robots):

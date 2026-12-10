@@ -65,6 +65,7 @@ class RuleazaTests(unittest.TestCase):
         self.surse.write_text(json.dumps({'sources': [
             {'id': 'bun', 'name': 'Bun', 'url': 'https://bun.ro/', 'tier': 'T1', 'whitelist': True},
             {'id': 'cazut', 'name': 'Căzut', 'url': 'https://cazut.ro/', 'tier': 'T1', 'whitelist': True},
+            {'id': 'oprit', 'name': 'Oprit', 'url': 'https://oprit.ro/', 'tier': 'T1', 'whitelist': True, 'activ': False},
         ]}), encoding='utf-8')
         self.pagini = {'https://bun.ro/': '<a href="/a">A</a>'}
         patches = [
@@ -93,6 +94,7 @@ class RuleazaTests(unittest.TestCase):
         self.assertEqual([e['url'] for e in coada], ['https://bun.ro/b'])
         raport = json.loads((stare / 'ultima_rulare.json').read_text())['raport']
         self.assertIn('conexiune refuzată', next(r for r in raport if r['sursa'] == 'cazut')['eroare'])
+        self.assertNotIn('oprit', {r['sursa'] for r in raport})
 
     def test_pauza_opreste_rularea(self):
         (self.root / 'pauza').write_text('')
