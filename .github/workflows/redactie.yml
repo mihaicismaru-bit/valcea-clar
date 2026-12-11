@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: valcea-clar-redactie-scriere
+  group: valcea-clar-redactie-coada  # comun cu colectare.yml: ambele scriu coada.json
   cancel-in-progress: false
 
 permissions:

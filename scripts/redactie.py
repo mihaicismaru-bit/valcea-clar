@@ -282,6 +282,8 @@ ROL_TRIERE = (
     'Ce risc editorial are (serviciu = întreruperi, avertizări, program, evenimente, hotărâri neutre; '
     'persoane = oameni numiți, accidente, infracțiuni; politica; sanatate; altul)? '
     'Prioritate 1 = afectează mulți oameni azi sau mâine, 3 = util dar fără grabă. '
+    'Dacă linkul relatează același eveniment ca unul dintre titlurile deja publicate primite, '
+    'pune e_stire=false și motivul „deja acoperit: <titlul>”, chiar dacă vine din altă sursă. '
     'Răspunde pentru fiecare id primit, cu un motiv scurt în română.'
 )
 
@@ -329,7 +331,10 @@ class Redactie:
             model=MODEL_TRIERE,
             max_tokens=16000,
             system=_sistem(self.stil, ROL_TRIERE),
-            messages=[{'role': 'user', 'content': f'Linkuri noi:\n{lista}'}],
+            messages=[{'role': 'user', 'content': (
+                'Titluri deja publicate (nu le scrie din nou):\n'
+                + '\n'.join(f'- {t}' for t in titluri_recente())
+                + f'\n\nLinkuri noi:\n{lista}')}],
             output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': SCHEMA_TRIERE}},
         )
         self.cost.adauga(MODEL_TRIERE, resp.usage)
@@ -488,6 +493,14 @@ def urluri_publicate() -> set[str]:
         urluri.update(_norm_url(s.get('url')) for s in p.get('articol', {}).get('sources', []))
     urluri.discard('')
     return urluri
+
+
+def titluri_recente(cate: int = 40) -> list[str]:
+    articole = ROOT / 'content' / 'articles.json'
+    if not articole.exists():
+        return []
+    lista = json.loads(articole.read_text(encoding='utf-8')).get('articles', [])
+    return [a.get('headline', '') for a in lista[:cate] if a.get('headline')]
 
 
 def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
