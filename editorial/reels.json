@@ -2,5 +2,5 @@
  "activ": true,
  "max_pe_zi": 2,
  "nota": "Reels pe știri: \"activ\". Rezumatul de seară „Vâlcea, pe scurt”: \"rezumat_activ\" (pornit după ce Mihai aprobă proba).",
- "rezumat_activ": false
+ "rezumat_activ": true
 }
