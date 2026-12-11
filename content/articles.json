@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-12-11T11:03:16+02:00",
+  "updated_local": "2026-12-11T19:59:31+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "transalpina-voineasa-circulatie-iarna-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "Transalpina rămâne deschisă iarna între Obârșia Lotrului și Curpăt",
+      "dek": "Pe sectorul DN 67C dintre Obârșia Lotrului și Curpăt se poate circula iarna între 9:00 și 17:00, cu restricții de masă și viteză.",
+      "paragraphs": [
+        "Un sector de aproape 20 de kilometri din Transalpina nu se mai închide complet iarna, potrivit Se întâmplă în Vâlcea. Este vorba despre DN 67C, între kilometrii 59+800 și 79+200, între Obârșia Lotrului și Curpăt. Drumul păstrează legătura rutieră dintre județele Vâlcea și Alba.",
+        "Circulația este permisă doar între 9:00 și 17:00. Între 17:00 și 9:00 accesul este interzis. Pot circula vehicule cu masa totală maximă autorizată de până la 3,5 tone, cu cel mult 30 km/h.",
+        "Măsura a fost convenită printr-un protocol între DRDP Craiova și DRDP Cluj, după discuțiile autorităților din Vâlcea cu Ministerul Transporturilor și CNAIR. Prefectul Mihai Oprea a declarat că menținerea tronsonului deschis, în condiții stricte de siguranță, este „un câștig real” pentru comunitățile locale și pentru turismul montan din județ.",
+        "Când sunt în vigoare avertizări meteo cod galben, portocaliu sau roșu de viscol și ninsori abundente, drumarii nu vor interveni pentru deszăpezire. Șoferii care vor să folosească traseul trebuie să verifice starea drumului înainte de plecare."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre circulația iarna pe Transalpina",
+          "url": "https://seintamplainvalcea.ro/2026/12/11/transalpina-nu-se-mai-inchide-complet-pe-timpul-iernii-ce-restrictii-vor-avea-soferii-pe-drumul-dintre-valcea-si-alba/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000014,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/transalpina-voineasa-circulatie-iarna-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T19:59:31+02:00",
+      "image_cautat": "2026-12-11"
+    },
     {
       "id": "parcul-capela-contract-executie-semnat-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -462,9 +491,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-autorizatii-construire-noiembrie-2026/",
       "editorial_product": "VÂLCEA AZI",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "evidence_sha256": "3d6c671a06294d89408e45bd7291689f1d4aab35ab23a5c4d53ce948cfb24068",
       "evidence_verified_at": "2026-11-03T15:53:26+02:00",
       "published": "2026-11-03T15:55:27+02:00"
@@ -4078,6 +4107,7 @@
     }
   ],
   "current_story_ids": [
+    "transalpina-voineasa-circulatie-iarna-decembrie-2026",
     "parcul-capela-contract-executie-semnat-decembrie-2026",
     "danicei-impozite-locale-neschimbate-2027",
     "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
@@ -4088,10 +4118,10 @@
     "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
     "horezu-aida-frigura-lutul-din-dealul-ulmetului",
-    "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
-    "ramnicu-valcea-autorizatii-construire-noiembrie-2026"
+    "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
     "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
     "ramnicu-piata-volanta-nord-program-noiembrie-2026",
     "valcea-intrerupere-curent-2026-10-24-daesti",
