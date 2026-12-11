@@ -53,7 +53,8 @@ def subcategorii(cat: str) -> list[str]:
 
 def nume_localitate(cat: str) -> str:
     nume = cat.split(':', 1)[1]
-    return re.split(r',| \(', nume)[0].strip()
+    nume = re.split(r',| \(', nume)[0].strip()
+    return re.sub(r'\s+(commune|town|city|municipality)$', '', nume, flags=re.I).strip()
 
 
 def fotografii(cat: str) -> list[dict]:
@@ -71,7 +72,7 @@ def fotografii(cat: str) -> list[dict]:
         if not LICENTE.match(licenta.strip()) or not autor:
             continue
         w, h = info.get('width', 0), info.get('height', 0)
-        if w < 1200 or h < 700 or not (1.2 <= w / h <= 2.0):
+        if w < 1000 or h < 600 or not (1.2 <= w / h <= 2.0):
             continue
         an = re.search(r'(19|20)\d\d', (meta.get('DateTimeOriginal') or {}).get('value', '')
                        or (meta.get('DateTime') or {}).get('value', ''))
@@ -98,6 +99,10 @@ def main() -> int:
         if not nume or simplu(nume) in existente:
             continue
         alese = fotografii(cat)
+        if not alese:  # pozele stau adesea în categoriile satelor sau ale monumentelor
+            for sub in subcategorii(cat)[:12]:
+                alese += fotografii(sub)
+            alese.sort(key=lambda f: (f['calitate'], f['an'], f['w']), reverse=True)
         if not alese:
             print(f'Fără fotografie potrivită: {nume}')
             continue
