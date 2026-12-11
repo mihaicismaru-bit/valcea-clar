@@ -1,0 +1,74 @@
+name: Redacție — Reels
+
+# Videoclip vertical de 15–22 s pentru cele mai importante știri ale zilei (cel
+# mult `max_pe_zi` din editorial/reels.json, unul pe rulare), publicat ca Reel pe
+# Facebook și Instagram. Doar știri cu fotografie reală; muzica e compusă din
+# cod. Pornit/oprit din editorial/reels.json ("activ"); oprire totală: sync/pauza.
+# Videoclipurile făcute rămân 14 zile ca artefact al rulării.
+
+on:
+  workflow_run:
+    workflows: ['Redacție — Facebook și Instagram']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Id-ul unui articol (editorial/social/<id>.json)'
+        default: ''
+      doar_proba:
+        description: 'Doar face videoclipul, fără să publice'
+        type: boolean
+        default: true
+
+concurrency:
+  group: valcea-clar-redactie-reels
+  cancel-in-progress: false
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pregătește uneltele
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip install --quiet 'pillow>=11' 'numpy>=2'
+      - name: Videoclip de probă
+        if: github.event_name == 'workflow_dispatch' && inputs.doar_proba
+        env:
+          ART_ID: ${{ inputs.id }}
+        run: python3 scripts/reels.py proba --id "$ART_ID" --iesire reels
+      - name: Deschide ramura de stare
+        if: github.event_name != 'workflow_dispatch' || !inputs.doar_proba
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+          git -C stare config user.name 'valcea-clar-bot'
+          git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
+      - name: Face și publică Reel-ul
+        if: github.event_name != 'workflow_dispatch' || !inputs.doar_proba
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          ART_ID: ${{ inputs.id }}
+        run: python3 scripts/reels.py posteaza --stare stare --iesire reels --id "$ART_ID"
+      - name: Salvează evidența
+        if: always() && (github.event_name != 'workflow_dispatch' || !inputs.doar_proba)
+        run: |
+          if [ -d stare ]; then bash scripts/salveaza_stare.sh stare "reels"; fi
+      - name: Păstrează videoclipurile
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels
+          path: reels/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14
