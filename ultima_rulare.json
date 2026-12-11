@@ -1,11 +1,11 @@
 {
- "cand": "2026-12-11T13:53:07+00:00",
+ "cand": "2026-12-11T17:52:52+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
    "http": 200,
    "linkuri": 46,
-   "noi": 6,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -26,14 +26,14 @@
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -68,7 +68,7 @@
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 124,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -96,28 +96,28 @@
    "sursa": "curierul-de-ramnic",
    "http": 200,
    "linkuri": 84,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 54,
-   "noi": 5,
+   "linkuri": 55,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 116,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 66,
-   "noi": 27,
+   "linkuri": 63,
+   "noi": 12,
    "eroare": ""
   }
  ]
