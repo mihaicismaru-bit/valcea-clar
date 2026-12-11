@@ -94,14 +94,26 @@ def _credit(art: dict) -> str:
     return f'\n\n{c}.' if c else ''
 
 
+def text_facebook(art: dict) -> str:
+    """Textul complet al postării: introducerea, apoi articolul; fără link în text."""
+    corp = [p.strip() for p in art.get('paragraphs') or [] if p.strip()] or [art.get('dek', '')]
+    return '\n\n'.join([art['facebook'].strip(), *corp]).strip() + _credit(art)
+
+
 def posteaza_facebook(pagina_id: str, token: str, art: dict, imagine_url: str | None = None) -> str:
-    """Postare cu card și link canonic, cum cere canonul; fără card, postare cu link."""
+    """Card cu titlul + textul complet în postare; linkul spre articol în primul comentariu.
+
+    Facebook arată mai puțin postările cu link, așa că linkul nu stă în text."""
     if imagine_url:
-        legenda = f'{art["facebook"]}\n\nCitește pe valceaclar.ro: {art["url"]}{_credit(art)}'
-        r = graph('POST', f'{pagina_id}/photos', token, url=imagine_url, caption=legenda)
-        return r.get('post_id') or r['id']
-    r = graph('POST', f'{pagina_id}/feed', token, message=art['facebook'], link=art['url'])
-    return r['id']
+        r = graph('POST', f'{pagina_id}/photos', token, url=imagine_url, caption=text_facebook(art))
+        postare = r.get('post_id') or r['id']
+    else:
+        postare = graph('POST', f'{pagina_id}/feed', token, message=text_facebook(art))['id']
+    try:
+        graph('POST', f'{postare}/comments', token, message=f'Articolul complet: {art["url"]}')
+    except RuntimeError as err:
+        print(f'Comentariul cu link nu a mers ({err}); postarea rămâne fără link.')
+    return postare
 
 
 def posteaza_instagram(ig_id: str, token: str, art: dict, imagine_url: str, asteapta=time.sleep) -> str:

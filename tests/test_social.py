@@ -91,8 +91,12 @@ class TestSocial(unittest.TestCase):
             self.assertEqual(social.posteaza_facebook('P1', 't', art, 'https://raw/x-fb.jpg'), 'P_F1')
         cale, p = apeluri[0]
         self.assertEqual(cale, 'P1/photos')
-        self.assertIn('https://valceaclar.ro/stiri/a1/', p['caption'])
+        self.assertNotIn('https://', p['caption'])  # linkul nu stă în text
         self.assertIn('Foto: ISU Vâlcea', p['caption'])
+        self.assertIn(art['dek'], p['caption'])
+        cale, p = apeluri[1]
+        self.assertEqual(cale, 'P_F1/comments')
+        self.assertIn('https://valceaclar.ro/stiri/a1/', p['message'])
 
     def test_de_postat_filtreaza(self):
         self.scrie(articol('nou'))
@@ -115,6 +119,8 @@ class TestSocial(unittest.TestCase):
                 return {'id': 'P1', 'name': 'Vâlcea Clar', 'instagram_business_account': {'id': 'IG1'}}
             if cale == 'P1/feed':
                 return {'id': 'P1_99'}
+            if cale == 'P1_99/comments':
+                return {'id': 'C99'}
             if cale == 'IG1/media':
                 return {'id': 'C1'}
             if cale == 'C1':
@@ -131,7 +137,9 @@ class TestSocial(unittest.TestCase):
         media = [p for m, c, p in apeluri if c == 'IG1/media'][0]
         self.assertEqual(media['image_url'], 'https://raw.githubusercontent.com/o/r/redactie-stare/carduri/a1.jpg')
         feed = [p for m, c, p in apeluri if c == 'P1/feed'][0]
-        self.assertEqual(feed['link'], 'https://valceaclar.ro/stiri/a1/')
+        self.assertNotIn('link', feed)
+        comentariu = [p for m, c, p in apeluri if c == 'P1_99/comments'][0]
+        self.assertIn('https://valceaclar.ro/stiri/a1/', comentariu['message'])
 
     def test_inlocuieste_sterge_si_permite_repostarea(self):
         self.scrie(articol('a1'))
@@ -209,6 +217,8 @@ class TestSocial(unittest.TestCase):
                                  {'id': 'P1', 'name': 'Vâlcea Clar', 'access_token': 'tok-p1'}]}
             if cale == 'P1/feed':
                 return {'id': 'P1_5'}
+            if cale == 'P1_5/comments':
+                return {'id': 'C5'}
             raise AssertionError(cale)
 
         with mock.patch.object(social, 'graph', fals), mock.patch.object(social, 'pagina_live', return_value=True):
