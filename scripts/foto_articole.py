@@ -3,8 +3,10 @@
 
 Rulează în integrare.yml, după integreaza.py și înainte de build. Pentru fiecare
 articol VÂLCEA CLAR recent fără imagine caută, în ordine:
-1. fotografia oficială din pagina sursei (og:image), doar surse T1 de pe lista albă;
-2. o fotografie reală de context din editorial/foto_context.json (loc exact).
+1. poza pusă la dispoziție de sursă și salvată în repo (câmpul `foto` al articolului,
+   de ex. pozele de meci de pe pagina de Facebook a CS Vâlcea 1924);
+2. fotografia oficială din pagina sursei (og:image), doar surse T1 de pe lista albă;
+3. o fotografie reală de context din editorial/foto_context.json (loc exact).
 Pe site nu se folosesc ilustrații generate. Câmpurile scrise sunt cele pe care
 build.py și media_assets.py le știu deja (image_fetch_url, image_credit,
 image_provenance_status=VERIFIED etc.); build-ul descarcă și oglindește poza.
@@ -37,7 +39,7 @@ def _pentru_vizual(art: dict, gazde: set[str]) -> dict:
     gazda = (urllib.parse.urlparse(prima.get('url', '')).hostname or '').removeprefix('www.')
     return {'headline': art['headline'], 'dek': art.get('dek', ''), 'section': art.get('section', ''),
             'surse': surse, 'sursa_url': prima.get('url', ''),
-            'whitelist': prima.get('tier') == 'T1' and gazda in gazde}
+            'whitelist': prima.get('tier') == 'T1' and gazda in gazde, 'foto': art.get('foto')}
 
 
 def _extensie(date: bytes) -> str:
@@ -52,7 +54,8 @@ def campuri_imagine(art: dict, date: bytes, meta: dict) -> dict:
     oficiala = meta['tip'] == 'oficiala'
     if oficiala:
         institutie = meta['credit'].removeprefix('Foto: ')
-        caption = f'Fotografie publicată de {institutie} odată cu comunicatul.'
+        caption = meta.get('legenda') or (f'Fotografie pusă la dispoziție de {institutie}.' if meta.get('atasata')
+                                          else f'Fotografie publicată de {institutie} odată cu comunicatul.')
     else:
         caption = (meta['marcaj'].replace('FOTO DE CONTEXT · ', 'Foto de context: ')
                    + '; imaginea nu surprinde evenimentul din știre.')
@@ -61,7 +64,8 @@ def campuri_imagine(art: dict, date: bytes, meta: dict) -> dict:
         'image_caption': caption,
         'image_origin_url': meta['url_imagine'],
         'image_fetch_url': meta['url_imagine'],
-        'image_source_url': (art.get('sources') or [{}])[0].get('url', '') if oficiala else meta.get('sursa', ''),
+        'image_source_url': ((meta.get('sursa') if meta.get('atasata') else '')
+                             or ((art.get('sources') or [{}])[0].get('url', '') if oficiala else meta.get('sursa', ''))),
         'image_credit': meta['credit'].removeprefix('Foto: ').removeprefix('Afiș: '),
         'image_rights_basis': 'official_press_material' if oficiala else 'creative_commons',
         'image_provenance_status': 'VERIFIED',
@@ -88,7 +92,8 @@ def ruleaza(acum: datetime | None = None, descarca=social_vizual._descarca) -> i
         if acum - publicat > timedelta(days=ZILE):
             continue
         vizual = _pentru_vizual(art, gazde)
-        foto = social_vizual.foto_oficiala(vizual, descarca) or social_vizual.foto_context(vizual, descarca)
+        foto = (social_vizual.foto_atasata(vizual) or social_vizual.foto_oficiala(vizual, descarca)
+                or social_vizual.foto_context(vizual, descarca))
         if foto:
             date, meta = foto
             art.update(campuri_imagine(art, date, meta))

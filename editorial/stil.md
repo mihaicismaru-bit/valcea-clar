@@ -58,6 +58,13 @@ Fluxul automat nu publică singur, ci deschide un pull request, când articolul:
 
 Site-urile de presă din listă (`tier: T2`) sunt doar semnale. Știrea se scrie din documentul oficial, dacă există. Dacă singura sursă e un alt ziar, articolul îl citează explicit („potrivit Curierului de Râmnic”) și trece pe la redactor.
 
+## 6b. Sport
+
+- Sursa principală pentru sport este **CS Vâlcea 1924 („Lupii Negri”)**, clubul multisport al orașului: pagina oficială de Facebook a clubului și paginile secțiilor (volei, fotbal feminin, judo), listate în `editorial/surse.json`. Pentru handbal, programul SCM Râmnicu Vâlcea.
+- Scriem din postarea clubului: rezultatul, adversarul, competiția, data și locul, cine a marcat sau a fost decisiv, dacă postarea o spune. Declarațiile sunt atribuite („spune antrenorul…, citat de club”).
+- Clubul pune pozele la dispoziție. Poza de meci se salvează în `editorial/foto/` și se trece în câmpul `foto` al articolului: `{"fisier": "editorial/foto/…jpg", "credit": "CS Vâlcea 1924", "sursa": "<linkul postării>", "legenda": "…"}`. Pe site și pe rețele apare cu creditul „Foto: CS Vâlcea 1924”.
+- Ton: corect și cald cu echipa orașului, dar fără „umilință”, „dezastru” sau superlative goale. Un rezultat slab se spune simplu.
+
 ## 7. Social media
 
 - Facebook: 1–3 propoziții, faptul principal, apoi linkul. Fără clickbait, fără „vezi aici”.
