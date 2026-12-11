@@ -546,7 +546,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
         if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
             break
         try:
-            text = descarca_sursa(e['url'])
+            text = e.get('text_sursa') or descarca_sursa(e['url'])
             if len(text) < 200:
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
             articol = redactie.scrie(e, text, cand.strftime('%d.%m.%Y'))
