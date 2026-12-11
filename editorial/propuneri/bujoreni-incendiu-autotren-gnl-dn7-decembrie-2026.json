@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "bujoreni-incendiu-autotren-gnl-dn7-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Bujoreni: incendiu la un autotren cu GNL pe DN 7, 6 persoane evacuate",
+  "dek": "Pompierii intervin pe DN 7, la Bujoreni. Șase persoane au fost evacuate temporar, iar ISU cere cetățenilor să evite zona.",
+  "paragraphs": [
+   "Pompierii militari vâlceni continuă intervenția pentru gestionarea unui incendiu produs la un ansamblu de vehicule pe DN 7, în localitatea Bujoreni. Potrivit ISU Vâlcea, echipajele acționează pentru îndepărtarea efectelor incendiului și monitorizează permanent zona.",
+   "Autotrenul este alimentat cu GNL (gaz natural lichefiat). La fața locului se află și echipajul CBRN, care face măsurători ale parametrilor atmosferici. Se înregistrează emisii de gaz, dar specialiștii confirmă, potrivit ISU, că nu există pericol de explozie.",
+   "Ca măsură preventivă, au fost evacuate temporar 6 persoane, 4 adulți și 2 minori, dintr-o locuință aflată în apropierea zonei de intervenție. ISU precizează că acestea se vor deplasa la rude și sunt în afara oricărui pericol.",
+   "ISU Vâlcea cere cetățenilor să evite zona, să permită accesul autospecialelor și să se informeze doar din surse oficiale. Potrivit instituției, nu există motive de panică, iar misiunea este în desfășurare. Comunicatul nu spune cauza incendiului și nici dacă traficul pe DN 7 este afectat."
+  ],
+  "sources": [
+   {
+    "name": "ISU Vâlcea — comunicat de presă",
+    "url": "https://isuvl.igsu.ro/comunicate-de-presa/comunicat-de-presa-884",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Pompierii intervin la un incendiu la un autotren alimentat cu GNL pe DN 7, în Bujoreni. Șase persoane au fost evacuate preventiv, iar ISU spune că nu există pericol de explozie.",
+  "instagram": "Incendiu la un autotren cu GNL pe DN 7, în Bujoreni. Pompierii și echipajul CBRN sunt la fața locului, iar 6 persoane au fost evacuate temporar. ISU Vâlcea cere cetățenilor să evite zona și să se informeze din surse oficiale. Link în bio. #valcea #bujoreni"
+ },
+ "redactie": {
+  "element_id": "3b9be131ce78",
+  "sursa": "isu-valcea-comunicate",
+  "sursa_url": "https://isuvl.igsu.ro/comunicate-de-presa/comunicat-de-presa-884",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Bujoreni: incendiu la un autotren cu GNL pe DN 7, 6 persoane evacuate",
+     "problema": "Titlul are sub 50 de caractere? Nu: are aproximativ 70, deci e în limită. Problema reală: afirmă „incendiu la un autotren”, dar sursa spune „incendiu produs la un ansamblu de vehicule”; autotrenul e alimentat cu GNL, nu e precizat explicit că el a ars."
+    },
+    {
+     "fragment": "Pompierii intervin pe DN 7, la Bujoreni. Șase persoane au fost evacuate temporar, iar ISU cere cetățenilor să evite zona.",
+     "problema": "Dek-ul nu spune nimic despre minori în mod identificabil, dar nu menționează că nu există pericol de explozie; omisiune minoră, nu eroare de fapt."
+    },
+    {
+     "fragment": "4 adulți și 2 minori, dintr-o locuință aflată în apropierea zonei de intervenție",
+     "problema": "Articolul privește minori evacuați dintr-o locuință. Regula 5 cere trecerea pe la redactor pentru subiecte cu minori. Nu sunt identificabili, dar subiectul e sensibil."
+    },
+    {
+     "fragment": "Potrivit instituției, nu există motive de panică, iar misiunea este în desfășurare.",
+     "problema": "Corect față de sursă („Misiunea este în dinamică”), dar articolul nu menționează data comunicatului, iar sursa nu are dată; nu se poate preciza momentul."
+    },
+    {
+     "fragment": "Comunicatul nu spune cauza incendiului și nici dacă traficul pe DN 7 este afectat.",
+     "problema": "Conform ghidului, ce nu se știe se spune explicit; fraza este corectă și permisă. Fără problemă de fond."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Conținutul faptic reiese în general din comunicatul ISU Vâlcea (T1), fără cifre sau cauze inventate. Titlul formulează însă „incendiu la un autotren”, deși sursa vorbește de „ansamblu de vehicule”. Articolul privește și 2 minori evacuați, iar ghidul cere trecerea pe la redactor pentru subiecte cu minori. Redactorul poate corecta titlul și confirma că nu există elemente identificabile."
+  },
+  "scris": "2026-12-11T17:54:38+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
