@@ -195,3 +195,11 @@ class IntegreazaTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class DejaPublicatTest(unittest.TestCase):
+    def test_url_din_articolele_publicate_e_recunoscut(self):
+        publicate = redactie.urluri_publicate()
+        self.assertIn(redactie._norm_url(
+            'https://www.isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880/'),
+            publicate)
