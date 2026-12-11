@@ -1,0 +1,195 @@
+{
+ "descriere": "Oameni cu funcții publice din Vâlcea (aleși, numiți, lideri de partid, purtători de cuvânt). Lista crește din știrile publicate. Doar funcții publice; ce declară ei pe Facebook se scrie ca declarație atribuită, nu ca fapt.",
+ "institutii": [
+  {
+   "nume": "Instituția Prefectului Vâlcea",
+   "facebook": "https://www.facebook.com/985063881629300"
+  },
+  {
+   "nume": "Consiliul Județean Vâlcea",
+   "facebook": "https://www.facebook.com/100057649411665"
+  }
+ ],
+ "de_confirmat": [
+  "subprefecții actuali (site-ul prefecturii nu îi afișează)",
+  "președinții USR și POT Vâlcea"
+ ],
+ "persoane": [
+  {
+   "nume": "Mihai Oprea",
+   "functie": "prefectul județului Vâlcea",
+   "partid": "",
+   "sursa": "https://vl.prefectura.mai.gov.ro/despre-noi/conducere/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Constantin Rădulescu",
+   "functie": "președintele Consiliului Județean Vâlcea; președintele PSD Vâlcea",
+   "partid": "PSD",
+   "sursa": "https://www.cjvalcea.ro/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Cristian Buican",
+   "functie": "deputat; liderul PNL Vâlcea",
+   "partid": "PNL",
+   "sursa": "https://valceainfo.ro/2026/01/14/exclusiv-buican-recunoaste-falimentul-pnl-valcea-vanzarea-sediilor-filialei-pe-ordinea-de-zi-a-bpj/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Nicolae Mîndrescu",
+   "functie": "deputat; președintele AUR Vâlcea",
+   "partid": "AUR",
+   "sursa": "https://www.timpuldevalcea.net/deputatul-nicolae-mindrescu-preia-oficial-sefia-filialei-aur-valcea/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Ovidiu Popa",
+   "functie": "deputat de Vâlcea",
+   "partid": "PSD",
+   "sursa": "https://seintamplainvalcea.ro/2024/12/02/noua-fata-a-politicii-din-valcea-parlamentarii-judetului-in-mandatul-2024-2028/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Eugen Neață",
+   "functie": "deputat de Vâlcea",
+   "partid": "PSD",
+   "sursa": "https://seintamplainvalcea.ro/2024/12/02/noua-fata-a-politicii-din-valcea-parlamentarii-judetului-in-mandatul-2024-2028/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Andrei Gheorghiu",
+   "functie": "deputat de Vâlcea",
+   "partid": "USR",
+   "sursa": "https://seintamplainvalcea.ro/2024/12/02/noua-fata-a-politicii-din-valcea-parlamentarii-judetului-in-mandatul-2024-2028/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Marian Rizea",
+   "functie": "deputat de Vâlcea",
+   "partid": "POT",
+   "sursa": "https://seintamplainvalcea.ro/2024/12/02/noua-fata-a-politicii-din-valcea-parlamentarii-judetului-in-mandatul-2024-2028/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Andra Bică",
+   "functie": "senator de Vâlcea",
+   "partid": "PSD",
+   "sursa": "https://seintamplainvalcea.ro/2024/12/02/noua-fata-a-politicii-din-valcea-parlamentarii-judetului-in-mandatul-2024-2028/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Dumitru Spău",
+   "functie": "senator de Vâlcea",
+   "partid": "AUR",
+   "sursa": "https://seintamplainvalcea.ro/2024/12/02/noua-fata-a-politicii-din-valcea-parlamentarii-judetului-in-mandatul-2024-2028/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Mircia Gutău",
+   "functie": "primarul municipiului Râmnicu Vâlcea",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Costinel Stoica",
+   "functie": "primarul municipiului Drăgășani",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Ștefan Bîzîc",
+   "functie": "primarul orașului Băbeni",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Mihai Mateescu",
+   "functie": "primarul orașului Băile Govora",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Vasile Sorin Vasilache",
+   "functie": "primarul orașului Băile Olănești",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Constantin Aleca",
+   "functie": "primarul orașului Bălcești",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Petre Glomnicu",
+   "functie": "primarul orașului Berbești",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Robert-Adrian Schell",
+   "functie": "primarul orașului Brezoi",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Florinel Constantinescu",
+   "functie": "primarul orașului Călimănești",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Nicolae Sărdărescu",
+   "functie": "primarul orașului Horezu",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Remus Gabriel Sasu",
+   "functie": "primarul orașului Ocnele Mari",
+   "partid": "",
+   "sursa": "https://ziaruldevalcea.ro/2024/10/noii-alesi-ai-judetului-valcea-oficial-in-functii/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  },
+  {
+   "nume": "Dumitru Pirneci",
+   "functie": "primarul comunei Dănicei",
+   "partid": "",
+   "sursa": "https://seintamplainvalcea.ro/2026/12/10/primaria-danicei-pune-cetatenii-pe-primul-loc-impozitele-locale-raman-la-acelasi-nivel-si-in-2027/",
+   "facebook": "",
+   "adaugat": "2026-12-11"
+  }
+ ]
+}
