@@ -160,6 +160,10 @@ jobs:
             echo 'CIVORA/public projection already converged; heavy build/deploy will be skipped.'
           fi
 
+      - name: Pillow pentru testele cardurilor și Reels
+        if: steps.state.outputs.deploy == 'true'
+        run: pip install --quiet 'pillow>=11'
+
       - name: Unit tests
         if: steps.state.outputs.deploy == 'true'
         run: python3 -m unittest discover -s tests -v
