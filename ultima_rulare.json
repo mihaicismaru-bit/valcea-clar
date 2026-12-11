@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-10T16:44:31+00:00",
+ "cand": "2026-12-11T06:28:14+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -12,77 +12,77 @@
    "sursa": "cj-valcea",
    "http": 200,
    "linkuri": 121,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "cj-valcea-hotarari",
    "http": 200,
    "linkuri": 310,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "apavil",
    "http": 200,
    "linkuri": 71,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "anm-avertizari",
    "http": 200,
    "linkuri": 223,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "horezu",
    "http": 200,
    "linkuri": 70,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "brezoi",
    "http": 200,
    "linkuri": 86,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 124,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "filarmonica",
    "http": 200,
-   "linkuri": 31,
-   "noi": 3,
+   "linkuri": 30,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "teatrul-anton-pann",
    "http": 200,
    "linkuri": 86,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -96,21 +96,21 @@
    "sursa": "curierul-de-ramnic",
    "http": 200,
    "linkuri": 84,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 55,
-   "noi": 3,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 116,
-   "noi": 3,
+   "noi": 2,
    "eroare": ""
   },
   {

@@ -583,5 +583,89 @@
   "gasit": "2026-12-10T16:44:31+00:00",
   "stare": "nou",
   "amorsare": true
+ },
+ {
+  "id": "c9c0c8755c23",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/10/foto-video-focuri-de-arma-pe-dn-7-la-bujoreni-un-barbat-ar-fi-fost-prins-in-trafic-si-incatusat/",
+  "text": "FOTO/VIDEO. Focuri de armă pe DN 7, la Bujoreni. Un bărbat ar fi fost prins în trafic și încătușat",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2edf3356f760",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/10/andra-bica-vrea-sa-puna-100-de-caramizi-la-temelia-unui-camin-pentru-12-copii-apelul-senatoarei-la-solidaritate/",
+  "text": "Andra Bică vrea să pună 100 de cărămizi la temelia unui cămin pentru 12 copii. Apelul senatoarei la solidaritate",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "20855baa545b",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/10/din-sudul-pana-in-nordul-judetului-valcea-in-colind/",
+  "text": "Read More Read more about Din sudul până în nordul județului, Vâlcea în colind!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6b89a1af36d6",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/09/intalnire-de-lucru-dedicata-reformei-administrativ-teritoriale-si-perspectivelor-de-reorganizare-a-administratiei-publice-locale-la-nivelul-judetului-valcea/",
+  "text": "Read More Read more about Întâlnire de lucru dedicată reformei administrativ-teritoriale și perspectivelor de reorganizare a administrației publice locale la nivelul județului Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cd860c723859",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/ford-otosan-ia-in-calcul-mutarea-unei-parti-din-productie-in-romania/",
+  "text": "Ford Otosan ia în calcul mutarea unei părți din producție în România",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "47843f51c926",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/prognoza-meteo-11-decembrie-precipitatii-slabe-si-risc-local-de-polei-in-oltenia/",
+  "text": "Prognoza meteo – 11 decembrie. Precipitații slabe și risc local de polei în Oltenia",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ef820fc0fcf8",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/prognoza-meteo-10-11-decembrie-4/",
+  "text": "Prognoza meteo – 10/11 decembrie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-11T06:28:14+00:00",
+  "stare": "nou"
  }
 ]
