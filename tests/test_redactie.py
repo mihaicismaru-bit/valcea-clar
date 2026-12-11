@@ -127,6 +127,29 @@ class RedactieTests(unittest.TestCase):
         self.assertIn('refuzat', coada['a1']['motiv'])
         client.beta.messages.create = original
 
+    def test_fara_credit_la_triere_iese_curat_si_pastreaza_coada(self):
+        def fara_credit(kw):
+            raise RuntimeError('Error code: 400 - Your credit balance is too low to access the Anthropic API.')
+        client = ClientFals(fara_credit, ARTICOL, VERIFICARE)
+        self.assertEqual(redactie.ruleaza(self.stare, fara_pr=True, client=client), 0)
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(coada['a1']['stare'], 'nou')
+        jurnal = json.loads((self.stare / 'ultima_redactie.json').read_text())['jurnal']
+        self.assertTrue(jurnal[0].startswith('oprit: API indisponibil'))
+
+    def test_fara_credit_la_scriere_lasa_elementul_de_scris(self):
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+
+        class RateLimitError(Exception):
+            pass
+
+        def limita(**kw):
+            raise RateLimitError('rate limited')
+        client.beta.messages.create = limita
+        self.assertEqual(redactie.ruleaza(self.stare, fara_pr=True, client=client), 0)
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(coada['a1']['stare'], 'de_scris')
+
     def test_html_in_text_ignora_meniul_si_scripturile(self):
         text = redactie.html_in_text('<nav>Meniu</nav><script>x=1</script><h1>Titlu</h1><p>Corp  text</p>')
         self.assertEqual(text, 'Titlu\nCorp text')

@@ -461,6 +461,27 @@ def deschide_pr(p: dict) -> str:
 
 # ---------------------------------------------------------------- rularea
 
+class APIIndisponibil(RuntimeError):
+    """API-ul nu poate fi folosit acum (fără credit, cheie invalidă, limită de rată)."""
+
+
+def e_api_indisponibil(err: Exception) -> bool:
+    """Erori care țin de cont, nu de articol: oprim rularea curat, fără „run failed”."""
+    text = str(err).lower()
+    if 'credit balance' in text or 'billing' in text:
+        return True
+    nume = type(err).__name__
+    return nume in {'AuthenticationError', 'PermissionDeniedError', 'RateLimitError', 'OverloadedError'}
+
+
+def avertizeaza(mesaj: str) -> None:
+    print(f'::warning title=Redacție oprită::{mesaj}')
+    sumar = os.environ.get('GITHUB_STEP_SUMMARY')
+    if sumar:
+        with open(sumar, 'a', encoding='utf-8') as f:
+            f.write(f'⚠️ {mesaj}\n')
+
+
 def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
@@ -477,11 +498,32 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     redactie = Redactie(client, cost)
     cand = acum_utc()
     jurnal = []
+    try:
+        _proceseaza(redactie, coada, cost, cand, jurnal, fara_pr)
+    except APIIndisponibil as err:
+        jurnal.append(f'oprit: API indisponibil — {err}'[:300])
+        avertizeaza(f'API-ul Anthropic nu poate fi folosit acum ({err}). Încerc din nou la rularea următoare.'[:500])
 
+    scrie_json(coada_path, coada)
+    cost.salveaza()
+    scrie_json(stare / 'ultima_redactie.json', {'cand': cand.isoformat(), 'cost_rulare_usd': round(cost.rulare, 4),
+                                                 'cost_luna_usd': round(cost.luna_curenta, 4), 'jurnal': jurnal})
+    for linie in jurnal:
+        print(linie)
+    print(f'Cost rulare: {cost.rulare:.4f} $ · luna {cost.luna}: {cost.luna_curenta:.2f} $ din {LIMITA_LUNARA_USD:.0f} $')
+    return 0
+
+
+def _proceseaza(redactie, coada, cost, cand, jurnal, fara_pr) -> None:
     # 1. triere
     noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
     if noi:
-        decizii = redactie.trieaza(noi)
+        try:
+            decizii = redactie.trieaza(noi)
+        except Exception as err:
+            if e_api_indisponibil(err):
+                raise APIIndisponibil(str(err)) from err
+            raise
         for e in noi:
             d = decizii.get(e['id'])
             if not d:
@@ -523,18 +565,11 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
             scrise += 1
             jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')
         except Exception as err:  # un element stricat nu oprește rularea
+            if e_api_indisponibil(err):  # elementul rămâne de_scris pentru data viitoare
+                raise APIIndisponibil(str(err)) from err
             e['stare'] = 'eroare'
             e['motiv'] = f'{type(err).__name__}: {err}'[:300]
             jurnal.append(f'eroare: {e["url"]} — {e["motiv"]}')
-
-    scrie_json(coada_path, coada)
-    cost.salveaza()
-    scrie_json(stare / 'ultima_redactie.json', {'cand': cand.isoformat(), 'cost_rulare_usd': round(cost.rulare, 4),
-                                                 'cost_luna_usd': round(cost.luna_curenta, 4), 'jurnal': jurnal})
-    for linie in jurnal:
-        print(linie)
-    print(f'Cost rulare: {cost.rulare:.4f} $ · luna {cost.luna}: {cost.luna_curenta:.2f} $ din {LIMITA_LUNARA_USD:.0f} $')
-    return 0
 
 
 def main(argv=None) -> int:
