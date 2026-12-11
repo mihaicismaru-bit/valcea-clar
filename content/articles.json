@@ -1,9 +1,94 @@
 {
-  "updated_local": "2026-12-10T21:06:13+02:00",
+  "updated_local": "2026-12-11T11:03:16+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "parcul-capela-contract-executie-semnat-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Parcul Capela intră în lucru: contract de 18,8 milioane de lei pentru 7,7 hectare de pe deal",
+      "dek": "Primăria Râmnicu Vâlcea a semnat contractul de execuție cu o asociere de firme vâlcene. Lucrările durează 12 luni de la ordinul de începere.",
+      "paragraphs": [
+        "Primarul Mircia Gutău a semnat joi, 10 decembrie, contractul de execuție pentru amenajarea Parcului Capela. Lucrările le face asocierea Electrovâlcea, AS Trans și Alex Construct, pentru 18,8 milioane de lei fără TVA. Banii vin din Programul Regional Sud-Vest Oltenia 2021-2027.",
+        "Proiectul acoperă 7,7 hectare pe Dealul Capela: zona din spatele Monumentului Independenței, pădurea de sub fostul Motel Capela, o parte din Aleea Castanilor, versantul sudic spre strada Știrbei Vodă și o zonă din spatele Arhiepiscopiei Râmnicului.",
+        "Prima parte a lucrărilor e de ecologizare: curățenie fără defrișări, înierbare și împăduriri, scurgerea apei de ploaie și irigații, plus căsuțe pentru păsări și albine. A doua parte e pentru vizitatori: alei refăcute, trasee pentru biciclete și pentru persoane cu dizabilități, un turn de belvedere, 10 locuri de picnic, 3 foișoare, un amfiteatru, locuri de joacă, 30 de bănci, iluminat inteligent, 10 puncte Wi-Fi și două toalete ecologice.",
+        "Contractul are 12 luni de execuție, socotite de la ordinul de începere a lucrărilor. Data acestui ordin nu a fost anunțată."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — 10 decembrie 2026",
+          "url": "https://www.opiniavl.ro/2026/12/10/amenajarea-parcului-capela-proiect-cu-fonduri-europene-are-contractul-de-executie-semnat/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000013,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/parcul-capela-contract-executie-semnat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_cautat": "2026-12-11"
+    },
+    {
+      "id": "danicei-impozite-locale-neschimbate-2027",
+      "section": "BANI PUBLICI",
+      "headline": "Dănicei nu mărește impozitele locale în 2027",
+      "dek": "Consiliul Local a votat în unanimitate să păstreze nivelurile din 2026, fără indexare cu inflația.",
+      "paragraphs": [
+        "Consiliul Local Dănicei a aprobat joi, 10 decembrie, în unanimitate, proiectul primarului Dumitru Pirneci prin care impozitele și taxele locale rămân în 2027 la nivelul din 2026. Comuna renunță astfel la indexarea cu rata inflației.",
+        "Primăria spune că decizia vine din grija pentru situația economică a familiilor, într-o perioadă în care costurile cresc. Anunțul nu dă cifre despre impozitele actuale și nici cât ar fi pierdut bugetul local din indexare.",
+        "Primăria mai speră ca până la final de an să nu apară o lege care să oblige consiliile locale să crească taxele."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — 10 decembrie 2026 (comunicat al Primăriei Dănicei)",
+          "url": "https://seintamplainvalcea.ro/2026/12/10/primaria-danicei-pune-cetatenii-pe-primul-loc-impozitele-locale-raman-la-acelasi-nivel-si-in-2027/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000012,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/danicei-impozite-locale-neschimbate-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_cautat": "2026-12-11"
+    },
+    {
+      "id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
+      "section": "UTIL",
+      "headline": "Consultații gratuite la ochi la Primăria Băile Olănești, luni și marți",
+      "dek": "Pe 14 și 15 decembrie, între 9 și 17, în sala de ședințe. Programările se fac la telefon.",
+      "paragraphs": [
+        "Primăria Băile Olănești găzduiește luni și marți, 14 și 15 decembrie, consultații oftalmologice gratuite, în campania națională „Ai grijă de ochii tăi”. Consultațiile au loc în sala de ședințe a primăriei, între orele 9 și 17.",
+        "Pot veni locuitorii orașului și oricine e interesat. Se oferă și peste 100 de rame de ochelari gratuite. La lentilele bifocale și progresive, o lentilă se plătește, iar a doua e gratuită; prețul nu a fost anunțat.",
+        "Informații și programări: 0747 342 205 sau 0743 576 893."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — 10 decembrie 2026",
+          "url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000011,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_cautat": "2026-12-11"
+    },
     {
       "id": "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
       "section": "SIGURANȚĂ",
@@ -352,9 +437,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026/",
       "editorial_product": "service_news",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "evidence_sha256": "c577088b863262e9325024287b3791e9038ddcc1ac2d22770901395564668810"
     },
     {
@@ -381,9 +466,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-piata-volanta-nord-program-noiembrie-2026/",
       "editorial_product": "service_news",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active"
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived"
     },
     {
       "id": "valcea-intrerupere-curent-2026-10-24-daesti",
@@ -3938,6 +4023,9 @@
     }
   ],
   "current_story_ids": [
+    "parcul-capela-contract-executie-semnat-decembrie-2026",
+    "danicei-impozite-locale-neschimbate-2027",
+    "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
     "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
     "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
     "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
@@ -3946,11 +4034,11 @@
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
     "horezu-aida-frigura-lutul-din-dealul-ulmetului",
     "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
-    "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
-    "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
-    "ramnicu-piata-volanta-nord-program-noiembrie-2026"
+    "ramnicu-valcea-autorizatii-construire-noiembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
+    "ramnicu-piata-volanta-nord-program-noiembrie-2026",
     "valcea-intrerupere-curent-2026-10-24-daesti",
     "valcea-intrerupere-curent-2026-10-11-horezu",
     "valcea-intrerupere-curent-2026-10-23-stroesti",
