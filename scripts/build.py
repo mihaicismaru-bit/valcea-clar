@@ -74,6 +74,16 @@ def pretty_date(value):
         return str(value or '')
 
 
+def short_date(value):
+    try:
+        dt = datetime.fromisoformat(value)
+    except (TypeError, ValueError):
+        return str(value or '')
+    months = ['ian.', 'feb.', 'mar.', 'apr.', 'mai', 'iun.', 'iul.', 'aug.', 'sept.', 'oct.', 'nov.', 'dec.']
+    year = f' {dt.year}' if dt.year != datetime.now().year else ''
+    return f'{dt.day} {months[dt.month - 1]}{year}, {dt:%H:%M}'
+
+
 def story_href(article):
     return u('/stiri/' + h(article['id']) + '/')
 
@@ -141,7 +151,7 @@ def story_meta(article, compact=False):
     updated = pretty_date(updated_raw) if updated_raw and str(updated_raw) != str(article.get('published')) else ''
     minutes = reading_time(article)
     if compact:
-        return f'<div class="meta">{h(published)} · {minutes} min</div>'
+        return f'<div class="meta"><time datetime="{h(article.get("published") or "")}">{h(short_date(article.get("published")))}</time> · {minutes} min</div>'
     parts = [
         '<span>Redacția VÂLCEA CLAR</span>',
         f'<span>Publicat {h(published)}</span>',
@@ -205,7 +215,6 @@ PRODUCT_SLUGS = {
     'PAMFLET/SATIRĂ': 'pamflet-satira',
 }
 PRODUCT_DESCRIPTIONS = {
-    'VÂLCEA AZI': 'Știrile zilei din județ, cu sursa și contextul la vedere.',
     'PE SCURT': 'Informația esențială, verificată și pusă rapid în context.',
     'CLARIFICĂM': 'Explicăm ce rezultă din fapte și documente și separăm explicit ceea ce rămâne necunoscut.',
     'VERIFICAT': 'Afirmațiile și cifrele sunt confruntate cu sursele disponibile, iar limitele verificării rămân vizibile.',
@@ -401,29 +410,58 @@ primary_product_links = ''.join(
     for product in product_nav_order
     if product in available_products and product != 'UNDE IEȘIM'
 )
-event_nav_link = f'<a class="nav-event-link" href="{u("/unde-iesim/")}">UNDE IEȘIM</a>'
+event_nav_link = f'<a class="nav-event-link" href="{u("/unde-iesim/")}">Unde ieșim</a>'
 section_nav_order = [
     'ACTUALITATE', 'ADMINISTRAȚIE', 'ECONOMIE', 'SIGURANȚĂ',
     'UTIL', 'CULTURĂ', 'SPORT', 'EVENIMENTE'
 ]
 topic_links = ''.join(
-    f'<a href="{u(section_path(section))}">{h(section.replace("_", " "))}</a>'
+    f'<a href="{u(section_path(section))}">{h(section.replace("_", " ").title())}</a>'
     for section in section_nav_order if section in sections
 )
 nav = (
     '<div class="nav-stack">'
     '<nav class="nav nav-primary" aria-label="Navigație principală">'
-    f'<a href="{u("/")}">Acasă</a>'
-    f'<a href="{u("/stiri/")}">Ultimele</a>'
-    f'{primary_product_links}'
-    f'{event_nav_link}'
-    f'<a href="{u("/despre/")}">Despre</a>'
-    '</nav>'
-    '<nav class="nav nav-topics" aria-label="Secțiuni tematice">'
-    '<span class="nav-label">Teme</span>'
+    f'<a class="nav-latest" href="{u("/stiri/")}">Ultimele</a>'
     f'{topic_links}'
+    f'{event_nav_link}'
     '</nav>'
     '</div>'
+)
+
+# Every editorial format keeps a stable link (enrich_metadata.py checks for
+# these paths and would otherwise re-insert them into the main navigation).
+FOOTER_FORMATS = (
+    ('/valcea-azi/', 'Vâlcea azi'), ('/pe-scurt/', 'Pe scurt'),
+    ('/clarificam/', 'Clarificăm'), ('/verificat/', 'Verificat'),
+    ('/ce-urmeaza/', 'Ce urmează'), ('/dosar/', 'Dosar'),
+    ('/profil-oameni/', 'Profil/Oameni'), ('/ancheta/', 'Anchetă'),
+)
+TIP_HREF = 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
+footer_html = (
+    '<footer class="site-footer"><div class="footer-grid">'
+    '<div class="footer-about">'
+    f'<a class="footer-brand" href="{u("/")}">VÂLCEA CLAR</a>'
+    '<p>Știri locale din județul Vâlcea, cu sursele la vedere. Ce se întâmplă. Ce știm. Ce contează.</p>'
+    f'<p><a class="footer-tip" href="{TIP_HREF}">Trimite o informație →</a></p>'
+    '<p class="footer-mail">redactie@valceaclar.ro</p>'
+    '</div>'
+    '<nav aria-label="Secțiuni"><h2>Secțiuni</h2>'
+    f'<a href="{u("/")}">Acasă</a><a href="{u("/stiri/")}">Ultimele știri</a>'
+    + ''.join(
+        f'<a href="{u(section_path(section))}">{h(section.title())}</a>'
+        for section in section_nav_order if section in sections
+    )
+    + '</nav>'
+    '<nav aria-label="Formate"><h2>Formate</h2>'
+    + ''.join(f'<a href="{u(path)}">{h(label)}</a>' for path, label in FOOTER_FORMATS)
+    + f'<a href="{u("/unde-iesim/")}">Unde ieșim</a></nav>'
+    '<nav aria-label="Despre"><h2>Redacția</h2>'
+    f'<a href="{u("/despre/")}">Despre</a>'
+    f'<a href="{u("/termeni/")}">Termeni</a>'
+    f'<a href="{u("/confidentialitate/")}">Confidențialitate</a>'
+    '</nav>'
+    '</div></footer>'
 )
 
 
@@ -449,17 +487,14 @@ def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_p
 <a class="skip" href="#main">Sari la conținut</a>
 <header class="site-header">
   <div class="mast">
-    <div class="mast-meta">Vâlcea · publicație locală</div>
-    <a class="brand" href="{u('/')}">VÂLCEA CLAR</a>
-    <div class="tag">Ce se întâmplă. Ce știm. Ce contează.</div>
+    <a class="brand" href="{u('/')}" aria-label="VÂLCEA CLAR, prima pagină">VÂLCEA CLAR</a>
+    <div class="tag">Știri locale verificate · județul Vâlcea</div>
+    <a class="tip-link" href="{TIP_HREF}">Trimite o informație</a>
   </div>
   {nav}
 </header>
 <main id="main">{body}</main>
-<footer>
-  <strong>VÂLCEA CLAR</strong> · redactie@valceaclar.ro
-  <div class="footer-links"><a href="{u('/despre/')}">Despre</a> · <a href="{u('/termeni/')}">Termeni</a> · <a href="{u('/confidentialitate/')}">Confidențialitate</a></div>
-</footer>
+{footer_html}
 </body>
 </html>'''
 
@@ -633,26 +668,11 @@ if current_articles:
         + ''.join(mini_story(a) for a in rail_articles)
         + f'<a class="more-link" href="{u("/stiri/")}">Toate știrile →</a></aside>'
         '</section>'
-        '<section class="editorial-products" aria-label="Produse editoriale">'
-        '<div class="section-head"><h2>Cum explicăm Vâlcea</h2><span>Formate diferite pentru nevoi diferite</span></div>'
-        '<div class="product-grid">'
-        + ''.join(
-            (
-                f'<a class="product-tile" href="{u(product_path(product))}">'
-                f'<span>{h(product)}</span>'
-                f'<strong>{h(PRODUCT_DESCRIPTIONS.get(product, product.title()))}</strong>'
-                f'<small>{sum(1 for row in articles if article_product(row) == product)} materiale</small>'
-                '</a>'
-            )
-            for product in product_nav_order
-            if product in available_products
-        )
-        + '</div></section>'
-        + home_local_life()
         + '<section class="section latest-section">'
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
         '</section>'
+        + home_local_life()
     )
     
     for section in sections:
@@ -1057,12 +1077,12 @@ for article in articles:
         f'{product_kicker(article)}'
         f'<h1>{h(article["headline"])}</h1>'
         f'<p class="dek">{h(article["dek"])}</p>{story_meta(article)}'
+        f'{article_media_block}'
         f'{product_signpost(article)}'
         '<div class="share-bar" aria-label="Distribuie articolul"><span>Distribuie</span>'
         f'<a href="{h(fb)}" rel="nofollow noopener">Facebook</a>'
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
         f'<a href="{h(mail)}">Email</a></div>'
-        f'{article_media_block}'
         f'<div class="article-body">{paragraphs}</div>'
         f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul></section>'
         f'{related_block(article)}'

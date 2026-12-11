@@ -37,8 +37,8 @@ Each current story appears in only one homepage block. Section blocks show only 
 3. headline
 4. dek
 5. newsroom + timestamp
-6. share controls
-7. contextual media and caption when available
+6. contextual media and caption when available (the photo is visible without scrolling on mobile)
+7. format signpost and share controls
 8. article body
 9. sources and documents
 10. return to news stream
@@ -59,6 +59,12 @@ The masthead, typography system and core navigation stay recognizably VÂLCEA CL
 - **PAMFLET/SATIRĂ** — unmistakable format disclosure; satire never visually masquerades as straight news.
 
 The public projection must prefer an explicit CIVORA product field. Fallback inference is conservative and may never upgrade an ordinary story into ANCHETĂ, VERIFICAT or another higher-claim format without a canonical signal.
+
+## Header, navigation and footer (2027 refresh)
+
+- Compact sticky header: masthead, one-line descriptor, “Trimite o informație” tip link.
+- One visible navigation row: Ultimele, the 8 sections, Unde ieșim. No hamburger; on mobile it scrolls horizontally.
+- Editorial formats (Vâlcea azi, Pe scurt, Clarificăm...) are listed in the footer, with sections and legal pages.
 
 ## Visual language
 

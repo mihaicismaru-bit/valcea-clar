@@ -137,7 +137,7 @@ class SiteUXContract(unittest.TestCase):
     def test_navigation_uses_real_indexable_routes(self):
         home = self.read('index.html')
         self.assertIn('aria-label="Navigație principală"', home)
-        self.assertIn('aria-label="Secțiuni tematice"', home)
+        self.assertIn('aria-label="Formate"', home)
         self.assertNotIn('href="/stiri/#', home)
         for href in ('/valcea-azi/', '/pe-scurt/', '/clarificam/', '/dosar/', '/sectiuni/administratie/'):
             self.assertIn(f'href="{href}"', home)
@@ -179,8 +179,9 @@ class SiteUXContract(unittest.TestCase):
     def test_benchmark_product_ux_contract(self):
         home = self.read('index.html')
         if self.content['current_story_ids']:
-            self.assertIn('class="editorial-products"', home)
-            self.assertIn('Cum explicăm Vâlcea', home)
+            # Formats are listed in the footer, not promoted on the front page.
+            self.assertNotIn('class="editorial-products"', home)
+            self.assertIn('<nav aria-label="Formate">', home)
         else:
             self.assertIn('data-current-story-count="0"', home)
             self.assertNotIn('class="editorial-products"', home)
