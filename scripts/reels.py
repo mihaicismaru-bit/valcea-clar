@@ -4,6 +4,7 @@ publicat ca Reel pe pagina de Facebook și pe Instagram.
 
     python3 scripts/reels.py proba --id <articol> --iesire reels/   # doar videoclipul
     python3 scripts/reels.py posteaza --stare stare --iesire reels/ # alege, face, publică
+    python3 scripts/reels.py rezumat --stare stare --iesire reels/  # „Vâlcea, pe scurt”, seara
 
 Reguli:
 - doar știri cu fotografie reală (fotografia verificată a articolului de pe site,
@@ -131,12 +132,16 @@ def legenda_instagram(art: dict, credit: str) -> str:
 
 
 def reel_facebook(pagina_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
+    return publica_facebook(pagina_id, token, video, legenda_facebook(art, credit), art['url'], dormi)
+
+
+def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, link: str, dormi=time.sleep) -> str:
     start = social.graph('POST', f'{pagina_id}/video_reels', token, upload_phase='start')
     video_id = start['video_id']
     _rupload(start.get('upload_url') or f'{RUPLOAD}/video-upload/{social.GRAPH.rsplit("/", 1)[1]}/{video_id}',
              token, video)
     social.graph('POST', f'{pagina_id}/video_reels', token, upload_phase='finish', video_id=video_id,
-                 video_state='PUBLISHED', description=legenda_facebook(art, credit))
+                 video_state='PUBLISHED', description=descriere)
     for _ in range(30):  # așteaptă procesarea, ca să poată primi comentariul cu linkul
         stare = social.graph('GET', video_id, token, fields='status').get('status') or {}
         if stare.get('video_status') in ('ready', 'published') or \
@@ -146,15 +151,19 @@ def reel_facebook(pagina_id: str, token: str, video: bytes, art: dict, credit: s
             raise RuntimeError('Facebook nu a procesat videoclipul')
         dormi(10)
     try:
-        social.graph('POST', f'{video_id}/comments', token, message=f'Articolul complet: {art["url"]}')
+        social.graph('POST', f'{video_id}/comments', token, message=f'Articolul complet: {link}' if '/stiri/' in link else f'Toate știrile: {link}')
     except RuntimeError as err:
         print(f'Comentariul cu link la Reel nu a mers ({err}).')
     return video_id
 
 
 def reel_instagram(ig_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
+    return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi)
+
+
+def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=time.sleep) -> str:
     container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', upload_type='resumable',
-                             caption=legenda_instagram(art, credit), share_to_feed='true')
+                             caption=legenda, share_to_feed='true')
     _rupload(container['uri'], token, video)
     for _ in range(40):
         stare = social.graph('GET', container['id'], token, fields='status_code').get('status_code')
@@ -244,24 +253,137 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
     return 0
 
 
+# ---------------------------------------------------------------- rezumatul de seară
+
+ORA_REZUMAT = 18          # după ora asta (România), la prima rulare
+MIN_REZUMAT, MAX_REZUMAT = 3, 5
+
+
+def stiri_rezumat(acum: datetime) -> list[dict]:
+    """Știrile din ultimele 24 de ore, cele importante întâi, cel mult MAX_REZUMAT."""
+    arts = []
+    for f in sorted(social.SOCIAL.glob('*.json')):
+        art = json.loads(f.read_text(encoding='utf-8'))
+        if acum - datetime.fromisoformat(art['published']) <= timedelta(hours=24):
+            arts.append(art)
+
+    def cheie(a):
+        s = a.get('section', '')
+        return (ORDINE_SECTIUNI.index(s) if s in ORDINE_SECTIUNI else len(ORDINE_SECTIUNI),
+                -datetime.fromisoformat(a['published']).timestamp())
+    return sorted(arts, key=cheie)[:MAX_REZUMAT]
+
+
+def legende_rezumat(stiri: list[dict], zi) -> tuple[str, str]:
+    import reels_rezumat
+    cap = f'Vâlcea, pe scurt · {zi.day} {reels_rezumat.LUNI[zi.month - 1]}'
+    randuri = '\n'.join(f'• {s["titlu"]}' + (f' ({s["loc"]})' if s.get('loc') else '') for s in stiri)
+    fb = f'{cap}\n\n{randuri}\n\nToate știrile, pe valceaclar.ro.'
+    ig = f'{cap}\n\n{randuri}\n\nArticolele complete pe valceaclar.ro (link în bio).'
+    return fb, ig
+
+
+def _client_haiku(stare: Path | None):
+    if not os.environ.get('ANTHROPIC_API_KEY'):
+        return None, None
+    try:
+        import anthropic
+        import redactie
+    except ImportError:
+        return None, None
+    cost = redactie.Cost(stare / 'cost.json') if stare else None
+    if cost is not None and cost.ramas() <= 0:
+        return None, None
+    return anthropic.Anthropic(), cost
+
+
+def fa_rezumat(iesire: Path, acum: datetime, stare: Path | None = None) -> tuple[Path, list[dict]] | None:
+    import reels_rezumat
+    arts = stiri_rezumat(acum)
+    if len(arts) < MIN_REZUMAT:
+        print(f'Doar {len(arts)} știri în ultimele 24 de ore; fără rezumat azi.')
+        return None
+    client, cost = _client_haiku(stare)
+    stiri = reels_rezumat.condenseaza(arts, client, cost)
+    if cost is not None:
+        cost.salveaza()
+    iesire.mkdir(parents=True, exist_ok=True)
+    zi = acum.astimezone(ORA_RO).date()
+    cale = iesire / f'rezumat-{zi.isoformat()}.mp4'
+    info = reels_rezumat.randeaza(stiri, {a['id']: a.get('section', '') for a in arts}, zi, cale)
+    print(f'Rezumat: {cale.name}, {info["durata"]} s, {info["stiri"]} știri')
+    for s in stiri:
+        print(f'  {s["loc"] or "-"} | {s["titlu"]} | ' + ' / '.join(s['puncte']))
+    return cale, stiri
+
+
+def rezumat(stare: Path, token: str, iesire: Path, fortat: bool = False) -> int:
+    cfg = config()
+    if not cfg.get('rezumat_activ') and not fortat:
+        print('Rezumatul de seară e oprit (editorial/reels.json: "rezumat_activ").')
+        return 0
+    acum = datetime.now(timezone.utc)
+    local = acum.astimezone(ORA_RO)
+    cheie = f'rezumat-{local.date().isoformat()}'
+    cale_ev = stare / 'reels.json'
+    evidenta = social.citeste_json(cale_ev, {})
+    e = evidenta.get(cheie, {})
+    if e.get('publicat') or e.get('incercari', 0) >= MAX_INCERCARI:
+        print('Rezumatul de azi e deja făcut.')
+        return 0
+    if local.hour < ORA_REZUMAT and not fortat:
+        print(f'E prea devreme pentru rezumat (după {ORA_REZUMAT}:00).')
+        return 0
+    facut = fa_rezumat(iesire, acum, stare)
+    if not facut:
+        return 0
+    evidenta[cheie] = e
+    e['incercari'] = e.get('incercari', 0) + 1
+    e['stiri'] = [s['id'] for s in facut[1]]
+    fb, ig = legende_rezumat(facut[1], local.date())
+    video = facut[0].read_bytes()
+    try:
+        pagina, token = social.deschide_pagina(token)
+        ig_id = (pagina.get('instagram_business_account') or {}).get('id')
+        if not e.get('facebook'):
+            e['facebook'] = publica_facebook(pagina['id'], token, video, fb, 'https://valceaclar.ro/')
+            print('Rezumat pe Facebook.')
+        if ig_id and not e.get('instagram'):
+            e['instagram'] = publica_instagram(ig_id, token, video, ig)
+            print('Rezumat pe Instagram.')
+        e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+        e.pop('eroare', None)
+    except Exception as err:
+        e['eroare'] = str(err)[:200]
+        print(f'Eroare la rezumat: {e["eroare"]}')
+    cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('etapa', choices=['proba', 'posteaza'])
+    ap.add_argument('etapa', choices=['proba', 'posteaza', 'proba-rezumat', 'rezumat'])
     ap.add_argument('--id', default='', help='articolul (obligatoriu la proba; la posteaza îl forțează)')
     ap.add_argument('--stare', type=Path)
     ap.add_argument('--iesire', type=Path, default=Path('reels'))
+    ap.add_argument('--fortat', action='store_true', help='rezumatul: acum, chiar dacă e oprit sau devreme')
     args = ap.parse_args(argv)
     if social.PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
         return 0
     if args.etapa == 'proba':
         return proba(args.id, args.iesire)
+    if args.etapa == 'proba-rezumat':
+        fa_rezumat(args.iesire, datetime.now(timezone.utc), args.stare)
+        return 0
     if args.stare is None:
         ap.error('--stare e obligatoriu la posteaza')
     token = os.environ.get('META_PAGE_TOKEN', '')
     if not token:
         print('Secretul META_PAGE_TOKEN lipsește; nu postez nimic.')
         return 0
+    if args.etapa == 'rezumat':
+        return rezumat(args.stare, token, args.iesire, args.fortat)
     return posteaza(args.stare, token, args.iesire, args.id)
 
 

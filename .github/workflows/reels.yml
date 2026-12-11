@@ -4,17 +4,24 @@ name: Redacție — Reels
 # mult `max_pe_zi` din editorial/reels.json, unul pe rulare), publicat ca Reel pe
 # Facebook și Instagram. Doar știri cu fotografie reală; muzica e compusă din
 # cod. Pornit/oprit din editorial/reels.json ("activ"); oprire totală: sync/pauza.
-# Videoclipurile făcute rămân 14 zile ca artefact al rulării.
+# Seara, după ora 18 (România), și Reel-ul „Vâlcea, pe scurt” cu 3–5 știri ale
+# zilei („rezumat_activ”). Videoclipurile rămân 14 zile ca artefact al rulării.
 
 on:
   workflow_run:
     workflows: ['Redacție — Facebook și Instagram']
     types: [completed]
+  schedule:
+    - cron: '20 16,17,18 * * *'
   workflow_dispatch:
     inputs:
       id:
         description: 'Id-ul unui articol (editorial/social/<id>.json)'
         default: ''
+      rezumat:
+        description: 'Rezumatul „Vâlcea, pe scurt” în loc de Reel-ul pe o știre'
+        type: boolean
+        default: false
       doar_proba:
         description: 'Doar face videoclipul, fără să publice'
         type: boolean
@@ -39,13 +46,20 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
-          pip install --quiet 'pillow>=11' 'numpy>=2'
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-inter >/dev/null
+          pip install --quiet 'pillow>=11' 'numpy>=2' anthropic
       - name: Videoclip de probă
         if: github.event_name == 'workflow_dispatch' && inputs.doar_proba
         env:
           ART_ID: ${{ inputs.id }}
-        run: python3 scripts/reels.py proba --id "$ART_ID" --iesire reels
+          REZUMAT: ${{ inputs.rezumat }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ "$REZUMAT" = true ]; then
+            python3 scripts/reels.py proba-rezumat --iesire reels
+          else
+            python3 scripts/reels.py proba --id "$ART_ID" --iesire reels
+          fi
       - name: Deschide ramura de stare
         if: github.event_name != 'workflow_dispatch' || !inputs.doar_proba
         run: |
@@ -54,8 +68,15 @@ jobs:
           git worktree add -B redactie-stare stare FETCH_HEAD
           git -C stare config user.name 'valcea-clar-bot'
           git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
+      - name: Rezumatul de seară
+        if: github.event_name != 'workflow_dispatch' || (!inputs.doar_proba && inputs.rezumat)
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORTAT: ${{ inputs.rezumat && '--fortat' || '' }}
+        run: python3 scripts/reels.py rezumat --stare stare --iesire reels $FORTAT
       - name: Face și publică Reel-ul
-        if: github.event_name != 'workflow_dispatch' || !inputs.doar_proba
+        if: github.event_name == 'workflow_run' || (github.event_name == 'workflow_dispatch' && !inputs.doar_proba && !inputs.rezumat)
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           ART_ID: ${{ inputs.id }}

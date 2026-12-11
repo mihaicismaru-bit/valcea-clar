@@ -108,6 +108,34 @@ class TestReels(unittest.TestCase):
         self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'), 'Text Facebook\n\nFoto: ISU Vâlcea.')
         self.assertIn('link în bio', reels.legenda_instagram(art, ''))
 
+    def test_rezumat_oprit_si_devreme(self):
+        self.cfg.write_text('{"rezumat_activ": false}', encoding='utf-8')
+        with mock.patch.object(reels, 'fa_rezumat') as fa:
+            reels.rezumat(self.stare, 'tok', self.stare / 'v')
+        fa.assert_not_called()
+        self.cfg.write_text('{"rezumat_activ": true}', encoding='utf-8')
+        dimineata = datetime(2026, 12, 11, 8, 0, tzinfo=timezone.utc)
+        with mock.patch.object(reels, 'datetime', wraps=datetime) as dt, \
+                mock.patch.object(reels, 'fa_rezumat') as fa:
+            dt.now.return_value = dimineata
+            reels.rezumat(self.stare, 'tok', self.stare / 'v')
+        fa.assert_not_called()
+
+    def test_stiri_rezumat_ultimele_24_ore(self):
+        self.scrie(articol('a-util', 'UTIL', 2))
+        self.scrie(articol('b-urg', 'URGENȚE', 20))
+        self.scrie(articol('c-vechi', 'URGENȚE', 30))
+        ids = [a['id'] for a in reels.stiri_rezumat(datetime.now(timezone.utc))]
+        self.assertEqual(ids, ['b-urg', 'a-util'])
+
+    def test_legende_rezumat(self):
+        from datetime import date
+        fb, ig = reels.legende_rezumat([{'titlu': 'Parcul Capela intră în lucru', 'loc': 'Râmnicu Vâlcea'}],
+                                       date(2026, 12, 11))
+        self.assertTrue(fb.startswith('Vâlcea, pe scurt · 11 decembrie'))
+        self.assertIn('• Parcul Capela intră în lucru (Râmnicu Vâlcea)', fb)
+        self.assertIn('link în bio', ig)
+
 
 try:
     import PIL  # noqa: F401
@@ -125,6 +153,19 @@ class TestText(unittest.TestCase):
         p = reels_video.propozitii(art)
         self.assertEqual(p[0], 'Și încă una, la fel de clară.')
         self.assertLessEqual(len(p), 3)
+
+    def test_fara_ai_fara_trunchieri(self):
+        import reels_rezumat
+        s = reels_rezumat.fara_ai(articol('a'))
+        self.assertTrue(s['puncte'])
+        self.assertFalse(any(p.endswith('…') for p in s['puncte']))
+
+    def test_condenseaza_cade_pe_varianta_fara_ai(self):
+        import reels_rezumat
+        client = mock.Mock()
+        client.messages.create.side_effect = RuntimeError('fără credit')
+        s = reels_rezumat.condenseaza([articol('a')], client)
+        self.assertEqual(s[0]['titlu'], 'Titlu a')
 
     def test_plan_durata(self):
         total = sum(s['durata'] for s in reels_video.plan(articol('a')))
