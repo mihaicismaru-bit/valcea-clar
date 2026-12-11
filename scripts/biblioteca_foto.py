@@ -26,8 +26,13 @@ API = 'https://commons.wikimedia.org/w/api.php'
 UA = 'VALCEA-CLAR-foto-context/1.0 (https://valceaclar.ro/)'
 CATEGORII = ['Category:Communes in Vâlcea County', 'Category:Cities in Vâlcea County',
              'Category:Towns in Vâlcea County']
+# Municipiile și orașele au categorii proprii, în afara listelor de comune.
+ORASE = ['Category:Râmnicu Vâlcea', 'Category:Drăgășani', 'Category:Băbeni', 'Category:Băile Govora',
+         'Category:Băile Olănești', 'Category:Bălcești', 'Category:Berbești', 'Category:Brezoi',
+         'Category:Călimănești', 'Category:Horezu', 'Category:Ocnele Mari']
 LICENTE = re.compile(r'^(CC0|CC BY(-SA)? [0-9.]+|Public domain|PD.*)$', re.I)
-EVITA = re.compile(r'(map|harta|hartă|locator|coat|stema|logo|flag|steag|svg|diagram|plan|scan|document)', re.I)
+EVITA = re.compile(r'(map|harta|hartă|locator|coat|stema|logo|flag|steag|svg|diagram|plan|scan|document|'
+                   r'portrait|people|oameni|occupation|war|soldier|sun|papusa|frumoase|q[0-9]{4,})', re.I)
 
 
 def api(**p) -> dict:
@@ -91,7 +96,7 @@ def main() -> int:
     doc = json.loads(BIBLIOTECA.read_text(encoding='utf-8'))
     existente = {simplu(c) for f in doc['fotografii'] for c in f.get('cuvinte', [])}
     adaugate = 0
-    localitati = []
+    localitati = list(ORASE)
     for cat in CATEGORII:
         localitati += subcategorii(cat)
     for cat in sorted(set(localitati)):
