@@ -1,0 +1,74 @@
+name: Redacție — colectare surse
+
+# Citește sursele din editorial/surse.json o dată pe oră, între 6:00 și 23:00
+# (ora României, iarna), și ține coada redacției pe ramura `redactie-stare`,
+# ca main să nu se umple de commit-uri automate. Nu folosește AI și nu publică.
+# Oprire: un fișier sync/pauza pe main.
+
+on:
+  schedule:
+    - cron: '17 4-21 * * *'
+  workflow_dispatch:
+    inputs:
+      amorsare:
+        description: 'Pune în coadă și primele N articole din fiecare sursă (0 = doar cele noi)'
+        default: '0'
+  pull_request:
+    paths:
+      - 'editorial/surse.json'
+      - 'scripts/colectare.py'
+      - '.github/workflows/colectare.yml'
+
+concurrency:
+  group: valcea-clar-redactie-colectare
+  cancel-in-progress: false
+
+jobs:
+  proba:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probă pe toate sursele (nu scrie nimic)
+        run: python3 scripts/colectare.py --proba
+
+  colectare:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Deschide ramura de stare
+        run: |
+          set -euo pipefail
+          if git fetch --depth=1 origin redactie-stare; then
+            git worktree add -B redactie-stare stare FETCH_HEAD
+          else
+            git worktree add --orphan -b redactie-stare stare
+          fi
+      - name: Colectează
+        run: python3 scripts/colectare.py --stare stare --amorsare "${AMORSARE:-0}"
+        env:
+          AMORSARE: ${{ inputs.amorsare }}
+      - name: Salvează coada
+        run: |
+          set -euo pipefail
+          cd stare
+          git config user.name 'valcea-clar-bot'
+          git config user.email 'valcea-clar-bot@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'Nimic nou.'
+            exit 0
+          fi
+          git commit -q -m "colectare: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin redactie-stare

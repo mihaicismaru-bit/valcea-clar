@@ -1,0 +1,70 @@
+# VÂLCEA CLAR — ghidul de stil al redacției
+
+Acest ghid se aplică oricui scrie pentru VÂLCEA CLAR: oameni și modele AI. Fluxul automat îl trimite, întreg, la fiecare scriere și verificare.
+
+Motto: **Ce se întâmplă. Ce știm. Ce contează.**
+
+## 1. Regulile care nu se negociază
+
+1. **Fiecare articol are cel puțin o sursă identificabilă, cu link.** Fără sursă nu se publică.
+2. **Scriem doar ce spune sursa.** Nu adăugăm cifre, date, nume sau cauze care nu sunt în document. Ce nu se știe încă spunem explicit: „Primăria nu a precizat…”, „Comunicatul nu spune…”.
+3. **Faptele sunt separate de interpretare.** Explicațiile sunt atribuite: „potrivit ISU Vâlcea”, „spune Primăria”.
+4. **Fără senzaționalism.** Fără „șoc”, „incredibil”, „de groază”, semne de exclamare sau întrebări retorice în titlu.
+5. **Fără cifre de audiență, „cele mai citite” sau „live” inventate.**
+6. **Persoanele private nu sunt numite** în știri despre accidente, incendii, infracțiuni sau boli. Minorii și victimele nu sunt niciodată identificabili.
+7. **Prezumția de nevinovăție.** „Cercetat”, „reținut”, „trimis în judecată” nu înseamnă „vinovat”. Asemenea articole trec mereu pe la redactor.
+8. **Fără imagini generate cu AI pe știri.** Imaginile au proveniență clară (fotografii proprii, materiale oficiale cu drept de folosire) sau lipsesc.
+
+## 2. Structura unui articol
+
+- **Titlu:** 50–90 de caractere, afirmativ, cu locul și faptul principal. Exemple bune: „Pe Valea Oltului, șoferii scapă de opririle pentru montarea plaselor”, „Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie”.
+- **Dek (șapou):** 1–2 propoziții, sub 220 de caractere, cu ce schimbă știrea pentru cititor: când, unde, cine e afectat.
+- **Corp:** 3–5 paragrafe scurte, de 1–3 propoziții. Primul răspunde la ce, unde, când. Al doilea dă contextul din sursă. Ultimul spune ce urmează sau ce se mai poate verifica, dacă sursa o spune.
+- **Surse:** numele instituției și al documentului (de exemplu „ISU Vâlcea — comunicatul din 9 decembrie”), cu linkul direct. Nivelul: `T1` pentru documente și comunicate oficiale, `T2` pentru presă.
+
+## 3. Limbă
+
+- Română corectă, cu diacritice (ă, â, î, ș, ț cu virgulă).
+- Propoziții sub 25 de cuvinte. Cuvinte simple: „a anunțat”, nu „a adus la cunoștința publicului”.
+- Date: „10 decembrie”, „luni, 15 decembrie”; ore: „8:00”, „între 9:00 și 14:00”. Fără anul când e cel curent.
+- Sume: „20 de milioane de lei”, „6.525.000 de lei”. Procente: „12%”.
+- Localități cu numele întreg la prima mențiune: „Râmnicu Vâlcea”, apoi „Râmnicu” sau „orașul”.
+- Instituții: „Primăria Râmnicu Vâlcea”, „Consiliul Județean Vâlcea”, „ISU Vâlcea”, „Poliția Vâlcea”, „Apavil”, „Distribuție Energie Oltenia”.
+
+## 4. Formatele redacției
+
+| Format | Când | Cine îl poate publica singur |
+| --- | --- | --- |
+| PE SCURT | un fapt util, 2–3 paragrafe | fluxul automat, din surse T1 de pe lista albă |
+| VÂLCEA AZI | știre obișnuită, 3–5 paragrafe | fluxul automat, din surse T1 de pe lista albă |
+| CE URMEAZĂ | termene și pași următori dintr-un document | redactorul |
+| CLARIFICĂM / VERIFICAT | explicație sau verificare pe documente | doar redactorul |
+| WEEKEND CLAR / UNDE IEȘIM | evenimente din weekend | fluxul automat, după Faza 2 |
+| DOSAR / ANCHETĂ | material lung, multe documente | doar redactorul |
+| PAMFLET / SATIRĂ | — | nu se folosește în fluxul automat |
+
+## 5. Ce trece obligatoriu pe la redactor
+
+Fluxul automat nu publică singur, ci deschide un pull request, când articolul:
+
+- numește o persoană acuzată, cercetată, reținută, condamnată sau implicată într-un accident;
+- privește minori, victime, sănătatea unei persoane sau decese;
+- privește politică, partide, campanii electorale sau aleși (cu excepția hotărârilor oficiale descrise neutru);
+- vine dintr-o sursă care nu e pe lista albă (inclusiv presa locală);
+- are la verificare orice nepotrivire față de sursă;
+- e în format CLARIFICĂM, VERIFICAT, DOSAR sau ANCHETĂ.
+
+## 6. Presa locală ca semnal
+
+Site-urile de presă din listă (`tier: T2`) sunt doar semnale. Știrea se scrie din documentul oficial, dacă există. Dacă singura sursă e un alt ziar, articolul îl citează explicit („potrivit Curierului de Râmnic”) și trece pe la redactor.
+
+## 7. Social media
+
+- Facebook: 1–3 propoziții, faptul principal, apoi linkul. Fără clickbait, fără „vezi aici”.
+- Instagram: cardul cu titlul pe fundal VÂLCEA CLAR și 2–4 propoziții în descriere, cu „Link în bio” sau link în story.
+- Maximum 3 hashtag-uri, locale: `#valcea`, `#ramnicuvalcea` și localitatea.
+- Aceleași reguli ca la articole: fără nume de persoane private, fără senzaționalism.
+
+## 8. Corecturi
+
+Erorile confirmate se corectează în articol, cu o notă la final: „Actualizat pe [data]: [ce s-a corectat].” Semnalările vin la redactie@valceaclar.ro.

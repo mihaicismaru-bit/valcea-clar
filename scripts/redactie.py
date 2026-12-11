@@ -1,0 +1,549 @@
+#!/usr/bin/env python3
+"""Redacția automată VÂLCEA CLAR: din coada colectorului face propuneri de articole.
+
+Pentru fiecare rulare:
+  1. triere (Claude Haiku 5.5): ce elemente noi din coadă sunt știri din Vâlcea;
+  2. scriere (Claude Sonnet 5.5): citește pagina sau PDF-ul sursă și scrie articolul
+     după editorial/stil.md;
+  3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa;
+  4. propunere: editorial/propuneri/<id>.json, pe o ramură proprie, cu un pull request.
+     Merge = publicat (scripts/integreaza.py îl mută în content/articles.json).
+
+Faza 1: orice articol trece prin pull request. Nu se publică nimic direct.
+Plafon: nu cheltuiește mai mult de LIMITA_LUNARA_USD pe lună (stare/cost.json).
+
+    python3 scripts/redactie.py --stare stare            # rulare normală (în Actions)
+    python3 scripts/redactie.py --stare stare --fara-pr  # scrie propunerile local, fără git
+"""
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import unicodedata
+import urllib.request
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+STIL = ROOT / 'editorial' / 'stil.md'
+PROPUNERI = ROOT / 'editorial' / 'propuneri'
+PAUZA = ROOT / 'sync' / 'pauza'
+USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
+
+MODEL_TRIERE = 'claude-haiku-5-5'
+MODEL_SCRIERE = 'claude-sonnet-5-5'
+FALLBACK_BETA = 'server-side-fallback-2026-07-01'
+LIMITA_LUNARA_USD = float(os.environ.get('REDACTIE_LIMITA_USD', '45'))
+MAX_ARTICOLE_PE_RULARE = int(os.environ.get('REDACTIE_MAX_ARTICOLE', '2'))
+MAX_TRIERE_PE_RULARE = 60
+MAX_TEXT_SURSA = 40_000
+
+# USD per milion de tokeni: intrare, ieșire. Cache: scriere x1.25, citire x0.1.
+PRETURI = {MODEL_TRIERE: (0.10, 0.50), MODEL_SCRIERE: (2.00, 10.00)}
+
+SECTIUNI = ['UTIL', 'ADMINISTRAȚIE', 'URGENȚE', 'SIGURANȚĂ', 'MOBILITATE', 'EVENIMENTE', 'CULTURĂ',
+            'SPORT', 'LOCURI DE MUNCĂ', 'ECONOMIE', 'MEDIU', 'SĂNĂTATE', 'BANI PUBLICI', 'COMUNITATE',
+            'ENERGIE', 'EDUCAȚIE']
+PRODUSE = ['PE SCURT', 'VÂLCEA AZI', 'CE URMEAZĂ', 'WEEKEND CLAR']
+RISCURI = ['serviciu', 'persoane', 'politica', 'sanatate', 'altul']
+
+
+# ---------------------------------------------------------------- scheme
+
+SCHEMA_TRIERE = {
+    'type': 'object',
+    'properties': {
+        'elemente': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'id': {'type': 'string'},
+                    'e_stire': {'type': 'boolean'},
+                    'din_valcea': {'type': 'boolean'},
+                    'risc': {'type': 'string', 'enum': RISCURI},
+                    'prioritate': {'type': 'string', 'enum': ['1', '2', '3']},
+                    'motiv': {'type': 'string'},
+                },
+                'required': ['id', 'e_stire', 'din_valcea', 'risc', 'prioritate', 'motiv'],
+                'additionalProperties': False,
+            },
+        },
+    },
+    'required': ['elemente'],
+    'additionalProperties': False,
+}
+
+SCHEMA_ARTICOL = {
+    'type': 'object',
+    'properties': {
+        'publica': {'type': 'boolean'},
+        'motiv_nepublicare': {'type': 'string'},
+        'slug': {'type': 'string'},
+        'section': {'type': 'string', 'enum': SECTIUNI},
+        'editorial_product': {'type': 'string', 'enum': PRODUSE},
+        'headline': {'type': 'string'},
+        'dek': {'type': 'string'},
+        'paragraphs': {'type': 'array', 'items': {'type': 'string'}},
+        'sources': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'name': {'type': 'string'},
+                    'url': {'type': 'string'},
+                    'tier': {'type': 'string', 'enum': ['T1', 'T2']},
+                },
+                'required': ['name', 'url', 'tier'],
+                'additionalProperties': False,
+            },
+        },
+        'risc': {'type': 'string', 'enum': RISCURI},
+        'facebook': {'type': 'string'},
+        'instagram': {'type': 'string'},
+        'persoane_publice': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'nume': {'type': 'string'},
+                    'functie': {'type': 'string'},
+                    'partid': {'type': 'string'},
+                },
+                'required': ['nume', 'functie', 'partid'],
+                'additionalProperties': False,
+            },
+        },
+    },
+    'required': ['publica', 'motiv_nepublicare', 'slug', 'section', 'editorial_product', 'headline', 'dek',
+                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram', 'persoane_publice'],
+    'additionalProperties': False,
+}
+
+SCHEMA_VERIFICARE = {
+    'type': 'object',
+    'properties': {
+        'ok': {'type': 'boolean'},
+        'probleme': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {'fragment': {'type': 'string'}, 'problema': {'type': 'string'}},
+                'required': ['fragment', 'problema'],
+                'additionalProperties': False,
+            },
+        },
+        'recomandare': {'type': 'string', 'enum': ['publica', 'redactor', 'respinge']},
+        'motiv': {'type': 'string'},
+    },
+    'required': ['ok', 'probleme', 'recomandare', 'motiv'],
+    'additionalProperties': False,
+}
+
+
+# ---------------------------------------------------------------- utilitare
+
+def acum_utc() -> datetime:
+    return datetime.now(timezone.utc).replace(microsecond=0)
+
+
+def slugifica(text: str, maxim: int = 80) -> str:
+    text = unicodedata.normalize('NFKD', text).encode('ascii', 'ignore').decode('ascii').lower()
+    text = re.sub(r'[^a-z0-9]+', '-', text).strip('-')
+    return text[:maxim].rstrip('-') or 'articol'
+
+
+def citeste_json(path: Path, implicit):
+    try:
+        return json.loads(path.read_text(encoding='utf-8'))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return implicit
+
+
+def scrie_json(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+
+class _Text(HTMLParser):
+    IGNORA = {'script', 'style', 'noscript', 'nav', 'header', 'footer', 'form', 'svg', 'iframe'}
+    BLOC = {'p', 'div', 'br', 'li', 'h1', 'h2', 'h3', 'h4', 'tr', 'section', 'article', 'table'}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parti: list[str] = []
+        self.adancime_ignorata = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.IGNORA:
+            self.adancime_ignorata += 1
+        elif tag in self.BLOC:
+            self.parti.append('\n')
+
+    def handle_endtag(self, tag):
+        if tag in self.IGNORA and self.adancime_ignorata:
+            self.adancime_ignorata -= 1
+
+    def handle_data(self, data):
+        if not self.adancime_ignorata:
+            self.parti.append(data)
+
+
+def html_in_text(html: str) -> str:
+    p = _Text()
+    p.feed(html)
+    linii = [' '.join(l.split()) for l in ''.join(p.parti).splitlines()]
+    return '\n'.join(l for l in linii if l)
+
+
+def pdf_in_text(date: bytes) -> str:
+    from pypdf import PdfReader
+    reader = PdfReader(io.BytesIO(date))
+    return '\n\n'.join(f'[pagina {i}]\n{(pag.extract_text() or "").strip()}'
+                       for i, pag in enumerate(reader.pages[:40], 1))
+
+
+def descarca_sursa(url: str) -> str:
+    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept-Language': 'ro'})
+    with urllib.request.urlopen(req, timeout=40) as resp:
+        date = resp.read(15_000_000)
+        tip = resp.headers.get_content_type()
+        charset = resp.headers.get_content_charset() or 'utf-8'
+    if tip == 'application/pdf' or date[:5] == b'%PDF-':
+        text = pdf_in_text(date)
+    else:
+        text = html_in_text(date.decode(charset, 'replace'))
+    return text[:MAX_TEXT_SURSA]
+
+
+# ---------------------------------------------------------------- cost
+
+class Cost:
+    def __init__(self, path: Path | None):
+        self.path = path
+        self.luna = acum_utc().strftime('%Y-%m')
+        self.date = citeste_json(path, {}) if path else {}
+        self.rulare = 0.0
+
+    @property
+    def luna_curenta(self) -> float:
+        return float(self.date.get(self.luna, 0.0))
+
+    def ramas(self) -> float:
+        return LIMITA_LUNARA_USD - self.luna_curenta
+
+    def adauga(self, model: str, usage) -> float:
+        pin, pout = PRETURI[model]
+        intrare = getattr(usage, 'input_tokens', 0) or 0
+        iesire = getattr(usage, 'output_tokens', 0) or 0
+        cache_scris = getattr(usage, 'cache_creation_input_tokens', 0) or 0
+        cache_citit = getattr(usage, 'cache_read_input_tokens', 0) or 0
+        usd = (intrare * pin + cache_scris * pin * 1.25 + cache_citit * pin * 0.1 + iesire * pout) / 1_000_000
+        self.rulare += usd
+        self.date[self.luna] = round(self.luna_curenta + usd, 6)
+        return usd
+
+    def salveaza(self) -> None:
+        if self.path:
+            scrie_json(self.path, self.date)
+
+
+# ---------------------------------------------------------------- apeluri la model
+
+def _text_json(response) -> dict:
+    if response.stop_reason == 'refusal':
+        raise RuntimeError('modelul a refuzat cererea')
+    if response.stop_reason == 'max_tokens':
+        raise RuntimeError('răspuns trunchiat (max_tokens)')
+    text = next(b.text for b in response.content if getattr(b, 'type', '') == 'text')
+    return json.loads(text)
+
+
+def _sistem(stil: str, rol: str) -> list[dict]:
+    # Ghidul de stil e identic la fiecare apel, deci stă primul și se cache-uiește.
+    return [
+        {'type': 'text', 'text': stil, 'cache_control': {'type': 'ephemeral'}},
+        {'type': 'text', 'text': rol},
+    ]
+
+
+ROL_TRIERE = (
+    'Ești editorul de serviciu al publicației locale VÂLCEA CLAR din județul Vâlcea. '
+    'Primești linkuri noi găsite pe site-urile urmărite (text-ul linkului și adresa). '
+    'Pentru fiecare decizi: e o știre sau un anunț util pentru cititorii din județul Vâlcea '
+    '(nu meniu, nu pagină de categorie, nu arhivă veche, nu reclamă)? Privește județul Vâlcea? '
+    'Ce risc editorial are (serviciu = întreruperi, avertizări, program, evenimente, hotărâri neutre; '
+    'persoane = oameni numiți, accidente, infracțiuni; politica; sanatate; altul)? '
+    'Prioritate 1 = afectează mulți oameni azi sau mâine, 3 = util dar fără grabă. '
+    'Răspunde pentru fiecare id primit, cu un motiv scurt în română.'
+)
+
+ROL_SCRIERE = (
+    'Ești redactor la VÂLCEA CLAR. Scrii un articol strict din textul sursei primite, după ghidul de stil de mai sus. '
+    'Nu adăuga nimic ce nu e în sursă. Dacă sursa nu conține o știre pentru cititorii din Vâlcea, '
+    'sau textul e prea sărac ori ilizibil, pune publica=false și explică în motiv_nepublicare. '
+    'slug: din cuvinte-cheie, fără diacritice, cu localitatea și luna (ex. horezu-intrerupere-apa-decembrie-2026). '
+    'sources: cel puțin sursa primită, cu numele instituției și al documentului și adresa exactă. '
+    'facebook: 1–3 propoziții și nimic altceva (linkul se adaugă automat). '
+    'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale. '
+    'persoane_publice: oamenii cu funcție publică din Vâlcea numiți în sursă (aleși, prefect, subprefect, '
+    'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
+    'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
+    'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte.'
+)
+
+ROL_VERIFICARE = (
+    'Ești verificatorul VÂLCEA CLAR. Compari un articol cu textul sursei. Verifici fiecare cifră, dată, oră, '
+    'loc, nume și afirmație. Orice element care nu reiese din sursă e o problemă. Verifici și regulile din ghid: '
+    'persoane private numite, minori, senzaționalism, lipsa sursei. '
+    'ok=true doar dacă nu există nicio problemă. recomandare: publica (fără probleme și risc de tip serviciu), '
+    'redactor (probleme mici sau subiect sensibil), respinge (greșeli de fond sau nu e știre).'
+)
+
+
+class Redactie:
+    def __init__(self, client, cost: Cost):
+        self.client = client
+        self.cost = cost
+        self.stil = STIL.read_text(encoding='utf-8')
+
+    def trieaza(self, elemente: list[dict]) -> dict[str, dict]:
+        lista = '\n'.join(
+            f'- id={e["id"]} | sursa={e["sursa_nume"]} ({e["tier"]}) | text="{e["text"]}" | url={e["url"]}'
+            for e in elemente)
+        resp = self.client.messages.create(
+            model=MODEL_TRIERE,
+            max_tokens=8000,
+            system=_sistem(self.stil, ROL_TRIERE),
+            messages=[{'role': 'user', 'content': f'Linkuri noi:\n{lista}'}],
+            output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': SCHEMA_TRIERE}},
+        )
+        self.cost.adauga(MODEL_TRIERE, resp.usage)
+        return {r['id']: r for r in _text_json(resp)['elemente']}
+
+    def _sonnet(self, rol: str, continut: str, schema: dict) -> dict:
+        resp = self.client.beta.messages.create(
+            model=MODEL_SCRIERE,
+            max_tokens=16000,
+            betas=[FALLBACK_BETA],
+            fallbacks='default',
+            system=_sistem(self.stil, rol),
+            messages=[{'role': 'user', 'content': continut}],
+            output_config={'effort': 'medium', 'format': {'type': 'json_schema', 'schema': schema}},
+        )
+        self.cost.adauga(MODEL_SCRIERE, resp.usage)
+        return _text_json(resp)
+
+    def scrie(self, element: dict, text_sursa: str, azi: str) -> dict:
+        continut = (
+            f'Data de azi: {azi}.\nSursa: {element["sursa_nume"]} ({element["tier"]})\n'
+            f'Adresa: {element["url"]}\nTitlul linkului: {element["text"]}\n\n'
+            f'<sursa>\n{text_sursa}\n</sursa>'
+        )
+        return self._sonnet(ROL_SCRIERE, continut, SCHEMA_ARTICOL)
+
+    def verifica(self, articol: dict, text_sursa: str) -> dict:
+        art = {k: articol[k] for k in ('headline', 'dek', 'paragraphs', 'sources')}
+        continut = (
+            f'<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>\n\n'
+            f'<sursa>\n{text_sursa}\n</sursa>'
+        )
+        return self._sonnet(ROL_VERIFICARE, continut, SCHEMA_VERIFICARE)
+
+
+# ---------------------------------------------------------------- propuneri
+
+def construieste_propunere(element: dict, articol: dict, verificare: dict, cand: datetime) -> dict:
+    luna = cand.strftime('%Y-%m')
+    slug = slugifica(articol['slug'])
+    if luna[:4] not in slug:
+        slug = f'{slug}-{luna[:4]}'
+    return {
+        'articol': {
+            'id': slug,
+            'section': articol['section'],
+            'headline': articol['headline'].strip(),
+            'dek': articol['dek'].strip(),
+            'paragraphs': [p.strip() for p in articol['paragraphs'] if p.strip()],
+            'sources': articol['sources'],
+            'image': None,
+            'editorial_product': articol['editorial_product'],
+        },
+        'social': {'facebook': articol['facebook'].strip(), 'instagram': articol['instagram'].strip()},
+        'redactie': {
+            'element_id': element['id'],
+            'sursa': element['sursa'],
+            'sursa_url': element['url'],
+            'tier': element['tier'],
+            'whitelist': element['whitelist'],
+            'risc': articol['risc'],
+            'verificare': verificare,
+            'scris': cand.isoformat(),
+            'model': MODEL_SCRIERE,
+            'persoane_publice': articol.get('persoane_publice') or [],
+        },
+    }
+
+
+def _git(*args: str) -> str:
+    return subprocess.run(['git', *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout.strip()
+
+
+def corp_pr(p: dict) -> str:
+    a, r = p['articol'], p['redactie']
+    v = r['verificare']
+    probleme = '\n'.join(f'- „{x["fragment"]}”: {x["problema"]}' for x in v['probleme']) or '- niciuna'
+    surse = '\n'.join(f'- [{s["name"]}]({s["url"]}) ({s["tier"]})' for s in a['sources'])
+    corp = '\n\n'.join(a['paragraphs'])
+    return f"""**{a['editorial_product']} · {a['section']}**
+
+### {a['headline']}
+
+_{a['dek']}_
+
+{corp}
+
+**Surse**
+{surse}
+
+---
+
+**Verificare:** {'✅ fără probleme' if v['ok'] else '⚠️ are observații'} · recomandare: **{v['recomandare']}** · risc: {r['risc']}
+{v['motiv']}
+
+Probleme găsite:
+{probleme}
+
+**Facebook:** {p['social']['facebook']}
+
+**Instagram:** {p['social']['instagram']}
+
+---
+Merge = articolul se publică pe valceaclar.ro în câteva minute. Close = aruncat. Poți edita textul direct în fișierul `editorial/propuneri/{a['id']}.json` înainte de merge.
+
+_Scris automat de redacția VÂLCEA CLAR ({r['model']}) din [sursă]({r['sursa_url']})._
+"""
+
+
+def deschide_pr(p: dict) -> str:
+    """Creează o ramură din main cu propunerea și deschide pull request-ul. Întoarce URL-ul."""
+    art_id = p['articol']['id']
+    ramura = f'redactie/{art_id}'
+    fisier = PROPUNERI / f'{art_id}.json'
+    original = _git('rev-parse', '--abbrev-ref', 'HEAD')
+    _git('fetch', '--depth=1', 'origin', 'main')
+    _git('checkout', '-q', '-B', ramura, 'FETCH_HEAD')
+    try:
+        scrie_json(fisier, p)
+        _git('add', str(fisier.relative_to(ROOT)))
+        _git('commit', '-q', '-m', f'Propunere: {p["articol"]["headline"]}')
+        _git('push', '-q', '-f', 'origin', ramura)
+        repo = os.environ['GITHUB_REPOSITORY']
+        body = corp_pr(p)
+        rezultat = subprocess.run(
+            ['gh', 'api', f'repos/{repo}/pulls', '-f', f'title={p["articol"]["headline"]}', '-f', f'head={ramura}',
+             '-f', 'base=main', '-f', f'body={body}', '--jq', '.html_url'],
+            cwd=ROOT, check=True, capture_output=True, text=True)
+        url = rezultat.stdout.strip()
+        numar = url.rsplit('/', 1)[-1]
+        subprocess.run(['gh', 'api', f'repos/{repo}/issues/{numar}/labels', '-f', 'labels[]=redactie'],
+                       cwd=ROOT, capture_output=True, text=True)
+        return url
+    finally:
+        _git('checkout', '-q', original)
+
+
+# ---------------------------------------------------------------- rularea
+
+def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
+    if PAUZA.exists():
+        print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
+        return 0
+    coada_path = stare / 'coada.json'
+    coada = citeste_json(coada_path, [])
+    cost = Cost(stare / 'cost.json')
+    if cost.ramas() <= 0:
+        print(f'Plafonul lunar de {LIMITA_LUNARA_USD} $ e atins ({cost.luna_curenta:.2f} $). Nu apelez modelele.')
+        return 0
+    if client is None:
+        import anthropic
+        client = anthropic.Anthropic()
+    redactie = Redactie(client, cost)
+    cand = acum_utc()
+    jurnal = []
+
+    # 1. triere
+    noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
+    if noi:
+        decizii = redactie.trieaza(noi)
+        for e in noi:
+            d = decizii.get(e['id'])
+            if not d:
+                continue
+            e['triere'] = d
+            e['stare'] = 'de_scris' if (d['e_stire'] and d['din_valcea']) else 'respins'
+    print(f'Triere: {len(noi)} elemente noi, {sum(e.get("stare") == "de_scris" for e in noi)} de scris.')
+
+    # 2-4. scriere, verificare, propunere
+    de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'),
+                      key=lambda e: (e['triere']['prioritate'], e['tier'], e['gasit']))
+    scrise = 0
+    for e in de_scris:
+        if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
+            break
+        try:
+            text = descarca_sursa(e['url'])
+            if len(text) < 200:
+                raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
+            articol = redactie.scrie(e, text, cand.strftime('%d.%m.%Y'))
+            if not articol['publica']:
+                e['stare'] = 'respins'
+                e['motiv'] = articol['motiv_nepublicare']
+                jurnal.append(f'respins la scriere: {e["url"]} — {articol["motiv_nepublicare"]}')
+                continue
+            verificare = redactie.verifica(articol, text)
+            if verificare['recomandare'] == 'respinge':
+                e['stare'] = 'respins'
+                e['motiv'] = verificare['motiv']
+                jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
+                continue
+            propunere = construieste_propunere(e, articol, verificare, cand)
+            if fara_pr:
+                scrie_json(PROPUNERI / f'{propunere["articol"]["id"]}.json', propunere)
+                e['pr'] = 'local'
+            else:
+                e['pr'] = deschide_pr(propunere)
+            e['stare'] = 'propus'
+            scrise += 1
+            jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')
+        except Exception as err:  # un element stricat nu oprește rularea
+            e['stare'] = 'eroare'
+            e['motiv'] = f'{type(err).__name__}: {err}'[:300]
+            jurnal.append(f'eroare: {e["url"]} — {e["motiv"]}')
+
+    scrie_json(coada_path, coada)
+    cost.salveaza()
+    scrie_json(stare / 'ultima_redactie.json', {'cand': cand.isoformat(), 'cost_rulare_usd': round(cost.rulare, 4),
+                                                 'cost_luna_usd': round(cost.luna_curenta, 4), 'jurnal': jurnal})
+    for linie in jurnal:
+        print(linie)
+    print(f'Cost rulare: {cost.rulare:.4f} $ · luna {cost.luna}: {cost.luna_curenta:.2f} $ din {LIMITA_LUNARA_USD:.0f} $')
+    return 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--stare', type=Path, required=True)
+    ap.add_argument('--fara-pr', action='store_true', help='scrie propunerile local, fără git și pull request')
+    args = ap.parse_args(argv)
+    return ruleaza(args.stare, args.fara_pr)
+
+
+if __name__ == '__main__':
+    sys.exit(main())

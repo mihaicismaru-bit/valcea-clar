@@ -1,0 +1,379 @@
+#!/usr/bin/env python3
+"""Cardurile VÂLCEA CLAR pentru Facebook și Instagram, după canonul vizual.
+
+Canonul (SOCIAL_PUBLICATION_ENGINE_CANON + VISUAL_FACTORY_CANON, moștenit din
+CIVORA): fotografie reală sus, brief editorial pe hârtie jos, marca „VC.” cu
+punct roșu, roșul #C41B23, titlu serif de cel mult 3 rânduri, fără badge-uri,
+gradiente decorative sau umbre. Imaginile generate nu sunt folosite: o știre
+fără fotografie reală potrivită primește un card tipografic.
+
+Ordinea fotografiilor:
+1. fotografia oficială din comunicatul sursei (og:image), doar pentru surse T1
+   de pe lista albă, cu creditul instituției;
+2. o fotografie reală de context din editorial/foto_context.json, doar când
+   știrea e despre exact acel loc, cu mențiunea FOTO DE CONTEXT;
+3. o ilustrație generată (Nano Banana, prin Gemini API), doar pentru secțiuni
+   fără risc și doar dacă există secretul GEMINI_API_KEY: fără oameni, fără
+   text, fără locuri reale recognoscibile, etichetată ILUSTRAȚIE pe card;
+4. niciuna: card tipografic.
+"""
+from __future__ import annotations
+
+import base64
+import io
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+FOTO_CONTEXT = ROOT / 'editorial' / 'foto_context.json'
+USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
+
+ACCENT, HARTIE, CERNEALA, ALB = (196, 27, 35), (247, 246, 243), (20, 20, 20), (255, 255, 255)
+GRI, GRI_DESCHIS, LINIE = (66, 66, 66), (92, 92, 92), (150, 146, 138)
+SERIF_BOLD = ['/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',
+              '/usr/share/fonts/truetype/liberation2/LiberationSerif-Bold.ttf']
+SANS = ['/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
+        '/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf']
+SANS_BOLD = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
+             '/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf']
+TAGLINE = 'Ce se întâmplă. Ce știm. Ce contează.'
+
+
+# ---------------------------------------------------------------- fotografii
+
+def _descarca(url: str, limita: int = 12_000_000) -> bytes:
+    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read(limita)
+
+
+def _imagine_buna(date: bytes) -> bool:
+    """O fotografie, nu un logo: destul de mare, proporții normale, cu variație de culoare."""
+    from PIL import Image, ImageStat
+    try:
+        img = Image.open(io.BytesIO(date))
+        img.load()
+    except Exception:
+        return False
+    w, h = img.size
+    if w < 800 or h < 450 or not 0.6 <= w / h <= 2.2:
+        return False
+    stat = ImageStat.Stat(img.convert('L').resize((64, 64)))
+    return stat.stddev[0] > 25
+
+
+def og_image(html: str, baza: str) -> str | None:
+    for prop in ('og:image', 'twitter:image'):
+        m = re.search(r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]*>' % re.escape(prop), html, re.I)
+        if m:
+            c = re.search(r'content=["\']([^"\']+)', m.group(0), re.I)
+            if c and not re.search(r'logo|sigla|favicon|default', c.group(1), re.I):
+                return urllib.parse.urljoin(baza, c.group(1).strip())
+    return None
+
+
+def _nume_sursa(art: dict) -> str:
+    surse = art.get('surse') or []
+    nume = (surse[0].get('name') if surse else '') or ''
+    return re.split(r'\s+[—–-]\s+', nume)[0].strip() or 'sursa oficială'
+
+
+def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
+    url = art.get('sursa_url') or ((art.get('surse') or [{}])[0].get('url'))
+    if not url or not art.get('whitelist'):
+        return None
+    try:
+        html = descarca(url, 3_000_000).decode('utf-8', 'replace')
+    except Exception:
+        return None
+    # og:image întâi, apoi primele imagini mari din pagină (afișe, fotografii de eveniment).
+    candidati = [c for c in [og_image(html, url)] if c]
+    for src in re.findall(r'(?:src|data-src|data-lazy-src|data-orig-file|href)=["\']([^"\'\s]+?\.(?:jpe?g|png|webp))(?:\?[^"\']*)?["\']', html, re.I):
+        if not re.search(r'logo|sigla|favicon|icon|banner|flag|steag|preloader|sprite', src, re.I):
+            candidati.append(urllib.parse.urljoin(url, src))
+    vazute = set()
+    for img_url in candidati[:6]:
+        if img_url in vazute:
+            continue
+        vazute.add(img_url)
+        try:
+            date = descarca(img_url)
+        except Exception:
+            continue
+        if _imagine_buna(date):
+            return date, {'tip': 'oficiala', 'credit': f'Foto: {_nume_sursa(art)}', 'sursa': img_url, 'url_imagine': img_url}
+    return None
+
+
+def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT) -> tuple[bytes, dict] | None:
+    try:
+        lista = json.loads(biblioteca.read_text(encoding='utf-8'))['fotografii']
+    except (FileNotFoundError, KeyError, json.JSONDecodeError):
+        return None
+    text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
+    # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume, iar
+    # orașul-reședință (pomenit în aproape orice știre) doar la urmă.
+    potrivite = [f for f in lista if any(c.lower() in text for c in f.get('cuvinte', []))]
+    potrivite.sort(key=lambda f: (bool(f.get('general')), not f.get('fisier')))
+    for f in potrivite:
+        try:
+            date = (ROOT / f['fisier']).read_bytes() if f.get('fisier') else descarca(f['url'])
+        except Exception:
+            continue
+        if _imagine_buna(date):
+            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa', f.get('url', '')), 'url_imagine': f.get('url', ''),
+                          'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
+    return None
+
+
+# Secțiunile în care o ilustrație nu poate fi confundată cu o fotografie a
+# evenimentului și nu banalizează o tragedie. Urgențele și siguranța nu primesc.
+SECTIUNI_ILUSTRATIE = {'UTIL', 'ADMINISTRAȚIE', 'ECONOMIE', 'BANI PUBLICI', 'ENERGIE', 'EDUCAȚIE', 'MEDIU',
+                       'EVENIMENTE', 'CULTURĂ', 'MOBILITATE', 'LOCURI DE MUNCĂ', 'COMUNITATE', 'SPORT'}
+MODEL_ILUSTRATIE = os.environ.get('GEMINI_IMAGE_MODEL', 'gemini-3.1-flash-image')
+
+
+def prompt_ilustratie(art: dict) -> str:
+    return (
+        'Editorial illustration for a local news story. Topic, as context only: '
+        f'"{art.get("dek") or art.get("headline")}". '
+        'Style: calm conceptual still life of a few symbolic everyday objects, soft natural light, '
+        'muted warm paper tones with a single deep red accent, generous empty space at the top. '
+        'Strict rules: no people, no faces, no hands, no text, no letters, no numbers, no logos, '
+        'no flags, no recognizable real buildings or landmarks, no emergency scenes, not photorealistic '
+        'documentary style. It must read clearly as an illustration, not a photograph of the event.'
+    )
+
+
+def ilustratie(art: dict, cheie: str | None = None, trimite=None) -> tuple[bytes, dict] | None:
+    cheie = cheie if cheie is not None else os.environ.get('GEMINI_API_KEY', '')
+    if not cheie or (art.get('section') or '').upper() not in SECTIUNI_ILUSTRATIE:
+        return None
+    corp = {
+        'contents': [{'parts': [{'text': prompt_ilustratie(art)}]}],
+        'generationConfig': {'responseModalities': ['IMAGE'], 'imageConfig': {'aspectRatio': '4:5'}},
+    }
+    url = f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL_ILUSTRATIE}:generateContent'
+    try:
+        if trimite:
+            raspuns = trimite(url, corp)
+        else:
+            req = urllib.request.Request(url, data=json.dumps(corp).encode(), method='POST', headers={
+                'x-goog-api-key': cheie, 'Content-Type': 'application/json', 'User-Agent': USER_AGENT})
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                raspuns = json.loads(resp.read().decode())
+        for parte in raspuns['candidates'][0]['content']['parts']:
+            date = (parte.get('inlineData') or parte.get('inline_data') or {}).get('data')
+            if date:
+                return base64.b64decode(date), {'tip': 'ilustratie', 'credit': 'Ilustrație generată cu AI',
+                                                'marcaj': 'ILUSTRAȚIE', 'model': MODEL_ILUSTRATIE}
+    except Exception as err:  # fără cheie în mesaj; doar tipul erorii
+        print(f'Ilustrația nu s-a putut genera: {type(err).__name__}')
+    return None
+
+
+def alege_foto(art: dict, descarca=_descarca, genereaza=ilustratie) -> tuple[bytes, dict] | None:
+    return foto_oficiala(art, descarca) or foto_context(art, descarca) or genereaza(art)
+
+
+# ---------------------------------------------------------------- desen
+
+def _font(candidati: list[str], marime: int):
+    from PIL import ImageFont
+    for cale in candidati:
+        if Path(cale).is_file():
+            return ImageFont.truetype(cale, marime)
+    return ImageFont.load_default(size=marime)
+
+
+def _rupe(d, text: str, font, latime: int, max_linii: int) -> list[str]:
+    cuvinte, linii, linie = str(text).split(), [], ''
+    for i, c in enumerate(cuvinte):
+        proba = f'{linie} {c}'.strip()
+        if d.textlength(proba, font=font) <= latime:
+            linie = proba
+            continue
+        if linie:
+            linii.append(linie)
+        linie = c
+        if len(linii) == max_linii:
+            break
+    if linie and len(linii) < max_linii:
+        linii.append(linie)
+    folosite = len(' '.join(linii).split())
+    if folosite < len(cuvinte) and linii:
+        ultima = linii[-1]
+        while d.textlength(ultima + '…', font=font) > latime and ' ' in ultima:
+            ultima = ultima.rsplit(' ', 1)[0]
+        linii[-1] = ultima.rstrip(' ,.;:') + '…'
+    return linii
+
+
+def _potriveste(d, text: str, latime: int, max_linii: int, mare: int, mic: int):
+    for marime in range(mare, mic - 1, -2):
+        f = _font(SERIF_BOLD, marime)
+        linii = _rupe(d, text, f, latime, max_linii)
+        if not linii[-1].endswith('…'):
+            return f, linii
+    f = _font(SERIF_BOLD, mic)
+    return f, _rupe(d, text, f, latime, max_linii)
+
+
+def _marca(d, xy, marime: int, culoare) -> int:
+    """„VC.” cu punctul roșu pe aceeași linie de bază."""
+    f = _font(SERIF_BOLD, marime)
+    d.text(xy, 'VC', font=f, fill=culoare)
+    d.text((xy[0] + d.textlength('VC', font=f), xy[1]), '.', font=f, fill=ACCENT)
+    return int(d.textlength('VC.', font=f))
+
+
+def _decupeaza(img, marime):
+    from PIL import Image
+    img = img.convert('RGB')
+    tinta, sursa = marime[0] / marime[1], img.width / img.height
+    if sursa > tinta:
+        w = int(img.height * tinta)
+        img = img.crop(((img.width - w) // 2, 0, (img.width - w) // 2 + w, img.height))
+    else:
+        h = int(img.width / tinta)
+        sus = int((img.height - h) * 0.4)  # păstrează mai mult din partea de sus a cadrului
+        img = img.crop((0, sus, img.width, sus + h))
+    return img.resize(marime, Image.Resampling.LANCZOS)
+
+
+def _eticheta(d, text: str, x: int, y: int, marime: int = 21):
+    f = _font(SANS_BOLD, marime)
+    w = d.textlength(text, font=f)
+    d.rectangle((x, y, x + w + 24, y + marime + 18), fill=ALB)
+    d.text((x + 12, y + 8), text, font=f, fill=CERNEALA)
+
+
+def _credit_pe_foto(d, text: str, dreapta: int, jos: int, marime: int = 19):
+    f = _font(SANS, marime)
+    w = d.textlength(text, font=f)
+    d.rectangle((dreapta - w - 20, jos - marime - 14, dreapta, jos), fill=(20, 20, 20))
+    d.text((dreapta - w - 10, jos - marime - 8), text, font=f, fill=(235, 235, 235))
+
+
+def _card_tipografic(art: dict, W: int, H: int, M: int):
+    """Fără fotografie reală: brief pe hârtie, aceeași gramatică a canonului."""
+    from PIL import Image, ImageDraw
+    img = Image.new('RGB', (W, H), HARTIE)
+    d = ImageDraw.Draw(img)
+    sus = 84
+    lat_marca = _marca(d, (M, sus), 34, CERNEALA)
+    f_sec = _font(SANS_BOLD, 25)
+    sectiune = (art.get('section') or 'ȘTIRI').upper()
+    d.text((W - M - d.textlength(sectiune, font=f_sec), sus + 9), sectiune, font=f_sec, fill=CERNEALA)
+    linie_y = sus + 66
+    d.rectangle((M, linie_y, W - M, linie_y + 1), fill=LINIE)
+    d.rectangle((M, linie_y - 2, M + min(80, lat_marca), linie_y + 4), fill=ACCENT)
+    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 5, int(W * 0.08), int(W * 0.058))
+    y = linie_y + 96
+    for linie in linii:
+        d.text((M, y), linie, font=f_t, fill=CERNEALA)
+        y += int(f_t.size * 1.14)
+    y += 44
+    f_dek = _font(SANS, int(W * 0.034))
+    for linie in _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, 5):
+        if y > H - 190:
+            break
+        d.text((M, y), linie, font=f_dek, fill=GRI)
+        y += int(f_dek.size * 1.42)
+    f_sub = _font(SANS, 23)
+    d.rectangle((M, H - 128, W - M, H - 127), fill=LINIE)
+    d.text((M, H - 98), 'valceaclar.ro', font=_font(SANS_BOLD, 25), fill=CERNEALA)
+    d.text((W - M - d.textlength(TAGLINE, font=f_sub), H - 96), TAGLINE, font=f_sub, fill=GRI_DESCHIS)
+    return img
+
+
+def card_facebook(art: dict, foto: tuple[bytes, dict] | None):
+    """Facebook 1200x1500: fotografie de context sus, brief editorial pe hârtie jos."""
+    from PIL import Image, ImageDraw, ImageEnhance
+    W, H, M = 1200, 1500, 76
+    if not foto:
+        return _card_tipografic(art, W, H, M)
+    date, meta = foto
+    h_foto = int(H * 0.55)
+    img = Image.new('RGB', (W, H), HARTIE)
+    img.paste(ImageEnhance.Contrast(_decupeaza(Image.open(io.BytesIO(date)), (W, h_foto))).enhance(1.03), (0, 0))
+    d = ImageDraw.Draw(img)
+    if meta.get('marcaj'):
+        _eticheta(d, meta['marcaj'], M, h_foto - 66)
+    _credit_pe_foto(d, meta['credit'], W, h_foto)
+    loc_y = h_foto + 46
+    d.rectangle((M, loc_y, M + 74, loc_y + 5), fill=ACCENT)
+    rand_y = loc_y + 26
+    lat = _marca(d, (M, rand_y), 31, CERNEALA)
+    d.text((M + lat + 28, rand_y + 7), (art.get('section') or 'ȘTIRI').upper(), font=_font(SANS_BOLD, 24), fill=CERNEALA)
+    f_dom = _font(SANS_BOLD, 22)
+    d.text((W - M - d.textlength('valceaclar.ro', font=f_dom), rand_y + 9), 'valceaclar.ro', font=f_dom, fill=GRI_DESCHIS)
+    linie_y = rand_y + 60
+    d.rectangle((M, linie_y, W - M, linie_y + 1), fill=LINIE)
+    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 3, 68, 52)
+    y = linie_y + 40
+    for linie in linii:
+        d.text((M, y), linie, font=f_t, fill=CERNEALA)
+        y += int(f_t.size * 1.12)
+    f_dek = _font(SANS, 32)
+    y += 18
+    for linie in _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, 2):
+        if y > H - 60:
+            break
+        d.text((M, y), linie, font=f_dek, fill=GRI)
+        y += int(f_dek.size * 1.32)
+    return img
+
+
+def card_instagram(art: dict, foto: tuple[bytes, dict] | None):
+    """Instagram 1080x1350: copertă dominată de fotografie, cu marca discretă."""
+    from PIL import Image, ImageDraw, ImageEnhance
+    W, H, M = 1080, 1350, 72
+    if not foto:
+        return _card_tipografic(art, W, H, M)
+    date, meta = foto
+    baza = ImageEnhance.Contrast(_decupeaza(Image.open(io.BytesIO(date)), (W, H))).enhance(1.03).convert('RGBA')
+    voal = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    dv = ImageDraw.Draw(voal)
+    start = int(H * 0.42)
+    for y in range(start, H):  # gradient funcțional, doar ca textul să se citească
+        p = (y - start) / (H - start)
+        dv.line((0, y, W, y), fill=(0, 0, 0, int(10 + 220 * p ** 1.3)))
+    for y in range(int(H * 0.14)):
+        dv.line((0, y, W, y), fill=(0, 0, 0, int(80 * (1 - y / (H * 0.14)))))
+    img = Image.alpha_composite(baza, voal)
+    d = ImageDraw.Draw(img)
+    sus = 64
+    _marca(d, (M, sus), 30, ALB)
+    f_sec = _font(SANS_BOLD, 24)
+    sectiune = (art.get('section') or 'ȘTIRI').upper()
+    d.text((W - M - d.textlength(sectiune, font=f_sec), sus + 6), sectiune, font=f_sec, fill=ALB)
+    if meta.get('marcaj'):
+        _eticheta(d, meta['marcaj'], M, sus + 58)
+    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 3, 78, 46)
+    f_dek = _font(SANS, 32)
+    linii_dek = _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, 2)
+    h_t, h_d = int(f_t.size * 1.10), int(f_dek.size * 1.3)
+    f_cr = _font(SANS, 20)
+    y = H - 72 - 34 - len(linii) * h_t - (14 + len(linii_dek) * h_d)
+    d.rectangle((M, y - 30, M + 70, y - 25), fill=ACCENT)
+    for linie in linii:
+        d.text((M, y), linie, font=f_t, fill=ALB)
+        y += h_t
+    y += 14
+    for linie in linii_dek:
+        d.text((M, y), linie, font=f_dek, fill=(238, 238, 238))
+        y += h_d
+    d.text((M, H - 62), meta['credit'], font=f_cr, fill=(210, 210, 210))
+    d.text((W - M - d.textlength('valceaclar.ro', font=f_cr), H - 62), 'valceaclar.ro', font=f_cr, fill=(210, 210, 210))
+    return img.convert('RGB')
+
+
+def salveaza(img, cale: Path) -> Path:
+    cale.parent.mkdir(parents=True, exist_ok=True)
+    img.save(cale, 'JPEG', quality=92, optimize=True, progressive=True)
+    return cale

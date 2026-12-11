@@ -8,6 +8,19 @@ Din 30 octombrie 2026, `content/articles.json` este sursa editorială a site-ulu
 
 Workflow-urile Pages existente construiesc și verifică datele din acest repo. Sincronizarea CIVORA nu mai este executată: vechiul director Vâlcea Clar lipsește din CIVORA main. Scripturile istorice rămân în repo, dar nu trebuie reactivate fără verificarea proprietății și prevenirea suprascrierii datelor locale. O singură cale de publicare folosește grupul de concurență `valcea-clar-civora-public-sync`.
 
+## Redacția automată (în lucru)
+
+Planul: [Vâlcea Clar pe pilot automat](https://claude.ai/artifact/GHDStxYup7e7UEMFZdVknx).
+
+- `editorial/stil.md` — ghidul de stil, trimis modelelor la fiecare scriere și verificare.
+- `editorial/surse.json` — paginile urmărite; `whitelist` marchează sursele oficiale care, din Faza 2, se pot publica fără aprobare.
+- `scripts/colectare.py` — colectorul: un link nou pe o pagină-sursă devine un element în coadă. Nu folosește AI și nu publică. Probă locală: `python3 scripts/colectare.py --proba`.
+- `.github/workflows/colectare.yml` — rulează colectorul din oră în oră și ține coada pe ramura `redactie-stare`.
+- `scripts/redactie.py` + `.github/workflows/redactie.yml` — de 4 ori pe zi: triere cu Claude Haiku 5.5, scriere și verificare cu Claude Sonnet 5.5, apoi câte un pull request pentru fiecare articol propus (fișier în `editorial/propuneri/`). Cere secretul `ANTHROPIC_API_KEY`; plafon lunar `REDACTIE_LIMITA_USD` (45 $), costul ținut în `cost.json` pe ramura de stare.
+- `scripts/integreaza.py` + `.github/workflows/integrare.yml` — după merge, mută propunerea în `content/articles.json`, rulează build + verify și pornește publicarea.
+- `scripts/social.py` + `.github/workflows/social.yml` — după ce articolul apare pe site, îl postează pe Facebook (text + link) și pe Instagram (card 1080x1350 + text). La publicare, `integreaza.py` scrie `editorial/social/<id>.json`; evidența și cardurile stau pe ramura de stare. Cere secretul `META_PAGE_TOKEN` (token de pagină); fără el nu postează nimic.
+- **Pauză:** un fișier `sync/pauza` pe main oprește tot fluxul automat până la ștergerea lui.
+
 ## Validare
 
 ```bash

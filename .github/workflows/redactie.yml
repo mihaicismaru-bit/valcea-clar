@@ -1,0 +1,67 @@
+name: Redacție — scriere articole
+
+# De 4 ori pe zi (7:00, 11:00, 15:00, 19:00, ora României iarna) ia coada colectorului,
+# o triază cu Haiku, scrie și verifică articolele cu Sonnet și deschide câte un pull
+# request pentru fiecare propunere. Merge = publicat. Plafon lunar: REDACTIE_LIMITA_USD.
+# Oprire: fișierul sync/pauza pe main.
+
+on:
+  schedule:
+    - cron: '40 5,9,13,17 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: valcea-clar-redactie-scriere
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  redactie:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      REDACTIE_LIMITA_USD: '45'
+      REDACTIE_MAX_ARTICOLE: '2'
+    steps:
+      - name: Verifică cheia API
+        id: cheie
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo 'Secretul ANTHROPIC_API_KEY lipsește; redacția nu rulează.'
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.cheie.outputs.ok == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.cheie.outputs.ok == 'true'
+        with:
+          python-version: '3.12'
+      - name: Instalează dependențele
+        if: steps.cheie.outputs.ok == 'true'
+        run: python3 -m pip install --quiet 'anthropic>=2.19,<3' 'pypdf>=6'
+      - name: Deschide ramura de stare
+        if: steps.cheie.outputs.ok == 'true'
+        run: |
+          set -euo pipefail
+          git config --global user.name 'valcea-clar-bot'
+          git config --global user.email 'valcea-clar-bot@users.noreply.github.com'
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+      - name: Scrie articolele
+        if: steps.cheie.outputs.ok == 'true'
+        run: python3 scripts/redactie.py --stare stare
+      - name: Salvează starea
+        if: always() && steps.cheie.outputs.ok == 'true'
+        run: |
+          set -euo pipefail
+          cd stare
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "redactie: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin redactie-stare

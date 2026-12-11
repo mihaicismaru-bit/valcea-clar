@@ -1,9 +1,316 @@
 {
-  "updated_local": "2026-11-17T22:54:47+02:00",
+  "updated_local": "2026-12-11T11:03:16+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "parcul-capela-contract-executie-semnat-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Parcul Capela intră în lucru: contract de 18,8 milioane de lei pentru 7,7 hectare de pe deal",
+      "dek": "Primăria Râmnicu Vâlcea a semnat contractul de execuție cu o asociere de firme vâlcene. Lucrările durează 12 luni de la ordinul de începere.",
+      "paragraphs": [
+        "Primarul Mircia Gutău a semnat joi, 10 decembrie, contractul de execuție pentru amenajarea Parcului Capela. Lucrările le face asocierea Electrovâlcea, AS Trans și Alex Construct, pentru 18,8 milioane de lei fără TVA. Banii vin din Programul Regional Sud-Vest Oltenia 2021-2027.",
+        "Proiectul acoperă 7,7 hectare pe Dealul Capela: zona din spatele Monumentului Independenței, pădurea de sub fostul Motel Capela, o parte din Aleea Castanilor, versantul sudic spre strada Știrbei Vodă și o zonă din spatele Arhiepiscopiei Râmnicului.",
+        "Prima parte a lucrărilor e de ecologizare: curățenie fără defrișări, înierbare și împăduriri, scurgerea apei de ploaie și irigații, plus căsuțe pentru păsări și albine. A doua parte e pentru vizitatori: alei refăcute, trasee pentru biciclete și pentru persoane cu dizabilități, un turn de belvedere, 10 locuri de picnic, 3 foișoare, un amfiteatru, locuri de joacă, 30 de bănci, iluminat inteligent, 10 puncte Wi-Fi și două toalete ecologice.",
+        "Contractul are 12 luni de execuție, socotite de la ordinul de începere a lucrărilor. Data acestui ordin nu a fost anunțată."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — 10 decembrie 2026",
+          "url": "https://www.opiniavl.ro/2026/12/10/amenajarea-parcului-capela-proiect-cu-fonduri-europene-are-contractul-de-executie-semnat/",
+          "tier": "T2"
+        }
+      ],
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000013,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/parcul-capela-contract-executie-semnat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T11:03:16+02:00",
+      "image": "vc-parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_caption": "Dealul Capela, zona care va fi amenajată. Fotografie publicată de Primăria Râmnicu Vâlcea odată cu anunțul.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/foto-capela-primarie/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/foto-capela-primarie/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_source_url": "https://www.facebook.com/photo/?fbid=1508697654687363",
+      "image_credit": "Primăria Municipiului Râmnicu Vâlcea (Facebook)",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "parcul-capela-contract-executie-semnat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "danicei-impozite-locale-neschimbate-2027",
+      "section": "BANI PUBLICI",
+      "headline": "Dănicei nu mărește impozitele locale în 2027",
+      "dek": "Consiliul Local a votat în unanimitate să păstreze nivelurile din 2026, fără indexare cu inflația.",
+      "paragraphs": [
+        "Consiliul Local Dănicei a aprobat joi, 10 decembrie, în unanimitate, proiectul primarului Dumitru Pirneci prin care impozitele și taxele locale rămân în 2027 la nivelul din 2026. Comuna renunță astfel la indexarea cu rata inflației.",
+        "Primăria spune că decizia vine din grija pentru situația economică a familiilor, într-o perioadă în care costurile cresc. Anunțul nu dă cifre despre impozitele actuale și nici cât ar fi pierdut bugetul local din indexare.",
+        "Primăria mai speră ca până la final de an să nu apară o lege care să oblige consiliile locale să crească taxele."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — 10 decembrie 2026 (comunicat al Primăriei Dănicei)",
+          "url": "https://seintamplainvalcea.ro/2026/12/10/primaria-danicei-pune-cetatenii-pe-primul-loc-impozitele-locale-raman-la-acelasi-nivel-si-in-2027/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-danicei-impozite-locale-neschimbate-2027.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000012,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/danicei-impozite-locale-neschimbate-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_caption": "Foto de context: Dănicei, 2019; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Danicei-Valea_Scheiului_2019.jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "danicei-impozite-locale-neschimbate-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
+      "section": "UTIL",
+      "headline": "Consultații gratuite la ochi la Primăria Băile Olănești, luni și marți",
+      "dek": "Pe 14 și 15 decembrie, între 9 și 17, în sala de ședințe. Programările se fac la telefon.",
+      "paragraphs": [
+        "Primăria Băile Olănești găzduiește luni și marți, 14 și 15 decembrie, consultații oftalmologice gratuite, în campania națională „Ai grijă de ochii tăi”. Consultațiile au loc în sala de ședințe a primăriei, între orele 9 și 17.",
+        "Pot veni locuitorii orașului și oricine e interesat. Se oferă și peste 100 de rame de ochelari gratuite. La lentilele bifocale și progresive, o lentilă se plătește, iar a doua e gratuită; prețul nu a fost anunțat.",
+        "Informații și programări: 0747 342 205 sau 0743 576 893."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — 10 decembrie 2026",
+          "url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000011,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
+      "image_credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "După incendiul mortal de la Ionești, pompierii avertizează despre sobele pe butelie",
+      "dek": "Focul a pornit de la o sobă alimentată de butelie, lăsată nesupravegheată. ISU Vâlcea explică cum se folosesc în siguranță aceste aparate.",
+      "paragraphs": [
+        "Un bărbat a murit pe 5 decembrie într-un incendiu izbucnit la o casă veche din localitatea Ionești, a anunțat ISU Vâlcea. Pompierii din Detașamentul Drăgășani au intervenit cu două autospeciale și au găsit victima carbonizată în interior.",
+        "Casa, de aproximativ 50 de metri pătrați, a ars. Pompierii au scos din locuință o butelie. Cauza probabilă este o sobă alimentată de butelie, lăsată nesupravegheată.",
+        "ISU recomandă ca sobele pe butelie să nu rămână pornite când plecați de acasă sau în timpul somnului. Mobila, perdelele și așternuturile trebuie ținute la cel puțin un metru, un metru și jumătate de aparat, iar camera trebuie aerisită cât timp funcționează.",
+        "Racordurile, regulatorul și robinetul se verifică doar cu apă și săpun, niciodată cu flacără. Buteliile nu se țin lângă surse de căldură, nici în pivnițe, pentru că gazul e mai greu decât aerul și se strânge la nivelul solului, și nu se așază culcate."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știrea din 5 decembrie 2026",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000010,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T21:06:13+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/eb4cfb55-61c5-4c6d-80b0-d5c1f18f249a.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/eb4cfb55-61c5-4c6d-80b0-d5c1f18f249a.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "„Fantezie de Crăciun”: Filarmonica vâlceană pregătește spectacolul din 21 decembrie",
+      "dek": "Orchestra, Corul Euphonia, Phil Jazz Band și actori ai Teatrului Ariel urcă pe scena Casei de Cultură. Biletul costă 50 de lei.",
+      "paragraphs": [
+        "Filarmonica „Ion Dumitrescu” prezintă pe 21 decembrie, de la ora 19:00, spectacolul „Fantezie de Crăciun”, la Casa de Cultură a Sindicatelor din Râmnicu Vâlcea.",
+        "Dirijează Daniel Manasi, iar solistă este soprana Alina Ichim. Alături de Orchestra Simfonică a Filarmonicii cântă Corul Euphonia și Phil Jazz Band, cu actori ai Teatrului Ariel.",
+        "Regia este semnată de Cezar Ghioca, iar scenografia de Roxana Răduț.",
+        "Biletul costă 50 de lei și se cumpără online, de pe bilete.ro."
+      ],
+      "sources": [
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — pagina spectacolului",
+          "url": "https://filarmonica-valcea.ro/eveniment/fantezie-de-craciun/",
+          "tier": "T1"
+        },
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — calendarul evenimentelor",
+          "url": "https://filarmonica-valcea.ro/evenimente/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000009,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T21:05:41+02:00",
+      "image_cautat": "2026-12-11"
+    },
+    {
+      "id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Concertul „Best of Vienna” vine luni la Casa de Cultură din Râmnicu Vâlcea",
+      "dek": "Johann Strauss Ensemble și Orchestra Filarmonicii cântă pe 14 decembrie, de la ora 19:00. Biletul costă 150 de lei.",
+      "paragraphs": [
+        "Filarmonica „Ion Dumitrescu” organizează pe 14 decembrie, de la ora 19:00, concertul „Best of Vienna”, la Casa de Cultură a Sindicatelor din Râmnicu Vâlcea, pe bulevardul Tudor Vladimirescu 25.",
+        "Pe scenă urcă Johann Strauss Ensemble, cu Russell McGregor solist și dirijor, alături de Orchestra Simfonică a Filarmonicii.",
+        "Biletul are un preț unic de 150 de lei și se cumpără online, de pe bilete.ro. Abonamentele Filarmonicii nu sunt valabile la acest concert.",
+        "Filarmonica nu a publicat programul detaliat al serii. Informații suplimentare se pot cere la telefon 0350 800 949."
+      ],
+      "sources": [
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — pagina evenimentului",
+          "url": "https://filarmonica-valcea.ro/eveniment/best-of-vienna-concert-eveniment/",
+          "tier": "T1"
+        },
+        {
+          "name": "Filarmonica „Ion Dumitrescu” — calendarul evenimentelor",
+          "url": "https://filarmonica-valcea.ro/evenimente/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-best-of-vienna-filarmonica-valcea-14-decembrie-2026.jpg",
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000008,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/best-of-vienna-filarmonica-valcea-14-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T21:05:13+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Pompierii vâlceni au avut 74 de misiuni în două zile, 59 cu SMURD",
+      "dek": "Între 7 și 9 decembrie, echipajele au căutat și persoane fără adăpost în cinci localități. Pentru zona de munte au fost emise avertizări de vânt, până la cod roșu.",
+      "paragraphs": [
+        "Pompierii militari din Vâlcea au avut 74 de misiuni între 7 decembrie, ora 8:00, și 9 decembrie, ora 8:00, potrivit bilanțului ISU „General Magheru”. Cele mai multe, 59, au fost pentru prim ajutor și transportul pacienților la spital. Echipajele SMURD au asistat 62 de persoane.",
+        "Au mai fost două incendii, zece intervenții pentru protecția comunității și trei alte situații de urgență, între care intervenții după accidente rutiere.",
+        "Zece misiuni au fost căutări ale persoanelor fără adăpost, la Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi. Nu a fost găsită nicio persoană.",
+        "În aceeași perioadă, pentru zona de munte a județului au fost emise patru avertizări de vânt puternic: două de cod galben, una de cod portocaliu și una de cod roșu. ISU recomandă platforma fiipregatit.ro și aplicația gratuită DSU pentru informații în situații de urgență."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — bilanțul din 9 decembrie 2026",
+          "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-48-de-ore-881",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000007,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/pompieri-valceni-74-misiuni-48-ore-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T18:54:23+02:00",
+      "image_cautat": "2026-12-11"
+    },
+    {
+      "id": "incendiu-autotren-gnl-dn7-bujoreni-2026",
+      "section": "URGENȚE",
+      "headline": "Bujoreni: un autotren alimentat cu gaz lichefiat a ars pe DN7",
+      "dek": "Pompierii au stins focul fără pericol de explozie. Șoferul a fost dus la spital pentru investigații, iar cauza probabilă e un scurtcircuit.",
+      "paragraphs": [
+        "Un autotren a luat foc pe DN7, în localitatea Bujoreni, a anunțat miercuri, 9 decembrie, ISU Vâlcea. Pompierii din Detașamentul Râmnicu Vâlcea au venit cu trei autospeciale și au localizat focul la scurt timp după sosire.",
+        "Camionul era alimentat cu gaz natural lichefiat. Echipajul CBRN a măsurat aerul din zonă și a găsit emisii de gaz, dar pompierii au stabilit că nu exista pericol de explozie.",
+        "Capul tractor a ars complet, la fel aproximativ 90% din semiremorcă. Au mai ars patru paleți cu covorașe de cauciuc, iar 32 de containere cu piese auto au fost avariate.",
+        "Șoferul s-a plâns de dureri la picioare și a fost dus de SMURD la UPU Vâlcea pentru investigații. Cauza probabilă, potrivit pompierilor, este un scurtcircuit electric. Comunicatul nu spune dacă traficul pe DN7 a fost oprit.",
+        "Pompierii le recomandă șoferilor să verifice periodic instalația electrică și stingătorul. La fum sau flăcări: oprire într-un loc sigur, pasagerii afară, apel la 112 și capota lăsată închisă."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știrea din 9 decembrie 2026",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autotren-pe-dn7-in-localitatea-bujoreni-883",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-incendiu-autotren-gnl-dn7-bujoreni-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000006,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/incendiu-autotren-gnl-dn7-bujoreni-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-10T18:53:44+02:00",
+      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "incendiu-autotren-gnl-dn7-bujoreni-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "cine-plateste-caldura-ramnicului-noiembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -185,9 +492,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026/",
       "editorial_product": "service_news",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "evidence_sha256": "c577088b863262e9325024287b3791e9038ddcc1ac2d22770901395564668810"
     },
     {
@@ -214,9 +521,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-piata-volanta-nord-program-noiembrie-2026/",
       "editorial_product": "service_news",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active"
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived"
     },
     {
       "id": "valcea-intrerupere-curent-2026-10-24-daesti",
@@ -3771,14 +4078,22 @@
     }
   ],
   "current_story_ids": [
+    "parcul-capela-contract-executie-semnat-decembrie-2026",
+    "danicei-impozite-locale-neschimbate-2027",
+    "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
+    "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
+    "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
+    "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
+    "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
+    "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
     "horezu-aida-frigura-lutul-din-dealul-ulmetului",
     "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
-    "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
-    "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
-    "ramnicu-piata-volanta-nord-program-noiembrie-2026"
+    "ramnicu-valcea-autorizatii-construire-noiembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
+    "ramnicu-piata-volanta-nord-program-noiembrie-2026",
     "valcea-intrerupere-curent-2026-10-24-daesti",
     "valcea-intrerupere-curent-2026-10-11-horezu",
     "valcea-intrerupere-curent-2026-10-23-stroesti",
