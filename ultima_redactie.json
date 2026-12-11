@@ -1,9 +1,10 @@
 {
- "cand": "2026-12-11T17:48:22+00:00",
- "cost_rulare_usd": 0.0697,
- "cost_luna_usd": 0.0697,
+ "cand": "2026-12-11T17:54:38+00:00",
+ "cost_rulare_usd": 0.1086,
+ "cost_luna_usd": 0.1783,
  "jurnal": [
-  "propus: Băile Olănești: consultații oftalmologice gratuite pe 14 și 15 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/94",
-  "propus: Ionești: un bărbat a murit într-un incendiu la o casă → https://github.com/mihaicismaru-bit/valcea-clar/pull/95"
+  "eroare: https://seintamplainvalcea.ro/2026/12/11/transalpina-nu-se-mai-inchide-complet-pe-timpul-iernii-ce-restrictii-vor-avea-soferii-pe-drumul-dintre-valcea-si-alba/ — CalledProcessError: Command '['gh', 'api', 'repos/mihaicismaru-bit/valcea-clar/pulls', '-f', 'title=Transalpina rămâne deschisă iarna între Obârșia Lotrului și Curpăt', '-f', 'head=redactie/transalpina-voineasa-circulatie-iarna-decembrie-2026', '-f', 'base=main', '-f', 'body=**VÂLCEA AZI · MOBILITAT",
+  "propus: ISU Vâlcea: 56 de misiuni în 48 de ore, între ele un incendiu pe DN7 → https://github.com/mihaicismaru-bit/valcea-clar/pull/99",
+  "propus: Bujoreni: incendiu la un autotren cu GNL pe DN 7, 6 persoane evacuate → https://github.com/mihaicismaru-bit/valcea-clar/pull/100"
  ]
 }

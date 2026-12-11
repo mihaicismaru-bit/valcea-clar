@@ -750,7 +750,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "deja_publicat",
   "amorsare": true,
   "triere": {
    "id": "e794a747d8f4",
@@ -856,7 +856,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "deja_publicat",
   "amorsare": true,
   "triere": {
    "id": "6ae4476c603c",
@@ -1280,7 +1280,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "160a7d8f6e4b",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concurs pentru conducerea școlilor din Gorj, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "0aacad7e4bc9",
@@ -1292,7 +1300,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0aacad7e4bc9",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Inspecții alimentare în Gorj, nu privesc județul Vâlcea. Sursă T2."
+  }
  },
  {
   "id": "58dc9e3aa995",
@@ -1304,7 +1320,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "58dc9e3aa995",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Investiție a unei firme din Târgu Jiu, în Gorj, nu privește Vâlcea."
+  }
  },
  {
   "id": "37eaaa634ac4",
@@ -1316,7 +1340,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "37eaaa634ac4",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Licitație ANAF la Târgu Jiu, în Gorj, nu privește Vâlcea."
+  }
  },
  {
   "id": "88b538b493e0",
@@ -1328,7 +1360,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "88b538b493e0",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Hidrocentrala din Defileul Jiului este în Gorj, nu în Vâlcea."
+  }
  },
  {
   "id": "a5270ebef5c7",
@@ -1340,7 +1380,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "a5270ebef5c7",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Amenajarea Parcului Capela din Râmnicu Vâlcea, util fără grabă. Sursă T2, de verificat în documentul oficial al Primăriei."
+  }
  },
  {
   "id": "e6ad5179b9ac",
@@ -1352,7 +1400,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e6ad5179b9ac",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Link de document anexat unei autorizații de construire, nu e știre. Fără text util în link."
+  }
  },
  {
   "id": "ad953763b237",
@@ -1364,7 +1420,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ad953763b237",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațadă atașat unei autorizații, document tehnic, nu știre."
+  }
  },
  {
   "id": "a76cafd79a4d",
@@ -1376,7 +1440,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a76cafd79a4d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațadă atașat unei autorizații, document tehnic, nu știre."
+  }
  },
  {
   "id": "7addc9c6dd91",
@@ -1388,7 +1460,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7addc9c6dd91",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document anexat autorizației, cu mijloace publicitare, nu știre."
+  }
  },
  {
   "id": "071bdd5b8221",
@@ -1400,7 +1480,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "071bdd5b8221",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație atașat unei autorizații, document tehnic, nu știre."
+  }
  },
  {
   "id": "c7630e96fbef",
@@ -1412,7 +1500,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c7630e96fbef",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațade atașat unei autorizații, document tehnic, nu știre."
+  }
  },
  {
   "id": "fcac0bcf3c9c",
@@ -1424,7 +1520,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fcac0bcf3c9c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Necrolog despre o persoană decedată. Nu se publică automat, deoarece numește o persoană privată."
+  }
  },
  {
   "id": "9dbbc1454588",
@@ -1436,7 +1540,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "9dbbc1454588",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Sumar al intervențiilor pompierilor vâlceni din ultimele 48 de ore, cu posibile accidente și incendii. Sursă T1 ISU Vâlcea."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/99"
  },
  {
   "id": "3b9be131ce78",
@@ -1448,7 +1561,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "3b9be131ce78",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "2",
+   "motiv": "Comunicat de presă ISU Vâlcea, titlul nu spune subiectul. De deschis pentru a stabili relevanța."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/100"
  },
  {
   "id": "0df972b3ee73",
@@ -1460,7 +1582,15 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0df972b3ee73",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Rezultat final al unui concurs de recrutare la Primăria Călimănești; util doar pentru candidați, fără grabă."
+  }
  },
  {
   "id": "cc79f6357a83",
@@ -1472,7 +1602,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "cc79f6357a83",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Restricții noi de circulație pe Transalpina iarna, important pentru șoferi azi și în sezonul rece. Sursă T2, deci trece pe la redactor."
+  },
+  "motiv": "CalledProcessError: Command '['gh', 'api', 'repos/mihaicismaru-bit/valcea-clar/pulls', '-f', 'title=Transalpina rămâne deschisă iarna între Obârșia Lotrului și Curpăt', '-f', 'head=redactie/transalpina-voineasa-circulatie-iarna-decembrie-2026', '-f', 'base=main', '-f', 'body=**VÂLCEA AZI · MOBILITAT"
  },
  {
   "id": "14996e817035",
@@ -1484,7 +1623,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "14996e817035",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "2",
+   "motiv": "Controale și amenzi la comercianți din Drăgășani și Horezu; util pentru consumatori, dar sursă T2 și control, nu avertizare."
+  }
  },
  {
   "id": "20e86140a2c5",
@@ -1496,7 +1643,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "20e86140a2c5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Subiect social despre persoane fără adăpost în nopți geroase; implică persoane vulnerabile și sursă T2, deci redactor."
+  }
  },
  {
   "id": "86bb29d64869",
@@ -1508,7 +1663,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "86bb29d64869",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Eveniment public cu dată și loc în Râmnicu Vâlcea (campania Caravana Colindelor, marți 15 decembrie); util pentru cititori, sursă T2."
+  }
  },
  {
   "id": "b3f86355cee5",
@@ -1520,7 +1683,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b3f86355cee5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Demisia unui viceprimar din Drăgășani; subiect politic local, trece obligatoriu pe la redactor, fără urgență."
+  }
  },
  {
   "id": "3e786071e2e2",
@@ -1532,7 +1703,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3e786071e2e2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, util pentru candidați; text de meniu de tip „Read More”, sursă T2, nu e știre."
+  }
  },
  {
   "id": "a7f9c393d1e8",
@@ -1544,7 +1723,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "a7f9c393d1e8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Același eveniment din Râmnicu Vâlcea cu data precizată (marți, 15 decembrie); sursă T2, duplicat al id-ului 86bb29d64869."
+  }
  },
  {
   "id": "501d02c7c34f",
@@ -1556,7 +1743,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "501d02c7c34f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre cereale pe Marea Neagră, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "71ec12e81135",
@@ -1568,7 +1763,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "71ec12e81135",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre ajutor umanitar UNICEF, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "ace4679a9d6e",
@@ -1580,7 +1783,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ace4679a9d6e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Conferință ONU despre apă la Abu Dhabi, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "1157ece68709",
@@ -1592,7 +1803,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1157ece68709",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre foamete în Sudanul de Sud, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "ee12771c067b",
@@ -1604,7 +1823,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ee12771c067b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Date despre inflația din SUA, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "776f8247e26e",
@@ -1616,7 +1843,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "776f8247e26e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Acord MOL și compania sârbă NIS, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "4c5d7a07985a",
@@ -1628,7 +1863,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4c5d7a07985a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Politică de imigrație a SUA pentru cetățeni libanezi, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "315e40c4f461",
@@ -1640,7 +1883,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "315e40c4f461",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Decizie națională de buget (SIE și SPP), fără legătură cu județul Vâlcea; sursă T2 nepe lista albă."
+  }
  },
  {
   "id": "b96b64aaa73d",
@@ -1652,7 +1903,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b96b64aaa73d",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Politică națională, privește un fost premier; implică persoană numită și politică, deci trece pe la redactor, iar nu privește Vâlcea."
+  }
  },
  {
   "id": "22ebfde35336",
@@ -1664,7 +1923,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "22ebfde35336",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Măsură fiscală națională pentru sectorul cerealelor, fără referință la Vâlcea; sursă T2."
+  }
  },
  {
   "id": "87b9da911d0e",
@@ -1676,7 +1943,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "87b9da911d0e",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Campanie utilă, dar națională; poate include magazine din Vâlcea, însă titlul nu confirmă județul, iar sursa e T2."
+  }
  },
  {
   "id": "289476111eb4",
@@ -1688,7 +1963,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "289476111eb4",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Târgul din Parcul Bazilescu este în Craiova, nu în Vâlcea."
+  }
  },
  {
   "id": "ced56694e2b4",
@@ -1700,7 +1983,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ced56694e2b4",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Afacere bancară din Moldova care intră pe piața României; fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "4889c3805217",
@@ -1712,7 +2003,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4889c3805217",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Analiză națională despre salariul minim; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "9ca682017e74",
@@ -1724,7 +2023,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9ca682017e74",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Distincție personală a unui înotător, fără legătură cu Vâlcea; nu e util pentru cititorii locali."
+  }
  },
  {
   "id": "1b07e3fa8468",
@@ -1736,7 +2043,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1b07e3fa8468",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultat sportiv din Cluj și Turda, fără legătură cu Vâlcea; sursă T2."
+  }
  },
  {
   "id": "4e5494b4d50c",
@@ -1748,7 +2063,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4e5494b4d50c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultate de fotbal internațional, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "06e3eae2c73d",
@@ -1760,7 +2083,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "06e3eae2c73d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la Iași, fără legătură cu Vâlcea; nu e știre utilă pentru cititorii locali."
+  }
  },
  {
   "id": "6cea6235b6a1",
@@ -1772,7 +2103,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6cea6235b6a1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la Slobozia, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "3edda238d2ef",
@@ -1784,7 +2123,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3edda238d2ef",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert din Târgu Jiu (Gorj), fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "43a13843dd2d",
@@ -1796,7 +2143,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "43a13843dd2d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Program de cinema din Craiova, fără legătură cu Vâlcea; are caracter de reclamă."
+  }
  },
  {
   "id": "3aad1a8932b3",
@@ -1808,7 +2163,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3aad1a8932b3",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural internațional (Irak), fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "02d74d5f22ba",
@@ -1820,7 +2183,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "02d74d5f22ba",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Lansare de carte la o editură din Craiova; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "51aaf0d052e0",
@@ -1832,7 +2203,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "51aaf0d052e0",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "2",
+   "motiv": "Propunere națională CNAS privind decontarea medicamentelor; afectează pacienți, dar nu e din Vâlcea."
+  }
  },
  {
   "id": "afb419a6501a",
@@ -1844,7 +2223,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "afb419a6501a",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "2",
+   "motiv": "Date naționale INSP despre infecții respiratorii; util publicului, dar fără legătură specifică cu Vâlcea."
+  }
  },
  {
   "id": "7e1d922b2c47",
@@ -1856,7 +2243,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7e1d922b2c47",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Laborator INSP pentru tutun, la nivel național; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "ddc3b02ee20b",
@@ -1868,7 +2263,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ddc3b02ee20b",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Unitate AVC la Spitalul din Slobozia; alt județ."
+  }
  },
  {
   "id": "4fcbe8d47a20",
@@ -1880,7 +2283,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4fcbe8d47a20",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Deschidere de supermarket la Potcoava, în Olt; nu privește Vâlcea și e mai degrabă anunț comercial."
+  }
  },
  {
   "id": "7c3b1a60f254",
@@ -1892,7 +2303,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7c3b1a60f254",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Același anunț despre Potcoava, Olt, dublat de altă sursă; nu privește Vâlcea și are ton publicitar."
+  }
  },
  {
   "id": "f03ba994bcb2",
@@ -1904,7 +2323,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f03ba994bcb2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Îndemn de vot pentru o concurentă cu rădăcini vâlcene la un concurs TV; are caracter de reclamă sau campanie, nu e știre utilă."
+  }
  },
  {
   "id": "83118a00abb2",
@@ -1916,7 +2343,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "83118a00abb2",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Sprijin pentru persoane afectate de incendii și boli, probabil la nivel național; nu e clar legătura cu Vâlcea și implică victime."
+  }
  },
  {
   "id": "0de923acdb35",
@@ -1928,7 +2363,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0de923acdb35",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Fonduri pentru parcuri industriale din Dolj și Gorj; alt județ."
+  }
  },
  {
   "id": "8925960c2c47",
@@ -1940,7 +2383,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8925960c2c47",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Proces câștigat de un președinte cu AEP; subiect politic national, fără legătură cu Vâlcea, trece pe la redactor."
+  }
  },
  {
   "id": "3f7509999f34",
@@ -1952,7 +2403,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3f7509999f34",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Proiect de eficiență energetică la TNMSC, o instituție din Craiova; nu privește Vâlcea."
+  }
  },
  {
   "id": "4ddab625c428",
@@ -1964,7 +2423,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4ddab625c428",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Nou portal ANAF și SPV, util contribuabililor, dar la nivel național, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "b388a33fbdcd",
@@ -1976,7 +2443,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b388a33fbdcd",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Râmnicu Vâlcea se alătură campaniei naționale de donare; util local, fără urgență."
+  }
  },
  {
   "id": "3a92bf367d71",
@@ -1988,7 +2463,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3a92bf367d71",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Concurs eșuat pentru infirmieri la Târgu Jiu, Gorj; alt județ."
+  }
  },
  {
   "id": "a137fc7387fc",
