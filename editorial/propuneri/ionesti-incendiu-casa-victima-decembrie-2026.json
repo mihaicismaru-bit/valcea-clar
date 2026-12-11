@@ -1,0 +1,61 @@
+{
+ "articol": {
+  "id": "ionesti-incendiu-casa-victima-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Ionești: un bărbat a murit într-un incendiu la o casă",
+  "dek": "Pompierii au intervenit pe 5 decembrie la o casă din Ionești. ISU Vâlcea a transmis că cele mai probabile cauze sunt o sobă alimentată de o butelie lăsată nesupravegheată.",
+  "paragraphs": [
+   "Pompierii militari au fost solicitați pe 5 decembrie pentru stingerea unui incendiu la o casă din localitatea Ionești. La fața locului au mers forțe ale Detașamentului de Pompieri Drăgășani, cu două autospeciale de stingere cu apă și spumă și o ambulanță SAJ.",
+   "Potrivit ISU Vâlcea, casa bătrânească, de circa 50 de metri pătrați, ardea generalizat la sosirea echipajelor. În interior a fost găsit cadavrul carbonizat al unui bărbat. Din locuință a fost scoasă și o butelie.",
+   "Incendiul a fost localizat la scurt timp de la sosirea pompierilor și lichidat în limitele găsite. ISU Vâlcea indică drept cauză probabilă un mijloc de încălzire (sobă) alimentat de butelie, lăsat nesupravegheat.",
+   "Pompierii reamintesc regulile de siguranță: soba pe butelie nu se lasă pornită când plecați de acasă sau noaptea, cât dormiți. Păstrați 1–1,5 metri față de materialele combustibile, verificați îmbinările doar cu apă și săpun și aerisiți constant camera. Butelia nu se ține lângă surse de căldură, în subsoluri sau culcată."
+  ],
+  "sources": [
+   {
+    "name": "ISU Vâlcea — Incendiu la o casă din localitatea Ionești. O victimă carbonizată (știri locale)",
+    "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Un bărbat a murit într-un incendiu la o casă din Ionești, pe 5 decembrie. ISU Vâlcea indică drept cauză probabilă o sobă alimentată de butelie, lăsată nesupravegheată, și reamintește regulile de siguranță.",
+  "instagram": "Incendiu la o casă din Ionești, pe 5 decembrie. Un bărbat a murit, iar ISU Vâlcea indică drept cauză probabilă o sobă pe butelie lăsată nesupravegheată. Pompierii reamintesc regulile de siguranță pentru încălzire. Link în bio. #valcea #ionesti"
+ },
+ "redactie": {
+  "element_id": "2391ab1a4b14",
+  "sursa": "isu-valcea-stiri",
+  "sursa_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-la-o-casa-din-localitatea-ionesti.-o-victima-carbonizata-880",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "ISU Vâlcea a transmis că cele mai probabile cauze sunt o sobă alimentată de o butelie lăsată nesupravegheată.",
+     "problema": "Sursa indică o singură „cauză probabilă”: un mijloc de încălzire (sobă) alimentat de butelie, lăsat nesupravegheat. „Cele mai probabile cauze” e formulat diferit și sugerează mai multe cauze."
+    },
+    {
+     "fragment": "Ionești: un bărbat a murit într-un incendiu la o casă",
+     "problema": "Articolul privește un deces. Ghidul cere ca asemenea materiale să treacă obligatoriu pe la redactor. Titlul are 52 de caractere, deci încadrarea în limite e corectă."
+    },
+    {
+     "fragment": "Păstrați 1–1,5 metri față de materialele combustibile",
+     "problema": "Sursa spune „cel puțin 1–1,5 metri”. Articolul omite „cel puțin” și schimbă sensul recomandării într-o distanță maximă."
+    },
+    {
+     "fragment": "Butelia nu se ține lângă surse de căldură, în subsoluri sau culcată.",
+     "problema": "Sursa explică de ce nu se ține în subsoluri (GPL e mai greu decât aerul și se adună la nivelul solului). Explicația lipsește, iar sfaturile de siguranță ocupă un paragraf întreg dintr-un articol de 4 paragrafe."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul e în mare parte fidel sursei T1, dar are o inexactitate (cauzele „cele mai probabile”) și omite „cel puțin” la distanța de siguranță. Subiectul include un deces, deci trece obligatoriu pe la redactor. Nu sunt persoane identificabile și nu există senzaționalism, deci nu se respinge."
+  },
+  "scris": "2026-12-11T17:48:22+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
