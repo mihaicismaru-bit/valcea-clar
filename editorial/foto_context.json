@@ -1,17 +1,630 @@
 {
  "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă.",
  "fotografii": [
-  {"id": "stadion-municipal-rmv", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
-   "sursa": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal.jpg", "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
-   "an": "2016", "loc": "Stadionul Municipal, Râmnicu Vâlcea", "cuvinte": ["stadionul municipal", "stadionului municipal"]},
-  {"id": "brezoi-panorama", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
-   "sursa": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg", "credit": "Claudiupt / Wikimedia Commons, CC0",
-   "an": "2017", "loc": "Orașul Brezoi", "cuvinte": ["brezoi"]},
-  {"id": "salina-ocnele-mari", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202068.JPG",
-   "sursa": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2068.JPG", "credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
-   "an": "2023", "loc": "Salina Ocnele Mari", "cuvinte": ["salina ocnele mari", "salinei ocnele mari", "salina de la ocnele mari"]},
-  {"id": "buila-vanturarita", "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buila%2001.jpg",
-   "sursa": "https://commons.wikimedia.org/wiki/File:Buila_01.jpg", "credit": "Petr Vodička / Wikimedia Commons, CC BY-SA 4.0",
-   "an": "2003", "loc": "Parcul Național Buila-Vânturarița", "cuvinte": ["buila", "vânturarița", "vanturarita"]}
+  {
+   "id": "stadion-municipal-rmv",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal.jpg",
+   "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2016",
+   "loc": "Stadionul Municipal, Râmnicu Vâlcea",
+   "cuvinte": [
+    "stadionul municipal",
+    "stadionului municipal"
+   ]
+  },
+  {
+   "id": "brezoi-panorama",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg",
+   "credit": "Claudiupt / Wikimedia Commons, CC0",
+   "an": "2017",
+   "loc": "Orașul Brezoi",
+   "cuvinte": [
+    "brezoi"
+   ]
+  },
+  {
+   "id": "salina-ocnele-mari",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202068.JPG",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2068.JPG",
+   "credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2023",
+   "loc": "Salina Ocnele Mari",
+   "cuvinte": [
+    "salina ocnele mari",
+    "salinei ocnele mari",
+    "salina de la ocnele mari"
+   ]
+  },
+  {
+   "id": "buila-vanturarita",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buila%2001.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Buila_01.jpg",
+   "credit": "Petr Vodička / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2003",
+   "loc": "Parcul Național Buila-Vânturarița",
+   "cuvinte": [
+    "buila",
+    "vânturarița",
+    "vanturarita"
+   ]
+  },
+  {
+   "id": "loc-alunu",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Bodesti%20wooden%20church%2030.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Bodesti_wooden_church_30.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Alunu",
+   "cuvinte": [
+    "alunu"
+   ]
+  },
+  {
+   "id": "loc-berislavesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bradisor%202021.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Bradisor_2021.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Berislăvești",
+   "cuvinte": [
+    "berislavesti",
+    "berislăvești"
+   ]
+  },
+  {
+   "id": "loc-bujoreni",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+   "credit": "Roeland P. / Wikimedia Commons, CC0",
+   "an": "2026",
+   "loc": "Bujoreni",
+   "cuvinte": [
+    "bujoreni"
+   ]
+  },
+  {
+   "id": "loc-babeni",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Babeni%202019.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Babeni_2019.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Băbeni",
+   "cuvinte": [
+    "babeni",
+    "băbeni"
+   ]
+  },
+  {
+   "id": "loc-baile-govora",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baile%20Govora%202015.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Baile_Govora_2015.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2015",
+   "loc": "Băile Govora",
+   "cuvinte": [
+    "baile govora",
+    "băile govora"
+   ]
+  },
+  {
+   "id": "loc-baile-olanesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
+   "credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
+   "an": "2014",
+   "loc": "Băile Olănești",
+   "cuvinte": [
+    "baile olanesti",
+    "băile olănești"
+   ]
+  },
+  {
+   "id": "loc-balcesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Biserica_%22_Sfin%C8%9Bii_Voievozi_Mihail_%C8%99i_Gavriil_%22_din_Ora%C8%99ul_B%C4%83lce%C8%99ti,_Jude%C8%9Bul_V%C3%A2lcea.jpg",
+   "credit": "GeorgiaD / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Bălcești",
+   "cuvinte": [
+    "balcesti",
+    "bălcești"
+   ]
+  },
+  {
+   "id": "loc-barbatesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Barbatesti%202019%20%282%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Barbatesti_2019_(2).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Bărbătești",
+   "cuvinte": [
+    "barbatesti",
+    "bărbătești"
+   ]
+  },
+  {
+   "id": "loc-cernisoara",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Armasesti_2.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Cernișoara",
+   "cuvinte": [
+    "cernisoara",
+    "cernișoara"
+   ]
+  },
+  {
+   "id": "loc-copaceni",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Copaceni%202014%20%281%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Copaceni_2014_(1).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2014",
+   "loc": "Copăceni",
+   "cuvinte": [
+    "copaceni",
+    "copăceni"
+   ]
+  },
+  {
+   "id": "loc-costesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Arnota%20monastery%2033.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Arnota_monastery_33.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Costești",
+   "cuvinte": [
+    "costesti",
+    "costești"
+   ]
+  },
+  {
+   "id": "loc-caineni",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hidro%20Robesti.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Hidro_Robesti.jpg",
+   "credit": "Drobescu / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Câineni",
+   "cuvinte": [
+    "caineni",
+    "câineni"
+   ]
+  },
+  {
+   "id": "loc-calimanesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Călimănești",
+   "cuvinte": [
+    "calimanesti",
+    "călimănești"
+   ]
+  },
+  {
+   "id": "loc-dragoesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ograda%20din%20satul%20Buciumeni%2C%20judetul%20Valcea%2C%20Romania.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ograda_din_satul_Buciumeni,_judetul_Valcea,_Romania.jpg",
+   "credit": "Cristiaciobanu / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2010",
+   "loc": "Drăgoești",
+   "cuvinte": [
+    "dragoesti",
+    "drăgoești"
+   ]
+  },
+  {
+   "id": "loc-dragasani",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
+   "credit": "Biruitorul / Wikimedia Commons, CC0",
+   "an": "2020",
+   "loc": "Drăgășani",
+   "cuvinte": [
+    "dragasani",
+    "drăgășani"
+   ]
+  },
+  {
+   "id": "loc-daesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daesti%202017%20%285%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Daesti_2017_(5).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2017",
+   "loc": "Dăești",
+   "cuvinte": [
+    "daesti",
+    "dăești"
+   ]
+  },
+  {
+   "id": "loc-danicei",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Danicei-Valea_Scheiului_2019.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Dănicei",
+   "cuvinte": [
+    "danicei",
+    "dănicei"
+   ]
+  },
+  {
+   "id": "loc-galicea",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Galicea_2019.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Galicea",
+   "cuvinte": [
+    "galicea"
+   ]
+  },
+  {
+   "id": "loc-ghioroiu",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2024%20Biserica%20%E2%80%9ESf.%20Voievozi%E2%80%9D%20Ghioroiu%2002.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:2024_Biserica_%E2%80%9ESf._Voievozi%E2%80%9D_Ghioroiu_02.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2024",
+   "loc": "Ghioroiu",
+   "cuvinte": [
+    "ghioroiu"
+   ]
+  },
+  {
+   "id": "loc-golesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20din%20Poenita%2CGolesti%20VL%2001.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Biserica_din_Poenita,Golesti_VL_01.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2022",
+   "loc": "Golești",
+   "cuvinte": [
+    "golesti",
+    "golești"
+   ]
+  },
+  {
+   "id": "loc-gradistea",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Obislavu%20new%20church%201.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Obislavu_new_church_1.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Grădiștea",
+   "cuvinte": [
+    "gradistea",
+    "grădiștea"
+   ]
+  },
+  {
+   "id": "loc-horezu",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Countryside%20walk%20in%20Horezu%20%2854906753547%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Countryside_walk_in_Horezu_(54906753547).jpg",
+   "credit": "Jocelyn Erskine-Kellie from London, UK / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2025",
+   "loc": "Horezu",
+   "cuvinte": [
+    "horezu"
+   ]
+  },
+  {
+   "id": "loc-ionesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Ionesti%20Olt%20river%20lake.JPG",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Ionesti_Olt_river_lake.JPG",
+   "credit": "The original uploader was Țetcu Mircea Rareș at Romanian Wik / Wikimedia Commons, CC BY 2.5",
+   "an": "2010",
+   "loc": "Ionești",
+   "cuvinte": [
+    "ionesti",
+    "ionești"
+   ]
+  },
+  {
+   "id": "loc-ladesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20Cerna%20river%20view.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_Cerna_river_view.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Lădești",
+   "cuvinte": [
+    "ladesti",
+    "lădești"
+   ]
+  },
+  {
+   "id": "loc-malaia",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vidra%20-%20panoramio%20%281%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Vidra_-_panoramio_(1).jpg",
+   "credit": "IonutDragu / Wikimedia Commons, CC BY-SA 3.0",
+   "an": "2013",
+   "loc": "Malaia",
+   "cuvinte": [
+    "malaia"
+   ]
+  },
+  {
+   "id": "loc-mihaesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vulpuesti%20-M.Govora%202016%20%283%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Vulpuesti_-M.Govora_2016_(3).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2016",
+   "loc": "Mihăești",
+   "cuvinte": [
+    "mihaesti",
+    "mihăești"
+   ]
+  },
+  {
+   "id": "loc-milcoiu",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Milcou%20Romania.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Milcou_Romania.jpg",
+   "credit": "Liilia Moroz / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2018",
+   "loc": "Milcoiu",
+   "cuvinte": [
+    "milcoiu"
+   ]
+  },
+  {
+   "id": "loc-muereasca",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suta-Frasinei%202019%20%283%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Suta-Frasinei_2019_(3).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Muereasca",
+   "cuvinte": [
+    "muereasca"
+   ]
+  },
+  {
+   "id": "loc-maldaresti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Casa%20de%20vara%20I.G%20Duca.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Casa_de_vara_I.G_Duca.jpg",
+   "credit": "Oprea.alex / Wikimedia Commons, CC BY-SA 3.0",
+   "an": "2011",
+   "loc": "Măldărești",
+   "cuvinte": [
+    "maldaresti",
+    "măldărești"
+   ]
+  },
+  {
+   "id": "loc-ocnele-mari",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202064.JPG",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2064.JPG",
+   "credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2023",
+   "loc": "Ocnele Mari",
+   "cuvinte": [
+    "ocnele mari"
+   ]
+  },
+  {
+   "id": "loc-perisani",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Perisani%202021%20%283%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Perisani_2021_(3).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Perișani",
+   "cuvinte": [
+    "perisani",
+    "perișani"
+   ]
+  },
+  {
+   "id": "loc-pietrari",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Conac_boieresc_-_Pietrari,_V%C3%A2lcea.jpg",
+   "credit": "Crina-Steliana / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Pietrari",
+   "cuvinte": [
+    "pietrari"
+   ]
+  },
+  {
+   "id": "loc-popesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Popesti%2C%20Romania%20-%20panoramio%20%285%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Popesti,_Romania_-_panoramio_(5).jpg",
+   "credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
+   "an": "2013",
+   "loc": "Popești",
+   "cuvinte": [
+    "popesti",
+    "popești"
+   ]
+  },
+  {
+   "id": "loc-pausesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CerneleleVL.JPG",
+   "sursa": "https://commons.wikimedia.org/wiki/File:CerneleleVL.JPG",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Păușești",
+   "cuvinte": [
+    "pausesti",
+    "păușești"
+   ]
+  },
+  {
+   "id": "loc-pausesti-maglasi",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Valea%20Cheii%20VL%202017%2001.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Valea_Cheii_VL_2017_01.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2017",
+   "loc": "Păușești-Măglași",
+   "cuvinte": [
+    "pausesti-maglasi",
+    "păușești-măglași"
+   ]
+  },
+  {
+   "id": "loc-racovita",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Valea%20Oltului%20de%20pe%20Vf.%20Cozia%20%281668m%29%20-%20panoramio.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Valea_Oltului_de_pe_Vf._Cozia_(1668m)_-_panoramio.jpg",
+   "credit": "Cioboata Andrei / Wikimedia Commons, CC BY 3.0",
+   "an": "2010",
+   "loc": "Racovița",
+   "cuvinte": [
+    "racovita",
+    "racovița"
+   ]
+  },
+  {
+   "id": "loc-roesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Comuna%20Roe%C8%99ti.JPG",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Comuna_Roe%C8%99ti.JPG",
+   "credit": "WIKNIK / Wikimedia Commons, CC BY-SA 3.0",
+   "an": "2010",
+   "loc": "Roești",
+   "cuvinte": [
+    "roesti",
+    "roești"
+   ]
+  },
+  {
+   "id": "loc-runcu",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Runcu%20VL%2001.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Runcu_VL_01.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Runcu",
+   "cuvinte": [
+    "runcu"
+   ]
+  },
+  {
+   "id": "loc-ramnicu-valcea",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+   "credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Râmnicu Vâlcea",
+   "cuvinte": [
+    "ramnicu valcea",
+    "râmnicu vâlcea"
+   ],
+   "general": true
+  },
+  {
+   "id": "loc-slatioara",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Gorunesti_large_church_1.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Slătioara",
+   "cuvinte": [
+    "slatioara",
+    "slătioara"
+   ]
+  },
+  {
+   "id": "loc-stoenesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stoenesti%202019.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Stoenesti_2019.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Stoenești",
+   "cuvinte": [
+    "stoenesti",
+    "stoenești"
+   ]
+  },
+  {
+   "id": "loc-stroesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Ciresu%20concrete%20church.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Ciresu_concrete_church.jpg",
+   "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+   "an": "2010",
+   "loc": "Stroești",
+   "cuvinte": [
+    "stroesti",
+    "stroești"
+   ]
+  },
+  {
+   "id": "loc-salatrucel",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Salatrucel%202021.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Salatrucel_2021.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Sălătrucel",
+   "cuvinte": [
+    "salatrucel",
+    "sălătrucel"
+   ]
+  },
+  {
+   "id": "loc-titesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Titesti%2Csat%20Cucoiu%2001.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Titesti,sat_Cucoiu_01.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Titești",
+   "cuvinte": [
+    "titesti",
+    "titești"
+   ]
+  },
+  {
+   "id": "loc-tomsani",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Scoala%20cu%20clasele%20I-VIII%20Folestii%20de%20Sus.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Scoala_cu_clasele_I-VIII_Folestii_de_Sus.jpg",
+   "credit": "Crin etti / Wikimedia Commons, CC BY-SA 3.0",
+   "an": "2012",
+   "loc": "Tomșani",
+   "cuvinte": [
+    "tomsani",
+    "tomșani"
+   ]
+  },
+  {
+   "id": "loc-vaideeni",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Vaideeni_2019_(5).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2019",
+   "loc": "Vaideeni",
+   "cuvinte": [
+    "vaideeni"
+   ]
+  },
+  {
+   "id": "loc-vladesti",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vladesti%202017%20%281%29.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Vladesti_2017_(1).jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2017",
+   "loc": "Vlădești",
+   "cuvinte": [
+    "vladesti",
+    "vlădești"
+   ]
+  },
+  {
+   "id": "loc-voineasa",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Obarsia%20Lotrului%202021.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Obarsia_Lotrului_2021.jpg",
+   "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+   "an": "2021",
+   "loc": "Voineasa",
+   "cuvinte": [
+    "voineasa"
+   ]
+  },
+  {
+   "id": "loc-sirineasa",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halta%20Sirineasa.jpg",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Halta_Sirineasa.jpg",
+   "credit": "Myself / Wikimedia Commons, CC0",
+   "an": "2009",
+   "loc": "Șirineasa",
+   "cuvinte": [
+    "sirineasa",
+    "șirineasa"
+   ]
+  }
  ]
 }
