@@ -1,0 +1,135 @@
+"""Teste pentru scripts/reels.py (fără rețea, fără randare video)."""
+import json
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reels  # noqa: E402
+import social  # noqa: E402
+
+
+def articol(id_, sectiune='UTIL', ore_in_urma=1):
+    pub = (datetime.now(timezone.utc) - timedelta(hours=ore_in_urma)).replace(microsecond=0)
+    return {'id': id_, 'headline': f'Titlu {id_}', 'dek': 'Prima propoziție din dek, destul de lungă. A doua.',
+            'section': sectiune, 'url': f'https://valceaclar.ro/stiri/{id_}/', 'published': pub.isoformat(),
+            'facebook': 'Text Facebook', 'instagram': 'Text pentru Instagram, cu o propoziție bună. Și încă una, la fel de clară.'}
+
+
+class TestReels(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        baza = Path(self.tmp.name)
+        self.social_dir = baza / 'social'
+        self.social_dir.mkdir()
+        self.stare = baza / 'stare'
+        self.stare.mkdir()
+        self.cfg = baza / 'reels.json'
+        for p in (mock.patch.object(social, 'SOCIAL', self.social_dir), mock.patch.object(reels, 'CONFIG', self.cfg)):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def scrie(self, art):
+        (self.social_dir / f'{art["id"]}.json').write_text(json.dumps(art, ensure_ascii=False), encoding='utf-8')
+
+    def test_ordine_urgente_intai_apoi_noi(self):
+        self.scrie(articol('a-util', 'UTIL', 1))
+        self.scrie(articol('b-urgente', 'URGENȚE', 5))
+        self.scrie(articol('c-vechi', 'URGENȚE', 50))
+        self.scrie(articol('d-facut', 'URGENȚE', 1))
+        ids = [a['id'] for a in reels.candidati({'d-facut': {'publicat': '2026-12-11T10:00:00+00:00'}},
+                                                 datetime.now(timezone.utc))]
+        self.assertEqual(ids, ['b-urgente', 'a-util'])
+
+    def test_limita_pe_zi(self):
+        acum = datetime(2026, 12, 11, 20, 0, tzinfo=timezone.utc)
+        ev = {'x': {'publicat': '2026-12-11T08:00:00+00:00'}, 'y': {'publicat': '2026-12-10T22:30:00+00:00'},
+              'z': {'publicat': '2026-12-10T12:00:00+00:00'}}
+        self.assertEqual(reels.facute_azi(ev, acum), 2)  # 22:30 UTC = 00:30 pe 11 în România
+
+    def test_oprit_nu_face_nimic(self):
+        self.cfg.write_text('{"activ": false}', encoding='utf-8')
+        self.scrie(articol('a'))
+        with mock.patch.object(reels, 'fa_video') as fa:
+            reels.posteaza(self.stare, 'tok', self.stare / 'v')
+        fa.assert_not_called()
+
+    def test_fara_foto_reala_sare(self):
+        self.cfg.write_text('{"activ": true}', encoding='utf-8')
+        self.scrie(articol('a'))
+        with mock.patch.object(social, 'pagina_live', return_value=True), \
+                mock.patch.object(reels, 'fa_video', return_value=None), \
+                mock.patch.object(social, 'deschide_pagina') as pagina:
+            reels.posteaza(self.stare, 'tok', self.stare / 'v')
+        pagina.assert_not_called()
+        self.assertTrue(json.loads((self.stare / 'reels.json').read_text())['a']['fara_foto'])
+
+    def test_publica_pe_ambele_retele(self):
+        self.cfg.write_text('{"activ": true}', encoding='utf-8')
+        self.scrie(articol('a'))
+        video = self.stare / 'a.mp4'
+        video.write_bytes(b'mp4')
+        apeluri = []
+
+        def graph(metoda, cale, token, **p):
+            apeluri.append((metoda, cale, p.get('upload_phase') or p.get('media_type') or p.get('fields')))
+            if cale.endswith('video_reels') and p.get('upload_phase') == 'start':
+                return {'video_id': 'v1', 'upload_url': 'https://rupload.facebook.com/video-upload/v26.0/v1'}
+            if cale == 'v1':
+                return {'status': {'video_status': 'ready'}}
+            if cale == 'ig/media':
+                return {'id': 'c1', 'uri': 'https://rupload.facebook.com/ig-api-upload/v26.0/c1'}
+            if cale == 'c1':
+                return {'status_code': 'FINISHED'}
+            if cale == 'ig/media_publish':
+                return {'id': 'm1'}
+            return {'success': True, 'id': 'x'}
+
+        with mock.patch.object(social, 'pagina_live', return_value=True), \
+                mock.patch.object(reels, 'fa_video', return_value=(video, {'credit': 'Foto: ISU Vâlcea'})), \
+                mock.patch.object(social, 'deschide_pagina', return_value=({'id': 'pg', 'instagram_business_account': {'id': 'ig'}}, 'ptok')), \
+                mock.patch.object(social, 'graph', side_effect=graph), \
+                mock.patch.object(reels, '_rupload', return_value={'success': True}) as up:
+            reels.posteaza(self.stare, 'tok', self.stare / 'v')
+        e = json.loads((self.stare / 'reels.json').read_text())['a']
+        self.assertEqual((e['facebook'], e['instagram']), ('v1', 'm1'))
+        self.assertIn('publicat', e)
+        self.assertEqual(up.call_count, 2)
+        self.assertIn(('POST', 'v1/comments', None), apeluri)
+
+    def test_legende_cu_credit_fara_link_in_text_fb(self):
+        art = articol('a')
+        self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'), 'Text Facebook\n\nFoto: ISU Vâlcea.')
+        self.assertIn('link în bio', reels.legenda_instagram(art, ''))
+
+
+try:
+    import PIL  # noqa: F401
+    import reels_video
+    ARE_PIL = True
+except ImportError:
+    ARE_PIL = False
+
+
+@unittest.skipUnless(ARE_PIL, 'fără Pillow')
+class TestText(unittest.TestCase):
+    def test_propozitii(self):
+        art = articol('a')
+        art['headline'] = 'Text pentru Instagram, cu o propoziție bună.'
+        p = reels_video.propozitii(art)
+        self.assertEqual(p[0], 'Și încă una, la fel de clară.')
+        self.assertLessEqual(len(p), 3)
+
+    def test_plan_durata(self):
+        total = sum(s['durata'] for s in reels_video.plan(articol('a')))
+        self.assertTrue(12 <= total <= 25, total)
+
+
+if __name__ == '__main__':
+    unittest.main()
