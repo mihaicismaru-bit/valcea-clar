@@ -53,6 +53,44 @@ class TestFotoArticole(unittest.TestCase):
         self.assertEqual(rez['fil-y']['image_cautat'], '2026-12-10')
         self.assertNotIn('image_cautat', rez['vechi'])
 
+    def test_foto_atasata_de_club_are_prioritate(self):
+        import foto_articole as fa
+        import social_vizual as sv
+        acum = datetime(2026, 12, 13, 20, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'editorial' / 'foto').mkdir(parents=True)
+            (root / 'editorial' / 'foto' / 'meci.jpg').write_bytes(b'\xff\xd8\xff' + b'0' * 100)
+            doc = {'articles': [
+                {'id': 'baschet-x', 'headline': 'CS Vâlcea 1924 câștigă derby-ul Olteniei', 'dek': 'd', 'section': 'SPORT',
+                 'canonical_source': 'VÂLCEA CLAR', 'published': '2026-12-13T21:00:00+02:00', 'image': None,
+                 'sources': [{'name': 'CS Vâlcea 1924 — Facebook', 'url': 'https://www.facebook.com/csvalcea1924', 'tier': 'T1'}],
+                 'foto': {'fisier': 'editorial/foto/meci.jpg', 'credit': 'CS Vâlcea 1924',
+                          'sursa': 'https://www.facebook.com/csvalcea1924/posts/1'}},
+            ]}
+            cale = root / 'articles.json'
+            cale.write_text(json.dumps(doc), encoding='utf-8')
+            def descarca(url, *a):
+                raise AssertionError('nu trebuie descărcat nimic')
+            with mock.patch.object(fa, 'ARTICOLE', cale), mock.patch.object(sv, 'ROOT', root), \
+                    mock.patch.object(sv, '_imagine_buna', return_value=True):
+                fa.ruleaza(acum, descarca)
+            art = json.loads(cale.read_text(encoding='utf-8'))['articles'][0]
+        self.assertEqual(art['image_credit'], 'CS Vâlcea 1924')
+        self.assertEqual(art['image_fetch_url'],
+                         'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/meci.jpg')
+        self.assertEqual(art['image_source_url'], 'https://www.facebook.com/csvalcea1924/posts/1')
+        self.assertEqual(art['image_caption'], 'Fotografie pusă la dispoziție de CS Vâlcea 1924.')
+        self.assertFalse(art['image_contextual_archive'])
+
+    def test_sursele_facebook_nu_se_colecteaza(self):
+        surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
+        club = [s for s in surse['sources'] if s['id'].startswith('cs-valcea-1924')]
+        self.assertTrue(club)
+        for s in club:
+            self.assertEqual(s['canal'], 'facebook')
+            self.assertEqual(s['foto']['credit'], 'CS Vâlcea 1924')
+
 
 if __name__ == '__main__':
     unittest.main()

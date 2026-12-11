@@ -211,6 +211,9 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             continue
         if sursa.get('activ', True) is False and not doar:
             continue
+        if sursa.get('canal') == 'facebook':
+            # Paginile de Facebook ale altora nu se citesc automat (fără aprobare Meta, fără scraping).
+            continue
         linie = {'sursa': sursa['id'], 'http': '-', 'linkuri': 0, 'noi': 0, 'eroare': ''}
         try:
             if not _robots_permite(sursa['url'], robots):

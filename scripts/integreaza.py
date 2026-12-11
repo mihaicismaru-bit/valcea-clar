@@ -49,6 +49,12 @@ def valideaza(propunere: dict, nume: str, existente: set[str]) -> list[str]:
     for s in art.get('sources') or []:
         if not str(s.get('url', '')).startswith(('http://', 'https://')):
             erori.append(f'{nume}: sursă fără link valid')
+    foto = art.get('foto')
+    if foto:
+        if not foto.get('fisier') or not (ROOT / foto['fisier']).is_file():
+            erori.append(f'{nume}: foto.fisier lipsește din repo ({foto.get("fisier")})')
+        if not foto.get('credit'):
+            erori.append(f'{nume}: foto fără credit')
     if len(art.get('paragraphs') or []) < 1:
         erori.append(f'{nume}: articolul nu are paragrafe')
     return erori
@@ -131,6 +137,7 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'surse': art.get('sources') or [],
                 'sursa_url': (p.get('redactie') or {}).get('sursa_url', ''),
                 'whitelist': bool((p.get('redactie') or {}).get('whitelist')),
+                'foto': art.get('foto'),
             }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         for nume in invata_persoane((p.get('redactie') or {}).get('persoane_publice') or [],
                                     f'{SITE}/stiri/{art["id"]}/', cand.date().isoformat()):

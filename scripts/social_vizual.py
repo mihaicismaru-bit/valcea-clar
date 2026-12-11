@@ -109,6 +109,28 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
     return None
 
 
+RAW = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/'
+
+
+def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
+    """Poza pusă la dispoziție de sursă și salvată în repo (articol['foto']).
+
+    Exemplu: pozele de meci ale CS Vâlcea 1924 de pe pagina de Facebook a clubului.
+    {"fisier": "editorial/foto/x.jpg", "credit": "CS Vâlcea 1924", "sursa": "<postarea>", "legenda": "..."}
+    """
+    f = art.get('foto') or {}
+    if not f.get('fisier') or not f.get('credit'):
+        return None
+    try:
+        date = (ROOT / f['fisier']).read_bytes()
+    except OSError:
+        return None
+    if not _imagine_buna(date):
+        return None
+    return date, {'tip': 'oficiala', 'credit': f'Foto: {f["credit"]}', 'sursa': f.get('sursa', ''),
+                  'url_imagine': RAW + f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
+
+
 def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT) -> tuple[bytes, dict] | None:
     try:
         lista = json.loads(biblioteca.read_text(encoding='utf-8'))['fotografii']
@@ -177,7 +199,7 @@ def ilustratie(art: dict, cheie: str | None = None, trimite=None) -> tuple[bytes
 
 
 def alege_foto(art: dict, descarca=_descarca, genereaza=ilustratie) -> tuple[bytes, dict] | None:
-    return foto_oficiala(art, descarca) or foto_context(art, descarca) or genereaza(art)
+    return foto_atasata(art) or foto_oficiala(art, descarca) or foto_context(art, descarca) or genereaza(art)
 
 
 # ---------------------------------------------------------------- desen
