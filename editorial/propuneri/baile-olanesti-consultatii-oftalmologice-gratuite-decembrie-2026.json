@@ -1,0 +1,44 @@
+{
+ "articol": {
+  "id": "baile-olanesti-consultatii-oftalmologice-gratuite-decembrie-2026",
+  "section": "SĂNĂTATE",
+  "headline": "Băile Olănești: consultații oftalmologice gratuite pe 14 și 15 decembrie",
+  "dek": "Acțiunea are loc la sediul Primăriei, luni și marți, între 9:00 și 17:00, în cadrul campaniei „Ai grijă de ochii tăi”.",
+  "paragraphs": [
+   "Primăria Băile Olănești găzduiește luni, 14 decembrie, și marți, 15 decembrie, consultații oftalmologice gratuite. Acțiunea face parte din Campania Națională „Ai grijă de ochii tăi”, potrivit Se întâmplă în Vâlcea.",
+   "Consultațiile se desfășoară în sala de ședințe a Primăriei, între 9:00 și 17:00, în ambele zile. Sunt invitați locuitorii orașului și alte persoane interesate.",
+   "Participanții pot primi gratuit una dintre cele peste 100 de rame de ochelari disponibile. Pentru ochelarii bifocali și progresivi există o ofertă: se plătește o singură lentilă, iar a doua este gratuită.",
+   "Informații suplimentare și programări se pot obține la numerele de telefon 0747 342 205 și 0743 576 893."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul „Consultații oftalmologice gratuite la Primăria Băile Olănești, în 14 și 15 decembrie”, 10 decembrie",
+    "url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Consultații oftalmologice gratuite la Primăria Băile Olănești, luni și marți, 14 și 15 decembrie, între 9:00 și 17:00. Programări la 0747 342 205 și 0743 576 893.",
+  "instagram": "Primăria Băile Olănești găzduiește luni și marți, 14 și 15 decembrie, consultații oftalmologice gratuite, între 9:00 și 17:00. Sunt disponibile peste 100 de rame gratuite, iar la ochelarii bifocali și progresivi a doua lentilă e gratuită. Programări la 0747 342 205 și 0743 576 893. Link în bio. #valcea #bailleolanesti"
+ },
+ "redactie": {
+  "element_id": "f243a646d726",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "sanatate",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "redactor",
+   "motiv": "Conținutul articolului corespunde sursei: datele, orele, locul, cele peste 100 de rame, oferta pentru lentile și telefoanele sunt corecte. Articolul nu numește persoane private și nu e senzaționalist. Singura sursă este un ziar local (T2, „Se întâmplă în Vâlcea”), citat explicit în text. Conform ghidului (secț. 5 și 6), o astfel de știre trece obligatoriu pe la redactor, deci nu se publică automat."
+  },
+  "scris": "2026-12-11T17:48:22+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
