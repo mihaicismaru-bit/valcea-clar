@@ -37,6 +37,7 @@ PAUZA = ROOT / 'sync' / 'pauza'
 USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
 
 MODEL_TRIERE = 'claude-haiku-5-5'
+LOT_TRIERE = 15
 MODEL_SCRIERE = 'claude-sonnet-5-5'
 FALLBACK_BETA = 'server-side-fallback-2026-07-01'
 LIMITA_LUNARA_USD = float(os.environ.get('REDACTIE_LIMITA_USD', '45'))
@@ -314,12 +315,19 @@ class Redactie:
         self.stil = STIL.read_text(encoding='utf-8')
 
     def trieaza(self, elemente: list[dict]) -> dict[str, dict]:
+        # loturi mici: un răspuns prea lung pentru max_tokens oprea toată rularea
+        decizii = {}
+        for i in range(0, len(elemente), LOT_TRIERE):
+            decizii.update(self._trieaza_lot(elemente[i:i + LOT_TRIERE]))
+        return decizii
+
+    def _trieaza_lot(self, elemente: list[dict]) -> dict[str, dict]:
         lista = '\n'.join(
             f'- id={e["id"]} | sursa={e["sursa_nume"]} ({e["tier"]}) | text="{e["text"]}" | url={e["url"]}'
             for e in elemente)
         resp = self.client.messages.create(
             model=MODEL_TRIERE,
-            max_tokens=8000,
+            max_tokens=16000,
             system=_sistem(self.stil, ROL_TRIERE),
             messages=[{'role': 'user', 'content': f'Linkuri noi:\n{lista}'}],
             output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': SCHEMA_TRIERE}},
