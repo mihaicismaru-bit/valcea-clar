@@ -20,7 +20,7 @@ on:
       - '.github/workflows/colectare.yml'
 
 concurrency:
-  group: valcea-clar-redactie-colectare
+  group: valcea-clar-redactie-coada  # comun cu redactie.yml: ambele scriu coada.json
   cancel-in-progress: false
 
 jobs:
