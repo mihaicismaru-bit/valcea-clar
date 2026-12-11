@@ -1,0 +1,43 @@
+{
+  "articol": {
+    "id": "parcul-capela-contract-executie-semnat-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Parcul Capela intră în lucru: contract de 18,8 milioane de lei pentru 7,7 hectare de pe deal",
+    "dek": "Primăria Râmnicu Vâlcea a semnat contractul de execuție cu o asociere de firme vâlcene. Lucrările durează 12 luni de la ordinul de începere.",
+    "paragraphs": [
+      "Primarul Mircia Gutău a semnat joi, 10 decembrie, contractul de execuție pentru amenajarea Parcului Capela. Lucrările le face asocierea Electrovâlcea, AS Trans și Alex Construct, pentru 18,8 milioane de lei fără TVA. Banii vin din Programul Regional Sud-Vest Oltenia 2021-2027.",
+      "Proiectul acoperă 7,7 hectare pe Dealul Capela: zona din spatele Monumentului Independenței, pădurea de sub fostul Motel Capela, o parte din Aleea Castanilor, versantul sudic spre strada Știrbei Vodă și o zonă din spatele Arhiepiscopiei Râmnicului.",
+      "Prima parte a lucrărilor e de ecologizare: curățenie fără defrișări, înierbare și împăduriri, scurgerea apei de ploaie și irigații, plus căsuțe pentru păsări și albine. A doua parte e pentru vizitatori: alei refăcute, trasee pentru biciclete și pentru persoane cu dizabilități, un turn de belvedere, 10 locuri de picnic, 3 foișoare, un amfiteatru, locuri de joacă, 30 de bănci, iluminat inteligent, 10 puncte Wi-Fi și două toalete ecologice.",
+      "Contractul are 12 luni de execuție, socotite de la ordinul de începere a lucrărilor. Data acestui ordin nu a fost anunțată."
+    ],
+    "sources": [
+      {
+        "name": "Opinia Vâlcea — 10 decembrie 2026",
+        "url": "https://www.opiniavl.ro/2026/12/10/amenajarea-parcului-capela-proiect-cu-fonduri-europene-are-contractul-de-executie-semnat/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Parcul Capela intră în lucru. Primăria a semnat contractul de 18,8 milioane de lei, din fonduri europene: alei, trasee de bicicletă, turn de belvedere, locuri de picnic și de joacă pe 7,7 hectare. Termen: 12 luni de la începerea lucrărilor.",
+    "instagram": "Dealul Capela se amenajează: 7,7 hectare, alei noi, trasee de bicicletă, turn de belvedere, amfiteatru și locuri de joacă. Contract de 18,8 milioane de lei, semnat pe 10 decembrie. Lucrările durează 12 luni."
+  },
+  "redactie": {
+    "element_id": null,
+    "sursa": "opinia-valcea",
+    "sursa_url": "https://www.opiniavl.ro/2026/12/10/amenajarea-parcului-capela-proiect-cu-fonduri-europene-are-contractul-de-executie-semnat/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "scazut",
+    "verificare": {
+      "ok": true,
+      "recomandare": "publica",
+      "motiv": "Scris de Claude Opus 5.5 în sesiunea de lucru, fiecare fapt comparat cu sursa (creditele API sunt încă în procesare). Mihai a cerut publicarea fără API.",
+      "probleme": []
+    },
+    "scris": "2026-12-11T09:10:00+00:00",
+    "model": "claude-opus-5-5 (manual)"
+  }
+}
