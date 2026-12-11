@@ -1,0 +1,42 @@
+{
+  "articol": {
+    "id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
+    "section": "UTIL",
+    "headline": "Consultații gratuite la ochi la Primăria Băile Olănești, luni și marți",
+    "dek": "Pe 14 și 15 decembrie, între 9 și 17, în sala de ședințe. Programările se fac la telefon.",
+    "paragraphs": [
+      "Primăria Băile Olănești găzduiește luni și marți, 14 și 15 decembrie, consultații oftalmologice gratuite, în campania națională „Ai grijă de ochii tăi”. Consultațiile au loc în sala de ședințe a primăriei, între orele 9 și 17.",
+      "Pot veni locuitorii orașului și oricine e interesat. Se oferă și peste 100 de rame de ochelari gratuite. La lentilele bifocale și progresive, o lentilă se plătește, iar a doua e gratuită; prețul nu a fost anunțat.",
+      "Informații și programări: 0747 342 205 sau 0743 576 893."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — 10 decembrie 2026",
+        "url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Consultații gratuite la ochi la Primăria Băile Olănești, luni și marți, 14 și 15 decembrie, între 9 și 17. Programări la 0747 342 205 sau 0743 576 893.",
+    "instagram": "Băile Olănești: consultații oftalmologice gratuite pe 14 și 15 decembrie, 9-17, la sala de ședințe a primăriei. Peste 100 de rame gratuite. Programări: 0747 342 205 / 0743 576 893."
+  },
+  "redactie": {
+    "element_id": null,
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "scazut",
+    "verificare": {
+      "ok": true,
+      "recomandare": "publica",
+      "motiv": "Scris de Claude Opus 5.5 în sesiunea de lucru, fiecare fapt comparat cu sursa (creditele API sunt încă în procesare). Mihai a cerut publicarea fără API.",
+      "probleme": []
+    },
+    "scris": "2026-12-11T09:10:00+00:00",
+    "model": "claude-opus-5-5 (manual)"
+  }
+}
