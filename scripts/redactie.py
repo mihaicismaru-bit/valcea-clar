@@ -469,6 +469,27 @@ def deschide_pr(p: dict) -> str:
 
 # ---------------------------------------------------------------- rularea
 
+def _norm_url(url: str) -> str:
+    return (url or '').split('#')[0].rstrip('/').lower().replace('://www.', '://')
+
+
+def urluri_publicate() -> set[str]:
+    """URL-urile surselor din articolele publicate și din propunerile deja deschise sau integrate."""
+    urluri = set()
+    articole = ROOT / 'content' / 'articles.json'
+    if articole.exists():
+        for a in json.loads(articole.read_text(encoding='utf-8')).get('articles', []):
+            urluri.update(_norm_url(s.get('url')) for s in a.get('sources', []))
+    for f in (ROOT / 'editorial' / 'propuneri').glob('*.json'):
+        try:
+            p = json.loads(f.read_text(encoding='utf-8'))
+        except ValueError:
+            continue
+        urluri.update(_norm_url(s.get('url')) for s in p.get('articol', {}).get('sources', []))
+    urluri.discard('')
+    return urluri
+
+
 def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
@@ -485,6 +506,12 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     redactie = Redactie(client, cost)
     cand = acum_utc()
     jurnal = []
+
+    # 0. ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
+    publicate = urluri_publicate()
+    for e in coada:
+        if e.get('stare') in ('nou', 'de_scris') and _norm_url(e.get('url')) in publicate:
+            e['stare'] = 'deja_publicat'
 
     # 1. triere
     noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
