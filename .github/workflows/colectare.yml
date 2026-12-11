@@ -59,6 +59,11 @@ jobs:
         run: python3 scripts/colectare.py --stare stare --amorsare "${AMORSARE:-0}"
         env:
           AMORSARE: ${{ inputs.amorsare }}
+      - name: Comunicate primite pe email
+        run: python3 scripts/comunicate.py --stare stare
+        env:
+          GMAIL_ADRESA: ${{ secrets.GMAIL_ADRESA }}
+          GMAIL_PAROLA_APLICATIE: ${{ secrets.GMAIL_PAROLA_APLICATIE }}
       - name: Salvează coada
         run: |
           set -euo pipefail
