@@ -107,9 +107,22 @@ SCHEMA_ARTICOL = {
         'risc': {'type': 'string', 'enum': RISCURI},
         'facebook': {'type': 'string'},
         'instagram': {'type': 'string'},
+        'persoane_publice': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'nume': {'type': 'string'},
+                    'functie': {'type': 'string'},
+                    'partid': {'type': 'string'},
+                },
+                'required': ['nume', 'functie', 'partid'],
+                'additionalProperties': False,
+            },
+        },
     },
     'required': ['publica', 'motiv_nepublicare', 'slug', 'section', 'editorial_product', 'headline', 'dek',
-                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram'],
+                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram', 'persoane_publice'],
     'additionalProperties': False,
 }
 
@@ -278,7 +291,11 @@ ROL_SCRIERE = (
     'slug: din cuvinte-cheie, fără diacritice, cu localitatea și luna (ex. horezu-intrerupere-apa-decembrie-2026). '
     'sources: cel puțin sursa primită, cu numele instituției și al documentului și adresa exactă. '
     'facebook: 1–3 propoziții și nimic altceva (linkul se adaugă automat). '
-    'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale.'
+    'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale. '
+    'persoane_publice: oamenii cu funcție publică din Vâlcea numiți în sursă (aleși, prefect, subprefect, '
+    'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
+    'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
+    'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte.'
 )
 
 ROL_VERIFICARE = (
@@ -369,6 +386,7 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'verificare': verificare,
             'scris': cand.isoformat(),
             'model': MODEL_SCRIERE,
+            'persoane_publice': articol.get('persoane_publice') or [],
         },
     }
 

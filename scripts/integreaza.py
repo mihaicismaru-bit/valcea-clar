@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ARTICOLE = ROOT / 'content' / 'articles.json'
 PROPUNERI = ROOT / 'editorial' / 'propuneri'
 SOCIAL = ROOT / 'editorial' / 'social'
+POLITICIENI = ROOT / 'editorial' / 'politicieni.json'
 SITE = 'https://valceaclar.ro'
 MAX_CURENTE = 12
 OBLIGATORII = ('id', 'section', 'headline', 'dek', 'paragraphs', 'sources', 'editorial_product')
@@ -51,6 +52,32 @@ def valideaza(propunere: dict, nume: str, existente: set[str]) -> list[str]:
     if len(art.get('paragraphs') or []) < 1:
         erori.append(f'{nume}: articolul nu are paragrafe')
     return erori
+
+
+def _cheie(nume: str) -> str:
+    import unicodedata
+    simplu = unicodedata.normalize('NFKD', nume).encode('ascii', 'ignore').decode().lower()
+    return ' '.join(sorted(simplu.replace('-', ' ').split()))
+
+
+def invata_persoane(persoane: list[dict], url_articol: str, zi: str) -> list[str]:
+    """Adaugă în editorial/politicieni.json oamenii cu funcție publică noi, numiți în articol."""
+    if not persoane or not POLITICIENI.exists():
+        return []
+    doc = json.loads(POLITICIENI.read_text(encoding='utf-8'))
+    stiute = {_cheie(p['nume']) for p in doc.get('persoane', [])}
+    noi = []
+    for p in persoane:
+        nume, functie = (p.get('nume') or '').strip(), (p.get('functie') or '').strip()
+        if len(nume.split()) < 2 or not functie or _cheie(nume) in stiute:
+            continue
+        doc['persoane'].append({'nume': nume, 'functie': functie, 'partid': (p.get('partid') or '').strip(),
+                                'sursa': url_articol, 'facebook': '', 'adaugat': zi})
+        stiute.add(_cheie(nume))
+        noi.append(nume)
+    if noi:
+        POLITICIENI.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    return noi
 
 
 def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> list[str]:
@@ -104,6 +131,9 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'sursa_url': (p.get('redactie') or {}).get('sursa_url', ''),
                 'whitelist': bool((p.get('redactie') or {}).get('whitelist')),
             }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        for nume in invata_persoane((p.get('redactie') or {}).get('persoane_publice') or [],
+                                    f'{SITE}/stiri/{art["id"]}/', cand.date().isoformat()):
+            print(f'Persoană publică nouă: {nume}')
         f.unlink()
 
     dupa_id = {a['id']: a for a in articole}
