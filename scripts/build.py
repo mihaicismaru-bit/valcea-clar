@@ -74,6 +74,16 @@ def pretty_date(value):
         return str(value or '')
 
 
+def short_date(value):
+    try:
+        dt = datetime.fromisoformat(value)
+    except (TypeError, ValueError):
+        return str(value or '')
+    months = ['ian.', 'feb.', 'mar.', 'apr.', 'mai', 'iun.', 'iul.', 'aug.', 'sept.', 'oct.', 'nov.', 'dec.']
+    year = f' {dt.year}' if dt.year != datetime.now().year else ''
+    return f'{dt.day} {months[dt.month - 1]}{year}, {dt:%H:%M}'
+
+
 def story_href(article):
     return u('/stiri/' + h(article['id']) + '/')
 
@@ -141,7 +151,7 @@ def story_meta(article, compact=False):
     updated = pretty_date(updated_raw) if updated_raw and str(updated_raw) != str(article.get('published')) else ''
     minutes = reading_time(article)
     if compact:
-        return f'<div class="meta">{h(published)} · {minutes} min</div>'
+        return f'<div class="meta"><time datetime="{h(article.get("published") or "")}">{h(short_date(article.get("published")))}</time> · {minutes} min</div>'
     parts = [
         '<span>Redacția VÂLCEA CLAR</span>',
         f'<span>Publicat {h(published)}</span>',
@@ -293,7 +303,29 @@ def product_signpost(article):
     )
 
 
+# Public section taxonomy: the archive grew 22 overlapping labels (UTIL,
+# UTILITAR, UTILITATE...). Readers see these 8; old section URLs redirect.
+SECTION_ALIASES = {
+    'UTILITAR': 'UTIL', 'UTILITATE': 'UTIL', 'SERVICII': 'UTIL',
+    'MOBILITATE': 'UTIL', 'SĂNĂTATE': 'UTIL',
+    'BANI PUBLICI': 'ADMINISTRAȚIE',
+    'LOCURI DE MUNCĂ': 'ECONOMIE', 'ENERGIE': 'ECONOMIE',
+    'URGENȚE': 'SIGURANȚĂ',
+    'PATRIMONIU': 'CULTURĂ',
+    'WEEKEND CLAR': 'EVENIMENTE',
+    'JUDEȚ': 'ACTUALITATE', 'COMUNITATE': 'ACTUALITATE', 'MEDIU': 'ACTUALITATE',
+}
+
+
+def public_section(value):
+    section = str(value or 'ȘTIRI').strip()
+    return SECTION_ALIASES.get(section, section)
+
+
 article_payload = load('articles.json')
+for _row in article_payload['articles']:
+    if _row.get('section'):
+        _row['section'] = public_section(_row['section'])
 articles = sorted(
     article_payload['articles'],
     key=lambda a: (a.get('priority', 0), a.get('published', '')),
@@ -378,29 +410,58 @@ primary_product_links = ''.join(
     for product in product_nav_order
     if product in available_products and product != 'UNDE IEȘIM'
 )
-event_nav_link = f'<a class="nav-event-link" href="{u("/unde-iesim/")}">UNDE IEȘIM</a>'
+event_nav_link = f'<a class="nav-event-link" href="{u("/unde-iesim/")}">Unde ieșim</a>'
 section_nav_order = [
     'ACTUALITATE', 'ADMINISTRAȚIE', 'ECONOMIE', 'SIGURANȚĂ',
-    'UTILITAR', 'CULTURĂ', 'SPORT', 'EVENIMENTE', 'JUDEȚ'
+    'UTIL', 'CULTURĂ', 'SPORT', 'EVENIMENTE'
 ]
 topic_links = ''.join(
-    f'<a href="{u(section_path(section))}">{h(section.replace("_", " "))}</a>'
+    f'<a href="{u(section_path(section))}">{h(section.replace("_", " ").title())}</a>'
     for section in section_nav_order if section in sections
 )
 nav = (
     '<div class="nav-stack">'
     '<nav class="nav nav-primary" aria-label="Navigație principală">'
-    f'<a href="{u("/")}">Acasă</a>'
-    f'<a href="{u("/stiri/")}">Ultimele</a>'
-    f'{primary_product_links}'
-    f'{event_nav_link}'
-    f'<a href="{u("/despre/")}">Despre</a>'
-    '</nav>'
-    '<nav class="nav nav-topics" aria-label="Secțiuni tematice">'
-    '<span class="nav-label">Teme</span>'
+    f'<a class="nav-latest" href="{u("/stiri/")}">Ultimele</a>'
     f'{topic_links}'
+    f'{event_nav_link}'
     '</nav>'
     '</div>'
+)
+
+# Every editorial format keeps a stable link (enrich_metadata.py checks for
+# these paths and would otherwise re-insert them into the main navigation).
+FOOTER_FORMATS = (
+    ('/valcea-azi/', 'Vâlcea azi'), ('/pe-scurt/', 'Pe scurt'),
+    ('/clarificam/', 'Clarificăm'), ('/verificat/', 'Verificat'),
+    ('/ce-urmeaza/', 'Ce urmează'), ('/dosar/', 'Dosar'),
+    ('/profil-oameni/', 'Profil/Oameni'), ('/ancheta/', 'Anchetă'),
+)
+TIP_HREF = 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
+footer_html = (
+    '<footer class="site-footer"><div class="footer-grid">'
+    '<div class="footer-about">'
+    f'<a class="footer-brand" href="{u("/")}">VÂLCEA CLAR</a>'
+    '<p>Știri locale din județul Vâlcea, cu sursele la vedere. Ce se întâmplă. Ce știm. Ce contează.</p>'
+    f'<p><a class="footer-tip" href="{TIP_HREF}">Trimite o informație →</a></p>'
+    '<p class="footer-mail">redactie@valceaclar.ro</p>'
+    '</div>'
+    '<nav aria-label="Secțiuni"><h2>Secțiuni</h2>'
+    f'<a href="{u("/")}">Acasă</a><a href="{u("/stiri/")}">Ultimele știri</a>'
+    + ''.join(
+        f'<a href="{u(section_path(section))}">{h(section.title())}</a>'
+        for section in section_nav_order if section in sections
+    )
+    + '</nav>'
+    '<nav aria-label="Formate"><h2>Formate</h2>'
+    + ''.join(f'<a href="{u(path)}">{h(label)}</a>' for path, label in FOOTER_FORMATS)
+    + f'<a href="{u("/unde-iesim/")}">Unde ieșim</a></nav>'
+    '<nav aria-label="Despre"><h2>Redacția</h2>'
+    f'<a href="{u("/despre/")}">Despre</a>'
+    f'<a href="{u("/termeni/")}">Termeni</a>'
+    f'<a href="{u("/confidentialitate/")}">Confidențialitate</a>'
+    '</nav>'
+    '</div></footer>'
 )
 
 
@@ -426,17 +487,14 @@ def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_p
 <a class="skip" href="#main">Sari la conținut</a>
 <header class="site-header">
   <div class="mast">
-    <div class="mast-meta">Vâlcea · publicație locală</div>
-    <a class="brand" href="{u('/')}">VÂLCEA CLAR</a>
-    <div class="tag">Ce se întâmplă. Ce știm. Ce contează.</div>
+    <a class="brand" href="{u('/')}" aria-label="VÂLCEA CLAR, prima pagină">VÂLCEA CLAR</a>
+    <div class="tag">Știri locale verificate · județul Vâlcea</div>
+    <a class="tip-link" href="{TIP_HREF}">Trimite o informație</a>
   </div>
   {nav}
 </header>
 <main id="main">{body}</main>
-<footer>
-  <strong>VÂLCEA CLAR</strong> · redactie@valceaclar.ro
-  <div class="footer-links"><a href="{u('/despre/')}">Despre</a> · <a href="{u('/termeni/')}">Termeni</a> · <a href="{u('/confidentialitate/')}">Confidențialitate</a></div>
-</footer>
+{footer_html}
 </body>
 </html>'''
 
@@ -465,13 +523,29 @@ def stream_story(article):
     )
 
 
+# Each current story appears once on the homepage: lead, rail, the
+# "Pe scurt" strip (only when there are enough stories to fill it without
+# repeating), then the stream. Section blocks show only stories not yet shown.
 lead = current_articles[0] if current_articles else None
 rail_articles = current_articles[1:4]
-stream_articles = current_articles[4:] if len(current_articles) > 4 else current_articles[1:]
+_rest = current_articles[4:]
+strip_articles = _rest[:3] if len(_rest) >= 6 else []
+stream_articles = _rest[len(strip_articles):]
+home_shown_ids = {str(a.get('id') or '') for a in current_articles[:4] + strip_articles + stream_articles}
 latest_links = ''.join(
     f'<a href="{story_href(a)}"><span>{h(article_product(a))} · {h(a["section"])}</span>{h(a["headline"])}</a>'
-    for a in current_articles[1:4]
+    for a in strip_articles
 )
+
+
+def edition_status():
+    latest = parse_dt(current_articles[0].get('published')) if current_articles else None
+    fresh = bool(latest) and (datetime.now(LOCAL_TZ) - latest).days < 2
+    label = 'Ediție continuă' if fresh else 'Ultima ediție'
+    return (
+        f'<div class="status"><div><b>{label}</b> · tot județul Vâlcea</div>'
+        f'<div>Ultima actualizare: {h(pretty_date(current_articles[0].get("published")))}</div></div>'
+    )
 
 def local_today():
     return datetime.now(LOCAL_TZ).date().isoformat()
@@ -482,6 +556,7 @@ def next_event():
         event for event in events
         if str(event.get('status') or '').lower() not in {'cancelled', 'past'}
         and parse_dt(event.get('start'))
+        and parse_dt(event.get('start')) >= datetime.now(LOCAL_TZ)
         and str(event.get('category') or '').lower() != 'sport'
     ]
     rows.sort(key=lambda event: parse_dt(event.get('start')))
@@ -493,6 +568,7 @@ def next_sport():
         item for item in sports
         if str(item.get('status') or '').lower() == 'scheduled'
         and parse_dt(item.get('start'))
+        and parse_dt(item.get('start')) >= datetime.now(LOCAL_TZ)
     ]
     rows.sort(key=lambda item: parse_dt(item.get('start')))
     return rows[0] if rows else None
@@ -551,44 +627,37 @@ def home_local_life():
         title = str(first.get('film') or 'Program cinema')
         detail = f'{", ".join(first.get("times") or [])}' + (f' · +{more} filme' if more > 0 else '')
         tiles.append(('CINEMA AZI', title, detail, '/unde-iesim/cinema/'))
-    else:
-        tiles.append(('CINEMA', 'Programul cinematografelor', 'Filme și ore verificate', '/unde-iesim/cinema/'))
 
     if today_menus:
         first = today_menus[0]
         title = f'{first.get("restaurant")} · {first.get("price")}'
         detail = str(first.get('summary') or 'Meniu verificat azi')
         tiles.append(('MENIUL ZILEI', title, detail, '/unde-iesim/meniul-zilei/'))
-    else:
-        tiles.append(('MENIUL ZILEI', 'Ce mâncăm azi?', 'Afișăm numai meniuri verificate în aceeași zi', '/unde-iesim/meniul-zilei/'))
-
-    tiles.append(('RESTAURANTE', f'{len(restaurants)} locuri monitorizate', 'Ghid editorial, fără clasamente automate', '/unde-iesim/restaurante/'))
-    tiles.append(('FITNESS', f'{len(fitness)} săli monitorizate', 'Program, activități și clase când sunt verificate', '/unde-iesim/fitness/'))
 
     return (
         '<section class="home-local-life home-events" aria-label="Vâlcea, în oraș">'
         '<div class="home-local-life-head"><div><span>Agenda VÂLCEA CLAR</span><h2>Vâlcea, în oraș</h2></div>'
         f'<a href="{u("/unde-iesim/")}">Vezi ghidul complet →</a></div>'
-        '<div class="home-local-life-grid">'
-        + ''.join(
-            '<a class="home-life-tile" href="' + u(path) + '">'
-            f'<span>{h(label)}</span><strong>{h(title)}</strong><small>{h(detail)}</small></a>'
-            for label, title, detail, path in tiles
-        )
-        + '</div></section>'
+        + local_life_tabs(active='')
+        + ((
+            '<div class="home-local-life-grid">'
+            + ''.join(
+                '<a class="home-life-tile" href="' + u(path) + '">'
+                f'<span>{h(label)}</span><strong>{h(title)}</strong><small>{h(detail)}</small></a>'
+                for label, title, detail, path in tiles
+            )
+            + '</div>'
+        ) if tiles else '')
+        + '</section>'
     )
 
 
 if current_articles:
     home = (
         '<div data-layout="continuous-story-first">'
-        '<section class="mission-strip" aria-label="Promisiunea editorială">'
-        '<strong>VÂLCEA. CLAR.</strong><span>Ce se întâmplă.</span><span>Ce știm.</span><span>Ce contează.</span>'
-        '</section>'
-        '<div class="status"><div><b>Ediție continuă</b> · Redacție locală autonomă · tot județul Vâlcea</div>'
-        f'<div>Ultima actualizare: {h(pretty_date(current_articles[0].get("published")))}</div></div>'
-        f'<aside class="headline-strip" aria-label="Pe scurt"><span>Pe scurt</span>{latest_links}</aside>'
-        '<section class="lead-grid" aria-label="Principal">'
+        + edition_status()
+        + (f'<aside class="headline-strip" aria-label="Pe scurt"><span>Pe scurt</span>{latest_links}</aside>' if strip_articles else '')
+        + '<section class="lead-grid" aria-label="Principal">'
         '<article class="hero">'
         f'{image_html(lead, True)}'
         f'{product_kicker(lead)}'
@@ -599,36 +668,18 @@ if current_articles:
         + ''.join(mini_story(a) for a in rail_articles)
         + f'<a class="more-link" href="{u("/stiri/")}">Toate știrile →</a></aside>'
         '</section>'
-        '<section class="editorial-products" aria-label="Produse editoriale">'
-        '<div class="section-head"><h2>Cum explicăm Vâlcea</h2><span>Formate diferite pentru nevoi diferite</span></div>'
-        '<div class="product-grid">'
-        + ''.join(
-            (
-                f'<a class="product-tile" href="{u(product_path(product))}">'
-                f'<span>{h(product)}</span>'
-                f'<strong>{h(next(row["headline"] for row in articles if article_product(row) == product))}</strong>'
-                f'<small>{sum(1 for row in articles if article_product(row) == product)} materiale</small>'
-                '</a>'
-            )
-            for product in product_nav_order
-            if product in available_products
-        )
-        + '</div></section>'
-        + home_local_life()
-        + '<section class="service-grid" aria-label="Informație utilă">'
-        '<div><b>TRAFIC</b><span>Drumuri, incidente, restricții</span></div>'
-        '<div><b>UTILITĂȚI</b><span>Apă, energie, termoficare</span></div>'
-        '<div><b>EVENIMENTE</b><span>Ce se întâmplă azi în județ</span></div>'
-        '<div><b>DE URMĂRIT</b><span>Subiecte deschise și ce urmează</span></div>'
-        '</section>'
-        '<section class="section latest-section">'
+        + '<section class="section latest-section">'
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
         '</section>'
+        + home_local_life()
     )
     
     for section in sections:
-        section_articles = [a for a in current_articles if a.get('section') == section]
+        section_articles = [
+            a for a in current_articles
+            if a.get('section') == section and str(a.get('id') or '') not in home_shown_ids
+        ]
         if not section_articles:
             continue
         home += (
@@ -650,9 +701,6 @@ if current_articles:
 else:
     home = (
         '<div data-layout="continuous-story-first" data-current-story-count="0">'
-        '<section class="mission-strip" aria-label="Promisiunea editorială">'
-        '<strong>VÂLCEA. CLAR.</strong><span>Ce se întâmplă.</span><span>Ce știm.</span><span>Ce contează.</span>'
-        '</section>'
         '<section class="zero-current-state" aria-label="Flux editorial curent">'
         '<div class="eyebrow">Flux editorial</div>'
         '<h1>Nicio știre curentă nu trece acum pragul editorial.</h1>'
@@ -992,6 +1040,21 @@ for section in sections:
     )
     section_routes.append((path, section_articles))
 
+# Old section URLs (before the taxonomy was merged) keep working as redirects.
+for old_section, new_section in SECTION_ALIASES.items():
+    if section_slug(old_section) == section_slug(new_section):
+        continue
+    target = route_url(section_path(new_section))
+    write_route(
+        section_path(old_section),
+        '<!doctype html><html lang="ro"><head><meta charset="utf-8">'
+        '<meta name="robots" content="noindex">'
+        f'<link rel="canonical" href="{h(target)}">'
+        f'<meta http-equiv="refresh" content="0; url={h(target)}">'
+        f'<title>{h(new_section.title())} — VÂLCEA CLAR</title></head>'
+        f'<body><a href="{h(target)}">{h(new_section.title())}</a></body></html>',
+    )
+
 
 for article in articles:
     canonical_path = '/stiri/' + article['id'] + '/'
@@ -1014,12 +1077,12 @@ for article in articles:
         f'{product_kicker(article)}'
         f'<h1>{h(article["headline"])}</h1>'
         f'<p class="dek">{h(article["dek"])}</p>{story_meta(article)}'
+        f'{article_media_block}'
         f'{product_signpost(article)}'
         '<div class="share-bar" aria-label="Distribuie articolul"><span>Distribuie</span>'
         f'<a href="{h(fb)}" rel="nofollow noopener">Facebook</a>'
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
         f'<a href="{h(mail)}">Email</a></div>'
-        f'{article_media_block}'
         f'<div class="article-body">{paragraphs}</div>'
         f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul></section>'
         f'{related_block(article)}'

@@ -26,9 +26,15 @@ class SiteUXContract(unittest.TestCase):
         self.assertIn('data-layout="continuous-story-first"', home)
         if self.content['current_story_ids']:
             self.assertIn('class="lead-grid"', home)
-            self.assertIn('class="headline-strip"', home)
             self.assertIn('În Vâlcea, acum', home)
-            self.assertIn('Ediție continuă', home)
+            self.assertIn('class="status"', home)
+            self.assertNotIn('class="mission-strip"', home)
+            current = [a for a in self.articles if a['id'] in set(self.content['current_story_ids'])]
+            if len(current) >= 10:
+                self.assertIn('class="headline-strip"', home)
+            # Each current story appears once (headline, plus its image link at most).
+            for story_id in self.content['current_story_ids']:
+                self.assertLessEqual(home.count(f'/stiri/{story_id}/"'), 2, story_id)
         else:
             self.assertIn('data-current-story-count="0"', home)
             self.assertIn('class="zero-current-state"', home)
@@ -131,7 +137,7 @@ class SiteUXContract(unittest.TestCase):
     def test_navigation_uses_real_indexable_routes(self):
         home = self.read('index.html')
         self.assertIn('aria-label="Navigație principală"', home)
-        self.assertIn('aria-label="Secțiuni tematice"', home)
+        self.assertIn('aria-label="Formate"', home)
         self.assertNotIn('href="/stiri/#', home)
         for href in ('/valcea-azi/', '/pe-scurt/', '/clarificam/', '/dosar/', '/sectiuni/administratie/'):
             self.assertIn(f'href="{href}"', home)
@@ -173,8 +179,9 @@ class SiteUXContract(unittest.TestCase):
     def test_benchmark_product_ux_contract(self):
         home = self.read('index.html')
         if self.content['current_story_ids']:
-            self.assertIn('class="editorial-products"', home)
-            self.assertIn('Cum explicăm Vâlcea', home)
+            # Formats are listed in the footer, not promoted on the front page.
+            self.assertNotIn('class="editorial-products"', home)
+            self.assertIn('<nav aria-label="Formate">', home)
         else:
             self.assertIn('data-current-story-count="0"', home)
             self.assertNotIn('class="editorial-products"', home)
@@ -230,7 +237,7 @@ class SiteUXContract(unittest.TestCase):
         self.assertIn('class="home-local-life home-events"', home)
         self.assertIn('Vâlcea, în oraș', home)
         for label in ('SPORT', 'CINEMA', 'MENIUL ZILEI', 'RESTAURANTE', 'FITNESS'):
-            self.assertIn(label, home)
+            self.assertIn(label, home.upper())
         routes = (
             'unde-iesim/sport/index.html',
             'unde-iesim/cinema/index.html',

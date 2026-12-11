@@ -152,9 +152,35 @@ def enrich_article(path: Path, article: dict) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def _site_chrome() -> tuple[str, str] | None:
+    """Header and footer exactly as build.py rendered them on the homepage."""
+    home = OUT / "index.html"
+    if not home.is_file():
+        return None
+    text = home.read_text(encoding="utf-8")
+    header = re.search(r'<header class="site-header">.*?</header>', text, re.S)
+    footer = re.search(r'<footer class="site-footer">.*?</footer>', text, re.S)
+    if not header or not footer:
+        return None
+    return header.group(0), footer.group(0)
+
+
 def _empty_product_page(slug: str, title: str, description: str) -> str:
     canonical = f"{SITE}/{slug}/"
     nav = ''.join(f'<a href="{esc(path)}">{esc(label)}</a>' for path, label in DURABLE_NAV_ORDER)
+    chrome = _site_chrome()
+    if chrome:
+        header, footer = chrome
+        return f'''<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} — VÂLCEA CLAR</title><meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{esc(canonical)}"><link rel="stylesheet" href="/assets/site.css">
+<meta name="robots" content="max-image-preview:large"></head>
+<body class="theme-editorial-2026"><a class="skip" href="#main">Sari la conținut</a>
+{header}
+<main id="main"><div class="page-head"><div class="eyebrow">Format editorial</div><h1 class="page-title">{esc(title)}</h1><p class="page-dek">{esc(description)}</p></div>
+<div class="empty-state"><strong>Niciun material activ în acest format.</strong><p>Ruta rămâne stabilă și indexabilă; publicăm aici numai când există un material care trece standardele editoriale.</p></div></main>
+{footer}</body></html>'''
     return f'''<!doctype html>
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} — VÂLCEA CLAR</title><meta name="description" content="{esc(description)}">
