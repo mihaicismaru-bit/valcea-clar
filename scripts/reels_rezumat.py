@@ -87,7 +87,7 @@ def condenseaza(arts: list[dict], client=None, cost=None) -> list[dict]:
             cost.adauga(redactie.MODEL_TRIERE, resp.usage)
         primite = {s['id']: s for s in redactie._text_json(resp)['stiri']}
     except Exception as err:
-        print(f'Haiku nu a mers ({type(err).__name__}); folosesc titlurile scurtate.')
+        print(f'Haiku nu a mers ({type(err).__name__}: {str(err)[:160]}); folosesc titlurile scurtate.')
         primite = {}
     rezultat = []
     for a in arts:
