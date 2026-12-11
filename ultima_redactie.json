@@ -1,6 +1,9 @@
 {
- "cand": "2026-12-10T16:42:02+00:00",
- "cost_rulare_usd": 0.0,
- "cost_luna_usd": 0.0,
- "jurnal": []
+ "cand": "2026-12-11T17:48:22+00:00",
+ "cost_rulare_usd": 0.0697,
+ "cost_luna_usd": 0.0697,
+ "jurnal": [
+  "propus: Băile Olănești: consultații oftalmologice gratuite pe 14 și 15 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/94",
+  "propus: Ionești: un bărbat a murit într-un incendiu la o casă → https://github.com/mihaicismaru-bit/valcea-clar/pull/95"
+ ]
 }
