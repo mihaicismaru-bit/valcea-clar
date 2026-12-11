@@ -1,0 +1,73 @@
+{
+ "articol": {
+  "id": "bujoreni-focuri-avertisment-dn7-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Bujoreni: polițiștii au tras trei focuri de avertisment pe DN 7",
+  "dek": "IPJ Vâlcea spune că intervenția a pornit de la sesizarea furtului unui autoturism din Golești. Doi bărbați din Sălaj au fost imobilizați.",
+  "paragraphs": [
+   "Polițiștii au tras trei focuri de avertisment în plan vertical, în noaptea de 9 spre 10 decembrie, pe DN 7, la Bujoreni. Potrivit IPJ Vâlcea, doi bărbați au încercat să fugă după o coliziune cu un autocamion, în nordul municipiului Râmnicu Vâlcea.",
+   "Potrivit comunicatului IPJ Vâlcea, polițiștii au fost sesizați prin 112 că un autoturism ar fi fost sustras din localitatea Golești. Mașina se deplasa spre Râmnicu Vâlcea. Șoferul nu a oprit la semnalul polițiștilor și a fost urmărit de echipaje.",
+   "Cei doi bărbați, de 28 și 30 de ani, ambii din județul Sălaj, au fost imobilizați și identificați. Polițiștii continuă cercetările pentru stabilirea tuturor împrejurărilor și dispunerea măsurilor legale.",
+   "Informațiile inițiale ale unor martori vorbeau despre suspiciuni legate de droguri. Potrivit sursei, nu există deocamdată informații oficiale care să le confirme."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul despre focurile de armă de pe DN 7, la Bujoreni, cu actualizare după comunicatul IPJ Vâlcea",
+    "url": "https://seintamplainvalcea.ro/2026/12/10/foto-video-focuri-de-arma-pe-dn-7-la-bujoreni-un-barbat-ar-fi-fost-prins-in-trafic-si-incatusat/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Polițiștii au tras trei focuri de avertisment pe DN 7, la Bujoreni, după ce un autoturism sesizat ca furat nu a oprit la semnal. Potrivit IPJ Vâlcea, doi bărbați au fost imobilizați, iar cercetările continuă.",
+  "instagram": "Focuri de avertisment pe DN 7, la Bujoreni. Potrivit IPJ Vâlcea, intervenția a pornit de la sesizarea furtului unui autoturism din Golești. Doi bărbați au fost imobilizați, iar polițiștii continuă cercetările. Link în bio. #valcea #ramnicuvalcea #bujoreni"
+ },
+ "redactie": {
+  "element_id": "c9c0c8755c23",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/10/foto-video-focuri-de-arma-pe-dn-7-la-bujoreni-un-barbat-ar-fi-fost-prins-in-trafic-si-incatusat/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "în noaptea de 9 spre 10 decembrie",
+     "problema": "Sursa spune doar „în această noapte” și „în această seară”, fără date. Intervalul 9 spre 10 decembrie este dedus, nu stă în sursă."
+    },
+    {
+     "fragment": "Potrivit IPJ Vâlcea, doi bărbați au încercat să fugă după o coliziune cu un autocamion, în nordul municipiului Râmnicu Vâlcea.",
+     "problema": "Coliziunea a avut loc în zona de nord a municipiului, dar articolul o leagă de Bujoreni și DN 7 fără rezerve. Sursa nu spune clar că și coliziunea a fost la Bujoreni. Locul fugii nu e precizat, iar sursa spune doar că polițiștii au tras focuri de avertisment, nu că au tras la Bujoreni."
+    },
+    {
+     "fragment": "Doi bărbați din Sălaj au fost imobilizați.",
+     "problema": "Sursa spune „din județul Sălaj”, deci formularea e acceptabilă, dar vârsta și proveniența ambilor bărbați, într-un caz cu furt de autoturism, îi fac ușor identificabili. Subiectul privește persoane cercetate, deci cere trecere pe la redactor."
+    },
+    {
+     "fragment": "Șoferul nu a oprit la semnalul polițiștilor și a fost urmărit de echipaje.",
+     "problema": "Corect față de sursă, dar articolul prezintă ca fapt un furt care, în comunicat, e doar o sesizare („ar fi fost sustras”). În dek, „sesizarea furtului” e în regulă, însă în corp lipsește prudența privind prezumția de nevinovăție pentru cei doi bărbați."
+    },
+    {
+     "fragment": "Informațiile inițiale ale unor martori vorbeau despre suspiciuni legate de droguri.",
+     "problema": "Relatările martorilor nu sunt confirmate oficial. Menționarea lor într-un articol despre persoane cercetate poate sugera fapte neconfirmate. Atribuirea „Potrivit sursei” e vagă, iar sursa e un ziar, nu comunicatul."
+    },
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul despre focurile de armă de pe DN 7, la Bujoreni, cu actualizare după comunicatul IPJ Vâlcea",
+     "problema": "Singura sursă este un ziar local (T2), nu comunicatul oficial IPJ Vâlcea. Ghidul cere citarea explicită a ziarului și trecerea pe la redactor. În articol, ziarul e citat doar vag, iar comunicatul IPJ e prezentat ca sursă directă, deși nu are link propriu."
+    },
+    {
+     "fragment": "Polițiștii au tras trei focuri de avertisment în plan vertical",
+     "problema": "Titlul spune că polițiștii au tras focurile „pe DN 7” la Bujoreni. Sursa leagă doar intervenția inițială de DN 7 la Bujoreni, iar locul exact al focurilor de avertisment, după coliziune în nordul municipiului, nu e stabilit."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul respectă în mare faptele din comunicatul IPJ preluat de ziar, dar are probleme de localizare și de datare nepreluate din sursă. Mai ales, subiectul privește persoane cercetate (furt, urmărire, focuri de armă) și vine dintr-o sursă T2. Conform ghidului, trebuie să treacă pe la redactor."
+  },
+  "scris": "2026-12-11T17:52:50+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
