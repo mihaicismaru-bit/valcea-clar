@@ -22,7 +22,7 @@
           "tier": "T2"
         }
       ],
-      "image": null,
+      "image": "vc-parcul-capela-contract-executie-semnat-decembrie-2026.jpg",
       "editorial_product": "VÂLCEA AZI",
       "priority": 2000013,
       "canonical_source": "VÂLCEA CLAR",
@@ -30,7 +30,19 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-11T11:03:16+02:00"
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "parcul-capela-contract-executie-semnat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "danicei-impozite-locale-neschimbate-2027",
@@ -49,7 +61,7 @@
           "tier": "T2"
         }
       ],
-      "image": null,
+      "image": "vc-danicei-impozite-locale-neschimbate-2027.jpg",
       "editorial_product": "VÂLCEA AZI",
       "priority": 2000012,
       "canonical_source": "VÂLCEA CLAR",
@@ -57,7 +69,19 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-11T11:03:16+02:00"
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_caption": "Foto de context: Dănicei, 2019; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Danicei-Valea_Scheiului_2019.jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "danicei-impozite-locale-neschimbate-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
@@ -76,7 +100,7 @@
           "tier": "T2"
         }
       ],
-      "image": null,
+      "image": "vc-baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie.jpg",
       "editorial_product": "VÂLCEA AZI",
       "priority": 2000011,
       "canonical_source": "VÂLCEA CLAR",
@@ -84,7 +108,19 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-11T11:03:16+02:00"
+      "published": "2026-12-11T11:03:16+02:00",
+      "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
+      "image_credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
@@ -157,7 +193,8 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T21:05:41+02:00"
+      "published": "2026-12-10T21:05:41+02:00",
+      "image_cautat": "2026-12-11"
     },
     {
       "id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
@@ -182,7 +219,7 @@
           "tier": "T1"
         }
       ],
-      "image": null,
+      "image": "vc-best-of-vienna-filarmonica-valcea-14-decembrie-2026.jpg",
       "editorial_product": "CE URMEAZĂ",
       "priority": 2000008,
       "canonical_source": "VÂLCEA CLAR",
@@ -190,7 +227,19 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T21:05:13+02:00"
+      "published": "2026-12-10T21:05:13+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
@@ -218,7 +267,8 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T18:54:23+02:00"
+      "published": "2026-12-10T18:54:23+02:00",
+      "image_cautat": "2026-12-11"
     },
     {
       "id": "incendiu-autotren-gnl-dn7-bujoreni-2026",
@@ -239,7 +289,7 @@
           "tier": "T1"
         }
       ],
-      "image": null,
+      "image": "vc-incendiu-autotren-gnl-dn7-bujoreni-2026.jpg",
       "editorial_product": "VÂLCEA AZI",
       "priority": 2000006,
       "canonical_source": "VÂLCEA CLAR",
@@ -247,7 +297,19 @@
       "archive_only": false,
       "active_now": true,
       "archive_status": "active",
-      "published": "2026-12-10T18:53:44+02:00"
+      "published": "2026-12-10T18:53:44+02:00",
+      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "incendiu-autotren-gnl-dn7-bujoreni-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
     },
     {
       "id": "cine-plateste-caldura-ramnicului-noiembrie-2026",
