@@ -1,9 +1,50 @@
 {
-  "updated_local": "2026-12-11T19:59:31+02:00",
+  "updated_local": "2026-12-11T20:03:40+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "bujoreni-incendiu-autotren-dn7-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "ISU Vâlcea: 56 de misiuni în 48 de ore, între ele un incendiu pe DN7",
+      "dek": "Pompierii vâlceni au intervenit între 9 și 11 decembrie de 56 de ori. Un autotren cu GNL a luat foc pe DN7, în Bujoreni.",
+      "paragraphs": [
+        "Pompierii militari ai ISU „General Magheru” Vâlcea au avut 56 de misiuni între 9 decembrie, ora 8:00, și 11 decembrie, ora 8:00. Potrivit ISU Vâlcea, 42 au fost pentru prim ajutor calificat și transport medical, una pentru stingerea unui incendiu, 9 pentru protecția comunității și 4 pentru alte situații de urgență.",
+        "Echipajele SMURD au intervenit în 42 de situații și au asistat 46 de persoane. Pompierii au făcut și 9 misiuni de recunoaștere pentru persoane fără adăpost, în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi, dar nu au găsit astfel de persoane. ISU a transmis și trei avertizări de cod galben și una de cod portocaliu pentru vânt puternic în zona muntoasă.",
+        "Intervenția relevantă a fost pe 9 decembrie, la un autotren alimentat cu GNL (gaz natural lichefiat), care a luat foc pe DN7, în Bujoreni. Au mers trei autospeciale de stingere, o ambulanță SAJ și echipajul CBRN. Acesta a găsit emisii de gaz, dar fără pericol de explozie, iar incendiul a fost localizat la scurt timp după sosirea pompierilor și lichidat.",
+        "Au ars capul tractor (100%), semiremorca (90%) și 4 paleți de covorașe de cauciuc, iar 32 de containere cu piese auto s-au degradat. Cauza probabilă este un scurtcircuit electric, spune ISU. Șoferul, care acuza dureri la membrele inferioare, a fost dus la UPU Vâlcea pentru investigații.",
+        "Pompierii recomandă verificarea periodică a instalației electrice și a sistemelor de încălzire și ventilație ale vehiculului, plus un stingător în termen de valabilitate, la îndemână. Dacă apar fum sau flăcări, șoferii trebuie să tragă pe dreapta în siguranță, să oprească motorul, să coboare pasagerii și să sune la 112, fără să ridice capota și fără să se întoarcă după obiecte."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — comunicatul „Misiunile pompierilor vâlceni în ultimele 48 de ore”",
+          "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-48-de-ore-886",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-bujoreni-incendiu-autotren-dn7-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000015,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/bujoreni-incendiu-autotren-dn7-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-11T20:03:40+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/48a57ab0-4020-4639-bd57-8021d6a47429.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/48a57ab0-4020-4639-bd57-8021d6a47429.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-48-de-ore-886",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "bujoreni-incendiu-autotren-dn7-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "transalpina-voineasa-circulatie-iarna-decembrie-2026",
       "section": "MOBILITATE",
@@ -425,9 +466,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valea-oltului-dn7-opriri-plase-versanti-16-noiembrie/",
       "editorial_product": "PE SCURT",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-11-17T22:54:47+02:00"
     },
     {
@@ -4107,6 +4148,7 @@
     }
   ],
   "current_story_ids": [
+    "bujoreni-incendiu-autotren-dn7-decembrie-2026",
     "transalpina-voineasa-circulatie-iarna-decembrie-2026",
     "parcul-capela-contract-executie-semnat-decembrie-2026",
     "danicei-impozite-locale-neschimbate-2027",
@@ -4117,10 +4159,10 @@
     "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
     "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
-    "horezu-aida-frigura-lutul-din-dealul-ulmetului",
-    "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie"
+    "horezu-aida-frigura-lutul-din-dealul-ulmetului"
   ],
   "archive_story_ids": [
+    "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
     "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
     "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
     "ramnicu-piata-volanta-nord-program-noiembrie-2026",
