@@ -115,9 +115,11 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT)
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
         return None
     text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
-    for f in lista:
-        if not any(c.lower() in text for c in f.get('cuvinte', [])):
-            continue
+    # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume, iar
+    # orașul-reședință (pomenit în aproape orice știre) doar la urmă.
+    potrivite = [f for f in lista if any(c.lower() in text for c in f.get('cuvinte', []))]
+    potrivite.sort(key=lambda f: (bool(f.get('general')), not f.get('fisier')))
+    for f in potrivite:
         try:
             date = (ROOT / f['fisier']).read_bytes() if f.get('fisier') else descarca(f['url'])
         except Exception:

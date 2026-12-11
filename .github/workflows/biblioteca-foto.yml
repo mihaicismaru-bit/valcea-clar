@@ -1,0 +1,30 @@
+name: Redacție — biblioteca de fotografii
+
+# Completează editorial/foto_context.json cu fotografii libere de drepturi din
+# Wikimedia Commons (câte una pe localitate din Vâlcea) și urcă rezultatul pe
+# ramura `biblioteca-foto-auto`, ca să fie verificat într-un pull request.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  biblioteca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/biblioteca_foto.py
+      - name: Urcă rezultatul
+        run: |
+          set -euo pipefail
+          git config user.name 'valcea-clar-bot'
+          git config user.email 'valcea-clar-bot@users.noreply.github.com'
+          git checkout -B biblioteca-foto-auto
+          git add editorial/foto_context.json
+          git commit -q -m 'Biblioteca de fotografii: localități din Vâlcea (Wikimedia Commons)' || exit 0
+          git push -f origin biblioteca-foto-auto
