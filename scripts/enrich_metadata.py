@@ -15,6 +15,47 @@ SITE = "https://valceaclar.ro"
 PREVIEW = os.getenv("VALCEA_CLAR_PREVIEW", "") == "1"
 START = "<!-- VC_METADATA_START -->"
 END = "<!-- VC_METADATA_END -->"
+ANALYTICS_MARK = "<!-- VC_STATISTICI -->"
+CF_TOKEN_RE = re.compile(r"^[0-9a-f]{32}$")
+
+
+def analytics_token() -> str:
+    """Cloudflare Web Analytics token from content/site.json (public, not a secret).
+
+    Empty means statistics are off. The token is visible in every page's HTML by
+    design, so it lives in the repo and not in a GitHub secret.
+    """
+    try:
+        site = json.loads((CONTENT / "site.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    token = str((site.get("statistici") or {}).get("cloudflare_token") or "").strip().lower()
+    if token and not CF_TOKEN_RE.match(token):
+        raise SystemExit("Metadata enrichment refused: statistici.cloudflare_token is not a 32-char hex token")
+    return token
+
+
+def add_analytics() -> int:
+    """Add the cookieless Cloudflare Web Analytics beacon to every real page.
+
+    Skipped in preview builds and on redirect stubs. Returns pages tagged.
+    """
+    token = analytics_token()
+    if PREVIEW or not token:
+        return 0
+    snippet = (
+        ANALYTICS_MARK
+        + "<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+        + f"data-cf-beacon='{{\"token\": \"{token}\"}}'></script>"
+    )
+    tagged = 0
+    for page in OUT.rglob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        if ANALYTICS_MARK in text or 'http-equiv="refresh"' in text or "</body>" not in text:
+            continue
+        page.write_text(text.replace("</body>", snippet + "\n</body>", 1), encoding="utf-8")
+        tagged += 1
+    return tagged
 
 # Product URLs are durable navigation/indexing surfaces, not a reflection of
 # whether the current live story set happens to contain that format. Keeping
@@ -261,9 +302,11 @@ def main() -> int:
         enrich_article(page, article)
         enriched += 1
     created_routes = ensure_durable_product_routes()
+    analytics_pages = add_analytics()
     print(
         f"METADATA PASS: homepage + {enriched} NewsArticle pages enriched; "
-        f"image_pages={image_enriched}; durable_product_routes_created={created_routes}; preview={PREVIEW}."
+        f"image_pages={image_enriched}; durable_product_routes_created={created_routes}; "
+        f"analytics_pages={analytics_pages}; preview={PREVIEW}."
     )
     return 0
 
