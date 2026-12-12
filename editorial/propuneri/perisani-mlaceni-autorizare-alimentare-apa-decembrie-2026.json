@@ -1,0 +1,60 @@
+{
+ "articol": {
+  "id": "perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026",
+  "section": "UTIL",
+  "headline": "Perișani și Mlăceni: Apavil depune documentația pentru autorizarea rețelei de apă",
+  "dek": "Apavil va depune documentația tehnică pentru autorizarea sistemului public de apă potabilă din comuna Perișani–Mlăceni. Publicul poate trimite observații la Direcția Județeană de Mediu Vâlcea.",
+  "paragraphs": [
+   "Apavil SA va depune documentația tehnică pentru autorizarea sistemului public de alimentare cu apă potabilă al comunei Perișani–Mlăceni, potrivit unui anunț public din 10 decembrie. Anunțul a fost publicat de Opinia Vâlcea.",
+   "Informații suplimentare se pot obține la sediul Direcției Județene de Mediu Vâlcea, de pe strada Remus Bellu nr. 6, din Râmnicu Vâlcea. Programul este de luni până vineri, între 9:00 și 14:00.",
+   "Observațiile publicului se primesc zilnic la sediul Direcției Județene de Mediu Vâlcea, pe toată durata procedurii de autorizare. Anunțul nu precizează când se încheie procedura."
+  ],
+  "sources": [
+   {
+    "name": "Opinia Vâlcea — anunț public privind autorizarea sistemului de alimentare cu apă Perișani–Mlăceni, 10 decembrie",
+    "url": "https://www.opiniavl.ro/2026/12/10/anunt-public-privind-autorizarea-sistemului-de-alimentare-cu-apa-comuna-perisani-mlaceni/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Apavil va depune documentația pentru autorizarea sistemului de apă potabilă din comuna Perișani–Mlăceni. Observațiile publicului se primesc la sediul Direcției Județene de Mediu Vâlcea, pe toată durata procedurii.",
+  "instagram": "Apavil va depune documentația tehnică pentru autorizarea sistemului public de apă potabilă din Perișani–Mlăceni. Informații se obțin la Direcția Județeană de Mediu Vâlcea, luni–vineri, între 9:00 și 14:00. Observațiile publicului se primesc zilnic, pe toată durata procedurii. Link în bio. #valcea #perisani"
+ },
+ "redactie": {
+  "element_id": "a339e56ccf0d",
+  "sursa": "opinia-valcea",
+  "sursa_url": "https://www.opiniavl.ro/2026/12/10/anunt-public-privind-autorizarea-sistemului-de-alimentare-cu-apa-comuna-perisani-mlaceni/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Anunțul a fost publicat de Opinia Vâlcea.",
+     "problema": "Sursa este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să citeze explicit ziarul și să treacă pe la redactor. Anunțul este al Apavil, publicat de Opinia Vâlcea, iar documentul oficial nu este linkat."
+    },
+    {
+     "fragment": "Publicul poate trimite observații la Direcția Județeană de Mediu Vâlcea.",
+     "problema": "Sursa spune că observațiile se primesc la sediul DJM Vâlcea. Formularea „trimite” sugerează și alte canale (poștă, e-mail), care nu apar în sursă."
+    },
+    {
+     "fragment": "Observațiile publicului se primesc zilnic la sediul Direcției Județene de Mediu Vâlcea",
+     "problema": "Fidel sursei, dar neclar pentru cititor: sursa nu precizează orele pentru observații, iar programul de 9:00–14:00 (luni–vineri) e dat doar pentru informații suplimentare. „Zilnic” și programul L–V pot părea contradictorii și nu sunt explicate."
+    },
+    {
+     "fragment": "Apavil va depune documentația tehnică",
+     "problema": "Titlul spune „depune”, iar corpul „va depune”. Sursa nu spune când se depune documentația, iar articolul nu menționează această lipsă."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele de bază (Apavil, Perișani–Mlăceni, adresa DJM, programul 9:00–14:00 L–V, anunțul din 10 decembrie) corespund sursei. Sursa este însă un ziar local (T2), deci articolul trebuie să treacă pe la redactor. Sunt necesare mici clarificări: „trimite” față de „primesc la sediu”, programul față de „zilnic”, momentul depunerii documentației."
+  },
+  "scris": "2026-12-12T20:59:41+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
