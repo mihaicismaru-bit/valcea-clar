@@ -3,6 +3,9 @@
   "domain": "valceaclar.ro",
   "tagline": "Ce se întâmplă. Ce știm. Ce contează.",
   "email": "redactie@valceaclar.ro",
+  "statistici": {
+    "cloudflare_token": ""
+  },
   "nav": [
     [
       "Acasă",
