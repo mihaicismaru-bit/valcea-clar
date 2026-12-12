@@ -1,0 +1,61 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Râmnicu Vâlcea: Caravana Colindelor ajunge marți la Catedrala Ostroveni",
+  "dek": "Marți, 15 decembrie, de la 16:00, în parcarea Catedralei din Ostroveni are loc un spectacol de colinde. Se strâng daruri pentru familii defavorizate.",
+  "paragraphs": [
+   "Caravana Colindelor „România Dăruiește” ajunge marți, 15 decembrie, la Râmnicu Vâlcea. Este o campanie caritabilă națională, dedicată sprijinirii familiilor aflate în nevoie prin donații, potrivit Se întâmplă în Vâlcea.",
+   "De la 16:00, în parcarea de la Catedrala din Ostroveni, are loc un spectacol de colinde tradiționale românești. Râmnicu Vâlcea este una dintre cele 12 opriri ale traseului, alături de Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
+   "Între 16:00 și 21:00, cei care vor să doneze pot aduce haine și jucării, în stare cât mai bună, și alimente neperisabile. Darurile se ambalează, iar prin colaborare cu organizații neguvernamentale din oraș vor ajunge la familii defavorizate din Vâlcea.",
+   "Campania își propune să ajute peste 10.000 de români de sărbători. Mai multe detalii sunt pe site-ul romaniaestitu.ro, potrivit sursei."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre Caravana Colindelor „România Dăruiește”",
+    "url": "https://seintamplainvalcea.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-in-parcarea-de-langa-catedrala-ostroveni/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Marți, 15 decembrie, Caravana Colindelor „România Dăruiește” oprește la Râmnicu Vâlcea. De la 16:00, în parcarea Catedralei din Ostroveni, are loc un spectacol de colinde, iar între 16:00 și 21:00 se strâng haine, jucării și alimente neperisabile pentru familii defavorizate.",
+  "instagram": "Marți, 15 decembrie, Caravana Colindelor „România Dăruiește” ajunge la Râmnicu Vâlcea. Spectacolul de colinde începe la 16:00, în parcarea Catedralei din Ostroveni. Între 16:00 și 21:00 se primesc haine, jucării și alimente neperisabile pentru familii defavorizate. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "86bb29d64869",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-in-parcarea-de-langa-catedrala-ostroveni/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Râmnicu Vâlcea este una dintre cele 12 opriri ale traseului, alături de Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
+     "problema": "Sursa spune că traseul are opriri în 12 orașe, printre care Timișoara, Arad, Oradea, Cluj Napoca, Pitești sau București. Nu spune că Râmnicu Vâlcea este una dintre cele 12 și nici că lista e completă. Formularea articolului e o deducție, dar rezonabilă; Pitești figurează în sursă, deci enumerarea e corectă."
+    },
+    {
+     "fragment": "https://seintamplainvalcea.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-in-parcarea-de-langa-catedrala-ostroveni/",
+     "problema": "Sursa este presă locală (T2), nu un document oficial. Conform ghidului, un articol bazat doar pe alt ziar trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "Mai multe detalii sunt pe site-ul romaniaestitu.ro, potrivit sursei.",
+     "problema": "Atribuirea este corectă, dar e a patra oară când articolul se sprijină pe sursă fără a numi organizatorul. Sursa nu precizează cine organizează caravana, iar articolul nu spune explicit că organizatorul nu a fost indicat."
+    },
+    {
+     "fragment": "Se strâng daruri pentru familii defavorizate.",
+     "problema": "Sursa spune că darurile vor ajunge la familii defavorizate prin colaborare cu ONG-uri din oraș. Dekul prezintă ca sigur ceva ce sursa descrie la viitor, fără a atribui."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Conținutul factual (data, ora, locul, intervalul de donații, tipurile de daruri, cele 10.000 de persoane) corespunde sursei. Singura sursă este însă un ziar local (T2), deci conform ghidului articolul trece obligatoriu pe la redactor. Mai există mici imprecizii de atribuire în dek și la lista opririlor."
+  },
+  "scris": "2026-12-12T09:54:23+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
