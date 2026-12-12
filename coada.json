@@ -1648,7 +1648,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "20e86140a2c5",
    "e_stire": true,
@@ -1656,7 +1656,8 @@
    "risc": "persoane",
    "prioritate": "2",
    "motiv": "Subiect social despre persoane fără adăpost în nopți geroase; implică persoane vulnerabile și sursă T2, deci redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/109"
  },
  {
   "id": "86bb29d64869",
@@ -1668,7 +1669,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "86bb29d64869",
    "e_stire": true,
@@ -1676,7 +1677,8 @@
    "risc": "serviciu",
    "prioritate": "2",
    "motiv": "Eveniment public cu dată și loc în Râmnicu Vâlcea (campania Caravana Colindelor, marți 15 decembrie); util pentru cititori, sursă T2."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/110"
  },
  {
   "id": "b3f86355cee5",
@@ -2648,7 +2650,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T09:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d68002e957e2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Fabrica din județul vecin, nu din Vâlcea; sursă T2 de presă, nu document oficial; nu privește județul."
+  }
  },
  {
   "id": "aa2aa17c133b",
@@ -2660,7 +2670,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T09:52:44+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "aa2aa17c133b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Incendiu la o locuință din Vlădești, Vâlcea, casă distrusă complet; relatare de presă T2 cu victime sau cauze neconfirmate, necesită verificare la ISU Vâlcea și redactor pentru atingerea persoanelor."
+  }
  },
  {
   "id": "d3a839b24556",
@@ -2672,6 +2690,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-12T09:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d3a839b24556",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Necrolog al unui artist fără legătură cu județul Vâlcea; sursă T2 din Craiova, nu se publică în fluxul automat."
+  }
  }
 ]
