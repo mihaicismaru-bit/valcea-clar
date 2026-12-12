@@ -45,7 +45,7 @@ def add_analytics() -> int:
         return 0
     snippet = (
         ANALYTICS_MARK
-        + "<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+        + "<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
         + f"data-cf-beacon='{{\"token\": \"{token}\"}}'></script>"
     )
     tagged = 0
