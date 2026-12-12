@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
+  "section": "EDUCAȚIE",
+  "headline": "Vâlcea: profesorii recuperează sumele restante pentru navetă",
+  "dek": "Sindicatul din învățământ spune că la Bălcești și Horezu recuperarea banilor pentru naveta cadrelor didactice se află în etape diferite.",
+  "paragraphs": [
+   "Sindicatul Personalului din Învățământul Preuniversitar Vâlcea semnalează restanțe la decontul transportului cadrelor didactice în mai multe localități, potrivit Radio România Oltenia-Craiova.",
+   "În cazul Bălcești, sindicatul a obținut o soluție favorabilă în primă instanță, spune liderul sindical. Dosarul este acum la Curtea de Apel.",
+   "La Horezu, pentru sumele solicitate pentru perioada 2022–2025 a început o procedură de executare silită, potrivit sindicatului.",
+   "Cele două demersuri nu se află în aceeași etapă. Sursa precizează că plata efectivă nu este confirmată prin simpla deschidere a procedurii."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — „Profesorii din Vâlcea urmăresc recuperarea sumelor restante pentru navetă”, 11 decembrie",
+    "url": "https://www.radiooltenia.ro/profesorii-din-valcea-urmaresc-recuperarea-sumelor-restante-pentru-naveta/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Sindicatul din învățământul preuniversitar Vâlcea semnalează restanțe la decontul navetei profesorilor. La Bălcești dosarul este la Curtea de Apel, iar la Horezu a început executarea silită, potrivit sindicatului.",
+  "instagram": "Restanțe la decontul navetei pentru profesorii din Vâlcea. La Bălcești, dosarul este la Curtea de Apel, iar la Horezu a început executarea silită pentru sumele din 2022–2025, spune sindicatul. Plata nu este confirmată încă. Link în bio. #valcea #horezu #balcesti"
+ },
+ "redactie": {
+  "element_id": "2be77bb040ae",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/profesorii-din-valcea-urmaresc-recuperarea-sumelor-restante-pentru-naveta/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Vâlcea: profesorii recuperează sumele restante pentru navetă",
+     "problema": "Titlul spune că profesorii „recuperează” sumele, dar sursa spune doar că le „urmăresc”. Plata efectivă nu este confirmată, deci titlul induce în eroare. Mai are și sub 50 de caractere (aprox. 61 e ok) dar nu indică locul concret (Bălcești, Horezu) și faptul real."
+    },
+    {
+     "fragment": "Sindicatul din învățământ spune că la Bălcești și Horezu recuperarea banilor pentru naveta cadrelor didactice se află în etape diferite.",
+     "problema": "Dek-ul nu spune cine e afectat și ce schimbă știrea pentru cititor. Reia aproape textual subtitlul sursei."
+    },
+    {
+     "fragment": "Sursa precizează că plata efectivă nu este confirmată prin simpla deschidere a procedurii.",
+     "problema": "Afirmația apare în articolul Radio România Oltenia-Craiova ca observație a redactorului ziarului, nu a sindicatului. Prezentarea e corectă ca atribuire, dar „Cele două demersuri nu se află în aceeași etapă” e interpretare a ziarului, neatribuită clar."
+    },
+    {
+     "fragment": "\"tier\": \"T2\"",
+     "problema": "Singura sursă este un alt ziar (T2). Ghidul cere ca știrea să citeze explicit sursa în text și să treacă pe la redactor. Textul citează Radio România Oltenia doar în primul paragraf, iar articolul nu a căutat un document oficial."
+    },
+    {
+     "fragment": "În cazul Bălcești, sindicatul a obținut o soluție favorabilă în primă instanță, spune liderul sindical.",
+     "problema": "Sursa nu precizează despre ce Bălcești e vorba (localitate/primărie) și nici cine e debitorul. Articolul nu menționează ce nu se știe: sumele, debitorii, termenele."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din corp se regăsesc în sursă, dar titlul („recuperează”) sugerează o recuperare efectivă pe care sursa o neagă, iar dek-ul nu spune ce contează pentru cititor. Sursa este o publicație de presă (T2), deci articolul trebuie să treacă pe la redactor conform ghidului."
+  },
+  "scris": "2026-12-12T05:54:20+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
