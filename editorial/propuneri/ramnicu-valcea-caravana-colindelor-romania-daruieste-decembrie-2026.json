@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Râmnicu Vâlcea: Caravana Colindelor ajunge marți la Catedrala Ostroveni",
+  "dek": "Marți, 15 decembrie, de la 16:00, în parcarea Catedralei din Ostroveni are loc un spectacol de colinde. Se strâng haine, jucării și alimente pentru familii în nevoie.",
+  "paragraphs": [
+   "Caravana Colindelor „România Dăruiește”, o campanie caritabilă națională, ajunge marți, 15 decembrie, la Râmnicu Vâlcea. Spectacolul de colinde tradiționale începe la 16:00, în parcarea de la Catedrala din Ostroveni.",
+   "Vâlcea este una dintre cele 12 opriri ale traseului, alături de orașe precum Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
+   "Între 16:00 și 21:00, cei care vor să doneze pot aduce haine și jucării, în stare cât mai bună, și alimente neperisabile. Darurile sunt ambalate ca cadouri.",
+   "Potrivit sursei, cadourile vor ajunge, printr-o colaborare cu organizații neguvernamentale din oraș, la familii defavorizate din Vâlcea. Campania își propune să ajute peste 10.000 de oameni de sărbători, iar detalii sunt pe romaniaestitu.ro, spune Opinia Vâlcea."
+  ],
+  "sources": [
+   {
+    "name": "Opinia Vâlcea — articolul din 11 decembrie despre Caravana Colindelor „România Dăruiește”",
+    "url": "https://www.opiniavl.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-marti-15-decembrie-in-parcarea-de-langa-catedrala-ostroveni/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Marți, 15 decembrie, Caravana Colindelor „România Dăruiește” ajunge la Râmnicu Vâlcea. De la 16:00, în parcarea Catedralei din Ostroveni, are loc un spectacol de colinde, iar între 16:00 și 21:00 se primesc haine, jucării și alimente neperisabile pentru familii în nevoie.",
+  "instagram": "Caravana Colindelor „România Dăruiește” vine marți, 15 decembrie, la Râmnicu Vâlcea. Spectacolul de colinde începe la 16:00, în parcarea Catedralei din Ostroveni. Între 16:00 și 21:00 se strâng haine, jucării și alimente neperisabile pentru familii defavorizate. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "a7f9c393d1e8",
+  "sursa": "opinia-valcea",
+  "sursa_url": "https://www.opiniavl.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-marti-15-decembrie-in-parcarea-de-langa-catedrala-ostroveni/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Vâlcea este una dintre cele 12 opriri ale traseului, alături de orașe precum Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
+     "problema": "Sursa spune că traseul are opriri în 12 orașe, printre care Timișoara, Arad, Oradea, Cluj Napoca, Pitești sau București. Nu spune explicit că Vâlcea este una dintre cele 12 opriri, deși se poate deduce. Formularea e ușor diferită față de sursă."
+    },
+    {
+     "fragment": "Potrivit sursei, cadourile vor ajunge, printr-o colaborare cu organizații neguvernamentale din oraș, la familii defavorizate din Vâlcea.",
+     "problema": "Sursa spune că darurile ajung la familii defavorizate de vâlceni, nu \"din Vâlcea\", iar formularea \"Potrivit sursei\" e vagă. Ghidul cere atribuire clară, adică numele ziarului, \"potrivit Opiniei Vâlcea\"."
+    },
+    {
+     "fragment": "Între 16:00 și 21:00, cei care vor să doneze pot aduce haine și jucării, în stare cât mai bună, și alimente neperisabile. Darurile sunt ambalate ca cadouri.",
+     "problema": "Sursa spune că donatorii sunt așteptați să aducă alimente neperisabile ambalate în cadouri. Articolul transformă cerința către donatori într-o afirmație generală, că darurile sunt ambalate ca cadouri, ceea ce schimbă sensul."
+    },
+    {
+     "fragment": "Sursa unică este Opinia Vâlcea (T2), un ziar local",
+     "problema": "Sursa este presă locală (T2), nu document oficial. Conform ghidului, articolul trebuie citat explicit și trece obligatoriu pe la redactor. Atribuirea apare doar la final, nu pe tot textul. Nu s-a căutat comunicatul organizatorilor."
+    },
+    {
+     "fragment": "Marți, 15 decembrie, de la 16:00",
+     "problema": "Sursa folosește ora 16.00, iar articolul 16:00, conform ghidului, ceea ce este corect. Sursa nu menționează un an, dar data URL-ului arată 2026, iar 15 decembrie 2026 este într-adevăr marți, deci nu este problemă de fond."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Singura sursă este un ziar local (T2), deci articolul trece obligatoriu pe la redactor. Faptele principale (data, ora, locul, ce se donează, cele 12 orașe, peste 10.000 de oameni) corespund sursei. Sunt mici nepotriviri de formulare și atribuire: ambalarea ca cadouri e prezentată ca regulă generală, iar \"potrivit sursei\" ar trebui înlocuit cu numele ziarului."
+  },
+  "scris": "2026-12-12T13:54:41+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
