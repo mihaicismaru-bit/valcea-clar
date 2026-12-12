@@ -1,9 +1,238 @@
 {
-  "updated_local": "2026-12-11T20:03:40+02:00",
+  "updated_local": "2026-12-12T11:58:13+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Vâlcea: întâlnire despre comasarea voluntară a localităților",
+      "dek": "Prefectul Mihai Oprea a organizat miercuri, 9 decembrie, la Consiliul Județean, o întâlnire despre reorganizarea administrației locale. Au participat 89 de primari.",
+      "paragraphs": [
+        "Miercuri, 9 decembrie, în sala mare a Consiliului Județean Vâlcea a avut loc o întâlnire de lucru despre reforma administrativ-teritorială și reorganizarea administrației publice locale din județ, potrivit Opiniei Vâlcea. Întâlnirea a fost organizată de prefectul Mihai Oprea.",
+        "Printre invitați s-au aflat europarlamentarul Claudiu Manda, ministrul Investițiilor și Proiectelor Europene Alexandru Mihai Vigiu, secretarii de stat Silviu Macovei (Ministerul Afacerilor Interne) și Aurel Dragoș Draghescu (Ministerul Dezvoltării), precum și Constantin Rădulescu, președintele Consiliului Județean, și Mircia Gutău, primarul Râmnicu Vâlcea. Au mai participat structuri asociative și specialiști.",
+        "Potrivit sursei, prefectul a spus că la Ministerul Dezvoltării a fost constituit un grup de lucru pentru această măsură, iar în fiecare județ au fost create subgrupuri de lucru. S-au discutat pozițiile, oportunitățile și implicațiile unei eventuale comasări voluntare, plus măsurile de sprijin avute în vedere.",
+        "După dezbaterea cu cei 89 de primari prezenți a avut loc o conferință de presă. Sursa nu spune ce măsuri concrete de sprijin au fost prezentate și nu dă detalii despre eventuale comasări în Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — articolul din 9 decembrie despre întâlnirea de lucru privind reforma administrativ-teritorială",
+          "url": "https://www.opiniavl.ro/2026/12/09/intalnire-de-lucru-dedicata-reformei-administrativ-teritoriale-si-perspectivelor-de-reorganizare-a-administratiei-publice-locale-la-nivelul-judetului-valcea/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000021,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-12T11:58:13+02:00",
+      "image_cautat": "2026-12-12"
+    },
+    {
+      "id": "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
+      "section": "EDUCAȚIE",
+      "headline": "Vâlcea: profesorii recuperează sumele restante pentru navetă",
+      "dek": "Sindicatul din învățământ spune că la Bălcești și Horezu recuperarea banilor pentru naveta cadrelor didactice se află în etape diferite.",
+      "paragraphs": [
+        "Sindicatul Personalului din Învățământul Preuniversitar Vâlcea semnalează restanțe la decontul transportului cadrelor didactice în mai multe localități, potrivit Radio România Oltenia-Craiova.",
+        "În cazul Bălcești, sindicatul a obținut o soluție favorabilă în primă instanță, spune liderul sindical. Dosarul este acum la Curtea de Apel.",
+        "La Horezu, pentru sumele solicitate pentru perioada 2022–2025 a început o procedură de executare silită, potrivit sindicatului.",
+        "Cele două demersuri nu se află în aceeași etapă. Sursa precizează că plata efectivă nu este confirmată prin simpla deschidere a procedurii."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Profesorii din Vâlcea urmăresc recuperarea sumelor restante pentru navetă”, 11 decembrie",
+          "url": "https://www.radiooltenia.ro/profesorii-din-valcea-urmaresc-recuperarea-sumelor-restante-pentru-naveta/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000020,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-12T11:58:13+02:00",
+      "image_caption": "Foto de context: Bălcești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Biserica_%22_Sfin%C8%9Bii_Voievozi_Mihail_%C8%99i_Gavriil_%22_din_Ora%C8%99ul_B%C4%83lce%C8%99ti,_Jude%C8%9Bul_V%C3%A2lcea.jpg",
+      "image_credit": "GeorgiaD / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Râmnicu Vâlcea: pompierii caută persoane fără adăpost pe timp de ger",
+      "dek": "ISU Vâlcea a făcut nouă misiuni de recunoaștere în cinci localități și nu a găsit pe nimeni. Un ziar local arată o locuință improvizată în zona Pieței Nord.",
+      "paragraphs": [
+        "Echipajele ISU Vâlcea caută și identifică persoane fără adăpost de când a început frigul, pentru a preveni situațiile în care acestea ar ajunge în pericol din cauza temperaturilor scăzute. Potrivit Se întâmplă în Vâlcea, pompierii au făcut în ultimele zile nouă misiuni de recunoaștere în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi.",
+        "Potrivit informațiilor citate de publicație, în urma acestor acțiuni nu a fost identificată nicio persoană fără adăpost.",
+        "Publicația spune că, în dimineața de 11 decembrie, a fotografiat în zona Pieței Nord din Râmnicu Vâlcea un loc de dormit amenajat lângă o ghenă de gunoi, din cartoane, pături și materiale textile. Autorul textului scrie că a văzut acolo, în fiecare dimineață, oameni care ies din culcușuri improvizate, și se întreabă unde și cum sunt făcute căutările.",
+        "Articolul nu precizează ce zone au verificat pompierii și nu include un răspuns al ISU Vâlcea sau al altei autorități. Informațiile despre misiuni nu provin dintr-un comunicat oficial pe care să îl fi consultat redacția, așa că provin doar din relatarea publicației."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre persoanele fără adăpost",
+          "url": "https://seintamplainvalcea.ro/2026/12/11/foto-oamenii-strazii-invizibili-pentru-autoritati-in-ramnicu-valcea-noptile-geroase-ii-gasesc-tot-pe-strada/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000019,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-12T11:58:13+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Râmnicu Vâlcea: Caravana Colindelor ajunge marți la Catedrala Ostroveni",
+      "dek": "Marți, 15 decembrie, de la 16:00, în parcarea Catedralei din Ostroveni are loc un spectacol de colinde. Se strâng daruri pentru familii defavorizate.",
+      "paragraphs": [
+        "Caravana Colindelor „România Dăruiește” ajunge marți, 15 decembrie, la Râmnicu Vâlcea. Este o campanie caritabilă națională, dedicată sprijinirii familiilor aflate în nevoie prin donații, potrivit Se întâmplă în Vâlcea.",
+        "De la 16:00, în parcarea de la Catedrala din Ostroveni, are loc un spectacol de colinde tradiționale românești. Râmnicu Vâlcea este una dintre cele 12 opriri ale traseului, alături de Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
+        "Între 16:00 și 21:00, cei care vor să doneze pot aduce haine și jucării, în stare cât mai bună, și alimente neperisabile. Darurile se ambalează, iar prin colaborare cu organizații neguvernamentale din oraș vor ajunge la familii defavorizate din Vâlcea.",
+        "Campania își propune să ajute peste 10.000 de români de sărbători. Mai multe detalii sunt pe site-ul romaniaestitu.ro, potrivit sursei."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre Caravana Colindelor „România Dăruiește”",
+          "url": "https://seintamplainvalcea.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-in-parcarea-de-langa-catedrala-ostroveni/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026.jpg",
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000018,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-12T11:58:13+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Drăgășani și Horezu: 7 amenzi de 19.000 de lei la controale în comerț",
+      "dek": "Polițiștii au verificat 12 operatori economici din Drăgășani și Horezu, pe 10 decembrie. Abaterile au vizat mai ales aparatele de marcat fiscale.",
+      "paragraphs": [
+        "Polițiștii Serviciului de Investigare a Criminalității Economice Vâlcea au verificat 12 operatori economici din Drăgășani și Horezu. Acțiunea a avut loc pe 10 decembrie, între 11:00 și 15:00, pentru prevenirea și combaterea evaziunii fiscale.",
+        "La controale a participat un reprezentant al Direcției Sanitare Veterinare și pentru Siguranța Alimentelor Vâlcea. Verificările au vizat comercianții de produse alimentare, cu accent pe obligațiile fiscale și pe normele sanitar-veterinare privind vânzarea cărnii și a produselor din carne.",
+        "Au fost aplicate șapte amenzi, în valoare totală de 19.000 de lei. Abaterile au vizat, în principal, nerespectarea obligației de a folosi aparate de marcat electronice fiscale.",
+        "IPJ Vâlcea transmite că polițiștii vor continua verificările și în perioada următoare. Informațiile sunt preluate din relatarea publicației Se întâmplă în Vâlcea, care citează comunicatul IPJ Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre controalele la comercianții din Drăgășani și Horezu",
+          "url": "https://seintamplainvalcea.ro/2026/12/11/controale-la-comerciantii-de-produse-alimentare-din-dragasani-si-horezu-amenzi-de-19-000-de-lei/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-dragasani-horezu-controale-comercianti-alimentare-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000017,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dragasani-horezu-controale-comercianti-alimentare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-12T11:58:13+02:00",
+      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
+      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "bujoreni-focuri-avertisment-dn7-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Bujoreni: polițiștii au tras focuri de avertisment după o urmărire pe DN 7",
+      "dek": "IPJ Vâlcea spune că intervenția a pornit de la sesizarea unui furt de autoturism din Golești. Doi bărbați din Sălaj au fost imobilizați.",
+      "paragraphs": [
+        "Polițiștii au tras trei focuri de avertisment în plan vertical în timpul unei intervenții pe DN 7, la Bujoreni, potrivit IPJ Vâlcea, citat de Se întâmplă în Vâlcea.",
+        "Incidentul a început după o sesizare prin 112 despre un autoturism sustras din Golești, care se îndrepta spre Râmnicu Vâlcea. Șoferul nu a oprit la semnalul polițiștilor și a fost urmărit. În zona de nord a municipiului, mașina a intrat în coliziune cu un autocamion.",
+        "Cele două persoane din autoturism au încercat să fugă. Au fost imobilizate și identificate: doi bărbați de 28 și 30 de ani, ambii din județul Sălaj.",
+        "Potrivit IPJ Vâlcea, polițiștii continuă cercetările pentru stabilirea tuturor împrejurărilor și dispunerea măsurilor legale. Relatările inițiale ale unor martori vorbeau despre suspiciunea de deținere de droguri, dar nu există informații oficiale care să o confirme."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul despre focurile de armă de pe DN 7, la Bujoreni (citează comunicatul IPJ Vâlcea)",
+          "url": "https://seintamplainvalcea.ro/2026/12/10/foto-video-focuri-de-arma-pe-dn-7-la-bujoreni-un-barbat-ar-fi-fost-prins-in-trafic-si-incatusat/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-bujoreni-focuri-avertisment-dn7-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000016,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/bujoreni-focuri-avertisment-dn7-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-12T11:58:13+02:00",
+      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "bujoreni-focuri-avertisment-dn7-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "bujoreni-incendiu-autotren-dn7-decembrie-2026",
       "section": "URGENȚE",
@@ -260,9 +489,9 @@
       "priority": 2000009,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-10T21:05:41+02:00",
       "image_cautat": "2026-12-11"
     },
@@ -294,9 +523,9 @@
       "priority": 2000008,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/best-of-vienna-filarmonica-valcea-14-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-10T21:05:13+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -334,9 +563,9 @@
       "priority": 2000007,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/pompieri-valceni-74-misiuni-48-ore-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-10T18:54:23+02:00",
       "image_cautat": "2026-12-11"
     },
@@ -364,9 +593,9 @@
       "priority": 2000006,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/incendiu-autotren-gnl-dn7-bujoreni-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-10T18:53:44+02:00",
       "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
@@ -408,9 +637,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/cine-plateste-caldura-ramnicului-noiembrie-2026/",
       "editorial_product": "CLARIFICĂM",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-11-17T22:54:47+02:00"
     },
     {
@@ -435,9 +664,9 @@
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/horezu-aida-frigura-lutul-din-dealul-ulmetului/",
       "editorial_product": "PROFIL/OAMENI",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-11-17T22:54:47+02:00"
     },
     {
@@ -4148,20 +4377,26 @@
     }
   ],
   "current_story_ids": [
+    "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
+    "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
+    "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
+    "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
+    "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
+    "bujoreni-focuri-avertisment-dn7-decembrie-2026",
     "bujoreni-incendiu-autotren-dn7-decembrie-2026",
     "transalpina-voineasa-circulatie-iarna-decembrie-2026",
     "parcul-capela-contract-executie-semnat-decembrie-2026",
     "danicei-impozite-locale-neschimbate-2027",
     "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
-    "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
+    "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026"
+  ],
+  "archive_story_ids": [
     "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
     "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
     "pompieri-valceni-74-misiuni-48-ore-decembrie-2026",
     "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
-    "horezu-aida-frigura-lutul-din-dealul-ulmetului"
-  ],
-  "archive_story_ids": [
+    "horezu-aida-frigura-lutul-din-dealul-ulmetului",
     "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
     "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
     "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
