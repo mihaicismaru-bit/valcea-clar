@@ -1730,7 +1730,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "a7f9c393d1e8",
    "e_stire": true,
@@ -1738,7 +1738,8 @@
    "risc": "serviciu",
    "prioritate": "2",
    "motiv": "Același eveniment din Râmnicu Vâlcea cu data precizată (marți, 15 decembrie); sursă T2, duplicat al id-ului 86bb29d64869."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/111"
  },
  {
   "id": "501d02c7c34f",
@@ -2670,7 +2671,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T09:52:44+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "aa2aa17c133b",
    "e_stire": true,
@@ -2678,7 +2679,8 @@
    "risc": "persoane",
    "prioritate": "2",
    "motiv": "Incendiu la o locuință din Vlădești, Vâlcea, casă distrusă complet; relatare de presă T2 cu victime sau cauze neconfirmate, necesită verificare la ISU Vâlcea și redactor pentru atingerea persoanelor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/112"
  },
  {
   "id": "d3a839b24556",
@@ -2710,7 +2712,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T13:53:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5cd4529be142",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural util, dar nu are titlu similar în lista publicată; ar fi știre de interes, însă sursa este presă locală T2 și trece pe la redactor, iar linkul e din noiembrie, deci nu e știre nouă pentru acest flux."
+  }
  },
  {
   "id": "bb76319d4a90",
@@ -2722,7 +2732,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T13:53:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bb76319d4a90",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "1",
+   "motiv": "deja acoperit: Bujoreni: polițiștii au tras focuri de avertisment după o urmărire pe DN 7 — nu, nu este același eveniment; incidentul de la Drăgășani (fetiță la spital) este nou, dar implică un minor și sănătatea unei persoane, deci trece pe la redactor și nu se publică automat."
+  }
  },
  {
   "id": "1fb2bb240eb2",
@@ -2734,6 +2752,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T13:53:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1fb2bb240eb2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "1",
+   "motiv": "deja acoperit: Bujoreni: polițiștii au tras focuri de avertisment după o urmărire pe DN 7 — același eveniment, cu persoane arestate pentru tâlhărie; sursă T2, trece pe la redactor."
+  }
  }
 ]
