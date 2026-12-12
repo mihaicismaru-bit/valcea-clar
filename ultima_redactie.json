@@ -1,9 +1,11 @@
 {
- "cand": "2026-12-12T13:54:41+00:00",
- "cost_rulare_usd": 0.0803,
- "cost_luna_usd": 0.5385,
+ "cand": "2026-12-12T17:54:33+00:00",
+ "cost_rulare_usd": 0.1329,
+ "cost_luna_usd": 0.6714,
  "jurnal": [
-  "propus: Râmnicu Vâlcea: Caravana Colindelor ajunge marți la Catedrala Ostroveni → https://github.com/mihaicismaru-bit/valcea-clar/pull/111",
-  "propus: Vlădești: incendiu la o locuință, fără victime, noaptea trecută → https://github.com/mihaicismaru-bit/valcea-clar/pull/112"
+  "respins la scriere: https://cjvalcea.ro/2026/11/27/sedinta-ordinara-27-11-2026/ — Pagina sursă conține doar titlul ședinței ordinare din 27 noiembrie 2026, meniul site-ului și declarația de accesibilitate. Nu apar ordinea de zi, hotărârile adoptate, voturile sau alte informații despre ce s-a decis. Nu există o știre care poate fi scrisă fără a adăuga informații care lipsesc din sursă.",
+  "respins la scriere: https://cjvalcea.ro/2026/11/06/sedinta-extraordinara-6-11-2026/ — Pagina sursă conține doar titlul ședinței extraordinare din 6 noiembrie 2026, meniuri de navigare și declarația de accesibilitate a site-ului. Nu spune ordinea de zi, hotărârile adoptate, ora sau alte informații. Nu există o știre care să poată fi scrisă fără a adăuga date din afara sursei. În plus, ședința a avut loc acum mai bine de o lună.",
+  "propus: Vâlcea: pompierii au făcut 92 de misiuni în 72 de ore, una la Ionești → https://github.com/mihaicismaru-bit/valcea-clar/pull/113",
+  "propus: Vâlcea: 46 de misiuni ale pompierilor în 48 de ore, un incendiu la Șușani → https://github.com/mihaicismaru-bit/valcea-clar/pull/114"
  ]
 }

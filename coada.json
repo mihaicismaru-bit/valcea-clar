@@ -9,7 +9,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "amorsare": true,
   "triere": {
    "id": "9ffcaa4cc5b4",
@@ -18,7 +18,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Convocare a unei ședințe ordinare a Consiliului Județean; hotărârile sunt de interes local, dar ședința e programată, fără urgență, iar textul ține de politică locală, deci trece pe la redactor."
-  }
+  },
+  "motiv": "Pagina sursă conține doar titlul ședinței ordinare din 27 noiembrie 2026, meniul site-ului și declarația de accesibilitate. Nu apar ordinea de zi, hotărârile adoptate, voturile sau alte informații despre ce s-a decis. Nu există o știre care poate fi scrisă fără a adăuga informații care lipsesc din sursă."
  },
  {
   "id": "e6aa3e7b219f",
@@ -30,7 +31,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "amorsare": true,
   "triere": {
    "id": "e6aa3e7b219f",
@@ -39,7 +40,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Anunț al unei ședințe extraordinare din noiembrie, cu date din trecut; relevanța e instituțională și arhivată, iar subiectul politic cere verificare de redactor."
-  }
+  },
+  "motiv": "Pagina sursă conține doar titlul ședinței extraordinare din 6 noiembrie 2026, meniuri de navigare și declarația de accesibilitate a site-ului. Nu spune ordinea de zi, hotărârile adoptate, ora sau alte informații. Nu există o știre care să poată fi scrisă fără a adăuga date din afara sursei. În plus, ședința a avut loc acum mai bine de o lună."
  },
  {
   "id": "14c14a6fa955",
@@ -204,7 +206,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "amorsare": true,
   "triere": {
    "id": "b57bd78cd347",
@@ -213,7 +215,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Bilanț al intervențiilor pompierilor vâlceni în ultimele 72 de ore, util ca informare, dar bilanțul e intern și nu cere grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/113"
  },
  {
   "id": "0a6029649883",
@@ -225,7 +228,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "amorsare": true,
   "triere": {
    "id": "0a6029649883",
@@ -234,7 +237,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Bilanț al intervențiilor din ultimele 48 de ore, versiune mai veche a aceluiași tip de comunicat; util, fără urgență."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/114"
  },
  {
   "id": "d28d069af1aa",
@@ -2772,6 +2776,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T17:52:41+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d7380fcd56b8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Subiect național despre voucherele de vacanță și planurile Guvernului, fără legătură specifică cu județul Vâlcea; sursă T2, nu de pe lista albă."
+  }
  }
 ]
