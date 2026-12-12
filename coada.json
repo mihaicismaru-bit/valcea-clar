@@ -2699,5 +2699,41 @@
    "prioritate": "3",
    "motiv": "Necrolog al unui artist fără legătură cu județul Vâlcea; sursă T2 din Craiova, nu se publică în fluxul automat."
   }
+ },
+ {
+  "id": "5cd4529be142",
+  "sursa": "curierul-de-ramnic",
+  "sursa_nume": "Curierul de Râmnic",
+  "url": "https://curierulderamnic.ro/2026/11/23/ramnicu-valcea-devine-pentru-doua-zile-capitala-literaturii-romane/",
+  "text": "Râmnicu Vâlcea devine, pentru două zile, capitala literaturii române",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T13:53:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "bb76319d4a90",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/12/foto-video-incident-la-casa-de-cultura-din-dragasani-o-fetita-a-ajuns-dupa-desprinderea-unei-bucati-din-tavan/",
+  "text": "FOTO/VIDEO. Incident la Casa de Cultură din Drăgășani. O fetiță a ajuns la spital după desprinderea unei bucăți din tavan",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T13:53:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "1fb2bb240eb2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/12/video-barbatii-asupra-carora-politistii-valceni-au-tras-focuri-de-avertisment-in-trafic-au-fost-arestati-pentru-talharie/",
+  "text": "VIDEO. Bărbații asupra cărora polițiștii vâlceni au tras focuri de avertisment în trafic au fost arestați pentru tâlhărie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T13:53:06+00:00",
+  "stare": "nou"
  }
 ]
