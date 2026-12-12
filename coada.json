@@ -2761,5 +2761,17 @@
    "prioritate": "1",
    "motiv": "deja acoperit: Bujoreni: polițiștii au tras focuri de avertisment după o urmărire pe DN 7 — același eveniment, cu persoane arestate pentru tâlhărie; sursă T2, trece pe la redactor."
   }
+ },
+ {
+  "id": "d7380fcd56b8",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/12/voucherele-de-vacanta-se-schimba-din-2027-ce-sume-ar-putea-primi-bugetarii-si-ce-planuri-are-guvernul-pentru-angajatii-din-privat/",
+  "text": "Voucherele de vacanță se schimbă din 2027. Ce sume ar putea primi bugetarii și ce planuri are Guvernul pentru angajații din privat",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T17:52:41+00:00",
+  "stare": "nou"
  }
 ]
