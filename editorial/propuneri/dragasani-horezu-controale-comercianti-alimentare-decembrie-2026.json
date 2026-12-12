@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Drăgășani și Horezu: 7 amenzi de 19.000 de lei la controale în comerț",
+  "dek": "Polițiștii au verificat 12 operatori economici din Drăgășani și Horezu, pe 10 decembrie. Abaterile au vizat mai ales aparatele de marcat fiscale.",
+  "paragraphs": [
+   "Polițiștii Serviciului de Investigare a Criminalității Economice Vâlcea au verificat 12 operatori economici din Drăgășani și Horezu. Acțiunea a avut loc pe 10 decembrie, între 11:00 și 15:00, pentru prevenirea și combaterea evaziunii fiscale.",
+   "La controale a participat un reprezentant al Direcției Sanitare Veterinare și pentru Siguranța Alimentelor Vâlcea. Verificările au vizat comercianții de produse alimentare, cu accent pe obligațiile fiscale și pe normele sanitar-veterinare privind vânzarea cărnii și a produselor din carne.",
+   "Au fost aplicate șapte amenzi, în valoare totală de 19.000 de lei. Abaterile au vizat, în principal, nerespectarea obligației de a folosi aparate de marcat electronice fiscale.",
+   "IPJ Vâlcea transmite că polițiștii vor continua verificările și în perioada următoare. Informațiile sunt preluate din relatarea publicației Se întâmplă în Vâlcea, care citează comunicatul IPJ Vâlcea."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre controalele la comercianții din Drăgășani și Horezu",
+    "url": "https://seintamplainvalcea.ro/2026/12/11/controale-la-comerciantii-de-produse-alimentare-din-dragasani-si-horezu-amenzi-de-19-000-de-lei/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Polițiștii au verificat 12 comercianți din Drăgășani și Horezu și au dat șapte amenzi, în total 19.000 de lei, mai ales pentru aparate de marcat fiscale. Verificările vor continua, transmite IPJ Vâlcea.",
+  "instagram": "Controale la comercianți de produse alimentare din Drăgășani și Horezu: 12 operatori verificați pe 10 decembrie, șapte amenzi de 19.000 de lei în total. Abaterile au vizat mai ales aparatele de marcat fiscale. Link în bio. #valcea #dragasani #horezu"
+ },
+ "redactie": {
+  "element_id": "14996e817035",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/11/controale-la-comerciantii-de-produse-alimentare-din-dragasani-si-horezu-amenzi-de-19-000-de-lei/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Drăgășani și Horezu: 7 amenzi de 19.000 de lei la controale în comerț",
+     "problema": "Titlul are 71 de caractere, deci e în limite. Totuși articolul se bazează doar pe o sursă T2 (presă locală), nu pe comunicatul oficial IPJ Vâlcea, deși acesta există și ar trebui folosit ca sursă principală."
+    },
+    {
+     "fragment": "\"tier\": \"T2\"",
+     "problema": "Singura sursă este un ziar local (T2). Ghidul cere ca articolul să citeze explicit publicația în text și să treacă pe la redactor. Articolul o menționează doar în ultimul paragraf, dar nu a fost marcat pentru redactor."
+    },
+    {
+     "fragment": "Informațiile sunt preluate din relatarea publicației Se întâmplă în Vâlcea, care citează comunicatul IPJ Vâlcea.",
+     "problema": "Sursa nu spune că publicația citează un comunicat IPJ; spune doar „transmite IPJ Vâlcea”. Formularea „comunicatul IPJ Vâlcea” este o presupunere. Atribuirea trebuie să fie „potrivit Se întâmplă în Vâlcea”."
+    },
+    {
+     "fragment": "IPJ Vâlcea transmite că polițiștii vor continua verificările și în perioada următoare.",
+     "problema": "Corect ca fond, dar omite recomandarea IPJ către operatori; este o omisiune minoră, nu o eroare."
+    },
+    {
+     "fragment": "Polițiștii Serviciului de Investigare a Criminalității Economice Vâlcea au verificat 12 operatori economici",
+     "problema": "Faptele sunt prezentate direct, fără atribuire către sursă în primul paragraf. Ghidul cere atribuire pentru informațiile preluate din presă."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, data, intervalul orar și locurile corespund sursei, dar singura sursă este presa locală (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor, cu atribuire explicită. Formularea despre „comunicatul IPJ” nu reiese din sursă și trebuie corectată, de preferat prin găsirea comunicatului oficial."
+  },
+  "scris": "2026-12-12T05:54:20+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
