@@ -1,10 +1,10 @@
 {
- "cand": "2026-12-11T17:54:38+00:00",
- "cost_rulare_usd": 0.1086,
- "cost_luna_usd": 0.1783,
+ "cand": "2026-12-12T02:48:07+00:00",
+ "cost_rulare_usd": 0.1135,
+ "cost_luna_usd": 0.2918,
  "jurnal": [
-  "eroare: https://seintamplainvalcea.ro/2026/12/11/transalpina-nu-se-mai-inchide-complet-pe-timpul-iernii-ce-restrictii-vor-avea-soferii-pe-drumul-dintre-valcea-si-alba/ — CalledProcessError: Command '['gh', 'api', 'repos/mihaicismaru-bit/valcea-clar/pulls', '-f', 'title=Transalpina rămâne deschisă iarna între Obârșia Lotrului și Curpăt', '-f', 'head=redactie/transalpina-voineasa-circulatie-iarna-decembrie-2026', '-f', 'base=main', '-f', 'body=**VÂLCEA AZI · MOBILITAT",
-  "propus: ISU Vâlcea: 56 de misiuni în 48 de ore, între ele un incendiu pe DN7 → https://github.com/mihaicismaru-bit/valcea-clar/pull/99",
-  "propus: Bujoreni: incendiu la un autotren cu GNL pe DN 7, 6 persoane evacuate → https://github.com/mihaicismaru-bit/valcea-clar/pull/100"
+  "respins la scriere: https://curierulderamnic.ro/2026/12/08/sunetul-formelor-turneu-national-recital-diana-jipa-si-stefan-doniga-joi-10-decembrie-2026-ora-19-00-sala-lahovari-filarmonica-ion-dumitrescu-centrul-cultural-municipal/ — Evenimentul (recitalul din 10 decembrie 2026, ora 19:00) a avut loc deja: data de azi este 12 decembrie 2026, deci știrea nu mai are utilitate prospectivă pentru cititori. În plus, singura sursă este presa locală (Curierul de Râmnic, T2), iar ghidul cere ca astfel de articole să treacă pe la redactor.",
+  "propus: Bujoreni: polițiștii au tras focuri de avertisment după o urmărire pe DN 7 → https://github.com/mihaicismaru-bit/valcea-clar/pull/104",
+  "propus: Vâlcea: întâlnire despre comasarea voluntară a localităților → https://github.com/mihaicismaru-bit/valcea-clar/pull/105"
  ]
 }

@@ -687,7 +687,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "amorsare": true,
   "triere": {
    "id": "0f1c95e6d2c9",
@@ -696,7 +696,8 @@
    "risc": "serviciu",
    "prioritate": "2",
    "motiv": "Recital la Filarmonica Ion Dumitrescu din Râmnicu Vâlcea, joi 10 decembrie, ora 19.00; eveniment util, cu dată apropiată."
-  }
+  },
+  "motiv": "Evenimentul (recitalul din 10 decembrie 2026, ora 19:00) a avut loc deja: data de azi este 12 decembrie 2026, deci știrea nu mai are utilitate prospectivă pentru cititori. În plus, singura sursă este presa locală (Curierul de Râmnic, T2), iar ghidul cere ca astfel de articole să treacă pe la redactor."
  },
  {
   "id": "40f28cc54620",
@@ -940,7 +941,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T06:28:14+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "c9c0c8755c23",
    "e_stire": true,
@@ -948,7 +949,8 @@
    "risc": "persoane",
    "prioritate": "2",
    "motiv": "Focuri de armă pe DN 7 la Bujoreni și un bărbat încătușat; incident de siguranță publică, cu prezumția de nevinovăție și trecere pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/104"
  },
  {
   "id": "2edf3356f760",
@@ -1000,7 +1002,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T06:28:14+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "6b89a1af36d6",
    "e_stire": true,
@@ -1008,7 +1010,8 @@
    "risc": "politica",
    "prioritate": "2",
    "motiv": "Întâlnire de lucru despre reforma administrativ-teritorială la nivelul județului Vâlcea; subiect administrativ care privește aleșii și instituțiile, deci trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/105"
  },
  {
   "id": "cd860c723859",
@@ -2483,7 +2486,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a137fc7387fc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Măsură guvernamentală națională despre Programul Saligny, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "c09df7528a9e",
@@ -2495,7 +2506,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c09df7528a9e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Numire la nivel național într-un minister, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "6b8cacd962a6",
@@ -2507,7 +2526,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6b8cacd962a6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment la Universitatea Constantin Brâncuși din Târgu Jiu, în afara județului Vâlcea."
+  }
  },
  {
   "id": "a626f9a8fcfc",
@@ -2519,7 +2546,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a626f9a8fcfc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Prognoză meteo generală pentru regiune de la Radio Oltenia, fără date specifice Vâlcea și fără sursă oficială."
+  }
  },
  {
   "id": "a43e21c346c9",
@@ -2531,7 +2566,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a43e21c346c9",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre economică internațională despre prețul petrolului, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "289e8a24b3ad",
@@ -2543,7 +2586,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T01:32:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "289e8a24b3ad",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Primăria Păușești-Măglași a primit un microbuz electric pentru elevi; eveniment local nou, nu acoperit de titlurile publicate, sursă T2 de verificat."
+  }
  },
  {
   "id": "5ef17dc073c1",
@@ -2555,7 +2606,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T01:32:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5ef17dc073c1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Transalpina rămâne deschisă iarna între Obârșia Lotrului și Curpăt"
+  }
  },
  {
   "id": "41c44b49451f",
@@ -2567,6 +2626,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T01:32:07+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "41c44b49451f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Încă cinci microbuze electrice pentru elevii din Vâlcea, subiect local nou, nedublat de titlurile publicate; sursă T2 de verificat."
+  }
  }
 ]
