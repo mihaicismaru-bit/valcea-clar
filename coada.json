@@ -2785,5 +2785,17 @@
    "prioritate": "3",
    "motiv": "Subiect național despre voucherele de vacanță și planurile Guvernului, fără legătură specifică cu județul Vâlcea; sursă T2, nu de pe lista albă."
   }
+ },
+ {
+  "id": "0135fcc611e2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/12/de-ce-a-fost-cristian-popescu-piedone-prezent-azi-la-valcea/",
+  "text": "De ce a fost Cristian Popescu Piedone prezent azi la Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T19:40:18+00:00",
+  "stare": "nou"
  }
 ]
