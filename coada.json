@@ -2637,5 +2637,41 @@
    "prioritate": "3",
    "motiv": "Încă cinci microbuze electrice pentru elevii din Vâlcea, subiect local nou, nedublat de titlurile publicate; sursă T2 de verificat."
   }
+ },
+ {
+  "id": "d68002e957e2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/12/otet-vandut-drept-otet-de-vin-dar-facut-din-acid-acetic-sintetic-fabrica-din-judetul-vecin-a-fost-inchisa/",
+  "text": "Oțet vândut drept oțet de vin, dar făcut din acid acetic sintetic. Fabrica din județul vecin a fost închisă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T09:52:44+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "aa2aa17c133b",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/12/video-incendiu-puternic-la-o-locuinta-din-vladesti-casa-a-fost-cuprinsa-de-flacari-in-totalitate/",
+  "text": "VIDEO – Incendiu puternic la o locuință din Vlădești. Casa a fost cuprinsă de flăcări în totalitate",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T09:52:44+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d3a839b24556",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/a-murit-ducu-bertzi-de-la-vioara-din-sighet-la-omul-cu-chitara/",
+  "text": "A murit Ducu Bertzi. De la vioara din Sighet la „Omul cu chitara”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-12T09:52:44+00:00",
+  "stare": "nou"
  }
 ]
