@@ -2532,5 +2532,41 @@
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
   "stare": "nou"
+ },
+ {
+  "id": "289e8a24b3ad",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/11/primaria-pausesti-maglasi-a-primit-un-microbuz-electric-nou-nout-pentru-transportul-elevilor/",
+  "text": "Primăria Păușești-Măglași a primit un microbuz electric nou – nouț pentru transportul elevilor",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T01:32:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "5ef17dc073c1",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/11/cooperare-institutionala-pentru-turismul-si-infrastructura-din-valcea-circulatia-pe-dn-67c-transalpina-intre-obarsia-lotrului-si-curpat-ramane-deschisa-si-pe-timp-de-iarna/",
+  "text": "Read More Read more about Cooperare instituțională pentru turismul și infrastructura din Vâlcea – circulația pe DN 67C (Transalpina), între Obârșia Lotrului și Curpăt, rămâne deschisă și pe timp de iarnă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T01:32:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "41c44b49451f",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/11/inca-cinci-microbuze-electrice-vor-ajunge-la-elevii-din-valcea/",
+  "text": "Read More Read more about Încă cinci microbuze electrice vor ajunge la elevii din Vâlcea!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-12T01:32:07+00:00",
+  "stare": "nou"
  }
 ]

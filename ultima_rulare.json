@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-11T17:52:52+00:00",
+ "cand": "2026-12-12T01:32:07+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -96,28 +96,28 @@
    "sursa": "curierul-de-ramnic",
    "http": 200,
    "linkuri": 84,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 55,
-   "noi": 2,
+   "linkuri": 54,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
-   "linkuri": 116,
-   "noi": 0,
+   "linkuri": 117,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 63,
-   "noi": 12,
+   "noi": 0,
    "eroare": ""
   }
  ]
