@@ -26,5 +26,9 @@
   "facebook": "1170430572136896",
   "instagram": "18110820179576235",
   "publicat": "2026-12-12T01:55:14+00:00"
+ },
+ "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026": {
+  "incercari": 1,
+  "eroare": "Graph 400: cod 100/33 GraphMethodException"
  }
 }
