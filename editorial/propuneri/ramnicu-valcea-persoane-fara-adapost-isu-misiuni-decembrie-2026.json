@@ -1,0 +1,73 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Râmnicu Vâlcea: pompierii caută persoane fără adăpost pe timp de ger",
+  "dek": "ISU Vâlcea a făcut nouă misiuni de recunoaștere în cinci localități și nu a găsit pe nimeni. Un ziar local arată o locuință improvizată în zona Pieței Nord.",
+  "paragraphs": [
+   "Echipajele ISU Vâlcea caută și identifică persoane fără adăpost de când a început frigul, pentru a preveni situațiile în care acestea ar ajunge în pericol din cauza temperaturilor scăzute. Potrivit Se întâmplă în Vâlcea, pompierii au făcut în ultimele zile nouă misiuni de recunoaștere în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi.",
+   "Potrivit informațiilor citate de publicație, în urma acestor acțiuni nu a fost identificată nicio persoană fără adăpost.",
+   "Publicația spune că, în dimineața de 11 decembrie, a fotografiat în zona Pieței Nord din Râmnicu Vâlcea un loc de dormit amenajat lângă o ghenă de gunoi, din cartoane, pături și materiale textile. Autorul textului scrie că a văzut acolo, în fiecare dimineață, oameni care ies din culcușuri improvizate, și se întreabă unde și cum sunt făcute căutările.",
+   "Articolul nu precizează ce zone au verificat pompierii și nu include un răspuns al ISU Vâlcea sau al altei autorități. Informațiile despre misiuni nu provin dintr-un comunicat oficial pe care să îl fi consultat redacția, așa că provin doar din relatarea publicației."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre persoanele fără adăpost",
+    "url": "https://seintamplainvalcea.ro/2026/12/11/foto-oamenii-strazii-invizibili-pentru-autoritati-in-ramnicu-valcea-noptile-geroase-ii-gasesc-tot-pe-strada/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "ISU Vâlcea a făcut nouă misiuni de căutare a persoanelor fără adăpost în cinci localități și nu a găsit pe nimeni, potrivit Se întâmplă în Vâlcea. Publicația arată însă un loc de dormit improvizat în zona Pieței Nord din Râmnicu Vâlcea.",
+  "instagram": "Pompierii din Vâlcea au făcut nouă misiuni de recunoaștere pentru găsirea persoanelor fără adăpost, în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi. Nu a fost identificată nicio persoană, potrivit Se întâmplă în Vâlcea. Publicația scrie că un loc de dormit improvizat a fost găsit în zona Pieței Nord. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "20e86140a2c5",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/11/foto-oamenii-strazii-invizibili-pentru-autoritati-in-ramnicu-valcea-noptile-geroase-ii-gasesc-tot-pe-strada/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Râmnicu Vâlcea: pompierii caută persoane fără adăpost pe timp de ger",
+     "problema": "Titlul are 71 de caractere, deci e în limite. Dar nu spune faptul principal (nicio persoană găsită) și ignoră că informația e doar din relatarea unui ziar, nu de la ISU Vâlcea."
+    },
+    {
+     "fragment": "ISU Vâlcea a făcut nouă misiuni de recunoaștere în cinci localități și nu a găsit pe nimeni.",
+     "problema": "În dek, faptul e prezentat ca verificat de ISU, deși sursa spune doar „potrivit informațiilor prezentate”, fără a numi cine le-a prezentat. Atribuirea către ISU Vâlcea nu e confirmată de un comunicat."
+    },
+    {
+     "fragment": "Echipajele ISU Vâlcea caută și identifică persoane fără adăpost de când a început frigul",
+     "problema": "Afirmația e dată ca fapt, deși vine doar din relatarea unui ziar. Sursa nu citează un comunicat ISU. Textul n-o atribuie clar ziarului în această frază."
+    },
+    {
+     "fragment": "Autorul textului scrie că a văzut acolo, în fiecare dimineață, oameni care ies din culcușuri improvizate",
+     "problema": "Sursa spune „ca simplu cetățean… poți observa”, adică o formulare generică la persoana a doua, nu o declarație că autorul a văzut personal oameni în fiecare dimineață."
+    },
+    {
+     "fragment": "Un ziar local arată o locuință improvizată în zona Pieței Nord.",
+     "problema": "Sursa descrie un loc de dormit improvizat (câteva cartoane, pături), nu o „locuință”. Termenul schimbă sensul."
+    },
+    {
+     "fragment": "Articolul nu precizează ce zone au verificat pompierii și nu include un răspuns al ISU Vâlcea sau al altei autorități.",
+     "problema": "Observația e corectă, dar articolul nu spune că sursa e un text de opinie cu ton critic față de autorități. Lipsește și temperatura de -8 grade menționată în sursă, deci contextul e incomplet."
+    },
+    {
+     "fragment": "\"sources\": [{\"name\": \"Se întâmplă în Vâlcea",
+     "problema": "Singura sursă e un ziar local (T2), fără document oficial ISU. Conform ghidului, articolul trebuie să treacă pe la redactor. În plus, sursa e un text cu ton de opinie, nu o știre factuală."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul se bazează doar pe un ziar local (T2), deci trece obligatoriu pe la redactor. Are și imprecizii: atribuirea către ISU Vâlcea nu e confirmată, „locuință” nu apare în sursă, iar un text de opinie e prezentat ca știre. Cifrele (nouă misiuni, cinci localități, 11 decembrie) corespund sursei, dar redactorul trebuie să ceară un comunicat ISU sau să reformuleze atribuirea."
+  },
+  "scris": "2026-12-12T09:54:23+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
