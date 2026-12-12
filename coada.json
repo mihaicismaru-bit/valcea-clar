@@ -819,7 +819,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "amorsare": true,
   "triere": {
    "id": "2d215485d745",
@@ -828,7 +828,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Anunț public oficial despre autorizarea sistemului de alimentare cu apă din comuna Lunguești; util pentru locuitori, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/115"
  },
  {
   "id": "a339e56ccf0d",
@@ -840,7 +841,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "amorsare": true,
   "triere": {
    "id": "a339e56ccf0d",
@@ -849,7 +850,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Anunț public oficial despre autorizarea sistemului de alimentare cu apă din comuna Perisani-Mlăceni; util local, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/116"
  },
  {
   "id": "6ae4476c603c",
@@ -2796,6 +2798,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-12T19:40:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0135fcc611e2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Nu e util cititorilor: subiect despre o persoană publică, prezența unui politician-celebritate la Vâlcea, fără document oficial și din presă locală T2 nepe lista albă."
+  }
  }
 ]

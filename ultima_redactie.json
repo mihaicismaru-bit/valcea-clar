@@ -1,11 +1,9 @@
 {
- "cand": "2026-12-12T17:54:33+00:00",
- "cost_rulare_usd": 0.1329,
- "cost_luna_usd": 0.6714,
+ "cand": "2026-12-12T20:59:41+00:00",
+ "cost_rulare_usd": 0.0772,
+ "cost_luna_usd": 0.7492,
  "jurnal": [
-  "respins la scriere: https://cjvalcea.ro/2026/11/27/sedinta-ordinara-27-11-2026/ — Pagina sursă conține doar titlul ședinței ordinare din 27 noiembrie 2026, meniul site-ului și declarația de accesibilitate. Nu apar ordinea de zi, hotărârile adoptate, voturile sau alte informații despre ce s-a decis. Nu există o știre care poate fi scrisă fără a adăuga informații care lipsesc din sursă.",
-  "respins la scriere: https://cjvalcea.ro/2026/11/06/sedinta-extraordinara-6-11-2026/ — Pagina sursă conține doar titlul ședinței extraordinare din 6 noiembrie 2026, meniuri de navigare și declarația de accesibilitate a site-ului. Nu spune ordinea de zi, hotărârile adoptate, ora sau alte informații. Nu există o știre care să poată fi scrisă fără a adăuga date din afara sursei. În plus, ședința a avut loc acum mai bine de o lună.",
-  "propus: Vâlcea: pompierii au făcut 92 de misiuni în 72 de ore, una la Ionești → https://github.com/mihaicismaru-bit/valcea-clar/pull/113",
-  "propus: Vâlcea: 46 de misiuni ale pompierilor în 48 de ore, un incendiu la Șușani → https://github.com/mihaicismaru-bit/valcea-clar/pull/114"
+  "propus: Lungești: Apavil a depus documentația pentru autorizarea sistemului de apă → https://github.com/mihaicismaru-bit/valcea-clar/pull/115",
+  "propus: Perișani și Mlăceni: Apavil depune documentația pentru autorizarea rețelei de apă → https://github.com/mihaicismaru-bit/valcea-clar/pull/116"
  ]
 }
