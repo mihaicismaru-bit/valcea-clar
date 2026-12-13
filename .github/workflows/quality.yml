@@ -2,6 +2,10 @@ name: quality
 on:
   push:
   pull_request:
+    # PR-urile redacției (doar editorial/propuneri) sunt verificate la publicare de integrare.yml;
+    # rulările lor așteaptă aprobare și pică la merge, trimițând emailuri.
+    paths-ignore:
+      - 'editorial/propuneri/**'
 permissions:
   contents: read
 jobs:

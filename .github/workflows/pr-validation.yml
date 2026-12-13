@@ -2,6 +2,9 @@ name: PR validation harness
 on:
   pull_request:
     types: [opened, reopened, synchronize]
+    # PR-urile redacției (doar editorial/propuneri) sunt verificate la publicare de integrare.yml.
+    paths-ignore:
+      - 'editorial/propuneri/**'
 permissions:
   contents: read
 jobs:

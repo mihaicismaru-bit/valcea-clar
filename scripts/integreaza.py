@@ -97,6 +97,12 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
     propuneri, erori = [], []
     for f in fisiere:
         p = json.loads(f.read_text(encoding='utf-8'))
+        if p.get('articol', {}).get('id') in existente:
+            # deja publicat (de obicei o a doua propunere pe același subiect): o scoatem, nu blocăm restul
+            print(f'::warning title=Propunere dublă::{f.name}: id-ul există deja pe site; propunerea e ștearsă.')
+            if not doar_verifica:
+                f.unlink()
+            continue
         erori += valideaza(p, f.name, existente)
         existente.add(p.get('articol', {}).get('id'))
         propuneri.append((f, p))

@@ -26,6 +26,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # ultima versiune, nu commit-ul care a pornit rularea (evită push respins)
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -50,6 +52,9 @@ jobs:
           git add -A content/articles.json editorial/
           if git diff --cached --quiet; then echo 'Nimic de publicat.'; exit 0; fi
           git commit -q -m "Publică articolele aprobate de redacție"
-          git push origin HEAD:main
+          for i in 1 2 3; do
+            git push origin HEAD:main && break
+            git pull -q --rebase origin main
+          done
           gh workflow run civora-sync.yml --ref main
           gh workflow run social.yml --ref main -f asteapta=15

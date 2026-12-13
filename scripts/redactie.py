@@ -377,6 +377,10 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
     slug = slugifica(articol['slug'])
     if luna[:4] not in slug:
         slug = f'{slug}-{luna[:4]}'
+    ocupate = iduri_ocupate()
+    baza, n = slug, 2
+    while slug in ocupate:
+        slug, n = f'{baza}-{n}', n + 1
     return {
         'articol': {
             'id': slug,
@@ -476,6 +480,16 @@ def deschide_pr(p: dict) -> str:
 
 def _norm_url(url: str) -> str:
     return (url or '').split('#')[0].rstrip('/').lower().replace('://www.', '://')
+
+
+def iduri_ocupate() -> set[str]:
+    """Id-urile articolelor publicate și ale propunerilor deja pe main."""
+    iduri = set()
+    articole = ROOT / 'content' / 'articles.json'
+    if articole.exists():
+        iduri.update(a.get('id') for a in json.loads(articole.read_text(encoding='utf-8')).get('articles', []))
+    iduri.update(f.stem for f in PROPUNERI.glob('*.json'))
+    return iduri
 
 
 def urluri_publicate() -> set[str]:
