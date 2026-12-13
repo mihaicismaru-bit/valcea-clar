@@ -2855,5 +2855,17 @@
   "zona": "județ",
   "gasit": "2026-12-13T08:35:27+00:00",
   "stare": "nou"
+ },
+ {
+  "id": "7bf08f663659",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/13/trei-soferi-prinsi-bauti-la-volan-in-valcea-unul-a-incercat-sa-fuga-de-politisti-iar-altul-a-mers-cu-spatele-150-de-metri/",
+  "text": "Trei șoferi prinși băuți la volan în Vâlcea. Unul a încercat să fugă de polițiști, iar altul a mers cu spatele 150 de metri",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-13T13:53:03+00:00",
+  "stare": "nou"
  }
 ]
