@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-romania-daruieste-caravana-colindelor-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Râmnicu Vâlcea: Caravana Colindelor „România Dăruiește” vine marți la Ostroveni",
+  "dek": "Marți, 15 decembrie, de la 16:00, în parcarea Catedralei din Ostroveni are loc un spectacol de colinde și o colectă de daruri pentru familii în nevoie.",
+  "paragraphs": [
+   "Caravana Colindelor „România Dăruiește”, o campanie caritabilă națională pentru sprijinirea familiilor aflate în nevoie, ajunge marți, 15 decembrie, la Râmnicu Vâlcea. Potrivit Radio Oltenia Craiova, traseul are opriri în 12 orașe, printre care Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
+   "De la 16:00, în parcarea Catedralei din Ostroveni, locuitorii sunt invitați la un spectacol de colinde tradiționale românești.",
+   "Între 16:00 și 21:00, cei care vor să doneze pot aduce haine și jucării în stare cât mai bună, precum și alimente neperisabile, ambalate în cadouri. Potrivit sursei, darurile vor ajunge, printr-o colaborare cu organizații neguvernamentale din oraș, la familii defavorizate din Râmnicu Vâlcea.",
+   "Campania își propune să ajute peste 10.000 de oameni cu ocazia sărbătorilor de iarnă. Sursa trimite la o pagină separată pentru mai multe detalii despre proiect."
+  ],
+  "sources": [
+   {
+    "name": "Radio Oltenia Craiova — „Râmnicu Vâlcea se alătură campaniei naționale «România Dăruiește»”, 11 decembrie",
+    "url": "https://www.radiooltenia.ro/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Marți, 15 decembrie, Caravana Colindelor „România Dăruiește” ajunge la Râmnicu Vâlcea. De la 16:00, în parcarea Catedralei din Ostroveni, sunt colinde, iar între 16:00 și 21:00 se strâng haine, jucării și alimente neperisabile pentru familii în nevoie.",
+  "instagram": "Caravana Colindelor „România Dăruiește” vine la Râmnicu Vâlcea marți, 15 decembrie. Spectacolul de colinde începe la 16:00, în parcarea Catedralei din Ostroveni. Între 16:00 și 21:00 se pot aduce haine, jucării și alimente neperisabile pentru familii defavorizate. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "b388a33fbdcd",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Campania își propune să ajute peste 10.000 de oameni",
+     "problema": "Sursa spune „peste 10.000 de români”, nu „oameni”. Diferență minoră de formulare."
+    },
+    {
+     "fragment": "Sursa trimite la o pagină separată pentru mai multe detalii despre proiect.",
+     "problema": "Formulare vagă și inutilă; articolul nu oferă cititorului niciun link sau detaliu, iar „sursa” este menționată în text în loc de atribuire clară către Radio Oltenia Craiova."
+    },
+    {
+     "fragment": "sources: Radio Oltenia Craiova ... tier T2",
+     "problema": "Singura sursă este presă (T2), nu un document oficial. Conform ghidului, trebuie citată explicit și articolul trece pe la redactor."
+    },
+    {
+     "fragment": "Râmnicu Vâlcea: Caravana Colindelor „România Dăruiește” vine marți la Ostroveni",
+     "problema": "Titlul are 81 de caractere, în limită, dar nu atribuie informația sursei; sursa nu menționează organizatorii. Articolul nu precizează cine organizează campania, deoarece sursa nu spune, iar lipsa nu este semnalată explicit."
+    },
+    {
+     "fragment": "Marți, 15 decembrie, de la 16:00",
+     "problema": "Sursa nu precizează anul; sursa e datată 11 decembrie 2026, iar „marți, 15 decembrie” este coerent doar cu un alt an (15 decembrie 2026 este marți, deci e corect). Fără problemă de fond, doar de verificat."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele principale (data, ora 16:00, locul, intervalul 16:00–21:00, tipurile de donații, cele 12 orașe) corespund sursei. Sursa este însă doar presă (T2, Radio Oltenia Craiova), iar ghidul cere ca astfel de articole să treacă pe la redactor. Există și mici imprecizii: „oameni” în loc de „români” și trimiterea vagă la „o pagină separată”, fără link."
+  },
+  "scris": "2026-12-13T13:54:53+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ }
+}
