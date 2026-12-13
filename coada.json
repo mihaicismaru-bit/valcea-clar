@@ -2461,7 +2461,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T17:52:52+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "b388a33fbdcd",
    "e_stire": true,
@@ -2469,7 +2469,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Râmnicu Vâlcea se alătură campaniei naționale de donare; util local, fără urgență."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/122"
  },
  {
   "id": "3a92bf367d71",
@@ -2842,7 +2843,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-13T08:35:27+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "84b5897f1b70",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Explozie și incendiu la o rulotă din Pietrari, un bărbat arsușit; eveniment nou, nu apare în titlurile publicate. Sursă T2, deci necesită redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/121"
  },
  {
   "id": "87ef4a00221a",
@@ -2854,7 +2864,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-13T08:35:27+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "87ef4a00221a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Microbuz electric nou pentru elevii din Vlădești, primit de primar; știre locală utilă, fără legătură cu titlurile publicate. Sursă T2."
+  }
  },
  {
   "id": "7bf08f663659",
@@ -2866,6 +2884,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-13T13:53:03+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7bf08f663659",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Trei șoferi prinși băuți la volan în Vâlcea, un incident de siguranță rutieră; nu e acoperit de titlurile publicate. Sursă T2, fără nume de persoane."
+  }
  }
 ]
