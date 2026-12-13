@@ -377,10 +377,6 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
     slug = slugifica(articol['slug'])
     if luna[:4] not in slug:
         slug = f'{slug}-{luna[:4]}'
-    ocupate = iduri_ocupate()
-    baza, n = slug, 2
-    while slug in ocupate:
-        slug, n = f'{baza}-{n}', n + 1
     return {
         'articol': {
             'id': slug,
@@ -576,6 +572,11 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                 jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
                 continue
             propunere = construieste_propunere(e, articol, verificare, cand)
+            if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
+                e['stare'] = 'respins'
+                e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'
+                jurnal.append(f'respins ca dublură: {articol["headline"]}')
+                continue
             if fara_pr:
                 scrie_json(PROPUNERI / f'{propunere["articol"]["id"]}.json', propunere)
                 e['pr'] = 'local'
