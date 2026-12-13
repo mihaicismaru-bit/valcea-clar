@@ -2831,5 +2831,29 @@
    "prioritate": "3",
    "motiv": "Eveniment cultural local (gala Festivalului Colindului Vâlcean), nu e același eveniment cu Caravana Colindelor; sursă T2, iar linkul are doar text de tip „Read more”, deci trebuie verificat articolul înainte de publicare."
   }
+ },
+ {
+  "id": "84b5897f1b70",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
+  "text": "FOTO/VIDEO. Explozie urmată de incendiu la o rulotă din Pietrari. Un bărbat a suferit arsuri la mâini și picioare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-13T08:35:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "87ef4a00221a",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/13/microbuz-electric-nou-pentru-elevii-din-vladesti-primarul-adrian-cosac-a-primit-cheia-autovehiculului/",
+  "text": "Microbuz electric nou pentru elevii din Vlădești. Primarul Adrian Cosac a primit cheia autovehiculului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-13T08:35:27+00:00",
+  "stare": "nou"
  }
 ]
