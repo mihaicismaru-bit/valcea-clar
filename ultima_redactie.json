@@ -1,12 +1,6 @@
 {
- "cand": "2026-12-13T17:54:37+00:00",
+ "cand": "2026-12-13T20:17:09+00:00",
  "cost_rulare_usd": 0.0,
  "cost_luna_usd": 0.954,
- "jurnal": [
-  "eroare: https://seintamplainvalcea.ro/2026/12/11/primaria-pausesti-maglasi-a-primit-un-microbuz-electric-nou-nout-pentru-transportul-elevilor/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://www.opiniavl.ro/2026/12/11/inca-cinci-microbuze-electrice-vor-ajunge-la-elevii-din-valcea/ — URLError: <urlopen error timed out>",
-  "eroare: https://www.opiniavl.ro/2026/12/13/gala-celei-de-a-xi-a-editii-a-festivalului-colindului-valcean/ — URLError: <urlopen error timed out>",
-  "eroare: https://seintamplainvalcea.ro/2026/12/13/microbuz-electric-nou-pentru-elevii-din-vladesti-primarul-adrian-cosac-a-primit-cheia-autovehiculului/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/13/trei-soferi-prinsi-bauti-la-volan-in-valcea-unul-a-incercat-sa-fuga-de-politisti-iar-altul-a-mers-cu-spatele-150-de-metri/ — RuntimeError: sursa are prea puțin text (80 caractere)"
- ]
+ "jurnal": []
 }
