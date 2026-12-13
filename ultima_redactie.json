@@ -1,9 +1,11 @@
 {
- "cand": "2026-12-12T20:59:41+00:00",
- "cost_rulare_usd": 0.0772,
- "cost_luna_usd": 0.7492,
+ "cand": "2026-12-13T05:55:18+00:00",
+ "cost_rulare_usd": 0.122,
+ "cost_luna_usd": 0.8713,
  "jurnal": [
-  "propus: Lungești: Apavil a depus documentația pentru autorizarea sistemului de apă → https://github.com/mihaicismaru-bit/valcea-clar/pull/115",
-  "propus: Perișani și Mlăceni: Apavil depune documentația pentru autorizarea rețelei de apă → https://github.com/mihaicismaru-bit/valcea-clar/pull/116"
+  "respins la scriere: https://seintamplainvalcea.ro/2026/12/10/andra-bica-vrea-sa-puna-100-de-caramizi-la-temelia-unui-camin-pentru-12-copii-apelul-senatoarei-la-solidaritate/ — Articolul privește o senatoare (persoană politică aleasă) și o campanie caritabilă cu copii, deci trece obligatoriu pe la redactor. Sursa este presă locală (T2), nu un document oficial, iar tragerea la sorți din 12 decembrie a trecut deja (data de azi: 13 decembrie). Textul e mai degrabă un apel personal al unui politician decât o știre cu schimbări concrete pentru cititori, iar textul nu spune dacă ținta a fost atinsă. Se recomandă verificarea de către redactor.",
+  "propus: Râmnicu Vâlcea: Cupa „I.G. Duca” la tenis de masă, pe 27 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/117",
+  "respins la scriere: https://www.radiooltenia.ro/parcul-capela-din-ramnicu-valcea-intra-in-amenajare-dupa-semnarea-contractului/ — Sursa este Radio România Oltenia-Craiova (T2, presă), iar ghidul spune că presa este doar semnal. Știrea trebuie scrisă din documentul oficial (comunicatul Primăriei Râmnicu Vâlcea sau contractul), care nu a fost primit. Dacă singura sursă e un ziar, articolul trece obligatoriu pe la redactor, deci fluxul automat nu îl publică singur. În plus, textul nu spune data exactă a semnării în afara cuvântului „joi” (publicat vineri, 11 decembrie). Nu spune nici când începe efectiv lucrarea, deoarece termenul curge de la ordinul de începere.",
+  "propus: Drăgășani: viceprimarul Ștefan Nedelcu a demisionat din funcție → https://github.com/mihaicismaru-bit/valcea-clar/pull/118"
  ]
 }

@@ -968,7 +968,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T06:28:14+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "2edf3356f760",
    "e_stire": true,
@@ -976,7 +976,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Apel al senatoarei Andra Bică pentru un cămin de copii; implică un ales și trece pe la redactor, fără formulări de campanie."
-  }
+  },
+  "motiv": "Articolul privește o senatoare (persoană politică aleasă) și o campanie caritabilă cu copii, deci trece obligatoriu pe la redactor. Sursa este presă locală (T2), nu un document oficial, iar tragerea la sorți din 12 decembrie a trecut deja (data de azi: 13 decembrie). Textul e mai degrabă un apel personal al unui politician decât o știre cu schimbări concrete pentru cititori, iar textul nu spune dacă ținta a fost atinsă. Se recomandă verificarea de către redactor."
  },
  {
   "id": "20855baa545b",
@@ -1089,7 +1090,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "e0aaa83eeefb",
    "e_stire": true,
@@ -1097,7 +1098,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Eveniment sportiv organizat de PNL Vâlcea; are legătură cu un partid politic, deci trece pe la redactor, iar interes pentru cititori e moderat."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/117"
  },
  {
   "id": "e7c6f75a503e",
@@ -1390,7 +1392,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-11T08:06:58+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "a5270ebef5c7",
    "e_stire": true,
@@ -1398,7 +1400,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Amenajarea Parcului Capela din Râmnicu Vâlcea, util fără grabă. Sursă T2, de verificat în documentul oficial al Primăriei."
-  }
+  },
+  "motiv": "Sursa este Radio România Oltenia-Craiova (T2, presă), iar ghidul spune că presa este doar semnal. Știrea trebuie scrisă din documentul oficial (comunicatul Primăriei Râmnicu Vâlcea sau contractul), care nu a fost primit. Dacă singura sursă e un ziar, articolul trece obligatoriu pe la redactor, deci fluxul automat nu îl publică singur. În plus, textul nu spune data exactă a semnării în afara cuvântului „joi” (publicat vineri, 11 decembrie). Nu spune nici când începe efectiv lucrarea, deoarece termenul curge de la ordinul de începere."
  },
  {
   "id": "e6ad5179b9ac",
@@ -1696,7 +1699,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "b3f86355cee5",
    "e_stire": true,
@@ -1704,7 +1707,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Demisia unui viceprimar din Drăgășani; subiect politic local, trece obligatoriu pe la redactor, fără urgență."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/118"
  },
  {
   "id": "3e786071e2e2",
@@ -2818,6 +2822,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-13T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "a14f55f6fb16",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural local (gala Festivalului Colindului Vâlcean), nu e același eveniment cu Caravana Colindelor; sursă T2, iar linkul are doar text de tip „Read more”, deci trebuie verificat articolul înainte de publicare."
+  }
  }
 ]
