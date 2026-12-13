@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-12T19:40:18+00:00",
+ "cand": "2026-12-13T05:52:47+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -103,14 +103,14 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 55,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {

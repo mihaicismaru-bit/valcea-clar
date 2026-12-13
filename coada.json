@@ -2807,5 +2807,17 @@
    "prioritate": "3",
    "motiv": "Nu e util cititorilor: subiect despre o persoană publică, prezența unui politician-celebritate la Vâlcea, fără document oficial și din presă locală T2 nepe lista albă."
   }
+ },
+ {
+  "id": "a14f55f6fb16",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/13/gala-celei-de-a-xi-a-editii-a-festivalului-colindului-valcean/",
+  "text": "Read More Read more about GALA celei de a XI-a editii a Festivalului Colindului Vâlcean",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-13T05:52:47+00:00",
+  "stare": "nou"
  }
 ]
