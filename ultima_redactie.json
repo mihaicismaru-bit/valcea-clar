@@ -1,9 +1,10 @@
 {
- "cand": "2026-12-14T09:54:54+00:00",
- "cost_rulare_usd": 0.0888,
- "cost_luna_usd": 1.1297,
+ "cand": "2026-12-14T12:32:10+00:00",
+ "cost_rulare_usd": 0.1065,
+ "cost_luna_usd": 1.2362,
  "jurnal": [
-  "propus: Accident pe DN 64, la Stupărei: două autoturisme implicate → https://github.com/mihaicismaru-bit/valcea-clar/pull/127",
-  "propus: Voicești: o femeie a murit după o agresiune, un bărbat a fost reținut → https://github.com/mihaicismaru-bit/valcea-clar/pull/128"
+  "respins la scriere: https://www.radiooltenia.ro/o-adolescenta-a-fost-ranita-dupa-prabusirea-unei-portiuni-de-tavan-la-dragasani/ — Singura sursă este un site de presă (T2, Radio Oltenia Craiova), nu un document oficial. Articolul privește o minoră rănită într-un incident, iar ghidul cere ca asemenea materiale să treacă pe la redactor. Textul nu are ISU Vâlcea sau Primăria Drăgășani ca sursă directă, iar cauza desprinderii tavanului nu este cunoscută. Se recomandă verificarea la ISU Vâlcea înainte de publicare.",
+  "propus: Drăgășani: Lucian Borța a fost ales viceprimar de Consiliul Local → https://github.com/mihaicismaru-bit/valcea-clar/pull/129",
+  "propus: AUR Vâlcea rămâne alături de George Simion, spune Nicolae Mîndrescu → https://github.com/mihaicismaru-bit/valcea-clar/pull/130"
  ]
 }

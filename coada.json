@@ -3032,7 +3032,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "18627a963927",
    "e_stire": true,
@@ -3040,7 +3040,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Replica președintelui AUR Vâlcea după acuzațiile unui fost coleg; politic, sursă T2, trece pe la redactor"
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/130"
  },
  {
   "id": "4dc76835306b",
@@ -3253,7 +3254,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "fb4a3c2bfaf2",
    "e_stire": true,
@@ -3261,7 +3262,8 @@
    "risc": "persoane",
    "prioritate": "2",
    "motiv": "Știre din Drăgășani despre o adolescentă rănită la prăbușirea unui tavan; implică un minor, deci trece pe la redactor. Nu e acoperită de titlurile publicate."
-  }
+  },
+  "motiv": "Singura sursă este un site de presă (T2, Radio Oltenia Craiova), nu un document oficial. Articolul privește o minoră rănită într-un incident, iar ghidul cere ca asemenea materiale să treacă pe la redactor. Textul nu are ISU Vâlcea sau Primăria Drăgășani ca sursă directă, iar cauza desprinderii tavanului nu este cunoscută. Se recomandă verificarea la ISU Vâlcea înainte de publicare."
  },
  {
   "id": "736cf3654e4e",
@@ -3353,7 +3355,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bf1cdc228292",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie. Este un plan atașat la autorizații, nu o știre separată."
+  }
  },
  {
   "id": "1d4e74028d57",
@@ -3365,7 +3375,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1d4e74028d57",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie. Este un plan atașat la autorizații, nu o știre separată."
+  }
  },
  {
   "id": "2c68c41f9cd6",
@@ -3377,7 +3395,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2c68c41f9cd6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de eveniment din agendă, fără fapt nou, din sursă T2 care nu e pe lista albă."
+  }
  },
  {
   "id": "69854570881f",
@@ -3389,7 +3415,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "69854570881f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Urmare a demisiei viceprimarului Ștefan Nedelcu din Drăgășani; numire politică, trece pe la redactor, sursă T2."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/129"
  },
  {
   "id": "26f5b62eb3bb",
@@ -3401,7 +3436,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "26f5b62eb3bb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre Transnistria, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "d7f1641f0bd8",
@@ -3413,7 +3456,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d7f1641f0bd8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre politică externă din Franța, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "15f96434d8b6",
@@ -3425,7 +3476,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "15f96434d8b6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre Serbia, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "0337cd11d10e",
@@ -3437,7 +3496,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0337cd11d10e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre Israel și SUA, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "0b3d6f2a4b32",
@@ -3449,7 +3516,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0b3d6f2a4b32",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre Iordania și Israel, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "c0574ad37bc1",
@@ -3461,7 +3536,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c0574ad37bc1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre din estul Indiei, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "8a6c13ce0b7d",
@@ -3473,7 +3556,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8a6c13ce0b7d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre Canada, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "9b2b8ba7059d",
@@ -3485,7 +3576,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9b2b8ba7059d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre națională despre securitatea Mării Negre, fără legătură directă cu județul Vâlcea."
+  }
  },
  {
   "id": "503701e1eea3",
@@ -3497,7 +3596,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "503701e1eea3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Nu reiese că pârtiile sunt în județul Vâlcea; sursă T2 fără detalii locale."
+  }
  },
  {
   "id": "cbf79604d5b0",
@@ -3509,7 +3616,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cbf79604d5b0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect fiscal național despre Exim Banca Românească, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "81ef4dc55309",
@@ -3521,7 +3636,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "81ef4dc55309",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț național al Ministerului Educației, nu specific județului Vâlcea."
+  }
  },
  {
   "id": "92a11b7212bc",
@@ -3533,7 +3656,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "92a11b7212bc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Decizie națională a Ministerului Muncii despre beneficii sociale, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "bcbe736ef1f4",
@@ -3545,7 +3676,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bcbe736ef1f4",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Estimare națională a MIPE privind încasările din PNRR, fără referire la județul Vâlcea."
+  }
  },
  {
   "id": "bbe0b2deed34",
@@ -3557,7 +3696,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bbe0b2deed34",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Date naționale ale CNPP despre pensia medie, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "c681e97f8b8a",
@@ -3569,6 +3716,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T12:30:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c681e97f8b8a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Premiu acordat unui profesor, fără legătură demonstrată cu județul Vâlcea și fără utilitate practică pentru cititori."
+  }
  }
 ]
