@@ -615,7 +615,7 @@ def local_life_tabs(active='events'):
     tabs = [
         ('events', '/unde-iesim/', 'Evenimente', True),
         ('sport', '/unde-iesim/sport/', 'Sport', bool(sports)),
-        ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings'))),
+        ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings') or cinema.get('venues'))),
         ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
         ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(daily_menus)),
         ('fitness', '/unde-iesim/fitness/', 'Fitness', bool(fitness)),
@@ -948,6 +948,22 @@ def cinema_page():
         if d and d not in dates:
             dates.append(d)
     groups = []
+    venue_cards = ''.join(
+        '<article class="place-card">'
+        f'<div class="utility-eyebrow">{h(v.get("locality") or "Râmnicu Vâlcea")}</div>'
+        f'<h2>{h(v.get("name") or "Cinema")}</h2>'
+        f'<p>{h(v.get("address") or v.get("note") or "")}</p>'
+        + (f'<a class="event-cta" href="{h(v["program_url"])}" rel="noopener">{h(v.get("program_label") or "Programul de azi")} →</a>'
+           if str(v.get('program_url') or '').startswith('https://') else '')
+        + '</article>'
+        for v in cinema.get('venues', [])
+    )
+    if venue_cards:
+        groups.append(f'<section class="cinema-day"><h2>Cinematografe</h2><div class="place-grid">{venue_cards}</div></section>')
+    film_events = [e for e in upcoming_events() if str(e.get('category') or '').lower() == 'film']
+    if film_events:
+        groups.append('<section class="cinema-day"><h2>Proiecții speciale</h2>'
+                      + ''.join(event_card(e) for e in film_events) + '</section>')
     for date_value in dates:
         day_rows = [row for row in screenings if str(row.get('date')) == date_value]
         parsed = datetime.fromisoformat(date_value)
@@ -966,7 +982,7 @@ def cinema_page():
         groups.append(f'<section class="cinema-day"><h2>{h(title)}</h2>{"".join(items)}</section>')
     return (
         '<div class="utility-page"><div class="event-hero"><div class="eyebrow">Program verificat</div><h1>CINEMA</h1>'
-        '<p>Filmele sunt grupate pe zi și cinematograf; orele expirate ies din program la refresh.</p></div>'
+        '<p>Cinematografele din Râmnicu Vâlcea, cu programul lor, și proiecțiile speciale din agendă.</p></div>'
         + local_life_tabs('cinema') + ''.join(groups) + '</div>'
     )
 
