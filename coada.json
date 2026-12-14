@@ -3736,7 +3736,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9edf09f66de6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Comunicat ISU Vâlcea, dar titlul nu spune clar ce conține; de verificat înainte de publicare."
+  }
  },
  {
   "id": "a40c27059bac",
@@ -3748,7 +3756,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a40c27059bac",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Pietrari: explozie și incendiu la o rulotă, un bărbat a ajuns la spital"
+  }
  },
  {
   "id": "ebbb8428149c",
@@ -3760,7 +3776,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "ebbb8428149c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Incendiu la o casă în Stănești, localitate nouă față de titlurile publicate, din comunicat ISU Vâlcea (T1)."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/132"
  },
  {
   "id": "2eca092c4298",
@@ -3772,7 +3797,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2eca092c4298",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vlădești: incendiu la o locuință, fără victime, noaptea trecută"
+  }
  },
  {
   "id": "cd691dc6d21a",
@@ -3784,7 +3817,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "cd691dc6d21a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Prăbușire de tavan la Casa de Cultură din Drăgășani cu o victimă minoră; subiect sensibil, trece pe la redactor, fără identificarea minorului."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/133"
  },
  {
   "id": "7fad3222c564",
@@ -3796,7 +3838,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7fad3222c564",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: pompierii au făcut 92 de misiuni în 72 de ore, una la Ionești"
+  }
  },
  {
   "id": "e09d35408315",
@@ -3808,7 +3858,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "e09d35408315",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Echipament medical nou la SJU Vâlcea, știre locală din sursă T2 care trebuie verificată pe comunicatul spitalului."
+  }
  },
  {
   "id": "7ac2c4429349",
@@ -3820,7 +3878,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7ac2c4429349",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Declarația primarului din Șirineasa despre impozite neschimbate în 2027, comună diferită de titlurile publicate; sursă T2, trece pe la redactor."
+  }
  },
  {
   "id": "70f8c51bb905",
@@ -3832,7 +3898,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "70f8c51bb905",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment național/internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "dac24722c8ca",
@@ -3844,7 +3918,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "dac24722c8ca",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "b3bfe7ecdd8f",
@@ -3856,7 +3938,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b3bfe7ecdd8f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect din Republica Moldova, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "6a9f5072e00d",
@@ -3868,7 +3958,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a9f5072e00d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultat sportiv al unei echipe din afara județului."
+  }
  },
  {
   "id": "bfb57dd9f1bd",
@@ -3880,7 +3978,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bfb57dd9f1bd",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultat sportiv al unei echipe din afara județului."
+  }
  },
  {
   "id": "e2227bbe1104",
@@ -3892,6 +3998,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e2227bbe1104",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Meci de volei din afara județului Vâlcea."
+  }
  }
 ]

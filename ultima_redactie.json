@@ -1,10 +1,9 @@
 {
- "cand": "2026-12-14T12:32:10+00:00",
- "cost_rulare_usd": 0.1065,
- "cost_luna_usd": 1.2362,
+ "cand": "2026-12-14T13:55:21+00:00",
+ "cost_rulare_usd": 0.0604,
+ "cost_luna_usd": 1.2966,
  "jurnal": [
-  "respins la scriere: https://www.radiooltenia.ro/o-adolescenta-a-fost-ranita-dupa-prabusirea-unei-portiuni-de-tavan-la-dragasani/ — Singura sursă este un site de presă (T2, Radio Oltenia Craiova), nu un document oficial. Articolul privește o minoră rănită într-un incident, iar ghidul cere ca asemenea materiale să treacă pe la redactor. Textul nu are ISU Vâlcea sau Primăria Drăgășani ca sursă directă, iar cauza desprinderii tavanului nu este cunoscută. Se recomandă verificarea la ISU Vâlcea înainte de publicare.",
-  "propus: Drăgășani: Lucian Borța a fost ales viceprimar de Consiliul Local → https://github.com/mihaicismaru-bit/valcea-clar/pull/129",
-  "propus: AUR Vâlcea rămâne alături de George Simion, spune Nicolae Mîndrescu → https://github.com/mihaicismaru-bit/valcea-clar/pull/130"
+  "propus: Stănești: o casă și o anexă au ars într-un incendiu de noapte → https://github.com/mihaicismaru-bit/valcea-clar/pull/132",
+  "propus: Drăgășani: tavan prăbușit la Casa de Cultură, un minor a fost rănit → https://github.com/mihaicismaru-bit/valcea-clar/pull/133"
  ]
 }
