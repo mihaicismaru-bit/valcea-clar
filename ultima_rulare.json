@@ -1,11 +1,11 @@
 {
- "cand": "2026-12-14T05:52:58+00:00",
+ "cand": "2026-12-14T09:52:46+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
    "http": 200,
-   "linkuri": 46,
-   "noi": 0,
+   "linkuri": 49,
+   "noi": 3,
    "eroare": ""
   },
   {
@@ -93,6 +93,27 @@
    "eroare": ""
   },
   {
+   "sursa": "zilesinopti-valcea",
+   "http": 200,
+   "linkuri": 43,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "casa-sindicatelor",
+   "http": 200,
+   "linkuri": 4,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cinema-geo-saizescu",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
    "sursa": "curierul-de-ramnic",
    "http": 200,
    "linkuri": 84,
@@ -103,7 +124,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 2,
+   "noi": 3,
    "eroare": ""
   },
   {
@@ -117,7 +138,7 @@
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 63,
-   "noi": 0,
+   "noi": 14,
    "eroare": ""
   }
  ]
