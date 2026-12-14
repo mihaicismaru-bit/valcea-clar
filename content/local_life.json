@@ -10,8 +10,8 @@
         "id": "cinema-city-ramnicu-valcea",
         "name": "Cinema City Râmnicu Vâlcea",
         "locality": "Râmnicu Vâlcea",
-        "address": null,
-        "note": "Filme noi în fiecare zi, mai multe săli.",
+        "address": "CityMall",
+        "note": "La CityMall. Filme noi în fiecare zi, mai multe săli.",
         "program_url": "https://zilesinopti.ro/program-cinema-ramnicu-valcea/",
         "program_label": "Programul de azi"
       },
