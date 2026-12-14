@@ -3736,7 +3736,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "9edf09f66de6",
    "e_stire": true,
@@ -3744,7 +3744,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Comunicat ISU Vâlcea, dar titlul nu spune clar ce conține; de verificat înainte de publicare."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/135"
  },
  {
   "id": "a40c27059bac",
@@ -4018,7 +4019,16 @@
   "whitelist": true,
   "zona": "Brezoi",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "03a40def6bb5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Program de colectare a deșeurilor în sărbători, util pentru locuitorii din Brezoi; nu apare în titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/134"
  },
  {
   "id": "614a36e513a4",
@@ -4030,7 +4040,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "614a36e513a4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agenda de evenimente, nu știre; tratat ca reclamă."
+  }
  },
  {
   "id": "5ca1a8aa891f",
@@ -4042,7 +4060,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5ca1a8aa891f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agenda de evenimente, nu știre; tratat ca reclamă."
+  }
  },
  {
   "id": "036641170eb3",
@@ -4054,7 +4080,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "036641170eb3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Echipament nou pentru chirurgie ginecologică la Spitalul Județean Vâlcea; informație utilă, dar fără grabă."
+  }
  },
  {
   "id": "62ce04b42a18",
@@ -4066,7 +4100,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "62ce04b42a18",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Ordinea de zi a ședințelor de la Instituția Prefectului Vâlcea; util, fără grabă, nu e deja acoperit."
+  }
  },
  {
   "id": "c83814c0f9e8",
@@ -4078,7 +4120,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c83814c0f9e8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport din Slatina (Olt), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "b8bd48e5d4a9",
@@ -4090,7 +4140,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b8bd48e5d4a9",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Meci CSM Slatina la Timișoara, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "218ee25a7360",
@@ -4102,7 +4160,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "218ee25a7360",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Competiție internațională de tenis, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "9e35b710bff3",
@@ -4114,7 +4180,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9e35b710bff3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Recital la Sfântu Gheorghe, în afara județului Vâlcea."
+  }
  },
  {
   "id": "5c46cea4dfe2",
@@ -4126,7 +4200,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5c46cea4dfe2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment la Craiova (Dolj), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "39d644dbafca",
@@ -4138,7 +4220,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "39d644dbafca",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Turneu de colinde la Strâmba-Jiu (Gorj), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "8e985c0373d1",
@@ -4150,7 +4240,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8e985c0373d1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert caritabil la Schela Nouă, în afara județului Vâlcea."
+  }
  },
  {
   "id": "5495beed83d0",
@@ -4162,6 +4260,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5495beed83d0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Măsură națională a Ministerului Sănătății, fără legătură specifică cu județul Vâlcea."
+  }
  }
 ]
