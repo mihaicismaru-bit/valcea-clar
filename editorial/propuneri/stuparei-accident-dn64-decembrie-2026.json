@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "stuparei-accident-dn64-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Accident pe DN 64, la Stupărei: două autoturisme implicate",
+  "dek": "Un accident rutier s-a produs pe DN 64, în localitatea Stupărei. Sursa nu precizează dacă traficul este afectat.",
+  "paragraphs": [
+   "Un accident rutier s-a produs pe DN 64, în localitatea Stupărei, potrivit Se întâmplă în Vâlcea. Sunt implicate două autoturisme.",
+   "Potrivit primelor informații, cauza accidentului ar fi neacordarea de prioritate. Există posibilitatea ca o persoană să fi fost rănită.",
+   "Sursa nu spune dacă traficul este îngreunat. Sunt așteptate informații suplimentare despre starea persoanelor implicate și despre împrejurările producerii accidentului."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre accidentul de pe DN 64, la Stupărei",
+    "url": "https://seintamplainvalcea.ro/2026/12/14/foto-accident-rutier-pe-dn-64-in-localitatea-stuparei-doua-autoturisme-implicate/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Un accident rutier s-a produs pe DN 64, în localitatea Stupărei. Sunt implicate două autoturisme, iar o persoană ar fi fost rănită, potrivit primelor informații.",
+  "instagram": "Accident pe DN 64, la Stupărei: două autoturisme sunt implicate. Potrivit primelor informații, cauza ar fi neacordarea de prioritate, iar o persoană ar fi putut fi rănită. Link în bio. #valcea #stuparei"
+ },
+ "redactie": {
+  "element_id": "837845f0bb0f",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/foto-accident-rutier-pe-dn-64-in-localitatea-stuparei-doua-autoturisme-implicate/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Accident pe DN 64, la Stupărei: două autoturisme implicate",
+     "problema": "Titlul are 59 de caractere, deci respectă limita de 50–90. Totuși articolul nu este o știre din document oficial: singura sursă este presa locală (T2), iar ghidul cere ca asemenea articole să treacă pe la redactor."
+    },
+    {
+     "fragment": "potrivit Se întâmplă în Vâlcea",
+     "problema": "Atribuirea către ziar e corectă, dar sursa fiind T2 și nu există document oficial (ISU, Poliția), articolul nu poate fi publicat automat și trebuie să treacă prin redactor."
+    },
+    {
+     "fragment": "Sursa nu precizează dacă traficul este afectat.",
+     "problema": "Sursa nu menționează deloc traficul. Mențiunea e formulată corect ca lipsă de informație, dar în dek ocupă spațiul în locul informațiilor utile (cine e afectat, ce urmează). Dek-ul nu spune nimic despre cauză sau posibila victimă."
+    },
+    {
+     "fragment": "Sunt așteptate informații suplimentare despre starea persoanelor implicate și despre împrejurările producerii accidentului.",
+     "problema": "Sursa spune că informațiile suplimentare sunt așteptate «la fața locului», ceea ce e redat corect. Articolul privește un accident cu posibilă persoană rănită, categorie care cere verificarea redactorului."
+    },
+    {
+     "fragment": "https://seintamplainvalcea.ro/2026/12/14/foto-accident-rutier-pe-dn-64-in-localitatea-stuparei-doua-autoturisme-implicate/",
+     "problema": "Data 14 decembrie din numele sursei nu apare în textul sursei furnizat (articolele listate sunt din 13 și 10 decembrie; data articolului în sine nu e afișată). Data nu poate fi confirmată din text."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Conținutul reflectă fidel sursa: nu sunt cifre, nume sau cauze inventate, iar incertitudinile (cauza «ar fi», persoana posibil rănită) sunt atribuite. Însă sursa este doar presă locală (T2), fără document oficial, iar subiectul este un accident cu posibilă victimă, deci ghidul impune trecerea pe la redactor. Data din denumirea sursei nu poate fi confirmată din text."
+  },
+  "scris": "2026-12-14T09:54:54+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
