@@ -1,9 +1,50 @@
 {
-  "updated_local": "2026-12-13T10:07:48+02:00",
+  "updated_local": "2026-12-14T14:35:53+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "pietrari-explozie-incendiu-rulota-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Pietrari: explozie și incendiu la o rulotă, un bărbat a ajuns la spital",
+      "dek": "Un bărbat a suferit arsuri la mâini și picioare după ce o rulotă a luat foc noaptea trecută, la Pietrari. Pompierii indică drept cauză probabilă explozia unei butelii.",
+      "paragraphs": [
+        "O rulotă a ars în cursul nopții în localitatea Pietrari, potrivit Se întâmplă în Vâlcea. Un bărbat a suferit arsuri la membrele superioare și inferioare și a fost transportat la spital.",
+        "Alarma s-a dat în jurul orei 4:06. Au intervenit pompierii militari de la Punctul de Lucru Bunești, cu o autospecială de stingere cu apă și spumă și o ambulanță SMURD.",
+        "La sosirea salvatorilor, rulota ardea generalizat. Un bărbat se autoevacuase, a primit îngrijiri medicale și a fost dus cu ambulanța SMURD la Unitatea de Primiri Urgențe Vâlcea.",
+        "Pompierii au localizat rapid incendiul și l-au lichidat în limitele găsite. Flăcările au distrus rulota, de aproximativ 12 metri pătrați, precum și unelte de mână, electrocasnice și mobilier.",
+        "Pompierii spun că, cel mai probabil, incendiul a pornit de la explozia unei butelii aflate în interiorul rulotei."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre explozia și incendiul de la o rulotă din Pietrari",
+          "url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-pietrari-explozie-incendiu-rulota-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000029,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/pietrari-explozie-incendiu-rulota-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-14T14:35:53+02:00",
+      "image_caption": "Foto de context: Pietrari, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Conac_boieresc_-_Pietrari,_V%C3%A2lcea.jpg",
+      "image_credit": "Crina-Steliana / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "pietrari-explozie-incendiu-rulota-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "vladesti-incendiu-locuinta-decembrie-2026",
       "section": "URGENȚE",
@@ -444,9 +485,9 @@
       "priority": 2000017,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dragasani-horezu-controale-comercianti-alimentare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-12T11:58:13+02:00",
       "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
@@ -4645,6 +4686,7 @@
     }
   ],
   "current_story_ids": [
+    "pietrari-explozie-incendiu-rulota-decembrie-2026",
     "vladesti-incendiu-locuinta-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026",
     "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026",
@@ -4655,10 +4697,10 @@
     "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
     "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
     "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
-    "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-    "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026"
+    "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026"
   ],
   "archive_story_ids": [
+    "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
     "bujoreni-focuri-avertisment-dn7-decembrie-2026",
     "bujoreni-incendiu-autotren-dn7-decembrie-2026",
     "transalpina-voineasa-circulatie-iarna-decembrie-2026",
