@@ -2,34 +2,414 @@
   "schema_version": 1,
   "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă.",
   "sources": [
-    {"id": "primaria-rmv", "name": "Primăria Râmnicu Vâlcea", "url": "https://www.primariavl.ro/", "tier": "T1", "whitelist": true, "area": "Râmnicu Vâlcea", "activ": false, "nota": "Site-ul nu răspunde din GitHub Actions (rețeaua de acolo e respinsă). Registrul de autorizații de pe dm.primariavl.ro merge."},
-    {"id": "primaria-rmv-hcl", "name": "Consiliul Local Râmnicu Vâlcea — hotărâri 2026", "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn?OpenView&Count=500", "tier": "T1", "whitelist": true, "area": "Râmnicu Vâlcea", "activ": false, "nota": "Lista de hotărâri se încarcă din JavaScript, deci nu are linkuri în pagină. De citit prin ?ReadViewEntries într-o fază următoare."},
-    {"id": "primaria-rmv-autorizatii", "name": "Primăria Râmnicu Vâlcea — autorizații de construire", "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026", "tier": "T1", "whitelist": true, "area": "Râmnicu Vâlcea"},
-    {"id": "cj-valcea", "name": "Consiliul Județean Vâlcea", "url": "https://cjvalcea.ro/", "tier": "T1", "whitelist": true, "area": "județ"},
-    {"id": "cj-valcea-hotarari", "name": "Consiliul Județean Vâlcea — hotărâri 2026", "url": "https://cjvalcea.ro/monitorul-oficial-local/hotararile-autoritatii-deliberative/2026-hotararile-autoritatii-deliberative/", "tier": "T1", "whitelist": true, "area": "județ"},
-    {"id": "isu-valcea-stiri", "name": "ISU Vâlcea — știri locale", "url": "https://isuvl.igsu.ro/stiri-locale", "tier": "T1", "whitelist": true, "area": "județ"},
-    {"id": "isu-valcea-comunicate", "name": "ISU Vâlcea — comunicate de presă", "url": "https://isuvl.igsu.ro/comunicate-de-presa", "tier": "T1", "whitelist": true, "area": "județ"},
-    {"id": "politia-valcea", "name": "Poliția Vâlcea — comunicate", "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate", "tier": "T1", "whitelist": false, "area": "județ", "activ": false, "nota": "Certificatul HTTPS al site-ului e incomplet (lipsește lanțul intermediar); îl reactivăm când e reparat."},
-    {"id": "distributie-oltenia", "name": "Distribuție Energie Oltenia — întreruperi programate", "url": "https://www.distributieoltenia.ro/", "tier": "T1", "whitelist": true, "area": "județ", "include": "(?i)(intreruper|valcea)", "activ": false, "nota": "Prima pagină răspunde 404 roboților; anunțurile de întreruperi ajung și prin primăriile din listă. De găsit pagina cu întreruperi."},
-    {"id": "apavil", "name": "Apavil", "url": "https://apavil.ro/", "tier": "T1", "whitelist": true, "area": "județ"},
-    {"id": "anm-avertizari", "name": "ANM — avertizări meteo", "url": "https://www.meteoromania.ro/avertizari/", "tier": "T1", "whitelist": true, "area": "județ"},
-    {"id": "horezu", "name": "Primăria Horezu — anunțuri", "url": "https://www.orasul-horezu.ro/anunturi", "tier": "T1", "whitelist": true, "area": "Horezu"},
-    {"id": "brezoi", "name": "Primăria Brezoi — comunicate", "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa", "tier": "T1", "whitelist": true, "area": "Brezoi"},
-    {"id": "calimanesti", "name": "Primăria Călimănești", "url": "https://primaria-calimanesti.ro/", "tier": "T1", "whitelist": true, "area": "Călimănești"},
-    {"id": "filarmonica", "name": "Filarmonica Vâlcea — evenimente", "url": "https://filarmonica-valcea.ro/evenimente/", "tier": "T1", "whitelist": true, "area": "Râmnicu Vâlcea"},
-    {"id": "teatrul-anton-pann", "name": "Teatrul Anton Pann", "url": "https://teatrulantonpann.ro/", "tier": "T1", "whitelist": true, "area": "Râmnicu Vâlcea"},
-    {"id": "scm-program", "name": "SCM Râmnicu Vâlcea — program", "url": "https://scmramnicuvalcea.ro/program/", "tier": "T1", "whitelist": true, "area": "Râmnicu Vâlcea"},
-    {"id": "zilesinopti-valcea", "name": "Zile și Nopți — agenda Râmnicu Vâlcea", "url": "https://zilesinopti.ro/evenimente-ramnicu-valcea/", "tier": "T2", "whitelist": false, "area": "Râmnicu Vâlcea", "include": "/evenimente/(?!ramnicu-valcea)", "nota": "Agregator de evenimente din toate sălile din oraș (teatru, concerte, stand-up). Pentru agenda Unde ieșim."},
-    {"id": "casa-sindicatelor", "name": "Casa de Cultură a Sindicatelor Râmnicu Vâlcea — program", "url": "https://zilesinopti.ro/locuri/casa-de-cultura-a-sindicatelor-ramnicu-valcea/", "tier": "T2", "whitelist": false, "area": "Râmnicu Vâlcea", "include": "/evenimente/", "nota": "Programul sălii de pe Str. Tudor Vladimirescu 39, prin Zile și Nopți."},
-    {"id": "cinema-geo-saizescu", "name": "Cinema Geo Săizescu — proiecții", "url": "https://zilesinopti.ro/locuri/cinema-geo-saizescu/", "tier": "T2", "whitelist": false, "area": "Râmnicu Vâlcea", "include": "/evenimente/", "nota": "Proiecțiile speciale ale cinematografului orașului, prin Zile și Nopți."},
-    {"id": "casa-sindicatelor-oficial", "name": "Casa de Cultură a Sindicatelor Vâlcea — pagina oficială", "url": "https://www.anccsr.ro/filiale/ccs-valcea/", "tier": "T1", "whitelist": false, "area": "Râmnicu Vâlcea", "include": "(?i)valcea", "activ": false, "nota": "Pagina filialei pe site-ul ANCCSR. Răspunde, dar nu are linkuri spre spectacole (probă 2026-12-14); programul sălii vine prin sursa casa-sindicatelor."},
-    {"id": "curierul-de-ramnic", "name": "Curierul de Râmnic", "url": "https://curierulderamnic.ro/", "tier": "T2", "whitelist": false, "area": "județ"},
-    {"id": "se-intampla-in-valcea", "name": "Se întâmplă în Vâlcea", "url": "https://seintamplainvalcea.ro/", "tier": "T2", "whitelist": false, "area": "județ"},
-    {"id": "opinia-valcea", "name": "Opinia Vâlcea", "url": "https://www.opiniavl.ro/", "tier": "T2", "whitelist": false, "area": "județ"},
-    {"id": "radio-oltenia", "name": "Radio Oltenia Craiova", "url": "https://www.radiooltenia.ro/", "tier": "T2", "whitelist": false, "area": "regiune", "include": "(?i)(valcea|vâlcea|ramnic|râmnic|horezu|brezoi|dragasani|drăgășani|calimanesti|călimănești|olt)"},
-    {"id": "cs-valcea-1924", "name": "CS Vâlcea 1924 (Lupii Negri) — Facebook", "url": "https://www.facebook.com/csvalcea1924", "tier": "T1", "whitelist": false, "area": "Râmnicu Vâlcea", "sectiune": "SPORT", "canal": "facebook", "foto": {"permis": true, "credit": "CS Vâlcea 1924", "aprobat": "Mihai, 2026-12-11"}, "nota": "Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici. Sursa principală pentru sport: baschet masculin (Liga Națională, FIBA Europe Cup) și celelalte secții ale clubului."},
-    {"id": "cs-valcea-1924-volei", "name": "CS Vâlcea 1924 Volleyball — Facebook", "url": "https://www.facebook.com/profile.php?id=61581742626888", "tier": "T1", "whitelist": false, "area": "Râmnicu Vâlcea", "sectiune": "SPORT", "canal": "facebook", "foto": {"permis": true, "credit": "CS Vâlcea 1924", "aprobat": "Mihai, 2026-12-11"}, "nota": "Secția de volei a clubului. Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici."},
-    {"id": "cs-valcea-1924-fotbal-feminin", "name": "CS Vâlcea 1924 — Fotbal feminin — Facebook", "url": "https://www.facebook.com/profile.php?id=61582716105796", "tier": "T1", "whitelist": false, "area": "Râmnicu Vâlcea", "sectiune": "SPORT", "canal": "facebook", "foto": {"permis": true, "credit": "CS Vâlcea 1924", "aprobat": "Mihai, 2026-12-11"}, "nota": "Secția de fotbal feminin a clubului. Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici."},
-    {"id": "cs-valcea-1924-judo", "name": "CS Vâlcea 1924 — Judo — Facebook", "url": "https://www.facebook.com/csvalcea1924judo", "tier": "T1", "whitelist": false, "area": "Râmnicu Vâlcea", "sectiune": "SPORT", "canal": "facebook", "foto": {"permis": true, "credit": "CS Vâlcea 1924", "aprobat": "Mihai, 2026-12-11"}, "nota": "Secția de judo a clubului. Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici."}
+    {
+      "id": "primaria-rmv",
+      "name": "Primăria Râmnicu Vâlcea",
+      "url": "https://www.primariavl.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "activ": false,
+      "nota": "Site-ul nu răspunde din GitHub Actions (rețeaua de acolo e respinsă). Registrul de autorizații de pe dm.primariavl.ro merge."
+    },
+    {
+      "id": "primaria-rmv-hcl",
+      "name": "Consiliul Local Râmnicu Vâlcea — hotărâri 2026",
+      "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn?OpenView&Count=500",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "activ": false,
+      "nota": "Lista de hotărâri se încarcă din JavaScript, deci nu are linkuri în pagină. De citit prin ?ReadViewEntries într-o fază următoare."
+    },
+    {
+      "id": "primaria-rmv-autorizatii",
+      "name": "Primăria Râmnicu Vâlcea — autorizații de construire",
+      "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea"
+    },
+    {
+      "id": "cj-valcea",
+      "name": "Consiliul Județean Vâlcea",
+      "url": "https://cjvalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ"
+    },
+    {
+      "id": "cj-valcea-hotarari",
+      "name": "Consiliul Județean Vâlcea — hotărâri 2026",
+      "url": "https://cjvalcea.ro/monitorul-oficial-local/hotararile-autoritatii-deliberative/2026-hotararile-autoritatii-deliberative/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ"
+    },
+    {
+      "id": "isu-valcea-stiri",
+      "name": "ISU Vâlcea — știri locale",
+      "url": "https://isuvl.igsu.ro/stiri-locale",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ"
+    },
+    {
+      "id": "isu-valcea-comunicate",
+      "name": "ISU Vâlcea — comunicate de presă",
+      "url": "https://isuvl.igsu.ro/comunicate-de-presa",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ"
+    },
+    {
+      "id": "politia-valcea",
+      "name": "Poliția Vâlcea — comunicate",
+      "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "județ",
+      "activ": false,
+      "nota": "Certificatul HTTPS al site-ului e incomplet (lipsește lanțul intermediar); îl reactivăm când e reparat."
+    },
+    {
+      "id": "distributie-oltenia",
+      "name": "Distribuție Energie Oltenia — întreruperi programate",
+      "url": "https://www.distributieoltenia.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "include": "(?i)(intreruper|valcea)",
+      "activ": false,
+      "nota": "Prima pagină răspunde 404 roboților; anunțurile de întreruperi ajung și prin primăriile din listă. De găsit pagina cu întreruperi."
+    },
+    {
+      "id": "apavil",
+      "name": "Apavil",
+      "url": "https://apavil.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ"
+    },
+    {
+      "id": "anm-avertizari",
+      "name": "ANM — avertizări meteo",
+      "url": "https://www.meteoromania.ro/avertizari/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ"
+    },
+    {
+      "id": "horezu",
+      "name": "Primăria Horezu — anunțuri",
+      "url": "https://www.orasul-horezu.ro/anunturi",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Horezu"
+    },
+    {
+      "id": "brezoi",
+      "name": "Primăria Brezoi — comunicate",
+      "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Brezoi"
+    },
+    {
+      "id": "calimanesti",
+      "name": "Primăria Călimănești",
+      "url": "https://primaria-calimanesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Călimănești"
+    },
+    {
+      "id": "filarmonica",
+      "name": "Filarmonica Vâlcea — evenimente",
+      "url": "https://filarmonica-valcea.ro/evenimente/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea"
+    },
+    {
+      "id": "teatrul-anton-pann",
+      "name": "Teatrul Anton Pann",
+      "url": "https://teatrulantonpann.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea"
+    },
+    {
+      "id": "scm-program",
+      "name": "SCM Râmnicu Vâlcea — program",
+      "url": "https://scmramnicuvalcea.ro/program/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea"
+    },
+    {
+      "id": "zilesinopti-valcea",
+      "name": "Zile și Nopți — agenda Râmnicu Vâlcea",
+      "url": "https://zilesinopti.ro/evenimente-ramnicu-valcea/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "include": "/evenimente/(?!ramnicu-valcea)",
+      "nota": "Agregator de evenimente din toate sălile din oraș (teatru, concerte, stand-up). Pentru agenda Unde ieșim."
+    },
+    {
+      "id": "casa-sindicatelor",
+      "name": "Casa de Cultură a Sindicatelor Râmnicu Vâlcea — program",
+      "url": "https://zilesinopti.ro/locuri/casa-de-cultura-a-sindicatelor-ramnicu-valcea/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "include": "/evenimente/",
+      "nota": "Programul sălii de pe Str. Tudor Vladimirescu 39, prin Zile și Nopți."
+    },
+    {
+      "id": "cinema-geo-saizescu",
+      "name": "Cinema Geo Săizescu — proiecții",
+      "url": "https://zilesinopti.ro/locuri/cinema-geo-saizescu/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "include": "/evenimente/",
+      "nota": "Proiecțiile speciale ale cinematografului orașului, prin Zile și Nopți."
+    },
+    {
+      "id": "casa-sindicatelor-oficial",
+      "name": "Casa de Cultură a Sindicatelor Vâlcea — pagina oficială",
+      "url": "https://www.anccsr.ro/filiale/ccs-valcea/",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "include": "(?i)valcea",
+      "activ": false,
+      "nota": "Pagina filialei pe site-ul ANCCSR. Răspunde, dar nu are linkuri spre spectacole (probă 2026-12-14); programul sălii vine prin sursa casa-sindicatelor."
+    },
+    {
+      "id": "curierul-de-ramnic",
+      "name": "Curierul de Râmnic",
+      "url": "https://curierulderamnic.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ"
+    },
+    {
+      "id": "se-intampla-in-valcea",
+      "name": "Se întâmplă în Vâlcea",
+      "url": "https://seintamplainvalcea.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ"
+    },
+    {
+      "id": "opinia-valcea",
+      "name": "Opinia Vâlcea",
+      "url": "https://www.opiniavl.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ"
+    },
+    {
+      "id": "radio-oltenia",
+      "name": "Radio Oltenia Craiova",
+      "url": "https://www.radiooltenia.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "regiune",
+      "include": "(?i)(valcea|vâlcea|ramnic|râmnic|horezu|brezoi|dragasani|drăgășani|calimanesti|călimănești|olt)"
+    },
+    {
+      "id": "cs-valcea-1924",
+      "name": "CS Vâlcea 1924 (Lupii Negri) — Facebook",
+      "url": "https://www.facebook.com/csvalcea1924",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "sectiune": "SPORT",
+      "canal": "facebook",
+      "foto": {
+        "permis": true,
+        "credit": "CS Vâlcea 1924",
+        "aprobat": "Mihai, 2026-12-11"
+      },
+      "nota": "Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici. Sursa principală pentru sport: baschet masculin (Liga Națională, FIBA Europe Cup) și celelalte secții ale clubului."
+    },
+    {
+      "id": "cs-valcea-1924-volei",
+      "name": "CS Vâlcea 1924 Volleyball — Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61581742626888",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "sectiune": "SPORT",
+      "canal": "facebook",
+      "foto": {
+        "permis": true,
+        "credit": "CS Vâlcea 1924",
+        "aprobat": "Mihai, 2026-12-11"
+      },
+      "nota": "Secția de volei a clubului. Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici."
+    },
+    {
+      "id": "cs-valcea-1924-fotbal-feminin",
+      "name": "CS Vâlcea 1924 — Fotbal feminin — Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61582716105796",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "sectiune": "SPORT",
+      "canal": "facebook",
+      "foto": {
+        "permis": true,
+        "credit": "CS Vâlcea 1924",
+        "aprobat": "Mihai, 2026-12-11"
+      },
+      "nota": "Secția de fotbal feminin a clubului. Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici."
+    },
+    {
+      "id": "cs-valcea-1924-judo",
+      "name": "CS Vâlcea 1924 — Judo — Facebook",
+      "url": "https://www.facebook.com/csvalcea1924judo",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "sectiune": "SPORT",
+      "canal": "facebook",
+      "foto": {
+        "permis": true,
+        "credit": "CS Vâlcea 1924",
+        "aprobat": "Mihai, 2026-12-11"
+      },
+      "nota": "Secția de judo a clubului. Pagina oficială a clubului. Colectorul nu citește Facebook (paginile altora cer aprobare Meta, fără scraping): postările se citesc la cerere, prin Chrome-ul lui Mihai. Clubul pune pozele la dispoziție (Mihai, 2026-12-11): poza se salvează în editorial/foto/ și se trece în câmpul foto al articolului, cu creditul de aici."
+    },
+    {
+      "id": "prefectura-valcea",
+      "name": "Instituția Prefectului — Județul Vâlcea",
+      "url": "https://vl.prefectura.mai.gov.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+    },
+    {
+      "id": "primaria-dragasani",
+      "name": "Primăria Drăgășani",
+      "url": "https://www.primariadragasani.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Drăgășani",
+      "nota": "Proba din 14.12.2026: site-ul nu răspunde din GitHub (timeout).",
+      "activ": false
+    },
+    {
+      "id": "primaria-baile-olanesti",
+      "name": "Primăria Băile Olănești",
+      "url": "https://www.primariabaileolanesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Băile Olănești",
+      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+    },
+    {
+      "id": "primaria-ocnele-mari",
+      "name": "Primăria Ocnele Mari",
+      "url": "https://www.primariaocnelemari.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Ocnele Mari",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    },
+    {
+      "id": "primaria-babeni",
+      "name": "Primăria Băbeni",
+      "url": "https://www.primariababeni.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Băbeni",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    },
+    {
+      "id": "primaria-balcesti",
+      "name": "Primăria Bălcești",
+      "url": "https://www.primariabalcesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Bălcești",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    },
+    {
+      "id": "primaria-berbesti",
+      "name": "Primăria Berbești",
+      "url": "https://www.primariaberbesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Berbești",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    },
+    {
+      "id": "dsp-valcea",
+      "name": "DSP Vâlcea — Direcția de Sănătate Publică",
+      "url": "https://www.dspvalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "nota": "Proba din 14.12.2026: certificat SSL invalid.",
+      "activ": false
+    },
+    {
+      "id": "spital-judetean-valcea",
+      "name": "Spitalul Județean de Urgență Vâlcea",
+      "url": "https://www.spitalvalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    },
+    {
+      "id": "ajofm-valcea",
+      "name": "AJOFM Vâlcea — locuri de muncă și comunicate",
+      "url": "https://www.anofm.ro/valcea/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+    },
+    {
+      "id": "isj-valcea",
+      "name": "ISJ Vâlcea — Inspectoratul Școlar",
+      "url": "https://www.isjvalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+    },
+    {
+      "id": "drdp-craiova",
+      "name": "DRDP Craiova — drumuri naționale",
+      "url": "https://www.drdpcraiova.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    },
+    {
+      "id": "apm-valcea",
+      "name": "APM Vâlcea — calitatea mediului",
+      "url": "http://apmvl.anpm.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
+    }
   ]
 }
