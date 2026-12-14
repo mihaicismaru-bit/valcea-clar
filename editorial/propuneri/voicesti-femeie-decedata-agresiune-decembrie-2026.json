@@ -1,0 +1,75 @@
+{
+ "articol": {
+  "id": "voicesti-femeie-decedata-agresiune-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Voicești: o femeie a murit după o agresiune, un bărbat a fost reținut",
+  "dek": "Ancheta e la procurorii din Olt. Bărbatul reținut este cercetat pentru omor și urmează să fie propusă arestarea preventivă pentru 30 de zile.",
+  "paragraphs": [
+   "O femeie de 28 de ani, din Drăgășani, a murit după o agresiune petrecută într-o locuință din comuna Voicești, potrivit Inspectoratului de Poliție Județean Olt. Victima a fost adusă la Spitalul Județean de Urgență Slatina cu mai multe plăgi înjunghiate, dar nu mai avea semne vitale.",
+   "Polițiștii au fost sesizați de reprezentanții unității medicale în noaptea de 13 spre 14 decembrie, în jurul orei 21:55. Primele verificări au arătat că agresiunea ar fi avut loc la Voicești.",
+   "Un bărbat de 38 de ani, din comuna Grădinari, județul Olt, a fost reținut pentru 24 de ore, pe 14 decembrie. Este cercetat pentru omor asupra unui membru de familie.",
+   "Bărbatul urmează să fie prezentat Tribunalului Olt, cu propunere de arestare preventivă pentru 30 de zile. Poliția precizează că persoana cercetată beneficiază de prezumția de nevinovăție.",
+   "Informațiile provin din presa locală, care citează IPJ Olt. Poliția îndeamnă cetățenii să sune la 112 ori de câte ori situația o cere."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie, care citează IPJ Olt",
+    "url": "https://seintamplainvalcea.ro/2026/12/14/crima-in-judetul-valcea-o-tanara-din-dragasani-a-murit-dupa-ce-ar-fi-fost-injunghiata-de-concubinul-din-olt/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "O femeie de 28 de ani a murit după o agresiune la Voicești, iar un bărbat a fost reținut. Ancheta este la procurorii din Olt, potrivit IPJ Olt, citat de Se întâmplă în Vâlcea.",
+  "instagram": "O femeie de 28 de ani a murit după o agresiune într-o locuință din Voicești. Un bărbat de 38 de ani a fost reținut și este cercetat pentru omor, potrivit IPJ Olt. Persoana cercetată beneficiază de prezumția de nevinovăție. Link în bio. #valcea #voicesti"
+ },
+ "redactie": {
+  "element_id": "4dc76835306b",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/crima-in-judetul-valcea-o-tanara-din-dragasani-a-murit-dupa-ce-ar-fi-fost-injunghiata-de-concubinul-din-olt/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Ancheta e la procurorii din Olt. Bărbatul reținut este cercetat pentru omor și urmează să fie propusă arestarea preventivă pentru 30 de zile.",
+     "problema": "Dek-ul are 144 de caractere, deci încadrarea în limită e corectă, dar nu spune ce schimbă știrea pentru cititor (cine e afectat). Pe fond, e conform sursei."
+    },
+    {
+     "fragment": "O femeie de 28 de ani, din Drăgășani, a murit după o agresiune petrecută într-o locuință din comuna Voicești",
+     "problema": "Articolul tratează un deces și o victimă: vârsta și localitatea de domiciliu pot face victima identificabilă (regula 6: victimele nu sunt niciodată identificabile). În plus, formularea afirmă ca fapt o agresiune, deși sursa spune „ar fi fost înjunghiată”."
+    },
+    {
+     "fragment": "Un bărbat de 38 de ani, din comuna Grădinari, județul Olt, a fost reținut pentru 24 de ore",
+     "problema": "Vârsta și localitatea de domiciliu ale unei persoane reținute, împreună cu datele victimei (concubin/membru de familie), pot permite identificarea; subiect cu persoană cercetată, obligatoriu la redactor."
+    },
+    {
+     "fragment": "Victima a fost adusă la Spitalul Județean de Urgență Slatina cu mai multe plăgi înjunghiate",
+     "problema": "Titlul și corpul prezintă agresiunea ca fapt stabilit; sursa folosește condiționalul („ar fi avut loc”, „ar fi fost înjunghiată”). Articolul omite și că suspectul este concubinul victimei, deși păstrează „membru de familie”."
+    },
+    {
+     "fragment": "Poliția precizează că persoana cercetată beneficiază de prezumția de nevinovăție.",
+     "problema": "Corect față de sursă, dar paragraful final atribuie Poliției un îndemn general la 112, iar sursa e un articol din presa locală (T2), nu comunicatul IPJ Olt; ghidul cere ca știrea să fie scrisă din documentul oficial dacă există."
+    },
+    {
+     "fragment": "Informațiile provin din presa locală, care citează IPJ Olt. Poliția îndeamnă cetățenii să sune la 112 ori de câte ori situația o cere.",
+     "problema": "Ultimul paragraf nu spune ce urmează sau ce se mai poate verifica, ci repetă proveniența și un îndemn general; sursa e doar un ziar (T2), fără comunicatul oficial. Articolul ar fi trebuit să citeze explicit ziarul în text („potrivit Se întâmplă în Vâlcea”), nu doar la final."
+    },
+    {
+     "fragment": "Polițiștii au fost sesizați de reprezentanții unității medicale în noaptea de 13 spre 14 decembrie, în jurul orei 21:55.",
+     "problema": "Sursa dă ora 21:55 pentru noaptea de 13 spre 14 decembrie, ceea ce e intern contradictoriu; articolul preia ora fără să semnaleze neconcordanța."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Subiect sensibil: deces, victimă și persoană reținută, cu vârste și localități care pot face persoanele identificabile, plus sursă T2 (presă locală). Faptele reies în mare parte din sursă, dar articolul trebuie să treacă pe la redactor pentru anonimizare, atribuire explicită și corectarea condiționalului."
+  },
+  "scris": "2026-12-14T09:54:54+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
