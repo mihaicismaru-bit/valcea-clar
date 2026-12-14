@@ -2898,5 +2898,29 @@
    "motiv": "Trei șoferi prinși băuți la volan în Vâlcea, un incident de siguranță rutieră; nu e acoperit de titlurile publicate. Sursă T2, fără nume de persoane."
   },
   "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
+ },
+ {
+  "id": "18b4054c5cc5",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/13/primarul-din-galicea-impozitele-nu-vor-creste-anul-viitor-apel-catre-cei-care-raspandesc-zvonuri-in-comuna-inainte-de-sarbatori/",
+  "text": "Primarul din Galicea: „Impozitele nu vor crește anul viitor!”. Apel către cei care răspândesc zvonuri în comună, înainte de sărbători",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-14T05:52:58+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "1874b87dabcd",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/13/foto-un-banchet-dedicat-copiilor-din-babeni-la-initiativa-primarului-stefan-bizic/",
+  "text": "FOTO: Un banchet dedicat copiilor din Băbeni, la inițiativa primarului Ștefan Bîzîc",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-14T05:52:58+00:00",
+  "stare": "nou"
  }
 ]
