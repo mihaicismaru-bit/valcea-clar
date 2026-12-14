@@ -3859,7 +3859,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "e09d35408315",
    "e_stire": true,
@@ -3867,7 +3867,8 @@
    "risc": "sanatate",
    "prioritate": "3",
    "motiv": "Echipament medical nou la SJU Vâlcea, știre locală din sursă T2 care trebuie verificată pe comunicatul spitalului."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/136"
  },
  {
   "id": "7ac2c4429349",
@@ -3879,7 +3880,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T13:53:05+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "7ac2c4429349",
    "e_stire": true,
@@ -3887,7 +3888,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Declarația primarului din Șirineasa despre impozite neschimbate în 2027, comună diferită de titlurile publicate; sursă T2, trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/137"
  },
  {
   "id": "70f8c51bb905",
@@ -4280,7 +4282,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1b9605d47dd3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural din Târgu Jiu, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "24cb9478c486",
@@ -4292,7 +4302,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "24cb9478c486",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol la București, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "b0bbc703435f",
@@ -4304,7 +4322,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b0bbc703435f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Bienală de grafică în afara județului Vâlcea, fără relevanță locală."
+  }
  },
  {
   "id": "2114d4f00208",
@@ -4316,7 +4342,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2114d4f00208",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Subiect național despre rezidențiat, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "8d95258b6d9c",
@@ -4328,7 +4362,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8d95258b6d9c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Strategie națională de digitalizare a sănătății, fără legătură directă cu Vâlcea."
+  }
  },
  {
   "id": "77ab939bdc17",
@@ -4340,6 +4382,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "77ab939bdc17",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Chirurgie robotică la Miercurea-Ciuc, în afara județului Vâlcea."
+  }
  }
 ]
