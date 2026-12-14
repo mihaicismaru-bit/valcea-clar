@@ -81,6 +81,29 @@ SCHEMA_TRIERE = {
     'additionalProperties': False,
 }
 
+CATEGORII_EVENIMENT = ['Concert', 'Teatru', 'Teatru pentru copii', 'Spectacol', 'Festival', 'Târg',
+                       'Expoziție', 'Film', 'Sport', 'Comunitate', 'Altul']
+
+SCHEMA_EVENIMENT = {
+    'type': 'object',
+    'properties': {
+        'exista': {'type': 'boolean'},
+        'titlu': {'type': 'string'},
+        'categorie': {'type': 'string', 'enum': CATEGORII_EVENIMENT},
+        'data': {'type': 'string'},
+        'data_sfarsit': {'type': 'string'},
+        'ora': {'type': 'string'},
+        'loc': {'type': 'string'},
+        'localitate': {'type': 'string'},
+        'pret': {'type': 'string'},
+        'bilete_url': {'type': 'string'},
+        'organizator': {'type': 'string'},
+    },
+    'required': ['exista', 'titlu', 'categorie', 'data', 'data_sfarsit', 'ora', 'loc', 'localitate',
+                 'pret', 'bilete_url', 'organizator'],
+    'additionalProperties': False,
+}
+
 SCHEMA_ARTICOL = {
     'type': 'object',
     'properties': {
@@ -108,6 +131,7 @@ SCHEMA_ARTICOL = {
         'risc': {'type': 'string', 'enum': RISCURI},
         'facebook': {'type': 'string'},
         'instagram': {'type': 'string'},
+        'eveniment': SCHEMA_EVENIMENT,
         'persoane_publice': {
             'type': 'array',
             'items': {
@@ -123,7 +147,7 @@ SCHEMA_ARTICOL = {
         },
     },
     'required': ['publica', 'motiv_nepublicare', 'slug', 'section', 'editorial_product', 'headline', 'dek',
-                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram', 'persoane_publice'],
+                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram', 'eveniment', 'persoane_publice'],
     'additionalProperties': False,
 }
 
@@ -298,7 +322,14 @@ ROL_SCRIERE = (
     'persoane_publice: oamenii cu funcție publică din Vâlcea numiți în sursă (aleși, prefect, subprefect, '
     'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
     'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
-    'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte.'
+    'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte. '
+    'eveniment: pentru agenda „Unde ieșim”. exista=true doar dacă articolul anunță un eveniment public viitor '
+    'la care cititorii pot merge (concert, spectacol, festival, târg, expoziție, competiție sportivă, colindat, '
+    'film), cu data scrisă în sursă. Nu pentru ședințe, consultații, programări, termene sau lucrări. '
+    'data și data_sfarsit în format AAAA-LL-ZZ (data_sfarsit = data dacă ține o zi), ora HH:MM sau "", '
+    'loc = sala sau locul exact, pret cum îl dă sursa ("intrare liberă", "50 de lei") sau "", '
+    'bilete_url doar dacă sursa dă adresa. Orice câmp necunoscut rămâne "". Dacă exista=false, restul rămâne "" '
+    'și categorie=Altul.'
 )
 
 ROL_VERIFICARE = (
@@ -401,7 +432,21 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'model': MODEL_SCRIERE,
             'persoane_publice': articol.get('persoane_publice') or [],
         },
+        'eveniment': eveniment_din_articol(articol.get('eveniment')),
     }
+
+
+def eveniment_din_articol(ev: dict | None) -> dict | None:
+    """Păstrează evenimentul doar dacă are titlu și o dată validă."""
+    if not ev or not ev.get('exista'):
+        return None
+    try:
+        datetime.strptime(ev.get('data') or '', '%Y-%m-%d')
+    except ValueError:
+        return None
+    if not (ev.get('titlu') or '').strip():
+        return None
+    return {k: (v.strip() if isinstance(v, str) else v) for k, v in ev.items() if k != 'exista'}
 
 
 def _git(*args: str) -> str:
@@ -414,6 +459,12 @@ def corp_pr(p: dict) -> str:
     probleme = '\n'.join(f'- „{x["fragment"]}”: {x["problema"]}' for x in v['probleme']) or '- niciuna'
     surse = '\n'.join(f'- [{s["name"]}]({s["url"]}) ({s["tier"]})' for s in a['sources'])
     corp = '\n\n'.join(a['paragraphs'])
+    ev = p.get('eveniment')
+    agenda = ''
+    if ev:
+        detalii = ' · '.join(x for x in [ev.get('data'), ev.get('ora'), ev.get('loc'), ev.get('localitate'),
+                                         ev.get('pret')] if x)
+        agenda = f"\n\n**Intră în „Unde ieșim”:** {ev.get('categorie')} — {ev.get('titlu')} ({detalii})"
     return f"""**{a['editorial_product']} · {a['section']}**
 
 ### {a['headline']}
@@ -435,7 +486,7 @@ Probleme găsite:
 
 **Facebook:** {p['social']['facebook']}
 
-**Instagram:** {p['social']['instagram']}
+**Instagram:** {p['social']['instagram']}{agenda}
 
 ---
 Merge = articolul se publică pe valceaclar.ro în câteva minute. Close = aruncat. Poți edita textul direct în fișierul `editorial/propuneri/{a['id']}.json` înainte de merge.

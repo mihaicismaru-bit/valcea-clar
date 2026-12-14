@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -21,6 +22,7 @@ ARTICOLE = ROOT / 'content' / 'articles.json'
 PROPUNERI = ROOT / 'editorial' / 'propuneri'
 SOCIAL = ROOT / 'editorial' / 'social'
 POLITICIENI = ROOT / 'editorial' / 'politicieni.json'
+EVENIMENTE = ROOT / 'content' / 'events.json'
 SITE = 'https://valceaclar.ro'
 MAX_CURENTE = 12
 OBLIGATORII = ('id', 'section', 'headline', 'dek', 'paragraphs', 'sources', 'editorial_product')
@@ -86,6 +88,58 @@ def invata_persoane(persoane: list[dict], url_articol: str, zi: str) -> list[str
     return noi
 
 
+def _ziua(text: str):
+    try:
+        return datetime.strptime(str(text or '')[:10], '%Y-%m-%d').date()
+    except ValueError:
+        return None
+
+
+def adauga_eveniment(ev: dict | None, art: dict, sursa_url: str, cand: datetime) -> bool:
+    """Pune în content/events.json evenimentul anunțat de articol și scoate evenimentele trecute."""
+    doc = json.loads(EVENIMENTE.read_text(encoding='utf-8')) if EVENIMENTE.exists() else {'events': []}
+    azi = cand.date()
+    # evenimentele încheiate ies din agendă
+    doc['events'] = [e for e in doc.get('events') or []
+                     if (_ziua(e.get('event_end') or e.get('event_start') or e.get('start')) or azi) >= azi]
+    adaugat = False
+    zi = _ziua((ev or {}).get('data'))
+    if ev and zi and zi >= azi:
+        sfarsit = _ziua(ev.get('data_sfarsit')) or zi
+        ora = ev.get('ora') if re.fullmatch(r'\d{1,2}:\d{2}', ev.get('ora') or '') else ''
+        fus = ora_romaniei(datetime(zi.year, zi.month, zi.day, 12, tzinfo=timezone.utc)).strftime('%z')
+        fus = f'{fus[:3]}:{fus[3:]}'
+        start = f'{zi.isoformat()}T{ora.zfill(5) if ora else "00:00"}:00{fus}'
+        pret = (ev.get('pret') or '').strip()
+        doc['events'] = [e for e in doc['events'] if e.get('story_id') != art['id']]
+        doc['events'].append({
+            'id': f'{art["id"]}',
+            'event_id': f'{art["id"]}',
+            'story_id': art['id'],
+            'title': ev.get('titlu') or art['headline'],
+            'category': ev.get('categorie') or 'Eveniment',
+            'start': start,
+            'event_start': zi.isoformat(),
+            'event_end': sfarsit.isoformat(),
+            'start_time': ora.zfill(5) if ora else None,
+            'venue': ev.get('loc') or None,
+            'locality': ev.get('localitate') or None,
+            'price_status': 'free' if re.search(r'(?i)gratuit|liber', pret) else ('paid' if pret else 'unknown'),
+            'price': pret or None,
+            'ticket_url': ev.get('bilete_url') if str(ev.get('bilete_url') or '').startswith('https://') else None,
+            'organiser': ev.get('organizator') or None,
+            'source_url': sursa_url or ((art.get('sources') or [{}])[0].get('url')),
+            'checked_at': cand.isoformat(),
+            'status': 'scheduled',
+            'canonical_source': 'VÂLCEA CLAR',
+        })
+        adaugat = True
+    doc['events'].sort(key=lambda e: str(e.get('start') or ''))
+    doc['updated_at'] = cand.isoformat()
+    EVENIMENTE.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return adaugat
+
+
 def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> list[str]:
     fisiere = sorted(PROPUNERI.glob('*.json'))
     if not fisiere:
@@ -142,6 +196,8 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
         for nume in invata_persoane((p.get('redactie') or {}).get('persoane_publice') or [],
                                     f'{SITE}/stiri/{art["id"]}/', cand.date().isoformat()):
             print(f'Persoană publică nouă: {nume}')
+        if adauga_eveniment(p.get('eveniment'), art, (p.get('redactie') or {}).get('sursa_url', ''), cand):
+            print(f'În agenda „Unde ieșim”: {art["headline"]}')
         f.unlink()
 
     dupa_id = {a['id']: a for a in articole}

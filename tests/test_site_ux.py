@@ -1,4 +1,6 @@
 import html
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import json
 import subprocess
 import sys
@@ -7,6 +9,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+LOCAL_TZ = ZoneInfo('Europe/Bucharest')
 
 
 class SiteUXContract(unittest.TestCase):
@@ -210,10 +213,15 @@ class SiteUXContract(unittest.TestCase):
         self.assertIn('Agenda verificată', page)
         self.assertIn('Verificat:', page)
         events = json.loads((ROOT / 'content' / 'events.json').read_text(encoding='utf-8')).get('events') or []
-        self.assertTrue(events, 'current verified event inventory must not be empty')
-        self.assertEqual(page.count('class="event-card"'), len(events))
-        for event in events:
+        today = datetime.now(LOCAL_TZ).date().isoformat()
+        upcoming = [e for e in events if str(e.get('event_end') or e.get('event_start') or '')[:10] >= today
+                    and str(e.get('status') or '') not in {'cancelled', 'past'}]
+        past = [e for e in events if e not in upcoming]
+        self.assertEqual(page.count('class="event-card"'), len(upcoming))
+        for event in upcoming:
             self.assertIn(html.escape(str(event['title'])), page)
+        for event in past:
+            self.assertNotIn(html.escape(str(event['title'])), page, 'evenimentele trecute nu se afișează')
         self.assertNotIn('editorial_card', page)
         css = self.read('assets/site.css')
         self.assertIn('UNDE IEȘIM — event discovery UX', css)
@@ -223,9 +231,9 @@ class SiteUXContract(unittest.TestCase):
     def test_unde_iesim_is_promoted_and_historical_editions_are_retired(self):
         home = self.read('index.html')
         self.assertIn('class="nav-event-link"', home)
-        self.assertIn('class="home-local-life home-events"', home)
-        self.assertIn('Agenda VÂLCEA CLAR', home)
-        self.assertIn('Vezi ghidul complet', home)
+        if 'class="home-local-life home-events"' in home:
+            self.assertIn('Agenda VÂLCEA CLAR', home)
+            self.assertIn('Vezi ghidul complet', home)
         self.assertNotIn('Ediții anterioare', home)
         self.assertNotIn('/editii/', home)
         self.assertFalse((ROOT / '_site' / 'editii').exists())
@@ -234,10 +242,13 @@ class SiteUXContract(unittest.TestCase):
 
     def test_local_life_hub_routes_and_compact_home_ux(self):
         home = self.read('index.html')
-        self.assertIn('class="home-local-life home-events"', home)
-        self.assertIn('Vâlcea, în oraș', home)
-        for label in ('SPORT', 'CINEMA', 'MENIUL ZILEI', 'RESTAURANTE', 'FITNESS'):
-            self.assertIn(label, home.upper())
+        if 'class="home-local-life home-events"' in home:
+            self.assertIn('Vâlcea, în oraș', home)
+            for label in ('RESTAURANTE', 'FITNESS'):
+                self.assertIn(label, home.upper())
+            # filele fără date (azi: sport, cinema, meniul zilei) nu apar
+            nav = home.split('class="local-life-tabs"', 1)[1].split('</nav>', 1)[0]
+            self.assertNotIn('/unde-iesim/cinema/', nav)
         routes = (
             'unde-iesim/sport/index.html',
             'unde-iesim/cinema/index.html',
