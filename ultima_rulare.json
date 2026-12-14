@@ -1,11 +1,11 @@
 {
- "cand": "2026-12-14T12:30:27+00:00",
+ "cand": "2026-12-14T13:53:05+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
    "http": 200,
    "linkuri": 51,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -26,14 +26,14 @@
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 0,
+   "noi": 5,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -96,7 +96,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 43,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -123,8 +123,8 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 54,
-   "noi": 1,
+   "linkuri": 55,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -138,7 +138,35 @@
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 66,
-   "noi": 15,
+   "noi": 6,
+   "eroare": ""
+  },
+  {
+   "sursa": "prefectura-valcea",
+   "http": 200,
+   "linkuri": 99,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "primaria-baile-olanesti",
+   "http": 200,
+   "linkuri": 136,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "ajofm-valcea",
+   "http": 200,
+   "linkuri": 152,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "isj-valcea",
+   "http": 200,
+   "linkuri": 100,
+   "noi": 0,
    "eroare": ""
   }
  ]
