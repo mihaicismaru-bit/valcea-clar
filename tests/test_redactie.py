@@ -148,7 +148,8 @@ class IntegreazaTests(unittest.TestCase):
         self.propuneri.mkdir()
         for p in (patch.object(integreaza, 'ARTICOLE', self.articole),
                   patch.object(integreaza, 'PROPUNERI', self.propuneri),
-                  patch.object(integreaza, 'SOCIAL', self.root / 'social')):
+                  patch.object(integreaza, 'SOCIAL', self.root / 'social'),
+                  patch.object(integreaza, 'EVENIMENTE', self.root / 'events.json')):
             p.start()
             self.addCleanup(p.stop)
 
@@ -175,6 +176,33 @@ class IntegreazaTests(unittest.TestCase):
         social = json.loads((self.root / 'social' / f'{art_id}.json').read_text())
         self.assertEqual(social['url'], f'https://valceaclar.ro/stiri/{art_id}/')
         self.assertEqual(social['facebook'], 'Apa se oprește luni la Horezu.')
+
+    def test_evenimentul_anuntat_intra_in_agenda_iar_cele_trecute_ies(self):
+        (self.root / 'events.json').write_text(json.dumps({'events': [
+            {'id': 'vechi', 'title': 'Concert trecut', 'start': '2026-10-19T19:00:00+03:00',
+             'event_start': '2026-10-19', 'event_end': '2026-10-19'}]}), encoding='utf-8')
+        ev = {'exista': True, 'titlu': 'Fantezie de Crăciun', 'categorie': 'Spectacol', 'data': '2026-12-21',
+              'data_sfarsit': '', 'ora': '19:00', 'loc': 'Casa de Cultură', 'localitate': 'Râmnicu Vâlcea',
+              'pret': '50 de lei', 'bilete_url': '', 'organizator': 'Filarmonica'}
+        p = redactie.construieste_propunere(
+            {'id': 'e', 'sursa': 's', 'url': 'https://filarmonica-valcea.ro/x', 'tier': 'T1', 'whitelist': True},
+            dict(ARTICOL, slug='fantezie', eveniment=ev), VERIFICARE, datetime(2026, 12, 10, tzinfo=timezone.utc))
+        self.assertNotIn('exista', p['eveniment'])
+        self.assertIn('Intră în „Unde ieșim”', redactie.corp_pr(p))
+        (self.propuneri / f'{p["articol"]["id"]}.json').write_text(json.dumps(p), encoding='utf-8')
+        integreaza.integreaza(cand=datetime(2026, 12, 10, 12, tzinfo=timezone.utc))
+        evenimente = json.loads((self.root / 'events.json').read_text())['events']
+        self.assertEqual([e['title'] for e in evenimente], ['Fantezie de Crăciun'])
+        e = evenimente[0]
+        self.assertEqual(e['start'], '2026-12-21T19:00:00+02:00')
+        self.assertEqual(e['event_end'], '2026-12-21')
+        self.assertEqual(e['story_id'], p['articol']['id'])
+        self.assertEqual(e['price_status'], 'paid')
+        self.assertEqual(e['source_url'], 'https://filarmonica-valcea.ro/x')
+
+    def test_articolul_fara_eveniment_nu_atinge_agenda_decat_pentru_curatenie(self):
+        self.assertIsNone(redactie.eveniment_din_articol({'exista': False}))
+        self.assertIsNone(redactie.eveniment_din_articol({'exista': True, 'titlu': 'X', 'data': '21 decembrie'}))
 
     def test_propunerea_fara_sursa_e_refuzata_si_nimic_nu_se_schimba(self):
         art_id = self._propunere('fara sursa')

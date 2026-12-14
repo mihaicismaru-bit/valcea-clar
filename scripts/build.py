@@ -341,6 +341,7 @@ if not current_articles and 'current_story_ids' not in article_payload:
 legal = load('legal.json')
 events_payload = load('events.json') if (C / 'events.json').exists() else {'events': []}
 events = events_payload.get('events') or []
+article_ids = {str(article.get('id') or '') for article in articles}
 local_life = load('local_life.json') if (C / 'local_life.json').exists() else {}
 sports = local_life.get('sports') or []
 cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
@@ -551,16 +552,51 @@ def local_today():
     return datetime.now(LOCAL_TZ).date().isoformat()
 
 
-def next_event():
+def event_last_day(event):
+    """Ultima zi a evenimentului (event_end, altfel ziua de start), ca text AAAA-LL-ZZ."""
+    for key in ('event_end', 'event_start'):
+        value = str(event.get(key) or '')[:10]
+        if len(value) == 10:
+            return value
+    start = parse_dt(event.get('start'))
+    return start.astimezone(LOCAL_TZ).date().isoformat() if start else ''
+
+
+def upcoming_events():
+    """Evenimentele care n-au trecut încă: azi sau mai târziu, ordonate după start."""
+    today = local_today()
     rows = [
         event for event in events
         if str(event.get('status') or '').lower() not in {'cancelled', 'past'}
         and parse_dt(event.get('start'))
-        and parse_dt(event.get('start')) >= datetime.now(LOCAL_TZ)
-        and str(event.get('category') or '').lower() != 'sport'
+        and event_last_day(event) >= today
     ]
     rows.sort(key=lambda event: parse_dt(event.get('start')))
-    return rows[0] if rows else None
+    return rows
+
+
+MONTHS_SHORT = ['IAN', 'FEB', 'MAR', 'APR', 'MAI', 'IUN', 'IUL', 'AUG', 'SEP', 'OCT', 'NOI', 'DEC']
+WEEKDAYS = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică']
+
+
+def event_day_label(event):
+    start = parse_dt(event.get('start'))
+    if not start:
+        return ''
+    start = start.astimezone(LOCAL_TZ)
+    # fără „azi”/„mâine”: pagina e statică și ar rămâne greșită până la următorul build
+    label = f'{WEEKDAYS[start.weekday()]}, {start.day} {MONTHS_SHORT[start.month - 1].lower()}'
+    if event.get('start_time') or start.hour or start.minute:
+        label += start.strftime(' · %H:%M')
+    return label
+
+
+def event_href(event):
+    story_id = str(event.get('story_id') or '')
+    if story_id and story_id in article_ids:
+        return '/stiri/' + story_id + '/'
+    source = str(event.get('source_url') or '')
+    return source if source.startswith('https://') else '/unde-iesim/'
 
 
 def next_sport():
@@ -575,14 +611,16 @@ def next_sport():
 
 
 def local_life_tabs(active='events'):
+    # Filele fără date nu se mai arată: o filă goală arată ca o promisiune neținută.
     tabs = [
-        ('events', '/unde-iesim/', 'Evenimente'),
-        ('sport', '/unde-iesim/sport/', 'Sport'),
-        ('cinema', '/unde-iesim/cinema/', 'Cinema'),
-        ('restaurants', '/unde-iesim/restaurante/', 'Restaurante'),
-        ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei'),
-        ('fitness', '/unde-iesim/fitness/', 'Fitness'),
+        ('events', '/unde-iesim/', 'Evenimente', True),
+        ('sport', '/unde-iesim/sport/', 'Sport', bool(sports)),
+        ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings'))),
+        ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
+        ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(daily_menus)),
+        ('fitness', '/unde-iesim/fitness/', 'Fitness', bool(fitness)),
     ]
+    tabs = [(key, path, label) for key, path, label, shown in tabs if shown or key == active]
     return (
         '<nav class="local-life-tabs" aria-label="Ghid local">'
         + ''.join(
@@ -595,21 +633,21 @@ def local_life_tabs(active='events'):
 
 def home_local_life():
     today = local_today()
-    event = next_event()
     sport = next_sport()
     today_screenings = [row for row in cinema.get('screenings', []) if str(row.get('date')) == today]
     today_menus = [row for row in daily_menus if str(row.get('date')) == today and str(row.get('status')) == 'verified']
 
     tiles = []
 
-    if event:
+    for event in upcoming_events()[:4]:
         start = parse_dt(event.get('start'))
         detail = ' · '.join(part for part in [
-            start.strftime('%d %b') if start else '',
+            event_day_label(event),
             str(event.get('venue') or ''),
             str(event.get('locality') or ''),
         ] if part)
-        tiles.append(('EVENIMENTE', str(event.get('title') or 'Agenda locală'), detail, '/unde-iesim/'))
+        label = str(event.get('category') or 'Eveniment').upper()
+        tiles.append((label, str(event.get('title') or 'Agenda locală'), detail, event_href(event)))
 
     if sport:
         start = parse_dt(sport.get('start'))
@@ -634,6 +672,9 @@ def home_local_life():
         detail = str(first.get('summary') or 'Meniu verificat azi')
         tiles.append(('MENIUL ZILEI', title, detail, '/unde-iesim/meniul-zilei/'))
 
+    if not tiles:
+        # fără nimic programat, secțiunea nu se mai arată goală pe prima pagină
+        return ''
     return (
         '<section class="home-local-life home-events" aria-label="Vâlcea, în oraș">'
         '<div class="home-local-life-head"><div><span>Agenda VÂLCEA CLAR</span><h2>Vâlcea, în oraș</h2></div>'
@@ -642,7 +683,7 @@ def home_local_life():
         + ((
             '<div class="home-local-life-grid">'
             + ''.join(
-                '<a class="home-life-tile" href="' + u(path) + '">'
+                '<a class="home-life-tile" href="' + (path if path.startswith('http') else u(path)) + '">'
                 f'<span>{h(label)}</span><strong>{h(title)}</strong><small>{h(detail)}</small></a>'
                 for label, title, detail, path in tiles
             )
@@ -775,14 +816,13 @@ def event_category_slug(event):
 def event_card(event):
     start = event_dt(event)
     day = str(start.day) if start else '—'
-    months_short = ['IAN', 'FEB', 'MAR', 'APR', 'MAI', 'IUN', 'IUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
-    month = months_short[start.month - 1] if start else ''
-    time = start.strftime('%H:%M') if start and (start.hour or start.minute) else 'ora de verificat'
+    month = MONTHS_SHORT[start.month - 1] if start else ''
+    time = start.strftime('%H:%M') if start and (start.hour or start.minute) else 'ora neanunțată'
     venue = str(event.get('venue') or 'Loc de verificat')
     locality = str(event.get('locality') or 'Vâlcea')
     category = str(event.get('category') or 'Eveniment')
-    story_id = str(event.get('story_id') or '')
-    href = u('/stiri/' + h(story_id) + '/') if story_id else u('/unde-iesim/')
+    target = event_href(event)
+    href = h(target) if target.startswith('http') else u(target)
     ticket_url = str(event.get('ticket_url') or '').strip()
     cta = (
         f'<a class="event-cta event-cta--ticket" href="{h(ticket_url)}" rel="nofollow noopener">Bilete</a>'
@@ -790,7 +830,8 @@ def event_card(event):
         f'<a class="event-cta" href="{href}">Detalii</a>'
     )
     price_status = str(event.get('price_status') or 'unknown')
-    price = 'Preț de verificat' if price_status == 'unknown' else price_status
+    price = str(event.get('price') or '').strip() or (
+        'Intrare liberă' if price_status == 'free' else 'Preț neanunțat')
     return (
         '<article class="event-card">'
         f'<div class="event-date"><strong>{h(day)}</strong><span>{h(month)}</span></div>'
@@ -806,26 +847,28 @@ def event_card(event):
 
 
 def event_discovery_page():
-    upcoming = [
-        event for event in events
-        if str(event.get('status') or '').lower() not in {'cancelled', 'past'}
-        and event_dt(event)
-    ]
-    upcoming.sort(key=lambda event: event_dt(event))
+    upcoming = upcoming_events()
     categories = []
     for event in upcoming:
         category = str(event.get('category') or 'Eveniment')
         if category not in categories:
             categories.append(category)
 
+    month_names = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie']
+    months = []
+    for event in upcoming:
+        start = event_dt(event).astimezone(LOCAL_TZ)
+        if (start.year, start.month) not in months:
+            months.append((start.year, start.month))
+
+    def month_anchor(year, month):
+        return f'{month_names[month - 1]}-{year}'
+
     date_chips = (
         '<div class="event-date-chips" aria-label="Perioadă">'
         '<a href="#agenda">Următoarele</a>'
-        '<a href="#septembrie">Septembrie</a>'
-        '<a href="#octombrie">Octombrie</a>'
-        '<a href="#noiembrie">Noiembrie</a>'
-        '<a href="#decembrie">Decembrie</a>'
-        '</div>'
+        + ''.join(f'<a href="#{month_anchor(y, m)}">{h(month_names[m - 1].title())}</a>' for y, m in months)
+        + '</div>'
     )
     category_chips = (
         '<div class="event-filter-row" aria-label="Categorii">'
@@ -835,14 +878,12 @@ def event_discovery_page():
     )
 
     groups = []
-    month_names = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie']
-    for month in range(9, 13):
-        rows = [event for event in upcoming if event_dt(event).month == month]
-        if not rows:
-            continue
+    for year, month in months:
+        rows = [event for event in upcoming
+                if (event_dt(event).astimezone(LOCAL_TZ).year, event_dt(event).astimezone(LOCAL_TZ).month) == (year, month)]
         groups.append(
-            f'<section class="event-month" id="{month_names[month-1]}">'
-            f'<div class="event-month-head"><h2>{h(month_names[month-1].title())}</h2><span>{len(rows)} evenimente verificate</span></div>'
+            f'<section class="event-month" id="{month_anchor(year, month)}">'
+            f'<div class="event-month-head"><h2>{h(month_names[month-1].title())}</h2><span>{len(rows)} {"eveniment" if len(rows) == 1 else "evenimente"}</span></div>'
             + ''.join(event_card(event) for event in rows)
             + '</section>'
         )
@@ -861,7 +902,7 @@ def event_discovery_page():
         '<p>Concerte, spectacole, festivaluri și lucruri de făcut în Vâlcea — ordonate după dată și verificate editorial.</p></div>'
         + local_life_tabs('events') + date_chips + category_chips + empty_note +
         '<section class="event-agenda" id="agenda"><div class="event-agenda-title"><h2>Agenda verificată</h2>'
-        f'<span>{len(upcoming)} evenimente disponibile acum</span></div>'
+        f'<span>{len(upcoming)} {"eveniment programat" if len(upcoming) == 1 else "evenimente programate"}</span></div>'
         + ''.join(groups) +
         '</section>'
         '<aside class="event-tip"><strong>Știi un eveniment care lipsește?</strong>'
