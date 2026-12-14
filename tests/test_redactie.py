@@ -127,6 +127,15 @@ class RedactieTests(unittest.TestCase):
         self.assertIn('refuzat', coada['a1']['motiv'])
         client.beta.messages.create = original
 
+    def test_subiect_deja_publicat_e_respins_ca_dublura(self):
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+        with patch.object(redactie, 'iduri_ocupate', return_value={'horezu-apa-oprita-luni-2026'}):
+            redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(coada['a1']['stare'], 'respins')
+        self.assertIn('dublură', coada['a1']['motiv'])
+        self.assertFalse(self.propuneri.exists())
+
     def test_html_in_text_ignora_meniul_si_scripturile(self):
         text = redactie.html_in_text('<nav>Meniu</nav><script>x=1</script><h1>Titlu</h1><p>Corp  text</p>')
         self.assertEqual(text, 'Titlu\nCorp text')
@@ -215,6 +224,22 @@ class IntegreazaTests(unittest.TestCase):
             integreaza.integreaza()
         self.assertEqual(self.articole.read_text(), inainte)
         self.assertTrue(f.exists())
+
+    def test_propunerea_dubla_e_stearsa_si_nu_blocheaza_restul(self):
+        art_id = self._propunere('apa horezu')
+        integreaza.integreaza(cand=datetime(2026, 12, 10, 12, tzinfo=timezone.utc))
+        dubla = self.propuneri / f'{art_id}.json'
+        p = redactie.construieste_propunere(
+            {'id': 'e', 'sursa': 's', 'url': 'https://apavil.ro/?p=1', 'tier': 'T1', 'whitelist': True},
+            dict(ARTICOL, slug='apa horezu'), VERIFICARE, datetime(2026, 12, 10, tzinfo=timezone.utc))
+        p['articol']['id'] = art_id
+        dubla.write_text(json.dumps(p), encoding='utf-8')
+        alt_id = self._propunere('alta stire')
+        integreaza.integreaza(cand=datetime(2026, 12, 10, 13, tzinfo=timezone.utc))
+        ids = [a['id'] for a in json.loads(self.articole.read_text())['articles']]
+        self.assertEqual(ids.count(art_id), 1)
+        self.assertIn(alt_id, ids)
+        self.assertFalse(dubla.exists())
 
     def test_ora_romaniei_vara_si_iarna(self):
         self.assertEqual(integreaza.ora_romaniei(datetime(2026, 7, 1, 12, tzinfo=timezone.utc)).hour, 15)

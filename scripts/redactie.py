@@ -529,6 +529,16 @@ def _norm_url(url: str) -> str:
     return (url or '').split('#')[0].rstrip('/').lower().replace('://www.', '://')
 
 
+def iduri_ocupate() -> set[str]:
+    """Id-urile articolelor publicate și ale propunerilor deja pe main."""
+    iduri = set()
+    articole = ROOT / 'content' / 'articles.json'
+    if articole.exists():
+        iduri.update(a.get('id') for a in json.loads(articole.read_text(encoding='utf-8')).get('articles', []))
+    iduri.update(f.stem for f in PROPUNERI.glob('*.json'))
+    return iduri
+
+
 def urluri_publicate() -> set[str]:
     """URL-urile surselor din articolele publicate și din propunerile deja deschise sau integrate."""
     urluri = set()
@@ -613,6 +623,11 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                 jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
                 continue
             propunere = construieste_propunere(e, articol, verificare, cand)
+            if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
+                e['stare'] = 'respins'
+                e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'
+                jurnal.append(f'respins ca dublură: {articol["headline"]}')
+                continue
             if fara_pr:
                 scrie_json(PROPUNERI / f'{propunere["articol"]["id"]}.json', propunere)
                 e['pr'] = 'local'
