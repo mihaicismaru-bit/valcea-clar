@@ -2951,7 +2951,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ed12f6f2d3c0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (plan de situație din dosarul autorizațiilor)"
+  }
  },
  {
   "id": "5e3c1548f895",
@@ -2963,7 +2971,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5e3c1548f895",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier de fațade din dosarul autorizațiilor)"
+  }
  },
  {
   "id": "cca9f5d8008f",
@@ -2975,7 +2991,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cca9f5d8008f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier de fațade din dosarul autorizațiilor)"
+  }
  },
  {
   "id": "837845f0bb0f",
@@ -2987,7 +3011,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "837845f0bb0f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Accident rutier pe DN 64 la Stupărei cu două autoturisme implicate, util pentru șoferi; sursă T2, trece pe la redactor, fără nume"
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/127"
  },
  {
   "id": "18627a963927",
@@ -2999,7 +3032,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "18627a963927",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Replica președintelui AUR Vâlcea după acuzațiile unui fost coleg; politic, sursă T2, trece pe la redactor"
+  }
  },
  {
   "id": "4dc76835306b",
@@ -3011,7 +3052,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "4dc76835306b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Crimă din Drăgășani, victimă tânără, suspect numit ca fiind din Olt; implică persoane și trece pe la redactor"
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/128"
  },
  {
   "id": "9e52cde72d35",
@@ -3023,7 +3073,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9e52cde72d35",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de politică externă, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "b2b7048ee4f1",
@@ -3035,7 +3093,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b2b7048ee4f1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Avarie și repornire la CET Progresu, din București, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "52d3c7336dd2",
@@ -3047,7 +3113,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "52d3c7336dd2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Set de monede BNR la nivel național, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "137d38df97f8",
@@ -3059,7 +3133,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "137d38df97f8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Problemă națională cu plățile TollRo, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "6511f41146f2",
@@ -3071,7 +3153,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6511f41146f2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Numire la Ministerul Energiei, subiect național fără legătură cu Vâlcea"
+  }
  },
  {
   "id": "3298110b6404",
@@ -3083,7 +3173,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3298110b6404",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment sportiv trecut, legătura cu județul Vâlcea nesigură și fără utilitate pentru cititori"
+  }
  },
  {
   "id": "9d2fe45d66c2",
@@ -3095,7 +3193,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9d2fe45d66c2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Litigiu privind o școală din Craiova, în afara județului Vâlcea"
+  }
  },
  {
   "id": "5b292635a327",
@@ -3107,7 +3213,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5b292635a327",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Iluminare festivă a unui pod, fără utilitate pentru cititori și legătură cu Vâlcea neconfirmată"
+  }
  },
  {
   "id": "6c10284d8460",
@@ -3119,7 +3233,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "6c10284d8460",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Un bărbat rănit într-un incendiu la o rulotă în Pietrari; persoană nenumită, sursă T2, trece pe la redactor"
+  }
  },
  {
   "id": "fb4a3c2bfaf2",
@@ -3131,7 +3253,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "fb4a3c2bfaf2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Știre din Drăgășani despre o adolescentă rănită la prăbușirea unui tavan; implică un minor, deci trece pe la redactor. Nu e acoperită de titlurile publicate."
+  }
  },
  {
   "id": "736cf3654e4e",
@@ -3143,7 +3273,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "736cf3654e4e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Parc de retail finalizat la Drobeta, în Mehedinți; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "72c2d75ec103",
@@ -3155,7 +3293,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "72c2d75ec103",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Noul mers al trenurilor cu legătură internațională și oprire la Târgu Jiu; nu privește specific județul Vâlcea."
+  }
  },
  {
   "id": "7a172678acc1",
@@ -3167,7 +3313,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7a172678acc1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Șomajul în Mehedinți; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "aff5d6e80263",
@@ -3179,6 +3333,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "aff5d6e80263",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Prognoză meteo generală pentru Oltenia, fără mențiune specifică a județului Vâlcea; nu e o avertizare locală."
+  }
  }
 ]
