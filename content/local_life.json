@@ -4,8 +4,27 @@
   "source_policy": "Verified structured facts only; no inferred availability, rankings or recommendations.",
   "sports": [],
   "cinema": {
-    "checked_at": "2026-10-07T17:55:40+03:00",
-    "venues": [],
+    "checked_at": "2026-12-14T11:20:00+02:00",
+    "venues": [
+      {
+        "id": "cinema-city-ramnicu-valcea",
+        "name": "Cinema City Râmnicu Vâlcea",
+        "locality": "Râmnicu Vâlcea",
+        "address": "CityMall",
+        "note": "La CityMall. Filme noi în fiecare zi, mai multe săli.",
+        "program_url": "https://zilesinopti.ro/program-cinema-ramnicu-valcea/",
+        "program_label": "Programul de azi"
+      },
+      {
+        "id": "cinema-geo-saizescu",
+        "name": "Cinema Geo Săizescu",
+        "locality": "Râmnicu Vâlcea",
+        "address": null,
+        "note": "Cinematograful orașului. Proiecțiile speciale intră și în agenda Unde ieșim.",
+        "program_url": "https://www.cinemageosaizescu.ro/",
+        "program_label": "Programul cinematografului"
+      }
+    ],
     "screenings": []
   },
   "restaurants": [

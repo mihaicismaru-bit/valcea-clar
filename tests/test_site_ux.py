@@ -246,9 +246,10 @@ class SiteUXContract(unittest.TestCase):
             self.assertIn('Vâlcea, în oraș', home)
             for label in ('RESTAURANTE', 'FITNESS'):
                 self.assertIn(label, home.upper())
-            # filele fără date (azi: sport, cinema, meniul zilei) nu apar
+            # filele fără date (azi: sport, meniul zilei) nu apar; cinema are cinematografele
             nav = home.split('class="local-life-tabs"', 1)[1].split('</nav>', 1)[0]
-            self.assertNotIn('/unde-iesim/cinema/', nav)
+            self.assertNotIn('/unde-iesim/meniul-zilei/', nav)
+            self.assertIn('/unde-iesim/cinema/', nav)
         routes = (
             'unde-iesim/sport/index.html',
             'unde-iesim/cinema/index.html',
