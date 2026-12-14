@@ -1,0 +1,82 @@
+{
+  "articol": {
+    "id": "galicea-impozite-locale-2027-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Galicea: primarul spune că impozitele locale nu cresc în 2027",
+    "dek": "Primarul comunei Galicea a transmis că impozitele locale nu vor crește anul viitor și le-a cerut celor care răspândesc „minciuni” să se abțină.",
+    "paragraphs": [
+      "Primarul Alexandru Florin Mărăcine a transmis că impozitele locale din comuna Galicea nu vor crește în 2027, potrivit Se întâmplă în Vâlcea. El spune că a vrut să clarifice subiectul după ce în comună ar fi început să circule zvonuri.",
+      "„Impozitele în com. Galicea, NU vor crește, anul viitor! Rog «binevoitorii», care lansează tot felul de minciuni (...) prin baruri și pe la orice colț de stradă, să se abțină măcar în perioada postului Crăciunului!”, a transmis primarul, citat de publicație.",
+      "Publicația amintește că Guvernul a adoptat o ordonanță de urgență care prevede indexarea unor taxe și impozite locale cu rata inflației, de 7,3%, începând din 2027. Nivelul impozitelor din Galicea pentru 2027 se stabilește prin hotărâre a consiliului local, care nu apare încă în sursă."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre declarația primarului din Galicea",
+        "url": "https://seintamplainvalcea.ro/2026/12/13/primarul-din-galicea-impozitele-nu-vor-creste-anul-viitor-apel-catre-cei-care-raspandesc-zvonuri-in-comuna-inainte-de-sarbatori/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "PE SCURT"
+  },
+  "social": {
+    "facebook": "Primarul comunei Galicea, Alexandru Florin Mărăcine, a transmis că impozitele locale nu vor crește în 2027, potrivit Se întâmplă în Vâlcea. Edilul cere încetarea zvonurilor din comună.",
+    "instagram": "Impozitele locale din Galicea nu vor crește în 2027, a transmis primarul comunei. El a cerut oamenilor să nu mai răspândească zvonuri înainte de sărbători. Link în bio. #valcea #galicea"
+  },
+  "redactie": {
+    "element_id": "18b4054c5cc5",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/13/primarul-din-galicea-impozitele-nu-vor-creste-anul-viitor-apel-catre-cei-care-raspandesc-zvonuri-in-comuna-inainte-de-sarbatori/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Galicea: primarul spune că impozitele locale nu cresc în 2027",
+          "problema": "Titlul are 61 de caractere, deci e în limite, dar afirmă ca fapt o promisiune a primarului. Sursa spune că primarul transmite că impozitele nu vor crește; articolul nu are nicio confirmare printr-un document, iar „nu cresc” sună a fapt stabilit."
+        },
+        {
+          "fragment": "Primarul comunei Galicea a scris că impozitele locale nu vor crește anul viitor și a cerut încetarea zvonurilor din comună.",
+          "problema": "Sursa nu spune că primarul a „scris”, ci că a „transmis”. Nu se precizează canalul sau forma mesajului. În plus, el a cerut celor care lansează „minciuni” să se abțină, nu a cerut generic „încetarea zvonurilor”."
+        },
+        {
+          "fragment": "Edilul a spus că a vrut să clarifice subiectul după ce în comună ar fi început să circule zvonuri.",
+          "problema": "Formularea e acceptabilă, dar sursa spune că el a clarificat subiectul și că zvonurile ar induce în eroare. Articolul omite că primarul i-a numit „binevoitori” care răspândesc minciuni, ceea ce schimbă tonul disputei."
+        },
+        {
+          "fragment": "Impozitele locale din comuna Galicea nu vor crește în 2027, a transmis primarul Alexandru Florin Mărăcine",
+          "problema": "Prima propoziție dă drept fapt o afirmație a primarului, fără rezerva că nu există document care s-o confirme. Numele primarului apare inversat în sursă (Florin Alexandru Mărăcine în citat, Alexandru Florin Mărăcine în text), iar articolul nu semnalează inconsecvența."
+        },
+        {
+          "fragment": "Publicația amintește că Guvernul a adoptat o ordonanță de urgență care prevede indexarea unor taxe și impozite locale cu rata inflației, de 7,3%, începând din 2027.",
+          "problema": "Informația e corectă față de sursă, dar nu are un link la ordonanța însăși. Ea e prezentată doar prin intermediul unui ziar, deci e neverificată."
+        },
+        {
+          "fragment": "Nu există nici o hotărâre a consiliului local în sursă.",
+          "problema": "Formularea e greșită și confuză: „nici o” în loc de „nicio”. În plus, e redactată ca o constatare a absenței, nu ca precizare clară că sursa nu menționează hotărâri ale consiliului local."
+        },
+        {
+          "fragment": "sources: Se întâmplă în Vâlcea (T2)",
+          "problema": "Singura sursă e presă locală (T2), fără document oficial. Ghidul cere ca știrea să se scrie din documentul oficial, iar un articol dintr-un singur ziar trebuie citat explicit și trece prin redactor. Subiectul e și politic (declarația unui ales)."
+        },
+        {
+          "fragment": "Articolul nu spune cum se aplică această ordonanță în Galicea.",
+          "problema": "Paragraful 3 e dedicat în mare parte lipsurilor din sursă și nu are un final util. Tensiunea dintre ordonanță și promisiunea primarului nu e explicată, iar ghidul cere un paragraf final cu ce urmează sau ce se poate verifica."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Sursa e doar presă locală (T2) și privește declarația unui ales, deci trece obligatoriu pe la redactor. Articolul are și erori de formulare („a scris”, „nici o”) și prezintă o promisiune a primarului aproape ca fapt, fără document oficial. Nu sunt greșeli de fond grave, deci nu se respinge."
+    },
+    "scris": "2026-12-14T05:54:56+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Alexandru Florin Mărăcine",
+        "functie": "primarul comunei Galicea",
+        "partid": ""
+      }
+    ]
+  }
+}
