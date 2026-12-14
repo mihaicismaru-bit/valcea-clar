@@ -2909,7 +2909,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T05:52:58+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "18b4054c5cc5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Declarație a primarului din Galicea despre impozite în 2027 și un apel împotriva zvonurilor; sursă T2, trece pe la redactor pentru că privește un ales."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/123"
  },
  {
   "id": "1874b87dabcd",
@@ -2921,6 +2930,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T05:52:58+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "1874b87dabcd",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Banchet pentru copiii din Băbeni, la inițiativa primarului; util local, dar fără grabă. Sursă T2 și foto fără proveniență clară, deci trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/124"
  }
 ]

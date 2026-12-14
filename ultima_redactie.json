@@ -1,6 +1,9 @@
 {
- "cand": "2026-12-13T20:17:09+00:00",
- "cost_rulare_usd": 0.0,
- "cost_luna_usd": 0.954,
- "jurnal": []
+ "cand": "2026-12-14T05:54:56+00:00",
+ "cost_rulare_usd": 0.0869,
+ "cost_luna_usd": 1.0408,
+ "jurnal": [
+  "propus: Galicea: primarul spune că impozitele locale nu cresc în 2027 → https://github.com/mihaicismaru-bit/valcea-clar/pull/123",
+  "propus: Băbeni: banchet pentru copiii din activitățile sportive și culturale → https://github.com/mihaicismaru-bit/valcea-clar/pull/124"
+ ]
 }
