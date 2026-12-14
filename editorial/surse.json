@@ -301,7 +301,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Drăgășani",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: site-ul nu răspunde din GitHub (timeout).",
+      "activ": false
     },
     {
       "id": "primaria-baile-olanesti",
@@ -319,7 +320,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Ocnele Mari",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     },
     {
       "id": "primaria-babeni",
@@ -328,7 +330,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Băbeni",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     },
     {
       "id": "primaria-balcesti",
@@ -337,7 +340,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Bălcești",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     },
     {
       "id": "primaria-berbesti",
@@ -346,7 +350,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Berbești",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     },
     {
       "id": "dsp-valcea",
@@ -355,7 +360,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Județ",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: certificat SSL invalid.",
+      "activ": false
     },
     {
       "id": "spital-judetean-valcea",
@@ -364,7 +370,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Râmnicu Vâlcea",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     },
     {
       "id": "ajofm-valcea",
@@ -391,7 +398,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Județ",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     },
     {
       "id": "apm-valcea",
@@ -400,7 +408,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Județ",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "activ": false
     }
   ]
 }
