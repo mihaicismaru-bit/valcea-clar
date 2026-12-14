@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "valcea-aur-mindrescu-simion-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "AUR Vâlcea rămâne alături de George Simion, spune Nicolae Mîndrescu",
+  "dek": "Președintele AUR Vâlcea a răspuns acuzațiilor aduse liderului partidului de un fost membru al organizației, într-o emisiune de televiziune.",
+  "paragraphs": [
+   "Nicolae Mîndrescu, președintele AUR Vâlcea, a reacționat după acuzațiile făcute la adresa lui George Simion de un fost membru al organizației, într-o emisiune de televiziune. Informația apare într-un articol publicat pe 14 decembrie de Se întâmplă în Vâlcea.",
+   "Potrivit sursei, Mîndrescu spune că fostul membru a plecat din AUR în urmă cu un an și a trecut la partidul SOS. Liderul vâlcean afirmă că acesta ar fi încercat recent să revină în AUR.",
+   "Mîndrescu a declarat că organizația este „mai unită decât a fost vreodată” și că AUR Vâlcea rămâne alături de George Simion. Fostul membru nu este numit în textul citat.",
+   "Articolul citează doar poziția președintelui AUR Vâlcea. Sursa nu prezintă conținutul acuzațiilor și nici un răspuns al fostului membru sau al lui George Simion."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre reacția lui Nicolae Mîndrescu",
+    "url": "https://seintamplainvalcea.ro/2026/12/14/nicolae-mindrescu-aur-valcea-ramane-alaturi-de-george-simion-replica-presedintelui-judetean-dupa-acuzatiile-unui-fost-coleg/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Președintele AUR Vâlcea, Nicolae Mîndrescu, spune că organizația rămâne alături de George Simion, după acuzațiile unui fost membru făcute la televiziune, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "Nicolae Mîndrescu, președintele AUR Vâlcea, a răspuns acuzațiilor unui fost membru al organizației la adresa lui George Simion. El spune că filiala rămâne alături de liderul partidului. Informația este preluată din Se întâmplă în Vâlcea. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "18627a963927",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/nicolae-mindrescu-aur-valcea-ramane-alaturi-de-george-simion-replica-presedintelui-judetean-dupa-acuzatiile-unui-fost-coleg/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Informația apare într-un articol publicat pe 14 decembrie de Se întâmplă în Vâlcea.",
+     "problema": "Data de 14 decembrie nu apare în textul sursei; apare doar în URL. Ea nu poate fi confirmată din conținut (celelalte date din pagină sunt 11 și 12 decembrie)."
+    },
+    {
+     "fragment": "Titlul: AUR Vâlcea rămâne alături de George Simion, spune Nicolae Mîndrescu",
+     "problema": "Titlul are sub 50 de caractere? Are circa 70, deci e în regulă; dar nu conține un loc și fapt neutru de interes public, ci o declarație politică. Subiectul e politic."
+    },
+    {
+     "fragment": "Nicolae Mîndrescu, președintele AUR Vâlcea",
+     "problema": "Articolul privește politică, partide și aleși (Mîndrescu este deputat, George Simion lider de partid), iar sursa este presă locală T2, nu un document oficial. Conform ghidului, trece obligatoriu pe la redactor."
+    },
+    {
+     "fragment": "Potrivit sursei, Mîndrescu spune că fostul membru a plecat din AUR în urmă cu un an și a trecut la partidul SOS.",
+     "problema": "Sursa spune că fostul membru „nu mai este membru AUR de un an”; formularea „a plecat în urmă cu un an” e apropiată, dar rămâne o afirmație doar a lui Mîndrescu, necontrolată. Corect atribuită, dar fără verificare independentă."
+    },
+    {
+     "fragment": "Articolul citează doar poziția președintelui AUR Vâlcea. Sursa nu prezintă conținutul acuzațiilor",
+     "problema": "Acuzațiile la adresa lui Simion nu sunt descrise nicăieri, iar articolul nu poate oferi cititorului contextul necesar; fără document oficial, valoarea de știre e redusă."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din text reiese în mare parte din sursă și sunt atribuite corect, dar subiectul e politic, iar singura sursă este presa locală (T2), deci ghidul impune trecerea prin redactor. Data de 14 decembrie nu apare în textul sursei, iar acuzațiile nu sunt descrise, ceea ce limitează valoarea de știre."
+  },
+  "scris": "2026-12-14T12:32:10+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Nicolae Mîndrescu",
+    "functie": "președintele AUR Vâlcea, deputat",
+    "partid": "AUR"
+   }
+  ]
+ },
+ "eveniment": null
+}
