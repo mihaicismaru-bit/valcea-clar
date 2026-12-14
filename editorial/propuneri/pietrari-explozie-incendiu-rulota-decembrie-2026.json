@@ -1,70 +1,70 @@
 {
- "articol": {
-  "id": "pietrari-explozie-incendiu-rulota-decembrie-2026",
-  "section": "URGENȚE",
-  "headline": "Pietrari: explozie și incendiu la o rulotă, un bărbat a ajuns la spital",
-  "dek": "Noaptea trecută, o butelie a explodat într-o rulotă din Pietrari. Un bărbat a suferit arsuri la mâini și picioare și a fost dus la UPU Vâlcea.",
-  "paragraphs": [
-   "O explozie produsă de o butelie aflată în interiorul unei rulote a provocat un incendiu în cursul nopții, în localitatea Pietrari. Un bărbat a suferit arsuri la membrele superioare și inferioare și a fost transportat la spital.",
-   "Alarma s-a dat în jurul orei 4:06. Au intervenit pompierii militari de la Punctul de Lucru Bunești, cu o autospecială de stingere cu apă și spumă și o ambulanță SMURD.",
-   "La sosirea salvatorilor, rulota ardea generalizat. Bărbatul se autoevacuase, a primit îngrijiri medicale și a fost dus cu ambulanța SMURD la Unitatea de Primiri Urgențe Vâlcea.",
-   "Pompierii au localizat rapid incendiul și l-au lichidat în limitele găsite. Flăcările au distrus rulota, de aproximativ 12 metri pătrați, precum și unelte de mână, electrocasnice și mobilier.",
-   "Potrivit pompierilor, cauza probabilă a incendiului a fost explozia unei butelii aflate în interiorul rulotei, relatează Se întâmplă în Vâlcea."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre explozia și incendiul de la o rulotă din Pietrari",
-    "url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Noaptea trecută, o butelie a explodat într-o rulotă din Pietrari, iar incendiul a distrus rulota. Un bărbat cu arsuri la mâini și picioare a fost transportat la UPU Vâlcea.",
-  "instagram": "Explozie și incendiu la o rulotă din Pietrari, în cursul nopții. Potrivit pompierilor, cauza probabilă este explozia unei butelii. Un bărbat cu arsuri la mâini și picioare a fost dus la spital. Link în bio. #valcea #pietrari"
- },
- "redactie": {
-  "element_id": "84b5897f1b70",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "sanatate",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Noaptea trecută, o butelie a explodat într-o rulotă din Pietrari.",
-     "problema": "Dek-ul afirmă ca fapt cert explozia buteliei, deși sursa spune doar că pompierii indică explozia ca cauză probabilă. Atribuirea lipsește din dek."
-    },
-    {
-     "fragment": "O explozie produsă de o butelie aflată în interiorul unei rulote a provocat un incendiu",
-     "problema": "Cauza este prezentată ca fapt, nu ca ipoteză atribuită pompierilor. Ghidul cere separarea faptelor de interpretare și atribuirea explicațiilor."
-    },
-    {
-     "fragment": "Alarma s-a dat în jurul orei 4:06.",
-     "problema": "Formatul orei este corect, dar sursa vine din presa locală (T2). Articolul nu e scris din documentul oficial ISU Vâlcea și nu e disponibil un comunicat oficial."
-    },
-    {
-     "fragment": "relatează Se întâmplă în Vâlcea.",
-     "problema": "Sursa unică este un ziar local (T2), nu un document oficial. Ghidul cere citarea explicită și trecerea prin redactor. Informațiile de la început sunt prezentate ca fapte proprii, iar citarea apare doar la final."
-    },
-    {
-     "fragment": "Un bărbat a suferit arsuri la mâini și picioare și a fost dus la UPU Vâlcea.",
-     "problema": "Articolul privește sănătatea unei persoane (o victimă), subiect care trece obligatoriu pe la redactor. Persoana nu este numită, dar subiectul rămâne sensibil."
-    },
-    {
-     "fragment": "Bărbatul se autoevacuase",
-     "problema": "Sursa spune „un bărbat”, nu „bărbatul”; mică nuanță, dar nu se precizează dacă era singura persoană din rulotă sau dacă era proprietarul. Sursa nu spune."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Cifrele, ora, locul, unitățile intervenite și bilanțul corespund sursei. Totuși sursa este un ziar local (T2), iar cauza probabilă e prezentată ca fapt în dek și în primul paragraf, fără atribuire către pompieri. Subiectul privește și un rănit, deci articolul trebuie să treacă pe la redactor pentru corectarea atribuirii și verificarea din documentul oficial ISU Vâlcea."
+  "articol": {
+    "id": "pietrari-explozie-incendiu-rulota-decembrie-2026",
+    "section": "URGENȚE",
+    "headline": "Pietrari: explozie și incendiu la o rulotă, un bărbat a ajuns la spital",
+    "dek": "Un bărbat a suferit arsuri la mâini și picioare după ce o rulotă a luat foc noaptea trecută, la Pietrari. Pompierii indică drept cauză probabilă explozia unei butelii.",
+    "paragraphs": [
+      "O rulotă a ars în cursul nopții în localitatea Pietrari, potrivit Se întâmplă în Vâlcea. Un bărbat a suferit arsuri la membrele superioare și inferioare și a fost transportat la spital.",
+      "Alarma s-a dat în jurul orei 4:06. Au intervenit pompierii militari de la Punctul de Lucru Bunești, cu o autospecială de stingere cu apă și spumă și o ambulanță SMURD.",
+      "La sosirea salvatorilor, rulota ardea generalizat. Un bărbat se autoevacuase, a primit îngrijiri medicale și a fost dus cu ambulanța SMURD la Unitatea de Primiri Urgențe Vâlcea.",
+      "Pompierii au localizat rapid incendiul și l-au lichidat în limitele găsite. Flăcările au distrus rulota, de aproximativ 12 metri pătrați, precum și unelte de mână, electrocasnice și mobilier.",
+      "Pompierii spun că, cel mai probabil, incendiul a pornit de la explozia unei butelii aflate în interiorul rulotei."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre explozia și incendiul de la o rulotă din Pietrari",
+        "url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-13T13:54:53+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": []
- }
+  "social": {
+    "facebook": "Noaptea trecută, o butelie a explodat într-o rulotă din Pietrari, iar incendiul a distrus rulota. Un bărbat cu arsuri la mâini și picioare a fost transportat la UPU Vâlcea.",
+    "instagram": "Explozie și incendiu la o rulotă din Pietrari, în cursul nopții. Potrivit pompierilor, cauza probabilă este explozia unei butelii. Un bărbat cu arsuri la mâini și picioare a fost dus la spital. Link în bio. #valcea #pietrari"
+  },
+  "redactie": {
+    "element_id": "84b5897f1b70",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "sanatate",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Noaptea trecută, o butelie a explodat într-o rulotă din Pietrari.",
+          "problema": "Dek-ul afirmă ca fapt cert explozia buteliei, deși sursa spune doar că pompierii indică explozia ca cauză probabilă. Atribuirea lipsește din dek."
+        },
+        {
+          "fragment": "O explozie produsă de o butelie aflată în interiorul unei rulote a provocat un incendiu",
+          "problema": "Cauza este prezentată ca fapt, nu ca ipoteză atribuită pompierilor. Ghidul cere separarea faptelor de interpretare și atribuirea explicațiilor."
+        },
+        {
+          "fragment": "Alarma s-a dat în jurul orei 4:06.",
+          "problema": "Formatul orei este corect, dar sursa vine din presa locală (T2). Articolul nu e scris din documentul oficial ISU Vâlcea și nu e disponibil un comunicat oficial."
+        },
+        {
+          "fragment": "relatează Se întâmplă în Vâlcea.",
+          "problema": "Sursa unică este un ziar local (T2), nu un document oficial. Ghidul cere citarea explicită și trecerea prin redactor. Informațiile de la început sunt prezentate ca fapte proprii, iar citarea apare doar la final."
+        },
+        {
+          "fragment": "Un bărbat a suferit arsuri la mâini și picioare și a fost dus la UPU Vâlcea.",
+          "problema": "Articolul privește sănătatea unei persoane (o victimă), subiect care trece obligatoriu pe la redactor. Persoana nu este numită, dar subiectul rămâne sensibil."
+        },
+        {
+          "fragment": "Bărbatul se autoevacuase",
+          "problema": "Sursa spune „un bărbat”, nu „bărbatul”; mică nuanță, dar nu se precizează dacă era singura persoană din rulotă sau dacă era proprietarul. Sursa nu spune."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele, ora, locul, unitățile intervenite și bilanțul corespund sursei. Totuși sursa este un ziar local (T2), iar cauza probabilă e prezentată ca fapt în dek și în primul paragraf, fără atribuire către pompieri. Subiectul privește și un rănit, deci articolul trebuie să treacă pe la redactor pentru corectarea atribuirii și verificarea din documentul oficial ISU Vâlcea."
+    },
+    "scris": "2026-12-13T13:54:53+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  }
 }
