@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "babeni-banchet-copii-activitati-sportive-culturale-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Băbeni: banchet pentru copiii din activitățile sportive și culturale",
+  "dek": "Primăria Orașului Băbeni a organizat o seară dedicată copiilor care practică karate, dansuri, handbal și fotbal, în cadrul activităților susținute de administrația locală.",
+  "paragraphs": [
+   "Primăria Orașului Băbeni a organizat un banchet pentru copiii care participă la activitățile sportive și culturale susținute de administrația locală, potrivit Se întâmplă în Vâlcea. Evenimentul a fost prezentat ca o recunoaștere a muncii și a rezultatelor celor mici.",
+   "La banchet au fost copiii care practică karate, dansuri populare, dansuri moderne, handbal și fotbal. Sursa nu precizează data exactă a evenimentului, locul și numărul participanților.",
+   "Primarul Ștefan Bîzîc a transmis un mesaj de apreciere pentru copii, părinți și instructori. El a scris că administrația locală va fi alături de copii și îi va sprijini să își urmeze pasiunile."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre banchetul copiilor din Băbeni",
+    "url": "https://seintamplainvalcea.ro/2026/12/13/foto-un-banchet-dedicat-copiilor-din-babeni-la-initiativa-primarului-stefan-bizic/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Primăria Orașului Băbeni a organizat un banchet pentru copiii care fac karate, dansuri, handbal și fotbal în activitățile susținute de administrația locală. Primarul Ștefan Bîzîc a transmis un mesaj de apreciere pentru copii, părinți și instructori.",
+  "instagram": "Primăria Orașului Băbeni a organizat un banchet pentru copiii implicați în activități sportive și culturale. Au participat copii care practică karate, dansuri populare și moderne, handbal și fotbal. Primarul Ștefan Bîzîc a transmis un mesaj de apreciere. Link în bio. #valcea #babeni"
+ },
+ "redactie": {
+  "element_id": "1874b87dabcd",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/13/foto-un-banchet-dedicat-copiilor-din-babeni-la-initiativa-primarului-stefan-bizic/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre banchetul copiilor din Băbeni",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor, iar sursa trebuie citată explicit, ceea ce se face doar parțial."
+    },
+    {
+     "fragment": "Primarul Ștefan Bîzîc a transmis un mesaj de apreciere pentru copii, părinți și instructori. El a scris că administrația locală va fi alături de copii",
+     "problema": "Subiectul implică un primar (ales), deci intră la categoria politică/aleși și cere verificare de redactor. În plus, articolul nu spune clar că mesajul e citat din sursă și nu atribuie declarația cu ghilimele."
+    },
+    {
+     "fragment": "Evenimentul a fost prezentat ca o recunoaștere a muncii și a rezultatelor celor mici.",
+     "problema": "Formularea e preluată din sursă, dar atribuirea e vagă („prezentat”). Nu e clar cine l-a prezentat astfel."
+    },
+    {
+     "fragment": "Sursa nu precizează data exactă a evenimentului, locul și numărul participanților.",
+     "problema": "Corect ca informație lipsă, dar articolul nu are un prim paragraf cu „când” și „unde”. Dek-ul spune „o seară dedicată copiilor”, ceea ce e susținut doar parțial. Ghidul cere ca fapte nesigure să fie atribuite sursei."
+    },
+    {
+     "fragment": "Primăria Orașului Băbeni a organizat o seară dedicată copiilor care practică karate, dansuri, handbal și fotbal",
+     "problema": "Dek-ul are peste 160 de caractere, deci se încadrează în limită, dar omite „dansuri populare/moderne”, ceea ce e o simplificare minoră. Titlul „Băbeni: banchet pentru copiii din activitățile sportive și culturale” are sub 90 de caractere și e acceptabil."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Conținutul factual reiese din sursă și nu sunt cifre sau nume inventate, dar sursa e un ziar local (T2) și subiectul îl implică pe primar, deci articolul trebuie să treacă pe la redactor. Există și mici imprecizii de atribuire, iar articolul nu spune când a avut loc evenimentul."
+  },
+  "scris": "2026-12-14T05:54:56+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Ștefan Bîzîc",
+    "functie": "primarul orașului Băbeni",
+    "partid": ""
+   }
+  ]
+ }
+}
