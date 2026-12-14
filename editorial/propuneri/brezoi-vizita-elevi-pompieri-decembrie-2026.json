@@ -1,0 +1,57 @@
+{
+ "articol": {
+  "id": "brezoi-vizita-elevi-pompieri-decembrie-2026",
+  "section": "EDUCAȚIE",
+  "headline": "Brezoi: elevi din Copăceni, în vizită la pompierii militari",
+  "dek": "Elevi și cadre didactice de la Școala Gimnazială din Copăceni, comuna Racovița, au vizitat luni Secția de Pompieri Brezoi.",
+  "paragraphs": [
+   "Luni, 14 decembrie, elevii și cadrele didactice de la Școala Gimnazială din satul Copăceni, comuna Racovița, au vizitat Secția de Pompieri Brezoi, potrivit ISU Vâlcea.",
+   "Pompierii le-au prezentat autospecialele de intervenție, măsurile de prevenire a situațiilor de urgență, modul de comportare în urgențe reale și tehnici de prim ajutor. Copiii au aflat că pompierii intervin și în alte situații de urgență, nu doar la incendii, semnalate prin numărul unic 112.",
+   "La final, elevii au cântat colinde, iar pompierii le-au răspuns cu aplauze și bomboane. ISU Vâlcea precizează că vizitele la pompieri continuă în cadrul programului „Școala Altfel”."
+  ],
+  "sources": [
+   {
+    "name": "ISU Vâlcea — știrea „Pompierul, prietenul meu”, din 14 decembrie",
+    "url": "https://isuvl.igsu.ro/stiri-locale/pompierul-prietenul-meu-888",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Elevi și cadre didactice de la Școala Gimnazială din Copăceni, comuna Racovița, au vizitat luni Secția de Pompieri Brezoi. Pompierii le-au arătat autospecialele și tehnici de prim ajutor, iar copiii au cântat colinde.",
+  "instagram": "Elevii de la Școala Gimnazială din Copăceni, comuna Racovița, au vizitat luni pompierii de la Secția Brezoi. Au văzut autospecialele, au aflat cum se reacționează în urgențe și au învățat tehnici de prim ajutor. La final, au cântat colinde. Link în bio. #valcea #brezoi"
+ },
+ "redactie": {
+  "element_id": "9edf09f66de6",
+  "sursa": "isu-valcea-stiri",
+  "sursa_url": "https://isuvl.igsu.ro/stiri-locale/pompierul-prietenul-meu-888",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Luni, 14 decembrie",
+     "problema": "Sursa spune doar „Astăzi, 14.12.2026”, fără ziua săptămânii. „Luni” (și în dek) nu reiese din sursă și e o adăugare de către autor."
+    },
+    {
+     "fragment": "Copiii au aflat că pompierii intervin și în alte situații de urgență, nu doar la incendii, semnalate prin numărul unic 112.",
+     "problema": "Formulare ambiguă: „semnalate prin 112” se referă la situațiile de urgență, nu la incendii, dar fraza poate fi citită greșit. Nu e o eroare de fond, doar o precizare de redactare."
+    },
+    {
+     "fragment": "ISU Vâlcea precizează că vizitele la pompieri continuă în cadrul programului „Școala Altfel”.",
+     "problema": "Sursa spune „«ȘCOALA ALTFEL» și vizitele la pompieri continuă!”, fără a preciza că vizitele sunt în cadrul programului. Relația e interpretată, nu atribuită clar."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul respectă în general sursa T1 (ISU Vâlcea) și ghidul, fără persoane private numite, dar implică minori (elevi) și conține mici abateri: „luni” nu e în sursă, iar legătura dintre vizite și programul „Școala Altfel” e dedusă. Necesită corectură de către redactor."
+  },
+  "scris": "2026-12-14T17:55:25+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
