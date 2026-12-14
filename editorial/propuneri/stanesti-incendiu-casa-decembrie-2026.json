@@ -1,0 +1,53 @@
+{
+ "articol": {
+  "id": "stanesti-incendiu-casa-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Stănești: o casă și o anexă au ars într-un incendiu de noapte",
+  "dek": "Pompierii au intervenit luni noaptea, în jurul orei 2:47, la o gospodărie din Stănești. Nu au fost victime, potrivit ISU Vâlcea.",
+  "paragraphs": [
+   "Pompierii militari au fost solicitați în această noapte, în jurul orei 2:47, pentru un incendiu izbucnit la o gospodărie din localitatea Stănești. Au intervenit forțe ale Gărzii de Intervenție Măciuca, cu două autospeciale de stingere cu apă și spumă.",
+   "Potrivit ISU Vâlcea, incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite. Nu au fost victime. Au ars o casă de locuit de aproximativ 25 de mp și o anexă de aproximativ 15 mp.",
+   "Cauza probabilă, potrivit ISU Vâlcea, este efectul termic al coșului de fum. Inspectoratul recomandă verificarea și curățarea sobelor și a coșurilor de fum înainte de folosire și păstrarea materialelor combustibile departe de sursele de căldură. În caz de incendiu, sunați la 112."
+  ],
+  "sources": [
+   {
+    "name": "ISU Vâlcea — știri locale: Incendiu produs la o casă din localitatea Stănești",
+    "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-produs-la-o-casa-din-localitatea-stanesti-889",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Incendiu la o gospodărie din Stănești, în noaptea aceasta: au ars o casă de locuit și o anexă, iar nu au fost victime. Potrivit ISU Vâlcea, cauza probabilă este efectul termic al coșului de fum.",
+  "instagram": "Incendiu la o gospodărie din Stănești, în jurul orei 2:47. Au ars o casă de aproximativ 25 de mp și o anexă de cca 15 mp, fără victime. ISU Vâlcea recomandă verificarea sobelor și a coșurilor de fum înainte de folosire. Link în bio. #valcea #stanesti"
+ },
+ "redactie": {
+  "element_id": "ebbb8428149c",
+  "sursa": "isu-valcea-stiri",
+  "sursa_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-produs-la-o-casa-din-localitatea-stanesti-889",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Pompierii au intervenit luni noaptea",
+     "problema": "Sursa spune doar „în această noapte”, fără ziua săptămânii. „Luni” nu reiese din document."
+    },
+    {
+     "fragment": "Stănești: o casă și o anexă au ars într-un incendiu de noapte",
+     "problema": "Titlul are sub 50 de caractere (aprox. 61? în realitate în limită), dar nu precizează județul/locul complet; problemă minoră. Principala: titlul e acceptabil, însă „Stănești” nu apare cu context Vâlcea."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul adaugă o informație care nu e în sursă: ziua „luni” din dek, deși ISU Vâlcea spune doar „în această noapte”. Restul (ora 2:47, Garda de Intervenție Măciuca, două autospeciale, 25 mp și 15 mp, fără victime, cauza probabilă, recomandările, 112) corespunde sursei, sursa T1 are link și nu sunt persoane numite. Eroarea e mică, dar regula 2 interzice datele neprezente în document, deci o corectează redactorul înainte de publicare."
+  },
+  "scris": "2026-12-14T13:55:21+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
