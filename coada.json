@@ -4269,5 +4269,77 @@
    "prioritate": "3",
    "motiv": "Măsură națională a Ministerului Sănătății, fără legătură specifică cu județul Vâlcea."
   }
+ },
+ {
+  "id": "1b9605d47dd3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/artistii-plastici-din-targu-jiu-isi-prezinta-lucrarile-la-salonul-artelor/",
+  "text": "Artiștii plastici din Târgu Jiu își prezintă lucrările la Salonul Artelor",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-14T20:54:47+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "24cb9478c486",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cumintenia-pamantului-poate-fi-vazuta-din-nou-la-bucuresti/",
+  "text": "„Cumințenia Pământului” poate fi văzută din nou la București",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-14T20:54:47+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b0bbc703435f",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/artisti-din-22-de-tari-expun-la-bienala-de-arte-grafice-constantin-brancusi/",
+  "text": "Artiști din 22 de țări expun la Bienala de Arte Grafice „Constantin Brâncuși”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-14T20:54:47+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2114d4f00208",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/a-doua-repartitie-la-rezidentiat-ar-putea-avea-loc-pe-21-decembrie/",
+  "text": "A doua repartiție la Rezidențiat ar putea avea loc pe 21 decembrie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-14T20:54:47+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8d95258b6d9c",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/strategia-de-digitalizare-a-sanatatii-este-in-avizare/",
+  "text": "Strategia de digitalizare a sănătății este în avizare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-14T20:54:47+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "77ab939bdc17",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/spitalul-judetean-miercurea-ciuc-a-introdus-chirurgia-robotica/",
+  "text": "Spitalul Județean Miercurea-Ciuc a introdus chirurgia robotică",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-14T20:54:47+00:00",
+  "stare": "nou"
  }
 ]
