@@ -1,0 +1,60 @@
+{
+  "articol": {
+    "id": "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
+    "section": "BANI PUBLICI",
+    "headline": "Râmnicu Vâlcea primește alte 10 milioane de lei pentru termoficare",
+    "dek": "Guvernul a aprobat luni un nou transfer din Fondul de rezervă pentru căldura și apa caldă din sistemul centralizat al orașului.",
+    "paragraphs": [
+      "Guvernul a aprobat luni transferul a încă 10 milioane de lei către bugetul municipiului Râmnicu Vâlcea, potrivit Radio România Oltenia-Craiova. Banii vin din Fondul de rezervă bugetară. Suma este destinată asigurării căldurii și apei calde furnizate prin sistemul centralizat.",
+      "Executivul aprobase pe 12 noiembrie o primă alocare de 20 de milioane de lei, cu aceeași destinație. Cele două decizii însumează 30 de milioane de lei, față de un necesar total estimat la 40 de milioane de lei."
+    ],
+    "sources": [
+      {
+        "name": "Radio România Oltenia-Craiova — „Râmnicu Vâlcea primește alte 10 milioane de lei pentru termoficare”, 15 decembrie",
+        "url": "https://www.radiooltenia.ro/ramnicu-valcea-primeste-alte-10-milioane-de-lei-pentru-termoficare/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Guvernul a aprobat luni încă 10 milioane de lei din Fondul de rezervă pentru termoficarea în Râmnicu Vâlcea. Împreună cu tranșa din noiembrie, suma ajunge la 30 de milioane de lei, din 40 de milioane necesare.",
+    "instagram": "Guvernul a aprobat luni încă 10 milioane de lei pentru căldura și apa caldă din Râmnicu Vâlcea. Cu cei 20 de milioane de lei din 12 noiembrie, alocarea ajunge la 30 de milioane, din 40 de milioane estimate. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "6fdeef6e18bb",
+    "sursa": "radio-oltenia",
+    "sursa_url": "https://www.radiooltenia.ro/ramnicu-valcea-primeste-alte-10-milioane-de-lei-pentru-termoficare/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "serviciu",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Sursa nu precizează cum vor fi acoperite cele 10 milioane de lei rămase.",
+          "problema": "Sursa nu spune nimic despre acoperirea diferenței. Articolul sugerează că ar exista o lipsă de finanțare nerezolvată, deși sursa nu abordează subiectul. Calculul de 10 milioane lei rămase (40 - 30) reiese din cifre, dar formularea e o interpretare adăugată."
+        },
+        {
+          "fragment": "Suma este destinată asigurării căldurii și apei calde furnizate prin sistemul centralizat.",
+          "problema": "Paragraf separat redundant, care repetă informația din sursă. Nu e o eroare factuală, dar structura depășește nevoia."
+        },
+        {
+          "fragment": "Guvernul a aprobat luni un nou transfer din Fondul de rezervă pentru căldura și apa caldă din sistemul centralizat al orașului.",
+          "problema": "Data „luni” nu e confirmată de sursă ca atare față de data publicării (15 decembrie 2026 e marți, deci „luni” = 14 decembrie); acest lucru reiese doar prin deducție, iar articolul nu precizează data exactă."
+        },
+        {
+          "fragment": "potrivit Radio România Oltenia-Craiova",
+          "problema": "Sursa unică este presă (T2), nu document oficial. Conform ghidului, un articol bazat doar pe un alt ziar trebuie să treacă pe la redactor."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele (10, 20 și 30 de milioane, necesar de 40 de milioane, 12 noiembrie) corespund sursei. Singura sursă este însă un material de presă (T2), fără document oficial al Guvernului, deci articolul trebuie să treacă pe la redactor. Ultima propoziție despre lipsa precizărilor pentru restul sumei este o adăugire care nu reiese din sursă și ar trebui reformulată sau eliminată."
+    },
+    "scris": "2026-12-15T09:55:20+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
+}
