@@ -180,9 +180,16 @@
   "ultima_incercare": "2026-12-15T13:49:56+00:00"
  },
  "ramnicu-valcea-termoficare-10-milioane-decembrie-2026": {
-  "incercari": 1,
+  "incercari": 2,
   "facebook": "1234360446430980_122132130705440772",
-  "eroare": "Graph 400: cod 9007/2207027 OAuthException",
-  "ultima_incercare": "2026-12-15T13:50:04+00:00"
+  "ultima_incercare": "2026-12-15T13:57:20+00:00",
+  "instagram": "18049257422836637"
+ },
+ "sirineasa-taxe-impozite-2027-decembrie-2026": {},
+ "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "1234360446430980_122132131653440772",
+  "instagram": "18031918496875525",
+  "ultima_incercare": "2026-12-15T13:57:35+00:00"
  }
 }
