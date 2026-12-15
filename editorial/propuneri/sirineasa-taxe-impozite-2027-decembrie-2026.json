@@ -1,72 +1,71 @@
 {
- "articol": {
-  "id": "sirineasa-taxe-impozite-2027-decembrie-2026",
-  "section": "ADMINISTRAȚIE",
-  "headline": "Șirineasa: taxele și impozitele locale rămân la nivelul din 2026",
-  "dek": "Primarul comunei Șirineasa spune că taxele și impozitele nu vor crește în 2027. Propunerea ajunge la vot în ședința Consiliului Local din decembrie.",
-  "paragraphs": [
-   "Locuitorii comunei Șirineasa nu vor plăti taxe și impozite locale mai mari în 2027, potrivit primarului Ion Bebe Streinu. El spune că a decis să păstreze obligațiile fiscale la nivelul din 2026.",
-   "Primarul va supune propunerea aprobării Consiliului Local în ședința din această lună. Până la vot, anunțul exprimă poziția administrației locale.",
-   "Ion Bebe Streinu a precizat că o eventuală ordonanță a Guvernului care ar impune majorări ar schimba situația, pentru că administrația trebuie să respecte legea. El a spus că nu crede într-o astfel de ordonanță.",
-   "Informațiile sunt preluate din presa locală. Primăria nu a transmis, în textul consultat, un document oficial și nici data exactă a ședinței."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre taxele și impozitele din Șirineasa",
-    "url": "https://seintamplainvalcea.ro/2026/12/14/primarul-din-sirineasa-anunta-ca-taxele-si-impozitele-locale-nu-vor-creste-in-2027/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "PE SCURT"
- },
- "social": {
-  "facebook": "Primarul comunei Șirineasa anunță că taxele și impozitele locale nu vor crește în 2027 și rămân la nivelul din 2026. Propunerea va fi supusă votului Consiliului Local în ședința din decembrie.",
-  "instagram": "Taxele și impozitele locale din Șirineasa rămân la nivelul din 2026, anunță primarul Ion Bebe Streinu. Propunerea va fi votată de Consiliul Local în ședința din decembrie. Potrivit primarului, doar o ordonanță a Guvernului ar putea schimba situația. Link în bio. #valcea #sirineasa"
- },
- "redactie": {
-  "element_id": "7ac2c4429349",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/primarul-din-sirineasa-anunta-ca-taxele-si-impozitele-locale-nu-vor-creste-in-2027/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "politica",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Șirineasa: taxele și impozitele locale rămân la nivelul din 2026",
-     "problema": "Titlul prezintă ca fapt împlinit ceva ce e doar un anunț al primarului. Sursa spune că decizia urmează să fie votată și oficializată prin hotărâre a Consiliului Local. Titlul ar trebui să atribuie anunțul, de exemplu „Primarul din Șirineasa anunță…”."
-    },
-    {
-     "fragment": "Primarul va supune propunerea aprobării Consiliului Local în ședința din această lună.",
-     "problema": "Sursa originală are aceeași formulare vagă („în ședința din această lună”). Nu există dată exactă, iar articolul nu precizează luna calendaristică (decembrie 2026) în corp. Dek-ul spune „ședința Consiliului Local din decembrie”, deși sursa spune doar „luna aceasta”; deducția e rezonabilă după data articolului sursă, dar nu e explicită în text."
-    },
-    {
-     "fragment": "Informațiile sunt preluate din presa locală. Primăria nu a transmis, în textul consultat, un document oficial și nici data exactă a ședinței.",
-     "problema": "Articolul se bazează exclusiv pe o sursă T2 (presa locală), nu pe un document oficial. Conform ghidului, trebuie citat explicit ziarul („potrivit Se întâmplă în Vâlcea”) în corp și articolul trece obligatoriu pe la redactor. Textul nu numește ziarul în corp. De asemenea, nu e clar dacă anunțul primarului a fost făcut pe pagina sa oficială, iar articolul nu citează sursa primară."
-    },
-    {
-     "fragment": "Primarul comunei Șirineasa spune că taxele și impozitele nu vor crește în 2027.",
-     "problema": "Dek-ul nu menționează că decizia depinde de o eventuală ordonanță a Guvernului, nuanță importantă prezentă în sursă și în corp."
-    },
-    {
-     "fragment": "Locuitorii comunei Șirineasa nu vor plăti taxe și impozite locale mai mari în 2027, potrivit primarului Ion Bebe Streinu.",
-     "problema": "Primarul este persoană publică, deci numirea lui e permisă. Subiectul privește însă un ales local, iar ghidul cere trecerea pe la redactor pentru subiecte despre aleși; excepția pentru hotărâri oficiale nu se aplică, deoarece încă nu există o hotărâre."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele din articol corespund sursei, fără cifre sau nume inventate. Sursa este însă doar presă locală (T2), iar ghidul impune trecerea pe la redactor. Titlul prezintă ca decizie finală un anunț care încă trebuie votat. Ziarul sursă ar trebui citat explicit în corp."
+  "articol": {
+    "id": "sirineasa-taxe-impozite-2027-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Șirineasa: primarul propune ca taxele locale să rămână în 2027 la nivelul din 2026",
+    "dek": "Primarul comunei Șirineasa spune că taxele și impozitele nu vor crește în 2027, dacă Guvernul nu impune majorări. Propunerea ajunge la vot în Consiliul Local în decembrie.",
+    "paragraphs": [
+      "Locuitorii comunei Șirineasa nu vor plăti taxe și impozite locale mai mari în 2027, spune primarul Ion Bebe Streinu, potrivit Se întâmplă în Vâlcea. El a decis să propună păstrarea obligațiilor fiscale la nivelul din 2026.",
+      "Primarul va supune propunerea aprobării Consiliului Local în ședința din această lună. Până la vot, anunțul exprimă poziția administrației locale.",
+      "Ion Bebe Streinu a precizat că o eventuală ordonanță a Guvernului care ar impune majorări ar schimba situația, pentru că administrația trebuie să respecte legea. El a spus că nu crede într-o astfel de ordonanță."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre taxele și impozitele din Șirineasa",
+        "url": "https://seintamplainvalcea.ro/2026/12/14/primarul-din-sirineasa-anunta-ca-taxele-si-impozitele-locale-nu-vor-creste-in-2027/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "PE SCURT"
   },
-  "scris": "2026-12-14T23:16:54+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Ion Bebe Streinu",
-    "functie": "primarul comunei Șirineasa",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": null
+  "social": {
+    "facebook": "Primarul comunei Șirineasa anunță că taxele și impozitele locale nu vor crește în 2027 și rămân la nivelul din 2026. Propunerea va fi supusă votului Consiliului Local în ședința din decembrie.",
+    "instagram": "Taxele și impozitele locale din Șirineasa rămân la nivelul din 2026, anunță primarul Ion Bebe Streinu. Propunerea va fi votată de Consiliul Local în ședința din decembrie. Potrivit primarului, doar o ordonanță a Guvernului ar putea schimba situația. Link în bio. #valcea #sirineasa"
+  },
+  "redactie": {
+    "element_id": "7ac2c4429349",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/primarul-din-sirineasa-anunta-ca-taxele-si-impozitele-locale-nu-vor-creste-in-2027/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Șirineasa: taxele și impozitele locale rămân la nivelul din 2026",
+          "problema": "Titlul prezintă ca fapt împlinit ceva ce e doar un anunț al primarului. Sursa spune că decizia urmează să fie votată și oficializată prin hotărâre a Consiliului Local. Titlul ar trebui să atribuie anunțul, de exemplu „Primarul din Șirineasa anunță…”."
+        },
+        {
+          "fragment": "Primarul va supune propunerea aprobării Consiliului Local în ședința din această lună.",
+          "problema": "Sursa originală are aceeași formulare vagă („în ședința din această lună”). Nu există dată exactă, iar articolul nu precizează luna calendaristică (decembrie 2026) în corp. Dek-ul spune „ședința Consiliului Local din decembrie”, deși sursa spune doar „luna aceasta”; deducția e rezonabilă după data articolului sursă, dar nu e explicită în text."
+        },
+        {
+          "fragment": "Informațiile sunt preluate din presa locală. Primăria nu a transmis, în textul consultat, un document oficial și nici data exactă a ședinței.",
+          "problema": "Articolul se bazează exclusiv pe o sursă T2 (presa locală), nu pe un document oficial. Conform ghidului, trebuie citat explicit ziarul („potrivit Se întâmplă în Vâlcea”) în corp și articolul trece obligatoriu pe la redactor. Textul nu numește ziarul în corp. De asemenea, nu e clar dacă anunțul primarului a fost făcut pe pagina sa oficială, iar articolul nu citează sursa primară."
+        },
+        {
+          "fragment": "Primarul comunei Șirineasa spune că taxele și impozitele nu vor crește în 2027.",
+          "problema": "Dek-ul nu menționează că decizia depinde de o eventuală ordonanță a Guvernului, nuanță importantă prezentă în sursă și în corp."
+        },
+        {
+          "fragment": "Locuitorii comunei Șirineasa nu vor plăti taxe și impozite locale mai mari în 2027, potrivit primarului Ion Bebe Streinu.",
+          "problema": "Primarul este persoană publică, deci numirea lui e permisă. Subiectul privește însă un ales local, iar ghidul cere trecerea pe la redactor pentru subiecte despre aleși; excepția pentru hotărâri oficiale nu se aplică, deoarece încă nu există o hotărâre."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele din articol corespund sursei, fără cifre sau nume inventate. Sursa este însă doar presă locală (T2), iar ghidul impune trecerea pe la redactor. Titlul prezintă ca decizie finală un anunț care încă trebuie votat. Ziarul sursă ar trebui citat explicit în corp."
+    },
+    "scris": "2026-12-14T23:16:54+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Ion Bebe Streinu",
+        "functie": "primarul comunei Șirineasa",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
 }
