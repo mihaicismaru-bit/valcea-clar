@@ -1,0 +1,80 @@
+{
+  "articol": {
+    "id": "dragasani-viceprimar-ales-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Drăgășani: Lucian Borța a fost ales viceprimar de Consiliul Local",
+    "dek": "Consiliul Local Drăgășani l-a ales pe Lucian Borța în funcția de viceprimar, cu 14 voturi favorabile din 17 consilieri.",
+    "paragraphs": [
+      "Lucian Borța, liderul PSD Drăgășani, a fost ales luni, 14 decembrie, viceprimar al municipiului Drăgășani. Consiliul Local a votat pentru el cu 14 voturi favorabile din totalul de 17 consilieri locali, potrivit Se întâmplă în Vâlcea.",
+      "Borța preia funcția după demisia fostului viceprimar, Ștefan Nedelcu, reprezentant al AUR, care a renunțat recent la această poziție.",
+      "Potrivit sursei, noul viceprimar a susținut atragerea de investitori. Una dintre inițiativele recente a fost vizita unei delegații de oameni de afaceri din China, cu care au fost purtate discuții despre posibile investiții în municipiu. Eventualele investiții depind de negocierile și deciziile care urmează."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie 2026",
+        "url": "https://seintamplainvalcea.ro/2026/12/14/lucian-borta-este-noul-viceprimar-al-municipiului-dragasani/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Lucian Borța a fost ales viceprimar al municipiului Drăgășani, cu 14 voturi din 17 consilieri locali. El îl înlocuiește pe Ștefan Nedelcu, care a demisionat.",
+    "instagram": "Drăgășani are un nou viceprimar: Lucian Borța a fost ales de Consiliul Local cu 14 voturi favorabile din 17. Preia funcția după demisia lui Ștefan Nedelcu. Link în bio. #valcea #dragasani"
+  },
+  "redactie": {
+    "element_id": "69854570881f",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/lucian-borta-este-noul-viceprimar-al-municipiului-dragasani/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Drăgășani: Lucian Borța a fost ales viceprimar de Consiliul Local",
+          "problema": "Titlul are 66 de caractere, în regulă. Dar articolul numește un om politic (lider de partid) și privește politica; ghidul cere trecerea obligatorie pe la redactor, iar sursa e T2 (presă locală)."
+        },
+        {
+          "fragment": "a fost ales luni, 14 decembrie, viceprimar",
+          "problema": "Sursa spune doar „astăzi”. Ziua săptămânii „luni” nu apare în sursă, ci e dedusă din data articolului."
+        },
+        {
+          "fragment": "Potrivit sursei, noul viceprimar a susținut atragerea de investitori.",
+          "problema": "Sursa spune că a susținut „în repetate rânduri” atragerea de investitori și că este implicat în proiecte de dezvoltare economică. Textul din articol simplifică, iar afirmația despre vizita delegației chineze este prezentată ca inițiativă a lui, deși sursa spune doar că a fost „una dintre inițiativele recente”, fără a o atribui clar."
+        },
+        {
+          "fragment": "potrivit Se întâmplă în Vâlcea",
+          "problema": "Atribuirea apare doar pentru votul din primul paragraf. Restul informațiilor (demisia lui Nedelcu, apartenența la AUR) sunt prezentate ca fapte, fără atribuire către ziar, deși provin tot din presa locală și nu au fost verificate în hotărârea Consiliului Local."
+        },
+        {
+          "fragment": "Articolul se bazează pe o singură sursă din presa locală. Hotărârea Consiliului Local nu a fost consultată.",
+          "problema": "Notă internă de redacție în textul destinat publicului; nu are loc într-un articol publicat."
+        },
+        {
+          "fragment": "Articolul se bazează pe o singură sursă din presa locală.",
+          "problema": "Ghidul cere ca știrea să fie scrisă din documentul oficial dacă există; sursa e doar un ziar (T2), deci articolul trebuie să treacă pe la redactor."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele de bază (14 voturi din 17, demisia lui Ștefan Nedelcu, AUR, PSD) corespund sursei, iar controversele și opiniile din sursă nu au fost preluate. Totuși, subiectul e politic și sursa e doar presă locală (T2), deci trece obligatoriu pe la redactor. Mai sunt probleme mici: „luni” nu e în sursă, atribuirea e incompletă, iar nota despre sursă e în corpul articolului."
+    },
+    "scris": "2026-12-14T12:32:10+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Lucian Borța",
+        "functie": "viceprimar al municipiului Drăgășani, lider PSD Drăgășani",
+        "partid": "PSD"
+      },
+      {
+        "nume": "Ștefan Nedelcu",
+        "functie": "fost viceprimar al municipiului Drăgășani",
+        "partid": "AUR"
+      }
+    ]
+  },
+  "eveniment": null
+}
