@@ -1,0 +1,57 @@
+{
+ "articol": {
+  "id": "valcea-spital-turn-laparoscopic-decembrie-2026",
+  "section": "SĂNĂTATE",
+  "headline": "Spitalul Județean Vâlcea a primit un turn laparoscopic 3D și 4K",
+  "dek": "Secțiile de obstetrică-ginecologie au aparatură nouă pentru intervenții ginecologice minim invazive, cumpărată printr-un program al Ministerului Sănătății.",
+  "paragraphs": [
+   "Secțiile de obstetrică-ginecologie ale Spitalului Județean de Urgență Vâlcea au primit un turn laparoscopic cu vizualizare tridimensională și imagini la rezoluție 4K. Echipamentul este destinat intervențiilor ginecologice minim invazive, potrivit Radio România Oltenia-Craiova.",
+   "Sistemul permite echipei medicale să vadă în detaliu structurile anatomice și să aprecieze adâncimea câmpului operator.",
+   "Aparatura a fost cumpărată printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean Vâlcea. Sursa nu precizează valoarea achiziției și nici data de la care va fi folosit echipamentul."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — Spitalul Județean Vâlcea a primit aparatură pentru operații ginecologice minim invazive (15 decembrie)",
+    "url": "https://www.radiooltenia.ro/spitalul-judetean-valcea-a-primit-aparatura-pentru-operatii-ginecologice-minim-invazive/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Spitalul Județean de Urgență Vâlcea a primit un turn laparoscopic 3D și 4K pentru intervenții ginecologice minim invazive. Aparatura a fost cumpărată printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean Vâlcea.",
+  "instagram": "Secțiile de obstetrică-ginecologie ale Spitalului Județean Vâlcea au primit un turn laparoscopic cu imagine 3D și rezoluție 4K. Echipamentul este pentru intervenții ginecologice minim invazive. A fost cumpărat printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "15bdb0aba03c",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/spitalul-judetean-valcea-a-primit-aparatura-pentru-operatii-ginecologice-minim-invazive/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "sanatate",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Secțiile de obstetrică-ginecologie au aparatură nouă pentru intervenții ginecologice minim invazive, cumpărată printr-un program al Ministerului Sănătății.",
+     "problema": "Informațiile din dek se regăsesc în sursă, dar articolul se bazează exclusiv pe un site de presă (T2), nu pe un document oficial. Conform ghidului (secțiunile 5 și 6), un astfel de articol trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "potrivit Radio România Oltenia-Craiova",
+     "problema": "Atribuirea apare doar în primul paragraf. Restul faptelor din articol vin tot din această sursă, dar nu sunt atribuite explicit. Problemă minoră de formă."
+    },
+    {
+     "fragment": "Spitalul Județean Vâlcea a primit un turn laparoscopic 3D și 4K",
+     "problema": "Titlul are 62 de caractere, deci respectă limita. Este însă aproape identic cu titlul sursei și nu spune că aparatul e pentru ginecologie. Problemă minoră, fără impact asupra corectitudinii."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, datele și afirmațiile din articol corespund sursei, iar notele despre ce nu precizează sursa (valoarea achiziției, data punerii în funcțiune) sunt corecte. Singura sursă este totuși un site de presă (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor. Subiectul privește sănătatea, dar fără persoane identificabile."
+  },
+  "scris": "2026-12-15T13:55:12+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
