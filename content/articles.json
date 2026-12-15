@@ -236,7 +236,6 @@
           "tier": "T1"
         }
       ],
-      "image": "vc-brezoi-colectare-deseuri-sarbatori-decembrie-2026.jpg",
       "editorial_product": "PE SCURT",
       "priority": 2000032,
       "canonical_source": "VÂLCEA CLAR",
@@ -245,18 +244,7 @@
       "active_now": true,
       "archive_status": "active",
       "published": "2026-12-15T15:45:52+02:00",
-      "image_caption": "Fotografie publicată de Primăria Brezoi odată cu comunicatul.",
-      "image_origin_url": "https://primariabrezoi.ro/images/system/Primaria-Brezoi-Cat_Comunicate.jpg",
-      "image_fetch_url": "https://primariabrezoi.ro/images/system/Primaria-Brezoi-Cat_Comunicate.jpg",
-      "image_source_url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
-      "image_credit": "Primăria Brezoi",
-      "image_rights_basis": "official_press_material",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": false,
-      "image_story_id": "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
+      "image_cautat": "2026-12-15"
     },
     {
       "id": "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",

@@ -71,7 +71,7 @@ def og_image(html: str, baza: str) -> str | None:
         m = re.search(r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]*>' % re.escape(prop), html, re.I)
         if m:
             c = re.search(r'content=["\']([^"\']+)', m.group(0), re.I)
-            if c and not re.search(r'logo|sigla|favicon|default', c.group(1), re.I):
+            if c and not re.search(r'logo|sigla|favicon|default|/images/system/|_cat_', c.group(1), re.I):
                 return urllib.parse.urljoin(baza, c.group(1).strip())
     return None
 
@@ -93,7 +93,7 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
     # og:image întâi, apoi primele imagini mari din pagină (afișe, fotografii de eveniment).
     candidati = [c for c in [og_image(html, url)] if c]
     for src in re.findall(r'(?:src|data-src|data-lazy-src|data-orig-file|href)=["\']([^"\'\s]+?\.(?:jpe?g|png|webp))(?:\?[^"\']*)?["\']', html, re.I):
-        if not re.search(r'logo|sigla|favicon|icon|banner|flag|steag|preloader|sprite', src, re.I):
+        if not re.search(r'logo|sigla|favicon|icon|banner|flag|steag|preloader|sprite|/images/system/|_cat_', src, re.I):
             candidati.append(urllib.parse.urljoin(url, src))
     vazute = set()
     for img_url in candidati[:6]:
