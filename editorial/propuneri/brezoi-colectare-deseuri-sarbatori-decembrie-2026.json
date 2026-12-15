@@ -1,57 +1,57 @@
 {
- "articol": {
-  "id": "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
-  "section": "UTIL",
-  "headline": "Brezoi: colectarea deșeurilor se mută pe 26 decembrie și 2 ianuarie",
-  "dek": "Colectările programate vineri, 25 decembrie, și vineri, 1 ianuarie, se fac sâmbătă, 26 decembrie, respectiv sâmbătă, 2 ianuarie, anunță Primăria Brezoi.",
-  "paragraphs": [
-   "SC Environment Care Waste Management SRL a anunțat programul de colectare a deșeurilor pentru perioada sărbătorilor de iarnă, potrivit unui comunicat publicat pe 14 decembrie de Primăria orașului Brezoi.",
-   "Colectarea din 25 decembrie se va face sâmbătă, 26 decembrie. Colectarea din 1 ianuarie se va face sâmbătă, 2 ianuarie.",
-   "Comunicatul nu precizează zonele sau străzile vizate și nici intervalul orar al colectării."
-  ],
-  "sources": [
-   {
-    "name": "Primăria Brezoi — comunicatul „Programul de colectare a deșeurilor pentru perioada sărbătorilor de iarna”, 14 decembrie",
-    "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
-    "tier": "T1"
-   }
-  ],
-  "image": null,
-  "editorial_product": "PE SCURT"
- },
- "social": {
-  "facebook": "La Brezoi, colectarea deșeurilor din 25 decembrie se mută sâmbătă, 26 decembrie, iar cea din 1 ianuarie sâmbătă, 2 ianuarie, anunță Primăria.",
-  "instagram": "Colectarea deșeurilor la Brezoi se mută în perioada sărbătorilor. Colectarea din 25 decembrie se face sâmbătă, 26 decembrie, iar cea din 1 ianuarie sâmbătă, 2 ianuarie. Anunțul aparține operatorului SC Environment Care Waste Management SRL, prin Primăria Brezoi. Link în bio. #valcea #brezoi"
- },
- "redactie": {
-  "element_id": "03a40def6bb5",
-  "sursa": "brezoi",
-  "sursa_url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
-  "tier": "T1",
-  "whitelist": true,
-  "risc": "serviciu",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Colectările programate vineri, 25 decembrie, și vineri, 1 ianuarie",
-     "problema": "Sursa nu spune că 25 decembrie și 1 ianuarie sunt zile de vineri. Sursa dă doar datele 25.12.2026 și 01.01.2027. Ziua săptămânii e adăugată de articol, deși e corectă calendaristic (25 decembrie 2026 este vineri, 1 ianuarie 2027 este vineri), nu reiese din document."
-    },
-    {
-     "fragment": "Colectarea din 1 ianuarie se va face sâmbătă, 2 ianuarie.",
-     "problema": "Sursa precizează anul 2027 pentru aceste date; articolul omite anul, ceea ce e acceptabil doar pentru anul curent, iar 1 și 2 ianuarie sunt în anul următor. Anul ar trebui menționat."
-    },
-    {
-     "fragment": "Comunicatul nu precizează zonele sau străzile vizate și nici intervalul orar al colectării.",
-     "problema": "Afirmația e corectă față de sursă, nu este o problemă de fond; este doar o notă de verificare."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Conținutul de fond (datele de mutare a colectării, operatorul, sursa T1 cu link) corespunde sursei. Mici abateri: zilele săptămânii (vineri) nu apar în sursă, deși sunt corecte calendaristic, iar anul 2027 pentru datele din ianuarie nu e menționat. Nu sunt persoane private, minori sau senzaționalism. Recomand verificare scurtă de către redactor pentru aceste detalii."
+  "articol": {
+    "id": "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
+    "section": "UTIL",
+    "headline": "Brezoi: colectarea deșeurilor se mută pe 26 decembrie și 2 ianuarie",
+    "dek": "Colectarea programată pe 25 decembrie se face sâmbătă, 26 decembrie, iar cea din 1 ianuarie 2027 se face sâmbătă, 2 ianuarie 2027, anunță Primăria Brezoi.",
+    "paragraphs": [
+      "SC Environment Care Waste Management SRL a anunțat programul de colectare a deșeurilor pentru perioada sărbătorilor de iarnă, potrivit unui comunicat publicat pe 14 decembrie de Primăria orașului Brezoi.",
+      "Colectarea din 25 decembrie se va face sâmbătă, 26 decembrie. Colectarea din 1 ianuarie 2027 se va face sâmbătă, 2 ianuarie 2027.",
+      "Comunicatul nu precizează zonele sau străzile vizate și nici intervalul orar al colectării."
+    ],
+    "sources": [
+      {
+        "name": "Primăria Brezoi — comunicatul „Programul de colectare a deșeurilor pentru perioada sărbătorilor de iarna”, 14 decembrie",
+        "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
+        "tier": "T1"
+      }
+    ],
+    "image": null,
+    "editorial_product": "PE SCURT"
   },
-  "scris": "2026-12-14T17:55:25+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": []
- },
- "eveniment": null
+  "social": {
+    "facebook": "La Brezoi, colectarea deșeurilor din 25 decembrie se mută sâmbătă, 26 decembrie, iar cea din 1 ianuarie sâmbătă, 2 ianuarie, anunță Primăria.",
+    "instagram": "Colectarea deșeurilor la Brezoi se mută în perioada sărbătorilor. Colectarea din 25 decembrie se face sâmbătă, 26 decembrie, iar cea din 1 ianuarie sâmbătă, 2 ianuarie. Anunțul aparține operatorului SC Environment Care Waste Management SRL, prin Primăria Brezoi. Link în bio. #valcea #brezoi"
+  },
+  "redactie": {
+    "element_id": "03a40def6bb5",
+    "sursa": "brezoi",
+    "sursa_url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
+    "tier": "T1",
+    "whitelist": true,
+    "risc": "serviciu",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Colectările programate vineri, 25 decembrie, și vineri, 1 ianuarie",
+          "problema": "Sursa nu spune că 25 decembrie și 1 ianuarie sunt zile de vineri. Sursa dă doar datele 25.12.2026 și 01.01.2027. Ziua săptămânii e adăugată de articol, deși e corectă calendaristic (25 decembrie 2026 este vineri, 1 ianuarie 2027 este vineri), nu reiese din document."
+        },
+        {
+          "fragment": "Colectarea din 1 ianuarie se va face sâmbătă, 2 ianuarie.",
+          "problema": "Sursa precizează anul 2027 pentru aceste date; articolul omite anul, ceea ce e acceptabil doar pentru anul curent, iar 1 și 2 ianuarie sunt în anul următor. Anul ar trebui menționat."
+        },
+        {
+          "fragment": "Comunicatul nu precizează zonele sau străzile vizate și nici intervalul orar al colectării.",
+          "problema": "Afirmația e corectă față de sursă, nu este o problemă de fond; este doar o notă de verificare."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Conținutul de fond (datele de mutare a colectării, operatorul, sursa T1 cu link) corespunde sursei. Mici abateri: zilele săptămânii (vineri) nu apar în sursă, deși sunt corecte calendaristic, iar anul 2027 pentru datele din ianuarie nu e menționat. Nu sunt persoane private, minori sau senzaționalism. Recomand verificare scurtă de către redactor pentru aceste detalii."
+    },
+    "scris": "2026-12-14T17:55:25+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
 }
