@@ -4082,7 +4082,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "036641170eb3",
    "e_stire": true,
@@ -4090,7 +4090,8 @@
    "risc": "sanatate",
    "prioritate": "3",
    "motiv": "Echipament nou pentru chirurgie ginecologică la Spitalul Județean Vâlcea; informație utilă, dar fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/139"
  },
  {
   "id": "62ce04b42a18",
@@ -4402,7 +4403,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f33739a3bf92",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de agendă fără localizare clară în Vâlcea în text; nu este știre."
+  }
  },
  {
   "id": "0ddbf880539f",
@@ -4414,7 +4423,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0ddbf880539f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment la Pitești, în afara județului Vâlcea."
+  }
  },
  {
   "id": "e9fb7f73d9cd",
@@ -4426,7 +4443,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e9fb7f73d9cd",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment la Ploiești, în afara județului Vâlcea."
+  }
  },
  {
   "id": "9526f5b60093",
@@ -4438,7 +4463,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9526f5b60093",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Anunț util de concert de Crăciun la Palatul de Justiție, 17 decembrie; locația din Râmnicu Vâlcea de verificat în sursă."
+  }
  },
  {
   "id": "e4c4956a37e3",
@@ -4450,7 +4483,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e4c4956a37e3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol de agendă fără dată și loc confirmate în Vâlcea; nu este știre."
+  }
  },
  {
   "id": "da0d1f26605b",
@@ -4462,7 +4503,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "da0d1f26605b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert fără dată și loc confirmate în text; nu este știre."
+  }
  },
  {
   "id": "47aabc1de4bc",
@@ -4474,7 +4523,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "47aabc1de4bc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol de agendă fără loc confirmat în Vâlcea; nu este știre."
+  }
  },
  {
   "id": "ca6bb2ab2bd3",
@@ -4486,7 +4543,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ca6bb2ab2bd3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol de agendă fără loc confirmat în Vâlcea; nu este știre."
+  }
  },
  {
   "id": "9e0b26bc1c63",
@@ -4498,7 +4563,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9e0b26bc1c63",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol de agendă fără loc confirmat în Vâlcea; nu este știre."
+  }
  },
  {
   "id": "25ce589acbf9",
@@ -4510,7 +4583,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "25ce589acbf9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concursul pentru șefia IPJ Vâlcea amânat a doua oară; sursă T2, trece pe la redactor, nu e acoperit de titlurile publicate."
+  }
  },
  {
   "id": "ba0ef7838f9a",
@@ -4522,7 +4603,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "ba0ef7838f9a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Guvernul aprobă 10 milioane de lei pentru termoficarea Râmnicului prin CET Govora; sursă T2, trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/138"
  },
  {
   "id": "744ae5ee3f01",
@@ -4534,7 +4624,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "744ae5ee3f01",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Inițiativă legislativă națională a unei senatoare, fără legătură dovedită cu județul Vâlcea; politică, trece pe la redactor."
+  }
  },
  {
   "id": "c951278aa9bb",
@@ -4546,6 +4644,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c951278aa9bb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Duplicat al aceleiași știri despre cele 10 milioane de lei, din linkul ba0ef7838f9a."
+  }
  }
 ]
