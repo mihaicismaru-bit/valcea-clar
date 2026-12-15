@@ -1,9 +1,146 @@
 {
-  "updated_local": "2026-12-15T15:45:52+02:00",
+  "updated_local": "2026-12-15T15:46:34+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Vâlcea: prefectul cere mai multe patrule pedestre între 20:00 și 22:00",
+      "dek": "Reprezentanții seniorilor au cerut mai mulți polițiști de proximitate în cartiere. Prefectul a cerut intensificarea măsurilor, în special între 20:00 și 22:00.",
+      "paragraphs": [
+        "Prefectul Mihai Oprea a solicitat polițiștilor vâlceni intensificarea măsurilor de ordine publică și suplimentarea patrulelor pedestre ale poliției de proximitate, în special între 20:00 și 22:00. Cererea a venit luni, 14 decembrie, la ședințele organizate la Instituția Prefectului, potrivit Opiniei Vâlcea.",
+        "Reprezentanții seniorilor au semnalat, la reuniunea Comitetului Consultativ de Dialog Civic pentru Problemele Persoanelor Vârstnice, nevoia unei prezențe mai vizibile a polițiștilor de proximitate în cartiere. Ei au reclamat și disconfortul creat de grupuri izolate de tineri care merg la colindat și tulbură liniștea publică prin gălăgie excesivă.",
+        "La aceeași reuniune, un subcomisar al Inspectoratului de Poliție Județean Vâlcea a vorbit despre prevenirea victimizării seniorilor. Printre riscuri au fost menționate înșelăciunile prin metoda „Accidentul”, fraudele informatice și bancare, furturile din spațiul public, accesul neautorizat în locuințe și abuzul domestic.",
+        "La Colegiul Prefectural, directorul Direcției Județene pentru Cultură Vâlcea, Florin Epure, a prezentat bilanțul pentru primele 11 luni ale anului. Demersurile vizează protejarea a 805 monumente istorice și a 4 obiective UNESCO din județ. Inspectorul-șef al Inspectoratului Teritorial de Muncă Vâlcea, Viorel Din, a susținut la Comisia de Dialog Social o prezentare despre educația preventivă pentru securitate și sănătate în muncă.",
+        "Potrivit Opiniei Vâlcea, întâlnirile din 14 decembrie au încheiat calendarul de ședințe pe 2026 ale acestor structuri."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — articolul din 14 decembrie despre ședințele de la Instituția Prefectului",
+          "url": "https://www.opiniavl.ro/2026/12/14/siguranta-seniorilor-educatia-preventiva-si-protejarea-patrimoniului-pe-ordinea-de-zi-a-sedintelor-organizate-astazi-la-institutia-prefectului-judetul-valcea/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000038,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:46:34+02:00",
+      "image_cautat": "2026-12-15"
+    },
+    {
+      "id": "sirineasa-taxe-impozite-2027-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Șirineasa: primarul propune ca taxele locale să rămână în 2027 la nivelul din 2026",
+      "dek": "Primarul comunei Șirineasa spune că taxele și impozitele nu vor crește în 2027, dacă Guvernul nu impune majorări. Propunerea ajunge la vot în Consiliul Local în decembrie.",
+      "paragraphs": [
+        "Locuitorii comunei Șirineasa nu vor plăti taxe și impozite locale mai mari în 2027, spune primarul Ion Bebe Streinu, potrivit Se întâmplă în Vâlcea. El a decis să propună păstrarea obligațiilor fiscale la nivelul din 2026.",
+        "Primarul va supune propunerea aprobării Consiliului Local în ședința din această lună. Până la vot, anunțul exprimă poziția administrației locale.",
+        "Ion Bebe Streinu a precizat că o eventuală ordonanță a Guvernului care ar impune majorări ar schimba situația, pentru că administrația trebuie să respecte legea. El a spus că nu crede într-o astfel de ordonanță."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre taxele și impozitele din Șirineasa",
+          "url": "https://seintamplainvalcea.ro/2026/12/14/primarul-din-sirineasa-anunta-ca-taxele-si-impozitele-locale-nu-vor-creste-in-2027/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-sirineasa-taxe-impozite-2027-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000037,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/sirineasa-taxe-impozite-2027-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:46:34+02:00",
+      "image_caption": "Foto de context: Șirineasa, 2009; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halta%20Sirineasa.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halta%20Sirineasa.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Halta_Sirineasa.jpg",
+      "image_credit": "Myself / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "sirineasa-taxe-impozite-2027-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Râmnicu Vâlcea primește alte 10 milioane de lei pentru termoficare",
+      "dek": "Guvernul a aprobat luni un nou transfer din Fondul de rezervă pentru căldura și apa caldă din sistemul centralizat al orașului.",
+      "paragraphs": [
+        "Guvernul a aprobat luni transferul a încă 10 milioane de lei către bugetul municipiului Râmnicu Vâlcea, potrivit Radio România Oltenia-Craiova. Banii vin din Fondul de rezervă bugetară. Suma este destinată asigurării căldurii și apei calde furnizate prin sistemul centralizat.",
+        "Executivul aprobase pe 12 noiembrie o primă alocare de 20 de milioane de lei, cu aceeași destinație. Cele două decizii însumează 30 de milioane de lei, față de un necesar total estimat la 40 de milioane de lei."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Râmnicu Vâlcea primește alte 10 milioane de lei pentru termoficare”, 15 decembrie",
+          "url": "https://www.radiooltenia.ro/ramnicu-valcea-primeste-alte-10-milioane-de-lei-pentru-termoficare/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-termoficare-10-milioane-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000036,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-termoficare-10-milioane-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:46:34+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
+      "section": "SĂNĂTATE",
+      "headline": "SJU Vâlcea: secțiile de Obstetrică-Ginecologie au primit un turn laparoscopic 3D – 4K",
+      "dek": "Potrivit spitalului și Consiliului Județean, echipamentul permite operații minim invazive cu imagine 4K și vedere tridimensională. A fost cumpărat printr-un program al Ministerului Sănătății.",
+      "paragraphs": [
+        "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au fost dotate cu un turn laparoscopic 3D – 4K, potrivit Se întâmplă în Vâlcea. Echipamentul permite intervenții chirurgicale minim invazive, cu vizibilitate mai bună asupra structurilor anatomice.",
+        "Aparatura a fost achiziționată printr-un program derulat de Ministerul Sănătății, cu sprijinul Consiliului Județean Vâlcea. Sistemul oferă imagini 4K și vedere tridimensională, ceea ce, potrivit sursei, poate reduce timpul operator și poate ajuta la o recuperare mai ușoară a pacientelor.",
+        "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II, a spus că echipamentul va fi folosit în probleme de sterilitate, pentru verificarea permeabilității trompelor și a eventualelor malformații uterine. Va fi folosit și în cazuri complexe, precum fibroame uterine sau chisturi ovariene.",
+        "Dr. Ovidiu Cărbunaru, medic șef de secție la OG I, a declarat că tehnologia ajută la scurtarea timpilor operatori și la creșterea siguranței pacientului. Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a spus că investițiile în sănătate sunt o prioritate pentru instituție.",
+        "Sursa nu precizează valoarea echipamentului. Președintele Consiliului Județean spune că secțiile l-au primit de curând."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre turnul laparoscopic de la SJU Vâlcea",
+          "url": "https://seintamplainvalcea.ro/2026/12/14/video-aparatura-medicala-de-ultima-generatie-la-sju-valcea-sectiile-de-obstetrica-ginecologie-au-primit-un-turn-laparoscopic-3d-4k/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000035,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:46:34+02:00",
+      "image_cautat": "2026-12-15"
+    },
     {
       "id": "stanesti-incendiu-casa-decembrie-2026",
       "section": "URGENȚE",
@@ -99,7 +236,6 @@
           "tier": "T1"
         }
       ],
-      "image": "vc-brezoi-colectare-deseuri-sarbatori-decembrie-2026.jpg",
       "editorial_product": "PE SCURT",
       "priority": 2000032,
       "canonical_source": "VÂLCEA CLAR",
@@ -108,18 +244,7 @@
       "active_now": true,
       "archive_status": "active",
       "published": "2026-12-15T15:45:52+02:00",
-      "image_caption": "Fotografie publicată de Primăria Brezoi odată cu comunicatul.",
-      "image_origin_url": "https://primariabrezoi.ro/images/system/Primaria-Brezoi-Cat_Comunicate.jpg",
-      "image_fetch_url": "https://primariabrezoi.ro/images/system/Primaria-Brezoi-Cat_Comunicate.jpg",
-      "image_source_url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
-      "image_credit": "Primăria Brezoi",
-      "image_rights_basis": "official_press_material",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": false,
-      "image_story_id": "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
+      "image_cautat": "2026-12-15"
     },
     {
       "id": "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
@@ -345,9 +470,9 @@
       "priority": 2000026,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/6d644ecb-d0fc-426c-a326-f6e1c21928f3.jpeg",
@@ -385,9 +510,9 @@
       "priority": 2000025,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -424,9 +549,9 @@
       "priority": 2000024,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_caption": "Foto de context: Perișani, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Perisani%202021%20%283%29.jpg",
@@ -463,9 +588,9 @@
       "priority": 2000023,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/lungesti-autorizare-alimentare-apa-apavil-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_cautat": "2026-12-13"
     },
@@ -4882,6 +5007,10 @@
     }
   ],
   "current_story_ids": [
+    "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
+    "sirineasa-taxe-impozite-2027-decembrie-2026",
+    "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
+    "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
     "stanesti-incendiu-casa-decembrie-2026",
     "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
@@ -4889,13 +5018,13 @@
     "galicea-impozite-locale-2027-decembrie-2026",
     "pietrari-explozie-incendiu-rulota-decembrie-2026",
     "vladesti-incendiu-locuinta-decembrie-2026",
-    "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026",
+    "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026"
+  ],
+  "archive_story_ids": [
     "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026",
     "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
     "perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026",
-    "lungesti-autorizare-alimentare-apa-apavil-decembrie-2026"
-  ],
-  "archive_story_ids": [
+    "lungesti-autorizare-alimentare-apa-apavil-decembrie-2026",
     "dragasani-viceprimar-demisie-decembrie-2026",
     "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
     "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
