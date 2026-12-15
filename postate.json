@@ -162,15 +162,27 @@
   "ultima_incercare": "2026-12-15T13:47:51+00:00"
  },
  "dragasani-viceprimar-ales-decembrie-2026": {
-  "incercari": 1,
+  "incercari": 2,
   "facebook": "1234360446430980_122132129937440772",
-  "eroare": "Graph 400: cod 9007/2207027 OAuthException",
-  "ultima_incercare": "2026-12-15T13:47:59+00:00"
+  "ultima_incercare": "2026-12-15T13:48:41+00:00",
+  "instagram": "17970458931211205"
  },
  "stanesti-incendiu-casa-decembrie-2026": {
   "incercari": 1,
   "facebook": "1234360446430980_122132130039440772",
   "instagram": "17962978947281403",
   "ultima_incercare": "2026-12-15T13:48:12+00:00"
+ },
+ "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "1234360446430980_122132130531440772",
+  "instagram": "18122937563047684",
+  "ultima_incercare": "2026-12-15T13:49:56+00:00"
+ },
+ "ramnicu-valcea-termoficare-10-milioane-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "1234360446430980_122132130705440772",
+  "eroare": "Graph 400: cod 9007/2207027 OAuthException",
+  "ultima_incercare": "2026-12-15T13:50:04+00:00"
  }
 }
