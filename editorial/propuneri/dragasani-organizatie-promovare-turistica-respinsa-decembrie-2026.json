@@ -1,0 +1,71 @@
+{
+ "articol": {
+  "id": "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Drăgășani: Consiliul Local a respins proiectul unei organizații de promovare turistică",
+  "dek": "Majoritatea din Consiliul Local Drăgășani a respins luni constituirea unei organizații de management al destinației pentru zona viticolă, gândită împreună cu Lungești, Măciuca și trei parteneri privați.",
+  "paragraphs": [
+   "Majoritatea din Consiliul Local Drăgășani a respins luni proiectul de constituire a unei organizații de management al destinației, potrivit Radio România Oltenia-Craiova.",
+   "Inițiativa urmărea promovarea în comun a zonei viticole cu două comune din apropiere, Lungești și Măciuca, și cu trei parteneri privați.",
+   "Primarul Costinel Stoica a declarat că votul pune în pericol colaborarea cu Lungești, cu Măciuca și cu agenții economici implicați."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — „Consiliul Local Drăgășani a respins proiectul unei organizații de promovare turistică”, 15 decembrie 2026",
+    "url": "https://www.radiooltenia.ro/consiliul-local-dragasani-a-respins-proiectul-unei-organizatii-de-promovare-turistica/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Majoritatea din Consiliul Local Drăgășani a respins luni proiectul unei organizații de management al destinației pentru zona viticolă, gândită împreună cu Lungești, Măciuca și trei parteneri privați. Primarul Costinel Stoica a declarat că votul pune în pericol colaborarea.",
+  "instagram": "Majoritatea din Consiliul Local Drăgășani a respins luni proiectul unei organizații de management al destinației pentru zona viticolă. Inițiativa includea comunele Lungești și Măciuca și trei parteneri privați. Primarul spune că votul pune în pericol colaborarea. Link în bio. #valcea #dragasani"
+ },
+ "redactie": {
+  "element_id": "7391139d4386",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/consiliul-local-dragasani-a-respins-proiectul-unei-organizatii-de-promovare-turistica/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Sursa nu spune cum au votat consilierii și nu precizează dacă proiectul va fi redepus.",
+     "problema": "Sursa nu spune nimic despre redepunere sau despre voturile individuale. Mențiunea că „sursa nu spune” e acceptabilă ca transparență, dar al patrulea paragraf nu dă un context real și amestecă fraza din sursă cu completări ale redactorului."
+    },
+    {
+     "fragment": "Drăgășani: consilierii au respins proiectul unei organizații de promovare turistică",
+     "problema": "Sursa spune că a respins „majoritatea din Consiliul Local”, nu „consilierii” în general. Titlul sugerează unanimitate. Titlul are și sub 90 de caractere, dar formularea e imprecisă."
+    },
+    {
+     "fragment": "Proiectul includea Lungești, Măciuca și trei firme.",
+     "problema": "Sursa menționează „trei operatori economici” în subtitlu și „trei parteneri privați” în text. „Firme” este o interpretare apropiată, dar nu identică, iar „includea” nu apare în sursă (e „colaborarea cu”)."
+    },
+    {
+     "fragment": "potrivit Radio România Oltenia-Craiova",
+     "problema": "Sursa este un ziar/radio regional (T2), nu un document oficial. Conform ghidului, articolul bazat doar pe presă trebuie să treacă pe la redactor. În plus, subiectul implică primarul și o decizie politică a unui consiliu local."
+    },
+    {
+     "fragment": "Primarul Costinel Stoica a declarat că votul pune în pericol colaborarea cu Lungești, cu Măciuca și cu agenții economici implicați.",
+     "problema": "Declarația este redată corect, dar este o declarație a unui ales (politic). Articolul privește aleși locali și nu e o simplă hotărâre oficială descrisă neutru, deci trebuie verificat de redactor."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul este în mare parte fidel sursei, dar se bazează doar pe presă (T2) și privește o decizie politică cu declarații ale unui primar, deci trece obligatoriu pe la redactor. Titlul generalizează („consilierii” în loc de majoritate) și paragraful final adaugă formulări care nu reies din sursă."
+  },
+  "scris": "2026-12-15T13:55:12+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Costinel Stoica",
+    "functie": "primarul orașului Drăgășani",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
