@@ -1,9 +1,126 @@
 {
-  "updated_local": "2026-12-15T15:45:18+02:00",
+  "updated_local": "2026-12-15T15:45:52+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "stanesti-incendiu-casa-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Stănești: o casă și o anexă au ars într-un incendiu de noapte",
+      "dek": "Pompierii au intervenit în noaptea de duminică spre luni, în jurul orei 2:47, la o gospodărie din Stănești. Nu au fost victime, potrivit ISU Vâlcea.",
+      "paragraphs": [
+        "Pompierii militari au fost solicitați în noaptea de 13 spre 14 decembrie, în jurul orei 2:47, pentru un incendiu izbucnit la o gospodărie din localitatea Stănești. Au intervenit forțe ale Gărzii de Intervenție Măciuca, cu două autospeciale de stingere cu apă și spumă.",
+        "Potrivit ISU Vâlcea, incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite. Nu au fost victime. Au ars o casă de locuit de aproximativ 25 de mp și o anexă de aproximativ 15 mp.",
+        "Cauza probabilă, potrivit ISU Vâlcea, este efectul termic al coșului de fum. Inspectoratul recomandă verificarea și curățarea sobelor și a coșurilor de fum înainte de folosire și păstrarea materialelor combustibile departe de sursele de căldură. În caz de incendiu, sunați la 112."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știri locale: Incendiu produs la o casă din localitatea Stănești",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-produs-la-o-casa-din-localitatea-stanesti-889",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-stanesti-incendiu-casa-decembrie-2026.png",
+      "editorial_product": "PE SCURT",
+      "priority": 2000034,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/stanesti-incendiu-casa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:45:52+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-produs-la-o-casa-din-localitatea-stanesti-889",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "stanesti-incendiu-casa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "dragasani-viceprimar-ales-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Drăgășani: Lucian Borța a fost ales viceprimar de Consiliul Local",
+      "dek": "Consiliul Local Drăgășani l-a ales pe Lucian Borța în funcția de viceprimar, cu 14 voturi favorabile din 17 consilieri.",
+      "paragraphs": [
+        "Lucian Borța, liderul PSD Drăgășani, a fost ales luni, 14 decembrie, viceprimar al municipiului Drăgășani. Consiliul Local a votat pentru el cu 14 voturi favorabile din totalul de 17 consilieri locali, potrivit Se întâmplă în Vâlcea.",
+        "Borța preia funcția după demisia fostului viceprimar, Ștefan Nedelcu, reprezentant al AUR, care a renunțat recent la această poziție.",
+        "Potrivit sursei, noul viceprimar a susținut atragerea de investitori. Una dintre inițiativele recente a fost vizita unei delegații de oameni de afaceri din China, cu care au fost purtate discuții despre posibile investiții în municipiu. Eventualele investiții depind de negocierile și deciziile care urmează."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie 2026",
+          "url": "https://seintamplainvalcea.ro/2026/12/14/lucian-borta-este-noul-viceprimar-al-municipiului-dragasani/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-dragasani-viceprimar-ales-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000033,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dragasani-viceprimar-ales-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:45:52+02:00",
+      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
+      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "dragasani-viceprimar-ales-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Brezoi: colectarea deșeurilor se mută pe 26 decembrie și 2 ianuarie",
+      "dek": "Colectarea programată pe 25 decembrie se face sâmbătă, 26 decembrie, iar cea din 1 ianuarie 2027 se face sâmbătă, 2 ianuarie 2027, anunță Primăria Brezoi.",
+      "paragraphs": [
+        "SC Environment Care Waste Management SRL a anunțat programul de colectare a deșeurilor pentru perioada sărbătorilor de iarnă, potrivit unui comunicat publicat pe 14 decembrie de Primăria orașului Brezoi.",
+        "Colectarea din 25 decembrie se va face sâmbătă, 26 decembrie. Colectarea din 1 ianuarie 2027 se va face sâmbătă, 2 ianuarie 2027.",
+        "Comunicatul nu precizează zonele sau străzile vizate și nici intervalul orar al colectării."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Brezoi — comunicatul „Programul de colectare a deșeurilor pentru perioada sărbătorilor de iarna”, 14 decembrie",
+          "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-brezoi-colectare-deseuri-sarbatori-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000032,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/brezoi-colectare-deseuri-sarbatori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:45:52+02:00",
+      "image_caption": "Fotografie publicată de Primăria Brezoi odată cu comunicatul.",
+      "image_origin_url": "https://primariabrezoi.ro/images/system/Primaria-Brezoi-Cat_Comunicate.jpg",
+      "image_fetch_url": "https://primariabrezoi.ro/images/system/Primaria-Brezoi-Cat_Comunicate.jpg",
+      "image_source_url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2853-programul-de-colectare-a-deseurilor-pentru-perioada-sarbatorilor-de-iarna.html",
+      "image_credit": "Primăria Brezoi",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
       "section": "URGENȚE",
@@ -375,9 +492,9 @@
       "priority": 2000022,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dragasani-viceprimar-demisie-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
@@ -415,9 +532,9 @@
       "priority": 2000021,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-12T11:58:13+02:00",
       "image_cautat": "2026-12-12"
     },
@@ -444,9 +561,9 @@
       "priority": 2000020,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-12T11:58:13+02:00",
       "image_caption": "Foto de context: Bălcești, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
@@ -4765,6 +4882,9 @@
     }
   ],
   "current_story_ids": [
+    "stanesti-incendiu-casa-decembrie-2026",
+    "dragasani-viceprimar-ales-decembrie-2026",
+    "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
     "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
     "galicea-impozite-locale-2027-decembrie-2026",
     "pietrari-explozie-incendiu-rulota-decembrie-2026",
@@ -4773,12 +4893,12 @@
     "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026",
     "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
     "perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026",
-    "lungesti-autorizare-alimentare-apa-apavil-decembrie-2026",
-    "dragasani-viceprimar-demisie-decembrie-2026",
-    "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
-    "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026"
+    "lungesti-autorizare-alimentare-apa-apavil-decembrie-2026"
   ],
   "archive_story_ids": [
+    "dragasani-viceprimar-demisie-decembrie-2026",
+    "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
+    "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
     "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
     "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
     "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
