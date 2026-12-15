@@ -1,9 +1,78 @@
 {
-  "updated_local": "2026-12-15T15:57:01+02:00",
+  "updated_local": "2026-12-15T19:58:06+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie",
+      "dek": "Inspectorii DSVSA au verificat 102 operatori economici și acțiuni de control înaintea sărbătorilor. Au aplicat 11 amenzi și au reținut 38,5 kg de carne și lactate.",
+      "paragraphs": [
+        "Inspectorii Direcției Sanitare Veterinare și pentru Siguranța Alimentelor (DSVSA) Vâlcea au aplicat 11 amenzi, în valoare totală de 62.200 de lei, și nouă avertismente, în urma controalelor din 7–11 decembrie, potrivit datelor DSVSA preluate de Se întâmplă în Vâlcea.",
+        "Au fost reținute 38,5 kilograme de carne, preparate din carne și produse lactate, în valoare de 670 de lei. Produsele au fost trimise către unități de neutralizare. Printre nereguli se numără alimente depozitate necorespunzător, deficiențe de igienă, etichete care nu respectă normele și spații întreținute necorespunzător.",
+        "Verificările au vizat 102 operatori economici și acțiuni de control. Printre unitățile inspectate se numără 33 de restaurante și alte unități de alimentație publică, 29 de supermarketuri, 27 de magazine alimentare, șase măcelării, două carmangerii și o pescărie. Inspectorii au ajuns și în unități de procesare a cărnii și laptelui.",
+        "În aceeași perioadă, împreună cu polițiștii, reprezentanții DSVSA au verificat nouă mijloace de transport, inclusiv respectarea restricțiilor din zonele cu focare de pestă porcină africană. Într-un abator de carne roșie au fost făcute 1.668 de examene pentru Trichinella, iar 51 de probe de la bovine au fost trimise la laborator pentru encefalopatia spongiformă bovină."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — Carne și lactate retrase de la comercializare în Vâlcea. Amenzi de 62.200 de lei înaintea sărbătorilor",
+          "url": "https://seintamplainvalcea.ro/2026/12/15/carne-si-lactate-retrase-de-la-comercializare-in-valcea-amenzi-de-62-200-de-lei-inaintea-sarbatorilor/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000041,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-dsvsa-controale-amenzi-alimente-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T19:58:06+02:00",
+      "image_cautat": "2026-12-15"
+    },
+    {
+      "id": "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
+      "section": "EDUCAȚIE",
+      "headline": "Brezoi: proiect finalizat pentru eficientizarea Școlii Generale Nr. 1",
+      "dek": "Primăria Brezoi a anunțat finalizarea proiectului cu fonduri nerambursabile de peste 3,2 milioane de lei pentru Școala Generală Nr. 1.",
+      "paragraphs": [
+        "Primăria orașului Brezoi a anunțat, într-un comunicat din 15 decembrie, finalizarea proiectului „Abordare didactică incluzivă pentru școala I-IV și eficientizare energetică imobil”. Investiția privește clădirea Școlii Generale Nr. 1 Brezoi.",
+        "Valoarea totală a proiectului este de 3.489.319,44 de lei, din care finanțarea nerambursabilă este de 3.201.474,57 de lei. Proiectul are codul SMIS 317790.",
+        "Potrivit comunicatului, perioada de implementare este de 26 de luni de la semnarea contractului de finanțare, din 28 octombrie 2024. Primăria spune că investiția a vizat eficientizarea energetică a clădirii și introducerea unor măsuri anti-segregare.",
+        "Primăria spune că proiectul a îmbunătățit infrastructura în care se desfășoară orele și a creat premise pentru un climat incluziv în școală și în comunitate. Comunicatul nu detaliază lucrările efectuate."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Brezoi — comunicatul din 15 decembrie privind finalizarea proiectului „Abordare didactică incluzivă pentru școala I-IV și eficientizare energetică imobil”",
+          "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2854-comunicat-de-presa-finalizare-proiect-abordare-didactica-incluziva-pentru-scoala-i-iv-si-eficientizare-energetica-imobil.html",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000040,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T19:58:06+02:00",
+      "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg",
+      "image_credit": "Claudiupt / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -388,9 +457,9 @@
       "priority": 2000029,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/pietrari-explozie-incendiu-rulota-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-14T14:35:53+02:00",
       "image_caption": "Foto de context: Pietrari, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
@@ -427,9 +496,9 @@
       "priority": 2000028,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/vladesti-incendiu-locuinta-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_caption": "Foto de context: Lădești, 2010; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20Cerna%20river%20view.jpg",
@@ -5046,6 +5115,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
+    "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
@@ -5055,11 +5126,11 @@
     "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
     "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
-    "galicea-impozite-locale-2027-decembrie-2026",
-    "pietrari-explozie-incendiu-rulota-decembrie-2026",
-    "vladesti-incendiu-locuinta-decembrie-2026"
+    "galicea-impozite-locale-2027-decembrie-2026"
   ],
   "archive_story_ids": [
+    "pietrari-explozie-incendiu-rulota-decembrie-2026",
+    "vladesti-incendiu-locuinta-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026",
     "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026",
     "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
