@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "valcea-turn-laparoscopic-spitalul-judetean-decembrie-2026",
+  "section": "SĂNĂTATE",
+  "headline": "Spitalul Județean Vâlcea: turn laparoscopic 3D–4K pentru ginecologie",
+  "dek": "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au primit un turn laparoscopic nou, printr-un program al Ministerului Sănătății.",
+  "paragraphs": [
+   "Secțiile de Obstetrică-Ginecologie de la Spitalul Județean de Urgență Vâlcea au primit un nou turn laparoscopic 3D–4K. Echipamentul a fost achiziționat printr-un program derulat de Ministerul Sănătății, cu sprijinul Consiliului Județean Vâlcea, potrivit Opiniei Vâlcea.",
+   "Aparatura oferă imagini clare, cu percepția adâncimii și detalii exacte ale structurilor anatomice. Potrivit sursei, aceasta ajută echipa medicală să lucreze cu precizie, să scurteze timpii de operație și să crească siguranța pacientelor.",
+   "Turnul laparoscopic se folosește în intervenții minim invazive pentru o gamă largă de afecțiuni ginecologice. Textul spune că el înseamnă un diagnostic clar și rapid și o recuperare mai ușoară pentru paciente.",
+   "Sursa nu precizează costul echipamentului și nici data exactă a livrării. Articolul spune doar că secțiile l-au primit „de curând”."
+  ],
+  "sources": [
+   {
+    "name": "Opinia Vâlcea — articolul din 14 decembrie despre echipamentul pentru chirurgia ginecologică",
+    "url": "https://www.opiniavl.ro/2026/12/14/echipament-de-ultima-generatie-pentru-chirurgia-ginecologica-la-spitalul-judetean-de-urgenta-valcea/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Secțiile de Obstetrică-Ginecologie de la Spitalul Județean de Urgență Vâlcea au primit un turn laparoscopic 3D–4K, achiziționat printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean Vâlcea.",
+  "instagram": "Spitalul Județean de Urgență Vâlcea are un nou turn laparoscopic 3D–4K la Obstetrică-Ginecologie. Echipamentul a fost achiziționat printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "036641170eb3",
+  "sursa": "opinia-valcea",
+  "sursa_url": "https://www.opiniavl.ro/2026/12/14/echipament-de-ultima-generatie-pentru-chirurgia-ginecologica-la-spitalul-judetean-de-urgenta-valcea/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "sanatate",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "potrivit Opiniei Vâlcea",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Ghidul cere ca articolul să treacă pe la redactor. Textul citează sursa, dar nu există un comunicat oficial al spitalului, al Ministerului Sănătății sau al Consiliului Județean."
+    },
+    {
+     "fragment": "Aparatura oferă imagini clare, cu percepția adâncimii și detalii exacte ale structurilor anatomice. Potrivit sursei, aceasta ajută echipa medicală să lucreze cu precizie, să scurteze timpii de operație și să crească siguranța pacientelor.",
+     "problema": "Afirmații promoționale despre beneficii (imagini, precizie, timpi de operație, siguranță) sunt prezentate ca fapte în prima propoziție, fără atribuire. Doar a doua propoziție e atribuită. Sursa e un text cu ton de promovare, iar articolul preia aceste afirmații fără rezerve."
+    },
+    {
+     "fragment": "Textul spune că el înseamnă un diagnostic clar și rapid și o recuperare mai ușoară pentru paciente.",
+     "problema": "Afirmație promoțională atribuită vag unui „text”. Nu se precizează cine o face. Sursa are un ton de autopromovare, cu citat în prima persoană al unei persoane neidentificate, semnat „Costi”, dar nu e clar cine vorbește."
+    },
+    {
+     "fragment": "Sursa nu precizează costul echipamentului și nici data exactă a livrării. Articolul spune doar că secțiile l-au primit „de curând”.",
+     "problema": "Formularea „Articolul spune” e confuză: se referă la sursă, nu la articolul nostru. Sursa nu menționează nici beneficiile pentru spital în afara textului promoțional. Articolul nu menționează că sursa conține și o declarație despre „investițiile în sănătatea vâlcenilor” a unei persoane neidentificate."
+    },
+    {
+     "fragment": "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au primit un turn laparoscopic nou",
+     "problema": "Dek-ul nu spune când (sursa: „de curând”) și nu spune ce schimbă pentru cititor. Dek-ul nu menționează sursa, iar atribuirea lipsește."
+    },
+    {
+     "fragment": "https://www.opiniavl.ro/2026/12/14/echipament-de-ultima-generatie-pentru-chirurgia-ginecologica-la-spitalul-judetean-de-urgenta-valcea/",
+     "problema": "Linkul nu apare în textul sursei furnizate și nu poate fi verificat față de aceasta."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele de bază corespund sursei (turn laparoscopic 3D–4K, program al Ministerului Sănătății, sprijin al Consiliului Județean). Singura sursă este presa locală (T2), deci articolul trebuie să treacă pe la redactor. Textul preia fără rezerve afirmații promoționale despre beneficii, iar formularea despre ce spune „articolul” este confuză. Nu sunt greșeli de fond care să justifice respingerea."
+  },
+  "scris": "2026-12-15T05:54:58+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
