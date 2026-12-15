@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-15T15:46:34+02:00",
+  "updated_local": "2026-12-15T15:57:01+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Drăgășani: Consiliul Local a respins proiectul unei organizații de promovare turistică",
+      "dek": "Majoritatea din Consiliul Local Drăgășani a respins luni constituirea unei organizații de management al destinației pentru zona viticolă, gândită împreună cu Lungești, Măciuca și trei parteneri privați.",
+      "paragraphs": [
+        "Majoritatea din Consiliul Local Drăgășani a respins luni proiectul de constituire a unei organizații de management al destinației, potrivit Radio România Oltenia-Craiova.",
+        "Inițiativa urmărea promovarea în comun a zonei viticole cu două comune din apropiere, Lungești și Măciuca, și cu trei parteneri privați.",
+        "Primarul Costinel Stoica a declarat că votul pune în pericol colaborarea cu Lungești, cu Măciuca și cu agenții economici implicați."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Consiliul Local Drăgășani a respins proiectul unei organizații de promovare turistică”, 15 decembrie 2026",
+          "url": "https://www.radiooltenia.ro/consiliul-local-dragasani-a-respins-proiectul-unei-organizatii-de-promovare-turistica/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000039,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:57:01+02:00",
+      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
+      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -429,9 +468,9 @@
       "priority": 2000027,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_caption": "Foto de context: Ionești, 2010; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Ionesti%20Olt%20river%20lake.JPG",
@@ -5007,6 +5046,7 @@
     }
   ],
   "current_story_ids": [
+    "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
@@ -5017,10 +5057,10 @@
     "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
     "galicea-impozite-locale-2027-decembrie-2026",
     "pietrari-explozie-incendiu-rulota-decembrie-2026",
-    "vladesti-incendiu-locuinta-decembrie-2026",
-    "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026"
+    "vladesti-incendiu-locuinta-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026",
     "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026",
     "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
     "perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026",
