@@ -1,0 +1,66 @@
+{
+  "articol": {
+    "id": "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
+    "section": "EDUCAȚIE",
+    "headline": "Brezoi: proiect finalizat pentru eficientizarea Școlii Generale Nr. 1",
+    "dek": "Primăria Brezoi a anunțat finalizarea proiectului cu fonduri nerambursabile de peste 3,2 milioane de lei pentru Școala Generală Nr. 1.",
+    "paragraphs": [
+      "Primăria orașului Brezoi a anunțat, într-un comunicat din 15 decembrie, finalizarea proiectului „Abordare didactică incluzivă pentru școala I-IV și eficientizare energetică imobil”. Investiția privește clădirea Școlii Generale Nr. 1 Brezoi.",
+      "Valoarea totală a proiectului este de 3.489.319,44 de lei, din care finanțarea nerambursabilă este de 3.201.474,57 de lei. Proiectul are codul SMIS 317790.",
+      "Potrivit comunicatului, perioada de implementare este de 26 de luni de la semnarea contractului de finanțare, din 28 octombrie 2024. Primăria spune că investiția a vizat eficientizarea energetică a clădirii și introducerea unor măsuri anti-segregare.",
+      "Primăria spune că proiectul a îmbunătățit infrastructura în care se desfășoară orele și a creat premise pentru un climat incluziv în școală și în comunitate. Comunicatul nu detaliază lucrările efectuate."
+    ],
+    "sources": [
+      {
+        "name": "Primăria Brezoi — comunicatul din 15 decembrie privind finalizarea proiectului „Abordare didactică incluzivă pentru școala I-IV și eficientizare energetică imobil”",
+        "url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2854-comunicat-de-presa-finalizare-proiect-abordare-didactica-incluziva-pentru-scoala-i-iv-si-eficientizare-energetica-imobil.html",
+        "tier": "T1"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Proiectul pentru eficientizarea energetică și incluziune la Școala Generală Nr. 1 din Brezoi este finalizat. Finanțarea nerambursabilă a fost de 3.201.474,57 de lei, spune Primăria.",
+    "instagram": "Școala Generală Nr. 1 din Brezoi a intrat în proiect de eficientizare energetică și măsuri anti-segregare. Primăria anunță că proiectul s-a finalizat. Valoarea totală este de 3.489.319,44 de lei. Link în bio. #valcea #brezoi"
+  },
+  "redactie": {
+    "element_id": "493ac03e7177",
+    "sursa": "brezoi",
+    "sursa_url": "https://primariabrezoi.ro/informatii-publice/comunicate-de-presa/2854-comunicat-de-presa-finalizare-proiect-abordare-didactica-incluziva-pentru-scoala-i-iv-si-eficientizare-energetica-imobil.html",
+    "tier": "T1",
+    "whitelist": true,
+    "risc": "altul",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Primăria Brezoi a anunțat finalizarea proiectului cu fonduri nerambursabile de peste 3,2 milioane de lei",
+          "problema": "Sursa dă finanțarea nerambursabilă de 3.201.474,57 lei, deci „peste 3,2 milioane” e corect. Dek-ul e în regulă, dar nu spune ce schimbă știrea pentru cititor (când, cine e afectat), deci e mai mult un rezumat decât un dek util."
+        },
+        {
+          "fragment": "perioada de implementare este de 26 de luni de la semnarea contractului de finanțare, la 28 octombrie 2024",
+          "problema": "Formularea sugerează că contractul a fost semnat la 28 octombrie 2024, dar sursa spune doar „26 luni de la data semnării contractului de finanțare – 28.10.2024”, ceea ce e ambiguu. Articolul transformă ambiguitatea într-un fapt (data semnării) fără să o semnaleze."
+        },
+        {
+          "fragment": "Investiția a inclus eficientizarea energetică a clădirii și măsuri anti-segregare.",
+          "problema": "Sursa spune că investiția privește eficientizarea energetică și introducerea măsurilor anti-segregare, dar nu detaliază lucrările. Formularea e acceptabilă, însă paragraful de final spune corect că lucrările nu sunt detaliate; totuși „finalizat” se bazează doar pe titlul comunicatului."
+        },
+        {
+          "fragment": "Primăria orașului Brezoi a anunțat, într-un comunicat din 15 decembrie",
+          "problema": "Data de 15 decembrie reiese din pagina sursă (15.Dec), dar anul nu e clar (pagina indică 2026, contractul 28.10.2024 + 26 luni înseamnă implementare până în 2026). Nu e o eroare gravă, dar data comunicatului nu e confirmată explicit în text ca an."
+        },
+        {
+          "fragment": "Brezoi: proiect finalizat pentru eficientizarea Școlii Generale Nr. 1",
+          "problema": "Titlul are sub 50 de caractere? Are aproximativ 68 de caractere, deci e în limite. Nicio problemă de lungime, dar titlul nu menționează faptul principal complet (proiect de 3,2 milioane de lei finanțat nerambursabil)."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele, codul SMIS, denumirea proiectului și sursa T1 corespund comunicatului, iar articolul spune explicit ce nu detaliază sursa. Rămâne însă ambiguitatea datei de 28 octombrie 2024, prezentată în articol ca dată a semnării contractului, deși sursa o formulează neclar. Din acest motiv articolul merită o verificare rapidă a redactorului înainte de publicare."
+    },
+    "scris": "2026-12-15T17:55:19+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
+}
