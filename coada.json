@@ -4103,7 +4103,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-14T17:52:53+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "62ce04b42a18",
    "e_stire": true,
@@ -4111,7 +4111,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Ordinea de zi a ședințelor de la Instituția Prefectului Vâlcea; util, fără grabă, nu e deja acoperit."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/141"
  },
  {
   "id": "c83814c0f9e8",
@@ -4664,7 +4665,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e6c0a2dc6974",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu structura conducerii, nu este știre sau anunț util."
+  }
  },
  {
   "id": "55bfb994ef5a",
@@ -4676,7 +4685,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "55bfb994ef5a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina de profil a primarului, informație statică, nu știre."
+  }
  },
  {
   "id": "9737a52c6cbf",
@@ -4688,7 +4705,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9737a52c6cbf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina de profil a viceprimarului, informație statică, nu știre."
+  }
  },
  {
   "id": "b1255413a866",
@@ -4700,7 +4725,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b1255413a866",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina de profil a secretarului general, informație statică, nu știre."
+  }
  },
  {
   "id": "733d3a68a8c0",
@@ -4712,7 +4745,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "733d3a68a8c0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de structură organizatorică, nu știre."
+  }
  },
  {
   "id": "79adfd0e9130",
@@ -4724,7 +4765,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "79adfd0e9130",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie despre Consiliul Local, nu știre."
+  }
  },
  {
   "id": "e4531aa7985d",
@@ -4736,7 +4785,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e4531aa7985d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă și categorie pentru concesiuni, nu un anunț concret."
+  }
  },
  {
   "id": "54bb042ae4b2",
@@ -4748,7 +4805,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "54bb042ae4b2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie pentru executări silite, nu un anunț concret."
+  }
  },
  {
   "id": "d582b2c1bf32",
@@ -4760,7 +4825,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d582b2c1bf32",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu birouri și servicii, nu știre."
+  }
  },
  {
   "id": "94e1e8390942",
@@ -4772,7 +4845,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "94e1e8390942",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina unui serviciu din primărie, informație de meniu, nu știre."
+  }
  },
  {
   "id": "f1b7cdc2eb8f",
@@ -4784,7 +4865,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f1b7cdc2eb8f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina de profil a arhitectului șef, informație statică, nu știre."
+  }
  },
  {
   "id": "7c835854ac00",
@@ -4796,7 +4885,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7c835854ac00",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina bibliotecii, informație de meniu, nu știre."
+  }
  },
  {
   "id": "4fba34de5023",
@@ -4808,7 +4905,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4fba34de5023",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina Casei de cultură, informație de meniu, nu știre."
+  }
  },
  {
   "id": "d890ca967295",
@@ -4820,7 +4925,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d890ca967295",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina compartimentului de achiziții, informație de meniu, nu știre."
+  }
  },
  {
   "id": "9221ba3058c8",
@@ -4832,7 +4945,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9221ba3058c8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagina compartimentului de relații cu publicul, informație de meniu, nu știre."
+  }
  },
  {
   "id": "4c68cf7e0632",
@@ -4844,7 +4965,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4c68cf7e0632",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu/serviciu permanent, nu o știre."
+  }
  },
  {
   "id": "132f53ab7fa1",
@@ -4856,7 +4985,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "132f53ab7fa1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu a unui birou, nu o știre."
+  }
  },
  {
   "id": "e5c957bce75f",
@@ -4868,7 +5005,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e5c957bce75f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie/serviciu, nu o știre."
+  }
  },
  {
   "id": "903d108dbf75",
@@ -4880,7 +5025,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "903d108dbf75",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de serviciu permanent, nu o știre."
+  }
  },
  {
   "id": "0a89e40f1191",
@@ -4892,7 +5045,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0a89e40f1191",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de serviciu permanent, nu o știre."
+  }
  },
  {
   "id": "635e172c7bbf",
@@ -4904,7 +5065,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "635e172c7bbf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de serviciu permanent, nu o știre."
+  }
  },
  {
   "id": "79868ca0b1b7",
@@ -4916,7 +5085,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "79868ca0b1b7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu informații de interes public, nu o știre."
+  }
  },
  {
   "id": "03443cb4f5ac",
@@ -4928,7 +5105,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "03443cb4f5ac",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu, nu o știre."
+  }
  },
  {
   "id": "b08264343270",
@@ -4940,7 +5125,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b08264343270",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu/arhivă permanentă, nu o știre."
+  }
  },
  {
   "id": "e97a95436917",
@@ -4952,7 +5145,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e97a95436917",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de prezentare permanentă, nu o știre."
+  }
  },
  {
   "id": "f6f50072003c",
@@ -4964,7 +5165,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f6f50072003c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu legislație, nu o știre."
+  }
  },
  {
   "id": "d16940fcc4ed",
@@ -4976,7 +5185,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d16940fcc4ed",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de serviciu permanent, nu o știre."
+  }
  },
  {
   "id": "ca18a2ed165d",
@@ -4988,7 +5205,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ca18a2ed165d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă/document permanent, nu o știre."
+  }
  },
  {
   "id": "962fd16bf685",
@@ -5000,7 +5225,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "962fd16bf685",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă/document permanent, nu o știre."
+  }
  },
  {
   "id": "310cba7ed29b",
@@ -5012,7 +5245,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "310cba7ed29b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu pentru achiziții, nu o știre."
+  }
  },
  {
   "id": "9926c10a5957",
@@ -5024,7 +5265,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9926c10a5957",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu declarații de avere, nu o știre."
+  }
  },
  {
   "id": "60437ef8b494",
@@ -5036,7 +5285,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "60437ef8b494",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie cu formulare tip, nu o știre."
+  }
  },
  {
   "id": "1d35b196a7a5",
@@ -5048,7 +5305,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1d35b196a7a5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de informare despre lege, nu o știre nouă."
+  }
  },
  {
   "id": "553c1e1399d0",
@@ -5060,7 +5325,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "553c1e1399d0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu agenda publică, nu un eveniment anunțat."
+  }
  },
  {
   "id": "08f7f60673cf",
@@ -5072,7 +5345,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "08f7f60673cf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie cu anunțuri de concurs, nu o știre."
+  }
  },
  {
   "id": "c86fce6db86a",
@@ -5084,7 +5365,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c86fce6db86a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie cu rapoarte și strategii, nu o știre."
+  }
  },
  {
   "id": "6304e76f219d",
@@ -5096,7 +5385,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6304e76f219d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie despre salarii, nu o știre."
+  }
  },
  {
   "id": "c439eeaf5196",
@@ -5108,7 +5405,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c439eeaf5196",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de informare generală, nu o știre nouă."
+  }
  },
  {
   "id": "8ddb5115dafb",
@@ -5120,7 +5425,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8ddb5115dafb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de raport generic, fără dată sau fapt nou."
+  }
  },
  {
   "id": "84802722313b",
@@ -5132,7 +5445,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "84802722313b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă a hotărârilor, nu o știre."
+  }
  },
  {
   "id": "eeb6ac26153f",
@@ -5144,7 +5465,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "eeb6ac26153f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de informare generală din monitorul oficial, nu o știre."
+  }
  },
  {
   "id": "9962c375956c",
@@ -5156,7 +5485,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9962c375956c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de regulament din monitorul oficial, nu o știre nouă."
+  }
  },
  {
   "id": "afc4e2f94e54",
@@ -5168,7 +5505,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "afc4e2f94e54",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie din monitorul oficial, nu o știre."
+  }
  },
  {
   "id": "2d92cbfd02eb",
@@ -5180,7 +5525,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2d92cbfd02eb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de categorie cu documente financiare, nu o știre."
+  }
  },
  {
   "id": "c97e513400b3",
@@ -5192,7 +5545,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c97e513400b3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină generică de categorie, nu o știre."
+  }
  },
  {
   "id": "95aafc02efd3",
@@ -5204,7 +5565,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "95aafc02efd3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de secțiune a site-ului Primăriei Horezu, nu o știre sau un anunț nou."
+  }
  },
  {
   "id": "953472bb18dc",
@@ -5216,7 +5585,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "953472bb18dc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină generală cu anunțuri de achiziții, fără un eveniment concret; nu este știre."
+  }
  },
  {
   "id": "f2b3ed85429f",
@@ -5228,7 +5605,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f2b3ed85429f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă despre ofertele de vânzare legea 17/2014, nu un anunț nou."
+  }
  },
  {
   "id": "6547dcf3157a",
@@ -5240,7 +5625,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6547dcf3157a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă cu procese verbale, nu o știre."
+  }
  },
  {
   "id": "698ac43c4741",
@@ -5252,7 +5645,15 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "698ac43c4741",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de serviciu cu publicații de căsătorie, nu o știre."
+  }
  },
  {
   "id": "3165d5095f11",
@@ -5264,7 +5665,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3165d5095f11",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Decizie națională privind CFR SA, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "6b96b62476e2",
@@ -5276,7 +5685,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6b96b62476e2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Finanțare națională pentru transport feroviar, fără efect specific în județul Vâlcea."
+  }
  },
  {
   "id": "5e35425c34a3",
@@ -5288,7 +5705,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5e35425c34a3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Măsură națională privind pensiile, nu este specifică județului Vâlcea; eventual de urmărit mai târziu."
+  }
  },
  {
   "id": "c4ab5d608c41",
@@ -5300,7 +5725,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c4ab5d608c41",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Scenarii naționale pentru salariul minim, fără legătură directă cu Vâlcea."
+  }
  },
  {
   "id": "15bdb0aba03c",
@@ -5312,7 +5745,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "15bdb0aba03c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Spitalul Județean Vâlcea primește aparatură nouă; util pentru pacienți, fără grabă, subiect nedublat."
+  }
  },
  {
   "id": "7391139d4386",
@@ -5324,7 +5765,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7391139d4386",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Hotărâre a Consiliului Local Drăgășani, descrisă neutru; nu apare în titlurile publicate."
+  }
  },
  {
   "id": "6fdeef6e18bb",
@@ -5336,7 +5785,16 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "6fdeef6e18bb",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Râmnicu Vâlcea primește 10 milioane de lei pentru termoficare; afectează încălzirea locuitorilor, subiect diferit de titlul despre cărbune și gaz."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/140"
  },
  {
   "id": "ee06996f430d",
@@ -5348,7 +5806,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ee06996f430d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Salvamont Gorj, la Rânca, este din județul Gorj, nu din Vâlcea."
+  }
  },
  {
   "id": "13f447c897c5",
@@ -5360,7 +5826,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "13f447c897c5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Inspectoratul Școlar Gorj, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "b7d8fd6abfba",
@@ -5372,7 +5846,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b7d8fd6abfba",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Decizie a Curții de Apel despre Poliția Locală Slatina, din județul Olt; implică o persoană numită."
+  }
  },
  {
   "id": "511efaf06ec6",
