@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-termoficare-10-milioane-lei-decembrie-2026",
+  "section": "BANI PUBLICI",
+  "headline": "Râmnicu Vâlcea: încă 10 milioane de lei de la Guvern pentru termoficare",
+  "dek": "Guvernul a aprobat o nouă alocare pentru sistemul de termoficare al municipiului. Banii merg la Primărie și vizează continuitatea furnizării căldurii și a apei calde.",
+  "paragraphs": [
+   "Guvernul a aprobat alocarea a încă 10 milioane de lei pentru sistemul de termoficare din Râmnicu Vâlcea. Banii vor ajunge la Primăria municipiului și vor fi folosiți pentru continuitatea furnizării apei calde și a căldurii, potrivit Se întâmplă în Vâlcea.",
+   "Anunțul a fost făcut de președintele Consiliului Județean Vâlcea, Constantin Rădulescu. Suma vine în completarea celor 20 de milioane de lei aprobate de Guvern la începutul lunii noiembrie, ceea ce duce totalul aprobat la 30 de milioane de lei din cele 40 de milioane solicitate.",
+   "Potrivit sursei, o parte din fonduri este destinată Primăriei Râmnicu Vâlcea, pentru subvenționarea populației și menținerea unui preț suportabil al gigacaloriei. Altă parte a fost solicitată de Consiliul Județean pentru costurile CET Govora cu transportul și distribuția agentului termic, achiziția gazului în avans și alte cheltuieli.",
+   "Banii sunt necesari până la finalizarea noii centrale pe gaz și desemnarea unui nou operator. Constantin Rădulescu a declarat că Consiliul Județean continuă proiectul noii centrale."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre alocarea pentru termoficare",
+    "url": "https://seintamplainvalcea.ro/2026/12/14/inca-10-milioane-de-lei-pentru-termoficarea-din-ramnicu-valcea-guvernul-a-aprobat-o-noua-alocare-pentru-cet-govora/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Guvernul a aprobat încă 10 milioane de lei pentru termoficarea din Râmnicu Vâlcea, bani care merg la Primărie. Până acum sunt aprobate 30 de milioane de lei din cele 40 de milioane solicitate, potrivit președintelui CJ Vâlcea.",
+  "instagram": "Guvernul a aprobat încă 10 milioane de lei pentru termoficarea din Râmnicu Vâlcea. Banii merg la Primărie și vizează continuitatea furnizării căldurii și a apei calde. Până acum sunt aprobate 30 de milioane din cele 40 solicitate. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "ba0ef7838f9a",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/inca-10-milioane-de-lei-pentru-termoficarea-din-ramnicu-valcea-guvernul-a-aprobat-o-noua-alocare-pentru-cet-govora/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre alocarea pentru termoficare (tier T2)",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor, iar cererea de a scrie din documentul oficial nu este îndeplinită."
+    },
+    {
+     "fragment": "Anunțul a fost făcut de președintele Consiliului Județean Vâlcea, Constantin Rădulescu.",
+     "problema": "Articolul privește un ales și o temă politico-administrativă care nu e o hotărâre oficială descrisă neutru; trece obligatoriu pe la redactor."
+    },
+    {
+     "fragment": "Banii merg la Primărie și vizează continuitatea furnizării căldurii și a apei calde.",
+     "problema": "Dek-ul prezintă ca fapt confirmat ceea ce e anunțat de președintele CJ; atribuirea clară lipsește. Dek-ul nu menționează nici CET Govora."
+    },
+    {
+     "fragment": "Banii sunt necesari până la finalizarea noii centrale pe gaz și desemnarea unui nou operator.",
+     "problema": "Afirmație prezentată ca fapt, dar în sursă este formulată de ziar/autorități (fondurile „sunt imperios necesare”); nu este atribuită explicit."
+    },
+    {
+     "fragment": "Constantin Rădulescu a declarat că Consiliul Județean continuă proiectul noii centrale.",
+     "problema": "În sursă, declarația citată vorbește despre eforturi pentru apă caldă și căldură; continuarea proiectului noii centrale este formulată de ziar, nu atribuită declarației lui Rădulescu."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele (10, 20, 30 și 40 de milioane de lei) corespund sursei, dar sursa este presa locală (T2), iar subiectul implică un ales și declarații politice. Există și atribuiri neclare, deci articolul trebuie verificat de redactor."
+  },
+  "scris": "2026-12-15T05:54:58+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele Consiliului Județean Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
