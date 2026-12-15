@@ -26,7 +26,7 @@ import subprocess
 import sys
 import unicodedata
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -346,6 +346,7 @@ class Redactie:
         self.client = client
         self.cost = cost
         self.stil = STIL.read_text(encoding='utf-8')
+        self.titluri_propuse: list[str] = []  # propuneri încă nepublicate (PR deschis)
 
     def trieaza(self, elemente: list[dict]) -> dict[str, dict]:
         # loturi mici: un răspuns prea lung pentru max_tokens oprea toată rularea
@@ -364,7 +365,7 @@ class Redactie:
             system=_sistem(self.stil, ROL_TRIERE),
             messages=[{'role': 'user', 'content': (
                 'Titluri deja publicate (nu le scrie din nou):\n'
-                + '\n'.join(f'- {t}' for t in titluri_recente())
+                + '\n'.join(f'- {t}' for t in titluri_recente() + self.titluri_propuse)
                 + f'\n\nLinkuri noi:\n{lista}')}],
             output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': SCHEMA_TRIERE}},
         )
@@ -586,6 +587,11 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     for e in coada:
         if e.get('stare') in ('nou', 'de_scris') and _norm_url(e.get('url')) in publicate:
             e['stare'] = 'deja_publicat'
+
+    # subiectele propuse în ultimele 3 zile contează ca acoperite, chiar dacă PR-ul nu are încă merge
+    prag = (cand - timedelta(days=3)).isoformat()
+    redactie.titluri_propuse = [e['text'] for e in coada
+                                if e.get('stare') in ('propus', 'deja_publicat') and e.get('gasit', '') >= prag]
 
     # 1. triere
     noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
