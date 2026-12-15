@@ -1,87 +1,87 @@
 {
- "articol": {
-  "id": "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
-  "section": "SĂNĂTATE",
-  "headline": "SJU Vâlcea: secțiile de Obstetrică-Ginecologie au primit un turn laparoscopic 3D – 4K",
-  "dek": "Echipamentul permite operații minim invazive cu imagine 4K și vedere tridimensională. A fost achiziționat printr-un program al Ministerului Sănătății.",
-  "paragraphs": [
-   "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au fost dotate cu un turn laparoscopic 3D – 4K, potrivit Se întâmplă în Vâlcea. Echipamentul permite intervenții chirurgicale minim invazive, cu vizibilitate mai bună asupra structurilor anatomice.",
-   "Aparatura a fost achiziționată printr-un program derulat de Ministerul Sănătății, cu sprijinul Consiliului Județean Vâlcea. Sistemul oferă imagini 4K și vedere tridimensională, ceea ce, potrivit sursei, poate reduce timpul operator și poate ajuta la o recuperare mai ușoară a pacientelor.",
-   "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II, a spus că echipamentul va fi folosit în probleme de sterilitate, pentru verificarea permeabilității trompelor și a eventualelor malformații uterine. Va fi folosit și în cazuri complexe, precum fibroame uterine sau chisturi ovariene.",
-   "Dr. Ovidiu Cărbunaru, medic șef de secție la OG I, a declarat că tehnologia ajută la scurtarea timpilor operatori și la creșterea siguranței pacientului. Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a spus că investițiile în sănătate sunt o prioritate pentru instituție.",
-   "Sursa nu precizează valoarea echipamentului și nici data la care a fost pus în funcțiune."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre turnul laparoscopic de la SJU Vâlcea",
-    "url": "https://seintamplainvalcea.ro/2026/12/14/video-aparatura-medicala-de-ultima-generatie-la-sju-valcea-sectiile-de-obstetrica-ginecologie-au-primit-un-turn-laparoscopic-3d-4k/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au primit un turn laparoscopic 3D – 4K, pentru operații minim invazive. Echipamentul a fost achiziționat printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean.",
-  "instagram": "Spitalul Județean de Urgență Vâlcea a primit un turn laparoscopic 3D – 4K pentru secțiile de Obstetrică-Ginecologie. Permite operații minim invazive, cu imagine de înaltă rezoluție. A fost achiziționat printr-un program al Ministerului Sănătății. Link în bio. #valcea #ramnicuvalcea"
- },
- "redactie": {
-  "element_id": "e09d35408315",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/video-aparatura-medicala-de-ultima-generatie-la-sju-valcea-sectiile-de-obstetrica-ginecologie-au-primit-un-turn-laparoscopic-3d-4k/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "politica",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre turnul laparoscopic de la SJU Vâlcea (tier T2)",
-     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor și să citeze explicit presa ca sursă."
-    },
-    {
-     "fragment": "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II ... Dr. Ovidiu Cărbunaru ... Constantin Rădulescu",
-     "problema": "Articolul tratează sănătatea și politica locală (președintele CJ). Ambele categorii trec obligatoriu pe la redactor."
-    },
-    {
-     "fragment": "Echipamentul permite operații minim invazive cu imagine 4K și vedere tridimensională. A fost achiziționat printr-un program al Ministerului Sănătății.",
-     "problema": "Dek-ul omite sprijinul Consiliului Județean Vâlcea, menționat în sursă, și nu spune cine e afectat sau când. Mai ales, prezintă drept fapt afirmații preluate din comunicarea instituțiilor, fără atribuire."
-    },
-    {
-     "fragment": "Echipamentul permite intervenții chirurgicale minim invazive, cu vizibilitate mai bună asupra structurilor anatomice.",
-     "problema": "Sursa folosește «mult mai bună»; articolul reformulează, dar prezintă ca fapt un beneficiu pe care sursa îl afirmă fără atribuire către un reprezentant al spitalului."
-    },
-    {
-     "fragment": "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II, a spus că echipamentul va fi folosit în probleme de sterilitate",
-     "problema": "Sursa spune că echipamentul va fi folosit în investigarea și tratarea problemelor de fertilitate; sterilitatea e menționată în citat. Formularea este aproximativ corectă, dar «verificarea permeabilității trompelor» e preluată fără nuanță."
-    },
-    {
-     "fragment": "Sursa nu precizează valoarea echipamentului și nici data la care a fost pus în funcțiune.",
-     "problema": "Sursa spune «de curând» (în citatul președintelui CJ), deci o indicație temporală există. Formularea e parțial inexactă."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele din articol reies în mare parte din sursă, dar sursa este un ziar local (T2), iar subiectul privește sănătatea și un ales local. Ambele cer trecerea pe la redactor. Mai sunt mici neclarități: sprijinul CJ lipsește din dek, iar mențiunea «nu precizează data» ignoră «de curând»."
+  "articol": {
+    "id": "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
+    "section": "SĂNĂTATE",
+    "headline": "SJU Vâlcea: secțiile de Obstetrică-Ginecologie au primit un turn laparoscopic 3D – 4K",
+    "dek": "Potrivit spitalului și Consiliului Județean, echipamentul permite operații minim invazive cu imagine 4K și vedere tridimensională. A fost cumpărat printr-un program al Ministerului Sănătății.",
+    "paragraphs": [
+      "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au fost dotate cu un turn laparoscopic 3D – 4K, potrivit Se întâmplă în Vâlcea. Echipamentul permite intervenții chirurgicale minim invazive, cu vizibilitate mai bună asupra structurilor anatomice.",
+      "Aparatura a fost achiziționată printr-un program derulat de Ministerul Sănătății, cu sprijinul Consiliului Județean Vâlcea. Sistemul oferă imagini 4K și vedere tridimensională, ceea ce, potrivit sursei, poate reduce timpul operator și poate ajuta la o recuperare mai ușoară a pacientelor.",
+      "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II, a spus că echipamentul va fi folosit în probleme de sterilitate, pentru verificarea permeabilității trompelor și a eventualelor malformații uterine. Va fi folosit și în cazuri complexe, precum fibroame uterine sau chisturi ovariene.",
+      "Dr. Ovidiu Cărbunaru, medic șef de secție la OG I, a declarat că tehnologia ajută la scurtarea timpilor operatori și la creșterea siguranței pacientului. Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a spus că investițiile în sănătate sunt o prioritate pentru instituție.",
+      "Sursa nu precizează valoarea echipamentului. Președintele Consiliului Județean spune că secțiile l-au primit de curând."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre turnul laparoscopic de la SJU Vâlcea",
+        "url": "https://seintamplainvalcea.ro/2026/12/14/video-aparatura-medicala-de-ultima-generatie-la-sju-valcea-sectiile-de-obstetrica-ginecologie-au-primit-un-turn-laparoscopic-3d-4k/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-14T23:16:54+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Constantin Rădulescu",
-    "functie": "președintele Consiliului Județean Vâlcea",
-    "partid": ""
-   },
-   {
-    "nume": "Ovidiu Cărbunaru",
-    "functie": "medic șef de secție la OG I, Spitalul Județean de Urgență Vâlcea",
-    "partid": ""
-   },
-   {
-    "nume": "Mihaela Rădulescu",
-    "functie": "medic șef al Secției Obstetrică-Ginecologie II, Spitalul Județean de Urgență Vâlcea",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": null
+  "social": {
+    "facebook": "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au primit un turn laparoscopic 3D – 4K, pentru operații minim invazive. Echipamentul a fost achiziționat printr-un program al Ministerului Sănătății, cu sprijinul Consiliului Județean.",
+    "instagram": "Spitalul Județean de Urgență Vâlcea a primit un turn laparoscopic 3D – 4K pentru secțiile de Obstetrică-Ginecologie. Permite operații minim invazive, cu imagine de înaltă rezoluție. A fost achiziționat printr-un program al Ministerului Sănătății. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "e09d35408315",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/14/video-aparatura-medicala-de-ultima-generatie-la-sju-valcea-sectiile-de-obstetrica-ginecologie-au-primit-un-turn-laparoscopic-3d-4k/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre turnul laparoscopic de la SJU Vâlcea (tier T2)",
+          "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor și să citeze explicit presa ca sursă."
+        },
+        {
+          "fragment": "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II ... Dr. Ovidiu Cărbunaru ... Constantin Rădulescu",
+          "problema": "Articolul tratează sănătatea și politica locală (președintele CJ). Ambele categorii trec obligatoriu pe la redactor."
+        },
+        {
+          "fragment": "Echipamentul permite operații minim invazive cu imagine 4K și vedere tridimensională. A fost achiziționat printr-un program al Ministerului Sănătății.",
+          "problema": "Dek-ul omite sprijinul Consiliului Județean Vâlcea, menționat în sursă, și nu spune cine e afectat sau când. Mai ales, prezintă drept fapt afirmații preluate din comunicarea instituțiilor, fără atribuire."
+        },
+        {
+          "fragment": "Echipamentul permite intervenții chirurgicale minim invazive, cu vizibilitate mai bună asupra structurilor anatomice.",
+          "problema": "Sursa folosește «mult mai bună»; articolul reformulează, dar prezintă ca fapt un beneficiu pe care sursa îl afirmă fără atribuire către un reprezentant al spitalului."
+        },
+        {
+          "fragment": "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II, a spus că echipamentul va fi folosit în probleme de sterilitate",
+          "problema": "Sursa spune că echipamentul va fi folosit în investigarea și tratarea problemelor de fertilitate; sterilitatea e menționată în citat. Formularea este aproximativ corectă, dar «verificarea permeabilității trompelor» e preluată fără nuanță."
+        },
+        {
+          "fragment": "Sursa nu precizează valoarea echipamentului și nici data la care a fost pus în funcțiune.",
+          "problema": "Sursa spune «de curând» (în citatul președintelui CJ), deci o indicație temporală există. Formularea e parțial inexactă."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele din articol reies în mare parte din sursă, dar sursa este un ziar local (T2), iar subiectul privește sănătatea și un ales local. Ambele cer trecerea pe la redactor. Mai sunt mici neclarități: sprijinul CJ lipsește din dek, iar mențiunea «nu precizează data» ignoră «de curând»."
+    },
+    "scris": "2026-12-14T23:16:54+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Constantin Rădulescu",
+        "functie": "președintele Consiliului Județean Vâlcea",
+        "partid": ""
+      },
+      {
+        "nume": "Ovidiu Cărbunaru",
+        "functie": "medic șef de secție la OG I, Spitalul Județean de Urgență Vâlcea",
+        "partid": ""
+      },
+      {
+        "nume": "Mihaela Rădulescu",
+        "functie": "medic șef al Secției Obstetrică-Ginecologie II, Spitalul Județean de Urgență Vâlcea",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
 }
