@@ -6372,7 +6372,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a599f99474b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă cu plan de situație)"
+  }
  },
  {
   "id": "d1fccaf7f076",
@@ -6384,7 +6392,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d1fccaf7f076",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă)"
+  }
  },
  {
   "id": "f6fc202f4f20",
@@ -6396,7 +6412,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f6fc202f4f20",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă)"
+  }
  },
  {
   "id": "934888f6511e",
@@ -6408,7 +6432,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "934888f6511e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă)"
+  }
  },
  {
   "id": "70c5ccc0e627",
@@ -6420,7 +6452,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "70c5ccc0e627",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă)"
+  }
  },
  {
   "id": "ec8f95202b6a",
@@ -6432,7 +6472,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ec8f95202b6a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă anexă)"
+  }
  },
  {
   "id": "e7596a27699f",
@@ -6444,7 +6492,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e7596a27699f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă anexă)"
+  }
  },
  {
   "id": "6f5dcf8aced0",
@@ -6456,7 +6512,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6f5dcf8aced0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă anexă)"
+  }
  },
  {
   "id": "ecc0d197b470",
@@ -6468,7 +6532,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ecc0d197b470",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie (fișier anexă, fațadă anexă)"
+  }
  },
  {
   "id": "89fba460f25e",
@@ -6480,7 +6552,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "89fba460f25e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "agendă de concert din presă locală, reclamă de eveniment fără document oficial; nu este știre"
+  }
  },
  {
   "id": "c8d2f11c9b33",
@@ -6492,7 +6572,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "c8d2f11c9b33",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "program de sărbători anunțat de Primăria Slătioara, util cititorilor din comună; sursă T2, de verificat pe comunicatul primăriei"
+  }
  },
  {
   "id": "cf60bf03bd84",
@@ -6504,7 +6592,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cf60bf03bd84",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "sport internațional, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "a652d4c13bec",
@@ -6516,7 +6612,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a652d4c13bec",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "sport internațional, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "67c2ece15974",
@@ -6528,7 +6632,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "67c2ece15974",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "sport, hochei, fără legătură cu județul Vâlcea"
+  }
  },
  {
   "id": "493ac03e7177",
@@ -6540,7 +6652,16 @@
   "whitelist": true,
   "zona": "Brezoi",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "493ac03e7177",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "comunicat oficial T1 al Primăriei Brezoi despre finalizarea unui proiect educațional și energetic, util dar fără urgență"
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/147"
  },
  {
   "id": "6eca25892de8",
@@ -6552,7 +6673,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "6eca25892de8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment de Crăciun din agenda Râmnicu Vâlcea, util cititorilor, fără grabă."
+  }
  },
  {
   "id": "931f0a4439f9",
@@ -6564,7 +6693,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "931f0a4439f9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "2",
+   "motiv": "Retrageri de carne și lactate în Vâlcea, cu amenzi, înainte de sărbători; informație de siguranță pentru consumatori. Sursă T2, trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/146"
  },
  {
   "id": "c34ec450b4ae",
@@ -6576,7 +6714,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "c34ec450b4ae",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Distincție pentru sportivii CS Vâlcea 1924, util pentru cititorii din oraș, fără grabă."
+  }
  },
  {
   "id": "0c1c366d6cc2",
@@ -6588,7 +6734,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0c1c366d6cc2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Bilanțul grupului de lucru pentru romi din județ și măsuri împotriva abandonului școlar; relevant local, fără grabă."
+  }
  },
  {
   "id": "e79b1f46eda6",
@@ -6600,7 +6754,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "e79b1f46eda6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Activitate de colindat la Primăria Râmnicu Vâlcea; anunț local ușor, util doar ca informație."
+  }
  },
  {
   "id": "20917c9068e8",
@@ -6612,7 +6774,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "20917c9068e8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional (NBA), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "501b1817f31f",
@@ -6624,7 +6794,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "501b1817f31f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Alegeri în fotbalul italian, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "ef42abdf1759",
@@ -6636,7 +6814,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ef42abdf1759",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Premiu tenis WTA, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "5638061ae21c",
@@ -6648,7 +6834,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5638061ae21c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Alai de colindători la Târgu Jiu, în Gorj, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "dbd3c6d1c464",
@@ -6660,7 +6854,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "dbd3c6d1c464",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la București, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "4d7e364cd07a",
@@ -6672,7 +6874,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4d7e364cd07a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Schimbare de conducere la un muzeu din București, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "4c93f9ce8640",
@@ -6684,7 +6894,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4c93f9ce8640",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Premiile Oscar, subiect internațional, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "b22d2b155872",
@@ -6696,7 +6914,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b22d2b155872",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Dotare a unui spital din București, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "29e707a78c3c",
@@ -6708,7 +6934,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "29e707a78c3c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Cerințe salariale naționale ale sindicatelor din sănătate, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "cfa7b0d80e6c",
@@ -6720,7 +6954,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cfa7b0d80e6c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Proiect de oncologie prezentat la Timișoara, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "baaa2b94d83e",
@@ -6732,6 +6974,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "baaa2b94d83e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Știre națională despre Fondul asigurărilor de sănătate, fără legătură specifică cu județul Vâlcea și sursă T2 de la Radio Oltenia Craiova."
+  }
  }
 ]

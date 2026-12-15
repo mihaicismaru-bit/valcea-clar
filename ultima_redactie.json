@@ -1,13 +1,9 @@
 {
- "cand": "2026-12-15T13:55:12+00:00",
- "cost_rulare_usd": 0.0814,
- "cost_luna_usd": 1.7276,
+ "cand": "2026-12-15T17:55:19+00:00",
+ "cost_rulare_usd": 0.0913,
+ "cost_luna_usd": 1.8189,
  "jurnal": [
-  "eroare: https://www.orasul-horezu.ro/instiintare-colectare-deseuri-perioada-sarbatorilor — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/15/aproape-3-500-de-infectii-respiratorii-in-valcea-intr-o-luna-sapte-din-zece-pacienti-sunt-copii/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://zilesinopti.ro/evenimente/concert-de-craciun-17-decembrie-2026/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/14/ipj-valcea-captiv-in-era-interimatului-concursul-pentru-sefia-institutiei-amanat-pentru-a-doua-oara/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "propus: Spitalul Județean Vâlcea a primit un turn laparoscopic 3D și 4K → https://github.com/mihaicismaru-bit/valcea-clar/pull/144",
-  "propus: Drăgășani: consilierii au respins proiectul unei organizații de promovare turistică → https://github.com/mihaicismaru-bit/valcea-clar/pull/145"
+  "propus: Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/146",
+  "propus: Brezoi: proiect finalizat pentru eficientizarea Școlii Generale Nr. 1 → https://github.com/mihaicismaru-bit/valcea-clar/pull/147"
  ]
 }
