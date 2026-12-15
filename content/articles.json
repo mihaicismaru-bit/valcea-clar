@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-14T14:37:28+02:00",
+  "updated_local": "2026-12-15T15:45:18+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Drăgășani: tavan prăbușit la Casa de Cultură, un minor a fost rănit",
+      "dek": "Pompierii au intervenit pe 12 decembrie la Casa de Cultură din Drăgășani, unde o parte din tavan s-a prăbușit peste un grup de copii. Un minor a fost dus la spital.",
+      "paragraphs": [
+        "Pompierii militari au fost solicitați pe 12 decembrie la Casa de Cultură din Drăgășani, pentru prim-ajutor medical și punerea în siguranță a elementelor de construcție, potrivit ISU Vâlcea.",
+        "Echipajele au constatat că o suprafață de circa 7 mp din tavanul unei camere s-a prăbușit. În cameră se aflau patru copii și un profesor. Un minor prezenta lovituri de la elementele desprinse.",
+        "La fața locului au ajuns forțe ale Detașamentelor de Pompieri Drăgășani și Râmnicu Vâlcea, cu o autospecială de stingere, una de descarcerare, una de intervenție și salvare de la înălțime și una de primă intervenție și comandă. Au fost prezente o ambulanță SMURD și o ambulanță SAJ, cu medic.",
+        "După evaluarea medicală, minorul a fost transportat la CPU Drăgășani cu ambulanța SMURD, însoțit de medic. Celelalte persoane nu au avut nevoie de îngrijiri medicale. Comunicatul nu precizează cauza prăbușirii."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știri locale, comunicatul despre prăbușirea tavanului la Casa de Cultură Drăgășani",
+          "url": "https://isuvl.igsu.ro/stiri-locale/tavan-si-elemente-de-constructie-prabusite-in-incinta-casei-de-cultura-a-municipiului-dragasani.-o-victima-minora-891",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026.png",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000031,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-15T15:45:18+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/tavan-si-elemente-de-constructie-prabusite-in-incinta-casei-de-cultura-a-municipiului-dragasani.-o-victima-minora-891",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "galicea-impozite-locale-2027-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -444,9 +484,9 @@
       "priority": 2000019,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-12T11:58:13+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -4725,6 +4765,7 @@
     }
   ],
   "current_story_ids": [
+    "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
     "galicea-impozite-locale-2027-decembrie-2026",
     "pietrari-explozie-incendiu-rulota-decembrie-2026",
     "vladesti-incendiu-locuinta-decembrie-2026",
@@ -4735,10 +4776,10 @@
     "lungesti-autorizare-alimentare-apa-apavil-decembrie-2026",
     "dragasani-viceprimar-demisie-decembrie-2026",
     "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
-    "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
-    "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026"
+    "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
     "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
     "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
     "bujoreni-focuri-avertisment-dn7-decembrie-2026",
