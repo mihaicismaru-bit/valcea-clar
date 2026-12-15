@@ -1,71 +1,70 @@
 {
- "articol": {
-  "id": "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
-  "section": "SIGURANȚĂ",
-  "headline": "Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie",
-  "dek": "Inspectorii DSVSA au verificat 102 operatori economici înainte de Crăciun. Au aplicat 11 amenzi și au reținut 38,5 kg de carne și lactate.",
-  "paragraphs": [
-   "Inspectorii Direcției Sanitare Veterinare și pentru Siguranța Alimentelor (DSVSA) Vâlcea au aplicat 11 amenzi, în valoare totală de 62.200 de lei, și nouă avertismente. Controalele au avut loc între 7 și 11 decembrie, potrivit Se întâmplă în Vâlcea.",
-   "Au fost reținute 38,5 kilograme de carne, preparate din carne și produse lactate, în valoare de 670 de lei. Produsele au fost trimise către unități de neutralizare. Printre nereguli se numără alimente depozitate necorespunzător, deficiențe de igienă, etichete care nu respectă normele și spații întreținute necorespunzător.",
-   "Verificările au vizat 102 operatori economici și acțiuni de control: 33 de restaurante și alte unități de alimentație publică, 29 de supermarketuri, 27 de magazine alimentare, șase măcelării, două carmangerii și o pescărie. Inspectorii au ajuns și în unități de procesare a cărnii și laptelui.",
-   "Împreună cu polițiștii, reprezentanții DSVSA au verificat nouă mijloace de transport, inclusiv restricțiile din zonele cu focare de pestă porcină africană. Într-un abator de carne roșie au fost făcute 1.668 de examene pentru Trichinella, iar 51 de probe de la bovine au fost trimise la laborator pentru encefalopatia spongiformă bovină.",
-   "DSVSA Vâlcea nu a precizat numele comercianților sancționați, localitățile în care au fost găsite neregulile sau rezultatele analizelor."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — Carne și lactate retrase de la comercializare în Vâlcea. Amenzi de 62.200 de lei înaintea sărbătorilor",
-    "url": "https://seintamplainvalcea.ro/2026/12/15/carne-si-lactate-retrase-de-la-comercializare-in-valcea-amenzi-de-62-200-de-lei-inaintea-sarbatorilor/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "DSVSA Vâlcea a controlat 102 operatori economici în perioada 7–11 decembrie și a dat 11 amenzi, în valoare totală de 62.200 de lei. Au fost reținute 38,5 kg de carne și produse lactate.",
-  "instagram": "Controale înainte de Crăciun în Vâlcea: DSVSA a verificat 102 operatori economici între 7 și 11 decembrie. Inspectorii au dat 11 amenzi, în valoare de 62.200 de lei, și nouă avertismente. Au fost reținute 38,5 kg de carne, preparate și lactate. Link în bio. #valcea #ramnicuvalcea"
- },
- "redactie": {
-  "element_id": "931f0a4439f9",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/15/carne-si-lactate-retrase-de-la-comercializare-in-valcea-amenzi-de-62-200-de-lei-inaintea-sarbatorilor/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "altul",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie",
-     "problema": "Titlul are 74 de caractere, deci e în limite. Nu e o problemă de conținut, dar articolul se bazează doar pe un ziar local (T2), nu pe un comunicat oficial DSVSA."
-    },
-    {
-     "fragment": "potrivit Se întâmplă în Vâlcea",
-     "problema": "Singura sursă este presa locală (T2). Conform ghidului, articolul trebuie să treacă pe la redactor, iar știrea ar trebui scrisă din comunicatul oficial DSVSA, dacă există."
-    },
-    {
-     "fragment": "Inspectorii DSVSA au verificat 102 operatori economici înainte de Crăciun.",
-     "problema": "Sursa spune „102 operatori economici și acțiuni de control”, nu doar 102 operatori economici. Formularea din dek e mai precisă decât sursa. În plus, sursa spune doar că perioada e premergătoare Crăciunului, fără să afirme că toate controalele sunt „înainte de Crăciun” ca scop declarat."
-    },
-    {
-     "fragment": "Controalele au avut loc între 7 și 11 decembrie, potrivit Se întâmplă în Vâlcea.",
-     "problema": "Atribuirea este pusă doar pe data, nu pe cifrele și faptele din tot articolul. Ar trebui clarificat că toate datele provin din informarea DSVSA preluată de ziar."
-    },
-    {
-     "fragment": "Verificările au vizat 102 operatori economici și acțiuni de control: 33 de restaurante și alte unități de alimentație publică, 29 de supermarketuri, 27 de magazine alimentare, șase măcelării, două carmangerii și o pescărie.",
-     "problema": "Sursa spune „printre unitățile inspectate”, deci lista nu e completă. Articolul o prezintă ca și cum ar epuiza cele 102 verificări (suma e 98)."
-    },
-    {
-     "fragment": "Într-un abator de carne roșie au fost făcute 1.668 de examene pentru Trichinella, iar 51 de probe de la bovine au fost trimise la laborator pentru encefalopatia spongiformă bovină.",
-     "problema": "Corect față de sursă, dar lipsește precizarea că examenele au fost în aceeași perioadă (7–11 decembrie), ceea ce sursa spune."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Cifrele și datele corespund sursei, dar singura sursă este un ziar local (T2), iar ghidul cere ca asemenea articole să treacă pe la redactor. Lista unităților inspectate e prezentată ca exhaustivă, deși sursa spune „printre unitățile inspectate”."
+  "articol": {
+    "id": "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
+    "section": "SIGURANȚĂ",
+    "headline": "Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie",
+    "dek": "Inspectorii DSVSA au verificat 102 operatori economici și acțiuni de control înaintea sărbătorilor. Au aplicat 11 amenzi și au reținut 38,5 kg de carne și lactate.",
+    "paragraphs": [
+      "Inspectorii Direcției Sanitare Veterinare și pentru Siguranța Alimentelor (DSVSA) Vâlcea au aplicat 11 amenzi, în valoare totală de 62.200 de lei, și nouă avertismente, în urma controalelor din 7–11 decembrie, potrivit datelor DSVSA preluate de Se întâmplă în Vâlcea.",
+      "Au fost reținute 38,5 kilograme de carne, preparate din carne și produse lactate, în valoare de 670 de lei. Produsele au fost trimise către unități de neutralizare. Printre nereguli se numără alimente depozitate necorespunzător, deficiențe de igienă, etichete care nu respectă normele și spații întreținute necorespunzător.",
+      "Verificările au vizat 102 operatori economici și acțiuni de control. Printre unitățile inspectate se numără 33 de restaurante și alte unități de alimentație publică, 29 de supermarketuri, 27 de magazine alimentare, șase măcelării, două carmangerii și o pescărie. Inspectorii au ajuns și în unități de procesare a cărnii și laptelui.",
+      "În aceeași perioadă, împreună cu polițiștii, reprezentanții DSVSA au verificat nouă mijloace de transport, inclusiv respectarea restricțiilor din zonele cu focare de pestă porcină africană. Într-un abator de carne roșie au fost făcute 1.668 de examene pentru Trichinella, iar 51 de probe de la bovine au fost trimise la laborator pentru encefalopatia spongiformă bovină."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — Carne și lactate retrase de la comercializare în Vâlcea. Amenzi de 62.200 de lei înaintea sărbătorilor",
+        "url": "https://seintamplainvalcea.ro/2026/12/15/carne-si-lactate-retrase-de-la-comercializare-in-valcea-amenzi-de-62-200-de-lei-inaintea-sarbatorilor/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-15T17:55:19+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": []
- },
- "eveniment": null
+  "social": {
+    "facebook": "DSVSA Vâlcea a controlat 102 operatori economici în perioada 7–11 decembrie și a dat 11 amenzi, în valoare totală de 62.200 de lei. Au fost reținute 38,5 kg de carne și produse lactate.",
+    "instagram": "Controale înainte de Crăciun în Vâlcea: DSVSA a verificat 102 operatori economici între 7 și 11 decembrie. Inspectorii au dat 11 amenzi, în valoare de 62.200 de lei, și nouă avertismente. Au fost reținute 38,5 kg de carne, preparate și lactate. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "931f0a4439f9",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/15/carne-si-lactate-retrase-de-la-comercializare-in-valcea-amenzi-de-62-200-de-lei-inaintea-sarbatorilor/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "altul",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie",
+          "problema": "Titlul are 74 de caractere, deci e în limite. Nu e o problemă de conținut, dar articolul se bazează doar pe un ziar local (T2), nu pe un comunicat oficial DSVSA."
+        },
+        {
+          "fragment": "potrivit Se întâmplă în Vâlcea",
+          "problema": "Singura sursă este presa locală (T2). Conform ghidului, articolul trebuie să treacă pe la redactor, iar știrea ar trebui scrisă din comunicatul oficial DSVSA, dacă există."
+        },
+        {
+          "fragment": "Inspectorii DSVSA au verificat 102 operatori economici înainte de Crăciun.",
+          "problema": "Sursa spune „102 operatori economici și acțiuni de control”, nu doar 102 operatori economici. Formularea din dek e mai precisă decât sursa. În plus, sursa spune doar că perioada e premergătoare Crăciunului, fără să afirme că toate controalele sunt „înainte de Crăciun” ca scop declarat."
+        },
+        {
+          "fragment": "Controalele au avut loc între 7 și 11 decembrie, potrivit Se întâmplă în Vâlcea.",
+          "problema": "Atribuirea este pusă doar pe data, nu pe cifrele și faptele din tot articolul. Ar trebui clarificat că toate datele provin din informarea DSVSA preluată de ziar."
+        },
+        {
+          "fragment": "Verificările au vizat 102 operatori economici și acțiuni de control: 33 de restaurante și alte unități de alimentație publică, 29 de supermarketuri, 27 de magazine alimentare, șase măcelării, două carmangerii și o pescărie.",
+          "problema": "Sursa spune „printre unitățile inspectate”, deci lista nu e completă. Articolul o prezintă ca și cum ar epuiza cele 102 verificări (suma e 98)."
+        },
+        {
+          "fragment": "Într-un abator de carne roșie au fost făcute 1.668 de examene pentru Trichinella, iar 51 de probe de la bovine au fost trimise la laborator pentru encefalopatia spongiformă bovină.",
+          "problema": "Corect față de sursă, dar lipsește precizarea că examenele au fost în aceeași perioadă (7–11 decembrie), ceea ce sursa spune."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele și datele corespund sursei, dar singura sursă este un ziar local (T2), iar ghidul cere ca asemenea articole să treacă pe la redactor. Lista unităților inspectate e prezentată ca exhaustivă, deși sursa spune „printre unitățile inspectate”."
+    },
+    "scris": "2026-12-15T17:55:19+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
 }
