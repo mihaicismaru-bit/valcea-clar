@@ -1,0 +1,82 @@
+{
+  "articol": {
+    "id": "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
+    "section": "MOBILITATE",
+    "headline": "Transalpina: Vâlcea și Alba au verificat împreună drumul Obârșia Lotrului – Curpăt",
+    "dek": "Prefecții din Vâlcea și Alba au verificat pe 15 decembrie sectorul de pe DN 67C. Autoritățile au pregătit un plan comun pentru minivacanțele de Crăciun și Revelion.",
+    "paragraphs": [
+      "Prefectul județului Vâlcea, Mihai Oprea, și prefectul județului Alba, Corneliu Mureșan, s-au întâlnit marți, 15 decembrie, la Obârșia Lotrului, în comuna Voineasa. Au evaluat împreună sectorul de drum de la limita celor două județe, potrivit Opiniei de Vâlcea.",
+      "Verificările au vizat condițiile de trafic pe timp de iarnă, starea carosabilului, pregătirea utilajelor de deszăpezire și aplicarea restricțiilor pe DN 67C (Transalpina), între Obârșia Lotrului (km 59+800) și Curpăt (km 79+200). Au participat șefii serviciilor rutiere ale poliției și ai secțiilor de drumuri naționale din cele două județe, reprezentanți ai Jandarmeriei și ISU Vâlcea, precum și primarii din Voineasa și Șugag.",
+      "Potrivit autorităților, în urma verificărilor s-a constatat că drumarii intervin permanent, iar circulația pe sector se desfășoară în siguranță, între 9:00 și 17:00, cu respectarea limitelor de viteză și de tonaj stabilite. Echipele Secțiilor de Drumuri Naționale Vâlcea și Alba monitorizează tronsonul și folosesc utilaje și material antiderapant.",
+      "Pentru minivacanțele de Crăciun și Revelion, autoritățile din cele două județe au pregătit un plan comun. Potrivit sursei, acesta prevede suplimentarea echipajelor în teren și utilaje de deszăpezire în alertă permanentă. Discuțiile au vizat și sincronizarea echipajelor de poliție rutieră și jandarmerie, mai ales în weekenduri și în perioadele cu mulți turiști.",
+      "Prefectul Mihai Oprea a declarat că a vrut să se asigure „direct în teren că toate structurile responsabile sunt mobilizate”. Tot el a avut o întrevedere cu primarul din Voineasa, Gabriel-Sebastian Năstăsescu, despre nevoile comunității și intervenția rapidă dacă vremea se înrăutățește."
+    ],
+    "sources": [
+      {
+        "name": "Opinia de Vâlcea — articolul din 15 decembrie despre măsurile comune Vâlcea–Alba pe Transalpina",
+        "url": "https://www.opiniavl.ro/2026/12/15/valcea-si-alba-fac-echipa-pe-transalpina-masuri-comune-pentru-un-trafic-sigur-in-sezonul-rece/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Prefecții din Vâlcea și Alba au verificat pe 15 decembrie drumul DN 67C (Transalpina) între Obârșia Lotrului și Curpăt. Potrivit Opiniei de Vâlcea, circulația se desfășoară între 9:00 și 17:00, iar pentru Crăciun și Revelion există un plan comun de măsuri.",
+    "instagram": "Prefecții din Vâlcea și Alba au verificat împreună sectorul Obârșia Lotrului – Curpăt de pe Transalpina. Potrivit sursei, circulația se desfășoară între 9:00 și 17:00. Pentru Crăciun și Revelion există un plan comun de măsuri. Link în bio. #valcea #voineasa"
+  },
+  "redactie": {
+    "element_id": "0d7d96147e96",
+    "sursa": "opinia-valcea",
+    "sursa_url": "https://www.opiniavl.ro/2026/12/15/valcea-si-alba-fac-echipa-pe-transalpina-masuri-comune-pentru-un-trafic-sigur-in-sezonul-rece/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "s-au întâlnit marți, 15 decembrie",
+          "problema": "Sursa spune doar „astăzi, 15 decembrie 2026”, fără ziua săptămânii. „Marți” nu reiese din sursă și nu poate fi verificat pe baza ei."
+        },
+        {
+          "fragment": "Potrivit sursei, circulația se desfășoară între 9:00 și 17:00.",
+          "problema": "Dek-ul prezintă intervalul orar ca simplă informație, fără precizarea că e constatarea autorităților. În plus, formularea „potrivit sursei” e vagă, iar titlul spune că prefecții „verifică”, nu că au verificat."
+        },
+        {
+          "fragment": "Circulația pe sector se desfășoară în siguranță, între 9:00 și 17:00",
+          "problema": "Constatarea e prezentată ca fapt al articolului, deși sursa o atribuie autorităților. Sursa nu spune clar dacă 9:00–17:00 e program de circulație sau interval în care se constată siguranța; textul ar putea induce în eroare cititorii."
+        },
+        {
+          "fragment": "Acesta prevede mai multe echipaje în teren și utilaje de deszăpezire în alertă permanentă.",
+          "problema": "Sursa spune că planul se face „prin suplimentarea echipajelor” și menținerea utilajelor în alertă. Formularea „mai multe echipaje” e aproximativă și nu e atribuită autorităților."
+        },
+        {
+          "fragment": "Opinia de Vâlcea",
+          "problema": "Sursa e presă locală (T2), nu document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor, iar știrea ar trebui scrisă din comunicatul oficial al Prefecturii, dacă există."
+        },
+        {
+          "fragment": "Prefectul județului Vâlcea, Mihai Oprea, și prefectul județului Alba, Corneliu Mureșan",
+          "problema": "Articolul privește aleși/oficiali și politică administrativă; sursa fiind T2 și subiectul având componentă politică (prefecți, ministru), necesită verificare de redactor."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Sursa este un ziar local (T2), deci articolul trece obligatoriu pe la redactor. În plus, „marți” nu apare în sursă, iar intervalul orar și constatarea de siguranță sunt prezentate fără atribuire clară. Restul faptelor (nume, kilometri, participanți, plan comun, declarația prefectului) corespund sursei, deci nu e caz de respingere."
+    },
+    "scris": "2026-12-16T05:54:47+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Mihai Oprea",
+        "functie": "prefectul județului Vâlcea",
+        "partid": ""
+      },
+      {
+        "nume": "Gabriel-Sebastian Năstăsescu",
+        "functie": "primarul comunei Voineasa",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
+}
