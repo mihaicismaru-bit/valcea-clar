@@ -6032,7 +6032,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T13:52:44+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "1cad0f592b50",
    "e_stire": true,
@@ -6040,7 +6040,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Accident rutier local la Otești, o mașină răsturnată; util, dar fără grabă și fără victime menționate."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/148"
  },
  {
   "id": "5ee26bda0898",
@@ -6572,7 +6573,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T15:26:02+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "c8d2f11c9b33",
    "e_stire": true,
@@ -6580,7 +6581,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "program de sărbători anunțat de Primăria Slătioara, util cititorilor din comună; sursă T2, de verificat pe comunicatul primăriei"
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/149"
  },
  {
   "id": "cf60bf03bd84",
