@@ -7768,7 +7768,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "1e475b315b03",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Investiții în derulare la Călimănești (apă, canalizare, trotuare, creșă); nu apare în titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/153"
  },
  {
   "id": "096538d62075",
@@ -7780,7 +7789,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "096538d62075",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Lucrări de cadastru finalizate în comuna Bujoreni; subiect local util, nu e în titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/154"
  },
  {
   "id": "4dc2a4bd803c",
@@ -7792,7 +7810,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4dc2a4bd803c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Economie din Germania, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "9e4e6449ab00",
@@ -7804,7 +7830,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9e4e6449ab00",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan feroviar din Italia, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "1e0176dd256e",
@@ -7816,7 +7850,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1e0176dd256e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Raport UNICEF despre America Latină, internațional, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "d7e6d39ae2af",
@@ -7828,7 +7870,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d7e6d39ae2af",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Anchetă ONU despre Ucraina, internațional, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "0842bfe16395",
@@ -7840,7 +7890,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0842bfe16395",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Forum internațional la Nairobi, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "77d64d6f81f7",
@@ -7852,7 +7910,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "77d64d6f81f7",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Situația din Cuba, internațional, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "07ac62934628",
@@ -7864,7 +7930,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "07ac62934628",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Grațierea din Cuba, internațional, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "a466dcfa0c12",
@@ -7876,7 +7950,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a466dcfa0c12",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Parc fotovoltaic din Brașov, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "12b9ea966d27",
@@ -7888,7 +7970,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "12b9ea966d27",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Estimare națională a producției de grâu, fără legătură directă cu Vâlcea."
+  }
  },
  {
   "id": "f16d33c2242f",
@@ -7900,7 +7990,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f16d33c2242f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Decizie guvernamentală națională despre industria auto, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "b8b2a597f5ff",
@@ -7912,7 +8010,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b8b2a597f5ff",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Proiect de lege național despre amenzi, nu privește specific județul Vâlcea."
+  }
  },
  {
   "id": "63e16b56e368",
@@ -7924,7 +8030,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "63e16b56e368",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Măsură națională pentru tinerii angajați, fără legătură specifică cu Vâlcea."
+  }
  },
  {
   "id": "4eea72922721",
@@ -7936,7 +8050,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4eea72922721",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Premierea olimpicilor la nivel național, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "d5d3f1b1090e",
@@ -7948,7 +8070,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d5d3f1b1090e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect din Techirghiol (Constanța), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "876b050a055a",
@@ -7960,6 +8090,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T13:52:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "876b050a055a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Licitație pentru trenul metropolitan Cluj, nu privește județul Vâlcea."
+  }
  }
 ]

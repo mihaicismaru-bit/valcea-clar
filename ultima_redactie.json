@@ -1,15 +1,9 @@
 {
- "cand": "2026-12-16T09:55:41+00:00",
- "cost_rulare_usd": 0.0503,
- "cost_luna_usd": 2.0594,
+ "cand": "2026-12-16T13:54:59+00:00",
+ "cost_rulare_usd": 0.0902,
+ "cost_luna_usd": 2.1495,
  "jurnal": [
-  "eroare: https://www.opiniavl.ro/2026/12/15/sedinta-grupului-de-lucru-mixt-pentru-romi-bilantul-actiunilor-din-2026-si-noi-masuri-pentru-prevenirea-abandonului-scolar-in-judetul-valcea/ — URLError: <urlopen error timed out>",
-  "eroare: https://www.opiniavl.ro/2026/12/15/colindatori-la-primaria-ramnicu-valcea/ — URLError: <urlopen error timed out>",
-  "eroare: https://zilesinopti.ro/evenimente/christmas-jazz-2026-piata-mica/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/15/opt-amendamente-ale-deputatului-aur-de-valcea-antonio-popescu-adoptate-in-comisia-pentru-afaceri-europene/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/15/foto-doi-elevi-din-ramnicu-valcea-premiati-la-gala-olimpicilor-internationali-de-la-bucuresti/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/16/accident-pe-bulevardul-dem-radulescu-un-biciclist-aflat-sub-influenta-alcoolului-a-ajuns-la-spital/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/16/concert-bibi-in-ultimul-week-end-inainte-de-craciun-si-program-normal-de-functionare-la-patinoar-in-toate-zilele-de-sarbatoare-de-saptamana-viitoare/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "propus: Budești: centru pentru vârstnici, deschis în satul Ruda cu bani PNRR → https://github.com/mihaicismaru-bit/valcea-clar/pull/152"
+  "propus: Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe → https://github.com/mihaicismaru-bit/valcea-clar/pull/153",
+  "propus: Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru → https://github.com/mihaicismaru-bit/valcea-clar/pull/154"
  ]
 }
