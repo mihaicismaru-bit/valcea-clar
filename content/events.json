@@ -1,29 +1,8 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-15T19:58:06+02:00",
+  "updated_at": "2026-12-16T07:57:23+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
-    {
-      "id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-      "event_id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-      "story_id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-      "title": "Caravana Colindelor „România Dăruiește”",
-      "category": "Comunitate",
-      "start": "2026-12-15T16:00:00+02:00",
-      "event_start": "2026-12-15",
-      "event_end": "2026-12-15",
-      "start_time": "16:00",
-      "venue": "Parcarea Catedralei din Ostroveni",
-      "locality": "Râmnicu Vâlcea",
-      "price_status": "unknown",
-      "price": null,
-      "ticket_url": null,
-      "organiser": null,
-      "source_url": "https://seintamplainvalcea.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-in-parcarea-de-langa-catedrala-ostroveni/",
-      "checked_at": "2026-12-14T11:30:00+02:00",
-      "status": "scheduled",
-      "canonical_source": "VÂLCEA CLAR"
-    },
     {
       "id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
       "event_id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",

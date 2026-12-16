@@ -1,9 +1,39 @@
 {
-  "updated_local": "2026-12-15T19:58:06+02:00",
+  "updated_local": "2026-12-16T07:57:23+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "Transalpina: Vâlcea și Alba au verificat împreună drumul Obârșia Lotrului – Curpăt",
+      "dek": "Prefecții din Vâlcea și Alba au verificat pe 15 decembrie sectorul de pe DN 67C. Autoritățile au pregătit un plan comun pentru minivacanțele de Crăciun și Revelion.",
+      "paragraphs": [
+        "Prefectul județului Vâlcea, Mihai Oprea, și prefectul județului Alba, Corneliu Mureșan, s-au întâlnit marți, 15 decembrie, la Obârșia Lotrului, în comuna Voineasa. Au evaluat împreună sectorul de drum de la limita celor două județe, potrivit Opiniei de Vâlcea.",
+        "Verificările au vizat condițiile de trafic pe timp de iarnă, starea carosabilului, pregătirea utilajelor de deszăpezire și aplicarea restricțiilor pe DN 67C (Transalpina), între Obârșia Lotrului (km 59+800) și Curpăt (km 79+200). Au participat șefii serviciilor rutiere ale poliției și ai secțiilor de drumuri naționale din cele două județe, reprezentanți ai Jandarmeriei și ISU Vâlcea, precum și primarii din Voineasa și Șugag.",
+        "Potrivit autorităților, în urma verificărilor s-a constatat că drumarii intervin permanent, iar circulația pe sector se desfășoară în siguranță, între 9:00 și 17:00, cu respectarea limitelor de viteză și de tonaj stabilite. Echipele Secțiilor de Drumuri Naționale Vâlcea și Alba monitorizează tronsonul și folosesc utilaje și material antiderapant.",
+        "Pentru minivacanțele de Crăciun și Revelion, autoritățile din cele două județe au pregătit un plan comun. Potrivit sursei, acesta prevede suplimentarea echipajelor în teren și utilaje de deszăpezire în alertă permanentă. Discuțiile au vizat și sincronizarea echipajelor de poliție rutieră și jandarmerie, mai ales în weekenduri și în perioadele cu mulți turiști.",
+        "Prefectul Mihai Oprea a declarat că a vrut să se asigure „direct în teren că toate structurile responsabile sunt mobilizate”. Tot el a avut o întrevedere cu primarul din Voineasa, Gabriel-Sebastian Năstăsescu, despre nevoile comunității și intervenția rapidă dacă vremea se înrăutățește."
+      ],
+      "sources": [
+        {
+          "name": "Opinia de Vâlcea — articolul din 15 decembrie despre măsurile comune Vâlcea–Alba pe Transalpina",
+          "url": "https://www.opiniavl.ro/2026/12/15/valcea-si-alba-fac-echipa-pe-transalpina-masuri-comune-pentru-un-trafic-sigur-in-sezonul-rece/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000042,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-16T07:57:23+02:00",
+      "image_cautat": "2026-12-16"
+    },
     {
       "id": "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -416,9 +446,9 @@
       "priority": 2000030,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/galicea-impozite-locale-2027-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-14T14:37:28+02:00",
       "image_caption": "Foto de context: Galicea, 2019; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
@@ -5115,6 +5145,7 @@
     }
   ],
   "current_story_ids": [
+    "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
     "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
@@ -5125,10 +5156,10 @@
     "stanesti-incendiu-casa-decembrie-2026",
     "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
-    "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
-    "galicea-impozite-locale-2027-decembrie-2026"
+    "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026"
   ],
   "archive_story_ids": [
+    "galicea-impozite-locale-2027-decembrie-2026",
     "pietrari-explozie-incendiu-rulota-decembrie-2026",
     "vladesti-incendiu-locuinta-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026",
