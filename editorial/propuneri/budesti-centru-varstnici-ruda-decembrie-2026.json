@@ -1,0 +1,61 @@
+{
+ "articol": {
+  "id": "budesti-centru-varstnici-ruda-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Budești: centru pentru vârstnici, deschis în satul Ruda cu bani PNRR",
+  "dek": "Investiția de 6,2 milioane de lei din satul Ruda oferă servicii de recuperare și îngrijire pentru persoanele în vârstă din comună.",
+  "paragraphs": [
+   "În satul Ruda din comuna Budești a fost amenajat un centru destinat vârstnicilor. Investiția s-a ridicat la 6,2 milioane de lei și a fost făcută cu finanțare din Planul Național de Redresare și Reziliență, potrivit Radio România Oltenia Craiova.",
+   "Centrul oferă servicii de recuperare, îngrijire și sprijin pentru persoanele în vârstă din comună.",
+   "La momentul prezentării investiției, unitatea funcționa deja de aproximativ două luni. Inaugurarea nu marchează, așadar, începutul efectiv al serviciilor. Sursa nu spune cine administrează centrul și nici câți beneficiari are."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia Craiova — articolul din 16 decembrie",
+    "url": "https://www.radiooltenia.ro/un-centru-pentru-recuperarea-si-ingrijirea-varstnicilor-functioneaza-la-budesti-in-valcea/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "În satul Ruda din comuna Budești funcționează un centru de recuperare și îngrijire pentru vârstnici. Investiția de 6,2 milioane de lei a fost finanțată prin PNRR, iar centrul este deschis de aproximativ două luni.",
+  "instagram": "La Ruda, în comuna Budești, funcționează un centru pentru recuperarea și îngrijirea vârstnicilor. Investiția de 6,2 milioane de lei vine din PNRR. Centrul funcționa deja de aproximativ două luni la prezentarea investiției. Link în bio. #valcea #budesti"
+ },
+ "redactie": {
+  "element_id": "2666a13b2589",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/un-centru-pentru-recuperarea-si-ingrijirea-varstnicilor-functioneaza-la-budesti-in-valcea/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Budești: centru pentru vârstnici, deschis în satul Ruda cu bani PNRR",
+     "problema": "Titlul spune „deschis”, dar sursa spune că centrul funcționa deja de aproximativ două luni și că inaugurarea nu marchează începutul serviciilor. Mai are și doar 74 de caractere în ghid-limită, dar formularea „deschis” induce în eroare."
+    },
+    {
+     "fragment": "Investiția de 6,2 milioane de lei din satul Ruda oferă servicii de recuperare și îngrijire pentru persoanele în vârstă din comună.",
+     "problema": "Dek-ul nu spune când, cine e afectat sau că centrul funcționează deja de două luni. Nu precizează clar ce schimbă știrea pentru cititor."
+    },
+    {
+     "fragment": "Sursa nu spune cine administrează centrul și nici câți beneficiari are.",
+     "problema": "Lipsa datelor e semnalată corect, dar articolul nu spune ce urmează sau ce se mai poate verifica. Ultimul paragraf nu respectă structura cerută."
+    },
+    {
+     "fragment": "Radio România Oltenia Craiova — articolul din 16 decembrie",
+     "problema": "Sursa este T2 (presă), nu un document oficial. Ghidul cere ca știrea să se scrie din documentul oficial dacă există, iar când singura sursă e un ziar, articolul trebuie să treacă pe la redactor."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele (6,2 milioane de lei, PNRR, satul Ruda, comuna Budești, serviciile, cele două luni de funcționare) reies din sursă. Dar singura sursă e presă (T2), deci articolul trebuie să treacă pe la redactor. Titlul „deschis” poate induce în eroare, pentru că centrul funcționa deja de două luni."
+  },
+  "scris": "2026-12-16T09:55:41+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
