@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "valcea-cs-valcea-1924-distinctie-gala-voleiului-decembrie-2026",
+  "section": "SPORT",
+  "headline": "CS Vâlcea 1924 a primit o distincție la Gala Voleiului Românesc",
+  "dek": "Clubul spune că recunoașterea, oferită de Federația Română de Volei, aparține sportivilor săi. Aproape 2.000 de tineri fac sport la cele 11 discipline ale clubului.",
+  "paragraphs": [
+   "CS Vâlcea 1924 a primit o distincție la Gala Voleiului Românesc, potrivit unui mesaj dedicat secției „Lupii Negri – Volei”, publicat de Opinia Vâlcea pe 15 decembrie. Mesajul spune că distincția aparține, în primul rând, sportivilor clubului.",
+   "În mesaj se arată că clubul a readus voleiul feminin la Vâlcea după 20 de ani și că a câștigat anul trecut Cupa României la băieți. Clubul are deja două echipe de junioare, Under 13 și Under 15.",
+   "Potrivit aceluiași mesaj, aproape 2.000 de tineri fac sport la cele 11 discipline ale clubului. Autorii spun că aceștia sunt „adevărata victorie” a clubului, pentru că aleg mișcarea în locul tabletelor.",
+   "Clubul mulțumește Federației Române de Volei pentru recunoașterea oferită județului Vâlcea și sportivilor CS Vâlcea 1924. Textul nu precizează categoria distincției și nici data galei."
+  ],
+  "sources": [
+   {
+    "name": "Opinia Vâlcea — articolul din 15 decembrie despre distincția primită la Gala Voleiului Românesc",
+    "url": "https://www.opiniavl.ro/2026/12/15/distinctia-primita-la-gala-voleiului-romanesc-apartine-in-primul-rand-sportivilor-de-la-cs-valcea-1924/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "CS Vâlcea 1924 a primit o distincție la Gala Voleiului Românesc. Clubul spune că ea aparține sportivilor și amintește că aproape 2.000 de tineri fac sport la cele 11 discipline ale sale.",
+  "instagram": "CS Vâlcea 1924 a primit o distincție la Gala Voleiului Românesc. Clubul spune că ea aparține în primul rând sportivilor. Aproape 2.000 de tineri fac sport la cele 11 discipline ale clubului. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "c34ec450b4ae",
+  "sursa": "opinia-valcea",
+  "sursa_url": "https://www.opiniavl.ro/2026/12/15/distinctia-primita-la-gala-voleiului-romanesc-apartine-in-primul-rand-sportivilor-de-la-cs-valcea-1924/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Opinia Vâlcea",
+     "problema": "Singura sursă este un site de presă locală (T2), nu o sursă oficială. Ghidul cere ca articolul să treacă pe la redactor, iar sursa primară, adică postarea clubului, ar trebui verificată."
+    },
+    {
+     "fragment": "Clubul spune că recunoașterea, oferită de Federația Română de Volei, aparține sportivilor săi.",
+     "problema": "Sursa nu spune explicit că mesajul aparține clubului. Textul, semnat „Costi”, este dedicat Lupilor Negri și vorbește la persoana I plural, dar autorul nu este identificat ca fiind clubul. Atribuirea către club este o presupunere."
+    },
+    {
+     "fragment": "Clubul mulțumește Federației Române de Volei pentru recunoașterea oferită",
+     "problema": "Același lucru: mulțumirea este în textul de pe Opinia Vâlcea, iar atribuirea către club nu e confirmată de sursă."
+    },
+    {
+     "fragment": "Autorii spun că aceștia sunt „adevărata victorie” a clubului",
+     "problema": "Citatul este modificat. În sursă apare „adevărata noastră victorie”. Pluralul „Autorii” este neclar, deoarece sursa are un singur semnatar, „Costi”."
+    },
+    {
+     "fragment": "CS Vâlcea 1924 a primit o distincție la Gala Voleiului Românesc",
+     "problema": "Titlul prezintă ca fapt confirmat o distincție pe care sursa o menționează doar în treacăt, fără categorie, dată sau detalii. Articolul se bazează pe o postare cu ton de felicitare, nu pe un comunicat oficial."
+    },
+    {
+     "fragment": "a câștigat anul trecut Cupa României la băieți",
+     "problema": "Afirmația este preluată din mesaj fără verificare și fără atribuire la fiecare mențiune. „Anul trecut” este relativ la data publicării și poate deveni ambiguu."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele (aproape 2.000 de tineri, 11 discipline, 20 de ani, Under 13 și Under 15) și datele reies din sursă, iar articolul precizează corect ce lipsește (categoria distincției și data galei). Există însă probleme: sursa e T2 (presă locală), atribuirea mesajului către „club” nu e confirmată, iar citatul „adevărata victorie” este modificat față de original. Articolul trebuie verificat de redactor, de preferat față de postarea oficială a clubului."
+  },
+  "scris": "2026-12-16T05:54:47+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
