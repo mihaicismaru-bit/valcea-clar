@@ -1,66 +1,66 @@
 {
- "articol": {
-  "id": "bujoreni-cadastru-finalizat-decembrie-2026",
-  "section": "ADMINISTRAȚIE",
-  "headline": "Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru",
-  "dek": "Lucrările de cadastru din Bujoreni s-au încheiat, iar OCPI Vâlcea a predat primăriei noile cărți funciare. Cetățenii pot contesta eventualele erori timp de 60 de zile.",
-  "paragraphs": [
-   "Peste 8.000 de proprietăți din comuna Bujoreni au fost înregistrate în sistemul integrat de cadastru și carte funciară, gratuit pentru cetățeni. Reprezentanții OCPI Vâlcea au înmânat autorităților locale cărțile funciare ale celor 8.202 imobile, miercuri, 16 decembrie.",
-   "Lucrările au vizat 3.272 de hectare. Ele s-au făcut în cadrul Programului național de cadastru și carte funciară (PNCCF), cu fonduri europene.",
-   "Din cele 89 de UAT-uri ale județului, 5 sunt cadastrate integral: Bujoreni, Vaideeni, Valea Mare, Diculești și Făurești. În alte 65 de localități se desfășoară lucrări de înregistrare sistematică, la nivel de UAT sau pe sectoare cadastrale.",
-   "La finalul procesului, documentele tehnice sunt afișate public, iar cetățenii pot contesta eventualele erori timp de 60 de zile. Potrivit sursei, inexactitățile pot fi corectate gratuit și după deschiderea cărților funciare, până la modificarea datelor imobilului sau proprietarului."
-  ],
-  "sources": [
-   {
-    "name": "Opinia Vâlcea — articolul „Lucrările de cadastru, finalizate în comuna Bujoreni” din 16 decembrie",
-    "url": "https://www.opiniavl.ro/2026/12/16/lucrarile-de-cadastru-finalizate-in-comuna-bujoreni/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Lucrările de cadastru din comuna Bujoreni s-au încheiat: 8.202 de imobile au fost înregistrate gratuit, iar OCPI Vâlcea a predat primăriei cărțile funciare. Eventualele erori pot fi contestate timp de 60 de zile.",
-  "instagram": "Cadastrul din comuna Bujoreni este finalizat. Cele 8.202 de imobile au fost înregistrate gratuit în cadrul PNCCF, iar cărțile funciare au fost predate autorităților locale. Eventualele erori pot fi contestate timp de 60 de zile. Link în bio. #valcea #bujoreni"
- },
- "redactie": {
-  "element_id": "096538d62075",
-  "sursa": "opinia-valcea",
-  "sursa_url": "https://www.opiniavl.ro/2026/12/16/lucrarile-de-cadastru-finalizate-in-comuna-bujoreni/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "serviciu",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Opinia Vâlcea — articolul „Lucrările de cadastru, finalizate în comuna Bujoreni” din 16 decembrie (T2)",
-     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să citeze explicit presa („potrivit Opiniei Vâlcea”) și să treacă pe la redactor. Textul nu atribuie informațiile ziarului."
-    },
-    {
-     "fragment": "Reprezentanții OCPI Vâlcea au înmânat autorităților locale cărțile funciare ale celor 8.202 imobile, miercuri, 16 decembrie.",
-     "problema": "Nicio atribuire către sursă în corp, deși informația vine doar dintr-un ziar local, fără comunicat oficial."
-    },
-    {
-     "fragment": "Ele s-au făcut în cadrul Programului național de cadastru și carte funciară (PNCCF), cu fonduri europene.",
-     "problema": "Sursa spune că lucrările au fost finanțate din fonduri europene, dar programul se finanțează și din veniturile ANCPI și din bugetele primăriilor. Formularea poate sugera finanțare exclusiv europeană pentru program."
-    },
-    {
-     "fragment": "OCPI Vâlcea a predat primăriei noile cărți funciare.",
-     "problema": "Sursa spune „autorităților locale”, nu explicit primăriei."
-    },
-    {
-     "fragment": "Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru",
-     "problema": "Titlul este în regulă ca fond, dar rezultă din aceeași sursă T2, care cere trecerea pe la redactor."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Cifrele și datele concordă cu sursa, dar singura sursă este presa locală (T2), iar articolul nu o citează explicit. Mai sunt mici nepotriviri de formulare (primăria față de „autorități locale”, finanțarea). Ghidul impune trecerea pe la redactor."
+  "articol": {
+    "id": "bujoreni-cadastru-finalizat-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru",
+    "dek": "Lucrările de cadastru din Bujoreni s-au încheiat, iar OCPI Vâlcea a predat autorităților locale noile cărți funciare. Cetățenii pot contesta eventualele erori timp de 60 de zile.",
+    "paragraphs": [
+      "Peste 8.000 de proprietăți din comuna Bujoreni au fost înregistrate în sistemul integrat de cadastru și carte funciară, gratuit pentru cetățeni. Potrivit Opiniei Vâlcea, reprezentanții OCPI Vâlcea au înmânat autorităților locale cărțile funciare ale celor 8.202 imobile, miercuri, 16 decembrie.",
+      "Lucrările au vizat 3.272 de hectare. Ele s-au făcut în cadrul Programului național de cadastru și carte funciară (PNCCF), iar lucrările din comună au fost finanțate din fonduri europene.",
+      "Din cele 89 de UAT-uri ale județului, 5 sunt cadastrate integral: Bujoreni, Vaideeni, Valea Mare, Diculești și Făurești. În alte 65 de localități se desfășoară lucrări de înregistrare sistematică, la nivel de UAT sau pe sectoare cadastrale.",
+      "La finalul procesului, documentele tehnice sunt afișate public, iar cetățenii pot contesta eventualele erori timp de 60 de zile. Potrivit Opiniei Vâlcea, inexactitățile pot fi corectate gratuit și după deschiderea cărților funciare, până la modificarea datelor imobilului sau proprietarului."
+    ],
+    "sources": [
+      {
+        "name": "Opinia Vâlcea — articolul „Lucrările de cadastru, finalizate în comuna Bujoreni” din 16 decembrie",
+        "url": "https://www.opiniavl.ro/2026/12/16/lucrarile-de-cadastru-finalizate-in-comuna-bujoreni/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-16T13:54:59+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": []
- },
- "eveniment": null
+  "social": {
+    "facebook": "Lucrările de cadastru din comuna Bujoreni s-au încheiat: 8.202 de imobile au fost înregistrate gratuit, iar OCPI Vâlcea a predat autorităților locale cărțile funciare. Eventualele erori pot fi contestate timp de 60 de zile.",
+    "instagram": "Cadastrul din comuna Bujoreni este finalizat. Cele 8.202 de imobile au fost înregistrate gratuit în cadrul PNCCF, iar cărțile funciare au fost predate autorităților locale. Eventualele erori pot fi contestate timp de 60 de zile. Link în bio. #valcea #bujoreni"
+  },
+  "redactie": {
+    "element_id": "096538d62075",
+    "sursa": "opinia-valcea",
+    "sursa_url": "https://www.opiniavl.ro/2026/12/16/lucrarile-de-cadastru-finalizate-in-comuna-bujoreni/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "serviciu",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Opinia Vâlcea — articolul „Lucrările de cadastru, finalizate în comuna Bujoreni” din 16 decembrie (T2)",
+          "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să citeze explicit presa („potrivit Opiniei Vâlcea”) și să treacă pe la redactor. Textul nu atribuie informațiile ziarului."
+        },
+        {
+          "fragment": "Reprezentanții OCPI Vâlcea au înmânat autorităților locale cărțile funciare ale celor 8.202 imobile, miercuri, 16 decembrie.",
+          "problema": "Nicio atribuire către sursă în corp, deși informația vine doar dintr-un ziar local, fără comunicat oficial."
+        },
+        {
+          "fragment": "Ele s-au făcut în cadrul Programului național de cadastru și carte funciară (PNCCF), cu fonduri europene.",
+          "problema": "Sursa spune că lucrările au fost finanțate din fonduri europene, dar programul se finanțează și din veniturile ANCPI și din bugetele primăriilor. Formularea poate sugera finanțare exclusiv europeană pentru program."
+        },
+        {
+          "fragment": "OCPI Vâlcea a predat primăriei noile cărți funciare.",
+          "problema": "Sursa spune „autorităților locale”, nu explicit primăriei."
+        },
+        {
+          "fragment": "Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru",
+          "problema": "Titlul este în regulă ca fond, dar rezultă din aceeași sursă T2, care cere trecerea pe la redactor."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele și datele concordă cu sursa, dar singura sursă este presa locală (T2), iar articolul nu o citează explicit. Mai sunt mici nepotriviri de formulare (primăria față de „autorități locale”, finanțarea). Ghidul impune trecerea pe la redactor."
+    },
+    "scris": "2026-12-16T13:54:59+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
 }
