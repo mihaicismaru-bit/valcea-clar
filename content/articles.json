@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-16T11:58:54+02:00",
+  "updated_local": "2026-12-16T16:30:22+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "bujoreni-cadastru-finalizat-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru",
+      "dek": "Lucrările de cadastru din Bujoreni s-au încheiat, iar OCPI Vâlcea a predat autorităților locale noile cărți funciare. Cetățenii pot contesta eventualele erori timp de 60 de zile.",
+      "paragraphs": [
+        "Peste 8.000 de proprietăți din comuna Bujoreni au fost înregistrate în sistemul integrat de cadastru și carte funciară, gratuit pentru cetățeni. Potrivit Opiniei Vâlcea, reprezentanții OCPI Vâlcea au înmânat autorităților locale cărțile funciare ale celor 8.202 imobile, miercuri, 16 decembrie.",
+        "Lucrările au vizat 3.272 de hectare. Ele s-au făcut în cadrul Programului național de cadastru și carte funciară (PNCCF), iar lucrările din comună au fost finanțate din fonduri europene.",
+        "Din cele 89 de UAT-uri ale județului, 5 sunt cadastrate integral: Bujoreni, Vaideeni, Valea Mare, Diculești și Făurești. În alte 65 de localități se desfășoară lucrări de înregistrare sistematică, la nivel de UAT sau pe sectoare cadastrale.",
+        "La finalul procesului, documentele tehnice sunt afișate public, iar cetățenii pot contesta eventualele erori timp de 60 de zile. Potrivit Opiniei Vâlcea, inexactitățile pot fi corectate gratuit și după deschiderea cărților funciare, până la modificarea datelor imobilului sau proprietarului."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — articolul „Lucrările de cadastru, finalizate în comuna Bujoreni” din 16 decembrie",
+          "url": "https://www.opiniavl.ro/2026/12/16/lucrarile-de-cadastru-finalizate-in-comuna-bujoreni/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-bujoreni-cadastru-finalizat-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000046,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/bujoreni-cadastru-finalizat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-16T16:30:22+02:00",
+      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "bujoreni-cadastru-finalizat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "budesti-centru-varstnici-ruda-decembrie-2026",
       "section": "COMUNITATE",
@@ -398,9 +438,9 @@
       "priority": 2000034,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/stanesti-incendiu-casa-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:45:52+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
@@ -5242,6 +5282,7 @@
     }
   ],
   "current_story_ids": [
+    "bujoreni-cadastru-finalizat-decembrie-2026",
     "budesti-centru-varstnici-ruda-decembrie-2026",
     "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
     "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
@@ -5252,10 +5293,10 @@
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
-    "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
-    "stanesti-incendiu-casa-decembrie-2026"
+    "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026"
   ],
   "archive_story_ids": [
+    "stanesti-incendiu-casa-decembrie-2026",
     "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
     "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
