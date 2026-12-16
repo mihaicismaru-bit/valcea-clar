@@ -1,9 +1,10 @@
 {
- "cand": "2026-12-16T01:29:22+00:00",
- "cost_rulare_usd": 0.0857,
- "cost_luna_usd": 1.9046,
+ "cand": "2026-12-16T05:54:47+00:00",
+ "cost_rulare_usd": 0.1045,
+ "cost_luna_usd": 2.0091,
  "jurnal": [
-  "propus: Otesani: o mașină s-a răsturnat într-un accident lângă primărie → https://github.com/mihaicismaru-bit/valcea-clar/pull/148",
-  "propus: Slătioara: program de sărbători cu premieri și baluri, 17–26 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/149"
+  "propus: Transalpina: Vâlcea și Alba verifică împreună drumul Obârșia Lotrului – Curpăt → https://github.com/mihaicismaru-bit/valcea-clar/pull/150",
+  "respins la scriere: https://zilesinopti.ro/evenimente/christmas-concert-rukulele/ — Sursa anunță un concert caritabil la Mojo pub din București, pe 15 decembrie, adică o zi înainte de data de azi. Evenimentul nu are legătură cu Vâlcea și a trecut deja. În plus, sursa este presă (T2), iar textul nu conține o știre pentru cititorii din Vâlcea.",
+  "propus: CS Vâlcea 1924 a primit o distincție la Gala Voleiului Românesc → https://github.com/mihaicismaru-bit/valcea-clar/pull/151"
  ]
 }

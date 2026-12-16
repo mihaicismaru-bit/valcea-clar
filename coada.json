@@ -6675,7 +6675,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "6eca25892de8",
    "e_stire": true,
@@ -6683,7 +6683,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Eveniment de Crăciun din agenda Râmnicu Vâlcea, util cititorilor, fără grabă."
-  }
+  },
+  "motiv": "Sursa anunță un concert caritabil la Mojo pub din București, pe 15 decembrie, adică o zi înainte de data de azi. Evenimentul nu are legătură cu Vâlcea și a trecut deja. În plus, sursa este presă (T2), iar textul nu conține o știre pentru cititorii din Vâlcea."
  },
  {
   "id": "931f0a4439f9",
@@ -6716,7 +6717,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-15T17:53:01+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "c34ec450b4ae",
    "e_stire": true,
@@ -6724,7 +6725,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Distincție pentru sportivii CS Vâlcea 1924, util pentru cititorii din oraș, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/151"
  },
  {
   "id": "0c1c366d6cc2",
@@ -6996,7 +6998,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "030fa2c6b075",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț intern de angajare la Teatrul Anton Pann (rezultat la proba scrisă), util doar candidaților, nu cititorilor."
+  }
  },
  {
   "id": "4a56937ef269",
@@ -7008,7 +7018,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4a56937ef269",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă a teatrului, fără conținut de știre."
+  }
  },
  {
   "id": "2a946f884afa",
@@ -7020,7 +7038,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "2a946f884afa",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment de Crăciun în Piața Mică din Râmnicu Vâlcea, util ca agendă pentru cititori."
+  }
  },
  {
   "id": "40ff453aa954",
@@ -7032,7 +7058,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "40ff453aa954",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la Pitești, din județul Argeș, nu privește Vâlcea."
+  }
  },
  {
   "id": "9c0369bd8a19",
@@ -7044,7 +7078,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9c0369bd8a19",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol cu locație nespecificată în text, Vâlcea neconfirmată; nu e știre locală verificabilă."
+  }
  },
  {
   "id": "82e712f248e6",
@@ -7056,7 +7098,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "82e712f248e6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert de Crăciun cu locație nespecificată în text, Vâlcea neconfirmată."
+  }
  },
  {
   "id": "07a47a81d337",
@@ -7068,7 +7118,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "07a47a81d337",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol cu locație nespecificată în text, Vâlcea neconfirmată."
+  }
  },
  {
   "id": "2bdf1dfe5a35",
@@ -7080,7 +7138,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2bdf1dfe5a35",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol cu locație nespecificată în text, Vâlcea neconfirmată."
+  }
  },
  {
   "id": "e32d1dc3003a",
@@ -7092,7 +7158,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e32d1dc3003a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol cu locație nespecificată în text, Vâlcea neconfirmată."
+  }
  },
  {
   "id": "ab949d95ce86",
@@ -7104,7 +7178,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab949d95ce86",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la Constanța, în afara județului Vâlcea."
+  }
  },
  {
   "id": "5e2cf0c9e897",
@@ -7116,7 +7198,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5e2cf0c9e897",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Alertă RO-Alert pentru județul Argeș, nu pentru Vâlcea."
+  }
  },
  {
   "id": "6a71b3cbd885",
@@ -7128,7 +7218,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "6a71b3cbd885",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Amendamente ale deputatului de Vâlcea adoptate în comisie; politică, necesită revizuire de redactor, util cu slabă urgență."
+  }
  },
  {
   "id": "4b69550f9072",
@@ -7140,7 +7238,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "4b69550f9072",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Doi elevi din Râmnicu Vâlcea premiați la gala olimpicilor, știre locală pozitivă fără urgență."
+  }
  },
  {
   "id": "f977281b7209",
@@ -7152,7 +7258,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f977281b7209",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Alertă RO-Alert în județul vecin, nu în Vâlcea."
+  }
  },
  {
   "id": "248463905e29",
@@ -7164,7 +7278,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "248463905e29",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Măsură națională privind facturile la energie, nu una specifică județului Vâlcea."
+  }
  },
  {
   "id": "0d7d96147e96",
@@ -7176,7 +7298,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "0d7d96147e96",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Măsuri comune Vâlcea și Alba pentru traficul sigur pe Transalpina iarna; util șoferilor, dar nu același eveniment ca titlul despre deschiderea iarnă a drumului."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/150"
  },
  {
   "id": "bb51af361f5b",
@@ -7188,7 +7319,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bb51af361f5b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment național al IMM-urilor, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "d1424e6fc71f",
@@ -7200,7 +7339,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d1424e6fc71f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Fotografii de arhivă de la Porțile de Fier I, nu privesc județul Vâlcea."
+  }
  },
  {
   "id": "ad6726de5d14",
@@ -7212,7 +7359,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ad6726de5d14",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre din Milano, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "f23a49bfed81",
@@ -7224,7 +7379,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f23a49bfed81",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Program al Teatrului Luceafărul din Iași, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "7e398d1020db",
@@ -7236,7 +7399,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7e398d1020db",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție la Complexul Muzeal Arad, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "a044ed4467bb",
@@ -7248,7 +7419,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a044ed4467bb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Schimbare de conducere la nivel național în muzee, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "35260ffd41d2",
@@ -7260,6 +7439,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "35260ffd41d2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Laborator național al INSP, nu privește județul Vâlcea."
+  }
  }
 ]
