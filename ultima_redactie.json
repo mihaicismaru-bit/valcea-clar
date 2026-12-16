@@ -1,9 +1,9 @@
 {
- "cand": "2026-12-16T17:55:06+00:00",
- "cost_rulare_usd": 0.0016,
- "cost_luna_usd": 2.1523,
+ "cand": "2026-12-16T23:32:29+00:00",
+ "cost_rulare_usd": 0.0711,
+ "cost_luna_usd": 2.2234,
  "jurnal": [
-  "eroare: https://seintamplainvalcea.ro/2026/12/16/protest-cu-iz-electoral-la-galicea-primaria-nu-cedeaza-presiunilor-primarul-maracine-legea-este-aceeasi-pentru-toti-cetatenii/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://primaria-calimanesti.ro/consiliul-local/convocari/22579-convocare-sedinta-ordinara-a-consiliului-local-calimanesti-in-data-de-22-12-2026-ora-16-in-sala-de-sedinte-a-consiliului-local-al-orasului-calimanesti.html — RuntimeError: sursa are prea puțin text (80 caractere)"
+  "respins la scriere: https://zilesinopti.ro/evenimente/oratoriul-de-craciun-orchestra-de-camera-radio/ — Sursa anunță un concert la Sala Radio din București (str. General Berthelot 60-64), nu în Vâlcea. Nu conține nicio știre pentru cititorii din Vâlcea. În plus, concertul are loc chiar azi, 16 decembrie, iar sursa este T2 (agendă), în afara listei albe.",
+  "propus: Păușești-Măglași: cadouri pentru 270 de copii și proiecte pentru 2027 → https://github.com/mihaicismaru-bit/valcea-clar/pull/155"
  ]
 }

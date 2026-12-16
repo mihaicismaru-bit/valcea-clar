@@ -7933,7 +7933,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4605faae1dca",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Agenda culturală din Râmnicu Vâlcea, un eveniment util pentru cititori. Nu se repetă cu niciun titlu publicat."
+  },
+  "motiv": "Sursa anunță un concert la Sala Radio din București (str. General Berthelot 60-64), nu în Vâlcea. Nu conține nicio știre pentru cititorii din Vâlcea. În plus, concertul are loc chiar azi, 16 decembrie, iar sursa este T2 (agendă), în afara listei albe."
  },
  {
   "id": "340362541ebc",
@@ -7945,7 +7954,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "340362541ebc",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre locală despre cadouri pentru copii și investiții din bugetul Comunei Păușești-Măglași. Nu apare în titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/155"
  },
  {
   "id": "a1b7045f456b",
@@ -7957,7 +7975,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a1b7045f456b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert al Orchestrei de Cameră Radio din Craiova, fără legătură cu județul Vâlcea. Același eveniment apare și în linkul 4605faae1dca."
+  }
  },
  {
   "id": "ed234ec3caed",
@@ -7969,7 +7995,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ed234ec3caed",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Festivalul „Craiova Muzicală” din Craiova, în afara județului Vâlcea."
+  }
  },
  {
   "id": "c2b6ae05a4ea",
@@ -7981,7 +8015,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c2b6ae05a4ea",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Deficit al Fondului asigurărilor de sănătate la nivel național, fără legătură specifică cu Vâlcea."
+  }
  },
  {
   "id": "b760979d3b54",
@@ -7993,7 +8035,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b760979d3b54",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Meniuri de sărbători la Spitalul Județean Buzău, în afara județului Vâlcea."
+  }
  },
  {
   "id": "e004cd8ad4ce",
@@ -8005,7 +8055,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e004cd8ad4ce",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Intervenție chirurgicală la Spitalul Județean Pitești, în afara județului Vâlcea."
+  }
  },
  {
   "id": "000e3b0af2b8",
@@ -8017,6 +8075,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "000e3b0af2b8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Propunere națională a Ministerului Sănătății pentru un centru de chirurgie ortopedică, fără legătură cu Vâlcea."
+  }
  }
 ]
