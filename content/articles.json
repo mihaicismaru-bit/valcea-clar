@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-16T16:30:22+02:00",
+  "updated_local": "2026-12-16T16:31:16+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe",
+      "dek": "Primarul Florinel Constantinescu a prezentat trei investiții în derulare în stațiune: utilități, trotuare în Seaca și o creșă pe strada Serei.",
+      "paragraphs": [
+        "Primarul orașului Călimănești, Florinel Constantinescu, a prezentat, potrivit Se întâmplă în Vâlcea, situația a trei investiții aflate în derulare: rețelele de apă și canalizare, trotuarele din Seaca și o creșă pe strada Serei.",
+        "La rețelele de apă și canalizare, lucrările au ajuns la limita de sud a stațiunii, la granița cu comuna Bujoreni. Potrivit primarului, proiectul vizează extinderea și reabilitarea rețelelor în toate localitățile componente ale orașului.",
+        "Trotuarele sunt extinse și modernizate pe toată lungimea localității Seaca. Obiectivul proiectului este îmbunătățirea condițiilor de circulație pentru pietoni.",
+        "Pe strada Serei se construiește o creșă cu o suprafață construită de 1.765,82 metri pătrați, pentru șapte grupe de copii. Clădirea va avea camere de joacă, dormitoare, spălătorie, bucătărie, sală multifuncțională, cabinet medical și spații administrative."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre investițiile din Călimănești",
+          "url": "https://seintamplainvalcea.ro/2026/12/16/foto-trei-investitii-in-derulare-la-calimanesti-retele-de-apa-si-canalizare-trotuare-si-o-cresa-cu-sapte-grupe/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000047,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-16T16:31:16+02:00",
+      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "bujoreni-cadastru-finalizat-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -410,9 +450,9 @@
       "priority": 2000035,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:46:34+02:00",
       "image_cautat": "2026-12-15"
     },
@@ -5282,6 +5322,7 @@
     }
   ],
   "current_story_ids": [
+    "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
     "bujoreni-cadastru-finalizat-decembrie-2026",
     "budesti-centru-varstnici-ruda-decembrie-2026",
     "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
@@ -5292,10 +5333,10 @@
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
-    "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
-    "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026"
+    "ramnicu-valcea-termoficare-10-milioane-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
     "stanesti-incendiu-casa-decembrie-2026",
     "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
