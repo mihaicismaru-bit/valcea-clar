@@ -7899,7 +7899,16 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "5c6469e6a6c5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Convocarea ședinței ordinare a Consiliului Local Călimănești din 22 decembrie, o hotărâre locală neutră; nu e acoperită de titlurile publicate."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "37952e4d7b7c",
@@ -7911,7 +7920,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "37952e4d7b7c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Protest cu conotație electorală la Galicea și poziția primarului; subiect politic local, nepublicat până acum, care trece pe la redactor pentru sursa T2."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "9612e3c22181",
@@ -7923,7 +7941,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9612e3c22181",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect european, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "59bdbb855834",
@@ -7935,7 +7961,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "59bdbb855834",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de fotbal internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "ef9a331dfaf0",
@@ -7947,7 +7981,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ef9a331dfaf0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de handbal internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "fdf3f1226526",
@@ -7959,7 +8001,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fdf3f1226526",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de tenis internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "27099811510b",
@@ -7971,7 +8021,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "27099811510b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural din alt oraș, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "c0145788f5f2",
@@ -7983,7 +8041,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c0145788f5f2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Înmormântare la București, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "b8abfa198979",
@@ -7995,7 +8061,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b8abfa198979",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect din județul Giurgiu, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "2f8243d4d6b5",
@@ -8007,6 +8081,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2f8243d4d6b5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de film național, fără legătură cu județul Vâlcea."
+  }
  }
 ]

@@ -1,6 +1,9 @@
 {
- "cand": "2026-12-16T16:16:49+00:00",
- "cost_rulare_usd": 0.0,
- "cost_luna_usd": 2.1507,
- "jurnal": []
+ "cand": "2026-12-16T17:55:06+00:00",
+ "cost_rulare_usd": 0.0016,
+ "cost_luna_usd": 2.1523,
+ "jurnal": [
+  "eroare: https://seintamplainvalcea.ro/2026/12/16/protest-cu-iz-electoral-la-galicea-primaria-nu-cedeaza-presiunilor-primarul-maracine-legea-este-aceeasi-pentru-toti-cetatenii/ — RuntimeError: sursa are prea puțin text (80 caractere)",
+  "eroare: https://primaria-calimanesti.ro/consiliul-local/convocari/22579-convocare-sedinta-ordinara-a-consiliului-local-calimanesti-in-data-de-22-12-2026-ora-16-in-sala-de-sedinte-a-consiliului-local-al-orasului-calimanesti.html — RuntimeError: sursa are prea puțin text (80 caractere)"
+ ]
 }
