@@ -1,9 +1,78 @@
 {
-  "updated_local": "2026-12-16T07:57:23+02:00",
+  "updated_local": "2026-12-16T07:58:07+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Slătioara: program de sărbători cu premieri și baluri, 17 decembrie – 1 ianuarie",
+      "dek": "Primăria Slătioara a anunțat evenimentele de iarnă: vizita lui Moș Crăciun, premierea elevilor, tinerilor și familiilor și trei baluri.",
+      "paragraphs": [
+        "Primăria comunei Slătioara a pregătit un program de evenimente dedicate sărbătorilor de iarnă, potrivit Se întâmplă în Vâlcea. Primele au loc pe 17 decembrie, de la 9:00, când Moș Crăciun îi vizitează pe copiii Grădiniței Slătioara.",
+        "Pe 18 decembrie, la Casa de Cultură, elevii claselor I-VIII susțin un program artistic și primesc cadouri. Tot atunci sunt premiați tinerii care au împlinit 18 ani în acest an, elevii cu primele trei medii la Evaluarea Națională 2026 și un elev cu rezultate deosebite la concursurile județene.",
+        "Pe 21 decembrie, de la 9:00, la sediul primăriei sunt premiate cuplurile căsătorite în 2026 și familiile cu copii născuți în acest an. De la 10:00 sunt sărbătorite cuplurile care au împlinit 50 de ani de căsătorie.",
+        "Primăria a programat și trei baluri, toate de la 19:00: pe 25 decembrie la Căminul Cultural Mogești, pe 26 decembrie la Căminul Cultural Rugetu și pe 1 ianuarie 2027, tot la Mogești."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 15 decembrie despre programul sărbătorilor de iarnă la Slătioara",
+          "url": "https://seintamplainvalcea.ro/2026/12/15/primaria-slatioara-a-pregatit-programul-sarbatorilor-de-iarna-copiii-tinerii-si-familiile-din-comuna-vor-fi-premiati/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-slatioara-programul-sarbatorilor-de-iarna-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000044,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/slatioara-programul-sarbatorilor-de-iarna-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-16T07:58:07+02:00",
+      "image_caption": "Foto de context: Slătioara, 2010; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Gorunesti_large_church_1.jpg",
+      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Oteșani: o mașină s-a răsturnat într-un accident în zona primăriei",
+      "dek": "Două autoturisme au fost implicate într-un accident în zona primăriei din comuna Oteșani. Potrivit primelor informații, nu au fost sesizate victime.",
+      "paragraphs": [
+        "Un accident rutier s-a produs pe 15 decembrie în comuna Oteșani, în zona primăriei. Două autoturisme au fost implicate, iar unul s-a răsturnat în urma impactului, potrivit Se întâmplă în Vâlcea.",
+        "Din primele informații, nu au fost sesizate victime. O persoană a avut nevoie de îngrijiri medicale la fața locului și a refuzat ulterior transportul la spital.",
+        "La fața locului a intervenit un echipaj al Secției 7 Poliție Rurală Măldărești, care a făcut verificările și a asigurat fluidizarea traficului.",
+        "Polițiștii au început cercetări pentru a stabili circumstanțele accidentului. Potrivit aceleiași surse, conducătorii auto implicați vor fi testați pentru consum de alcool sau substanțe interzise, conform procedurii. Cauza accidentului nu a fost precizată."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul despre accidentul din Otesani",
+          "url": "https://seintamplainvalcea.ro/2026/12/15/accident-rutier-in-zona-primariei-din-otesani-o-masina-s-a-rasturnat/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000043,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/otesani-accident-rutier-masina-rasturnata-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-16T07:58:07+02:00",
+      "image_cautat": "2026-12-16"
+    },
     {
       "id": "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
       "section": "MOBILITATE",
@@ -378,9 +447,9 @@
       "priority": 2000032,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/brezoi-colectare-deseuri-sarbatori-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:45:52+02:00",
       "image_cautat": "2026-12-15"
     },
@@ -407,9 +476,9 @@
       "priority": 2000031,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:45:18+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
@@ -5145,6 +5214,8 @@
     }
   ],
   "current_story_ids": [
+    "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
+    "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
     "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
@@ -5154,11 +5225,11 @@
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
     "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
     "stanesti-incendiu-casa-decembrie-2026",
-    "dragasani-viceprimar-ales-decembrie-2026",
-    "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
-    "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026"
+    "dragasani-viceprimar-ales-decembrie-2026"
   ],
   "archive_story_ids": [
+    "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
+    "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
     "galicea-impozite-locale-2027-decembrie-2026",
     "pietrari-explozie-incendiu-rulota-decembrie-2026",
     "vladesti-incendiu-locuinta-decembrie-2026",
