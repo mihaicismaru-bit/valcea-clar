@@ -7448,5 +7448,113 @@
    "prioritate": "3",
    "motiv": "Laborator național al INSP, nu privește județul Vâlcea."
   }
+ },
+ {
+  "id": "f89bdeaed0ef",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/negocierile-pentru-contractul-colectiv-de-la-ce-oltenia-se-reiau-miercuri/",
+  "text": "Negocierile pentru contractul colectiv de la CE Oltenia se reiau miercuri",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7aaadaf73c0b",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/alerta-aeriana-emisa-pentru-dolj-gorj-si-mehedinti-a-incetat/",
+  "text": "Alerta aeriană emisă pentru Dolj, Gorj și Mehedinți a încetat",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "92e04d0c3b4f",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/opt-comune-din-dolj-ar-urma-sa-primeasca-microbuze-electrice-pentru-elevi/",
+  "text": "Opt comune din Dolj ar urma să primească microbuze electrice pentru elevi",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c8182c17af22",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/doljul-propune-o-caravana-care-sa-duca-analize-gratuite-in-localitati/",
+  "text": "Doljul propune o caravană care să ducă analize gratuite în localități",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7ee276a6d7ae",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/un-proiect-din-dolj-intra-in-discutiile-hagag-si-anan-pentru-centre-de-date/",
+  "text": "Un proiect din Dolj intră în discuțiile Hagag și Anan pentru centre de date",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e60844b56565",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/academia-universitatii-craiova-si-prima-echipa-s-au-intalnit-la-serbarea-de-craciun/",
+  "text": "Academia Universității Craiova și prima echipă s-au întâlnit la serbarea de Crăciun",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7864fb959a5f",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/un-indice-foarte-slab-al-calitatii-aerului-inregistrat-la-o-statie-din-craiova/",
+  "text": "Un indice foarte slab al calității aerului, înregistrat la o stație din Craiova",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b84ca5a8049e",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/plaiul-vulcanesti-primeste-in-continuare-apa-din-sursa-gioroc/",
+  "text": "Plaiul Vulcănești primește în continuare apă din sursa Gioroc",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c3587da3e01c",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/prognoza-meteo-16-decembrie-cod-galben-de-ceata-in-localitati-din-oltenia/",
+  "text": "Prognoza meteo – 16 decembrie. Cod galben de ceață în localități din Oltenia",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T07:42:36+00:00",
+  "stare": "nou"
  }
 ]
