@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-16T13:52:44+00:00",
+ "cand": "2026-12-16T17:52:45+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -53,7 +53,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 69,
+   "linkuri": 71,
    "noi": 0,
    "eroare": ""
   },
@@ -68,7 +68,7 @@
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 124,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -131,14 +131,14 @@
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 66,
-   "noi": 15,
+   "noi": 8,
    "eroare": ""
   },
   {

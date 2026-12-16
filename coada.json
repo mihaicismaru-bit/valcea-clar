@@ -1,216 +1,5 @@
 [
  {
-  "id": "0a6029649883",
-  "sursa": "isu-valcea-comunicate",
-  "sursa_nume": "ISU Vâlcea — comunicate de presă",
-  "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-48-de-ore-876",
-  "text": "Misiunile pompierilor vâlceni în ultimele 48 de ore",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "propus",
-  "amorsare": true,
-  "triere": {
-   "id": "0a6029649883",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Bilanț al intervențiilor din ultimele 48 de ore, versiune mai veche a aceluiași tip de comunicat; util, fără urgență."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/114"
- },
- {
-  "id": "d28d069af1aa",
-  "sursa": "apavil",
-  "sursa_nume": "Apavil",
-  "url": "https://apavil.ro/?page_id=656",
-  "text": "Informaţii financiar contabile",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "d28d069af1aa",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină statică de informații financiare Apavil, document de arhivă pentru transparență, fără știre nouă."
-  }
- },
- {
-  "id": "3be847c8ef6f",
-  "sursa": "apavil",
-  "sursa_nume": "Apavil",
-  "url": "https://apavil.ro/?page_id=657",
-  "text": "Transparenţă și guvernanţă corporativă",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "3be847c8ef6f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină statică de transparență și guvernanță a Apavil, fără conținut de știre."
-  }
- },
- {
-  "id": "e2e443db0bc6",
-  "sursa": "apavil",
-  "sursa_nume": "Apavil",
-  "url": "https://apavil.ro/?page_id=8349",
-  "text": "Integritate Instituțională",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "e2e443db0bc6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină statică despre integritate instituțională, fără eveniment nou."
-  }
- },
- {
-  "id": "75771001b2b9",
-  "sursa": "anm-avertizari",
-  "sursa_nume": "ANM — avertizări meteo",
-  "url": "https://www.meteoromania.ro/avertizari-nowcasting-xml-gis.php",
-  "text": "Avertizari Nowcasting XML – GIS",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "75771001b2b9",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Pagină tehnică ANM despre fișiere XML și GIS pentru avertizări; nu e știre și nu privește specific județul Vâlcea."
-  }
- },
- {
-  "id": "69ea15f70a4a",
-  "sursa": "anm-avertizari",
-  "sursa_nume": "ANM — avertizări meteo",
-  "url": "https://www.meteoromania.ro/avertizari-nowcasting-xml.php",
-  "text": "Avertizari Nowcasting XML",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "69ea15f70a4a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Pagină tehnică ANM despre avertizări nowcasting în XML; nu e un anunț concret și nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "263a03783d15",
-  "sursa": "anm-avertizari",
-  "sursa_nume": "ANM — avertizări meteo",
-  "url": "https://www.meteoromania.ro/despre-noi/guvernanta-corporativa/hotarari-buget-si-situatii-financiare/",
-  "text": "Hotărâri, buget și situații financiare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "263a03783d15",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de guvernanță corporativă a ANM, despre hotărâri și buget; nu este știre și nu privește Vâlcea."
-  }
- },
- {
-  "id": "6d531a2bbde3",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/primaria-horezu/conducere",
-  "text": "Conducerea Primăriei Horezu",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "6d531a2bbde3",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină statică de prezentare a conducerii Primăriei Horezu, fără conținut de știre."
-  }
- },
- {
-  "id": "6ed7b1d35e10",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/primaria-horezu/conducere/primar-sardarescu-nicolae",
-  "text": "Primar Sărdărescu Nicolae",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "6ed7b1d35e10",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Pagină de profil al primarului; informație statică, nu un fapt nou."
-  }
- },
- {
-  "id": "6d9bc512e9d2",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/primaria-horezu/conducere/viceprimar-ogrezeanu-gheorghe",
-  "text": "Viceprimar Ogrezeanu Gheorghe",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "6d9bc512e9d2",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Pagină de profil al viceprimarului; informație statică, nu un fapt nou."
-  }
- },
- {
   "id": "715cc4e39cff",
   "sursa": "brezoi",
   "sursa_nume": "Primăria Brezoi — comunicate",
@@ -8099,5 +7888,125 @@
    "prioritate": "3",
    "motiv": "Licitație pentru trenul metropolitan Cluj, nu privește județul Vâlcea."
   }
+ },
+ {
+  "id": "5c6469e6a6c5",
+  "sursa": "calimanesti",
+  "sursa_nume": "Primăria Călimănești",
+  "url": "https://primaria-calimanesti.ro/consiliul-local/convocari/22579-convocare-sedinta-ordinara-a-consiliului-local-calimanesti-in-data-de-22-12-2026-ora-16-in-sala-de-sedinte-a-consiliului-local-al-orasului-calimanesti.html",
+  "text": "Citește mai multe →",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Călimănești",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "37952e4d7b7c",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/16/protest-cu-iz-electoral-la-galicea-primaria-nu-cedeaza-presiunilor-primarul-maracine-legea-este-aceeasi-pentru-toti-cetatenii/",
+  "text": "Protest cu iz electoral la Galicea? Primăria nu cedează presiunilor. Primarul Mărăcine: „Legea este aceeași pentru toți cetățenii!”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9612e3c22181",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/comisia-europeana-propune-supraveghere-umana-pentru-deciziile-algoritmice-la-munca/",
+  "text": "Comisia Europeană propune supraveghere umană pentru deciziile algoritmice la muncă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "59bdbb855834",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/pau-cubarsi-a-primit-trofeul-golden-boy-la-torino/",
+  "text": "Pau Cubarsí a primit trofeul Golden Boy la Torino",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ef9a331dfaf0",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cristina-neagu-va-fi-inclusa-in-galeria-de-onoare-a-handbalului-european/",
+  "text": "Cristina Neagu va fi inclusă în galeria de onoare a handbalului european",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "fdf3f1226526",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/novak-djokovic-isi-incepe-sezonul-la-turneul-atp-din-adelaide/",
+  "text": "Novak Djokovic își începe sezonul la turneul ATP din Adelaide",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "27099811510b",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/colinde-si-obiceiuri-de-iarna-miercuri-pe-scena-teatrului-colibri/",
+  "text": "Colinde și obiceiuri de iarnă, miercuri pe scena Teatrului Colibri",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c0145788f5f2",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/regizoarea-elisabeta-bostan-este-inmormantata-miercuri-la-bellu-catolic/",
+  "text": "Regizoarea Elisabeta Bostan este înmormântată miercuri la Bellu Catolic",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b8abfa198979",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/giurgiu-ar-urma-sa-aiba-din-nou-un-cinematograf-permanent/",
+  "text": "Giurgiu ar urma să aibă din nou un cinematograf permanent",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2f8243d4d6b5",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/filmul-fjord-al-lui-cristian-mungiu-intra-pe-trei-liste-scurte-la-oscar/",
+  "text": "Filmul „Fjord” al lui Cristian Mungiu intră pe trei liste scurte la Oscar",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T17:52:45+00:00",
+  "stare": "nou"
  }
 ]
