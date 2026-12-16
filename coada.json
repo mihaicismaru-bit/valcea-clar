@@ -1,173 +1,5 @@
 [
  {
-  "id": "715cc4e39cff",
-  "sursa": "brezoi",
-  "sursa_nume": "Primăria Brezoi — comunicate",
-  "url": "https://primariabrezoi.ro/informatii-publice/alte-informatii-publice/dispozitia-110.html",
-  "text": "Strategia Națională Anticorupție",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Brezoi",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "715cc4e39cff",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Dispoziție din secțiunea de informații publice despre strategia anticorupție; document administrativ vechi, fără urgență."
-  }
- },
- {
-  "id": "094f886bca8f",
-  "sursa": "brezoi",
-  "sursa_nume": "Primăria Brezoi — comunicate",
-  "url": "https://primariabrezoi.ro/informatii-publice/alte-informatii-publice/protectie-civila-s-v-s-u.html",
-  "text": "Protectie Civila-S.V.S.U.",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Brezoi",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "094f886bca8f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Pagină permanentă de protecție civilă din secțiunea de informații publice, fără dată sau eveniment concret."
-  }
- },
- {
-  "id": "99be02210ae4",
-  "sursa": "brezoi",
-  "sursa_nume": "Primăria Brezoi — comunicate",
-  "url": "https://primariabrezoi.ro/informatii-publice/alte-informatii-publice/probleme-de-interes-public.html",
-  "text": "Probleme de Interes Public",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Brezoi",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "99be02210ae4",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină generală de probleme de interes public, fără conținut concret nou; cuprinde arhivă."
-  }
- },
- {
-  "id": "14c292740ac1",
-  "sursa": "calimanesti",
-  "sursa_nume": "Primăria Călimănești",
-  "url": "https://primaria-calimanesti.ro/consiliul-local/minute-sedinte-cl.html",
-  "text": "Minutele Ședintelor Consiliului Local",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Călimănești",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "14c292740ac1",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Arhiva minutelor consiliului local este un document de arhivă, nu o știre; subiectele politice trec pe la redactor."
-  }
- },
- {
-  "id": "3b0d1e52a69b",
-  "sursa": "calimanesti",
-  "sursa_nume": "Primăria Călimănești",
-  "url": "https://primaria-calimanesti.ro/primaria-calimanesti/departamente/dadppaet.html",
-  "text": "Direcția de Administrare a Domeniului Public și Privat și Alimentare cu Energie Termică",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Călimănești",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "3b0d1e52a69b",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de departament cu atribuții generale, fără conținut de știre."
-  }
- },
- {
-  "id": "e80ebdcc66f3",
-  "sursa": "calimanesti",
-  "sursa_nume": "Primăria Călimănești",
-  "url": "https://primaria-calimanesti.ro/primaria-calimanesti/departamente/compartiment-asistenta-sociala.html",
-  "text": "Compartiment Asistență Socială",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Călimănești",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "e80ebdcc66f3",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de departament cu atribuții generale, fără conținut de știre."
-  }
- },
- {
-  "id": "12a7ae935d98",
-  "sursa": "filarmonica",
-  "sursa_nume": "Filarmonica Vâlcea — evenimente",
-  "url": "https://filarmonica-valcea.ro/membrii-orchestrei-simfonice/",
-  "text": "Membrii Orchestrei Simfonice",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "12a7ae935d98",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină statică cu membrii orchestrei, fără eveniment sau fapt nou."
-  }
- },
- {
-  "id": "aa923b4343ad",
-  "sursa": "filarmonica",
-  "sursa_nume": "Filarmonica Vâlcea — evenimente",
-  "url": "https://filarmonica-valcea.ro/dirijorii-filarmonicii-ion-dumitrescu/",
-  "text": "Dirijorii Filarmonicii “Ion Dumitrescu”",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "aa923b4343ad",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină statică cu dirijorii Filarmonicii, fără eveniment nou."
-  }
- },
- {
   "id": "0fc0d25ffc14",
   "sursa": "filarmonica",
   "sursa_nume": "Filarmonica Vâlcea — evenimente",
@@ -8090,5 +7922,101 @@
    "prioritate": "3",
    "motiv": "Subiect de film național, fără legătură cu județul Vâlcea."
   }
+ },
+ {
+  "id": "4605faae1dca",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/oratoriul-de-craciun-orchestra-de-camera-radio/",
+  "text": "Oratoriul de Crăciun – Orchestra de Cameră Radio",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "340362541ebc",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/16/pausesti-maglasi-cadouri-pentru-270-de-copii-investitii-din-bugetul-local-si-noi-proiecte-pentru-2027/",
+  "text": "Păușești-Măglași: cadouri pentru 270 de copii, investiții din bugetul local și noi proiecte pentru 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a1b7045f456b",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/orchestra-de-camera-radio-prezinta-oratoriul-de-craciun-de-saint-saens/",
+  "text": "Orchestra de Cameră Radio prezintă Oratoriul de Crăciun de Saint-Saëns",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ed234ec3caed",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/filarmonica-oltenia-incheie-festivalul-craiova-muzicala-cu-un-concert-vocal-simfonic/",
+  "text": "Filarmonica Oltenia încheie festivalul „Craiova Muzicală” cu un concert vocal-simfonic",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c2b6ae05a4ea",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/fondul-asigurarilor-de-sanatate-a-inregistrat-un-deficit-de-un-miliard-de-lei-in-zece-luni/",
+  "text": "Fondul asigurărilor de sănătate a înregistrat un deficit de un miliard de lei în zece luni",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b760979d3b54",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/spitalul-judetean-buzau-pregateste-meniuri-speciale-pentru-pacienti-de-sarbatori/",
+  "text": "Spitalul Județean Buzău pregătește meniuri speciale pentru pacienți de sărbători",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e004cd8ad4ce",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/o-echipa-de-la-spitalul-judetean-pitesti-a-indepartat-o-tumora-de-peste-cinci-kilograme/",
+  "text": "O echipă de la Spitalul Județean Pitești a îndepărtat o tumoră de peste cinci kilograme",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "000e3b0af2b8",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/ministrul-sanatatii-propune-un-centru-pentru-chirurgie-ortopedica-intr-un-spital-universitar/",
+  "text": "Ministrul Sănătății propune un centru pentru chirurgie ortopedică într-un spital universitar",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-16T18:57:06+00:00",
+  "stare": "nou"
  }
 ]
