@@ -1,0 +1,74 @@
+{
+ "articol": {
+  "id": "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Otesani: o mașină s-a răsturnat într-un accident lângă primărie",
+  "dek": "Două autoturisme s-au ciocnit în zona primăriei din comuna Otesani. Nu au fost sesizate victime, iar polițiștii fac cercetări.",
+  "paragraphs": [
+   "Un accident rutier s-a produs luni, 15 decembrie, în comuna Otesani, în zona primăriei. Două autoturisme au fost implicate, iar unul s-a răsturnat în urma impactului, potrivit Se întâmplă în Vâlcea.",
+   "Din primele informații, nu au fost sesizate victime. O persoană a avut nevoie de îngrijiri medicale la fața locului și a refuzat ulterior transportul la spital.",
+   "La fața locului a intervenit un echipaj al Secției 7 Poliție Rurală Măldărești, care a făcut verificările și a asigurat fluidizarea traficului.",
+   "Polițiștii au început cercetări pentru a stabili circumstanțele accidentului. Conducătorii auto vor fi testați pentru consum de alcool sau substanțe interzise, conform procedurii. Sursa nu spune cauza accidentului."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul despre accidentul din Otesani",
+    "url": "https://seintamplainvalcea.ro/2026/12/15/accident-rutier-in-zona-primariei-din-otesani-o-masina-s-a-rasturnat/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Un accident rutier a avut loc în comuna Otesani, în zona primăriei. Două mașini au fost implicate, una s-a răsturnat, iar nu au fost sesizate victime. Polițiștii fac cercetări.",
+  "instagram": "Accident în Otesani, lângă primărie: două autoturisme s-au ciocnit, iar unul s-a răsturnat. Nu au fost sesizate victime, iar o persoană a refuzat transportul la spital. Polițiștii fac cercetări. Link în bio. #valcea #otesani"
+ },
+ "redactie": {
+  "element_id": "1cad0f592b50",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/15/accident-rutier-in-zona-primariei-din-otesani-o-masina-s-a-rasturnat/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Două autoturisme s-au ciocnit în zona primăriei din comuna Otesani.",
+     "problema": "Sursa spune că două autoturisme au fost implicate, iar unul s-a răsturnat în urma impactului. Nu spune că s-au ciocnit între ele; impactul poate fi cu altceva."
+    },
+    {
+     "fragment": "luni, 15 decembrie",
+     "problema": "Sursa spune doar „astăzi”. Data din URL (15 decembrie) nu are în text confirmare, iar ziua săptămânii „luni” nu apare nicăieri în sursă."
+    },
+    {
+     "fragment": "Otesani: o mașină s-a răsturnat într-un accident lângă primărie",
+     "problema": "Titlul spune „lângă primărie”, iar sursa „în zona primăriei”. Titlul are doar 63 de caractere, deci e în limite, dar formularea nu e identică cu sursa. Mai important: sursa e T2 (presă locală), iar locul e scris „Otesani” în sursă și „Oteșani” în titlul ei, fără diacritice în articol."
+    },
+    {
+     "fragment": "Conducătorii auto vor fi testați pentru consum de alcool sau substanțe interzise, conform procedurii.",
+     "problema": "Sursa spune că testările vor fi efectuate pentru conducătorii auto implicați, ceea ce e corect, dar atribuirea către poliție lipsește; fraza e prezentată ca fapt, nu atribuită."
+    },
+    {
+     "fragment": "Sursa nu spune cauza accidentului.",
+     "problema": "Formulare redactată din perspectiva articolului față de „sursă”; ar trebui atribuită explicit, de exemplu „Cauza accidentului nu a fost precizată”."
+    },
+    {
+     "fragment": "potrivit Se întâmplă în Vâlcea",
+     "problema": "Singura sursă este presa locală (T2), nu un document oficial. Ghidul cere ca astfel de articole să treacă pe la redactor și să se verifice dacă există un comunicat oficial (IPJ Vâlcea / ISU)."
+    },
+    {
+     "fragment": "Polițiștii au început cercetări",
+     "problema": "Subiect de accident rutier cu posibile cercetări și testări pentru alcool; sensibil, dar nu sunt numite persoane."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul este în mare parte fidel sursei, dar are mici derogări: „s-au ciocnit” și „luni” nu reies din sursă. În plus, singura sursă e un ziar local (T2), ceea ce obligă la trecerea pe la redactor conform ghidului."
+  },
+  "scris": "2026-12-16T01:29:22+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
