@@ -1,9 +1,37 @@
 {
-  "updated_local": "2026-12-16T07:58:07+02:00",
+  "updated_local": "2026-12-16T11:58:54+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "budesti-centru-varstnici-ruda-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Budești: centrul pentru vârstnici din satul Ruda, făcut cu bani PNRR, funcționează de două luni",
+      "dek": "Investiția de 6,2 milioane de lei oferă servicii de recuperare și îngrijire pentru persoanele în vârstă din comună, potrivit Radio România Oltenia Craiova.",
+      "paragraphs": [
+        "În satul Ruda din comuna Budești a fost amenajat un centru destinat vârstnicilor. Investiția s-a ridicat la 6,2 milioane de lei și a fost făcută cu finanțare din Planul Național de Redresare și Reziliență, potrivit Radio România Oltenia Craiova.",
+        "Centrul oferă servicii de recuperare, îngrijire și sprijin pentru persoanele în vârstă din comună.",
+        "La momentul prezentării investiției, centrul funcționa deja de aproximativ două luni."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia Craiova — articolul din 16 decembrie",
+          "url": "https://www.radiooltenia.ro/un-centru-pentru-recuperarea-si-ingrijirea-varstnicilor-functioneaza-la-budesti-in-valcea/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000045,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/budesti-centru-varstnici-ruda-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-16T11:58:54+02:00",
+      "image_cautat": "2026-12-16"
+    },
     {
       "id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
       "section": "COMUNITATE",
@@ -409,9 +437,9 @@
       "priority": 2000033,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dragasani-viceprimar-ales-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:45:52+02:00",
       "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
@@ -5214,6 +5242,7 @@
     }
   ],
   "current_story_ids": [
+    "budesti-centru-varstnici-ruda-decembrie-2026",
     "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
     "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
@@ -5224,10 +5253,10 @@
     "sirineasa-taxe-impozite-2027-decembrie-2026",
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
     "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
-    "stanesti-incendiu-casa-decembrie-2026",
-    "dragasani-viceprimar-ales-decembrie-2026"
+    "stanesti-incendiu-casa-decembrie-2026"
   ],
   "archive_story_ids": [
+    "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
     "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
     "galicea-impozite-locale-2027-decembrie-2026",
