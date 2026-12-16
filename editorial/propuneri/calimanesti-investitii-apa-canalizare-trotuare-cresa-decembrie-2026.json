@@ -1,73 +1,72 @@
 {
- "articol": {
-  "id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
-  "section": "ADMINISTRAȚIE",
-  "headline": "Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe",
-  "dek": "Primarul Florinel Constantinescu a prezentat trei investiții în derulare în stațiune: utilități, trotuare în Seaca și o creșă pe strada Serei.",
-  "paragraphs": [
-   "Primarul orașului Călimănești, Florinel Constantinescu, a prezentat situația a trei investiții aflate în derulare: rețelele de apă și canalizare, trotuarele din Seaca și o creșă pe strada Serei.",
-   "La rețelele de apă și canalizare, lucrările au ajuns la limita de sud a stațiunii, la granița cu comuna Bujoreni. Potrivit primarului, proiectul vizează extinderea și reabilitarea rețelelor în toate localitățile componente ale orașului.",
-   "Trotuarele sunt extinse și modernizate pe toată lungimea localității Seaca. Obiectivul proiectului este îmbunătățirea condițiilor de circulație pentru pietoni.",
-   "Pe strada Serei se construiește o creșă cu o suprafață construită de 1.765,82 metri pătrați, pentru șapte grupe de copii. Clădirea va avea camere de joacă, dormitoare, spălătorie, bucătărie, sală multifuncțională, cabinet medical și spații administrative.",
-   "Sursa nu precizează valoarea investițiilor și nici termenele de finalizare. Informațiile sunt preluate din presa locală, potrivit Se întâmplă în Vâlcea."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre investițiile din Călimănești",
-    "url": "https://seintamplainvalcea.ro/2026/12/16/foto-trei-investitii-in-derulare-la-calimanesti-retele-de-apa-si-canalizare-trotuare-si-o-cresa-cu-sapte-grupe/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "La Călimănești sunt în derulare trei investiții: extinderea rețelelor de apă și canalizare, trotuare în Seaca și o creșă cu șapte grupe pe strada Serei. Detaliile au fost prezentate de primarul Florinel Constantinescu.",
-  "instagram": "Primarul din Călimănești, Florinel Constantinescu, a prezentat trei investiții în derulare. Lucrările la apă și canalizare au ajuns la limita de sud a stațiunii. În Seaca se fac trotuare, iar pe strada Serei se construiește o creșă cu șapte grupe. Link în bio. #valcea #calimanesti"
- },
- "redactie": {
-  "element_id": "1e475b315b03",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/16/foto-trei-investitii-in-derulare-la-calimanesti-retele-de-apa-si-canalizare-trotuare-si-o-cresa-cu-sapte-grupe/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "serviciu",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe",
-     "problema": "Titlul are 74 de caractere, deci respectă limita de 50–90. Nu este o problemă de formă."
-    },
-    {
-     "fragment": "Sursa nu precizează valoarea investițiilor și nici termenele de finalizare. Informațiile sunt preluate din presa locală, potrivit Se întâmplă în Vâlcea.",
-     "problema": "Formularea este confuză: «Sursa» este chiar articolul din presa locală, nu un document oficial. Ultima propoziție atribuie ambiguu informațiile. Articolul ar trebui să spună clar «potrivit Se întâmplă în Vâlcea» și să explice că datele vin din declarațiile primarului, citate de ziar."
-    },
-    {
-     "fragment": "Potrivit primarului, proiectul vizează extinderea și reabilitarea rețelelor în toate localitățile componente ale orașului.",
-     "problema": "Corect față de sursă, dar articolul nu citează explicit ziarul în corp înainte de ultimul paragraf. Sursa este T2 (presă locală), iar ghidul cere citarea explicită și trecerea pe la redactor."
-    },
-    {
-     "fragment": "Sursa: Se întâmplă în Vâlcea (T2)",
-     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Ghidul (secțiunea 5 și 6) cere ca un asemenea articol să treacă obligatoriu pe la redactor. Articolul privește și un aleș (primarul), dar descrie neutru investiții."
-    },
-    {
-     "fragment": "https://seintamplainvalcea.ro/2026/12/16/...",
-     "problema": "Linkul din articol are data 16 decembrie 2026, iar numele sursei spune «articolul din 16 decembrie». Concordă cu sursa. Nu este o problemă de fapt, dar nu există un document oficial (comunicat al Primăriei Călimănești) pentru verificare."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele (suprafața de 1.765,82 mp, șapte grupe, dotările creșei, limita de sud la Bujoreni, trotuarele din Seaca) corespund sursei, fără cifre sau nume inventate. Singura sursă este presa locală (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor și să citeze explicit ziarul. Atribuirea din ultimul paragraf e ambiguă și ar trebui clarificată."
+  "articol": {
+    "id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe",
+    "dek": "Primarul Florinel Constantinescu a prezentat trei investiții în derulare în stațiune: utilități, trotuare în Seaca și o creșă pe strada Serei.",
+    "paragraphs": [
+      "Primarul orașului Călimănești, Florinel Constantinescu, a prezentat, potrivit Se întâmplă în Vâlcea, situația a trei investiții aflate în derulare: rețelele de apă și canalizare, trotuarele din Seaca și o creșă pe strada Serei.",
+      "La rețelele de apă și canalizare, lucrările au ajuns la limita de sud a stațiunii, la granița cu comuna Bujoreni. Potrivit primarului, proiectul vizează extinderea și reabilitarea rețelelor în toate localitățile componente ale orașului.",
+      "Trotuarele sunt extinse și modernizate pe toată lungimea localității Seaca. Obiectivul proiectului este îmbunătățirea condițiilor de circulație pentru pietoni.",
+      "Pe strada Serei se construiește o creșă cu o suprafață construită de 1.765,82 metri pătrați, pentru șapte grupe de copii. Clădirea va avea camere de joacă, dormitoare, spălătorie, bucătărie, sală multifuncțională, cabinet medical și spații administrative."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre investițiile din Călimănești",
+        "url": "https://seintamplainvalcea.ro/2026/12/16/foto-trei-investitii-in-derulare-la-calimanesti-retele-de-apa-si-canalizare-trotuare-si-o-cresa-cu-sapte-grupe/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-16T13:54:59+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Florinel Constantinescu",
-    "functie": "primarul orașului Călimănești",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": null
+  "social": {
+    "facebook": "La Călimănești sunt în derulare trei investiții: extinderea rețelelor de apă și canalizare, trotuare în Seaca și o creșă cu șapte grupe pe strada Serei. Detaliile au fost prezentate de primarul Florinel Constantinescu.",
+    "instagram": "Primarul din Călimănești, Florinel Constantinescu, a prezentat trei investiții în derulare. Lucrările la apă și canalizare au ajuns la limita de sud a stațiunii. În Seaca se fac trotuare, iar pe strada Serei se construiește o creșă cu șapte grupe. Link în bio. #valcea #calimanesti"
+  },
+  "redactie": {
+    "element_id": "1e475b315b03",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/16/foto-trei-investitii-in-derulare-la-calimanesti-retele-de-apa-si-canalizare-trotuare-si-o-cresa-cu-sapte-grupe/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "serviciu",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe",
+          "problema": "Titlul are 74 de caractere, deci respectă limita de 50–90. Nu este o problemă de formă."
+        },
+        {
+          "fragment": "Sursa nu precizează valoarea investițiilor și nici termenele de finalizare. Informațiile sunt preluate din presa locală, potrivit Se întâmplă în Vâlcea.",
+          "problema": "Formularea este confuză: «Sursa» este chiar articolul din presa locală, nu un document oficial. Ultima propoziție atribuie ambiguu informațiile. Articolul ar trebui să spună clar «potrivit Se întâmplă în Vâlcea» și să explice că datele vin din declarațiile primarului, citate de ziar."
+        },
+        {
+          "fragment": "Potrivit primarului, proiectul vizează extinderea și reabilitarea rețelelor în toate localitățile componente ale orașului.",
+          "problema": "Corect față de sursă, dar articolul nu citează explicit ziarul în corp înainte de ultimul paragraf. Sursa este T2 (presă locală), iar ghidul cere citarea explicită și trecerea pe la redactor."
+        },
+        {
+          "fragment": "Sursa: Se întâmplă în Vâlcea (T2)",
+          "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Ghidul (secțiunea 5 și 6) cere ca un asemenea articol să treacă obligatoriu pe la redactor. Articolul privește și un aleș (primarul), dar descrie neutru investiții."
+        },
+        {
+          "fragment": "https://seintamplainvalcea.ro/2026/12/16/...",
+          "problema": "Linkul din articol are data 16 decembrie 2026, iar numele sursei spune «articolul din 16 decembrie». Concordă cu sursa. Nu este o problemă de fapt, dar nu există un document oficial (comunicat al Primăriei Călimănești) pentru verificare."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele (suprafața de 1.765,82 mp, șapte grupe, dotările creșei, limita de sud la Bujoreni, trotuarele din Seaca) corespund sursei, fără cifre sau nume inventate. Singura sursă este presa locală (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor și să citeze explicit ziarul. Atribuirea din ultimul paragraf e ambiguă și ar trebui clarificată."
+    },
+    "scris": "2026-12-16T13:54:59+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Florinel Constantinescu",
+        "functie": "primarul orașului Călimănești",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
 }
