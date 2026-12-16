@@ -1,0 +1,83 @@
+{
+  "articol": {
+    "id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
+    "section": "COMUNITATE",
+    "headline": "Slătioara: program de sărbători cu premieri și baluri, 17 decembrie – 1 ianuarie",
+    "dek": "Primăria Slătioara a anunțat evenimentele de iarnă: vizita lui Moș Crăciun, premierea elevilor, tinerilor și familiilor și trei baluri.",
+    "paragraphs": [
+      "Primăria comunei Slătioara a pregătit un program de evenimente dedicate sărbătorilor de iarnă, potrivit Se întâmplă în Vâlcea. Primele au loc pe 17 decembrie, de la 9:00, când Moș Crăciun îi vizitează pe copiii Grădiniței Slătioara.",
+      "Pe 18 decembrie, la Casa de Cultură, elevii claselor I-VIII susțin un program artistic și primesc cadouri. Tot atunci sunt premiați tinerii care au împlinit 18 ani în acest an, elevii cu primele trei medii la Evaluarea Națională 2026 și un elev cu rezultate deosebite la concursurile județene.",
+      "Pe 21 decembrie, de la 9:00, la sediul primăriei sunt premiate cuplurile căsătorite în 2026 și familiile cu copii născuți în acest an. De la 10:00 sunt sărbătorite cuplurile care au împlinit 50 de ani de căsătorie.",
+      "Primăria a programat și trei baluri, toate de la 19:00: pe 25 decembrie la Căminul Cultural Mogești, pe 26 decembrie la Căminul Cultural Rugetu și pe 1 ianuarie 2027, tot la Mogești."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 15 decembrie despre programul sărbătorilor de iarnă la Slătioara",
+        "url": "https://seintamplainvalcea.ro/2026/12/15/primaria-slatioara-a-pregatit-programul-sarbatorilor-de-iarna-copiii-tinerii-si-familiile-din-comuna-vor-fi-premiati/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Primăria Slătioara a anunțat programul sărbătorilor de iarnă: vizita lui Moș Crăciun la grădiniță, premieri pentru elevi, tineri și familii și trei baluri, pe 25 și 26 decembrie și 1 ianuarie.",
+    "instagram": "Slătioara are program de sărbători: Moș Crăciun la grădiniță pe 17 decembrie, premieri pentru elevi și familii pe 18 și 21 decembrie și trei baluri la Mogești și Rugetu. Link în bio. #valcea #slatioara"
+  },
+  "redactie": {
+    "element_id": "c8d2f11c9b33",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/15/primaria-slatioara-a-pregatit-programul-sarbatorilor-de-iarna-copiii-tinerii-si-familiile-din-comuna-vor-fi-premiati/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "altul",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Se întâmplă în Vâlcea — articolul din 15 decembrie despre programul sărbătorilor de iarnă la Slătioara",
+          "problema": "Singura sursă este presa locală (T2), nu un document oficial al Primăriei. Conform ghidului, articolul trebuie să treacă pe la redactor, iar sursa trebuie citată explicit în text (de ex. „potrivit Se întâmplă în Vâlcea”)."
+        },
+        {
+          "fragment": "Primăria comunei Slătioara a anunțat programul evenimentelor dedicate sărbătorilor de iarnă.",
+          "problema": "Informația este prezentată ca venind direct de la Primărie, deși textul se bazează pe un articol de presă. Atribuirea către ziar apare doar la final, nu în deschidere."
+        },
+        {
+          "fragment": "Primăria a programat și trei baluri, toate de la 19:00: pe 25 decembrie la Căminul Cultural Mogești, pe 26 decembrie la Căminul Cultural Rugetu și pe 1 ianuarie, tot la Mogești.",
+          "problema": "Sursa nu spune că balurile sunt organizate de Primărie în sens de eveniment oficial plătit, dar formularea e în regulă; problema e că data de 17 decembrie este în trecut/viitor față de data sursei (15 decembrie) fără a fi precizat anul 2027 la 1 ianuarie, iar titlul spune „17–26 decembrie”, deși un bal are loc pe 1 ianuarie, deci intervalul din titlu este incomplet."
+        },
+        {
+          "fragment": "Slătioara: program de sărbători cu premieri și baluri, 17–26 decembrie",
+          "problema": "Titlul indică intervalul 17–26 decembrie, dar programul include și balul din 1 ianuarie; în plus, titlul are sub 50 de caractere ale intervalului recomandat doar dacă se numără strict, iar nu menționează sursa/faptul că provine din presă."
+        },
+        {
+          "fragment": "Informațiile provin din presa locală; sursa nu dă detalii despre prețul de intrare.",
+          "problema": "Sursa nu menționează deloc prețul de intrare; mențiunea sugerează o informație absentă. Atribuirea explicită ar trebui făcută prin numele ziarului, nu printr-o formulare vagă."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele (date, ore, locuri, categorii premiate) corespund sursei, dar singura sursă este presa locală (T2), ceea ce impune trecerea pe la redactor. Titlul omite balul din 1 ianuarie, iar atribuirea către ziar trebuie făcută explicit în text."
+    },
+    "scris": "2026-12-16T01:29:22+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Cristian Sorin Romcescu",
+        "functie": "primarul comunei Slătioara",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": {
+    "titlu": "Bal de Crăciun la Căminul Cultural Mogești",
+    "categorie": "Comunitate",
+    "data": "2026-12-25",
+    "data_sfarsit": "2026-12-25",
+    "ora": "19:00",
+    "loc": "Căminul Cultural Mogești",
+    "localitate": "Slătioara",
+    "pret": "",
+    "bilete_url": "",
+    "organizator": "Primăria Slătioara"
+  }
+}
