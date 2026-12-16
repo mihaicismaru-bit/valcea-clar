@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-16T09:53:09+00:00",
+ "cand": "2026-12-16T13:52:44+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -33,7 +33,7 @@
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -124,7 +124,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 2,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -137,16 +137,16 @@
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 63,
-   "noi": 13,
+   "linkuri": 66,
+   "noi": 15,
    "eroare": ""
   },
   {
    "sursa": "prefectura-valcea",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 99,
    "noi": 0,
-   "eroare": "RuntimeError: robots.txt nu permite"
+   "eroare": ""
   },
   {
    "sursa": "primaria-baile-olanesti",
