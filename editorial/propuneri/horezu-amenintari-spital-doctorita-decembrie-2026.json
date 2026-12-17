@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "horezu-amenintari-spital-doctorita-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Horezu: poliția cercetează amenințările făcute telefonic la spital",
+  "dek": "Poliția Vâlcea a început cercetările după un apel la Spitalul Horezu, în care o persoană ar fi amenințat o doctoriță și unitatea medicală.",
+  "paragraphs": [
+   "Polițiștii din Vâlcea au început cercetările după ce o persoană a sunat la Spitalul Horezu și a lansat amenințări la adresa unei doctorițe și a unității medicale. Incidentul a fost confirmat de Inspectoratul de Poliție Județean Vâlcea, potrivit Se întâmplă în Vâlcea.",
+   "Potrivit informațiilor din grupul de Facebook „Vocea Horezului”, preluate de sursă, apelul a avut loc marți, 15 decembrie, în jurul orei 21:00. O persoană ar fi sunat cu număr ascuns la telefonul fix al serviciului de urgență din spital. Aceasta ar fi spus că va omorî o doctoriță și că va amplasa apoi o bombă în incinta spitalului.",
+   "Poliția Vâlcea a transmis publicației că au fost demarate cercetările. Sursa nu spune dacă autorul apelului a fost identificat sau dacă o cunoștea pe doctoriță. Nu se știe nici dacă la spital au fost luate măsuri suplimentare de securitate."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre amenințările la Spitalul Horezu",
+    "url": "https://seintamplainvalcea.ro/2026/12/17/grav-o-doctorita-de-la-spitalul-horezu-amenintata-cu-moartea-autorul-apelului-ar-fi-amenintat-si-ca-va-pune-o-bomba-in-spital/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Poliția Vâlcea a început cercetările după un apel la Spitalul Horezu, în care o persoană ar fi amenințat o doctoriță și unitatea medicală. Incidentul a avut loc marți, 15 decembrie, în jurul orei 21:00, potrivit presei locale.",
+  "instagram": "Poliția Vâlcea cercetează un apel făcut marți seara, 15 decembrie, la telefonul de urgență al Spitalului Horezu. Persoana ar fi amenințat o doctoriță și ar fi spus că va amplasa o bombă în spital. Nu se știe încă dacă autorul a fost identificat. Link în bio. #valcea #horezu"
+ },
+ "redactie": {
+  "element_id": "9942e18e02a4",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/17/grav-o-doctorita-de-la-spitalul-horezu-amenintata-cu-moartea-autorul-apelului-ar-fi-amenintat-si-ca-va-pune-o-bomba-in-spital/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Horezu: poliția cercetează amenințările făcute telefonic la spital",
+     "problema": "Titlul are 68 de caractere, deci e în limite. Dar afirmă ca fapt amenințările, deși sursa le atribuie unui grup de Facebook („ar fi”). Poliția a confirmat doar incidentul și începerea cercetărilor. Atribuirea lipsește din titlu."
+    },
+    {
+     "fragment": "Incidentul a fost confirmat de Inspectoratul de Poliție Județean Vâlcea, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Sursa spune că poliția a confirmat „incidentul”, dar detaliile (apel, amenințări cu bombă, ora) vin doar din grupul de Facebook. Formularea poate sugera că poliția a confirmat și conținutul amenințărilor."
+    },
+    {
+     "fragment": "marți, 15 decembrie, în jurul orei 21:00",
+     "problema": "Data și ora provin doar dintr-un grup de Facebook, nu de la poliție. Articolul le prezintă atribuit, dar fără rezerva „ar fi” pentru data și ora incidentului."
+    },
+    {
+     "fragment": "Sursa nu spune dacă autorul apelului a fost identificat sau dacă o cunoștea pe doctoriță.",
+     "problema": "Sursa menționează și lipsa informațiilor despre măsurile de securitate, ceea ce articolul spune separat. Nicio eroare de fond, doar structura diferă."
+    },
+    {
+     "fragment": "sources: Se întâmplă în Vâlcea (T2)",
+     "problema": "Singura sursă este un ziar local (T2), fără document oficial al Poliției. Articolul îl citează explicit, dar subiectul (amenințări, cercetări penale) cere obligatoriu verificarea de către redactor."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Conținutul respectă în mare sursa și rezervele sunt păstrate, iar doctorița nu e numită. Singura sursă e presa locală (T2), iar subiectul e o cercetare penală cu amenințări. Ghidul impune trecerea pe la redactor. Titlul și detaliile din grupul de Facebook ar trebui atribuite mai clar."
+  },
+  "scris": "2026-12-17T17:54:42+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
