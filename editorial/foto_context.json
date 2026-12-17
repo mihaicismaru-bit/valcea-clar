@@ -2,6 +2,154 @@
  "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă.",
  "fotografii": [
   {
+   "id": "nova-luxury-santier",
+   "fisier": "editorial/foto/nova-luxury-santier-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Șantierul Nova Luxury Apartments, Râmnicu Vâlcea",
+   "cuvinte": [
+    "nova luxury"
+   ]
+  },
+  {
+   "id": "raz-tower",
+   "fisier": "editorial/foto/raz-tower-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Raz Tower, Râmnicu Vâlcea",
+   "cuvinte": [
+    "raz tower"
+   ]
+  },
+  {
+   "id": "raul-olanesti-promenada",
+   "fisier": "editorial/foto/raul-olanesti-promenada-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Râul Olănești și promenada, Râmnicu Vâlcea",
+   "cuvinte": [
+    "râul olănești",
+    "râului olănești",
+    "promenada olănești",
+    "promenadei olănești",
+    "albia olănești",
+    "albia râului olănești",
+    "malul olăneștiului",
+    "olăneștiului"
+   ]
+  },
+  {
+   "id": "river-plaza-mall",
+   "fisier": "editorial/foto/river-plaza-mall-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "River Plaza Mall, Râmnicu Vâlcea",
+   "cuvinte": [
+    "river plaza"
+   ]
+  },
+  {
+   "id": "cultura-valcea",
+   "fisier": "editorial/foto/cci-cultura-valcea-intrare-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Direcția Județeană pentru Cultură Vâlcea",
+   "cuvinte": [
+    "direcția județeană pentru cultură vâlcea",
+    "direcției județene pentru cultură vâlcea",
+    "direcția pentru cultură vâlcea",
+    "djc vâlcea"
+   ]
+  },
+  {
+   "id": "cci-valcea",
+   "fisier": "editorial/foto/cci-cultura-valcea-strada-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Camera de Comerț și Industrie Vâlcea",
+   "cuvinte": [
+    "camera de comerț și industrie vâlcea",
+    "camerei de comerț și industrie vâlcea",
+    "camera de comerț vâlcea",
+    "camerei de comerț vâlcea",
+    "cci vâlcea"
+   ]
+  },
+  {
+   "id": "ajpis-valcea",
+   "fisier": "editorial/foto/ajpis-valcea-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Agenția Județeană pentru Plăți și Inspecție Socială Vâlcea",
+   "cuvinte": [
+    "ajpis vâlcea",
+    "ajpis",
+    "plăți și inspecție socială"
+   ]
+  },
+  {
+   "id": "tribunalul-valcea",
+   "fisier": "editorial/foto/tribunalul-valcea-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Palatul de Justiție, Tribunalul Vâlcea",
+   "cuvinte": [
+    "tribunalul vâlcea",
+    "tribunalului vâlcea",
+    "palatul de justiție",
+    "judecătoria râmnicu vâlcea",
+    "judecătoriei râmnicu vâlcea"
+   ]
+  },
+  {
+   "id": "consiliul-judetean-prefectura-valcea",
+   "fisier": "editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea",
+   "cuvinte": [
+    "consiliul județean vâlcea",
+    "consiliului județean vâlcea",
+    "cj vâlcea",
+    "prefectura vâlcea",
+    "prefecturii vâlcea",
+    "instituția prefectului",
+    "instituției prefectului",
+    "prefectul județului vâlcea",
+    "prefectul vâlcii",
+    "președintele consiliului județean"
+   ]
+  },
+  {
+   "id": "primaria-rmv",
+   "fisier": "editorial/foto/primaria-rmv-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Primăria Râmnicu Vâlcea",
+   "cuvinte": [
+    "primăria râmnicu vâlcea",
+    "primăriei râmnicu vâlcea",
+    "primăria municipiului râmnicu vâlcea",
+    "primăriei municipiului râmnicu vâlcea",
+    "primăria râmnicu",
+    "primăriei râmnicu",
+    "consiliul local râmnicu vâlcea",
+    "consiliului local râmnicu vâlcea",
+    "primarul municipiului râmnicu vâlcea",
+    "primarul râmnicului"
+   ]
+  },
+  {
    "id": "stadion-municipal-rmv",
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal.jpg",
