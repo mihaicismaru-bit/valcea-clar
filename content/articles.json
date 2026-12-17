@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-17T10:09:55+02:00",
+  "updated_local": "2026-12-17T11:57:29+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Călimănești: două proiecte de hotărâre, adăugate pe ordinea de zi a ședinței din 22 decembrie",
+      "dek": "Primăria Călimănești a completat ordinea de zi a ședinței ordinare a Consiliului Local din 22 decembrie cu două proiecte, pentru spații publice și pentru trotuare.",
+      "paragraphs": [
+        "Primăria Orașului Călimănești a publicat pe 17 decembrie o completare a ordinii de zi pentru ședința ordinară a Consiliului Local din 22 decembrie 2026.",
+        "Sunt atașate două proiecte de hotărâre. PH nr. 127 privește aprobarea documentației tehnico-economice, faza Proiect Tehnic, și a indicatorilor tehnico-economici pentru proiectul „Îmbunătățirea mediului urban în orașul Călimănești prin investiții în spațiile destinate utilizării publice, județul Vâlcea”.",
+        "PH nr. 128 are același obiect, pentru proiectul „Îmbunătățirea mediului urban în orașul Călimănești prin extinderea și modernizarea trotuarelor, fluidizarea circulației pietonale, județul Vâlcea”.",
+        "Anunțul primăriei nu precizează valorile investițiilor, ora ședinței sau locul desfășurării. Documentele proiectelor de hotărâre pot fi descărcate de pe pagina Primăriei."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Călimănești — completare ordine de zi, ședința ordinară din 22 decembrie",
+          "url": "https://primaria-calimanesti.ro/consiliul-local/convocari/22580-completare-ordine-de-zi-sedinta-ordinara-a-consiliului-local-calimanesti-din-data-de-22-12-2026.html",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000050,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-17T11:57:29+02:00",
+      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -414,9 +454,9 @@
       "priority": 2000038,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:46:34+02:00",
       "image_cautat": "2026-12-15"
     },
@@ -5393,6 +5433,7 @@
     }
   ],
   "current_story_ids": [
+    "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
     "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
     "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
     "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
@@ -5403,10 +5444,10 @@
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
     "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
-    "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
-    "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026"
+    "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
     "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
