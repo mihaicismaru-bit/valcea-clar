@@ -1,0 +1,57 @@
+{
+ "articol": {
+  "id": "horezu-incendiu-autoturism-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Horezu: un autoturism a luat foc, pompierii au intervenit rapid",
+  "dek": "Un incendiu a izbucnit joi seara la un autoturism din Horezu. Nu au fost victime, iar cauza nu a fost comunicată.",
+  "paragraphs": [
+   "Un incendiu a izbucnit în seara zilei de 17 decembrie la un autoturism, în localitatea Horezu, potrivit Se întâmplă în Vâlcea. Pompierii militari vâlceni au intervenit cu o autospecială de stingere cu apă și spumă.",
+   "Flăcările s-au manifestat la nivelul compartimentului motor. Incendiul a fost lichidat în scurt timp de echipajul de intervenție.",
+   "Nu au fost înregistrate victime. Cauza izbucnirii incendiului nu a fost comunicată."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul „FOTO – Autoturism cuprins de flăcări la Horezu. Pompierii au intervenit rapid”",
+    "url": "https://seintamplainvalcea.ro/2026/12/17/foto-autoturism-cuprins-de-flacari-la-horezu-pompierii-au-intervenit-rapid/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Un autoturism a luat foc joi seara la Horezu. Pompierii militari au intervenit cu o autospecială și au stins rapid incendiul, potrivit Se întâmplă în Vâlcea. Nu au fost victime.",
+  "instagram": "Un autoturism a luat foc joi seara la Horezu, în zona compartimentului motor. Pompierii militari au intervenit cu o autospecială de stingere cu apă și spumă și au lichidat incendiul în scurt timp. Nu au fost victime, iar cauza nu a fost comunicată. Link în bio. #valcea #horezu"
+ },
+ "redactie": {
+  "element_id": "3bd16beb113a",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/17/foto-autoturism-cuprins-de-flacari-la-horezu-pompierii-au-intervenit-rapid/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Un incendiu a izbucnit joi seara la un autoturism din Horezu.",
+     "problema": "Ziua săptămânii „joi” nu apare în sursă. Sursa spune doar „în această seară”, iar data de 17 decembrie 2026 reiese doar din pagină, nu din text."
+    },
+    {
+     "fragment": "pompierii au intervenit rapid",
+     "problema": "Titlul preia formularea din titlul sursei. Sursa spune doar că incendiul a fost lichidat „în scurt timp”, deci „rapid” e o apreciere neatribuită. Titlul nu respectă nici lungimea de 50–90 de caractere cerută de ghid."
+    },
+    {
+     "fragment": "potrivit Se întâmplă în Vâlcea",
+     "problema": "Sursa unică este o publicație de presă locală (T2), nu un document oficial. Ghidul cere ca articolul să treacă prin redactor și să citeze explicit ziarul. Sursa nu menționează ISU Vâlcea, iar articolul nu spune că informația nu a fost confirmată de o sursă oficială."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul respectă în mare faptele din sursă (locul, autospeciala, compartimentul motor, lipsa victimelor, cauza necomunicată). Are însă mici abateri: „joi” este adăugat și „rapid” este neatribuit. În plus, sursa este un ziar local (T2), iar conform ghidului asemenea articole trec obligatoriu pe la redactor."
+  },
+  "scris": "2026-12-17T18:37:28+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
