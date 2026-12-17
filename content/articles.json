@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-12-17T11:58:19+02:00",
+  "updated_local": "2026-12-17T15:56:50+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Apavil dezminte zvonul unei noi avarii pe conducta Hobas Dn 600",
+      "dek": "Potrivit Apavil, alimentarea cu apă nu este afectată și furnizarea nu va fi sistată. Compania spune că intervenția în teren este punctuală.",
+      "paragraphs": [
+        "Apavil dezminte informațiile apărute pe Facebook, potrivit cărora ar fi apărut o nouă avarie majoră în același punct de pe conducta principală de transport Hobas Dn 600. Societatea spune, într-un comunicat de presă, că informațiile sunt false și pot crea panică nejustificată.",
+        "Potrivit Apavil, alimentarea cu apă nu este afectată, iar toți locuitorii primesc în continuare apă potabilă la parametri normali. Intervenția necesară în teren este punctuală și tehnică. Ea nu afectează continuitatea serviciului și nu cere oprirea apei.",
+        "Compania spune că echipele sale sunt mobilizate și vor remedia situația tehnică semnalată „în cel mai scurt timp posibil”, fără disconfort pentru abonați. Comunicatul nu spune când se încheie lucrarea.",
+        "Apavil cere cetățenilor și jurnaliștilor să se informeze din surse oficiale: site-ul apavil.ro sau Dispeceratul, la telefon 0350 802 160 sau 0350 801 901."
+      ],
+      "sources": [
+        {
+          "name": "Apavil — comunicatul de presă privind dezmințirea informațiilor despre conducta Hobas Dn 600",
+          "url": "https://apavil.ro/?p=8775",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000052,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-apavil-dezmintire-conducta-hobas-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-17T15:56:50+02:00",
+      "image_cautat": "2026-12-17"
+    },
     {
       "id": "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
       "section": "URGENȚE",
@@ -413,9 +442,9 @@
       "priority": 2000040,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T19:58:06+02:00",
       "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
@@ -5472,6 +5501,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
     "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
     "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
     "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
@@ -5482,10 +5512,10 @@
     "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
     "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
-    "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
-    "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026"
+    "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026"
   ],
   "archive_story_ids": [
+    "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
