@@ -1,9 +1,40 @@
 {
-  "updated_local": "2026-12-16T16:31:16+02:00",
+  "updated_local": "2026-12-17T10:09:29+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
+      "section": "ENERGIE",
+      "headline": "CCR validează legea decarbonizării; CET Govora nu poate reporni automat",
+      "dek": "Curtea Constituțională a respins miercuri sesizarea privind legea decarbonizării. Legea permite autorizarea unor capacități pe cărbune, dar, potrivit Se întâmplă în Vâlcea, nu reactivează licențele CET Govora.",
+      "paragraphs": [
+        "Curtea Constituțională a României a respins miercuri, 16 decembrie, sesizarea președintelui Nicușor Dan asupra legii care modifică legislația privind decarbonizarea sectorului energetic. Potrivit Se întâmplă în Vâlcea, decizia readuce în discuție situația CET Govora.",
+        "Legea permite, în anumite condiții, autorizarea unor capacități pe lignit și huilă pentru securitate națională, situații de urgență și rezerve strategice. Autorizarea cere avizul conform al CSAT, emis în maximum 30 de zile calendaristice de la solicitare.",
+        "Legea prevede ca retragerea din exploatare a centralelor pe cărbune să fie condiționată de punerea efectivă în funcțiune a unor capacități de înlocuire. Pentru centralele care furnizează căldură populației sau abur industriei, trebuie asigurată și continuitatea acestor servicii.",
+        "Potrivit Se întâmplă în Vâlcea, decizia nu înseamnă că CET Govora poate reporni imediat instalațiile. Publicația arată că noua lege nu reactivează automat licențele retrase, iar OUG nr. 20/2026 interzice emiterea, reînnoirea și prelungirea licențelor pentru asemenea capacități, așa că ar putea fi necesare modificări legislative.",
+        "Potrivit aceleiași publicații, nu este clar dacă autoritățile județene mai iau în calcul varianta cărbunelui. Președintele CJ Vâlcea, Constantin Rădulescu, a declarat de mai multe ori că ar dori să mențină vechiul CET ca variantă de backup.",
+        "Publicația notează că autoritățile ar avea de lămurit starea instalațiilor, costul repornirii și dacă vor cere includerea centralei într-un program național de rezervă."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre decizia CCR și CET Govora",
+          "url": "https://seintamplainvalcea.ro/2026/12/16/ccr-deschide-calea-revenirii-la-carbune-din-ratiuni-de-securitate-nationala-la-valcea-mai-are-cet-govora-o-sansa/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000048,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-17T10:09:29+02:00",
+      "image_cautat": "2026-12-17"
+    },
     {
       "id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -409,9 +440,9 @@
       "priority": 2000036,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-termoficare-10-milioane-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:46:34+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -5322,6 +5353,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
     "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
     "bujoreni-cadastru-finalizat-decembrie-2026",
     "budesti-centru-varstnici-ruda-decembrie-2026",
@@ -5332,10 +5364,10 @@
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
-    "sirineasa-taxe-impozite-2027-decembrie-2026",
-    "ramnicu-valcea-termoficare-10-milioane-decembrie-2026"
+    "sirineasa-taxe-impozite-2027-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
     "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
     "stanesti-incendiu-casa-decembrie-2026",
     "dragasani-viceprimar-ales-decembrie-2026",
