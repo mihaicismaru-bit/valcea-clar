@@ -83,6 +83,29 @@ class TestFotoArticole(unittest.TestCase):
         self.assertEqual(art['image_caption'], 'Fotografie pusă la dispoziție de CS Vâlcea 1924.')
         self.assertFalse(art['image_contextual_archive'])
 
+    def test_poza_proprie_de_context_se_serveste_din_repo(self):
+        import social_vizual as sv
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'editorial' / 'foto').mkdir(parents=True)
+            (root / 'editorial' / 'foto' / 'tribunal.jpg').write_bytes(b'\xff\xd8\xff' + b'0' * 100)
+            bib = root / 'foto_context.json'
+            bib.write_text(json.dumps({'fotografii': [
+                {'id': 'oras', 'url': 'https://commons.example/oras.jpg', 'credit': 'X', 'an': '2021',
+                 'loc': 'Râmnicu Vâlcea', 'cuvinte': ['râmnicu vâlcea'], 'general': True},
+                {'id': 'tribunal', 'fisier': 'editorial/foto/tribunal.jpg', 'sursa': '', 'credit': 'Foto: Vâlcea Clar',
+                 'an': '2026', 'loc': 'Tribunalul Vâlcea', 'cuvinte': ['tribunalul vâlcea']},
+            ]}), encoding='utf-8')
+            art = {'headline': 'Tribunalul Vâlcea a amânat procesul', 'dek': 'Dosarul din Râmnicu Vâlcea'}
+            def descarca(url, *a):
+                raise AssertionError('nu trebuie descărcat nimic')
+            with mock.patch.object(sv, 'ROOT', root), mock.patch.object(sv, '_imagine_buna', return_value=True):
+                _, meta = sv.foto_context(art, descarca, bib)
+        url = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/tribunal.jpg'
+        self.assertEqual(meta['url_imagine'], url)
+        self.assertEqual(meta['sursa'], url)
+        self.assertEqual(meta['marcaj'], 'FOTO DE CONTEXT · Tribunalul Vâlcea, 2026')
+
     def test_sursele_facebook_nu_se_colecteaza(self):
         surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
         club = [s for s in surse['sources'] if s['id'].startswith('cs-valcea-1924')]

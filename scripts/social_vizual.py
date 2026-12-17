@@ -147,7 +147,9 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT)
         except Exception:
             continue
         if _imagine_buna(date):
-            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa', f.get('url', '')), 'url_imagine': f.get('url', ''),
+            # Pozele proprii (fisier) se servesc din repo, ca site-ul să le poată descărca.
+            url = RAW + f['fisier'] if f.get('fisier') else f.get('url', '')
+            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or url, 'url_imagine': url,
                           'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
     return None
 
