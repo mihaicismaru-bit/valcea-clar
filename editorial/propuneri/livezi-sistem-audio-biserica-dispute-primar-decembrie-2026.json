@@ -1,0 +1,93 @@
+{
+ "articol": {
+  "id": "livezi-sistem-audio-biserica-dispute-primar-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Livezi: dispută între primar și viceprimar pe tema sistemului audio al bisericii",
+  "dek": "Viceprimarul spune că primarul a cerut demontarea unui sistem audio donat bisericii din Livezi. Primarul nu și-a prezentat încă punctul de vedere.",
+  "paragraphs": [
+   "Un sistem audio cu difuzoare exterioare, donat bisericii din comuna Livezi, a ajuns subiect de dispută între administrația locală și credincioși. Potrivit Se întâmplă în Vâlcea, primarul Ștefan Verdeș ar fi cerut demontarea lui, motivând că îl deranjează.",
+   "Situația a fost semnalată public de viceprimarul Flavius Șorici. El a spus că donația a fost făcută de „oameni cu inimă bună”, iar primarul a dispus demontarea, pe motiv că îl va deranja.",
+   "Sistemul a fost donat de o familie, pentru transmiterea slujbelor și a colindelor către bătrânii care nu mai pot ajunge la biserică. Potrivit sursei, primarul locuiește la aproximativ un kilometru de biserică. Nu se știe dacă a existat vreo sesizare a cetățenilor, vreo măsurătoare a zgomotului sau o dispoziție scrisă.",
+   "Sursa mai scrie că preotul parohiei ar fi fost amenințat cu înlocuirea, pe baza unor informații neconfirmate. Mai mulți localnici contestă măsura și spun că vor să organizeze un protest. Ziarul spune că așteaptă punctele de vedere ale primarului și ale Arhiepiscopiei Râmnicului."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre biserica din Livezi",
+    "url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-scandal-in-jurul-bisericii-de-la-livezi-primarul-ar-fi-cerut-demontarea-sistemului-audio-donat-lacasului-de-cult-localnicii-sunt-nemultumiti/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "La Livezi, viceprimarul spune că primarul ar fi cerut demontarea sistemului audio donat bisericii. Potrivit Se întâmplă în Vâlcea, primarul nu și-a prezentat încă punctul de vedere.",
+  "instagram": "Un sistem audio donat bisericii din Livezi a ajuns subiect de dispută. Viceprimarul spune că primarul ar fi cerut demontarea lui, iar punctul de vedere al primarului nu este încă public. Link în bio. #valcea #livezi"
+ },
+ "redactie": {
+  "element_id": "ac2fd7463c11",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-scandal-in-jurul-bisericii-de-la-livezi-primarul-ar-fi-cerut-demontarea-sistemului-audio-donat-lacasului-de-cult-localnicii-sunt-nemultumiti/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Livezi: dispută între primar și viceprimar pe tema sistemului audio al bisericii",
+     "problema": "Titlul prezintă ca fapt o dispută între primar și viceprimar. Sursa spune că primarul „ar fi cerut” demontarea, pe baza afirmațiilor viceprimarului. Nu există punctul de vedere al primarului. Titlul are și doar 80 de caractere, dar nu atribuie informația."
+    },
+    {
+     "fragment": "a ajuns subiect de dispută între administrația locală și credincioși",
+     "problema": "Sursa spune același lucru, dar articolul nu menționează că „disputa” se bazează pe relatarea unei singure părți. Credincioșii sunt reprezentați doar prin reacții de pe rețelele de socializare."
+    },
+    {
+     "fragment": "primarul Ștefan Verdeș ar fi cerut demontarea lui, motivând că îl deranjează",
+     "problema": "Numele primarului este o persoană publică, deci e permis. Subiectul privește însă politica și aleși, ceea ce obligă la trecerea prin redactor."
+    },
+    {
+     "fragment": "El a spus că donația a fost făcută de „oameni cu inimă bună”, iar primarul a dispus demontarea, pe motiv că îl va deranja.",
+     "problema": "Afirmația este prezentată ca relatare directă a viceprimarului („a dispus”), în timp ce în paragraful anterior era condițional („ar fi cerut”). Inconsecvență în atribuire, iar afirmația viceprimarului nu e confirmată."
+    },
+    {
+     "fragment": "Sursa mai scrie că preotul parohiei ar fi fost amenințat cu înlocuirea, pe baza unor informații neconfirmate.",
+     "problema": "Afirmație gravă despre presiuni asupra unui preot, bazată pe „informații primite” fără sursă identificabilă. Articolul nu îl numește pe preot, ceea ce e corect, dar subiectul e sensibil și sursa e un ziar (T2) fără document oficial."
+    },
+    {
+     "fragment": "Mai mulți localnici contestă măsura și spun că vor să organizeze un protest.",
+     "problema": "Sursa spune că localnicii reacționează pe rețelele de socializare și își exprimă intenția de a organiza un protest. Articolul omite că reacțiile sunt de pe rețele de socializare, iar numărul și identitatea lor nu sunt verificabile."
+    },
+    {
+     "fragment": "Ziarul spune că așteaptă punctele de vedere ale primarului și ale Arhiepiscopiei Râmnicului.",
+     "problema": "Corect în fond, dar articolul nu spune explicit că primarul și Arhiepiscopia nu au fost contactate sau nu au răspuns în sursă. Dek-ul spune că primarul „nu și-a prezentat încă punctul de vedere”, ceea ce nu reiese explicit din sursă."
+    },
+    {
+     "fragment": "Viceprimarul spune că primarul a cerut demontarea unui sistem audio donat bisericii din Livezi.",
+     "problema": "În dek, afirmația viceprimarului e prezentată fără condițional, deși sursa folosește „ar fi cerut”. Sursa nu confirmă independent cererea."
+    },
+    {
+     "fragment": "sources: Se întâmplă în Vâlcea (T2)",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Ghidul cere citarea explicită („potrivit…”) și trecerea pe la redactor, iar fluxul automat nu poate publica singur."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul se bazează doar pe un ziar local (T2) și privește un ales local și presiuni asupra unui preot, deci trebuie să treacă pe la redactor. Atribuirea e inconsecventă, de la „ar fi cerut” la „a dispus”, iar titlul și dek-ul prezintă ca fapt o dispută cu o singură parte. Nu există puncte de vedere ale primarului sau ale Arhiepiscopiei, iar acuzațiile despre preot sunt neconfirmate. Articolul trebuie reformulat cu atribuire clară și revizuit de redactor."
+  },
+  "scris": "2026-12-17T11:52:57+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Ștefan Verdeș",
+    "functie": "primarul comunei Livezi",
+    "partid": ""
+   },
+   {
+    "nume": "Flavius Șorici",
+    "functie": "viceprimarul comunei Livezi",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
