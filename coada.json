@@ -7947,7 +7947,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "7ed91d3c2119",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "2",
+   "motiv": "Subiect nou, nu e acoperit de titlurile publicate: decizia CCR despre cărbune și întrebarea privind CET Govora din Râmnicu Vâlcea. Sursă T2, deci trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/156"
  },
  {
   "id": "8e8f55476c58",
@@ -7959,7 +7968,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8e8f55476c58",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Program național al Patriarhiei pentru pomenirea eroilor din 1989, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "115ba055e2aa",
@@ -7971,7 +7988,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "115ba055e2aa",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Șezătoarea din comuna Lelești ține de județul Gorj, nu de Vâlcea."
+  }
  },
  {
   "id": "9ed118f5cff3",
@@ -7983,7 +8008,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9ed118f5cff3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziția de la Cula Glogovenilor se află în județul Gorj, nu în Vâlcea."
+  }
  },
  {
   "id": "be48e947fc9f",
@@ -7995,7 +8028,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "be48e947fc9f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție despre Brâncuși și Lizica Codreanu la Londra, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "daf7b2dc53df",
@@ -8007,7 +8048,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "daf7b2dc53df",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Poziție națională a Institutului de Lingvistică, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "ed5765eb9ce3",
@@ -8019,6 +8068,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T00:57:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ed5765eb9ce3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Acreditare pentru un centru de simulare din Târgu Mureș, fără legătură cu județul Vâlcea."
+  }
  }
 ]
