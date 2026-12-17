@@ -1,0 +1,44 @@
+name: Vocile Vâlcii — Reel
+
+# Publică la cerere un clip pregătit din editorial/vocile/<id>.json ca Reel pe
+# Facebook și Instagram Vâlcea Clar. Un clip se publică o singură dată
+# (evidența: vocile.json pe redactie-stare).
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Id-ul clipului (editorial/vocile/<id>.json)'
+        required: true
+
+concurrency:
+  group: valcea-clar-redactie-reels
+  cancel-in-progress: false
+
+jobs:
+  publica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Deschide ramura de stare
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+          git -C stare config user.name 'valcea-clar-bot'
+          git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
+      - name: Publică Reel-ul
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          CLIP_ID: ${{ inputs.id }}
+        run: python3 scripts/vocile.py --id "$CLIP_ID" --stare stare
+      - name: Salvează evidența
+        if: always()
+        run: |
+          if [ -d stare ]; then bash scripts/salveaza_stare.sh stare "vocile"; fi

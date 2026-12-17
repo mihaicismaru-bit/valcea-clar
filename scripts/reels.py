@@ -150,6 +150,8 @@ def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, l
         if stare.get('video_status') == 'error':
             raise RuntimeError('Facebook nu a procesat videoclipul')
         dormi(10)
+    if not link:  # clipurile Vocile Vâlcii nu au articol
+        return video_id
     try:
         social.graph('POST', f'{video_id}/comments', token, message=f'Articolul complet: {link}' if '/stiri/' in link else f'Toate știrile: {link}')
     except RuntimeError as err:
