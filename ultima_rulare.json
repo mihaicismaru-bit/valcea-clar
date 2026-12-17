@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-17T17:52:40+00:00",
+ "cand": "2026-12-17T21:15:57+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -53,7 +53,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 70,
+   "linkuri": 72,
    "noi": 0,
    "eroare": ""
   },
@@ -80,10 +80,10 @@
   },
   {
    "sursa": "teatrul-anton-pann",
-   "http": 500,
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 86,
    "noi": 0,
-   "eroare": "HTTP 500"
+   "eroare": ""
   },
   {
    "sursa": "scm-program",
@@ -96,7 +96,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 40,
-   "noi": 0,
+   "noi": 9,
    "eroare": ""
   },
   {
@@ -138,7 +138,7 @@
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 66,
-   "noi": 1,
+   "noi": 13,
    "eroare": ""
   },
   {
