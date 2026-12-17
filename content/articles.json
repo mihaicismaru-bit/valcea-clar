@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-17T11:57:29+02:00",
+  "updated_local": "2026-12-17T11:58:19+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "DN 7, Cotmeana: autocisternă cu etanol răsturnată spre Pitești",
+      "dek": "Accidentul a avut loc pe DN 7, în județul Argeș, între Râmnicu Vâlcea și Pitești. Potrivit Se întâmplă în Vâlcea, nu au fost identificate victime.",
+      "paragraphs": [
+        "O autocisternă încărcată cu etanol s-a răsturnat pe 17 decembrie pe DN 7, pe raza comunei Cotmeana din județul Argeș, pe tronsonul dintre Râmnicu Vâlcea și Pitești, potrivit publicației locale Se întâmplă în Vâlcea, care citează primele informații.",
+        "Potrivit aceleiași surse, la fața locului intervin pompierii cu două autospeciale de stingere, un echipaj specializat în intervenții la incidente chimice, biologice, radiologice și nucleare (CBRN), o autospecială de descarcerare și o ambulanță SMURD de prim ajutor calificat.",
+        "Conform primelor informații, nu au fost identificate victime. Sursa nu precizează dacă circulația pe DN 7 este restricționată, cauza accidentului și nici dacă etanolul s-a scurs."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre autocisterna răsturnată pe DN 7",
+          "url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-autocisterna-incarcata-cu-etanol-rasturnata-pe-dn-7-intre-ramnicu-valcea-si-pitesti/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-dn7-cotmeana-autocisterna-etanol-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000051,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dn7-cotmeana-autocisterna-etanol-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-17T11:58:19+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -413,9 +452,9 @@
       "priority": 2000039,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T15:57:01+02:00",
       "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
@@ -5433,6 +5472,7 @@
     }
   ],
   "current_story_ids": [
+    "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
     "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
     "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
     "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
@@ -5443,10 +5483,10 @@
     "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
     "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
-    "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
-    "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026"
+    "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026"
   ],
   "archive_story_ids": [
+    "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
     "sirineasa-taxe-impozite-2027-decembrie-2026",
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
