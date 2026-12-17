@@ -7652,7 +7652,16 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "619b7eb60cc6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Primăria Călimănești (T1) completează ordinea de zi a ședinței consiliului local din 22 decembrie. Util, dar fără grabă; nu e acoperit de titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/158"
  },
  {
   "id": "fffd8a32c411",
@@ -7664,7 +7673,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fffd8a32c411",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert la Craiova, nu din județul Vâlcea; este agendă de evenimente, nu știre."
+  }
  },
  {
   "id": "10b5fa3508c3",
@@ -7676,7 +7693,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "10b5fa3508c3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agendă, nu știre; locul nu este confirmat ca fiind din Vâlcea."
+  }
  },
  {
   "id": "ec3c03e75ca5",
@@ -7688,7 +7713,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ec3c03e75ca5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agenda culturală, nu știre; nu este util ca știre editorială."
+  }
  },
  {
   "id": "51ab343a0c48",
@@ -7700,7 +7733,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "51ab343a0c48",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agenda culturală, nu știre; nu este util ca știre editorială."
+  }
  },
  {
   "id": "ffe32f3e70ed",
@@ -7712,7 +7753,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "ffe32f3e70ed",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Autocisternă cu etanol răsturnată pe DN 7 între Râmnicu Vâlcea și Pitești, cu impact asupra traficului; nu e acoperită de titlurile publicate. Sursă T2, verificare necesară."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/157"
  },
  {
   "id": "58532caeb2dc",
@@ -7724,7 +7774,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "58532caeb2dc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Decizie legislativă națională, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "b8be0ac70eac",
@@ -7736,7 +7794,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b8be0ac70eac",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Protest național al grefierilor, nu privește specific județul Vâlcea."
+  }
  },
  {
   "id": "aaf1a7ac386c",
@@ -7748,7 +7814,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "aaf1a7ac386c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Schimbare națională a procedurii de index la gaze, fără referire la județul Vâlcea."
+  }
  },
  {
   "id": "80e70c79b651",
@@ -7760,7 +7834,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "80e70c79b651",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plăți naționale din programul Anghel Saligny, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "80c8faefb5ba",
@@ -7772,7 +7854,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "80c8faefb5ba",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Deschidere de circulație pe Autostrada Transilvania, în alt județ."
+  }
  },
  {
   "id": "2614e02319ba",
@@ -7784,7 +7874,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2614e02319ba",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol caritabil în Mehedinți, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "091f874a924b",
@@ -7796,7 +7894,16 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "091f874a924b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "1",
+   "motiv": "Urs semnalat în Dăești, Vâlcea, cu mesaj RO-Alert; nu e acoperit de titluri. Util azi pentru locuitori, sursă T2."
+  },
+  "motiv": "Singura sursă este presa regională (Radio Oltenia, T2), nu un comunicat oficial ISU Vâlcea. Ghidul cere ca știrea să fie scrisă din documentul oficial, iar o știre din presă trece pe la redactor, nu se publică automat. Articolul nu spune data exactă a mesajului RO-Alert („la începutul săptămânii”), nici locul exact în care a fost văzut ursul. Fraza despre prezența animalului joi dimineața e neclară. Recomandare: se verifică comunicatul ISU Vâlcea sau mesajul RO-Alert."
  },
  {
   "id": "e8f31f3f36ae",
@@ -7808,7 +7915,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e8f31f3f36ae",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Decizie salarială națională, fără specific pentru județul Vâlcea."
+  }
  },
  {
   "id": "690c1af49d21",
@@ -7820,7 +7935,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "690c1af49d21",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Comuna Bujoreni: 8.202 de imobile, înregistrate gratuit în cadastru"
+  }
  },
  {
   "id": "ea901654b2e5",
@@ -7832,7 +7955,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ea901654b2e5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Colectare de daruri la Târgu Jiu, în Gorj; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "a1c2fe6fdc14",
@@ -7844,7 +7975,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a1c2fe6fdc14",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Comuna Bâlteni se află în Gorj, nu în Vâlcea."
+  }
  },
  {
   "id": "42fb2de23bf2",
@@ -7856,7 +7995,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "42fb2de23bf2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Garanții pentru datoria CE Oltenia, subiect național legat de Gorj; nu are legătură directă cu Vâlcea în text."
+  }
  },
  {
   "id": "97d226b851e8",
@@ -7868,7 +8015,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "97d226b851e8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Contracte de finanțare pentru Oltul, din județul Olt; nu privește Vâlcea."
+  }
  },
  {
   "id": "fd54673930fa",
@@ -7880,7 +8035,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fd54673930fa",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Lucrări pe drumul județean din Olt; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "581b7b14ec5c",
@@ -7892,6 +8055,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "581b7b14ec5c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Prognoză regională pentru Oltenia, fără mențiune specifică Vâlcea; nu e știre locală."
+  }
  }
 ]
