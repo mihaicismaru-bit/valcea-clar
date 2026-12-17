@@ -1,10 +1,9 @@
 {
- "cand": "2026-12-17T09:55:21+00:00",
- "cost_rulare_usd": 0.1039,
- "cost_luna_usd": 2.3921,
+ "cand": "2026-12-17T11:52:57+00:00",
+ "cost_rulare_usd": 0.0904,
+ "cost_luna_usd": 2.4826,
  "jurnal": [
-  "propus: DN 7, Cotmeana: autocisternă cu etanol răsturnată spre Pitești → https://github.com/mihaicismaru-bit/valcea-clar/pull/157",
-  "respins la scriere: https://www.radiooltenia.ro/un-urs-semnalat-in-daesti-a-determinat-emiterea-unui-mesaj-ro-alert/ — Singura sursă este presa regională (Radio Oltenia, T2), nu un comunicat oficial ISU Vâlcea. Ghidul cere ca știrea să fie scrisă din documentul oficial, iar o știre din presă trece pe la redactor, nu se publică automat. Articolul nu spune data exactă a mesajului RO-Alert („la începutul săptămânii”), nici locul exact în care a fost văzut ursul. Fraza despre prezența animalului joi dimineața e neclară. Recomandare: se verifică comunicatul ISU Vâlcea sau mesajul RO-Alert.",
-  "propus: Călimănești: două proiecte tehnice, adăugate pe ordinea de zi a ședinței din 22 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/158"
+  "propus: Livezi: dispută între primar și viceprimar pe tema sistemului audio al bisericii → https://github.com/mihaicismaru-bit/valcea-clar/pull/160",
+  "propus: Râmnicu Vâlcea: concert de colinde la Biblioteca Județeană, joi, de la 18:00 → https://github.com/mihaicismaru-bit/valcea-clar/pull/161"
  ]
 }

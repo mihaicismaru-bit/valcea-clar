@@ -7733,7 +7733,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "6b9bb321f44e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert în Vâlcea, cu dată și loc; nu e acoperit de titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/161"
  },
  {
   "id": "80c414a90944",
@@ -7745,7 +7754,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "80c414a90944",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Turul României 2027 este o competiție națională, fără legătură directă cu județul Vâlcea."
+  }
  },
  {
   "id": "0aec5030b63c",
@@ -7757,7 +7774,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0aec5030b63c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Program de funcționare a patinoarului în perioada sărbătorilor, util pentru cititori din Râmnicu Vâlcea."
+  }
  },
  {
   "id": "bf6687316c8c",
@@ -7769,7 +7794,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bf6687316c8c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Tranzacție de afaceri între companii private, fără interes local clar pentru Vâlcea."
+  }
  },
  {
   "id": "788fd93685d5",
@@ -7781,7 +7814,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "788fd93685d5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert de Crăciun la Casa de Cultură a Sindicatelor din Râmnicu Vâlcea, cu dată și oră."
+  }
  },
  {
   "id": "ebabb156ddcf",
@@ -7793,7 +7834,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ebabb156ddcf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Reclamă comercială pentru un showroom auto."
+  }
  },
  {
   "id": "0da1262ca9f6",
@@ -7805,7 +7854,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0da1262ca9f6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concurs pentru angajare, fără interes editorial clar pentru cititori."
+  }
  },
  {
   "id": "d2aaf1ed646c",
@@ -7817,7 +7874,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d2aaf1ed646c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Caravana Colindelor ajunge marți la Catedrala Ostroveni."
+  }
  },
  {
   "id": "a1f9d671f6e7",
@@ -7829,7 +7894,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a1f9d671f6e7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Perișani și Mlăceni: Apavil depune documentația pentru autorizarea rețelei de apă."
+  }
  },
  {
   "id": "6a05aae33584",
@@ -7841,7 +7914,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a05aae33584",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Lungești: Apavil a depus documentația pentru autorizarea sistemului de apă."
+  }
  },
  {
   "id": "ac2fd7463c11",
@@ -7853,7 +7934,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "ac2fd7463c11",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Conflict local la biserica din Livezi, cu un primar numit; nu e acoperit, dar necesită redactor și verificare."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/160"
  },
  {
   "id": "3b363cc3fba6",
@@ -7865,7 +7955,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3b363cc3fba6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect național despre vânzarea de lemn de foc, fără legătură directă cu Vâlcea."
+  }
  },
  {
   "id": "d6843a6c4e30",
@@ -7877,7 +7975,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d6843a6c4e30",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Vot parlamentar național, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "a2ad39639ba2",
@@ -7889,7 +7995,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a2ad39639ba2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Investiție în Portul Constanța, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "43dbc1c69a10",
@@ -7901,7 +8015,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "43dbc1c69a10",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Propunere legislativă la nivel național, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "44561f8c57f7",
@@ -7913,7 +8035,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "44561f8c57f7",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Subiect național despre amenzi AEP către partide, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "37e3a641472d",
@@ -7925,6 +8055,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "37e3a641472d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Decizie CCR națională despre monumentele istorice, fără legătură specifică cu județul Vâlcea și fără acoperire în titlurile publicate."
+  }
  }
 ]
