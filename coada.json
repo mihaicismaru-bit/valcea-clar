@@ -1,65 +1,5 @@
 [
  {
-  "id": "51aaf0d052e0",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/cnas-propune-schimbarea-formulei-de-decontare-pentru-medicamente-din-sublista-c/",
-  "text": "CNAS propune schimbarea formulei de decontare pentru medicamente din sublista C",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "51aaf0d052e0",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "2",
-   "motiv": "Propunere națională CNAS privind decontarea medicamentelor; afectează pacienți, dar nu e din Vâlcea."
-  }
- },
- {
-  "id": "afb419a6501a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/insp-a-raportat-aproape-73-000-de-infectii-respiratorii-intr-o-saptamana/",
-  "text": "INSP a raportat aproape 73.000 de infecții respiratorii într-o săptămână",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "afb419a6501a",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "2",
-   "motiv": "Date naționale INSP despre infecții respiratorii; util publicului, dar fără legătură specifică cu Vâlcea."
-  }
- },
- {
-  "id": "7e1d922b2c47",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/insp-deschide-un-laborator-pentru-testarea-produselor-din-tutun/",
-  "text": "INSP deschide un laborator pentru testarea produselor din tutun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7e1d922b2c47",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Laborator INSP pentru tutun, la nivel național; nu privește județul Vâlcea."
-  }
- },
- {
   "id": "ddc3b02ee20b",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -7958,6 +7898,42 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7af9833410cd",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/17/baile-olanesti-respinge-ideea-comasarii-cu-alte-localitati-primarul-vasilache-cere-pastrarea-identitatii-administrative-a-statiunii/",
+  "text": "Băile Olănești respinge ideea comasării cu alte localități. Primarul Vasilache cere păstrarea identității administrative a stațiunii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:52:40+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b48147ea014b",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/17/centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/",
+  "text": "Read More Read more about Centrul Social de Urgență „Ioana” – casă călduroasă pentru 19 persoane fără adăpost",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:52:40+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7d7d6fbd1872",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/noul-serial-harry-potter-debuteaza-de-craciun-cu-doua-episoade/",
+  "text": "Noul serial „Harry Potter” debutează de Crăciun cu două episoade",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:52:40+00:00",
   "stare": "nou"
  }
 ]
