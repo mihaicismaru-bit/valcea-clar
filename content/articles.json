@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-17T15:56:50+02:00",
+  "updated_local": "2026-12-17T15:57:25+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
+      "section": "CULTURĂ",
+      "headline": "Râmnicu Vâlcea: concert de colinde la Biblioteca Județeană, joi, de la 18:00",
+      "dek": "Corul „Euphonia” al Filarmonicii „Ion Dumitrescu” cântă joi, 17 decembrie, la Biblioteca Județeană „Antim Ivireanul” Vâlcea. Intrarea este liberă.",
+      "paragraphs": [
+        "Biblioteca Județeană „Antim Ivireanul” Vâlcea găzduiește joi, 17 decembrie, de la 18:00, concertul „Binecuvântarea colindelor”.",
+        "Pe scenă va urca Corul „Euphonia” al Filarmonicii „Ion Dumitrescu” din Râmnicu Vâlcea. Dirijor este Marian Cristi Stroe.",
+        "Potrivit anunțului publicat de Curierul de Râmnic, intrarea este liberă."
+      ],
+      "sources": [
+        {
+          "name": "Curierul de Râmnic — anunțul din 17 decembrie despre concertul „Binecuvântarea colindelor”",
+          "url": "https://curierulderamnic.ro/2026/12/17/joi-17-decembrie-2026-ora-18-00-la-biblioteca-judeteana-valcea-concert-binecuvantarea-colindelor/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000053,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-17T15:57:25+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
       "section": "UTIL",
@@ -413,9 +452,9 @@
       "priority": 2000041,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-dsvsa-controale-amenzi-alimente-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-15T19:58:06+02:00",
       "image_cautat": "2026-12-15"
     },
@@ -5501,6 +5540,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
     "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
     "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
@@ -5511,10 +5551,10 @@
     "budesti-centru-varstnici-ruda-decembrie-2026",
     "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
     "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
-    "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
-    "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026"
+    "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
