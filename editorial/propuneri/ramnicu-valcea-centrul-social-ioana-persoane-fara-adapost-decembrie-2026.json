@@ -1,0 +1,67 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Râmnicu Vâlcea: Centrul „Ioana” găzduiește 19 persoane fără adăpost",
+  "dek": "Centrul Social de Urgență „Ioana” are 21 de locuri și poate suplimenta paturile. Cetățenii sunt rugați să îndrume persoanele fără adăpost către centru.",
+  "paragraphs": [
+   "Centrul Social de Urgență „Ioana” din Râmnicu Vâlcea găzduiește în prezent 19 persoane fără adăpost, potrivit Opiniei de Vâlcea. Din cauza temperaturilor scăzute, unele persoane au cerut găzduire, iar altele au fost aduse sau îndrumate de echipajele Poliției Locale.",
+   "Structura este administrată de Primăria Râmnicu Vâlcea, prin Direcția de Asistență Socială. Pe lângă cazare și hrană, beneficiarii primesc sprijin pentru reintegrarea în familie, pentru obținerea drepturilor cuvenite, pentru documente de identitate și consiliere psihologică.",
+   "Unele persoane fără adăpost au refuzat sprijinul centrului. Serviciile sociale se acordă doar cu acceptul persoanei.",
+   "Centrul are 21 de locuri în 7 camere, cu posibilitatea de a adăuga paturi pliante și saci de dormit. În 18 ani de la înființare, peste 750 de persoane au primit aici adăpost și ajutor.",
+   "Cine observă o persoană fără adăpost în oraș poate să o îndrume spre centrul din Calea lui Traian nr. 88A (telefon 0350428401). Poate sesiza și Direcția Poliției Locale (TelVerde 0800809809) sau Direcția de Asistență Socială (0250741088)."
+  ],
+  "sources": [
+   {
+    "name": "Opinia de Vâlcea — articolul din 17 decembrie despre Centrul Social de Urgență „Ioana”",
+    "url": "https://www.opiniavl.ro/2026/12/17/centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Centrul Social de Urgență „Ioana” din Râmnicu Vâlcea găzduiește 19 persoane fără adăpost. Cine vede o astfel de persoană o poate îndruma la centru, în Calea lui Traian nr. 88A, telefon 0350428401.",
+  "instagram": "Centrul Social de Urgență „Ioana” din Râmnicu Vâlcea găzduiește 19 persoane fără adăpost. Are 21 de locuri și poate adăuga paturi pliante. Centrul se află în Calea lui Traian nr. 88A, telefon 0350428401. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "b48147ea014b",
+  "sursa": "opinia-valcea",
+  "sursa_url": "https://www.opiniavl.ro/2026/12/17/centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Sursa: Opinia de Vâlcea (T2), singura sursă",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Ghidul cere ca articolul să îl citeze explicit și să treacă pe la redactor. Textul îl citează o dată, dar nu se vede un comunicat oficial al Primăriei."
+    },
+    {
+     "fragment": "Cetățenii sunt rugați să îndrume persoanele fără adăpost către centru.",
+     "problema": "Dek-ul este corect față de sursă, dar este un apel, nu o schimbare concretă pentru cititor. Nu spune clar când sau cine e afectat."
+    },
+    {
+     "fragment": "Unele persoane fără adăpost au refuzat sprijinul centrului.",
+     "problema": "Afirmația nu este atribuită. Sursa spune că au existat situații de refuz în ultima perioadă, iar paragraful din articol nu menționează sursa sau Primăria."
+    },
+    {
+     "fragment": "Poate sesiza și Direcția Poliției Locale (TelVerde 0800809809) sau Direcția de Asistență Socială (0250741088).",
+     "problema": "Sursa spune că cetățenii pot sesiza instituțiile competente, în vederea unei intervenții specializate. Instituțiile sunt corect redate, dar articolul nu atribuie apelul Primăriei sau sursei."
+    },
+    {
+     "fragment": "Centrul Social de Urgență „Ioana” din Râmnicu Vâlcea găzduiește în prezent 19 persoane fără adăpost",
+     "problema": "Articolul nu precizează data la care se aplică cifra; sursa spune doar „la acest moment”, în articolul din 17 decembrie. Data nu apare în text."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele (19 persoane, 21 de locuri, 7 camere, 18 ani, peste 750 de persoane), adresa și telefoanele corespund sursei. Sursa este însă un ziar local (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor. Mai există mici probleme de atribuire și de precizare a datei."
+  },
+  "scris": "2026-12-17T18:37:28+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
