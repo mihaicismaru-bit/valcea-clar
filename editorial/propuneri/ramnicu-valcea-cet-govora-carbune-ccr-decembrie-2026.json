@@ -1,0 +1,90 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
+  "section": "ENERGIE",
+  "headline": "CCR validează legea decarbonizării; CET Govora nu poate reporni automat",
+  "dek": "Curtea Constituțională a respins miercuri sesizarea privind legea decarbonizării. Legea permite autorizarea unor capacități pe cărbune, dar, potrivit Se întâmplă în Vâlcea, nu reactivează licențele CET Govora.",
+  "paragraphs": [
+   "Curtea Constituțională a României a respins miercuri, 16 decembrie, sesizarea președintelui Nicușor Dan asupra legii care modifică legislația privind decarbonizarea sectorului energetic. Potrivit Se întâmplă în Vâlcea, decizia readuce în discuție situația CET Govora.",
+   "Legea permite, în anumite condiții, autorizarea unor capacități pe lignit și huilă pentru securitate națională, situații de urgență și rezerve strategice. Autorizarea cere avizul conform al CSAT, emis în maximum 30 de zile calendaristice de la solicitare.",
+   "Legea prevede ca retragerea din exploatare a centralelor pe cărbune să fie condiționată de punerea efectivă în funcțiune a unor capacități de înlocuire. Pentru centralele care furnizează căldură populației sau abur industriei, trebuie asigurată și continuitatea acestor servicii.",
+   "Potrivit Se întâmplă în Vâlcea, decizia nu înseamnă că CET Govora poate reporni imediat instalațiile. Publicația arată că noua lege nu reactivează automat licențele retrase, iar OUG nr. 20/2026 interzice emiterea, reînnoirea și prelungirea licențelor pentru asemenea capacități, așa că ar putea fi necesare modificări legislative.",
+   "Potrivit aceleiași publicații, nu este clar dacă autoritățile județene mai iau în calcul varianta cărbunelui. Președintele CJ Vâlcea, Constantin Rădulescu, a declarat de mai multe ori că ar dori să mențină vechiul CET ca variantă de backup.",
+   "Publicația notează că autoritățile ar avea de lămurit starea instalațiilor, costul repornirii și dacă vor cere includerea centralei într-un program național de rezervă."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre decizia CCR și CET Govora",
+    "url": "https://seintamplainvalcea.ro/2026/12/16/ccr-deschide-calea-revenirii-la-carbune-din-ratiuni-de-securitate-nationala-la-valcea-mai-are-cet-govora-o-sansa/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Curtea Constituțională a respins sesizarea privind legea decarbonizării, care permite autorizarea unor capacități pe cărbune din motive de securitate națională. CET Govora nu poate reporni automat, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "CCR a validat legea care permite autorizarea unor capacități pe cărbune din motive de securitate națională. Licențele CET Govora nu se reactivează automat, iar ar putea fi nevoie de modificări legislative. Link în bio. #valcea #ramnicuvalcea #govora"
+ },
+ "redactie": {
+  "element_id": "7ed91d3c2119",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/16/ccr-deschide-calea-revenirii-la-carbune-din-ratiuni-de-securitate-nationala-la-valcea-mai-are-cet-govora-o-sansa/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "CCR validează legea cărbunelui; CET Govora nu poate reporni automat",
+     "problema": "Titlul are 68 de caractere, dar nu include localitatea (Vâlcea/Govora e doar în a doua parte) și \"legea cărbunelui\" e o formulare colocvială, nu din sursă. Afirmația \"nu poate reporni automat\" e acceptabilă, dar titlul e interpretativ."
+    },
+    {
+     "fragment": "Potrivit Se întâmplă în Vâlcea, decizia readuce în discuție situația CET Govora.",
+     "problema": "Sursa unică este un ziar local (T2), nu un document oficial. Articolul trebuie să treacă prin redactor. Nu există nicio sursă primară (decizia CCR, comunicat CCR)."
+    },
+    {
+     "fragment": "miercuri, 16 decembrie, sesizarea președintelui Nicușor Dan",
+     "problema": "Subiect politic (sesizare a președintelui, lege, CJ Vâlcea), care obligă trecerea pe la redactor conform ghidului."
+    },
+    {
+     "fragment": "Legea permite autorizarea unor capacități pe cărbune, dar nu reactivează licențele CET Govora.",
+     "problema": "Dek-ul afirmă ca fapt ce sursa prezintă drept analiză a autorului (\"Decizia nu înseamnă că...\"), fără atribuire explicită. Interpretarea nu e separată de fapte."
+    },
+    {
+     "fragment": "Decizia nu înseamnă că CET Govora poate reporni imediat instalațiile. Noua lege nu reactivează automat licențele retrase, iar OUG nr. 20/2026 interzice emiterea, reînnoirea și prelungirea licențelor pentru asemenea capacități. Ar putea fi necesare modificări legislative.",
+     "problema": "Evaluare juridică a autorului sursei, prezentată fără atribuire (ex. \"potrivit sursei\"). Ghidul cere ca explicațiile să fie atribuite."
+    },
+    {
+     "fragment": "Retragerea din exploatare a centralelor pe cărbune ar trebui condiționată de punerea în funcțiune a unor capacități de înlocuire.",
+     "problema": "Sursa spune că legea prevede că retragerea \"trebuie condiționată\" de punerea efectivă în funcțiune; articolul slăbește formularea la \"ar trebui\" și omite că e o prevedere a legii."
+    },
+    {
+     "fragment": "Sursa notează că nu este clar dacă autoritățile județene mai iau în calcul varianta cărbunelui.",
+     "problema": "Atribuirea e vagă (\"Sursa\"), iar articolul nu menționează că situația termoficării din Râmnicu Vâlcea (criza din această toamnă) este contextul din sursă. Contextul important lipsește."
+    },
+    {
+     "fragment": "Rămâne de stabilit starea instalațiilor, costul repornirii și intenția de a cere includerea centralei într-un program național de rezervă.",
+     "problema": "Sursa formulează acestea ca întrebări/aspecte pe care autoritățile trebuie să le lămurească, nu ca fapte; articolul omite și celelalte aspecte (personal calificat, aprovizionare cu lignit). Ultimul paragraf depășește 3 propoziții și are mai mult de o idee."
+    },
+    {
+     "fragment": "Autorizarea cere avizul conform al CSAT, emis în maximum 30 de zile calendaristice de la solicitare.",
+     "problema": "Corect ca fapt, dar articolul nu spune că legea nu a fost încă promulgată/intrată în vigoare, detaliu relevant din sursă."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele de bază (data deciziei, avizul CSAT în 30 de zile, OUG 20/2026, declarațiile lui Rădulescu) reies din sursă, fără cifre inventate. Totuși, sursa este un ziar local (T2), subiectul are componentă politică, iar mai multe evaluări ale autorului sursei sunt prezentate fără atribuire clară. Articolul trebuie revizuit de redactor."
+  },
+  "scris": "2026-12-17T05:54:51+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele CJ Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
