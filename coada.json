@@ -1,153 +1,5 @@
 [
  {
-  "id": "0fc0d25ffc14",
-  "sursa": "filarmonica",
-  "sursa_nume": "Filarmonica Vâlcea — evenimente",
-  "url": "https://filarmonica-valcea.ro/colaborari-ale-filarmonicii-ion-dumitrescu/",
-  "text": "Colaborări ale Filarmonicii “Ion Dumitrescu”",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "0fc0d25ffc14",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină despre colaborări, informație generală, fără dată sau eveniment concret."
-  }
- },
- {
-  "id": "7e975c5960c1",
-  "sursa": "teatrul-anton-pann",
-  "sursa_nume": "Teatrul Anton Pann",
-  "url": "https://teatrulantonpann.ro/institutie/strategia-nationala-anticoruptie-2021-2025/",
-  "text": "Integritatea institutionala",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "7e975c5960c1",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Pagină instituțională despre strategia anticorupție a teatrului; nu este știre pentru cititor."
-  }
- },
- {
-  "id": "3010877471d5",
-  "sursa": "teatrul-anton-pann",
-  "sursa_nume": "Teatrul Anton Pann",
-  "url": "https://teatrulantonpann.ro/anunturi/evenimente-gazduite/",
-  "text": "Istoric evenimente găzduite",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "3010877471d5",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Istoric de evenimente găzduite, arhivă veche; nu este anunț util acum."
-  }
- },
- {
-  "id": "53012575ead3",
-  "sursa": "teatrul-anton-pann",
-  "sursa_nume": "Teatrul Anton Pann",
-  "url": "https://teatrulantonpann.ro/casa-de-cultura-calimanesti-06-decembrie-2026/",
-  "text": "Casa de Cultură Călimănești – 06 Decembrie 2026",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "53012575ead3",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de spectacol la Călimănești pentru 6 decembrie, deja trecut față de linkurile de azi; pagină de eveniment, nu știre."
-  }
- },
- {
-  "id": "0f1c95e6d2c9",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/08/sunetul-formelor-turneu-national-recital-diana-jipa-si-stefan-doniga-joi-10-decembrie-2026-ora-19-00-sala-lahovari-filarmonica-ion-dumitrescu-centrul-cultural-municipal/",
-  "text": "SUNETUL FORMELOR – TURNEU NAȚIONAL Recital DIANA JIPA și ȘTEFAN DONIGA – joi, 10 decembrie 2026, ora 19.00, Sala Lahovari, Filarmonica „Ion Dumitrescu”, Centrul Cultural Municipal",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "0f1c95e6d2c9",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "2",
-   "motiv": "Recital la Filarmonica Ion Dumitrescu din Râmnicu Vâlcea, joi 10 decembrie, ora 19.00; eveniment util, cu dată apropiată."
-  },
-  "motiv": "Evenimentul (recitalul din 10 decembrie 2026, ora 19:00) a avut loc deja: data de azi este 12 decembrie 2026, deci știrea nu mai are utilitate prospectivă pentru cititori. În plus, singura sursă este presa locală (Curierul de Râmnic, T2), iar ghidul cere ca astfel de articole să treacă pe la redactor."
- },
- {
-  "id": "40f28cc54620",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/08/singuratatea-doare-tu-o-poti-vindeca-campanie-pentru-sustinerea-nevoilor-imediate-ale-varstnicilor-din-romania/",
-  "text": "SINGURĂTATEA DOARE. TU O POȚI VINDECA, campanie pentru susținerea nevoilor imediate ale vârstnicilor din România",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "40f28cc54620",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Campanie națională de susținere a vârstnicilor, fără legătură specifică cu județul Vâlcea; are aspect de reclamă."
-  }
- },
- {
-  "id": "4d70d891f151",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/08/e-as-in-drift-si-fan-verstappen/",
-  "text": "E as în drift și fan Verstappen!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-10T16:44:31+00:00",
-  "stare": "respins",
-  "amorsare": true,
-  "triere": {
-   "id": "4d70d891f151",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect de tip feature despre drift, fără interes editorial clar pentru județ și fără document de sursă."
-  }
- },
- {
   "id": "e794a747d8f4",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
@@ -8084,5 +7936,89 @@
    "prioritate": "3",
    "motiv": "Propunere națională a Ministerului Sănătății pentru un centru de chirurgie ortopedică, fără legătură cu Vâlcea."
   }
+ },
+ {
+  "id": "7ed91d3c2119",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/16/ccr-deschide-calea-revenirii-la-carbune-din-ratiuni-de-securitate-nationala-la-valcea-mai-are-cet-govora-o-sansa/",
+  "text": "CCR deschide calea revenirii la cărbune din rațiuni de securitate națională. La Vâlcea, mai are CET Govora o șansă?",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8e8f55476c58",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/patriarhia-a-anuntat-programul-pomenirii-eroilor-revolutiei-din-1989/",
+  "text": "Patriarhia a anunțat programul pomenirii eroilor Revoluției din 1989",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "115ba055e2aa",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/buhaiul-si-plugusorul-in-programul-sezatorii-de-iarna-din-comuna-lelesti/",
+  "text": "Buhaiul și Plugușorul, în programul șezătorii de iarnă din comuna Lelești",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9ed118f5cff3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cula-glogovenilor-gazduieste-expozitia-treime-cu-grafica-sculptura-si-poezie/",
+  "text": "Cula Glogovenilor găzduiește expoziția „treiME”, cu grafică, sculptură și poezie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "be48e947fc9f",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/expozitia-despre-brancusi-si-lizica-codreanu-a-incheiat-sezonul-aniversar-la-londra/",
+  "text": "Expoziția despre Brâncuși și Lizica Codreanu a încheiat sezonul aniversar la Londra",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "daf7b2dc53df",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/institutul-de-lingvistica-sustine-folosirea-formelor-feminine-pentru-profesii-si-functii/",
+  "text": "Institutul de Lingvistică susține folosirea formelor feminine pentru profesii și funcții",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ed5765eb9ce3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/centrul-de-simulare-medicala-din-targu-mures-are-acreditare-internationala-pana-in-2030/",
+  "text": "Centrul de simulare medicală din Târgu Mureș are acreditare internațională până în 2030",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T00:57:07+00:00",
+  "stare": "nou"
  }
 ]
