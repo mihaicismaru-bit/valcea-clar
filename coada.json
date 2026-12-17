@@ -7754,7 +7754,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "9942e18e02a4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "1",
+   "motiv": "Amenințare cu moartea la adresa unei doctorițe și amenințare cu bombă la Spitalul Horezu; infracțiune, necesită verificare la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/165"
  },
  {
   "id": "3bd16beb113a",
@@ -7766,7 +7775,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "3bd16beb113a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Incendiu de autoturism la Horezu, intervenție rapidă; incident local fără impact larg."
+  }
  },
  {
   "id": "a9aff49de6b4",
@@ -7778,7 +7795,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "a9aff49de6b4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Accident rutier la Horezu, șofer care a lovit două motocultoare; incident local, util dar fără grabă."
+  }
  },
  {
   "id": "ce550e8d4b1d",
@@ -7790,7 +7815,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "ce550e8d4b1d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Percheziții la Râmnicu Vâlcea într-un dosar de șantaj și mărturie mincinoasă; suspecți, trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/166"
  },
  {
   "id": "4617791ea12b",
@@ -7802,7 +7836,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "4617791ea12b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Felicitarea a 14 nonagenari de către Primăria Râmnicu Vâlcea; știre comunitară fără grabă, nu e duplicat."
+  }
  },
  {
   "id": "cc7b1a9ea0bb",
@@ -7814,7 +7856,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "cc7b1a9ea0bb",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Ședință ordinară a Consiliului Local Râmnicu Vâlcea; anunț cu hotărâri neutre, conținutul nu e clar din titlu."
+  }
  },
  {
   "id": "20215b40f60c",
@@ -7826,7 +7876,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "20215b40f60c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional (Argentina), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "224385a3fe79",
@@ -7838,7 +7896,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "224385a3fe79",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional (SUA), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "63a3125d6571",
@@ -7850,7 +7916,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "63a3125d6571",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional (Damen, Germania), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "051ae85d58b3",
@@ -7862,7 +7936,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "051ae85d58b3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional (California), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "663bfce45259",
@@ -7874,7 +7956,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "663bfce45259",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional (Chivu, Italia), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "a7d51c8fe928",
@@ -7886,7 +7976,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a7d51c8fe928",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional (Cupa Mondială 2030), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "872d97be375c",
@@ -7898,7 +7996,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "872d97be375c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional (PSG), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "7af9833410cd",
@@ -7910,7 +8016,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:52:40+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7af9833410cd",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Poziția primarului Băilor Olănești față de comasare; nu e același eveniment cu întâlnirea din Vâlcea, dar ține de același subiect."
+  }
  },
  {
   "id": "b48147ea014b",
@@ -7922,7 +8036,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:52:40+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b48147ea014b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Centru social de urgență pentru 19 persoane fără adăpost, util pe timp de ger; nu e duplicat."
+  }
  },
  {
   "id": "7d7d6fbd1872",
@@ -7934,6 +8056,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T17:52:40+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7d7d6fbd1872",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Nu privește județul Vâlcea; este un anunț de televiziune/cultură din afara județului, cu sursă de presă."
+  }
  }
 ]

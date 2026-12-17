@@ -1,14 +1,9 @@
 {
- "cand": "2026-12-17T13:55:09+00:00",
- "cost_rulare_usd": 0.0541,
- "cost_luna_usd": 2.5367,
+ "cand": "2026-12-17T17:54:42+00:00",
+ "cost_rulare_usd": 0.0868,
+ "cost_luna_usd": 2.624,
  "jurnal": [
-  "propus: Apavil dezminte o nouă avarie pe conducta Hobas Dn 600: apa nu e oprită → https://github.com/mihaicismaru-bit/valcea-clar/pull/162",
-  "eroare: https://seintamplainvalcea.ro/2026/12/17/acum-autoturism-cuprins-de-flacari-in-ramnicu-valcea-langa-supeco-pompierii-intervin/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/17/foto-centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://www.opiniavl.ro/2026/12/17/sedinta-extraordinara-a-consiliului-local-ramnicu-valcea-39/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://curierulderamnic.ro/2026/12/17/concert-bibi-in-ultimul-week-end-inainte-de-craciun-si-program-normal-de-functionare-la-patinoar-in-toate-zilele-de-sarbatoare-de-saptamana-viitoare/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://curierulderamnic.ro/2026/12/17/fantezie-de-craciun-luni-21-decembrie-2026-ora-19-00-casa-de-cultura-a-sindicatelor-rm-valcea/ — RuntimeError: sursa are prea puțin text (80 caractere)",
-  "eroare: https://seintamplainvalcea.ro/2026/12/17/impozitele-locale-din-comuna-slatioara-nu-vor-fi-majorate-in-2027/ — RuntimeError: sursa are prea puțin text (80 caractere)"
+  "propus: Horezu: poliția cercetează amenințările făcute telefonic la spital → https://github.com/mihaicismaru-bit/valcea-clar/pull/165",
+  "propus: Râmnicu Vâlcea: trei percheziții într-un dosar de șantaj și mărturie mincinoasă → https://github.com/mihaicismaru-bit/valcea-clar/pull/166"
  ]
 }
