@@ -1,0 +1,77 @@
+{
+ "articol": {
+  "id": "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "DN 7, Cotmeana: autocisternă cu etanol răsturnată spre Pitești",
+  "dek": "Accidentul a avut loc pe DN 7, în județul Argeș, între Râmnicu Vâlcea și Pitești. Potrivit primelor informații, nu au fost identificate victime.",
+  "paragraphs": [
+   "O autocisternă încărcată cu etanol s-a răsturnat pe DN 7, pe raza comunei Cotmeana din județul Argeș, pe tronsonul dintre Râmnicu Vâlcea și Pitești. Informația apare în primele relatări ale presei locale, publicate pe 17 decembrie.",
+   "La fața locului intervin pompierii cu două autospeciale de stingere, un echipaj specializat în intervenții la incidente chimice, biologice, radiologice și nucleare (CBRN), o autospecială de descarcerare și o ambulanță SMURD.",
+   "Până în acest moment, nu au fost identificate victime, potrivit sursei. Textul nu spune dacă circulația pe DN 7 este restricționată și nici cât de mare este cantitatea de etanol, dacă s-a scurs."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre autocisterna răsturnată pe DN 7",
+    "url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-autocisterna-incarcata-cu-etanol-rasturnata-pe-dn-7-intre-ramnicu-valcea-si-pitesti/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "O autocisternă încărcată cu etanol s-a răsturnat pe DN 7, la Cotmeana (Argeș), între Râmnicu Vâlcea și Pitești. Pompierii intervin la fața locului, iar până acum nu au fost identificate victime, potrivit primelor informații.",
+  "instagram": "Accident pe DN 7, la Cotmeana, între Râmnicu Vâlcea și Pitești: o autocisternă cu etanol s-a răsturnat. La fața locului intervin pompierii, inclusiv un echipaj CBRN, și o ambulanță SMURD. Nu au fost identificate victime. Link în bio. #valcea #ramnicuvalcea #dn7"
+ },
+ "redactie": {
+  "element_id": "ffe32f3e70ed",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-autocisterna-incarcata-cu-etanol-rasturnata-pe-dn-7-intre-ramnicu-valcea-si-pitesti/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Accidentul a avut loc pe DN 7, în județul Argeș, între Râmnicu Vâlcea și Pitești. Potrivit primelor informații, nu au fost identificate victime.",
+     "problema": "Dek-ul are 148 de caractere, deci respectă limita. Dar nu spune ce schimbă știrea pentru cititor (când, cine e afectat) și nu precizează că sursa este presa locală."
+    },
+    {
+     "fragment": "Informația apare în primele relatări ale presei locale, publicate pe 17 decembrie.",
+     "problema": "Sursa nu spune că sunt «primele relatări ale presei locale». Spune doar «potrivit primelor informații». Data de 17 decembrie reiese doar din linkul și din titlul sursei, nu din textul articolului. Formularea nu atribuie explicit articolului Se întâmplă în Vâlcea, cum cere ghidul («potrivit ...»)."
+    },
+    {
+     "fragment": "s-a răsturnat pe DN 7, pe raza comunei Cotmeana din județul Argeș",
+     "problema": "Faptul este prezentat ca sigur, deși sursa îl dă doar «potrivit primelor informații». Lipsește atribuirea către sursă."
+    },
+    {
+     "fragment": "La fața locului intervin pompierii cu două autospeciale de stingere",
+     "problema": "Sursa nu precizează despre ce pompieri e vorba (ISU) și nu citează o instituție oficială. Informația vine din presă, fără confirmare oficială."
+    },
+    {
+     "fragment": "o ambulanță SMURD",
+     "problema": "Sursa spune «o ambulanță SMURD de prim ajutor calificat». Detaliul a fost omis, dar nu schimbă sensul. Este o simplificare minoră."
+    },
+    {
+     "fragment": "Până în acest moment, nu au fost identificate victime, potrivit sursei.",
+     "problema": "Formularea «potrivit sursei» este vagă, iar «până în acest moment» nu are o oră precizată. Ghidul cere atribuire clară, cu numele publicației."
+    },
+    {
+     "fragment": "Textul nu spune dacă circulația pe DN 7 este restricționată și nici cât de mare este cantitatea de etanol, dacă s-a scurs.",
+     "problema": "Ghidul cere formulări de tipul «Sursa nu precizează…», nu referiri la «text». Sursa nu spune nici dacă etanolul s-a scurs. Lipsește și precizarea că nu se știe cauza accidentului."
+    },
+    {
+     "fragment": "\"tier\": \"T2\"",
+     "problema": "Sursa este o publicație locală (T2), deci articolul nu poate fi publicat automat. Ghidul cere citarea explicită și trecerea pe la redactor. Nu există un document oficial (ISU, Poliție) din care să se scrie."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și faptele din articol reies în general din sursă și nu sunt numite persoane private. Totuși, singura sursă este presa locală (T2), așa că articolul trebuie să treacă pe la redactor. Atribuirea către Se întâmplă în Vâlcea este vagă, iar data vine doar din link. Ar fi utilă confirmarea de la ISU Argeș sau Poliție."
+  },
+  "scris": "2026-12-17T09:55:21+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
