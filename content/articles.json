@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-17T15:57:25+02:00",
+  "updated_local": "2026-12-17T19:56:48+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Râmnicu Vâlcea: trei percheziții într-un dosar de șantaj și mărturie mincinoasă",
+      "dek": "Polițiștii au executat pe 17 decembrie 2026 trei mandate de percheziție în municipiu. Doi suspecți au fost reținuți pentru 24 de ore, potrivit poliției.",
+      "paragraphs": [
+        "Polițiștii Serviciului de Investigații Criminale din cadrul Inspectoratului de Poliție Județean Vâlcea au pus în executare pe 17 decembrie 2026, trei mandate de percheziție în Râmnicu Vâlcea. Acțiunea face parte dintr-un dosar penal privind mai multe infracțiuni, printre care șantaj și mărturie mincinoasă, potrivit informațiilor Poliției Vâlcea preluate de Se întâmplă în Vâlcea.",
+        "Cercetările se desfășoară sub coordonarea procurorilor. Perchezițiile au fost făcute pentru administrarea probatoriului.",
+        "Doi suspecți sunt vizați de măsuri preventive și au fost reținuți pentru 24 de ore.",
+        "Cercetările continuă, pentru stabilirea întregii situații de fapt și a eventualelor responsabilități penale. Persoanele cercetate beneficiază de prezumția de nevinovăție."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre percheziții la Râmnicu Vâlcea",
+          "url": "https://seintamplainvalcea.ro/2026/12/17/perchezitii-la-ramnicu-valcea-intr-un-dosar-de-santaj-si-marturie-mincinoasa-patronul-unei-sali-de-evenimente-printre-suspecti/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000054,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-17T19:56:48+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
       "section": "CULTURĂ",
@@ -423,9 +463,9 @@
       "priority": 2000042,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-16T07:57:23+02:00",
       "image_cautat": "2026-12-16"
     },
@@ -5540,6 +5580,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
     "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
     "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
@@ -5550,10 +5591,10 @@
     "bujoreni-cadastru-finalizat-decembrie-2026",
     "budesti-centru-varstnici-ruda-decembrie-2026",
     "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-    "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
-    "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026"
+    "otesani-accident-rutier-masina-rasturnata-decembrie-2026"
   ],
   "archive_story_ids": [
+    "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
     "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
