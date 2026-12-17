@@ -1,0 +1,55 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
+  "section": "CULTURĂ",
+  "headline": "Râmnicu Vâlcea: concert de colinde la Biblioteca Județeană, joi, de la 18:00",
+  "dek": "Corul „Euphonia” al Filarmonicii „Ion Dumitrescu” cântă joi, 17 decembrie, la Biblioteca Județeană „Antim Ivireanul” Vâlcea. Intrarea este liberă.",
+  "paragraphs": [
+   "Biblioteca Județeană „Antim Ivireanul” Vâlcea găzduiește joi, 17 decembrie, de la 18:00, concertul „Binecuvântarea colindelor”.",
+   "Pe scenă va urca Corul „Euphonia” al Filarmonicii „Ion Dumitrescu” din Râmnicu Vâlcea. Dirijor este Marian Cristi Stroe.",
+   "Potrivit anunțului publicat de Curierul de Râmnic, intrarea este liberă."
+  ],
+  "sources": [
+   {
+    "name": "Curierul de Râmnic — anunțul din 17 decembrie despre concertul „Binecuvântarea colindelor”",
+    "url": "https://curierulderamnic.ro/2026/12/17/joi-17-decembrie-2026-ora-18-00-la-biblioteca-judeteana-valcea-concert-binecuvantarea-colindelor/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Joi, 17 decembrie, de la 18:00, Corul „Euphonia” al Filarmonicii „Ion Dumitrescu” susține concertul „Binecuvântarea colindelor” la Biblioteca Județeană din Râmnicu Vâlcea. Intrarea este liberă.",
+  "instagram": "Concert de colinde la Biblioteca Județeană „Antim Ivireanul” din Râmnicu Vâlcea. Corul „Euphonia” cântă joi, 17 decembrie, de la 18:00, sub bagheta lui Marian Cristi Stroe. Intrarea este liberă. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "6b9bb321f44e",
+  "sursa": "curierul-de-ramnic",
+  "sursa_url": "https://curierulderamnic.ro/2026/12/17/joi-17-decembrie-2026-ora-18-00-la-biblioteca-judeteana-valcea-concert-binecuvantarea-colindelor/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "redactor",
+   "motiv": "Conținutul corespunde sursei: data, ora, locul, corul, dirijorul și intrarea liberă sunt toate în anunț. Singura sursă este presa locală (T2), iar ghidul cere ca un astfel de articol să treacă pe la redactor. Articolul citează explicit Curierul de Râmnic, doar în ultimul paragraf. Nu sunt persoane private, minori sau senzaționalism. Dirijorul e numit ca artist, în context public. Titlul are 76 de caractere, iar dek-ul sub 220."
+  },
+  "scris": "2026-12-17T11:52:57+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": {
+  "titlu": "Concert „Binecuvântarea colindelor”",
+  "categorie": "Concert",
+  "data": "2026-12-17",
+  "data_sfarsit": "2026-12-17",
+  "ora": "18:00",
+  "loc": "Biblioteca Județeană „Antim Ivireanul” Vâlcea",
+  "localitate": "Râmnicu Vâlcea",
+  "pret": "intrare liberă",
+  "bilete_url": "",
+  "organizator": "Biblioteca Județeană „Antim Ivireanul” Vâlcea"
+ }
+}
