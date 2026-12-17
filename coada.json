@@ -7775,7 +7775,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:13:38+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "3bd16beb113a",
    "e_stire": true,
@@ -7783,7 +7783,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Incendiu de autoturism la Horezu, intervenție rapidă; incident local fără impact larg."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/169"
  },
  {
   "id": "a9aff49de6b4",
@@ -8036,7 +8037,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:52:40+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "b48147ea014b",
    "e_stire": true,
@@ -8044,7 +8045,8 @@
    "risc": "serviciu",
    "prioritate": "2",
    "motiv": "Centru social de urgență pentru 19 persoane fără adăpost, util pe timp de ger; nu e duplicat."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/168"
  },
  {
   "id": "7d7d6fbd1872",
