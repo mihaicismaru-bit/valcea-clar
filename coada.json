@@ -1,265 +1,5 @@
 [
  {
-  "id": "87b9da911d0e",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/colecta-nationala-de-alimente-incepe-in-aproape-1-300-de-magazine/",
-  "text": "Colecta Națională de Alimente începe în aproape 1.300 de magazine",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "87b9da911d0e",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Campanie utilă, dar națională; poate include magazine din Vâlcea, însă titlul nu confirmă județul, iar sursa e T2."
-  }
- },
- {
-  "id": "289476111eb4",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/targul-de-craciun-din-parcul-bazilescu-se-deschide-vineri/",
-  "text": "Târgul de Crăciun din Parcul Bazilescu se deschide vineri",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "289476111eb4",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Târgul din Parcul Bazilescu este în Craiova, nu în Vâlcea."
-  }
- },
- {
-  "id": "ced56694e2b4",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/banca-moldoveana-maib-pregateste-lansarea-creditarii-in-romania/",
-  "text": "Banca moldoveană maib pregătește lansarea creditării în România",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ced56694e2b4",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Afacere bancară din Moldova care intră pe piața României; fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "4889c3805217",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ce-se-poate-schimba-la-salariul-minim-daca-expira-facilitatea-fiscala/",
-  "text": "Ce se poate schimba la salariul minim dacă expiră facilitatea fiscală",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4889c3805217",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Analiză națională despre salariul minim; nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "9ca682017e74",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/inotatorul-avram-iancu-a-fost-inclus-in-24-hour-club/",
-  "text": "Înotătorul Avram Iancu a fost inclus în 24 Hour Club",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9ca682017e74",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Distincție personală a unui înotător, fără legătură cu Vâlcea; nu e util pentru cititorii locali."
-  }
- },
- {
-  "id": "1b07e3fa8468",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/universitatea-cluj-intoarce-in-ultimele-minute-derby-ul-cu-potaissa-turda/",
-  "text": "Universitatea Cluj întoarce în ultimele minute derby-ul cu Potaissa Turda",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1b07e3fa8468",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Rezultat sportiv din Cluj și Turda, fără legătură cu Vâlcea; sursă T2."
-  }
- },
- {
-  "id": "4e5494b4d50c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/juventus-castiga-pe-giulesti-iar-viktoria-plzen-se-impune-la-bournemouth/",
-  "text": "Juventus câștigă pe Giulești, iar Viktoria Plzeň se impune la Bournemouth",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4e5494b4d50c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Rezultate de fotbal internațional, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "06e3eae2c73d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/alina-bercu-canta-rahmaninov-cu-filarmonica-moldova-din-iasi/",
-  "text": "Alina Bercu cântă Rahmaninov cu Filarmonica „Moldova” din Iași",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "06e3eae2c73d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la Iași, fără legătură cu Vâlcea; nu e știre utilă pentru cititorii locali."
-  }
- },
- {
-  "id": "6cea6235b6a1",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/filarmonica-george-enescu-sustine-un-concert-de-craciun-la-slobozia/",
-  "text": "Filarmonica „George Enescu” susține un concert de Crăciun la Slobozia",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6cea6235b6a1",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la Slobozia, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "3edda238d2ef",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/corala-lyra-gorjului-a-cantat-colinde-in-amfiteatrul-universitatii-brancusi/",
-  "text": "Corala „Lyra Gorjului” a cântat colinde în amfiteatrul Universității Brâncuși",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3edda238d2ef",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert din Târgu Jiu (Gorj), fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "43a13843dd2d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/doua-premiere-si-o-proiectie-singur-acasa-2-in-programul-cineplexx-craiova/",
-  "text": "Două premiere și o proiecție „Singur acasă 2” în programul Cineplexx Craiova",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "43a13843dd2d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Program de cinema din Craiova, fără legătură cu Vâlcea; are caracter de reclamă."
-  }
- },
- {
-  "id": "3aad1a8932b3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/muzeul-national-al-irakului-s-a-redeschis-dupa-renovare/",
-  "text": "Muzeul Național al Irakului s-a redeschis după renovare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3aad1a8932b3",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural internațional (Irak), fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "02d74d5f22ba",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/editura-aius-marcheaza-35-de-ani-cu-o-lansare-de-carte-si-doua-expozitii/",
-  "text": "Editura Aius marchează 35 de ani cu o lansare de carte și două expoziții",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-11T13:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "02d74d5f22ba",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Lansare de carte la o editură din Craiova; nu privește județul Vâlcea."
-  }
- },
- {
   "id": "51aaf0d052e0",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8063,5 +7803,161 @@
    "prioritate": "3",
    "motiv": "Propunere națională de salariu minim, fără legătură specifică cu județul Vâlcea."
   }
+ },
+ {
+  "id": "9942e18e02a4",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/17/grav-o-doctorita-de-la-spitalul-horezu-amenintata-cu-moartea-autorul-apelului-ar-fi-amenintat-si-ca-va-pune-o-bomba-in-spital/",
+  "text": "GRAV! O doctoriță de la Spitalul Horezu, amenințată cu moartea. Autorul apelului ar fi amenințat și că va pune o bombă în spital",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "3bd16beb113a",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/17/foto-autoturism-cuprins-de-flacari-la-horezu-pompierii-au-intervenit-rapid/",
+  "text": "FOTO – Autoturism cuprins de flăcări la Horezu. Pompierii au intervenit rapid",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a9aff49de6b4",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/17/foto-accident-rutier-la-horezu-un-barbat-a-pierdut-controlul-volanului-si-a-lovit-doua-motocultoare/",
+  "text": "FOTO – Accident rutier la Horezu. Un bărbat a pierdut controlul volanului și a lovit două motocultoare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ce550e8d4b1d",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/17/perchezitii-la-ramnicu-valcea-intr-un-dosar-de-santaj-si-marturie-mincinoasa-patronul-unei-sali-de-evenimente-printre-suspecti/",
+  "text": "PERCHEZIȚII la RÂMNICU VÂLCEA, într-un dosar de șantaj și mărturie mincinoasă. Patronul unei săli de evenimente, printre suspecți",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "4617791ea12b",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/17/14-nonagenari-au-fost-felicitati-si-premiati-de-primaria-municipiului-la-intrarea-in-clubul-longevivilor/",
+  "text": "Read More Read more about 14 nonagenari au fost felicitați și premiați de Primăria Municipiului la intrarea în „Clubul Longevivilor”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cc7b1a9ea0bb",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/17/sedinta-ordinara-a-consiliului-local-ramnicu-valcea-52/",
+  "text": "Read More Read more about Ședinţa ordinară a Consiliului Local Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "20215b40f60c",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/argentina-suspenda-alegerile-primare-nationale-din-2027/",
+  "text": "Argentina suspendă alegerile primare naționale din 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "224385a3fe79",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/procurorii-americani-nu-au-constatat-incalcari-ale-legii-in-inchiderea-conturilor-lui-trump/",
+  "text": "Procurorii americani nu au constatat încălcări ale legii în închiderea conturilor lui Trump",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "63a3125d6571",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/damen-a-dat-germania-in-judecata-dupa-anularea-unui-contract-naval/",
+  "text": "Damen a dat Germania în judecată după anularea unui contract naval",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "051ae85d58b3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/politia-din-california-a-recuperat-cipuri-nvidia-furate/",
+  "text": "Poliția din California a recuperat cipuri Nvidia furate",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "663bfce45259",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cristian-chivu-a-fost-premiat-in-italia-dupa-eventul-cu-inter-milano/",
+  "text": "Cristian Chivu a fost premiat în Italia după eventul cu Inter Milano",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a7d51c8fe928",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/toate-cele-sase-gazde-au-loc-asigurat-la-cupa-mondiala-din-2030/",
+  "text": "Toate cele șase gazde au loc asigurat la Cupa Mondială din 2030",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "872d97be375c",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/paris-saint-germain-a-castigat-din-nou-cupa-intercontinentala/",
+  "text": "Paris Saint-Germain a câștigat din nou Cupa Intercontinentală",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-17T17:13:38+00:00",
+  "stare": "nou"
  }
 ]
