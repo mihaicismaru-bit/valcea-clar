@@ -7346,7 +7346,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "de_scris",
+  "stare": "eroare",
   "triere": {
    "id": "0aec5030b63c",
    "e_stire": true,
@@ -7354,7 +7354,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Program de funcționare a patinoarului în perioada sărbătorilor, util pentru cititori din Râmnicu Vâlcea."
-  }
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "bf6687316c8c",
@@ -7386,7 +7387,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "de_scris",
+  "stare": "eroare",
   "triere": {
    "id": "788fd93685d5",
    "e_stire": true,
@@ -7394,7 +7395,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Anunț de concert de Crăciun la Casa de Cultură a Sindicatelor din Râmnicu Vâlcea, cu dată și oră."
-  }
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "ebabb156ddcf",
@@ -7647,7 +7649,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "d25312de53c7",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Comunicat oficial Apavil (T1) care dezmințește informații false despre conducta Hobas DN 600; subiect nou, util pentru consumatori."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/162"
  },
  {
   "id": "045ca88f33eb",
@@ -7659,7 +7670,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "045ca88f33eb",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Impozitele locale din Slătioara nu cresc în 2027; subiect nou, nu apare în titlurile publicate."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "f2007f4fe507",
@@ -7671,7 +7691,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "f2007f4fe507",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Autoturism cuprins de flăcări în Râmnicu Vâlcea, lângă Supeco; eveniment nou cu intervenția pompierilor."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "ed1b5acc9b8b",
@@ -7683,7 +7712,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "ed1b5acc9b8b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Centrul Social de Urgență „Ioana” găzduiește 19 persoane fără adăpost; informație utilă pe timp de ger, nu e același eveniment cu titlul din lista publicată."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "883eeaeb5169",
@@ -7695,7 +7733,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "883eeaeb5169",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Dezmințire privind informațiile false apărute în mediul online referitoare la conducta principală de transport Hobas Dn 600 (același comunicat Apavil, link nou)"
+  }
  },
  {
   "id": "f07bf5335501",
@@ -7707,7 +7753,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "f07bf5335501",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Ședință extraordinară a Consiliului Local Râmnicu Vâlcea; anunț oficial de interes local, neutru."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "e32445b55087",
@@ -7719,7 +7774,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e32445b55087",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Schimb de prizonieri Ucraina-Rusia; subiect internațional fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "3c44f65302ab",
@@ -7731,7 +7794,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3c44f65302ab",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Acord de liber schimb UE-India; subiect internațional fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "315d54a94184",
@@ -7743,7 +7814,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "315d54a94184",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Tururi la mormintele mafioților din Corleone; subiect internațional fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "588883e6aea4",
@@ -7755,7 +7834,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "588883e6aea4",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Discuție Herzog-papa despre Cisiordania; subiect internațional fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "56437b0be39e",
@@ -7767,7 +7854,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "56437b0be39e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Macron și Eisenkot despre relațiile Franța-Israel; subiect internațional fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "a3bb6861f67a",
@@ -7779,7 +7874,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a3bb6861f67a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Guterres și interimatul la ONU; subiect internațional fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "a205081a96bc",
@@ -7791,7 +7894,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a205081a96bc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Numire la BCE; subiect internațional fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "3cbb5aab5a60",
@@ -7803,7 +7914,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3cbb5aab5a60",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Jucării verificate la vama Constanța; subiect din alt județ."
+  }
  },
  {
   "id": "1770e0a76b97",
@@ -7815,7 +7934,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1770e0a76b97",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Burse școlare plătite național; nu este specific județului Vâlcea."
+  }
  },
  {
   "id": "01310ad725de",
@@ -7827,7 +7954,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "01310ad725de",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Numire națională la Ministerul Dezvoltării, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "095cf7de4c1f",
@@ -7839,7 +7974,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "095cf7de4c1f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Proiect de transport din Târgu Mureș, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "0940337297e1",
@@ -7851,7 +7994,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0940337297e1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plăți restante la Liberty Galați, eveniment din alt județ."
+  }
  },
  {
   "id": "9aabd4cddf99",
@@ -7863,7 +8014,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9aabd4cddf99",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Statistică națională privind siguranța feroviară, fără legătură directă cu Vâlcea."
+  }
  },
  {
   "id": "94e946085d9b",
@@ -7875,7 +8034,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "94e946085d9b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Măsură națională privind serviciul universal de electricitate, nu are element specific pentru Vâlcea."
+  }
  },
  {
   "id": "ec23e8e02b30",
@@ -7887,6 +8054,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ec23e8e02b30",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Propunere națională de salariu minim, fără legătură specifică cu județul Vâlcea."
+  }
  }
 ]

@@ -1,9 +1,14 @@
 {
- "cand": "2026-12-17T11:52:57+00:00",
- "cost_rulare_usd": 0.0904,
- "cost_luna_usd": 2.4826,
+ "cand": "2026-12-17T13:55:09+00:00",
+ "cost_rulare_usd": 0.0541,
+ "cost_luna_usd": 2.5367,
  "jurnal": [
-  "propus: Livezi: dispută între primar și viceprimar pe tema sistemului audio al bisericii → https://github.com/mihaicismaru-bit/valcea-clar/pull/160",
-  "propus: Râmnicu Vâlcea: concert de colinde la Biblioteca Județeană, joi, de la 18:00 → https://github.com/mihaicismaru-bit/valcea-clar/pull/161"
+  "propus: Apavil dezminte o nouă avarie pe conducta Hobas Dn 600: apa nu e oprită → https://github.com/mihaicismaru-bit/valcea-clar/pull/162",
+  "eroare: https://seintamplainvalcea.ro/2026/12/17/acum-autoturism-cuprins-de-flacari-in-ramnicu-valcea-langa-supeco-pompierii-intervin/ — RuntimeError: sursa are prea puțin text (80 caractere)",
+  "eroare: https://seintamplainvalcea.ro/2026/12/17/foto-centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/ — RuntimeError: sursa are prea puțin text (80 caractere)",
+  "eroare: https://www.opiniavl.ro/2026/12/17/sedinta-extraordinara-a-consiliului-local-ramnicu-valcea-39/ — RuntimeError: sursa are prea puțin text (80 caractere)",
+  "eroare: https://curierulderamnic.ro/2026/12/17/concert-bibi-in-ultimul-week-end-inainte-de-craciun-si-program-normal-de-functionare-la-patinoar-in-toate-zilele-de-sarbatoare-de-saptamana-viitoare/ — RuntimeError: sursa are prea puțin text (80 caractere)",
+  "eroare: https://curierulderamnic.ro/2026/12/17/fantezie-de-craciun-luni-21-decembrie-2026-ora-19-00-casa-de-cultura-a-sindicatelor-rm-valcea/ — RuntimeError: sursa are prea puțin text (80 caractere)",
+  "eroare: https://seintamplainvalcea.ro/2026/12/17/impozitele-locale-din-comuna-slatioara-nu-vor-fi-majorate-in-2027/ — RuntimeError: sursa are prea puțin text (80 caractere)"
  ]
 }
