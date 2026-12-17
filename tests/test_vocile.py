@@ -1,0 +1,77 @@
+"""Teste pentru scripts/vocile.py (fără rețea)."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reels  # noqa: E402
+import social  # noqa: E402
+import vocile  # noqa: E402
+
+
+class TestVocile(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        baza = Path(self.tmp.name)
+        self.dir = baza / 'vocile'
+        self.dir.mkdir()
+        self.stare = baza / 'stare'
+        self.stare.mkdir()
+        p = mock.patch.object(vocile, 'VOCILE', self.dir)
+        p.start()
+        self.addCleanup(p.stop)
+        (self.dir / 'x.mp4').write_bytes(b'video')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def clip(self, fb='Text. Personaj AI.', ig='Text. 🤖 Personaj AI'):
+        (self.dir / 'x.json').write_text(json.dumps({'id': 'x', 'video': 'x.mp4', 'facebook': fb, 'instagram': ig}),
+                                         encoding='utf-8')
+
+    def test_cere_eticheta_ai(self):
+        self.clip(fb='Fără etichetă')
+        with self.assertRaises(SystemExit):
+            vocile.citeste_clip('x')
+
+    def test_publica_o_singura_data(self):
+        self.clip()
+        pagina = {'id': 'P', 'instagram_business_account': {'id': 'IG'}}
+        with mock.patch.object(social, 'deschide_pagina', return_value=(pagina, 't')), \
+                mock.patch.object(reels, 'publica_facebook', return_value='fb1') as fb, \
+                mock.patch.object(reels, 'publica_instagram', return_value='ig1') as ig:
+            self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
+            self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
+        fb.assert_called_once_with('P', 't', b'video', 'Text. Personaj AI.', '')
+        ig.assert_called_once()
+        ev = json.loads((self.stare / 'vocile.json').read_text(encoding='utf-8'))
+        self.assertEqual(ev['x']['facebook'], 'fb1')
+        self.assertEqual(ev['x']['instagram'], 'ig1')
+
+    def test_fara_link_fara_comentariu(self):
+        apeluri = []
+
+        def graph(metoda, cale, token, **kw):
+            apeluri.append(cale)
+            if kw.get('upload_phase') == 'start':
+                return {'video_id': 'v', 'upload_url': 'u'}
+            if metoda == 'GET':
+                return {'status': {'video_status': 'ready'}}
+            return {}
+        with mock.patch.object(social, 'graph', side_effect=graph), mock.patch.object(reels, '_rupload'):
+            reels.publica_facebook('P', 't', b'v', 'd', '', dormi=lambda s: None)
+        self.assertNotIn('v/comments', apeluri)
+
+    def test_clipul_real_e_etichetat(self):
+        for f in (Path(__file__).resolve().parents[1] / 'editorial' / 'vocile').glob('*.json'):
+            clip = json.loads(f.read_text(encoding='utf-8'))
+            self.assertTrue((f.parent / clip['video']).exists())
+            for camp in ('facebook', 'instagram'):
+                self.assertIn('personaj ai', clip[camp].lower())
+
+
+if __name__ == '__main__':
+    unittest.main()
