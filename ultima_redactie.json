@@ -1,10 +1,9 @@
 {
- "cand": "2026-12-18T09:55:33+00:00",
- "cost_rulare_usd": 0.1139,
- "cost_luna_usd": 2.8944,
+ "cand": "2026-12-18T11:34:46+00:00",
+ "cost_rulare_usd": 0.1152,
+ "cost_luna_usd": 3.0097,
  "jurnal": [
-  "respins la scriere: https://cjvalcea.ro/2026/12/18/sedinta-extraordinara-18-12-2026/ — Pagina sursă are doar titlul „Sedinta extraordinara – 18.12.2026” și meniul site-ului. Nu conține ordinea de zi, ora, proiectele de hotărâre sau hotărârile adoptate. Fără aceste informații nu se poate scrie o știre fără a adăuga date care nu sunt în sursă.",
-  "propus: Călimănești: Pădurea-Parc, investiție de 23,44 milioane de lei, se inaugurează luni → https://github.com/mihaicismaru-bit/valcea-clar/pull/172",
-  "propus: DN 64, la Prundeni: accident cu două mașini, trafic îngreunat spre Drăgășani → https://github.com/mihaicismaru-bit/valcea-clar/pull/173"
+  "propus: DN7, blocat la Boița după un accident între două ansambluri rutiere → https://github.com/mihaicismaru-bit/valcea-clar/pull/174",
+  "propus: Râmnicu Vâlcea: Consiliul Local se întrunește pe 22 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/175"
  ]
 }
