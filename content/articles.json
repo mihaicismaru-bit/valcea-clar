@@ -1,9 +1,89 @@
 {
-  "updated_local": "2026-12-18T15:58:19+02:00",
+  "updated_local": "2026-12-18T22:01:23+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Consiliul Județean Vâlcea dă primăriilor sectoare de drum pentru lucrări de apă și canal",
+      "dek": "Consiliul Județean Vâlcea a aprobat vineri, 18 decembrie, punerea la dispoziția primăriilor a unor sectoare de drum județean pentru lucrări de apă și canalizare.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a aprobat, în ședința din 18 decembrie, punerea la dispoziția primăriilor a unor sectoare de drumuri județene, pentru lucrări de apă și canalizare, potrivit unui mesaj al conducerii Consiliului Județean publicat de Curierul de Râmnic.",
+        "„Oamenii au nevoie de aceste utilități”, se arată în mesaj, care adaugă că instituția îi sprijină. Conducerea Consiliului Județean spune că, dacă în țară ar fi existat o strategie coerentă, ordinea firească ar fi fost întâi apă și canal, apoi asfalt, și că nu Consiliul Județean a decis această ordine.",
+        "Potrivit mesajului, multe dintre drumurile județene au fost modernizate recent cu fonduri europene sau guvernamentale, printre care DJ 678 (Olanu), DJ 646 (unde urmează să fie asfaltat și sectorul dintre Folești și Frâncești) și DJ 703 G, drumul de legătură cu Argeș.",
+        "Cine lucrează pe aceste sectoare are obligația să readucă drumurile la starea în care le-a primit, iar Consiliul Județean spune că va verifica acest lucru la finalul lucrărilor și că nu va tolera drumuri lăsate distruse sau refăcute de mântuială. Mesajul nu precizează ce primării primesc sectoarele și nici lungimea acestora."
+      ],
+      "sources": [
+        {
+          "name": "Curierul de Râmnic — postarea din 18 decembrie despre ședința Consiliului Județean Vâlcea",
+          "url": "https://curierulderamnic.ro/2026/12/18/astazi-in-sedinta-consiliului-judetean-valcea-am-aprobat-proiecte-importante-pentru-comunitatile-locale/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-drumuri-judetene-apa-canalizare-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000064,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-drumuri-judetene-apa-canalizare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T22:01:23+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "bujoreni-cuplari-gaze-naturale-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Bujoreni: au început cuplările la extinderile rețelei de gaze naturale",
+      "dek": "Echipele Distrigaz cuplează extinderile rețelei de gaze din comuna Bujoreni, începând cu străzile Speranței și Cucului. Primarul speră la cât mai multe cuplări până de Crăciun.",
+      "paragraphs": [
+        "Echipele Distrigaz au început lucrările de cuplare a extinderilor rețelei de gaze naturale din comuna Bujoreni. Extinderile au fost realizate în cadrul proiectului derulat de administrația publică locală, potrivit Se întâmplă în Vâlcea.",
+        "Primele intervenții au loc pe străzile Speranței și Cucului, iar publicația descrie momentul ca pe o etapă mult așteptată de locuitorii care vor beneficia de gaze naturale.",
+        "Primarul comunei Bujoreni, Gheorghe Gîngu, a transmis că speră ca echipele să facă cât mai multe cuplări, astfel încât gazele să ajungă în cât mai multe case înainte de Crăciun. „Obiectivul nostru rămâne același: să aducem gazele naturale în fiecare gospodărie din comuna Bujoreni”, a declarat el.",
+        "Nu s-a anunțat deocamdată câte gospodării vor fi cuplate, pe ce alte străzi vor continua lucrările sau când vor fi încheiate."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre cuplările la rețeaua de gaze din Bujoreni",
+          "url": "https://seintamplainvalcea.ro/2026/12/18/foto-vesti-bune-la-bujoreni-in-prag-de-craciun-au-inceput-cuplarile-la-extinderile-retelei-de-gaze-naturale/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-bujoreni-cuplari-gaze-naturale-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000063,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/bujoreni-cuplari-gaze-naturale-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T22:01:23+02:00",
+      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "bujoreni-cuplari-gaze-naturale-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -404,9 +484,9 @@
       "priority": 2000052,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-apavil-dezmintire-conducta-hobas-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T15:56:50+02:00",
       "image_cautat": "2026-12-17"
     },
@@ -432,9 +512,9 @@
       "priority": 2000051,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dn7-cotmeana-autocisterna-etanol-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T11:58:19+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -5878,6 +5958,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
+    "bujoreni-cuplari-gaze-naturale-decembrie-2026",
     "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
     "calimanesti-padure-parc-inaugurare-decembrie-2026",
@@ -5887,11 +5969,11 @@
     "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
     "horezu-accident-motocultoare-decembrie-2026",
     "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
-    "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
-    "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
-    "dn7-cotmeana-autocisterna-etanol-decembrie-2026"
+    "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
+    "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
     "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
     "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
     "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
