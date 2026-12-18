@@ -1,0 +1,76 @@
+{
+ "articol": {
+  "id": "baile-olanesti-comasare-statiuni-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Băile Olănești: primarul cere păstrarea statutului de oraș al stațiunii",
+  "dek": "Primarul Sorin Vasilache se opune comasării cu alte localități. Un memoriu al edililor din stațiunile balneare va fi trimis ministerului de resort.",
+  "paragraphs": [
+   "Primarul orașului Băile Olănești, Sorin Vasilache, se pronunță pentru păstrarea actualei forme de organizare administrativă a stațiunii. Poziția vine în contextul discuțiilor de la nivel național despre reorganizarea administrativ-teritorială și posibila comasare a unor localități, potrivit Se întâmplă în Vâlcea.",
+   "Edilul a participat, alături de alți primari din stațiunile balneare, la elaborarea unui memoriu care urmează să fie trimis ministerului de resort. „Ne exprimăm dorința ca stațiunile balneare să își păstreze identitatea, statutul de stațiune balneoclimatică de interes național”, a declarat Sorin Vasilache.",
+   "Printre argumentele primarului sunt specificul balnear, resursele naturale și istoria stațiunii. El a spus că orașul are peste 35 de surse de apă minerală și o recunoaștere la nivel național și internațional.",
+   "În 2027, Băile Olănești marchează 500 de ani de la prima atestare documentară. Sursa nu spune când va fi trimis memoriul și nici dacă există un proiect concret de comasare care să vizeze orașul."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre poziția primarului din Băile Olănești",
+    "url": "https://seintamplainvalcea.ro/2026/12/17/baile-olanesti-respinge-ideea-comasarii-cu-alte-localitati-primarul-vasilache-cere-pastrarea-identitatii-administrative-a-statiunii/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Primarul din Băile Olănești, Sorin Vasilache, spune că stațiunea trebuie să-și păstreze statutul de oraș, fără comasare cu alte localități. Un memoriu al primarilor din stațiunile balneare va fi trimis ministerului de resort.",
+  "instagram": "Primarul Sorin Vasilache cere ca Băile Olănești să își păstreze identitatea administrativă. Împreună cu alți edili din stațiuni balneare, pregătește un memoriu pentru ministerul de resort. Link în bio. #valcea #bailealanesti"
+ },
+ "redactie": {
+  "element_id": "7af9833410cd",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/17/baile-olanesti-respinge-ideea-comasarii-cu-alte-localitati-primarul-vasilache-cere-pastrarea-identitatii-administrative-a-statiunii/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Băile Olănești: primarul cere păstrarea statutului de oraș al stațiunii",
+     "problema": "Titlul are 73 de caractere, deci respectă limita. Totuși, sursa vorbește despre păstrarea formei actuale de organizare și a identității administrative a stațiunii, iar „statutul de oraș” apare doar ca interpretare a ziarului. Formularea e puțin diferită de declarația primarului, care cere păstrarea statutului de stațiune balneoclimatică de interes național."
+    },
+    {
+     "fragment": "Un memoriu al edililor din stațiunile balneare va fi trimis ministerului de resort.",
+     "problema": "Corect față de sursă, dar în dek nu se menționează că sursa este presa locală (T2). Articolul este bazat doar pe un site de presă și trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "Primarul orașului Băile Olănești, Sorin Vasilache, se pronunță pentru păstrarea actualei forme de organizare administrativă a stațiunii.",
+     "problema": "Sursa spune „a orașului”, nu „a stațiunii”. Diferență minoră de formulare."
+    },
+    {
+     "fragment": "Printre argumentele primarului sunt specificul balnear, resursele naturale și istoria stațiunii. El a spus că orașul are peste 35 de surse de apă minerală și o recunoaștere la nivel național și internațional.",
+     "problema": "Corect față de sursă, dar presupune că sursa e un alt ziar. Articolul îl citează o dată în primul paragraf, însă sursa este doar un semnal T2 și nu există document oficial (memoriul) verificat. Articolul trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "Sursa nu spune când va fi trimis memoriul și nici dacă există un proiect concret de comasare care să vizeze orașul.",
+     "problema": "Menționarea explicită a lipsurilor sursei e în regulă, dar formularea „Sursa” e vagă; ghidul cere atribuire clară (ex. „Articolul nu spune…”). Problemă minoră de stil."
+    },
+    {
+     "fragment": "Poziția vine în contextul discuțiilor de la nivel național despre reorganizarea administrativ-teritorială și posibila comasare a unor localități, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Contextul este atribuit corect ziarului, dar sursa primară (memoriul, documente oficiale ale Primăriei) lipsește. Singura sursă fiind T2, articolul e doar de tip semnal și necesită verificare de redactor. Subiectul are și componentă politică (primar, reorganizare administrativă)."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol (citate, cifra de peste 35 de surse, 500 de ani în 2027, memoriul) corespund sursei, fără date inventate. Singura sursă este un site de presă locală (T2), iar subiectul privește un ales local și o reformă administrativă. Conform ghidului, articolul trebuie să treacă pe la redactor. Titlul spune „statutul de oraș”, o interpretare ușor diferită de cererea din citat (statutul de stațiune balneoclimatică), ceea ce merită corectat."
+  },
+  "scris": "2026-12-18T18:21:08+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Sorin Vasilache",
+    "functie": "primarul orașului Băile Olănești",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
