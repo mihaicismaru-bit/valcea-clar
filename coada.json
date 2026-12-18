@@ -7424,7 +7424,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7f7bacf12880",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație atașat unui dosar de autorizare, nu știre sau anunț util pentru cititori."
+  }
  },
  {
   "id": "d8261cda4021",
@@ -7436,7 +7444,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d8261cda4021",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan tehnic (sud-est și sud-vest) atașat unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "403b3fd6cea1",
@@ -7448,7 +7464,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "403b3fd6cea1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație atașat unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "ca0c93e25f9c",
@@ -7460,7 +7484,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ca0c93e25f9c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațade atașat unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "c600a0687167",
@@ -7472,7 +7504,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c600a0687167",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațade atașat unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "531d3d81fead",
@@ -7484,7 +7524,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "531d3d81fead",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație atașat unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "8be8d36cf1cf",
@@ -7496,7 +7544,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8be8d36cf1cf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Detalii constructive atașate unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "9c5200816d15",
@@ -7508,7 +7564,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9c5200816d15",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațade atașat unui dosar de intrare în legalitate, nu știre."
+  }
  },
  {
   "id": "d3cbf6d250d2",
@@ -7520,7 +7584,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d3cbf6d250d2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de fațade atașat unui dosar de intrare în legalitate, nu știre."
+  }
  },
  {
   "id": "7c511b510c79",
@@ -7532,7 +7604,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7c511b510c79",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație atașat unui dosar de autorizare, nu știre."
+  }
  },
  {
   "id": "5c653810dda3",
@@ -7544,7 +7624,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5c653810dda3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agendă, tip reclamă, fără sursă oficială T1."
+  }
  },
  {
   "id": "85f35013d00d",
@@ -7556,7 +7644,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "85f35013d00d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Hotărâri ale Consiliului Județean Vâlcea din ședința de 18 decembrie, subiect nou; sursă T2, de verificat pe documentul oficial."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/178"
  },
  {
   "id": "73b47d5cdeec",
@@ -7568,7 +7665,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "73b47d5cdeec",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Accident rutier cu un pieton rănit la o benzinărie din Râmnicu Vâlcea, eveniment nou; sursă T2, trece pe la redactor."
+  }
  },
  {
   "id": "374312e66655",
@@ -7580,7 +7685,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "374312e66655",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Material omagial despre pensionarea unui ofițer de jandarmerie, fără utilitate practică pentru cititori."
+  }
  },
  {
   "id": "5018a986b8b2",
@@ -7592,7 +7705,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "5018a986b8b2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Accident rutier în centrul Râmnicu Vâlcea, zona River Plaza, eveniment distinct de cele deja publicate; sursă T2, trece pe la redactor."
+  }
  },
  {
   "id": "623832485565",
@@ -7604,7 +7725,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "623832485565",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Galerie foto cu colinde la Primăria Muereasca, fără informații utile despre fapte sau decizii."
+  }
  },
  {
   "id": "9e7aed96ace4",
@@ -7616,7 +7745,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "9e7aed96ace4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Cuplările la extinderile rețelei de gaze din comuna Bujoreni încep înainte de Crăciun. Subiect util de serviciu, nu apare în titlurile publicate, dar sursa este T2 și cere verificare pe documentul oficial."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/179"
  },
  {
   "id": "2dc6216901a1",
@@ -7628,7 +7766,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2dc6216901a1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Titlu generic, fără fapt identificabil în text-ul linkului; pare editorial sau mesaj general, nu știre verificabilă."
+  }
  },
  {
   "id": "8d5b928783bb",
@@ -7640,7 +7786,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8d5b928783bb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect sportiv din Craiova (Dinamo), nu privește județul Vâlcea."
+  }
  },
  {
   "id": "96f198c3ecea",
@@ -7652,7 +7806,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "96f198c3ecea",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Transfer de fotbal la Sepsi OSK, Covasna, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "7712a6e54d18",
@@ -7664,7 +7826,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7712a6e54d18",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultat sportiv la Baia Mare, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "4a9027471625",
@@ -7676,7 +7846,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4a9027471625",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de film internațional, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "8512ec55e5ff",
@@ -7688,7 +7866,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8512ec55e5ff",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect de film de animație, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "ccfecb5f0a81",
@@ -7700,7 +7886,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ccfecb5f0a81",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Control rutier în Tomșani cu alcoolemie de 0,94 mg/l. Persoana nu e numită, dar cazul ține de infracțiune și necesită redactor, sursa fiind T2."
+  }
  },
  {
   "id": "0f34b9ee318b",
@@ -7712,7 +7906,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0f34b9ee318b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Program de sărbători anunțat de Primăria Cernișoara, cu șase seri de evenimente. Util pentru cititori, nu apare în titlurile publicate."
+  }
  },
  {
   "id": "125957eb31b5",
@@ -7724,7 +7926,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "125957eb31b5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Program de concerte internaționale, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "a8718f9c9aea",
@@ -7736,7 +7946,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a8718f9c9aea",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert în Piața Constituției din Craiova, în afara județului Vâlcea."
+  }
  },
  {
   "id": "06611dc48ce8",
@@ -7748,7 +7966,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "06611dc48ce8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concerte de colinde la Craiova, în afara județului Vâlcea."
+  }
  },
  {
   "id": "f29f60721feb",
@@ -7760,7 +7986,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f29f60721feb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Proiecție de film despre sate doljene, la Craiova, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "d65818e9d39d",
@@ -7772,7 +8006,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d65818e9d39d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Studiu medical general despre oseltamivir, fără legătură locală cu județul Vâlcea."
+  }
  },
  {
   "id": "34d3dda7ffd1",
@@ -7784,7 +8026,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "34d3dda7ffd1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Epidemia de Ebola din Congo nu privește județul Vâlcea și nu are legătură cu județul."
+  }
  },
  {
   "id": "9a768c8aca4d",
@@ -7796,6 +8046,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9a768c8aca4d",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "2",
+   "motiv": "Actualizarea prețurilor medicamentelor compensate are efect național, deci poate interesa cititorii din Vâlcea, dar nu privește specific județul; sursă T2, necesită verificare."
+  }
  }
 ]

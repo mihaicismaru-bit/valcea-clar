@@ -1,9 +1,9 @@
 {
- "cand": "2026-12-18T13:55:12+00:00",
- "cost_rulare_usd": 0.0841,
- "cost_luna_usd": 3.0938,
+ "cand": "2026-12-18T17:55:26+00:00",
+ "cost_rulare_usd": 0.0968,
+ "cost_luna_usd": 3.1911,
  "jurnal": [
-  "propus: Râmnicu Vâlcea: incendiu la un autoturism pe Calea lui Traian → https://github.com/mihaicismaru-bit/valcea-clar/pull/176",
-  "propus: Vâlcea: ISU recomandă măsuri împotriva incendiilor la locuințe iarna → https://github.com/mihaicismaru-bit/valcea-clar/pull/177"
+  "propus: Vâlcea: sectoare de drumuri județene, date primăriilor pentru apă și canal → https://github.com/mihaicismaru-bit/valcea-clar/pull/178",
+  "propus: Bujoreni: au început cuplările la extinderile rețelei de gaze naturale → https://github.com/mihaicismaru-bit/valcea-clar/pull/179"
  ]
 }
