@@ -7607,7 +7607,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "50086279014e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Anunț oficial al Consiliului Județean Vâlcea despre o ședință extraordinară din 18 decembrie; sursă T1, de verificat conținutul hotărârilor înainte de publicare."
+  },
+  "motiv": "Pagina sursă are doar titlul „Sedinta extraordinara – 18.12.2026” și meniul site-ului. Nu conține ordinea de zi, ora, proiectele de hotărâre sau hotărârile adoptate. Fără aceste informații nu se poate scrie o știre fără a adăuga date care nu sunt în sursă."
  },
  {
   "id": "88812305f8b5",
@@ -7619,7 +7628,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "88812305f8b5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect despre loteria vizelor SUA, fără legătură cu județul Vâlcea; sursă T2 și informație generală."
+  }
  },
  {
   "id": "f8bd0a50ce1c",
@@ -7631,7 +7648,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "f8bd0a50ce1c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "2",
+   "motiv": "Inaugurare la Călimănești a unei investiții de peste 23 de milioane de lei, nu apare în titlurile publicate; sursă T2, de verificat pe documentele Primăriei."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/172"
  },
  {
   "id": "fb7c8add62f0",
@@ -7643,7 +7669,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "fb7c8add62f0",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Accident rutier cu trafic îngreunat pe DN 64 la Prundeni, subiect nou; sursă T2, fără nume de persoane, de verificat localizarea în județ."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/173"
  },
  {
   "id": "920c2ff782ff",
@@ -7655,7 +7690,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "920c2ff782ff",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Directorii școlari din Râmnicu Vâlcea au semnat contractele de management, subiect nou de interes local; sursă T2."
+  }
  },
  {
   "id": "da0f5ad96f80",
@@ -7667,7 +7710,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "da0f5ad96f80",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "DN 7 blocat la Boița după al doilea accident cu camioane, eveniment diferit de cel din Cotmeana; sursă T2, fără persoane numite."
+  }
  },
  {
   "id": "b3d075ce8104",
@@ -7679,7 +7730,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b3d075ce8104",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Declarație politică la nivel național despre Executiv și buget, fără legătură directă cu județul Vâlcea."
+  }
  },
  {
   "id": "30e6ce6a92af",
@@ -7691,7 +7750,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "30e6ce6a92af",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Control Antifrauda la nivel național, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "4335b90a78e5",
@@ -7703,7 +7770,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4335b90a78e5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Colectă națională de alimente, nu se precizează legătura cu județul Vâlcea."
+  }
  },
  {
   "id": "d84d5ba5c26c",
@@ -7715,7 +7790,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d84d5ba5c26c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Deschiderea unei porțiuni din A0 Nord, în afara județului Vâlcea."
+  }
  },
  {
   "id": "5a3d5cd328a6",
@@ -7727,7 +7810,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5a3d5cd328a6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Informație energetică națională despre rezerve, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "9e49aded8e57",
@@ -7739,7 +7830,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9e49aded8e57",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Calendar național al evaluărilor școlare, nu se referă specific la județul Vâlcea."
+  }
  },
  {
   "id": "a1ccca252217",
@@ -7751,7 +7850,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a1ccca252217",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Statistică economică națională despre inflație, fără legătură directă cu județul Vâlcea."
+  }
  },
  {
   "id": "9fc8c535794c",
@@ -7763,7 +7870,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9fc8c535794c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Foraj offshore în Marea Neagră, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "2c11e96d02d3",
@@ -7775,7 +7890,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "2c11e96d02d3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Concert cu intrare liberă și patinoar la Râmnicu Vâlcea; posibil același eveniment ca cel de colinde deja publicat, de verificat înainte de publicare."
+  }
  },
  {
   "id": "b90bf4c6be1d",
@@ -7787,7 +7910,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b90bf4c6be1d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Despăgubiri pentru fermieri din Gorj, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "90e6cff89aa3",
@@ -7799,7 +7930,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "90e6cff89aa3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment util în Râmnicu Vâlcea, până duminică; nu e deja publicat."
+  }
  },
  {
   "id": "65aa0984806c",
@@ -7811,7 +7950,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "65aa0984806c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Ansamblul colindă la Senat, eveniment fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "9155727948a0",
@@ -7823,7 +7970,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9155727948a0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Grevă la Hidroserv Porțile de Fier, zona Mehedinți, nu Vâlcea."
+  }
  },
  {
   "id": "f87859f64066",
@@ -7835,7 +7990,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f87859f64066",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: trei percheziții într-un dosar de șantaj și mărturie mincinoasă"
+  }
  },
  {
   "id": "5a3ce62de10d",
@@ -7847,7 +8010,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5a3ce62de10d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Dispariția arborilor de la Hurezani este în Gorj, nu în Vâlcea."
+  }
  },
  {
   "id": "1d7fe40af5f6",
@@ -7859,7 +8030,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1d7fe40af5f6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Lecție de educație juridică la Tribunalul Gorj, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "30a98bb61162",
@@ -7871,6 +8050,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "30a98bb61162",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Prognoză regională pentru Oltenia, fără mențiune specifică Vâlcea și fără document oficial."
+  }
  }
 ]
