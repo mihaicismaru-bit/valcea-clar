@@ -1,0 +1,76 @@
+{
+  "articol": {
+    "id": "bujoreni-cuplari-gaze-naturale-decembrie-2026",
+    "section": "UTIL",
+    "headline": "Bujoreni: au început cuplările la extinderile rețelei de gaze naturale",
+    "dek": "Echipele Distrigaz cuplează extinderile rețelei de gaze din comuna Bujoreni, începând cu străzile Speranței și Cucului. Primarul speră la cât mai multe cuplări până de Crăciun.",
+    "paragraphs": [
+      "Echipele Distrigaz au început lucrările de cuplare a extinderilor rețelei de gaze naturale din comuna Bujoreni. Extinderile au fost realizate în cadrul proiectului derulat de administrația publică locală, potrivit Se întâmplă în Vâlcea.",
+      "Primele intervenții au loc pe străzile Speranței și Cucului, iar publicația descrie momentul ca pe o etapă mult așteptată de locuitorii care vor beneficia de gaze naturale.",
+      "Primarul comunei Bujoreni, Gheorghe Gîngu, a transmis că speră ca echipele să facă cât mai multe cuplări, astfel încât gazele să ajungă în cât mai multe case înainte de Crăciun. „Obiectivul nostru rămâne același: să aducem gazele naturale în fiecare gospodărie din comuna Bujoreni”, a declarat el.",
+      "Nu s-a anunțat deocamdată câte gospodării vor fi cuplate, pe ce alte străzi vor continua lucrările sau când vor fi încheiate."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre cuplările la rețeaua de gaze din Bujoreni",
+        "url": "https://seintamplainvalcea.ro/2026/12/18/foto-vesti-bune-la-bujoreni-in-prag-de-craciun-au-inceput-cuplarile-la-extinderile-retelei-de-gaze-naturale/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "La Bujoreni au început cuplările la extinderile rețelei de gaze naturale, făcute de echipele Distrigaz. Primele intervenții sunt pe străzile Speranței și Cucului.",
+    "instagram": "Echipele Distrigaz au început cuplările la extinderile rețelei de gaze naturale din comuna Bujoreni, începând cu străzile Speranței și Cucului. Primarul Gheorghe Gîngu spune că speră la cât mai multe cuplări înainte de Crăciun. Link în bio. #valcea #bujoreni"
+  },
+  "redactie": {
+    "element_id": "9e7aed96ace4",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/foto-vesti-bune-la-bujoreni-in-prag-de-craciun-au-inceput-cuplarile-la-extinderile-retelei-de-gaze-naturale/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "serviciu",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Primarul speră la cât mai multe cuplări până de Crăciun.",
+          "problema": "Dek-ul are 175 de caractere, deci încadrarea e corectă, dar nu spune ce schimbă știrea pentru cititor (cine e afectat). Problemă minoră de formulare, nu de fond."
+        },
+        {
+          "fragment": "Bujoreni: au început cuplările la extinderile rețelei de gaze naturale",
+          "problema": "Titlul are 70 de caractere, încadrat corect. Fără probleme de conținut; menționat doar pentru verificare."
+        },
+        {
+          "fragment": "Echipele Distrigaz",
+          "problema": "Sursa folosește „Echipele Distrigaz”, dar ghidul listează instituțiile cu denumiri oficiale; nu e o eroare față de sursă, doar de verificat denumirea operatorului."
+        },
+        {
+          "fragment": "Primarul comunei Bujoreni, Gheorghe Gîngu, a transmis că speră ca echipele să facă cât mai multe cuplări",
+          "problema": "Articolul numește un primar, deci un ales local. Subiectul privește un oficial ales și declarațiile sale, ceea ce conform ghidului trece pe la redactor."
+        },
+        {
+          "fragment": "potrivit Se întâmplă în Vâlcea",
+          "problema": "Singura sursă este o publicație locală (T2), nu un document oficial. Conform ghidului, articolul trece obligatoriu pe la redactor."
+        },
+        {
+          "fragment": "Sursa descrie momentul ca pe o etapă mult așteptată de locuitorii care vor beneficia de gaze naturale.",
+          "problema": "Formularea „Sursa descrie” este stângace; calificativul „mult așteptată” este o apreciere a ziarului-sursă, atribuită vag, nu un fapt."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Conținutul factual (străzile Speranței și Cucului, primarul Gheorghe Gîngu, speranța de cuplări până de Crăciun, citatul) corespunde sursei și nu s-au adăugat date inexistente. Sursa este însă presă locală (T2) și articolul implică un ales local, deci ghidul impune verificarea de către redactor. Mici ajustări de formulare sunt recomandate."
+    },
+    "scris": "2026-12-18T17:55:26+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Gheorghe Gîngu",
+        "functie": "primarul comunei Bujoreni",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
+}
