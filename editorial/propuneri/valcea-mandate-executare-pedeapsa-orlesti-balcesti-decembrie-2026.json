@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "valcea-mandate-executare-pedeapsa-orlesti-balcesti-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Vâlcea: doi bărbați, ridicați de polițiști pentru executarea pedepselor",
+  "dek": "Doi bărbați de 22 și 35 de ani, condamnați pentru infracțiuni rutiere, au fost duși la Penitenciarul Craiova, potrivit IPJ Vâlcea.",
+  "paragraphs": [
+   "Doi bărbați, de 22 și 35 de ani, au fost ridicați de polițiștii vâlceni miercuri, 16 decembrie, în baza unor mandate de executare a pedepsei cu închisoarea. Ambii au fost condamnați pentru infracțiuni la regimul rutier, iar unul și pentru furt calificat în scop de folosință, potrivit Se întâmplă în Vâlcea.",
+   "Primul bărbat, de 22 de ani, locuia fără forme legale în comuna Orlești. Judecătoria Drăgășani l-a condamnat la un an și 10 luni de închisoare. Mandatul a fost pus în executare de polițiștii Secției nr. 4 Poliție Rurală Prundeni.",
+   "Al doilea bărbat, de 35 de ani, este din Bălcești. El a fost condamnat pentru șase infracțiuni rutiere: trei de conducere fără permis și trei de conducere sub influența alcoolului. Mandatul a fost emis de Judecătoria Bălcești. IPJ Vâlcea nu a precizat durata pedepsei.",
+   "Cele două persoane au fost preluate în vederea încarcerării în Penitenciarul Craiova. IPJ Vâlcea transmite că polițiștii caută permanent persoanele față de care instanțele au emis mandate de executare a pedepsei cu închisoarea."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie, cu informații transmise de IPJ Vâlcea",
+    "url": "https://seintamplainvalcea.ro/2026/12/17/doi-barbati-ridicati-de-politistii-valceni-pentru-a-si-executa-pedepsele-cu-inchisoarea/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Doi bărbați, de 22 și 35 de ani, condamnați pentru infracțiuni rutiere, au fost ridicați de polițiștii vâlceni pentru a-și executa pedepsele cu închisoarea. Au fost duși la Penitenciarul Craiova, potrivit IPJ Vâlcea.",
+  "instagram": "Doi bărbați condamnați pentru infracțiuni rutiere au fost ridicați de polițiștii din Vâlcea, în baza unor mandate de executare a pedepsei. Au fost duși la Penitenciarul Craiova, potrivit IPJ Vâlcea. Link în bio. #valcea #ramnicuvalcea #orlesti"
+ },
+ "redactie": {
+  "element_id": "581f0d9edce1",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/17/doi-barbati-ridicati-de-politistii-valceni-pentru-a-si-executa-pedepsele-cu-inchisoarea/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "sources: Se întâmplă în Vâlcea — tier T2",
+     "problema": "Singura sursă este un site de presă locală (T2), nu un document oficial al IPJ Vâlcea. Ghidul cere ca articolul să treacă pe la redactor și să citeze explicit sursa. Articolul nu cere verificarea comunicatului IPJ."
+    },
+    {
+     "fragment": "Doi bărbați de 22 și 35 de ani, condamnați pentru infracțiuni rutiere, au fost duși la Penitenciarul Craiova, potrivit IPJ Vâlcea.",
+     "problema": "Dek-ul atribuie informația IPJ Vâlcea, dar sursa efectivă este un articol de presă. Dek-ul are și peste 220 de caractere (aprox. 140, deci în limită), însă atribuirea e imprecisă. Mai important: scrie «condamnați pentru infracțiuni rutiere», omițând că unul a fost condamnat și pentru furt."
+    },
+    {
+     "fragment": "Primul bărbat, de 22 de ani, locuia fără forme legale în comuna Orlești. Judecătoria Drăgășani l-a condamnat la un an și 10 luni de închisoare.",
+     "problema": "Articolul omite că sursa leagă condamnarea de sustragerea unui autoturism în martie și de conducerea fără permis. Informația despre locuirea fără forme legale este corectă, dar contextul din sursă lipsește."
+    },
+    {
+     "fragment": "Doi bărbați, de 22 și 35 de ani, au fost ridicați de polițiștii vâlceni miercuri, 16 decembrie",
+     "problema": "Sursa menționează anul 2026, iar ghidul cere ca anul curent să fie omis; formularea din articol este corectă. Totuși, ziua «miercuri» nu apare în sursă, care spune doar «miercuri, 16 decembrie 2026»; reiese corect din sursă."
+    },
+    {
+     "fragment": "Ambii au fost condamnați pentru infracțiuni la regimul rutier, iar unul și pentru furt calificat în scop de folosință, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Articolul atribuie corect presei, dar fiind subiect de infracțiuni și condamnări, ghidul cere trecerea pe la redactor. Persoanele nu sunt numite, dar sunt date vârsta, localitatea (Orlești, Bălcești) și detaliile faptelor, ceea ce ar putea face identificabile persoanele în comunități mici."
+    },
+    {
+     "fragment": "Primul bărbat, de 22 de ani, locuia fără forme legale în comuna Orlești.",
+     "problema": "Combinația vârstă, localitate și instanță poate face persoana identificabilă. Redactorul trebuie să evalueze acest risc."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol reies în general din sursă (vârste, localități, instanțe, pedeapsa de un an și 10 luni, șase infracțiuni rutiere, Penitenciarul Craiova, nota că durata nu a fost precizată). Însă sursa este presă locală (T2), nu comunicatul IPJ, iar subiectul privește condamnări penale, ceea ce impune trecerea pe la redactor. Articolul omite și contextul furtului autoturismului, iar atribuirea din dek către IPJ Vâlcea este imprecisă. Nu sunt greșeli de fond, deci nu se respinge."
+  },
+  "scris": "2026-12-18T18:21:08+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
