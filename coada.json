@@ -1,125 +1,5 @@
 [
  {
-  "id": "b0bbc703435f",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/artisti-din-22-de-tari-expun-la-bienala-de-arte-grafice-constantin-brancusi/",
-  "text": "Artiști din 22 de țări expun la Bienala de Arte Grafice „Constantin Brâncuși”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b0bbc703435f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Bienală de grafică în afara județului Vâlcea, fără relevanță locală."
-  }
- },
- {
-  "id": "2114d4f00208",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/a-doua-repartitie-la-rezidentiat-ar-putea-avea-loc-pe-21-decembrie/",
-  "text": "A doua repartiție la Rezidențiat ar putea avea loc pe 21 decembrie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2114d4f00208",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Subiect național despre rezidențiat, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "8d95258b6d9c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/strategia-de-digitalizare-a-sanatatii-este-in-avizare/",
-  "text": "Strategia de digitalizare a sănătății este în avizare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8d95258b6d9c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Strategie națională de digitalizare a sănătății, fără legătură directă cu Vâlcea."
-  }
- },
- {
-  "id": "77ab939bdc17",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/spitalul-judetean-miercurea-ciuc-a-introdus-chirurgia-robotica/",
-  "text": "Spitalul Județean Miercurea-Ciuc a introdus chirurgia robotică",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T20:54:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "77ab939bdc17",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Chirurgie robotică la Miercurea-Ciuc, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "f33739a3bf92",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/magia-craciunului-la-opera/",
-  "text": "Magia Crăciunului la Operă",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f33739a3bf92",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de agendă fără localizare clară în Vâlcea în text; nu este știre."
-  }
- },
- {
-  "id": "0ddbf880539f",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/pitesti-craciun-de-poveste/",
-  "text": "Pitesti: Craciun de Poveste",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-15T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0ddbf880539f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment la Pitești, în afara județului Vâlcea."
-  }
- },
- {
   "id": "e9fb7f73d9cd",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8057,5 +7937,77 @@
    "prioritate": "2",
    "motiv": "Actualizarea prețurilor medicamentelor compensate are efect național, deci poate interesa cititorii din Vâlcea, dar nu privește specific județul; sursă T2, necesită verificare."
   }
+ },
+ {
+  "id": "28296c604dd3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/lucrarile-copiilor-din-patru-zone-ale-tarii-pot-fi-vazute-gratuit-la-galeriile-cromatic/",
+  "text": "Lucrările copiilor din patru zone ale țării pot fi văzute gratuit la Galeriile Cromatic",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T21:10:08+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f09f9b3c8102",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/mastile-de-iarna-din-colectia-muzeului-satului-alaturi-de-fotografii-si-colaje-contemporane/",
+  "text": "Măștile de iarnă din colecția Muzeului Satului, alături de fotografii și colaje contemporane",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T21:10:08+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ab157e44a379",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/o-comedie-despre-patru-decenii-de-casnicie-in-turneu-la-craiova/",
+  "text": "O comedie despre patru decenii de căsnicie, în turneu la Craiova",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T21:10:08+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6632d8276289",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/ultimele-zile-pentru-expozitia-care-aduce-impreuna-cumintenia-pamantului-si-lucrari-de-la-craiova/",
+  "text": "Ultimele zile pentru expoziția care aduce împreună „Cumințenia Pământului” și lucrări de la Craiova",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T21:10:08+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b10773be4768",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/verificarea-electronica-a-calitatii-de-asigurat-va-deveni-regula/",
+  "text": "Verificarea electronică a calității de asigurat va deveni regula",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T21:10:08+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c48a614065d3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/spitalele-au-termen-pana-pe-5-ianuarie-pentru-raportarea-internarilor-din-decembrie/",
+  "text": "Spitalele au termen până pe 5 ianuarie pentru raportarea internărilor din decembrie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T21:10:08+00:00",
+  "stare": "nou"
  }
 ]
