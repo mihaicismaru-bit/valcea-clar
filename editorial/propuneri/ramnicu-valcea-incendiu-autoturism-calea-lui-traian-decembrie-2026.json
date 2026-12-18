@@ -1,70 +1,70 @@
 {
- "articol": {
-  "id": "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
-  "section": "URGENȚE",
-  "headline": "Râmnicu Vâlcea: incendiu la un autoturism pe Calea lui Traian",
-  "dek": "Pompierii au stins pe 17 decembrie un incendiu la compartimentul motor al unui autoturism. Cauza probabilă este un scurtcircuit electric.",
-  "paragraphs": [
-   "Pompierii militari au fost solicitați pe 17 decembrie pentru stingerea unui incendiu la un autoturism, în Râmnicu Vâlcea, pe strada Calea lui Traian. Au intervenit forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu o autospecială de stingere cu apă și spumă.",
-   "Potrivit ISU Vâlcea, echipajele au constatat că focul se manifesta la compartimentul motor. Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite.",
-   "ISU Vâlcea indică drept cauză probabilă un scurtcircuit electric. Comunicatul nu menționează victime și nici dimensiunea pagubelor.",
-   "Pompierii recomandă controlul periodic al instalației electrice la un service autorizat și atenție la semne precum mirosul de plastic încins sau siguranțele care se ard repetat. Dacă apar fum sau flăcări, șoferii trebuie să tragă pe dreapta, să oprească motorul și să sune la 112. ISU mai recomandă să nu se ridice capota."
-  ],
-  "sources": [
-   {
-    "name": "ISU Vâlcea — Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea (știri locale)",
-    "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
-    "tier": "T1"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Un autoturism a luat foc pe 17 decembrie, pe Calea lui Traian din Râmnicu Vâlcea. Pompierii au lichidat incendiul de la compartimentul motor; cauza probabilă este un scurtcircuit electric, potrivit ISU Vâlcea.",
-  "instagram": "Incendiu la un autoturism, pe Calea lui Traian din Râmnicu Vâlcea. Focul a pornit de la compartimentul motor și a fost lichidat de pompieri. Cauza probabilă, potrivit ISU Vâlcea: scurtcircuit electric. Link în bio. #valcea #ramnicuvalcea"
- },
- "redactie": {
-  "element_id": "0db2ce982d0a",
-  "sursa": "isu-valcea-stiri",
-  "sursa_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
-  "tier": "T1",
-  "whitelist": true,
-  "risc": "altul",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Comunicatul nu menționează victime și nici dimensiunea pagubelor.",
-     "problema": "Sursa nu spune nimic despre victime sau pagube; formularea e corectă ca lipsă, dar „nu menționează victime” poate fi citit ca absența victimelor. Se poate păstra, însă fiind o observație despre lipsa informației, e o problemă minoră de formulare."
-    },
-    {
-     "fragment": "Cauza probabilă este un scurtcircuit electric.",
-     "problema": "În dek cauza e prezentată fără atribuire („potrivit ISU Vâlcea”), contrar regulii de separare a faptelor de interpretare."
-    },
-    {
-     "fragment": "Pompierii recomandă controlul periodic al instalației electrice la un service autorizat și atenție la semne precum mirosul de plastic încins sau siguranțele care se ard repetat.",
-     "problema": "Recomandările sunt preluate din rubrica de prevenție a sursei, dar atribuite generic „pompierilor”, nu ISU Vâlcea, iar paragraful are mai mult de trei propoziții și depășește structura de 1–3 propoziții."
-    },
-    {
-     "fragment": "ISU mai recomandă să nu se ridice capota.",
-     "problema": "Idee corectă din sursă, dar formularea e abruptă; instituția trebuie numită complet („ISU Vâlcea”)."
-    },
-    {
-     "fragment": "Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite.",
-     "problema": "Formularea „în limitele găsite” este jargon preluat din sursă, neclar pentru cititor, contrar cerinței de cuvinte simple."
-    },
-    {
-     "fragment": "Râmnicu Vâlcea: incendiu la un autoturism pe Calea lui Traian",
-     "problema": "Titlul are sub 50 de caractere (aprox. 61 cu spații: corect), dar nu menționează data; problemă minoră, fără impact de fond."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele principale (data, locul, forțele, locul focului, cauza probabilă) corespund sursei T1, fără persoane numite și fără senzaționalism. Rămân mici probleme de formulare și atribuire (cauza din dek fără atribuire, recomandări atribuite vag, ultimul paragraf prea lung, jargon), deci merită o verificare rapidă a redactorului, nu respingere."
+  "articol": {
+    "id": "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
+    "section": "URGENȚE",
+    "headline": "Râmnicu Vâlcea: incendiu la un autoturism pe Calea lui Traian",
+    "dek": "Pompierii au stins pe 17 decembrie un incendiu la compartimentul motor al unui autoturism. Cauza probabilă este un scurtcircuit electric, potrivit ISU Vâlcea.",
+    "paragraphs": [
+      "Pompierii militari au fost solicitați pe 17 decembrie pentru stingerea unui incendiu la un autoturism, în Râmnicu Vâlcea, pe strada Calea lui Traian. Au intervenit forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu o autospecială de stingere cu apă și spumă.",
+      "Potrivit ISU Vâlcea, echipajele au constatat că focul se manifesta la compartimentul motor. Incendiul a fost localizat și stins la scurt timp după sosirea pompierilor.",
+      "ISU Vâlcea indică drept cauză probabilă un scurtcircuit electric. Comunicatul nu menționează victime și nici dimensiunea pagubelor.",
+      "ISU Vâlcea recomandă controlul periodic al instalației electrice la un service autorizat și atenție la semne precum mirosul de plastic încins sau siguranțele care se ard repetat. Dacă apar fum sau flăcări, șoferii trebuie să tragă pe dreapta, să oprească motorul și să sune la 112. Pompierii mai recomandă să nu se ridice capota."
+    ],
+    "sources": [
+      {
+        "name": "ISU Vâlcea — Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea (știri locale)",
+        "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
+        "tier": "T1"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-18T13:55:12+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": []
- },
- "eveniment": null
+  "social": {
+    "facebook": "Un autoturism a luat foc pe 17 decembrie, pe Calea lui Traian din Râmnicu Vâlcea. Pompierii au lichidat incendiul de la compartimentul motor; cauza probabilă este un scurtcircuit electric, potrivit ISU Vâlcea.",
+    "instagram": "Incendiu la un autoturism, pe Calea lui Traian din Râmnicu Vâlcea. Focul a pornit de la compartimentul motor și a fost lichidat de pompieri. Cauza probabilă, potrivit ISU Vâlcea: scurtcircuit electric. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "0db2ce982d0a",
+    "sursa": "isu-valcea-stiri",
+    "sursa_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
+    "tier": "T1",
+    "whitelist": true,
+    "risc": "altul",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Comunicatul nu menționează victime și nici dimensiunea pagubelor.",
+          "problema": "Sursa nu spune nimic despre victime sau pagube; formularea e corectă ca lipsă, dar „nu menționează victime” poate fi citit ca absența victimelor. Se poate păstra, însă fiind o observație despre lipsa informației, e o problemă minoră de formulare."
+        },
+        {
+          "fragment": "Cauza probabilă este un scurtcircuit electric.",
+          "problema": "În dek cauza e prezentată fără atribuire („potrivit ISU Vâlcea”), contrar regulii de separare a faptelor de interpretare."
+        },
+        {
+          "fragment": "Pompierii recomandă controlul periodic al instalației electrice la un service autorizat și atenție la semne precum mirosul de plastic încins sau siguranțele care se ard repetat.",
+          "problema": "Recomandările sunt preluate din rubrica de prevenție a sursei, dar atribuite generic „pompierilor”, nu ISU Vâlcea, iar paragraful are mai mult de trei propoziții și depășește structura de 1–3 propoziții."
+        },
+        {
+          "fragment": "ISU mai recomandă să nu se ridice capota.",
+          "problema": "Idee corectă din sursă, dar formularea e abruptă; instituția trebuie numită complet („ISU Vâlcea”)."
+        },
+        {
+          "fragment": "Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite.",
+          "problema": "Formularea „în limitele găsite” este jargon preluat din sursă, neclar pentru cititor, contrar cerinței de cuvinte simple."
+        },
+        {
+          "fragment": "Râmnicu Vâlcea: incendiu la un autoturism pe Calea lui Traian",
+          "problema": "Titlul are sub 50 de caractere (aprox. 61 cu spații: corect), dar nu menționează data; problemă minoră, fără impact de fond."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele principale (data, locul, forțele, locul focului, cauza probabilă) corespund sursei T1, fără persoane numite și fără senzaționalism. Rămân mici probleme de formulare și atribuire (cauza din dek fără atribuire, recomandări atribuite vag, ultimul paragraf prea lung, jargon), deci merită o verificare rapidă a redactorului, nu respingere."
+    },
+    "scris": "2026-12-18T13:55:12+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
 }
