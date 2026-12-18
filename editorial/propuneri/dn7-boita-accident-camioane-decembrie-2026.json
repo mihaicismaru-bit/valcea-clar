@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "dn7-boita-accident-camioane-decembrie-2026",
+  "section": "MOBILITATE",
+  "headline": "DN7, blocat la Boița după un accident între două ansambluri rutiere",
+  "dek": "Circulația pe DN7, Valea Oltului, a fost blocată complet vineri dimineață, în zona Boița din județul Sibiu. Este al doilea accident în aceeași zonă în câteva ore.",
+  "paragraphs": [
+   "Traficul pe DN7, Valea Oltului, a fost blocat complet vineri, 18 decembrie, dimineața, în zona localității Boița, județul Sibiu. Motivul este un accident în care au fost implicate două ansambluri de vehicule, potrivit Se întâmplă în Vâlcea.",
+   "Accidentul a avut loc în apropierea sensului giratoriu de la breteaua de acces către autostrada A1. Potrivit polițiștilor sibieni, circulația era oprită pe ambele sensuri. La fața locului au intervenit pompierii sibieni, cu două echipaje SMURD, o ambulanță SAJ și o autospecială de stingere.",
+   "Din primele cercetări ale polițiștilor rutieri, din cauze încă nestabilite, o placă metalică s-a desprins din încărcătura unui TIR și a căzut pe sensul opus. Un alt ansamblu rutier a trecut peste placă și a fost proiectat în bordură. O pasageră, în vârstă de 20 de ani, a fost rănită și dusă la spital.",
+   "În noaptea de joi spre vineri, în jurul orei 2:00, un alt accident cu trei camioane se produsese în aceeași zonă și perturbase serios circulația. Polițiștii le cer șoferilor prudență și respectarea indicațiilor agenților rutieri. Sursa nu spune când va fi reluată circulația."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul „FOTO – DN7, blocat din nou la Boița. Al doilea accident cu camioane”, 18 decembrie",
+    "url": "https://seintamplainvalcea.ro/2026/12/18/foto-dn7-blocat-din-nou-la-boita-al-doilea-accident-cu-camioane/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "DN7, pe Valea Oltului, a fost blocat complet vineri dimineață la Boița, în județul Sibiu, după un accident între două ansambluri rutiere. Este al doilea accident în zonă în câteva ore, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "DN7 a fost blocat complet vineri dimineață la Boița, după un accident între două ansambluri rutiere. Polițiștii recomandă prudență și respectarea indicațiilor agenților. Sursa nu spune când se reia circulația. Link în bio. #valcea #valeaoltului"
+ },
+ "redactie": {
+  "element_id": "da0f5ad96f80",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/foto-dn7-blocat-din-nou-la-boita-al-doilea-accident-cu-camioane/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Se întâmplă în Vâlcea",
+     "problema": "Singura sursă este un ziar local (T2). Ghidul cere ca articolul să fie citat explicit și să treacă pe la redactor; nu există document oficial al Poliției sau ISU."
+    },
+    {
+     "fragment": "Potrivit polițiștilor sibieni, circulația era oprită pe ambele sensuri.",
+     "problema": "Articolul trece la timpul trecut o situație pe care sursa o descrie ca fiind în desfășurare („este blocată”, „intervenția este în desfășurare”). Nu se știe dacă circulația a fost reluată, deci „era oprită” și „a fost blocată” sugerează o situație încheiată."
+    },
+    {
+     "fragment": "Este al doilea accident în aceeași zonă în câteva ore.",
+     "problema": "Afirmația din dek este prezentată ca fapt propriu al redacției, deși provine din sursă, iar dek-ul nu atribuie informația."
+    },
+    {
+     "fragment": "O pasageră, în vârstă de 20 de ani, a fost rănită și dusă la spital.",
+     "problema": "Subiect cu victimă rănită. Ghidul cere trecerea pe la redactor pentru articolele despre victime; vârsta victimei e un detaliu de identificare inutil. Sursa spune că a suferit vătămări corporale și a fost transportată la spital."
+    },
+    {
+     "fragment": "Motivul este un accident în care au fost implicate două ansambluri de vehicule, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Titlul spune „între două ansambluri rutiere”, dar sursa descrie o placă metalică desprinsă dintr-un TIR și un alt vehicul proiectat în bordură; formularea „accident între două ansambluri” poate induce în eroare cu privire la mecanismul accidentului."
+    },
+    {
+     "fragment": "o autospecială de stingere",
+     "problema": "Articolul omite că unul dintre echipajele SMURD era cu medic și că o persoană era evaluată medical, detalii prezente în sursă; omisiunea nu e gravă, dar contextul medical e incomplet."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Sursa e un ziar local (T2), iar subiectul implică o victimă rănită, deci articolul trebuie să treacă pe la redactor conform ghidului. Faptele principale (locul, ora, placa metalică, vârsta pasagerei, accidentul din noapte) reies din sursă și nu sunt numite persoane private. Rămân de corectat timpul verbelor pentru o situație în desfășurare, atribuirea din dek și detaliul inutil al vârstei victimei."
+  },
+  "scris": "2026-12-18T11:34:46+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
