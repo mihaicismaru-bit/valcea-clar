@@ -1,9 +1,117 @@
 {
-  "updated_local": "2026-12-17T19:56:48+02:00",
+  "updated_local": "2026-12-18T07:58:56+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: 14 nonagenari, premiați de Primărie în „Clubul Longevivilor”",
+      "dek": "Primăria a premiat 14 vârstnici între 90 și 99 de ani, cu diplome și tichete valorice de 500 sau 700 de lei, scrie Opinia Vâlcea. Pe tot parcursul anului au fost premiați 56 de vârstnici.",
+      "paragraphs": [
+        "Primăria Municipiului Râmnicu Vâlcea, prin Direcția de Asistență Socială, a premiat 14 nonagenari de sărbători, scrie Opinia Vâlcea. Vârstnicii au fost premiați la domiciliu sau la sediul administrativ din strada General Magheru, după opțiunea fiecăruia.",
+        "Ei au primit diplome și tichete valorice de 500 de lei, pentru vârstele între 90 și 94 de ani, sau de 700 de lei, pentru vârstele între 95 și 99 de ani.",
+        "Potrivit Opinia Vâlcea, de-a lungul anului 2026 Municipalitatea a premiat în total 56 de vârstnici la intrarea în „Clubul Longevivilor”."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — articolul din 17 decembrie despre premierea nonagenarilor",
+          "url": "https://www.opiniavl.ro/2026/12/17/14-nonagenari-au-fost-felicitati-si-premiati-de-primaria-municipiului-la-intrarea-in-clubul-longevivilor/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-nonagenari-premiati-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000057,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-nonagenari-premiati-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T07:58:56+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Râmnicu Vâlcea: Centrul „Ioana” găzduiește 19 persoane fără adăpost",
+      "dek": "Centrul Social de Urgență „Ioana” are 21 de locuri și poate suplimenta paturile. Cetățenii sunt rugați să îndrume persoanele fără adăpost către centru.",
+      "paragraphs": [
+        "Centrul Social de Urgență „Ioana” din Râmnicu Vâlcea găzduiește 19 persoane fără adăpost, potrivit Opiniei de Vâlcea, care citează datele din 17 decembrie. Din cauza temperaturilor scăzute, unele persoane au cerut găzduire, iar altele au fost aduse sau îndrumate de echipajele Poliției Locale.",
+        "Structura este administrată de Primăria Râmnicu Vâlcea, prin Direcția de Asistență Socială. Pe lângă cazare și hrană, beneficiarii primesc sprijin pentru reintegrarea în familie, pentru obținerea drepturilor cuvenite, pentru documente de identitate și consiliere psihologică.",
+        "Potrivit aceleiași surse, în ultima perioadă unele persoane fără adăpost au refuzat sprijinul centrului. Serviciile sociale se acordă doar cu acceptul persoanei.",
+        "Centrul are 21 de locuri în 7 camere, cu posibilitatea de a adăuga paturi pliante și saci de dormit. În 18 ani de la înființare, peste 750 de persoane au primit aici adăpost și ajutor.",
+        "Cine observă o persoană fără adăpost în oraș este rugat să o îndrume spre centrul din Calea lui Traian nr. 88A (telefon 0350428401). Poate sesiza și Direcția Poliției Locale (TelVerde 0800809809) sau Direcția de Asistență Socială (0250741088)."
+      ],
+      "sources": [
+        {
+          "name": "Opinia de Vâlcea — articolul din 17 decembrie despre Centrul Social de Urgență „Ioana”",
+          "url": "https://www.opiniavl.ro/2026/12/17/centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000056,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T07:58:56+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "horezu-accident-motocultoare-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Horezu: o mașină a intrat în două motocultoare și într-un stâlp, o persoană rănită",
+      "dek": "Accidentul s-a produs joi după-amiază, 17 decembrie, potrivit Se întâmplă în Vâlcea. Pompierii și ambulanța au intervenit.",
+      "paragraphs": [
+        "Un accident rutier s-a produs în după-amiaza zilei de joi, 17 decembrie, în orașul Horezu. Potrivit primelor informații, citate de Se întâmplă în Vâlcea, un bărbat aflat la volanul unui autoturism a pierdut controlul direcției de mers.",
+        "Potrivit aceleiași surse, mașina a intrat în două motocultoare expuse în fața unui magazin de utilaje agricole, apoi s-a oprit într-un stâlp de electricitate. O persoană a fost rănită.",
+        "La fața locului au intervenit pompierii și un echipaj al Serviciului de Ambulanță. Gravitatea rănilor nu a fost comunicată."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre accidentul de la Horezu",
+          "url": "https://seintamplainvalcea.ro/2026/12/17/foto-accident-rutier-la-horezu-un-barbat-a-pierdut-controlul-volanului-si-a-lovit-doua-motocultoare/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000055,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/horezu-accident-motocultoare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T07:58:56+02:00",
+      "image_cautat": "2026-12-18"
+    },
     {
       "id": "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -364,9 +472,9 @@
       "priority": 2000045,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/budesti-centru-varstnici-ruda-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-16T11:58:54+02:00",
       "image_cautat": "2026-12-16"
     },
@@ -393,9 +501,9 @@
       "priority": 2000044,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/slatioara-programul-sarbatorilor-de-iarna-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-16T07:58:07+02:00",
       "image_caption": "Foto de context: Slătioara, 2010; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
@@ -433,9 +541,9 @@
       "priority": 2000043,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/otesani-accident-rutier-masina-rasturnata-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-16T07:58:07+02:00",
       "image_cautat": "2026-12-16"
     },
@@ -5580,6 +5688,9 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
+    "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
+    "horezu-accident-motocultoare-decembrie-2026",
     "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
     "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
@@ -5588,12 +5699,12 @@
     "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
     "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
     "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
-    "bujoreni-cadastru-finalizat-decembrie-2026",
-    "budesti-centru-varstnici-ruda-decembrie-2026",
-    "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-    "otesani-accident-rutier-masina-rasturnata-decembrie-2026"
+    "bujoreni-cadastru-finalizat-decembrie-2026"
   ],
   "archive_story_ids": [
+    "budesti-centru-varstnici-ruda-decembrie-2026",
+    "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
+    "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
     "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
