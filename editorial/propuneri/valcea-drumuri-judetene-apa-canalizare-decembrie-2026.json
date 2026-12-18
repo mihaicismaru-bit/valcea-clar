@@ -1,0 +1,82 @@
+{
+  "articol": {
+    "id": "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Consiliul Județean Vâlcea dă primăriilor sectoare de drum pentru lucrări de apă și canal",
+    "dek": "Consiliul Județean Vâlcea a aprobat vineri, 18 decembrie, punerea la dispoziția primăriilor a unor sectoare de drum județean pentru lucrări de apă și canalizare.",
+    "paragraphs": [
+      "Consiliul Județean Vâlcea a aprobat, în ședința din 18 decembrie, punerea la dispoziția primăriilor a unor sectoare de drumuri județene, pentru lucrări de apă și canalizare, potrivit unui mesaj al conducerii Consiliului Județean publicat de Curierul de Râmnic.",
+      "„Oamenii au nevoie de aceste utilități”, se arată în mesaj, care adaugă că instituția îi sprijină. Conducerea Consiliului Județean spune că, dacă în țară ar fi existat o strategie coerentă, ordinea firească ar fi fost întâi apă și canal, apoi asfalt, și că nu Consiliul Județean a decis această ordine.",
+      "Potrivit mesajului, multe dintre drumurile județene au fost modernizate recent cu fonduri europene sau guvernamentale, printre care DJ 678 (Olanu), DJ 646 (unde urmează să fie asfaltat și sectorul dintre Folești și Frâncești) și DJ 703 G, drumul de legătură cu Argeș.",
+      "Cine lucrează pe aceste sectoare are obligația să readucă drumurile la starea în care le-a primit, iar Consiliul Județean spune că va verifica acest lucru la finalul lucrărilor și că nu va tolera drumuri lăsate distruse sau refăcute de mântuială. Mesajul nu precizează ce primării primesc sectoarele și nici lungimea acestora."
+    ],
+    "sources": [
+      {
+        "name": "Curierul de Râmnic — postarea din 18 decembrie despre ședința Consiliului Județean Vâlcea",
+        "url": "https://curierulderamnic.ro/2026/12/18/astazi-in-sedinta-consiliului-judetean-valcea-am-aprobat-proiecte-importante-pentru-comunitatile-locale/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "Consiliul Județean Vâlcea a aprobat punerea la dispoziția primăriilor a unor sectoare de drumuri județene pentru lucrări de apă și canalizare. După lucrări, drumurile trebuie readuse la starea inițială, potrivit postării citate de Curierul de Râmnic.",
+    "instagram": "Consiliul Județean Vâlcea a aprobat punerea la dispoziția primăriilor a unor sectoare de drumuri județene pentru lucrări de apă și canalizare. Printre drumurile menționate sunt DJ 678 (Olanu), DJ 646 și DJ 703 G. După lucrări, drumurile trebuie readuse la starea în care au fost predate. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "85f35013d00d",
+    "sursa": "curierul-de-ramnic",
+    "sursa_url": "https://curierulderamnic.ro/2026/12/18/astazi-in-sedinta-consiliului-judetean-valcea-am-aprobat-proiecte-importante-pentru-comunitatile-locale/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Consiliul Județean Vâlcea a aprobat vineri, 18 decembrie, punerea la dispoziția primăriilor a unor sectoare de drum județean",
+          "problema": "Ziua săptămânii „vineri” nu apare în sursă; sursa spune doar „astăzi” și data din pagină (18 decembrie 2026). Ziua a fost adăugată fără acoperire în document."
+        },
+        {
+          "fragment": "Autorul postării spune că oamenii au nevoie de aceste utilități și că instituția îi sprijină.",
+          "problema": "Autorul nu este identificat. Sursa e scrisă la persoana I („am aprobat”, „noi”), iar textul nu spune cine semnează. Atribuirea către un „autor” vag nu respectă ghidul, care cere ca explicațiile să fie atribuite clar (de exemplu „spune conducerea Consiliului Județean”, dacă sursa o permite)."
+        },
+        {
+          "fragment": "Tot el afirmă că ordinea firească ar fi fost apă și canal, apoi asfalt, dar că aceasta nu a fost decizia Consiliului Județean.",
+          "problema": "Sursa spune „dacă în țară ar fi existat o strategie coerentă în ultimii zeci de ani”, adică o critică a strategiei naționale, și „nu noi am decis asta”. Condiționalul și contextul sunt pierdute, iar fraza e simplificată."
+        },
+        {
+          "fragment": "Sunt menționate DJ 678 (Olanu), DJ 646 (unde urmează să fie asfaltat și sectorul dintre Folești și Frâncești) și DJ 703 G, drumul de legătură cu Argeș.",
+          "problema": "Sursa nu spune că aceste drumuri sunt sectoarele puse la dispoziția primăriilor. Le prezintă ca drumuri modernizate recent, pe care Consiliul Județean le va verifica. Formularea „sunt menționate” sugerează o legătură neconfirmată."
+        },
+        {
+          "fragment": "Autorul scrie că unele drumuri au fost modernizate recent cu fonduri europene sau guvernamentale.",
+          "problema": "Sursa spune „multe dintre ele”, nu „unele”, și le numește „coală”. Cantitatea a fost schimbată. În plus, nu e clar că cele trei drumuri citate sunt cele modernizate."
+        },
+        {
+          "fragment": "El afirmă că nu va tolera drumuri rămase distruse sau refăcute de mântuială după intervenții.",
+          "problema": "Atribuire vagă către „el”, fără identificarea autorului. Sursa mai spune că cine lucrează pe sectoare are obligația să readucă drumurile la standardul la care au fost lăsate, element omis."
+        },
+        {
+          "fragment": "potrivit unei postări publicate de Curierul de Râmnic",
+          "problema": "Sursa este un material din presă locală (T2), nu un document oficial. Conform ghidului, trebuie citat explicit și trece pe la redactor. Postarea pare scrisă de conducerea Consiliului Județean, dar articolul nu a căutat sau citat documentul oficial (hotărârea sau comunicatul Consiliului Județean). Nu s-a verificat nici dacă Curierul de Râmnic doar o preia."
+        },
+        {
+          "fragment": "Vâlcea: sectoare de drumuri județene, date primăriilor pentru apă și canal",
+          "problema": "Titlul are sub 50 de caractere sau este prea vag. Nu are un loc clar și nici un fapt principal precis, deci nu respectă structura cerută pentru titlu."
+        },
+        {
+          "fragment": "Consiliul Județean Vâlcea a aprobat, în ședința din 18 decembrie",
+          "problema": "Sursa nu spune explicit în text data din ședință decât prin „astăzi” și data publicării; data e dedusă din pagină, ceea ce e rezonabil, dar nu e menționat că sursa este o postare, nu o hotărâre. Nu se precizează nici numărul sau conținutul hotărârii."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Sursa este un material din presă locală (T2), deci articolul trece obligatoriu pe la redactor. În plus, are mici nepotriviri față de sursă: ziua „vineri” neacoperită, atribuire vagă către un „autor” neidentificat, „unele” în loc de „multe” și o legătură neconfirmată între drumurile menționate și sectoarele date primăriilor. Subiectul nu este grav, deci nu se respinge, dar necesită corectură și ideal verificarea documentului oficial al Consiliului Județean."
+    },
+    "scris": "2026-12-18T17:55:26+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
+}
