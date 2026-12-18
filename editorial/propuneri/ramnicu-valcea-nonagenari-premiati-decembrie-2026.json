@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: 14 nonagenari, premiați de Primărie în „Clubul Longevivilor”",
+  "dek": "Primăria a premiat 14 vârstnici de peste 90 de ani, cu diplome și tichete valorice de 500 sau 700 de lei. În 2026 au fost premiați 56 de vârstnici.",
+  "paragraphs": [
+   "Primăria Municipiului Râmnicu Vâlcea, prin Direcția de Asistență Socială, a premiat 14 nonagenari de sărbători, scrie Opinia Vâlcea. Vârstnicii au fost premiați la domiciliu sau la sediul administrativ din strada General Magheru, după opțiunea fiecăruia.",
+   "Ei au primit diplome și tichete valorice de 500 de lei, pentru vârstele între 90 și 94 de ani, sau de 700 de lei, pentru vârstele între 95 și 99 de ani.",
+   "Potrivit sursei, în 2026 Municipalitatea a premiat în total 56 de vârstnici la intrarea în „Clubul Longevivilor”. Articolul nu precizează cine sunt persoanele premiate."
+  ],
+  "sources": [
+   {
+    "name": "Opinia Vâlcea — articolul din 17 decembrie despre premierea nonagenarilor",
+    "url": "https://www.opiniavl.ro/2026/12/17/14-nonagenari-au-fost-felicitati-si-premiati-de-primaria-municipiului-la-intrarea-in-clubul-longevivilor/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Primăria Râmnicu Vâlcea a premiat 14 nonagenari la intrarea în „Clubul Longevivilor”. Vârstnicii au primit diplome și tichete valorice de 500 sau 700 de lei.",
+  "instagram": "14 nonagenari au fost premiați de Primăria Râmnicu Vâlcea la intrarea în „Clubul Longevivilor”. Au primit diplome și tichete valorice de 500 sau 700 de lei, în funcție de vârstă. În 2026 au fost premiați 56 de vârstnici. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "4617791ea12b",
+  "sursa": "opinia-valcea",
+  "sursa_url": "https://www.opiniavl.ro/2026/12/17/14-nonagenari-au-fost-felicitati-si-premiati-de-primaria-municipiului-la-intrarea-in-clubul-longevivilor/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Primăria a premiat 14 vârstnici de peste 90 de ani",
+     "problema": "Sursa spune „nonagenari”, adică persoane între 90 și 99 de ani. „Peste 90” e imprecis, iar tichetele sunt prevăzute doar pentru 90–99 de ani."
+    },
+    {
+     "fragment": "În 2026 au fost premiați 56 de vârstnici.",
+     "problema": "Sursa spune că cei 56 au fost premiați „de-a lungul anului 2026”, cu ocazia intrării în „Clubul Longevivilor”. Dek-ul îi leagă de aceeași acțiune și nu precizează că e total anual. Și anul curent ar trebui omis conform ghidului."
+    },
+    {
+     "fragment": "Vârstnicii au fost premiați la domiciliu sau la sediul administrativ din strada General Magheru, după opțiunea fiecăruia.",
+     "problema": "Sursa nu spune că sediul din strada General Magheru aparține Primăriei, ci doar „sediul administrativ”. Formularea e acceptabilă, dar redactorul ar trebui să o confirme."
+    },
+    {
+     "fragment": "Potrivit sursei, în 2026 Municipalitatea a premiat în total 56 de vârstnici",
+     "problema": "Sursa unică e un ziar local (T2), nu un document oficial. Ghidul cere citarea explicită a ziarului și trecerea pe la redactor. Textul spune doar „potrivit sursei” și „scrie Opinia Vâlcea”, fără atribuirea clară a faptelor."
+    },
+    {
+     "fragment": "Articolul nu precizează cine sunt persoanele premiate.",
+     "problema": "Propoziția e corectă, dar pare să sugereze sursa ca pe „articol”, nu ca pe un comunicat oficial. Titlul în schimb prezintă faptul ca sigur, fără atribuire."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Sursa unică este presa locală (T2), așa că articolul trebuie să treacă pe la redactor. Cifrele (14, 56, 500 și 700 de lei, intervalele de vârstă) corespund sursei. Dek-ul spune însă „peste 90 de ani” în loc de nonagenari și amestecă cifra anuală cu acțiunea de acum. Atribuirea către Opinia Vâlcea trebuie făcută mai clar, iar anul curent nu se menționează."
+  },
+  "scris": "2026-12-18T05:55:52+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
