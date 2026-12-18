@@ -1,0 +1,61 @@
+{
+ "articol": {
+  "id": "prundeni-accident-dn64-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "DN 64, la Prundeni: accident cu două mașini, trafic îngreunat spre Drăgășani",
+  "dek": "Traficul se desfășoară cu dificultate spre Drăgășani, după un accident cu două autoturisme, în dimineața de 18 decembrie. Șoferii sunt sfătuiți să circule cu prudență.",
+  "paragraphs": [
+   "Un accident rutier s-a produs vineri dimineață, 18 decembrie, pe DN 64, pe raza localității Prundeni. Potrivit Se întâmplă în Vâlcea, sunt implicate două autoturisme.",
+   "Sursa spune că, în urma impactului, o femeie acuză dureri în zona cervicală. Traficul se desfășoară cu dificultate pe sensul de mers către Drăgășani.",
+   "Împrejurările în care s-a produs accidentul nu se cunosc deocamdată, potrivit sursei. Conducătorii auto sunt sfătuiți să circule cu prudență în zonă."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul „FOTO – Accident rutier pe DN 64, la Prundeni. Trafic îngreunat spre Drăgășani”, 18 decembrie",
+    "url": "https://seintamplainvalcea.ro/2026/12/18/foto-accident-rutier-pe-dn-64-la-prundeni-trafic-ingreunat-spre-dragasani/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Accident pe DN 64, la Prundeni: două autoturisme sunt implicate, iar traficul spre Drăgășani se desfășoară cu dificultate. Șoferii sunt sfătuiți să circule cu prudență.",
+  "instagram": "Accident rutier pe DN 64, la Prundeni, în dimineața de 18 decembrie. Sunt implicate două autoturisme, iar traficul spre Drăgășani este îngreunat. Circulați cu prudență. Link în bio. #valcea #prundeni"
+ },
+ "redactie": {
+  "element_id": "fb7c8add62f0",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/foto-accident-rutier-pe-dn-64-la-prundeni-trafic-ingreunat-spre-dragasani/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Un accident rutier s-a produs vineri dimineață, 18 decembrie",
+     "problema": "Sursa nu spune ziua săptămânii („vineri”), doar „în această dimineață, 18 decembrie 2026”. Ziua a fost adăugată de la sine."
+    },
+    {
+     "fragment": "o femeie acuză dureri în zona cervicală",
+     "problema": "Articolul privește sănătatea unei persoane (o victimă). Conform ghidului, subiectele cu victime sau sănătatea unei persoane trec obligatoriu pe la redactor."
+    },
+    {
+     "fragment": "Potrivit Se întâmplă în Vâlcea, sunt implicate două autoturisme.",
+     "problema": "Sursa este presă locală (T2), nu pe lista albă. Ghidul cere citarea explicită și trecerea prin redactor. Sursa nu este un document oficial, iar în sursă nu există confirmare din partea unei instituții (ISU, Poliție)."
+    },
+    {
+     "fragment": "Traficul se desfășoară cu dificultate spre Drăgășani, după un accident cu două autoturisme, în dimineața de 18 decembrie.",
+     "problema": "În dek informația din sursă („potrivit primelor informații”) este prezentată ca fapt neatribuit, fără mențiunea că datele sunt preliminare."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Sursa este doar presă locală (T2), iar articolul privește o victimă cu probleme de sănătate, deci trebuie verificat de redactor. În plus, „vineri” nu apare în sursă, iar caracterul preliminar al informațiilor („primele informații”) nu este reflectat clar. Restul datelor (DN 64, Prundeni, două autoturisme, trafic spre Drăgășani) corespund sursei."
+  },
+  "scris": "2026-12-18T09:55:33+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
