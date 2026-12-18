@@ -5977,7 +5977,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T17:52:40+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "7af9833410cd",
    "e_stire": true,
@@ -5985,7 +5985,8 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Poziția primarului Băilor Olănești față de comasare; nu e același eveniment cu întâlnirea din Vâlcea, dar ține de același subiect."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/180"
  },
  {
   "id": "b48147ea014b",
@@ -6218,7 +6219,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "581f0d9edce1",
    "e_stire": true,
@@ -6226,7 +6227,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Știre din Vâlcea despre doi bărbați ridicați de polițiști pentru executarea pedepselor; persoanele nu sunt numite, dar trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/181"
  },
  {
   "id": "4aec78972b23",
