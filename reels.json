@@ -150,5 +150,9 @@
   "facebook": "940847679022081",
   "instagram": "17971064490081932",
   "publicat": "2026-12-18T01:00:47+00:00"
+ },
+ "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026": {
+  "incercari": 1,
+  "eroare": "Graph 400: cod 100/33 GraphMethodException"
  }
 }
