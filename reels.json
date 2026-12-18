@@ -152,7 +152,15 @@
   "publicat": "2026-12-18T01:00:47+00:00"
  },
  "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026": {
-  "incercari": 1,
-  "eroare": "Graph 400: cod 100/33 GraphMethodException"
+  "incercari": 2,
+  "facebook": "3301122696742428",
+  "instagram": "18662187340030247",
+  "publicat": "2026-12-18T06:23:44+00:00"
+ },
+ "horezu-incendiu-autoturism-decembrie-2026": {
+  "fara_foto": true
+ },
+ "horezu-accident-motocultoare-decembrie-2026": {
+  "fara_foto": true
  }
 }
