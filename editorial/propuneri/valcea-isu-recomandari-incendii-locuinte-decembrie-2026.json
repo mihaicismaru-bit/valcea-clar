@@ -1,59 +1,59 @@
 {
- "articol": {
-  "id": "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
-  "section": "SIGURANȚĂ",
-  "headline": "Vâlcea: ISU recomandă măsuri împotriva incendiilor la locuințe iarna",
-  "dek": "În sezonul rece trecut, pompierii au intervenit la 139 de incendii în gospodării din județ. ISU Vâlcea reamintește regulile de siguranță la încălzire.",
-  "paragraphs": [
-   "ISU Vâlcea a transmis un set de recomandări pentru evitarea incendiilor la locuințe, odată cu scăderea temperaturilor. Potrivit instituției, riscul crește în special în mediul rural, unde sobele și coșurile de fum sunt principalele surse de încălzire.",
-   "Potrivit ISU „General Magheru” al Județului Vâlcea, în sezonul rece trecut (octombrie 2025 – martie 2026) pompierii au intervenit la 139 de incendii în gospodării. Șase persoane au murit în incendii la locuințe. Cauzele principale au fost coșurile de fum necurățate sau deteriorate, exploatarea necorespunzătoare a instalațiilor de încălzire și defecțiunile electrice, care au generat 50 dintre incendii.",
-   "Printre recomandările pompierilor: coșurile de fum se verifică și se curăță periodic, iar defecțiunile la sobe și centrale se remediază doar de personal autorizat. Pentru aprinderea focului nu se folosesc benzină, petrol sau alte lichide inflamabile. În fața ușiței sobei trebuie pusă o tablă metalică, iar lemnele, mobilierul și textilele se țin la distanță.",
-   "Cenușa și jarul se evacuează în gropi special amenajate sau în recipiente metalice, în afara locuinței. Focul nu se lasă nesupravegheat și trebuie stins înainte de culcare sau la plecarea de acasă. ISU mai recomandă evitarea suprasolicitării prizelor cu radiatoare sau aeroterme și montarea detectoarelor de fum.",
-   "Informații despre comportarea în situații de urgență se găsesc pe platforma fiipregatit.ro și în aplicația mobilă DSU, gratuită în App Store și Google Play."
-  ],
-  "sources": [
-   {
-    "name": "ISU Vâlcea — comunicat de presă: Siguranța gospodăriilor în sezonul rece",
-    "url": "https://isuvl.igsu.ro/comunicate-de-presa/siguranta-gospodariilor-in-sezonul-rece:-recomandarile-isu-valcea-pentru-evitarea-incendiilor-la-locuinte-895",
-    "tier": "T1"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "ISU Vâlcea reamintește regulile de siguranță la încălzire. În sezonul rece trecut, pompierii au intervenit la 139 de incendii în gospodăriile din județ.",
-  "instagram": "ISU Vâlcea a transmis recomandări pentru evitarea incendiilor la locuințe în sezonul rece. Anul trecut, pompierii au intervenit la 139 de incendii în gospodării, iar coșurile de fum și instalațiile de încălzire au fost printre cauzele principale. Link în bio. #valcea #ramnicuvalcea"
- },
- "redactie": {
-  "element_id": "e548ed060087",
-  "sursa": "isu-valcea-comunicate",
-  "sursa_url": "https://isuvl.igsu.ro/comunicate-de-presa/siguranta-gospodariilor-in-sezonul-rece:-recomandarile-isu-valcea-pentru-evitarea-incendiilor-la-locuinte-895",
-  "tier": "T1",
-  "whitelist": true,
-  "risc": "altul",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Cauzele principale au fost coșurile de fum necurățate sau deteriorate, exploatarea necorespunzătoare a instalațiilor de încălzire și defecțiunile electrice, care au generat 50 dintre incendii.",
-     "problema": "Formularea este ambiguă și poate induce în eroare. În sursă, cifra de 50 este în paranteză și se leagă de defecțiunile electrice, nu de cele trei cauze luate împreună."
-    },
-    {
-     "fragment": "Șase persoane au murit în incendii la locuințe.",
-     "problema": "Articolul privește decese, ceea ce îl face subiect sensibil conform ghidului (secțiunea 5) și impune trecerea pe la redactor. Faptul în sine corespunde sursei."
-    },
-    {
-     "fragment": "Vâlcea: ISU recomandă măsuri împotriva incendiilor la locuințe iarna",
-     "problema": "Titlul are sub 50 de caractere (aprox. 68, deci în regulă), dar nu spune clar locul și faptul principal; este acceptabil, dar „iarna” nu apare în sursă, care vorbește despre sezonul rece. Problemă minoră de formulare."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Cifrele, datele și recomandările din articol corespund sursei T1, fără nume de persoane private sau senzaționalism. Articolul menționează însă decese (șase persoane), subiect care trebuie să treacă prin redactor. Mai este de corectat ambiguitatea cu cifra de 50, care aparține doar defecțiunilor electrice."
+  "articol": {
+    "id": "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
+    "section": "SIGURANȚĂ",
+    "headline": "Vâlcea: ISU recomandă măsuri împotriva incendiilor la locuințe în sezonul rece",
+    "dek": "În sezonul rece trecut, pompierii au intervenit la 139 de incendii în gospodării din județ. ISU Vâlcea reamintește regulile de siguranță la încălzire.",
+    "paragraphs": [
+      "ISU Vâlcea a transmis un set de recomandări pentru evitarea incendiilor la locuințe, odată cu scăderea temperaturilor. Potrivit instituției, riscul crește în special în mediul rural, unde sobele și coșurile de fum sunt principalele surse de încălzire.",
+      "Potrivit ISU „General Magheru” al Județului Vâlcea, în sezonul rece trecut (octombrie 2025 – martie 2026) pompierii au intervenit la 139 de incendii în gospodării. Șase persoane au murit în incendii la locuințe. Cauzele principale au fost coșurile de fum necurățate sau deteriorate, exploatarea necorespunzătoare a instalațiilor de încălzire și defecțiunile electrice. Acestea din urmă au provocat 50 dintre incendii.",
+      "Printre recomandările pompierilor: coșurile de fum se verifică și se curăță periodic, iar defecțiunile la sobe și centrale se remediază doar de personal autorizat. Pentru aprinderea focului nu se folosesc benzină, petrol sau alte lichide inflamabile. În fața ușiței sobei trebuie pusă o tablă metalică, iar lemnele, mobilierul și textilele se țin la distanță.",
+      "Cenușa și jarul se evacuează în gropi special amenajate sau în recipiente metalice, în afara locuinței. Focul nu se lasă nesupravegheat și trebuie stins înainte de culcare sau la plecarea de acasă. ISU mai recomandă evitarea suprasolicitării prizelor cu radiatoare sau aeroterme și montarea detectoarelor de fum.",
+      "Informații despre comportarea în situații de urgență se găsesc pe platforma fiipregatit.ro și în aplicația mobilă DSU, gratuită în App Store și Google Play."
+    ],
+    "sources": [
+      {
+        "name": "ISU Vâlcea — comunicat de presă: Siguranța gospodăriilor în sezonul rece",
+        "url": "https://isuvl.igsu.ro/comunicate-de-presa/siguranta-gospodariilor-in-sezonul-rece:-recomandarile-isu-valcea-pentru-evitarea-incendiilor-la-locuinte-895",
+        "tier": "T1"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-18T13:55:12+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": []
- },
- "eveniment": null
+  "social": {
+    "facebook": "ISU Vâlcea reamintește regulile de siguranță la încălzire. În sezonul rece trecut, pompierii au intervenit la 139 de incendii în gospodăriile din județ.",
+    "instagram": "ISU Vâlcea a transmis recomandări pentru evitarea incendiilor la locuințe în sezonul rece. Anul trecut, pompierii au intervenit la 139 de incendii în gospodării, iar coșurile de fum și instalațiile de încălzire au fost printre cauzele principale. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "e548ed060087",
+    "sursa": "isu-valcea-comunicate",
+    "sursa_url": "https://isuvl.igsu.ro/comunicate-de-presa/siguranta-gospodariilor-in-sezonul-rece:-recomandarile-isu-valcea-pentru-evitarea-incendiilor-la-locuinte-895",
+    "tier": "T1",
+    "whitelist": true,
+    "risc": "altul",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Cauzele principale au fost coșurile de fum necurățate sau deteriorate, exploatarea necorespunzătoare a instalațiilor de încălzire și defecțiunile electrice, care au generat 50 dintre incendii.",
+          "problema": "Formularea este ambiguă și poate induce în eroare. În sursă, cifra de 50 este în paranteză și se leagă de defecțiunile electrice, nu de cele trei cauze luate împreună."
+        },
+        {
+          "fragment": "Șase persoane au murit în incendii la locuințe.",
+          "problema": "Articolul privește decese, ceea ce îl face subiect sensibil conform ghidului (secțiunea 5) și impune trecerea pe la redactor. Faptul în sine corespunde sursei."
+        },
+        {
+          "fragment": "Vâlcea: ISU recomandă măsuri împotriva incendiilor la locuințe iarna",
+          "problema": "Titlul are sub 50 de caractere (aprox. 68, deci în regulă), dar nu spune clar locul și faptul principal; este acceptabil, dar „iarna” nu apare în sursă, care vorbește despre sezonul rece. Problemă minoră de formulare."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Cifrele, datele și recomandările din articol corespund sursei T1, fără nume de persoane private sau senzaționalism. Articolul menționează însă decese (șase persoane), subiect care trebuie să treacă prin redactor. Mai este de corectat ambiguitatea cu cifra de 50, care aparține doar defecțiunilor electrice."
+    },
+    "scris": "2026-12-18T13:55:12+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
 }
