@@ -1,106 +1,5 @@
 [
  {
-  "id": "6c10284d8460",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/un-barbat-a-fost-ranit-intr-un-incendiu-la-o-rulota-in-pietrari/",
-  "text": "Un bărbat a fost rănit într-un incendiu la o rulotă, în Pietrari",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "deja_publicat",
-  "triere": {
-   "id": "6c10284d8460",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Un bărbat rănit într-un incendiu la o rulotă în Pietrari; persoană nenumită, sursă T2, trece pe la redactor"
-  }
- },
- {
-  "id": "fb4a3c2bfaf2",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/o-adolescenta-a-fost-ranita-dupa-prabusirea-unei-portiuni-de-tavan-la-dragasani/",
-  "text": "O adolescentă a fost rănită după prăbușirea unei porțiuni de tavan la Drăgășani",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "fb4a3c2bfaf2",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "2",
-   "motiv": "Știre din Drăgășani despre o adolescentă rănită la prăbușirea unui tavan; implică un minor, deci trece pe la redactor. Nu e acoperită de titlurile publicate."
-  },
-  "motiv": "Singura sursă este un site de presă (T2, Radio Oltenia Craiova), nu un document oficial. Articolul privește o minoră rănită într-un incident, iar ghidul cere ca asemenea materiale să treacă pe la redactor. Textul nu are ISU Vâlcea sau Primăria Drăgășani ca sursă directă, iar cauza desprinderii tavanului nu este cunoscută. Se recomandă verificarea la ISU Vâlcea înainte de publicare."
- },
- {
-  "id": "736cf3654e4e",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/un-parc-de-retail-dezvoltat-de-parteneriatul-lui-mirel-radoi-a-fost-finalizat-la-drobeta/",
-  "text": "Un parc de retail dezvoltat de parteneriatul lui Mirel Rădoi a fost finalizat la Drobeta",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "736cf3654e4e",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Parc de retail finalizat la Drobeta, în Mehedinți; nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "72c2d75ec103",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/noul-mers-al-trenurilor-prevede-o-legatura-internationala-cu-oprire-la-targu-jiu/",
-  "text": "Noul mers al trenurilor prevede o legătură internațională cu oprire la Târgu Jiu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "72c2d75ec103",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Noul mers al trenurilor cu legătură internațională și oprire la Târgu Jiu; nu privește specific județul Vâlcea."
-  }
- },
- {
-  "id": "7a172678acc1",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/somajul-in-mehedinti-a-urcat-la-sfarsitul-lunii-noiembrie/",
-  "text": "Șomajul în Mehedinți a urcat la sfârșitul lunii noiembrie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-14T09:52:46+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7a172678acc1",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Șomajul în Mehedinți; nu privește județul Vâlcea."
-  }
- },
- {
   "id": "aff5d6e80263",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8059,5 +7958,65 @@
    "prioritate": "3",
    "motiv": "Prognoză regională pentru Oltenia, fără mențiune specifică Vâlcea și fără document oficial."
   }
+ },
+ {
+  "id": "784cca460d20",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/ploiesti-concert-de-colinde-muse-quartet/",
+  "text": "Ploiesti: Concert de Colinde – Muse Quartet",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-18T10:34:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a9397b910cbc",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/doua-trenuri-electrice-coradia-au-trecut-receptia-preliminara/",
+  "text": "Două trenuri electrice Coradia au trecut recepția preliminară",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T10:34:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "db418d2c3a91",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/romania-primeste-981-de-milioane-de-euro-pentru-investitii-in-energie/",
+  "text": "România primește 981 de milioane de euro pentru investiții în energie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T10:34:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c2b22c054bab",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/parlamentul-a-votat-reguli-suplimentare-de-protectie-pentru-victimele-minore/",
+  "text": "Parlamentul a votat reguli suplimentare de protecție pentru victimele minore",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T10:34:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cd18ffd3917a",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/drumarii-cer-indexarea-salariilor-si-anunta-proteste-la-sfarsitul-lunii/",
+  "text": "Drumarii cer indexarea salariilor și anunță proteste la sfârșitul lunii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-18T10:34:10+00:00",
+  "stare": "nou"
  }
 ]
