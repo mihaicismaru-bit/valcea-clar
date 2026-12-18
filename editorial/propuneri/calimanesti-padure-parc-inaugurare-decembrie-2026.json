@@ -1,83 +1,83 @@
 {
- "articol": {
-  "id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
-  "section": "EVENIMENTE",
-  "headline": "Călimănești: Pădurea-Parc, investiție de peste 23 de milioane de lei, se inaugurează luni",
-  "dek": "Deschiderea oficială va avea loc luni, 21 decembrie 2026, de la ora 12:00, în zona Parcului Central din Călimănești, potrivit presei locale. Proiectul are finanțare europeană.",
-  "paragraphs": [
-   "Noua Pădure-Parc din stațiunea Călimănești, amenajată în zona Hotelului Central, va fi inaugurată luni, 21 decembrie, începând cu ora 12:00. Evenimentul are loc în zona Parcului Central, în prezența reprezentanților administrației publice locale, potrivit Se întâmplă în Vâlcea.",
-   "Proiectul este derulat de Primăria Orașului Călimănești, condusă de primarul Florinel Constantinescu. Valoarea totală este de aproximativ 23,44 milioane de lei, cu finanțare europeană prin Programul Regional Sud-Vest Oltenia 2021–2027.",
-   "Zona de agrement se întinde pe peste 20 de hectare. Include căsuțe tematice, foișoare și personaje din basme și desene animate, trasee de plimbare, locuri de joacă, aparate de fitness, mobilier urban, cișmele cu apă potabilă și iluminat ambiental. Potrivit documentației prezentate de administrația locală, peste 97% din suprafața pădurii-parc a fost păstrată intactă.",
-   "La eveniment vor fi prezentate beneficiile investiției pentru comunitate și pentru turismul stațiunii, urmate de declarații de presă și de un tur al noii zone de agrement."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre inaugurarea Pădurii-Parc din Călimănești",
-    "url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Pădurea-Parc din Călimănești, o investiție de aproximativ 23,44 milioane de lei, se inaugurează luni, 21 decembrie, de la ora 12:00, în zona Parcului Central.",
-  "instagram": "Pădurea-Parc din Călimănești se inaugurează luni, 21 decembrie, de la ora 12:00, în zona Parcului Central. Zona de agrement are peste 20 de hectare, trasee, locuri de joacă și căsuțe tematice. Proiectul costă aproximativ 23,44 milioane de lei și are finanțare europeană. Link în bio. #valcea #calimanesti"
- },
- "redactie": {
-  "element_id": "f8bd0a50ce1c",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "politica",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Călimănești: Pădurea-Parc, investiție de 23,44 milioane de lei, se inaugurează luni",
-     "problema": "Titlul are peste 80 de caractere, dar încape în limita de 90. Totuși, cifra de 23,44 milioane este aproximativă în sursă („aproximativ 23,44 milioane”), iar titlul o prezintă ca valoare exactă."
-    },
-    {
-     "fragment": "Evenimentul are loc în zona Parcului Central, în prezența reprezentanților administrației publice locale, potrivit Se întâmplă în Vâlcea.",
-     "problema": "Sursa unică este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor, iar sursa este citată, dar formularea „potrivit Se întâmplă în Vâlcea” este stângace și atribuie doar o parte din text."
-    },
-    {
-     "fragment": "Proiectul este derulat de Primăria Orașului Călimănești, condusă de primarul Florinel Constantinescu.",
-     "problema": "Menționează primarul pe nume; este un oficial, deci permis, dar subiectul ține de administrație locală, iar articolul vine dintr-o sursă care nu e pe lista albă."
-    },
-    {
-     "fragment": "Include căsuțe tematice, foișoare și personaje din basme și desene animate, trasee de plimbare, locuri de joacă, aparate de fitness, mobilier urban, cișmele cu apă potabilă și iluminat ambiental.",
-     "problema": "Afirmațiile despre dotări sunt prezentate ca fapt, deși sursa este un articol de presă care descrie investiția; nu e clar dacă provin dintr-un document oficial. Lipsesc „bănci de odihnă”, dar omisiunea e minoră."
-    },
-    {
-     "fragment": "Deschiderea oficială are loc luni, 21 decembrie",
-     "problema": "Sursa spune la viitor („va avea loc”) și include anul 2026; formularea la prezent în dek e acceptabilă, dar articolul nu menționează că programul este anunțat, nu confirmat oficial de primărie."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele (data, ora, locul, valoarea, finanțarea, suprafața, procentul de 97%) corespund sursei. Singura sursă este însă presa locală (T2), nu un document oficial, așa că ghidul cere ca articolul să treacă pe la redactor. Mai trebuie precizat că valoarea este aproximativă și că programul vine din anunțul ziarului, nu dintr-un comunicat al primăriei."
+  "articol": {
+    "id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
+    "section": "EVENIMENTE",
+    "headline": "Călimănești: Pădurea-Parc, investiție de peste 23 de milioane de lei, se inaugurează luni",
+    "dek": "Deschiderea oficială va avea loc luni, 21 decembrie 2026, de la ora 12:00, în zona Parcului Central din Călimănești, potrivit presei locale. Proiectul are finanțare europeană.",
+    "paragraphs": [
+      "Noua Pădure-Parc din stațiunea Călimănești, amenajată în zona Hotelului Central, va fi inaugurată luni, 21 decembrie 2026, începând cu ora 12:00. Evenimentul are loc în zona Parcului Central, în prezența reprezentanților administrației publice locale, potrivit Se întâmplă în Vâlcea.",
+      "Proiectul este derulat de Primăria Orașului Călimănești, condusă de primarul Florinel Constantinescu. Potrivit sursei, valoarea totală este de aproximativ 23,44 milioane de lei, cu finanțare europeană prin Programul Regional Sud-Vest Oltenia 2021–2027.",
+      "Zona de agrement se întinde pe peste 20 de hectare. Include căsuțe tematice, foișoare și personaje din basme și desene animate, trasee de plimbare, locuri de joacă, aparate de fitness, mobilier urban, cișmele cu apă potabilă și iluminat ambiental. Potrivit documentației prezentate de administrația locală, peste 97% din suprafața pădurii-parc a fost păstrată intactă.",
+      "La eveniment vor fi prezentate beneficiile investiției pentru comunitate și pentru turismul stațiunii, urmate de declarații de presă și de un tur al noii zone de agrement."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre inaugurarea Pădurii-Parc din Călimănești",
+        "url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-18T09:55:33+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Florinel Constantinescu",
-    "functie": "primarul Orașului Călimănești",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": {
-  "titlu": "Inaugurarea Pădurii-Parc din Călimănești",
-  "categorie": "Comunitate",
-  "data": "2026-12-21",
-  "data_sfarsit": "2026-12-21",
-  "ora": "12:00",
-  "loc": "Parcul Central, zona Hotelului Central",
-  "localitate": "Călimănești",
-  "pret": "",
-  "bilete_url": "",
-  "organizator": "Primăria Orașului Călimănești"
- }
+  "social": {
+    "facebook": "Pădurea-Parc din Călimănești, o investiție de aproximativ 23,44 milioane de lei, se inaugurează luni, 21 decembrie, de la ora 12:00, în zona Parcului Central.",
+    "instagram": "Pădurea-Parc din Călimănești se inaugurează luni, 21 decembrie, de la ora 12:00, în zona Parcului Central. Zona de agrement are peste 20 de hectare, trasee, locuri de joacă și căsuțe tematice. Proiectul costă aproximativ 23,44 milioane de lei și are finanțare europeană. Link în bio. #valcea #calimanesti"
+  },
+  "redactie": {
+    "element_id": "f8bd0a50ce1c",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Călimănești: Pădurea-Parc, investiție de 23,44 milioane de lei, se inaugurează luni",
+          "problema": "Titlul are peste 80 de caractere, dar încape în limita de 90. Totuși, cifra de 23,44 milioane este aproximativă în sursă („aproximativ 23,44 milioane”), iar titlul o prezintă ca valoare exactă."
+        },
+        {
+          "fragment": "Evenimentul are loc în zona Parcului Central, în prezența reprezentanților administrației publice locale, potrivit Se întâmplă în Vâlcea.",
+          "problema": "Sursa unică este un ziar local (T2), nu un document oficial. Conform ghidului, articolul trebuie să treacă pe la redactor, iar sursa este citată, dar formularea „potrivit Se întâmplă în Vâlcea” este stângace și atribuie doar o parte din text."
+        },
+        {
+          "fragment": "Proiectul este derulat de Primăria Orașului Călimănești, condusă de primarul Florinel Constantinescu.",
+          "problema": "Menționează primarul pe nume; este un oficial, deci permis, dar subiectul ține de administrație locală, iar articolul vine dintr-o sursă care nu e pe lista albă."
+        },
+        {
+          "fragment": "Include căsuțe tematice, foișoare și personaje din basme și desene animate, trasee de plimbare, locuri de joacă, aparate de fitness, mobilier urban, cișmele cu apă potabilă și iluminat ambiental.",
+          "problema": "Afirmațiile despre dotări sunt prezentate ca fapt, deși sursa este un articol de presă care descrie investiția; nu e clar dacă provin dintr-un document oficial. Lipsesc „bănci de odihnă”, dar omisiunea e minoră."
+        },
+        {
+          "fragment": "Deschiderea oficială are loc luni, 21 decembrie",
+          "problema": "Sursa spune la viitor („va avea loc”) și include anul 2026; formularea la prezent în dek e acceptabilă, dar articolul nu menționează că programul este anunțat, nu confirmat oficial de primărie."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele (data, ora, locul, valoarea, finanțarea, suprafața, procentul de 97%) corespund sursei. Singura sursă este însă presa locală (T2), nu un document oficial, așa că ghidul cere ca articolul să treacă pe la redactor. Mai trebuie precizat că valoarea este aproximativă și că programul vine din anunțul ziarului, nu dintr-un comunicat al primăriei."
+    },
+    "scris": "2026-12-18T09:55:33+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Florinel Constantinescu",
+        "functie": "primarul Orașului Călimănești",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": {
+    "titlu": "Inaugurarea Pădurii-Parc din Călimănești",
+    "categorie": "Comunitate",
+    "data": "2026-12-21",
+    "data_sfarsit": "2026-12-21",
+    "ora": "12:00",
+    "loc": "Parcul Central, zona Hotelului Central",
+    "localitate": "Călimănești",
+    "pret": "",
+    "bilete_url": "",
+    "organizator": "Primăria Orașului Călimănești"
+  }
 }
