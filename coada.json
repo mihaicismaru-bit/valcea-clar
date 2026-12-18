@@ -7730,7 +7730,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cdbebbd0bd59",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Horezu: un autoturism a luat foc în zona motorului, fără victime"
+  }
  },
  {
   "id": "0db2ce982d0a",
@@ -7742,7 +7750,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "0db2ce982d0a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Incendiu la un autoturism în municipiul Râmnicu Vâlcea, sursă ISU Vâlcea (T1); nu apare în titlurile publicate"
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/176"
  },
  {
   "id": "59666fad030b",
@@ -7754,7 +7771,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "59666fad030b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Material general de prim ajutor, nu este o știre nouă despre un eveniment din județ"
+  }
  },
  {
   "id": "a10cbfe4696d",
@@ -7766,7 +7791,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a10cbfe4696d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: 46 de misiuni ale pompierilor în 48 de ore, un incendiu la Șușani"
+  }
  },
  {
   "id": "e548ed060087",
@@ -7778,7 +7811,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "e548ed060087",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Recomandări ISU Vâlcea pentru prevenirea incendiilor în sezonul rece, util pentru cititori, sursă T1"
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/177"
  },
  {
   "id": "aa77d472739c",
@@ -7790,7 +7832,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "aa77d472739c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "b2d890f8c574",
@@ -7802,7 +7852,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b2d890f8c574",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "f317179da792",
@@ -7814,7 +7872,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f317179da792",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre economică internațională, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "2288012b7c99",
@@ -7826,7 +7892,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2288012b7c99",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "b0974e1db3cb",
@@ -7838,7 +7912,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b0974e1db3cb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Politică din Belgia, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "1d5e87fbe9ab",
@@ -7850,7 +7932,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1d5e87fbe9ab",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Politică internațională (ONU, SUA), nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "22b7559e848b",
@@ -7862,7 +7952,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "22b7559e848b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre China, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "4a14cbb7d3f1",
@@ -7874,7 +7972,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4a14cbb7d3f1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Subiect național despre ordonanța fiscal-bugetară, nu privește specific județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "d5c7f33b5923",
@@ -7886,7 +7992,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d5c7f33b5923",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Comuna Crevedia este în alt județ (Dâmbovița), implică o persoană cercetată; sursă T2, trece pe la redactor"
+  }
  },
  {
   "id": "9afd4abd5552",
@@ -7898,7 +8012,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9afd4abd5552",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect din Capitală, nu privește județul Vâlcea; sursă T2"
+  }
  },
  {
   "id": "8d93c12c22fc",
@@ -7910,7 +8032,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8d93c12c22fc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Propunere legislativă națională despre TVA la cărți și manuale, fără legătură specifică cu județul Vâlcea; sursă T2 și nu e pe lista albă."
+  }
  },
  {
   "id": "6f99fdd2d4d7",
@@ -7922,6 +8052,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6f99fdd2d4d7",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect sportiv despre Universitatea Craiova, fără legătură cu județul Vâlcea; nu este util cititorilor vâlceni."
+  }
  }
 ]
