@@ -1,8 +1,29 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-18T15:57:37+02:00",
+  "updated_at": "2026-12-18T15:58:19+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
+    {
+      "id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
+      "event_id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
+      "story_id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
+      "title": "Inaugurarea Pădurii-Parc din Călimănești",
+      "category": "Comunitate",
+      "start": "2026-12-21T12:00:00+02:00",
+      "event_start": "2026-12-21",
+      "event_end": "2026-12-21",
+      "start_time": "12:00",
+      "venue": "Parcul Central, zona Hotelului Central",
+      "locality": "Călimănești",
+      "price_status": "unknown",
+      "price": null,
+      "ticket_url": null,
+      "organiser": "Primăria Orașului Călimănești",
+      "source_url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
+      "checked_at": "2026-12-18T15:58:19+02:00",
+      "status": "scheduled",
+      "canonical_source": "VÂLCEA CLAR"
+    },
     {
       "id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
       "event_id": "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",

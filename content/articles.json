@@ -1,9 +1,130 @@
 {
-  "updated_local": "2026-12-18T15:57:37+02:00",
+  "updated_local": "2026-12-18T15:58:19+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: Consiliul Local se întrunește pe 22 decembrie",
+      "dek": "Consilierii dezbat marți, 22 decembrie, de la 10:00, proiecte despre impozitele din 2027, rețeaua școlară și bugetul Sport Club Municipal.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea se reunește în ședință ordinară marți, 22 decembrie 2026, la ora 10:00, în sala de ședințe a Primăriei, de pe strada General Praporgescu nr. 14. Primarul a convocat ședința prin dispoziția nr. 2244 din 16 decembrie, potrivit documentului publicat de Opinia Vâlcea.",
+        "Pe ordinea de zi sunt proiecte de hotărâre inițiate de primar. Printre ele: contul de execuție al bugetului la 30 noiembrie, stabilitatea impozitelor și taxelor locale pentru 2027 și rețeaua școlară pentru anul școlar 2027–2028. Sunt înscrise și rectificarea bugetului pe 2026 al Sport Club Municipal și majorarea cheltuielilor salariale la ETA SA și Piețe Prest SA.",
+        "Consilierii vor discuta și prelungirea unor concesiuni de teren, un act adițional la convenția dintre Direcția de Asistență Socială și Asociația „Centrul pentru Familie” și atribuirea prin licitație a amplasamentelor pentru comerțul ocazional „Mărțișor 2027”. Tot pe listă sunt cinci proiecte de autorizare anuală pentru jocuri de noroc, pentru doi operatori economici, la patru puncte de lucru din oraș.",
+        "Un alt proiect privește participarea unei delegații oficiale a municipiului la o vizită în Dar es Salaam, districtul Temeke, din Tanzania, între 15 și 24 ianuarie 2027. Scopul, potrivit documentului, este inițierea demersurilor pentru un acord de înfrățire. Ședința include și prezentarea unei plângeri prealabile, precum și întrebări și interpelări.",
+        "Comisiile de specialitate se întrunesc cu cel puțin o zi înainte de ședință. Materialele ședinței sunt pe www.primariavl.ro, la secțiunea Consiliul Local – Ședințe – Convocări și Proiecte HCL."
+      ],
+      "sources": [
+        {
+          "name": "Opinia Vâlcea — dispoziția nr. 2244 privind convocarea Consiliului Local Râmnicu Vâlcea",
+          "url": "https://www.opiniavl.ro/2026/12/17/sedinta-ordinara-a-consiliului-local-ramnicu-valcea-52/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026.jpg",
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000062,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T15:58:19+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Râmnicu Vâlcea: incendiu la un autoturism pe Calea lui Traian",
+      "dek": "Pompierii au stins pe 17 decembrie un incendiu la compartimentul motor al unui autoturism. Cauza probabilă este un scurtcircuit electric, potrivit ISU Vâlcea.",
+      "paragraphs": [
+        "Pompierii militari au fost solicitați pe 17 decembrie pentru stingerea unui incendiu la un autoturism, în Râmnicu Vâlcea, pe strada Calea lui Traian. Au intervenit forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu o autospecială de stingere cu apă și spumă.",
+        "Potrivit ISU Vâlcea, echipajele au constatat că focul se manifesta la compartimentul motor. Incendiul a fost localizat și stins la scurt timp după sosirea pompierilor.",
+        "ISU Vâlcea indică drept cauză probabilă un scurtcircuit electric. Comunicatul nu menționează victime și nici dimensiunea pagubelor.",
+        "ISU Vâlcea recomandă controlul periodic al instalației electrice la un service autorizat și atenție la semne precum mirosul de plastic încins sau siguranțele care se ard repetat. Dacă apar fum sau flăcări, șoferii trebuie să tragă pe dreapta, să oprească motorul și să sune la 112. Pompierii mai recomandă să nu se ridice capota."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea (știri locale)",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000061,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T15:58:19+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/bcf2c9b1-ff1d-45d1-9519-127107fb3c2a.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/bcf2c9b1-ff1d-45d1-9519-127107fb3c2a.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Călimănești: Pădurea-Parc, investiție de peste 23 de milioane de lei, se inaugurează luni",
+      "dek": "Deschiderea oficială va avea loc luni, 21 decembrie 2026, de la ora 12:00, în zona Parcului Central din Călimănești, potrivit presei locale. Proiectul are finanțare europeană.",
+      "paragraphs": [
+        "Noua Pădure-Parc din stațiunea Călimănești, amenajată în zona Hotelului Central, va fi inaugurată luni, 21 decembrie 2026, începând cu ora 12:00. Evenimentul are loc în zona Parcului Central, în prezența reprezentanților administrației publice locale, potrivit Se întâmplă în Vâlcea.",
+        "Proiectul este derulat de Primăria Orașului Călimănești, condusă de primarul Florinel Constantinescu. Potrivit sursei, valoarea totală este de aproximativ 23,44 milioane de lei, cu finanțare europeană prin Programul Regional Sud-Vest Oltenia 2021–2027.",
+        "Zona de agrement se întinde pe peste 20 de hectare. Include căsuțe tematice, foișoare și personaje din basme și desene animate, trasee de plimbare, locuri de joacă, aparate de fitness, mobilier urban, cișmele cu apă potabilă și iluminat ambiental. Potrivit documentației prezentate de administrația locală, peste 97% din suprafața pădurii-parc a fost păstrată intactă.",
+        "La eveniment vor fi prezentate beneficiile investiției pentru comunitate și pentru turismul stațiunii, urmate de declarații de presă și de un tur al noii zone de agrement."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre inaugurarea Pădurii-Parc din Călimănești",
+          "url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-calimanesti-padure-parc-inaugurare-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000060,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-padure-parc-inaugurare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-18T15:58:19+02:00",
+      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -351,9 +472,9 @@
       "priority": 2000050,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T11:57:29+02:00",
       "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
@@ -391,9 +512,9 @@
       "priority": 2000049,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/pausesti-maglasi-cadouri-copii-investitii-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T10:09:55+02:00",
       "image_caption": "Foto de context: Păușești, 2010; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CerneleleVL.JPG",
@@ -433,9 +554,9 @@
       "priority": 2000048,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T10:09:29+02:00",
       "image_cautat": "2026-12-17"
     },
@@ -5757,6 +5878,9 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
+    "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
+    "calimanesti-padure-parc-inaugurare-decembrie-2026",
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
     "horezu-incendiu-autoturism-decembrie-2026",
     "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
@@ -5765,12 +5889,12 @@
     "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
     "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
-    "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
-    "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
-    "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
-    "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026"
+    "dn7-cotmeana-autocisterna-etanol-decembrie-2026"
   ],
   "archive_story_ids": [
+    "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
+    "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
+    "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
     "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
     "bujoreni-cadastru-finalizat-decembrie-2026",
     "budesti-centru-varstnici-ruda-decembrie-2026",
