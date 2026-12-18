@@ -2,6 +2,62 @@
  "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă.",
  "fotografii": [
   {
+   "id": "pod-vinerea-mare",
+   "fisier": "editorial/foto/pod-vinerea-mare-centru-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Centrul Râmnicu Vâlcea, la podul Vinerea Mare",
+   "cuvinte": [
+    "podul vinerea mare",
+    "podului vinerea mare",
+    "podul vinerii mari",
+    "podului vinerii mari",
+    "podul de la vinerea mare"
+   ]
+  },
+  {
+   "id": "targ-craciun-centru-rmv",
+   "fisier": "editorial/foto/targ-craciun-pasaj-centru-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Târgul de Crăciun și pasajul din centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "târgul de crăciun din râmnicu",
+    "târgului de crăciun din râmnicu",
+    "târgul de crăciun de la râmnicu",
+    "iluminatul festiv din râmnicu",
+    "iluminatului festiv din râmnicu",
+    "pasajul subteran din centru",
+    "pasajul din centrul râmnicului",
+    "pasajului din centrul râmnicului"
+   ]
+  },
+  {
+   "id": "winmarkt-rmv",
+   "fisier": "editorial/foto/winmarkt-craciun-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "winmarkt"
+   ]
+  },
+  {
+   "id": "calea-lui-traian",
+   "fisier": "editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Calea lui Traian, zona Cozia, Râmnicu Vâlcea",
+   "cuvinte": [
+    "calea lui traian",
+    "căii lui traian"
+   ]
+  },
+  {
    "id": "nova-luxury-santier",
    "fisier": "editorial/foto/nova-luxury-santier-2026-08.jpg",
    "sursa": "",
