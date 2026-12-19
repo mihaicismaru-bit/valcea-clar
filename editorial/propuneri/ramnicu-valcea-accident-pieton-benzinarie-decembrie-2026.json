@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-accident-pieton-benzinarie-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Râmnicu Vâlcea: pieton rănit ușor într-o benzinărie de pe strada Matei Basarab",
+  "dek": "Un autoturism și un pieton au fost implicați într-un accident în incinta unei benzinării. Polițiștii cercetează împrejurările.",
+  "paragraphs": [
+   "Un accident rutier cu o persoană rănită s-a produs în seara de 18 decembrie pe strada Matei Basarab din Râmnicu Vâlcea, în incinta unei stații de carburanți Rompetrol. Au fost implicați un autoturism și un pieton.",
+   "Potrivit Se întâmplă în Vâlcea, care citează primele informații, pietonul a suferit răni aparent ușoare. Din datele preliminare, consumul de alcool nu a fost printre cauzele accidentului.",
+   "La fața locului au intervenit trei polițiști de la Biroul Rutier și un criminalist, pentru cercetări și stabilirea împrejurărilor exacte. Sursa nu spune ce urmează după aceste verificări și nu citează un comunicat oficial."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre accidentul din Râmnicu Vâlcea",
+    "url": "https://seintamplainvalcea.ro/2026/12/18/acum-accident-rutier-in-ramnicu-valcea-in-incinta-unei-benzinarii-un-pieton-a-fost-ranit/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Un pieton a fost rănit ușor într-un accident în incinta unei benzinării de pe strada Matei Basarab din Râmnicu Vâlcea. Polițiștii rutieri cercetează împrejurările, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "Accident într-o benzinărie din Râmnicu Vâlcea, pe strada Matei Basarab: un autoturism și un pieton au fost implicați. Pietonul a suferit răni aparent ușoare, iar polițiștii cercetează cauzele. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "73b47d5cdeec",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/acum-accident-rutier-in-ramnicu-valcea-in-incinta-unei-benzinarii-un-pieton-a-fost-ranit/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Potrivit Se întâmplă în Vâlcea, care citează primele informații, pietonul a suferit răni aparent ușoare.",
+     "problema": "Sursa spune și că, potrivit primelor informații, pietonul ar fi vinovat de producerea accidentului. Articolul omite această afirmație, deși a păstrat alte detalii din același paragraf. Omisiunea poate fi justificată de prezumția de nevinovăție, dar trebuie decisă de redactor."
+    },
+    {
+     "fragment": "Polițiștii cercetează împrejurările.",
+     "problema": "Informația e corectă, dar dek-ul nu spune că sursa e un site de presă și că nu există comunicat oficial al Poliției. Ghidul cere atribuirea explicațiilor."
+    },
+    {
+     "fragment": "Un accident rutier cu o persoană rănită s-a produs în seara de 18 decembrie",
+     "problema": "Sursa spune doar „în această seară”. Data 18 decembrie reiese din pagina sursei, dar articolul din 2026 are anul în link și în arhivă, deci nu e o problemă majoră. Ora exactă nu e precizată."
+    },
+    {
+     "fragment": "Sursa nu spune ce urmează după aceste verificări și nu citează un comunicat oficial.",
+     "problema": "Formularea e acceptabilă, dar articolul vine exclusiv dintr-o sursă T2 (presă locală), care nu e pe lista albă. Conform ghidului, trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "Un autoturism și un pieton au fost implicați într-un accident în incinta unei benzinării.",
+     "problema": "Articolul este despre un accident cu o persoană rănită. Ghidul cere trecerea prin redactor pentru subiecte cu persoane implicate în accidente și vătămări."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele de bază corespund sursei: locul, benzinăria Rompetrol, autoturismul și pietonul, rănile ușoare, alcoolul și polițiștii intervenți. Nu sunt persoane numite. Articolul se bazează însă doar pe presa locală (T2), iar subiectul e un accident cu rănit. Ghidul cere redactor, care ar trebui să decidă și dacă omisiunea afirmației despre vinovăția pietonului e corectă."
+  },
+  "scris": "2026-12-19T10:58:08+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
