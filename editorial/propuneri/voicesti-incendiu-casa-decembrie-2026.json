@@ -1,0 +1,70 @@
+{
+  "articol": {
+    "id": "voicesti-incendiu-casa-decembrie-2026",
+    "section": "URGENȚE",
+    "headline": "Voicești: o casă a fost cuprinsă de flăcări vineri seară",
+    "dek": "Incendiul a izbucnit vineri, 18 decembrie, la o locuință din Voicești. Pompierii, cu trei mașini trimise de la Drăgășani, au stins focul, iar o femeie a fost monitorizată de SMURD.",
+    "paragraphs": [
+      "Un incendiu a izbucnit vineri seară, 18 decembrie, la o locuință din Voicești, județul Vâlcea. Potrivit Se întâmplă în Vâlcea, focul se extinsese deja la întreaga casă când au ajuns pompierii.",
+      "Pentru stingerea incendiului au fost trimise trei mașini de intervenție de la Drăgășani. Pompierii au oprit extinderea flăcărilor și au stins focul.",
+      "La fața locului a intervenit și un echipaj SMURD, care a monitorizat o femeie ce prezenta simptomele unui atac de panică. Femeia a refuzat să meargă la spital.",
+      "Cauza incendiului nu a fost precizată în informarea transmisă de pompieri, potrivit publicației Se întâmplă în Vâlcea."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 19 decembrie despre incendiul din Voicești",
+        "url": "https://seintamplainvalcea.ro/2026/12/19/foto-casa-din-voicesti-cuprinsa-de-flacari-noaptea-trecuta-o-femeie-a-suferit-un-atac-de-panica/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "O casă din Voicești a fost cuprinsă de flăcări vineri seară, 18 decembrie. Pompierii din Drăgășani au stins focul, iar o femeie a fost monitorizată de SMURD, potrivit Se întâmplă în Vâlcea.",
+    "instagram": "Incendiu la o locuință din Voicești, vineri seară, 18 decembrie. Trei mașini de pompieri de la Drăgășani au stins focul. O femeie cu simptome de atac de panică a fost monitorizată de SMURD și a refuzat spitalizarea. Link în bio. #valcea #voicesti"
+  },
+  "redactie": {
+    "element_id": "ea65a5596d91",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/19/foto-casa-din-voicesti-cuprinsa-de-flacari-noaptea-trecuta-o-femeie-a-suferit-un-atac-de-panica/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "sanatate",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Voicești: o casă a fost cuprinsă de flăcări vineri seară",
+          "problema": "Titlul are 56 de caractere, deci e în limită. Totuși, „cuprinsă de flăcări” e preluat din titlul sursei, iar întreaga casă era cuprinsă la sosirea pompierilor, deci titlul e în regulă."
+        },
+        {
+          "fragment": "Incendiul a izbucnit vineri, 18 decembrie, la o locuință din Voicești. Pompierii din Drăgășani au stins focul, iar o femeie a fost monitorizată de SMURD.",
+          "problema": "Dek-ul are peste 150 de caractere, dar sub 220, deci e acceptabil. „Pompierii din Drăgășani” e o ușoară reformulare: sursa spune că mașinile au fost trimise de la Drăgășani, nu că pompierii sunt din Drăgășani. Dek-ul nu menționează că sursa e un ziar."
+        },
+        {
+          "fragment": "Pompierii din Drăgășani au stins focul",
+          "problema": "Sursa spune că au fost trimise trei mașini „de la Drăgășani”, nu explicit că pompierii care au stins focul sunt din Drăgășani. Diferență minoră, dar neprecizată în sursă."
+        },
+        {
+          "fragment": "o femeie ce prezenta simptomele unui atac de panică. Femeia a refuzat să meargă la spital.",
+          "problema": "Articolul privește sănătatea unei persoane (o femeie monitorizată medical), ceea ce impune trecerea obligatorie pe la redactor conform ghidului (secțiunea 5)."
+        },
+        {
+          "fragment": "\"sources\": [{\"name\": \"Se întâmplă în Vâlcea ...\", \"tier\": \"T2\"}]",
+          "problema": "Singura sursă este un site de presă locală (T2), nu un document oficial. Ghidul cere ca articolul să treacă pe la redactor și să citeze explicit ziarul; atribuirea apare doar în ultimul paragraf, nu pentru faptele din primul paragraf."
+        },
+        {
+          "fragment": "Potrivit sursei, focul se extinsese deja la întreaga casă când au ajuns pompierii.",
+          "problema": "Formularea „potrivit sursei” este vagă; ghidul cere atribuire explicită (de exemplu „potrivit Se întâmplă în Vâlcea”)."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele (data, locul, trei mașini de la Drăgășani, SMURD, femeia cu atac de panică, cauza neprecizată) corespund sursei și nu apar nume de persoane. Articolul se bazează însă doar pe un site de presă locală (T2) și privește sănătatea unei persoane, deci trebuie verificat de redactor. Atribuirea ziarului ar trebui făcută mai clar în primul paragraf, iar „pompierii din Drăgășani” ar trebui reformulat, fiindcă sursa spune doar că mașinile au fost trimise de la Drăgășani."
+    },
+    "scris": "2026-12-19T17:50:34+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": []
+  },
+  "eveniment": null
+}
