@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-19T13:53:24+00:00",
+ "cand": "2026-12-19T15:29:01+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -143,10 +143,10 @@
   },
   {
    "sursa": "prefectura-valcea",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 99,
    "noi": 0,
-   "eroare": "RuntimeError: robots.txt nu permite"
+   "eroare": ""
   },
   {
    "sursa": "primaria-baile-olanesti",
