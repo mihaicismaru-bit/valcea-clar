@@ -6686,7 +6686,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "2c11e96d02d3",
    "e_stire": true,
@@ -6694,7 +6694,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Concert cu intrare liberă și patinoar la Râmnicu Vâlcea; posibil același eveniment ca cel de colinde deja publicat, de verificat înainte de publicare."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/184"
  },
  {
   "id": "b90bf4c6be1d",
@@ -6726,7 +6727,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "90e6cff89aa3",
    "e_stire": true,
@@ -6734,7 +6735,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Eveniment util în Râmnicu Vâlcea, până duminică; nu e deja publicat."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/185"
  },
  {
   "id": "65aa0984806c",
