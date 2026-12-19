@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "calimanesti-agresiune-jandarmi-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Călimănești: o femeie lovită pe stradă, agresorul oprit de jandarmi",
+  "dek": "Un echipaj al Jandarmeriei Sibiu a oprit joi, 17 decembrie, o agresiune în Călimănești. Bărbatul a fost predat polițiștilor din Vâlcea.",
+  "paragraphs": [
+   "O femeie a fost lovită cu pumnii în plină stradă, joi, 17 decembrie, în Călimănești. Agresiunea a fost oprită de un echipaj al Jandarmeriei Sibiu, aflat în trecere prin zonă, potrivit Se întâmplă în Vâlcea.",
+   "Jandarmii se întorceau dintr-o misiune și mergeau spre Sibiu. Au observat un bărbat care lovea o femeie, au oprit autospeciala și au intervenit.",
+   "Bărbatul a fost imobilizat, iar jandarmii au cerut sprijinul polițiștilor din cadrul IPJ Vâlcea. „Bărbatul a fost imobilizat rapid, iar la fața locului a fost solicitat sprijinul polițiștilor din cadrul IPJ Vâlcea, care l-au preluat pentru continuarea cercetărilor și dispunerea măsurilor legale”, a transmis căpitan Floriana Picioiu, din cadrul Jandarmeriei Sibiu.",
+   "Femeia nu a avut nevoie de îngrijiri medicale. Polițiștii vâlceni au preluat cazul și urmează să stabilească împrejurările în care s-a produs agresiunea și măsurile legale care se impun."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre agresiunea de la Călimănești",
+    "url": "https://seintamplainvalcea.ro/2026/12/18/femeie-lovita-cu-pumnii-in-plina-strada-la-calimanesti-agresorul-imobilizat-de-jandarmi-aflati-in-trecere/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Joi, 17 decembrie, la Călimănești, o femeie a fost lovită pe stradă. Un echipaj al Jandarmeriei Sibiu aflat în trecere l-a imobilizat pe agresor și l-a predat polițiștilor din Vâlcea.",
+  "instagram": "O agresiune a fost oprită joi la Călimănești de jandarmi aflați în trecere spre Sibiu. Bărbatul a fost imobilizat și predat polițiștilor vâlceni, care continuă cercetările. Femeia nu a avut nevoie de îngrijiri medicale. Link în bio. #valcea #calimanesti"
+ },
+ "redactie": {
+  "element_id": "5cc875f83388",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/femeie-lovita-cu-pumnii-in-plina-strada-la-calimanesti-agresorul-imobilizat-de-jandarmi-aflati-in-trecere/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Agresiunea a fost oprită de un echipaj al Jandarmeriei Sibiu, aflat în trecere prin zonă, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Sursa unică este un ziar local (T2), iar articolul privește o infracțiune cu agresor reținut și victimă. Conform ghidului, trebuie să treacă pe la redactor. Sursa citată, la rândul ei, se bazează pe Ora de Sibiu și pe comunicatul Jandarmeriei Sibiu, care nu sunt folosite direct."
+    },
+    {
+     "fragment": "Bărbatul a fost predat polițiștilor din Vâlcea.",
+     "problema": "Subiect sensibil: agresiune asupra unei femei, cu un bărbat reținut/cercetat. Prezumția de nevinovăție impune trecerea prin redactor. Titlul îl numește „agresor” ca fapt dovedit, deși sursa spune doar că polițiștii continuă cercetările."
+    },
+    {
+     "fragment": "Călimănești: o femeie lovită pe stradă, agresorul oprit de jandarmi",
+     "problema": "Titlul prezintă bărbatul ca „agresor” fără atribuire și fără precizarea că cercetările abia încep. Sursa titlului folosește aceeași formulare, dar ghidul cere separarea faptelor de interpretare."
+    },
+    {
+     "fragment": "o femeie lovită cu pumnii în plină stradă",
+     "problema": "Detaliul „cu pumnii” este atribuit în sursă ziarului Ora de Sibiu („Potrivit informațiilor publicate de Ora de Sibiu”), nu comunicatului oficial. Articolul îl prezintă ca fapt, fără atribuire."
+    },
+    {
+     "fragment": "Femeia nu a avut nevoie de îngrijiri medicale.",
+     "problema": "Sursa spune același lucru, dar este o informație despre starea de sănătate a unei victime, subiect care cere trecerea prin redactor. Nu e clar cine confirmă informația."
+    },
+    {
+     "fragment": "https://seintamplainvalcea.ro/2026/12/18/femeie-lovita-cu-pumnii-in-plina-strada-la-calimanesti-agresorul-imobilizat-de-jandarmi-aflati-in-trecere/",
+     "problema": "Articolul nu cere trecerea prin redactor în mod explicit în text și nu indică dacă a existat o sursă oficială (comunicatul Jandarmeriei Sibiu) care ar fi trebuit folosită cu prioritate, conform secțiunii 6."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele de bază corespund sursei, iar numele căpitanului Picioiu apare în citat oficial. Totuși, sursa unică este un ziar local (T2), subiectul este o agresiune cu un bărbat cercetat și o victimă, iar titlul îl numește „agresor” fără rezerve. Ghidul impune verificarea de către redactor; articolul poate fi publicat după corectarea titlului și atribuirea detaliului „cu pumnii”."
+  },
+  "scris": "2026-12-19T17:55:27+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
