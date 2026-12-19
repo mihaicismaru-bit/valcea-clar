@@ -20,12 +20,14 @@ Ordinea fotografiilor:
 from __future__ import annotations
 
 import base64
+import hashlib
 import io
 import json
 import os
 import re
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,16 +133,41 @@ def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
                   'url_imagine': RAW + f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
 
 
-def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT) -> tuple[bytes, dict] | None:
+def _potriveste_luna(f: dict, luna: int) -> bool:
+    return not f.get('luni') or luna in f['luni']
+
+
+def _rotatie_oras(lista: list[dict], art: dict, luna: int) -> list[dict]:
+    """Pozele generale ale orașului, în altă ordine pentru fiecare știre.
+
+    Intră cele marcate `general` (vederea de bază) și `oras` (pozele de străzi și
+    centru care merg pentru orice știre din Râmnicu Vâlcea), doar în lunile lor
+    (`luni`: luminițele de Crăciun nu apar în iulie, copacii verzi nu apar iarna).
+    Ordinea vine din id-ul știrii, deci site-ul, cardul și reel-ul aceleiași știri
+    primesc aceeași poză, iar știri diferite primesc poze diferite.
+    """
+    pool = [f for f in lista if (f.get('general') or f.get('oras')) and _potriveste_luna(f, luna)]
+    if not pool:
+        return []
+    cheie = art.get('id') or art.get('headline', '')
+    start = int(hashlib.sha1(cheie.encode('utf-8')).hexdigest(), 16) % len(pool)
+    return pool[start:] + pool[:start]
+
+
+def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
+                 luna: int | None = None) -> tuple[bytes, dict] | None:
     try:
         lista = json.loads(biblioteca.read_text(encoding='utf-8'))['fotografii']
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
         return None
+    luna = luna or datetime.now(timezone.utc).month
     text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
-    # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume, iar
-    # orașul-reședință (pomenit în aproape orice știre) doar la urmă.
-    potrivite = [f for f in lista if any(c.lower() in text for c in f.get('cuvinte', []))]
-    potrivite.sort(key=lambda f: (bool(f.get('general')), not f.get('fisier')))
+    # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume. Orașul-reședință
+    # (pomenit în aproape orice știre) vine la urmă, cu o poză aleasă prin rotație.
+    potrivite = [f for f in lista if not f.get('general') and any(c.lower() in text for c in f.get('cuvinte', []))]
+    potrivite.sort(key=lambda f: not f.get('fisier'))
+    if any(any(c.lower() in text for c in f.get('cuvinte', [])) for f in lista if f.get('general')):
+        potrivite += [f for f in _rotatie_oras(lista, art, luna) if f not in potrivite]
     for f in potrivite:
         try:
             date = (ROOT / f['fisier']).read_bytes() if f.get('fisier') else descarca(f['url'])
