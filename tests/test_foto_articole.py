@@ -106,6 +106,35 @@ class TestFotoArticole(unittest.TestCase):
         self.assertEqual(meta['sursa'], url)
         self.assertEqual(meta['marcaj'], 'FOTO DE CONTEXT · Tribunalul Vâlcea, 2026')
 
+    def test_stirile_generale_din_oras_primesc_poze_diferite_dupa_sezon(self):
+        import social_vizual as sv
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'editorial' / 'foto').mkdir(parents=True)
+            fotos = [{'id': 'oras', 'fisier': 'editorial/foto/oras.jpg', 'credit': 'X', 'an': '2021',
+                      'loc': 'Lacul', 'cuvinte': ['râmnicu vâlcea'], 'general': True}]
+            for nume, luni in [('craciun1', [12, 1]), ('craciun2', [12, 1]), ('vara', [6, 7])]:
+                fotos.append({'id': nume, 'fisier': f'editorial/foto/{nume}.jpg', 'credit': 'Foto: Vâlcea Clar',
+                              'an': '2026', 'loc': nume, 'cuvinte': [], 'oras': True, 'luni': luni})
+            fotos.append({'id': 'tribunal', 'fisier': 'editorial/foto/tribunal.jpg', 'credit': 'Foto: Vâlcea Clar',
+                          'an': '2026', 'loc': 'tribunal', 'cuvinte': ['tribunalul vâlcea']})
+            for f in fotos:
+                (root / f['fisier']).write_bytes(b'\xff\xd8\xff' + b'0' * 100)
+            bib = root / 'foto_context.json'
+            bib.write_text(json.dumps({'fotografii': fotos}), encoding='utf-8')
+            with mock.patch.object(sv, 'ROOT', root), mock.patch.object(sv, '_imagine_buna', return_value=True):
+                def loc(id_, luna, titlu='Anunț pentru cei din Râmnicu Vâlcea'):
+                    art = {'id': id_, 'headline': titlu, 'dek': ''}
+                    return sv.foto_context(art, None, bib, luna=luna)[1]['marcaj'].split(' · ')[1].split(',')[0]
+                decembrie = {loc(f'stire-{i}', 12) for i in range(30)}
+                iulie = {loc(f'stire-{i}', 7) for i in range(30)}
+                self.assertEqual(decembrie, {'Lacul', 'craciun1', 'craciun2'})
+                self.assertEqual(iulie, {'Lacul', 'vara'})
+                self.assertEqual(loc('stire-3', 12), loc('stire-3', 12))  # aceeași știre, aceeași poză
+                self.assertEqual(loc('x', 12, 'Tribunalul Vâlcea, Râmnicu Vâlcea'), 'tribunal')
+                with self.assertRaises(TypeError):  # fără Râmnicu Vâlcea în text, nicio poză de oraș
+                    loc('y', 12, 'Anunț în Brezoi')
+
     def test_sursele_facebook_nu_se_colecteaza(self):
         surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
         club = [s for s in surse['sources'] if s['id'].startswith('cs-valcea-1924')]

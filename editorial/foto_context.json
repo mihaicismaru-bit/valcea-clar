@@ -1,6 +1,100 @@
 {
- "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă.",
+ "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul).",
  "fotografii": [
+  {
+   "id": "parcul-capela",
+   "fisier": "editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcul Capela, Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcul capela",
+    "parcului capela",
+    "dealul capela",
+    "dealului capela"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "centru-turn-sticla",
+   "fisier": "editorial/foto/centru-turn-sticla-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Strada spre turnul de sticlă, centrul Râmnicu Vâlcea",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "bulevard-tei-centru",
+   "fisier": "editorial/foto/bulevard-tei-centru-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Bulevard în centrul Râmnicu Vâlcea",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "centru-terase-muzeu",
+   "fisier": "editorial/foto/centru-terase-muzeu-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Terase pe bulevardul din centrul Râmnicu Vâlcea",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "sens-giratoriu-centru",
+   "fisier": "editorial/foto/sens-giratoriu-centru-2026-08.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Sens giratoriu în centrul Râmnicu Vâlcea",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
   {
    "id": "pod-vinerea-mare",
    "fisier": "editorial/foto/pod-vinerea-mare-centru-2026-12.jpg",
@@ -14,6 +108,11 @@
     "podul vinerii mari",
     "podului vinerii mari",
     "podul de la vinerea mare"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
    ]
   },
   {
@@ -32,6 +131,11 @@
     "pasajul subteran din centru",
     "pasajul din centrul râmnicului",
     "pasajului din centrul râmnicului"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
    ]
   },
   {
@@ -43,6 +147,11 @@
    "loc": "Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea",
    "cuvinte": [
     "winmarkt"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
    ]
   },
   {
@@ -55,6 +164,11 @@
    "cuvinte": [
     "calea lui traian",
     "căii lui traian"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
    ]
   },
   {
@@ -95,6 +209,15 @@
     "albia râului olănești",
     "malul olăneștiului",
     "olăneștiului"
+   ],
+   "oras": true,
+   "luni": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {

@@ -37,7 +37,7 @@ def _pentru_vizual(art: dict, gazde: set[str]) -> dict:
     surse = art.get('sources') or []
     prima = surse[0] if surse else {}
     gazda = (urllib.parse.urlparse(prima.get('url', '')).hostname or '').removeprefix('www.')
-    return {'headline': art['headline'], 'dek': art.get('dek', ''), 'section': art.get('section', ''),
+    return {'id': art.get('id', ''), 'headline': art['headline'], 'dek': art.get('dek', ''), 'section': art.get('section', ''),
             'surse': surse, 'sursa_url': prima.get('url', ''),
             'whitelist': prima.get('tier') == 'T1' and gazda in gazde, 'foto': art.get('foto')}
 
