@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-19T07:59:06+02:00",
+  "updated_local": "2026-12-19T11:57:23+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Râmnicu Vâlcea: concert BiBi cu intrare liberă în Scuarul Mircea cel Bătrân",
+      "dek": "Sâmbătă, 19 decembrie, la târgul „Decembrie Magic” cântă BiBi, de la 20:00. Patinoarul urmează să funcționeze și în Ajun și de Crăciun.",
+      "paragraphs": [
+        "La târgul „Decembrie Magic” din Râmnicu Vâlcea, programul din 19 decembrie începe la 19:00 cu DJ Tudor. Urmează recitalul BiBi, de la 20:00, în Scuarul Mircea cel Bătrân.",
+        "Potrivit Radio România Oltenia-Craiova, municipalitatea a precizat că intrarea la concert este gratuită.",
+        "Patinoarul târgului urmează să funcționeze pe 24 decembrie, între 10:00 și 21:00, și pe 25 decembrie, între 10:00 și 22:00. Același program este anunțat și pentru duminică, 27 decembrie."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Concert cu intrare liberă și patinoar de sărbători la Râmnicu Vâlcea”, 18 decembrie",
+          "url": "https://www.radiooltenia.ro/concert-cu-intrare-libera-si-patinoar-de-sarbatori-la-ramnicu-valcea/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-concert-bibi-patinoar-decembrie-2026.jpg",
+      "editorial_product": "WEEKEND CLAR",
+      "priority": 2000068,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-concert-bibi-patinoar-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T11:57:23+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
       "section": "COMUNITATE",
@@ -458,9 +497,9 @@
       "priority": 2000056,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T07:58:56+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6079,6 +6118,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
     "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
     "baile-olanesti-comasare-statiuni-decembrie-2026",
@@ -6089,10 +6129,10 @@
     "calimanesti-padure-parc-inaugurare-decembrie-2026",
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
     "horezu-incendiu-autoturism-decembrie-2026",
-    "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
-    "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026"
+    "ramnicu-valcea-nonagenari-premiati-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
     "horezu-accident-motocultoare-decembrie-2026",
     "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
     "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
