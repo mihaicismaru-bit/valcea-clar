@@ -1,9 +1,128 @@
 {
-  "updated_local": "2026-12-19T11:58:27+02:00",
+  "updated_local": "2026-12-19T19:58:18+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "voicesti-incendiu-casa-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Voicești: o casă a fost cuprinsă de flăcări vineri seară",
+      "dek": "Incendiul a izbucnit vineri, 18 decembrie, la o locuință din Voicești. Pompierii, cu trei mașini trimise de la Drăgășani, au stins focul, iar o femeie a fost monitorizată de SMURD.",
+      "paragraphs": [
+        "Un incendiu a izbucnit vineri seară, 18 decembrie, la o locuință din Voicești, județul Vâlcea. Potrivit Se întâmplă în Vâlcea, focul se extinsese deja la întreaga casă când au ajuns pompierii.",
+        "Pentru stingerea incendiului au fost trimise trei mașini de intervenție de la Drăgășani. Pompierii au oprit extinderea flăcărilor și au stins focul.",
+        "La fața locului a intervenit și un echipaj SMURD, care a monitorizat o femeie ce prezenta simptomele unui atac de panică. Femeia a refuzat să meargă la spital.",
+        "Cauza incendiului nu a fost precizată în informarea transmisă de pompieri, potrivit publicației Se întâmplă în Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 19 decembrie despre incendiul din Voicești",
+          "url": "https://seintamplainvalcea.ro/2026/12/19/foto-casa-din-voicesti-cuprinsa-de-flacari-noaptea-trecuta-o-femeie-a-suferit-un-atac-de-panica/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-voicesti-incendiu-casa-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000072,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/voicesti-incendiu-casa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T19:58:18+02:00",
+      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
+      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "voicesti-incendiu-casa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "cernisoara-hora-de-sarbatori-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Cernișoara: șase seri de „Hora de Sărbători”, între 25 decembrie și 7 ianuarie 2027",
+      "dek": "Primăria Cernișoara organizează șase seri de muzică și dans la căminele culturale din Mădulari și Cernișoara. Toate încep la ora 18:00.",
+      "paragraphs": [
+        "Primăria Comunei Cernișoara organizează „Hora de Sărbători”, un eveniment cu șase seri de muzică și dans. Seara începe la 18:00, iar evenimentele sunt găzduite alternativ de căminele culturale din Mădulari și Cernișoara.",
+        "Programul anunțat de primărie: 25 decembrie la Căminul Cultural Mădulari, 26 decembrie la Căminul Cultural Cernișoara, 1 ianuarie 2027 la Mădulari, 2 ianuarie 2027 la Cernișoara, 6 ianuarie 2027 la Mădulari și 7 ianuarie 2027 la Cernișoara.",
+        "Potrivit Se întâmplă în Vâlcea, care citează programul anunțat de Primăria Cernișoara, atmosfera va fi întreținută de formațiile Cristal 2000 și Meloritm."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre Hora de Sărbători de la Cernișoara",
+          "url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-cernisoara-hora-de-sarbatori-decembrie-2026.jpg",
+      "editorial_product": "WEEKEND CLAR",
+      "priority": 2000071,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/cernisoara-hora-de-sarbatori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T19:58:18+02:00",
+      "image_caption": "Foto de context: Cernișoara, 2010; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Armasesti_2.jpg",
+      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "cernisoara-hora-de-sarbatori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "calimanesti-agresiune-jandarmi-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Călimănești: bărbat imobilizat de jandarmi după ce a lovit o femeie pe stradă",
+      "dek": "Un echipaj al Jandarmeriei Sibiu a intervenit joi, 17 decembrie, într-o agresiune pe stradă în Călimănești. Bărbatul a fost predat polițiștilor din Vâlcea.",
+      "paragraphs": [
+        "O femeie a fost lovită în plină stradă, joi, 17 decembrie, în Călimănești, iar agresiunea a fost oprită de un echipaj al Jandarmeriei Sibiu aflat în trecere prin zonă, potrivit Se întâmplă în Vâlcea, care citează Ora de Sibiu și Jandarmeria Sibiu.",
+        "Jandarmii se întorceau dintr-o misiune și mergeau spre Sibiu. Au observat un bărbat care lovea o femeie, au oprit autospeciala și au intervenit.",
+        "Bărbatul a fost imobilizat, iar jandarmii au cerut sprijinul polițiștilor din cadrul IPJ Vâlcea. „Bărbatul a fost imobilizat rapid, iar la fața locului a fost solicitat sprijinul polițiștilor din cadrul IPJ Vâlcea, care l-au preluat pentru continuarea cercetărilor și dispunerea măsurilor legale”, a transmis căpitan Floriana Picioiu, din cadrul Jandarmeriei Sibiu.",
+        "Potrivit aceleiași surse, femeia nu a avut nevoie de îngrijiri medicale. Polițiștii vâlceni au preluat cazul și urmează să stabilească împrejurările în care s-a produs agresiunea și măsurile legale care se impun."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre agresiunea de la Călimănești",
+          "url": "https://seintamplainvalcea.ro/2026/12/18/femeie-lovita-cu-pumnii-in-plina-strada-la-calimanesti-agresorul-imobilizat-de-jandarmi-aflati-in-trecere/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-calimanesti-agresiune-jandarmi-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000070,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-agresiune-jandarmi-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T19:58:18+02:00",
+      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "calimanesti-agresiune-jandarmi-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
       "section": "CULTURĂ",
@@ -387,9 +506,9 @@
       "priority": 2000060,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/calimanesti-padure-parc-inaugurare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T15:58:19+02:00",
       "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
@@ -428,9 +547,9 @@
       "priority": 2000059,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-isu-recomandari-incendii-locuinte-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T15:57:37+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/97fabbe4-0b27-49b9-b643-1dfd760d19eb.jpeg",
@@ -467,9 +586,9 @@
       "priority": 2000058,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/horezu-incendiu-autoturism-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T07:59:33+02:00",
       "image_cautat": "2026-12-18"
     },
@@ -6157,6 +6276,9 @@
     }
   ],
   "current_story_ids": [
+    "voicesti-incendiu-casa-decembrie-2026",
+    "cernisoara-hora-de-sarbatori-decembrie-2026",
+    "calimanesti-agresiune-jandarmi-decembrie-2026",
     "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
@@ -6165,12 +6287,12 @@
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
     "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
-    "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
-    "calimanesti-padure-parc-inaugurare-decembrie-2026",
-    "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
-    "horezu-incendiu-autoturism-decembrie-2026"
+    "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026"
   ],
   "archive_story_ids": [
+    "calimanesti-padure-parc-inaugurare-decembrie-2026",
+    "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
+    "horezu-incendiu-autoturism-decembrie-2026",
     "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
     "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
     "horezu-accident-motocultoare-decembrie-2026",
