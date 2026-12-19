@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-19T17:52:51+00:00",
+ "cand": "2026-12-19T19:50:36+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -95,8 +95,8 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 42,
-   "noi": 4,
+   "linkuri": 41,
+   "noi": 8,
    "eroare": ""
   },
   {

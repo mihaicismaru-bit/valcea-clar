@@ -1,185 +1,5 @@
 [
  {
-  "id": "4fba34de5023",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/casa-de-cultura",
-  "text": "Casa de cultură",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4fba34de5023",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagina Casei de cultură, informație de meniu, nu știre."
-  }
- },
- {
-  "id": "d890ca967295",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/compartiment-achizitii-publice",
-  "text": "Compartiment achiziții publice",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d890ca967295",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagina compartimentului de achiziții, informație de meniu, nu știre."
-  }
- },
- {
-  "id": "9221ba3058c8",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/compartimentul-relatii-cu-publicul-si-comunicare",
-  "text": "Compartimentul relații cu publicul și comunicare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9221ba3058c8",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagina compartimentului de relații cu publicul, informație de meniu, nu știre."
-  }
- },
- {
-  "id": "4c68cf7e0632",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/directia-de-asistenta-sociala",
-  "text": "Direcția de asistență socială",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4c68cf7e0632",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu/serviciu permanent, nu o știre."
-  }
- },
- {
-  "id": "132f53ab7fa1",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/politia-locala",
-  "text": "Poliția locală",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "132f53ab7fa1",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu a unui birou, nu o știre."
-  }
- },
- {
-  "id": "e5c957bce75f",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/resurse-umane",
-  "text": "Resurse umane",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e5c957bce75f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie/serviciu, nu o știre."
-  }
- },
- {
-  "id": "903d108dbf75",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/serviciul-public-comunitar-de-evidenta-a-persoanelor",
-  "text": "Serviciul public comunitar de evidență a persoanelor",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "903d108dbf75",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de serviciu permanent, nu o știre."
-  }
- },
- {
-  "id": "0a89e40f1191",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/serviciul-stare-civila",
-  "text": "Stare civilă",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0a89e40f1191",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de serviciu permanent, nu o știre."
-  }
- },
- {
-  "id": "635e172c7bbf",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/serviciul-public-voluntar-pentru-situatii-de-urgenta",
-  "text": "Serviciul public voluntar pentru situații de urgență",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "635e172c7bbf",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de serviciu permanent, nu o știre."
-  }
- },
- {
   "id": "79868ca0b1b7",
   "sursa": "horezu",
   "sursa_nume": "Primăria Horezu — anunțuri",
@@ -8066,5 +7886,113 @@
    "prioritate": "1",
    "motiv": "deja acoperit: Brezoi: colectarea deșeurilor se mută pe 26 decembrie și 2 ianuarie"
   }
+ },
+ {
+  "id": "02515536d2c6",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/sarbatoarea-talentelor-la-mall-moldova-23-decembrie-2026/",
+  "text": "Sărbătoarea Talentelor la Mall Moldova! – 23 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b6bfce3eaf1a",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/o-viata-de-doua-parale/",
+  "text": "O VIAȚĂ DE DOUĂ PARALE",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7001a4b7b4c0",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/comedy-improv-academy/",
+  "text": "Comedy Improv Academy",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c3d76a4f3e54",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/inteligenta-artificiala-si-prostia-naturala-sketch-comedy-show/",
+  "text": "Inteligența Artificială și Prostia Naturală Sketch Comedy Show",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "124646876bce",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/redswing-trio-have-yourself-a-merry-little-christmas/",
+  "text": "RedSwing Trio “Have yourself a merry little Christmas”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ba0ff8675c25",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/bosquito-at-doors/",
+  "text": "Bosquito @Doors",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "561f98b1cb5c",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/walter-ghicolescu-at-doors/",
+  "text": "Walter Ghicolescu @doors",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6be130a14b9d",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/constanta-craciun-de-poveste/",
+  "text": "Constanta: Craciun de Poveste",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0fc308541696",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/19/primaria-mihaesti-continua-traditia-darurilor-de-craciun-pentru-copii/",
+  "text": "Primăria Mihăești continuă tradiția darurilor de Crăciun pentru copii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
  }
 ]
