@@ -1,0 +1,73 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
+  "section": "CULTURĂ",
+  "headline": "Râmnicu Vâlcea: târg caritabil de carte la Arbusto Coffee Roasters",
+  "dek": "Târgul „Ia o poveste, fă o faptă bună” ține până duminică, 20 decembrie. Donațiile merg la proiectele unei asociații culturale din Vâlcea.",
+  "paragraphs": [
+   "Târgul caritabil de carte „Ia o poveste, fă o faptă bună” se desfășoară la Arbusto Coffee Roasters din Râmnicu Vâlcea, în perioada 17–20 decembrie, potrivit Radio România Oltenia-Craiova.",
+   "Vizitatorii pot alege dintre cărțile pregătite de organizatori. Donația recomandată este de cel puțin 15 lei, sau de 30 de lei pentru volumele noi.",
+   "Fondurile merg către proiectele Asociației pentru Promovarea Culturii și Educației Vâlcea. Târgul este organizat de comunitatea de cititori CA LA CARTE Book Club, împreună cu asociația și gazda evenimentului.",
+   "Sursa nu precizează orarul de funcționare al târgului."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — „Târg caritabil de carte la Râmnicu Vâlcea, până duminică”, 18 decembrie",
+    "url": "https://www.radiooltenia.ro/targ-caritabil-de-carte-la-ramnicu-valcea-pana-duminica/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "WEEKEND CLAR"
+ },
+ "social": {
+  "facebook": "Târgul caritabil de carte „Ia o poveste, fă o faptă bună” are loc la Arbusto Coffee Roasters din Râmnicu Vâlcea până duminică, 20 decembrie. Donația recomandată este de cel puțin 15 lei și merge către proiectele unei asociații culturale.",
+  "instagram": "Târg caritabil de carte la Râmnicu Vâlcea, până duminică, 20 decembrie, la Arbusto Coffee Roasters. Donația recomandată este de cel puțin 15 lei, sau 30 de lei pentru cărțile noi. Banii merg la proiectele Asociației pentru Promovarea Culturii și Educației Vâlcea. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "90e6cff89aa3",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/targ-caritabil-de-carte-la-ramnicu-valcea-pana-duminica/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "până duminică, 20 decembrie",
+     "problema": "Sursa dă doar perioada 17–20 decembrie și titlul „până duminică”. Ziua „duminică” nu e legată explicit de data de 20 decembrie în text; e o deducție a articolului, deși plauzibilă."
+    },
+    {
+     "fragment": "Sursa nu precizează orarul de funcționare al târgului.",
+     "problema": "Paragraf separat, format ca notă, cu o singură propoziție. Corpul are 4 paragrafe, ceea ce e în regulă, dar nota ar fi mai bine integrată în ultimul paragraf."
+    },
+    {
+     "fragment": "Radio România Oltenia-Craiova",
+     "problema": "Singura sursă este un site de presă (T2). Conform ghidului, o știre bazată doar pe alt ziar trebuie să treacă pe la redactor, iar articolul trebuie să-l citeze explicit (ceea ce face)."
+    },
+    {
+     "fragment": "Râmnicu Vâlcea: târg caritabil de carte la Arbusto Coffee Roasters",
+     "problema": "Titlul are sub 90 de caractere, dar peste 50 (66), deci e corect; nicio abatere. Singurul impediment real este sursa T2, care obligă la verificare de către redactor."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, datele, numele și donațiile corespund sursei. Singura sursă este un ziar (T2), nu un document oficial, așa că articolul trece obligatoriu pe la redactor. Mai există mici neconcordanțe: „duminică, 20 decembrie” e o deducție, iar nota despre orar ar putea fi integrată în text."
+  },
+  "scris": "2026-12-19T09:56:00+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": {
+  "titlu": "Târgul caritabil de carte „Ia o poveste, fă o faptă bună”",
+  "categorie": "Târg",
+  "data": "2026-12-17",
+  "data_sfarsit": "2026-12-20",
+  "ora": "",
+  "loc": "Arbusto Coffee Roasters",
+  "localitate": "Râmnicu Vâlcea",
+  "pret": "donație recomandată de cel puțin 15 lei, 30 de lei pentru volumele noi",
+  "bilete_url": "",
+  "organizator": "CA LA CARTE Book Club, Asociația pentru Promovarea Culturii și Educației Vâlcea și Arbusto Coffee Roasters"
+ }
+}
