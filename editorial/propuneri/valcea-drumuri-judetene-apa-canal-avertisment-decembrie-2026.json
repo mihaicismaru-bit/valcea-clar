@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "valcea-drumuri-judetene-apa-canal-avertisment-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "CJ Vâlcea pune drumuri județene la dispoziția primăriilor pentru apă și canal",
+  "dek": "Constructorii care intervin pe drumurile județene trebuie să le readucă la starea inițială, a avertizat președintele CJ Vâlcea, Constantin Rădulescu.",
+  "paragraphs": [
+   "Consiliul Județean Vâlcea a aprobat ieri mai multe proiecte de hotărâre prin care pune la dispoziția primăriilor sectoare de drumuri județene. Acestea vor fi folosite pentru lucrări de alimentare cu apă și canalizare, potrivit Se întâmplă în Vâlcea.",
+   "Președintele CJ Vâlcea, Constantin Rădulescu, a transmis constructorilor un avertisment. Multe dintre drumuri au fost modernizate recent cu fonduri europene sau guvernamentale. „Vom verifica, la finalizarea lucrărilor, ca drumurile să fie aduse exact la starea în care le-am predat”, a declarat el.",
+   "Printre drumurile menționate se află DJ 678, în zona Olanu, DJ 646, recent asfaltat și pentru care sunt prevăzute noi lucrări de modernizare cu fonduri europene, și DJ 703G, care face legătura cu județul Argeș.",
+   "Constantin Rădulescu a precizat că va urmări personal refacerea carosabilului, prin diriginții de șantier și personalul Consiliului Județean, împreună cu primarii localităților vizate. „Nu voi tolera ca, după intervențiile pentru apă și canal, drumurile să rămână distruse sau refăcute de mântuială”, a mai transmis el."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 19 decembrie despre avertismentul președintelui CJ Vâlcea",
+    "url": "https://seintamplainvalcea.ro/2026/12/19/constantin-radulescu-avertisment-pentru-constructorii-care-intervin-pe-drumurile-judetene-nu-voi-tolera-ca-drumurile-sa-ramana-distruse/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Județean Vâlcea pune sectoare de drumuri județene la dispoziția primăriilor pentru lucrări de apă și canalizare. Președintele Constantin Rădulescu spune că va verifica refacerea drumurilor după lucrări.",
+  "instagram": "CJ Vâlcea a aprobat punerea unor sectoare de drumuri județene la dispoziția primăriilor pentru apă și canalizare. Președintele Constantin Rădulescu a declarat că drumurile trebuie readuse la starea inițială. Sunt menționate DJ 678, DJ 646 și DJ 703G. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "d715513c331b",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/19/constantin-radulescu-avertisment-pentru-constructorii-care-intervin-pe-drumurile-judetene-nu-voi-tolera-ca-drumurile-sa-ramana-distruse/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "a aprobat ieri mai multe proiecte de hotărâre",
+     "problema": "„Ieri” nu e o dată clară pentru cititor. Sursa spune „în ședința de ieri”, iar articolul sursă e din 19 decembrie, deci ședința ar fi din 18 decembrie. Ghidul cere date precise, de tipul „18 decembrie”."
+    },
+    {
+     "fragment": "Consiliul Județean Vâlcea a aprobat ieri mai multe proiecte de hotărâre prin care pune la dispoziția primăriilor sectoare de drumuri județene",
+     "problema": "Informația vine doar dintr-un ziar local (T2), nu dintr-un document oficial al CJ Vâlcea. Ghidul cere ca articolul să treacă pe la redactor și ca ziarul să fie citat explicit. Atribuirea apare doar la finalul primei propoziții, iar titlul prezintă faptul ca sigur."
+    },
+    {
+     "fragment": "Printre drumurile menționate se află DJ 678, în zona Olanu, DJ 646, recent asfaltat",
+     "problema": "Sursa spune că președintele a atras atenția asupra acestor drumuri. Nu spune că ele sunt incluse în hotărârile aprobate. Articolul sugerează că drumurile sunt în proiectele de hotărâre."
+    },
+    {
+     "fragment": "Multe dintre drumuri au fost modernizate recent cu fonduri europene sau guvernamentale.",
+     "problema": "Sursa spune că multe dintre ele sunt „recent modernizate”. Articolul o prezintă ca fapt separat, fără atribuire."
+    },
+    {
+     "fragment": "Constructorii care intervin pe drumurile județene trebuie să le readucă la starea inițială, a avertizat președintele CJ Vâlcea, Constantin Rădulescu.",
+     "problema": "Dek-ul are peste 140 de caractere, dar nu spune ce schimbă știrea pentru cititor (unde, cine e afectat). Se concentrează pe avertisment, nu pe hotărârile aprobate."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele de bază corespund sursei, dar sursa e doar presă locală (T2), deci articolul trebuie să treacă pe la redactor. Mai sunt probleme de atribuire, „ieri” fără dată și o formulare care sugerează că drumurile numite sunt în hotărârile aprobate."
+  },
+  "scris": "2026-12-19T10:58:08+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele Consiliului Județean Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
