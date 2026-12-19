@@ -1,145 +1,5 @@
 [
  {
-  "id": "79868ca0b1b7",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public",
-  "text": "Listă documente de interes public",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "79868ca0b1b7",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu cu informații de interes public, nu o știre."
-  }
- },
- {
-  "id": "03443cb4f5ac",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/transparenta-decizionala",
-  "text": "Transparență decizională",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "03443cb4f5ac",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu, nu o știre."
-  }
- },
- {
-  "id": "b08264343270",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/monitorul-oficial",
-  "text": "Monitorul oficial local",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b08264343270",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu/arhivă permanentă, nu o știre."
-  }
- },
- {
-  "id": "e97a95436917",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/zona-metropolitana-horezu",
-  "text": "Zona Metropolitană Horezu",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e97a95436917",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de prezentare permanentă, nu o știre."
-  }
- },
- {
-  "id": "f6f50072003c",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/legislatie",
-  "text": "Legislație",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f6f50072003c",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu cu legislație, nu o știre."
-  }
- },
- {
-  "id": "d16940fcc4ed",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/solicitare-informatii",
-  "text": "Solicitare informații",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d16940fcc4ed",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de serviciu permanent, nu o știre."
-  }
- },
- {
-  "id": "ca18a2ed165d",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/buget-din-toate-sursele-de-venituri",
-  "text": "Buget din toate sursele de venituri",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ca18a2ed165d",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de arhivă/document permanent, nu o știre."
-  }
- },
- {
   "id": "962fd16bf685",
   "sursa": "horezu",
   "sursa_nume": "Primăria Horezu — anunțuri",
@@ -7993,6 +7853,90 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T19:50:36+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "caab9f876225",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/cargo-christmas-rock-at-ploiesti/",
+  "text": "Cargo – Christmas Rock @Ploiești",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T23:02:16+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2a6884d03ab6",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/taraf-de-caliu-fane-dumitrache-taraf-dubluconcert-la-beraria-h/",
+  "text": "Taraf de Caliu + Fane Dumitrache & Taraf | #DubluConcert la Berăria H",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T23:02:16+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "88e1d2be0d87",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/concert-funhouse-i-intrare-libera/",
+  "text": "Concert Funhouse I Intrare liberă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T23:02:16+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8f0a3c60f4f0",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/simion-bogdan-mihai-3/",
+  "text": "Simion Bogdan Mihai",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T23:02:16+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "592af669d326",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/adrian-norocel/",
+  "text": "Adrian Norocel",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T23:02:16+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8f40b73d551a",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/cargo-christmas-rock-14-ani-music-for-autism-at-club-phoenix/",
+  "text": "CARGO Christmas Rock 14 ani Music for Autism @Club Phoenix",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-19T23:02:16+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "253187647fd5",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/19/foto-craciun-la-budesti-peste-350-de-copii-au-primit-cadouri-din-partea-administratiei-locale/",
+  "text": "FOTO – Crăciun la Budești: peste 350 de copii au primit cadouri din partea administrației locale",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-19T23:02:16+00:00",
   "stare": "nou"
  }
 ]
