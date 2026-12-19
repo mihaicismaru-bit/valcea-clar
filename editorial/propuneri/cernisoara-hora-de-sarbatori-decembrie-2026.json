@@ -1,83 +1,82 @@
 {
- "articol": {
-  "id": "cernisoara-hora-de-sarbatori-decembrie-2026",
-  "section": "EVENIMENTE",
-  "headline": "Cernișoara: șase seri de „Hora de Sărbători”, între 25 decembrie și 7 ianuarie",
-  "dek": "Primăria Cernișoara organizează șase seri de muzică și dans la căminele culturale din Mădulari și Cernișoara. Toate încep la ora 18:00.",
-  "paragraphs": [
-   "Primăria Comunei Cernișoara organizează „Hora de Sărbători”, un eveniment cu șase seri de muzică și dans. Seara începe la 18:00, iar evenimentele sunt găzduite alternativ de căminele culturale din Mădulari și Cernișoara.",
-   "Programul anunțat de primărie: 25 decembrie la Căminul Cultural Mădulari, 26 decembrie la Căminul Cultural Cernișoara, 1 ianuarie la Mădulari, 2 ianuarie la Cernișoara, 6 ianuarie la Mădulari și 7 ianuarie la Cernișoara.",
-   "Potrivit sursei, atmosfera va fi întreținută de formațiile Cristal 2000 și Meloritm. Inițiativa îi aparține primarului Dumitru Ciorîcă și administrației locale.",
-   "Sursa nu menționează un preț de intrare și nici o adresă pentru bilete. Informația provine dintr-un articol al presei locale, care citează programul anunțat de Primăria Cernișoara."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre Hora de Sărbători de la Cernișoara",
-    "url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "WEEKEND CLAR"
- },
- "social": {
-  "facebook": "La Cernișoara, Primăria organizează „Hora de Sărbători”: șase seri de muzică și dans, între 25 decembrie și 7 ianuarie, la căminele culturale din Mădulari și Cernișoara. Evenimentele încep la ora 18:00.",
-  "instagram": "Șase seri de muzică și dans la Cernișoara, între 25 decembrie și 7 ianuarie. „Hora de Sărbători” are loc alternativ la căminele culturale din Mădulari și Cernișoara, de la ora 18:00. Pe scenă vor fi formațiile Cristal 2000 și Meloritm. Link în bio. #valcea #cernisoara"
- },
- "redactie": {
-  "element_id": "0f34b9ee318b",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "politica",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre Hora de Sărbători de la Cernișoara",
-     "problema": "Sursa este un site de presă locală (T2). Ghidul cere ca știrea să fie scrisă din documentul oficial, dacă există, iar când singura sursă e un ziar, acesta e citat explicit și articolul trece pe la redactor. Articolul nu citează ziarul explicit în corp la prima mențiune."
-    },
-    {
-     "fragment": "Potrivit sursei, atmosfera va fi întreținută de formațiile Cristal 2000 și Meloritm. Inițiativa îi aparține primarului Dumitru Ciorîcă și administrației locale.",
-     "problema": "Formularea „Potrivit sursei” este vagă, iar atribuirea către ziar sau primărie nu e clară. Punctul 4 afirmă corect că informația vine din presă, dar restul textului prezintă programul ca anunț al primăriei."
-    },
-    {
-     "fragment": "Sursa nu menționează un preț de intrare și nici o adresă pentru bilete.",
-     "problema": "Formularea e corectă ca lipsă de informație, dar „adresă pentru bilete” nu e în sursă. Ghidul recomandă formulări de tipul „Comunicatul nu spune…”, iar sursa nu discută deloc biletele."
-    },
-    {
-     "fragment": "25 decembrie la Căminul Cultural Mădulari, 26 decembrie la Căminul Cultural Cernișoara, 1 ianuarie la Mădulari, 2 ianuarie la Cernișoara, 6 ianuarie la Mădulari și 7 ianuarie la Cernișoara.",
-     "problema": "Datele din program sunt corecte, dar sursa precizează anii (2026 și 2027). Anul curent se omite, însă 1, 2, 6 și 7 ianuarie sunt în anul următor, iar articolul nu spune asta, ceea ce poate crea confuzie."
-    },
-    {
-     "fragment": "Cernișoara: șase seri de „Hora de Sărbători”, între 25 decembrie și 7 ianuarie",
-     "problema": "Titlul are sub 50 de caractere? Are aproximativ 77, deci e în limită. Totuși nu precizează că datele trec în anul următor și nu atribuie informația primăriei."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele (date, locuri, ora 18:00, formațiile, primarul) corespund sursei și nu apar cifre inventate sau persoane private. Sursa este însă un ziar local (T2), nu un document oficial al primăriei, deci conform ghidului articolul trece obligatoriu pe la redactor, iar atribuirea către ziar trebuie făcută explicit."
+  "articol": {
+    "id": "cernisoara-hora-de-sarbatori-decembrie-2026",
+    "section": "EVENIMENTE",
+    "headline": "Cernișoara: șase seri de „Hora de Sărbători”, între 25 decembrie și 7 ianuarie 2027",
+    "dek": "Primăria Cernișoara organizează șase seri de muzică și dans la căminele culturale din Mădulari și Cernișoara. Toate încep la ora 18:00.",
+    "paragraphs": [
+      "Primăria Comunei Cernișoara organizează „Hora de Sărbători”, un eveniment cu șase seri de muzică și dans. Seara începe la 18:00, iar evenimentele sunt găzduite alternativ de căminele culturale din Mădulari și Cernișoara.",
+      "Programul anunțat de primărie: 25 decembrie la Căminul Cultural Mădulari, 26 decembrie la Căminul Cultural Cernișoara, 1 ianuarie 2027 la Mădulari, 2 ianuarie 2027 la Cernișoara, 6 ianuarie 2027 la Mădulari și 7 ianuarie 2027 la Cernișoara.",
+      "Potrivit Se întâmplă în Vâlcea, care citează programul anunțat de Primăria Cernișoara, atmosfera va fi întreținută de formațiile Cristal 2000 și Meloritm."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre Hora de Sărbători de la Cernișoara",
+        "url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "WEEKEND CLAR"
   },
-  "scris": "2026-12-19T17:50:34+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Dumitru Ciorîcă",
-    "functie": "primarul comunei Cernișoara",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": {
-  "titlu": "Hora de Sărbători",
-  "categorie": "Comunitate",
-  "data": "2026-12-25",
-  "data_sfarsit": "2027-01-07",
-  "ora": "18:00",
-  "loc": "Căminul Cultural Mădulari și Căminul Cultural Cernișoara (alternativ)",
-  "localitate": "Cernișoara",
-  "pret": "",
-  "bilete_url": "",
-  "organizator": "Primăria Comunei Cernișoara"
- }
+  "social": {
+    "facebook": "La Cernișoara, Primăria organizează „Hora de Sărbători”: șase seri de muzică și dans, între 25 decembrie și 7 ianuarie, la căminele culturale din Mădulari și Cernișoara. Evenimentele încep la ora 18:00.",
+    "instagram": "Șase seri de muzică și dans la Cernișoara, între 25 decembrie și 7 ianuarie. „Hora de Sărbători” are loc alternativ la căminele culturale din Mădulari și Cernișoara, de la ora 18:00. Pe scenă vor fi formațiile Cristal 2000 și Meloritm. Link în bio. #valcea #cernisoara"
+  },
+  "redactie": {
+    "element_id": "0f34b9ee318b",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre Hora de Sărbători de la Cernișoara",
+          "problema": "Sursa este un site de presă locală (T2). Ghidul cere ca știrea să fie scrisă din documentul oficial, dacă există, iar când singura sursă e un ziar, acesta e citat explicit și articolul trece pe la redactor. Articolul nu citează ziarul explicit în corp la prima mențiune."
+        },
+        {
+          "fragment": "Potrivit sursei, atmosfera va fi întreținută de formațiile Cristal 2000 și Meloritm. Inițiativa îi aparține primarului Dumitru Ciorîcă și administrației locale.",
+          "problema": "Formularea „Potrivit sursei” este vagă, iar atribuirea către ziar sau primărie nu e clară. Punctul 4 afirmă corect că informația vine din presă, dar restul textului prezintă programul ca anunț al primăriei."
+        },
+        {
+          "fragment": "Sursa nu menționează un preț de intrare și nici o adresă pentru bilete.",
+          "problema": "Formularea e corectă ca lipsă de informație, dar „adresă pentru bilete” nu e în sursă. Ghidul recomandă formulări de tipul „Comunicatul nu spune…”, iar sursa nu discută deloc biletele."
+        },
+        {
+          "fragment": "25 decembrie la Căminul Cultural Mădulari, 26 decembrie la Căminul Cultural Cernișoara, 1 ianuarie la Mădulari, 2 ianuarie la Cernișoara, 6 ianuarie la Mădulari și 7 ianuarie la Cernișoara.",
+          "problema": "Datele din program sunt corecte, dar sursa precizează anii (2026 și 2027). Anul curent se omite, însă 1, 2, 6 și 7 ianuarie sunt în anul următor, iar articolul nu spune asta, ceea ce poate crea confuzie."
+        },
+        {
+          "fragment": "Cernișoara: șase seri de „Hora de Sărbători”, între 25 decembrie și 7 ianuarie",
+          "problema": "Titlul are sub 50 de caractere? Are aproximativ 77, deci e în limită. Totuși nu precizează că datele trec în anul următor și nu atribuie informația primăriei."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele (date, locuri, ora 18:00, formațiile, primarul) corespund sursei și nu apar cifre inventate sau persoane private. Sursa este însă un ziar local (T2), nu un document oficial al primăriei, deci conform ghidului articolul trece obligatoriu pe la redactor, iar atribuirea către ziar trebuie făcută explicit."
+    },
+    "scris": "2026-12-19T17:50:34+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Dumitru Ciorîcă",
+        "functie": "primarul comunei Cernișoara",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": {
+    "titlu": "Hora de Sărbători",
+    "categorie": "Comunitate",
+    "data": "2026-12-25",
+    "data_sfarsit": "2027-01-07",
+    "ora": "18:00",
+    "loc": "Căminul Cultural Mădulari și Căminul Cultural Cernișoara (alternativ)",
+    "localitate": "Cernișoara",
+    "pret": "",
+    "bilete_url": "",
+    "organizator": "Primăria Comunei Cernișoara"
+  }
 }
