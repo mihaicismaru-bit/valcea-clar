@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-18T22:01:23+02:00",
+  "updated_local": "2026-12-19T07:58:08+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "baile-olanesti-comasare-statiuni-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Băile Olănești: primarul se opune comasării stațiunii cu alte localități",
+      "dek": "Primarul Sorin Vasilache cere păstrarea formei actuale de organizare a orașului. Un memoriu al edililor din stațiunile balneare va fi trimis ministerului de resort, spune acesta.",
+      "paragraphs": [
+        "Primarul orașului Băile Olănești, Sorin Vasilache, se pronunță pentru păstrarea actualei forme de organizare administrativă a orașului. Poziția vine în contextul discuțiilor de la nivel național despre reorganizarea administrativ-teritorială și posibila comasare a unor localități, potrivit Se întâmplă în Vâlcea.",
+        "Edilul a participat, alături de alți primari din stațiunile balneare, la elaborarea unui memoriu care urmează să fie trimis ministerului de resort. „Ne exprimăm dorința ca stațiunile balneare să își păstreze identitatea, statutul de stațiune balneoclimatică de interes național”, a declarat Sorin Vasilache.",
+        "Printre argumentele primarului sunt specificul balnear, resursele naturale și istoria stațiunii. El a spus că orașul are peste 35 de surse de apă minerală și o recunoaștere la nivel național și internațional.",
+        "În 2027, Băile Olănești marchează 500 de ani de la prima atestare documentară. Nu s-a precizat când va fi trimis memoriul și nici dacă există un proiect concret de comasare care să vizeze orașul."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre poziția primarului din Băile Olănești",
+          "url": "https://seintamplainvalcea.ro/2026/12/17/baile-olanesti-respinge-ideea-comasarii-cu-alte-localitati-primarul-vasilache-cere-pastrarea-identitatii-administrative-a-statiunii/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-baile-olanesti-comasare-statiuni-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000065,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/baile-olanesti-comasare-statiuni-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T07:58:08+02:00",
+      "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
+      "image_credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "baile-olanesti-comasare-statiuni-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -444,9 +484,9 @@
       "priority": 2000053,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T15:57:25+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -5958,6 +5998,7 @@
     }
   ],
   "current_story_ids": [
+    "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
     "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
@@ -5968,10 +6009,10 @@
     "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
     "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
     "horezu-accident-motocultoare-decembrie-2026",
-    "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
-    "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026"
+    "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
     "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
     "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
