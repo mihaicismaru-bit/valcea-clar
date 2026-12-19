@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-accident-calea-lui-traian-decembrie-2026",
+  "section": "MOBILITATE",
+  "headline": "Râmnicu Vâlcea: accident cu două mașini pe Calea lui Traian",
+  "dek": "Coliziunea s-a produs lângă trecerea de pietoni de la River Plaza Mall. Traficul din zonă se desfășoară cu ușoare dificultăți.",
+  "paragraphs": [
+   "Un accident rutier s-a produs pe Calea lui Traian, în centrul municipiului Râmnicu Vâlcea, lângă trecerea de pietoni din fața centrului comercial River Plaza Mall, potrivit Se întâmplă în Vâlcea.",
+   "Două autoturisme au fost implicate într-o coliziune față-spate. Din primele informații, nu au fost raportate victime.",
+   "Traficul se desfășoară cu ușoare dificultăți în zonă. Șoferii sunt sfătuiți să circule cu prudență."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre accidentul din zona River Plaza Mall",
+    "url": "https://seintamplainvalcea.ro/2026/12/18/foto-accident-rutier-in-centrul-municipiului-ramnicu-valcea-in-zona-river-plaza-mall/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Accident cu două autoturisme pe Calea lui Traian din Râmnicu Vâlcea, lângă River Plaza Mall. Potrivit primelor informații, nu sunt victime, iar traficul se desfășoară cu ușoare dificultăți.",
+  "instagram": "Două autoturisme s-au ciocnit pe Calea lui Traian, în centrul Râmnicului, lângă trecerea de pietoni de la River Plaza Mall. Din primele informații, nu sunt victime. Traficul are ușoare dificultăți, iar șoferii sunt sfătuiți să fie prudenți. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "5018a986b8b2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/foto-accident-rutier-in-centrul-municipiului-ramnicu-valcea-in-zona-river-plaza-mall/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Coliziunea s-a produs lângă trecerea de pietoni de la River Plaza Mall. Traficul din zonă se desfășoară cu ușoare dificultăți.",
+     "problema": "Dek-ul are 129 de caractere, deci respectă limita. Nu spune însă ce schimbă știrea pentru cititor (când, cine e afectat); nu e o greșeală de fond."
+    },
+    {
+     "fragment": "Râmnicu Vâlcea: accident cu două mașini pe Calea lui Traian",
+     "problema": "Titlul are sub 50 de caractere (59 cu spații, în limită), dar formularea „două mașini” e informală față de „autoturisme” din sursă; problemă minoră de stil."
+    },
+    {
+     "fragment": "Șoferii sunt sfătuiți să circule cu prudență.",
+     "problema": "Propoziția nu are atribuire. În sursă sfatul apare ca informație a ziarului local, fără să se spună cine sfătuiește șoferii."
+    },
+    {
+     "fragment": "potrivit Se întâmplă în Vâlcea",
+     "problema": "Sursa unică este presa locală (T2), iar ghidul cere ca articolul să treacă pe la redactor. Articolul nu are și o sursă oficială, de exemplu ISU Vâlcea sau Poliția Vâlcea."
+    },
+    {
+     "fragment": "în centrul municipiului Râmnicu Vâlcea, lângă trecerea de pietoni din fața centrului comercial River Plaza Mall",
+     "problema": "Articolul nu spune că informațiile sunt „din primele informații” și că situația putea evolua; sursa precizează că accidentul s-a produs „în urmă cu puțin timp”, fără oră. Articolul nu menționează că ora și circumstanțele nu sunt precizate."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol corespund sursei, iar articolul nu numește persoane și nu e senzaționalist. Singura sursă este presa locală (T2), așa că ghidul cere trecerea pe la redactor. Mai sunt nepotriviri minore: sfatul către șoferi nu e atribuit, iar ora accidentului nu e precizată."
+  },
+  "scris": "2026-12-19T13:55:21+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
