@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
+  "section": "EVENIMENTE",
+  "headline": "Râmnicu Vâlcea: concert BiBi cu intrare liberă în Scuarul Mircea cel Bătrân",
+  "dek": "Sâmbătă, 19 decembrie, la târgul „Decembrie Magic” cântă BiBi, de la 20:00. Patinoarul funcționează în Ajun și de Crăciun.",
+  "paragraphs": [
+   "La târgul „Decembrie Magic” din Râmnicu Vâlcea, programul din 19 decembrie începe la 19:00 cu DJ Tudor. Urmează recitalul BiBi, de la 20:00, în Scuarul Mircea cel Bătrân.",
+   "Potrivit Radio România Oltenia-Craiova, municipalitatea a precizat că intrarea la concert este gratuită.",
+   "Patinoarul târgului urmează să funcționeze pe 24 decembrie, între 10:00 și 21:00, și pe 25 decembrie, între 10:00 și 22:00. Același orar a fost comunicat pentru duminică, 27 decembrie."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — „Concert cu intrare liberă și patinoar de sărbători la Râmnicu Vâlcea”, 18 decembrie",
+    "url": "https://www.radiooltenia.ro/concert-cu-intrare-libera-si-patinoar-de-sarbatori-la-ramnicu-valcea/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "WEEKEND CLAR"
+ },
+ "social": {
+  "facebook": "Sâmbătă, 19 decembrie, la târgul „Decembrie Magic” din Râmnicu Vâlcea începe programul la 19:00 cu DJ Tudor, iar de la 20:00 cântă BiBi, cu intrare liberă, în Scuarul Mircea cel Bătrân. Patinoarul funcționează în Ajun și pe 25 decembrie.",
+  "instagram": "Sâmbătă, 19 decembrie, la „Decembrie Magic” în Râmnicu Vâlcea: DJ Tudor de la 19:00, apoi recital BiBi de la 20:00 în Scuarul Mircea cel Bătrân. Intrarea este gratuită. Patinoarul funcționează pe 24 și 25 decembrie. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "2c11e96d02d3",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/concert-cu-intrare-libera-si-patinoar-de-sarbatori-la-ramnicu-valcea/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Sâmbătă, 19 decembrie, la târgul „Decembrie Magic” cântă BiBi, de la 20:00.",
+     "problema": "Sursa nu precizează anul, iar „sâmbătă” reiese doar din subtitlul sursei; ziua e corectă. Fără problemă de fond, dar articolul se bazează exclusiv pe un ziar (T2)."
+    },
+    {
+     "fragment": "\"tier\": \"T2\"",
+     "problema": "Sursa unică este presă (T2, Radio România Oltenia-Craiova), nu un document oficial T1. Conform ghidului, articolul trebuie să citeze explicit presa și să treacă pe la redactor."
+    },
+    {
+     "fragment": "Patinoarul funcționează în Ajun și de Crăciun.",
+     "problema": "Sursa spune „urmează să funcționeze”, ceea ce e viitor/program, nu certitudine; dek-ul îl prezintă ca fapt în prezent. Nuanță minoră."
+    },
+    {
+     "fragment": "Același orar a fost comunicat pentru duminică, 27 decembrie.",
+     "problema": "Sursa nu spune cine a comunicat orarul, iar fraza lipsește din dek. Fragmentul e corect față de sursă, dar atribuirea e vagă („a fost comunicat”)."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, orele și datele concordă cu sursa, dar singura sursă este presă (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor. Sursa oficială (municipalitatea) nu are link, iar atribuirile sunt vagi în câteva locuri."
+  },
+  "scris": "2026-12-19T09:56:00+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": {
+  "titlu": "Concert BiBi la „Decembrie Magic”",
+  "categorie": "Concert",
+  "data": "2026-12-19",
+  "data_sfarsit": "2026-12-19",
+  "ora": "20:00",
+  "loc": "Scuarul Mircea cel Bătrân",
+  "localitate": "Râmnicu Vâlcea",
+  "pret": "intrare liberă",
+  "bilete_url": "",
+  "organizator": ""
+ }
+}
