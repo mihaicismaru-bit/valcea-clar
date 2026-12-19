@@ -6120,7 +6120,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "4aec78972b23",
    "e_stire": true,
@@ -6128,7 +6128,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Știre din Râmnicu Vâlcea despre premierea a 54 de cupluri de Primărie; util, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/182"
  },
  {
   "id": "3200a8629473",
@@ -6483,7 +6484,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "920c2ff782ff",
    "e_stire": true,
@@ -6491,7 +6492,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Directorii școlari din Râmnicu Vâlcea au semnat contractele de management, subiect nou de interes local; sursă T2."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/183"
  },
  {
   "id": "da0f5ad96f80",
@@ -7948,7 +7950,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "28296c604dd3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție a copiilor din Galeriile Cromatic, la Craiova, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "f09f9b3c8102",
@@ -7960,7 +7970,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f09f9b3c8102",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție a Muzeului Satului cu măști de iarnă, în afara județului Vâlcea."
+  }
  },
  {
   "id": "ab157e44a379",
@@ -7972,7 +7990,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab157e44a379",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Turneu de teatru la Craiova, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "6632d8276289",
@@ -7984,7 +8010,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6632d8276289",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție de la Craiova, în afara județului Vâlcea."
+  }
  },
  {
   "id": "b10773be4768",
@@ -7996,7 +8030,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b10773be4768",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Măsură națională privind asigurații, nu are o componentă specifică pentru județul Vâlcea."
+  }
  },
  {
   "id": "c48a614065d3",
@@ -8008,6 +8050,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c48a614065d3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Termen de raportare național pentru spitale, fără aplicare specifică în Vâlcea."
+  }
  }
 ]
