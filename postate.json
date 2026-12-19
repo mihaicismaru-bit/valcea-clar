@@ -382,5 +382,23 @@
   "facebook": "1234360446430980_122132698677440772",
   "instagram": "18130252543699870",
   "ultima_incercare": "2026-12-19T10:00:55+00:00"
+ },
+ "calimanesti-agresiune-jandarmi-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "1234360446430980_122132756577440772",
+  "instagram": "17994418506064530",
+  "ultima_incercare": "2026-12-19T18:09:47+00:00"
+ },
+ "cernisoara-hora-de-sarbatori-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "1234360446430980_122132756715440772",
+  "instagram": "18033466946872042",
+  "ultima_incercare": "2026-12-19T18:09:59+00:00"
+ },
+ "voicesti-incendiu-casa-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "1234360446430980_122132756871440772",
+  "eroare": "Graph 500: cod 2/None OAuthException",
+  "ultima_incercare": "2026-12-19T18:10:05+00:00"
  }
 }
