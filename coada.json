@@ -7935,7 +7935,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "2ea4aa34de26",
    "e_stire": true,
@@ -7943,7 +7943,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Retragerea unui comisar-șef de poliție din Vâlcea după aproape 30 de ani de carieră. Nu e acoperit de titlurile publicate. Sursa e T2 și numește o persoană, deci trece pe la redactor."
-  }
+  },
+  "motiv": "Sursa este un material de opinie/omagiu din presa locală (T2), cu aprecieri subiective și fără un document oficial. Singura informație factuală este pensionarea unei persoane publice, iar articolul ar trebui oricum verificat de redactor. Nu conține o știre cu utilitate directă pentru cititori și nu poate fi publicat automat."
  },
  {
   "id": "5cc875f83388",
@@ -7955,7 +7956,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "5cc875f83388",
    "e_stire": true,
@@ -7963,7 +7964,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Agresiune într-un loc public la Călimănești, agresorul reținut de jandarmi. Nu e acoperit de titlurile publicate. Sursa e T2 și implică o infracțiune, deci trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/193"
  },
  {
   "id": "d215a7818558",
@@ -7975,7 +7977,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d215a7818558",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de agendă de evenimente, cu aspect promoțional, fără sursă oficială; nu este o știre."
+  }
  },
  {
   "id": "f2cfe51ec71f",
@@ -7987,7 +7997,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f2cfe51ec71f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment marcat ca expirat din agendă, deci informație veche și fără utilitate pentru cititori."
+  }
  },
  {
   "id": "8c2d3df62f36",
@@ -7999,7 +8017,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8c2d3df62f36",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de eveniment din agendă, cu aspect promoțional, fără sursă oficială."
+  }
  },
  {
   "id": "28b7573cd05c",
@@ -8011,7 +8037,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "28b7573cd05c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert în București, promovat din agendă; nu privește județul Vâlcea și nu este știre."
+  }
  },
  {
   "id": "52b035861ef4",
@@ -8023,6 +8057,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "52b035861ef4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "deja acoperit: Brezoi: colectarea deșeurilor se mută pe 26 decembrie și 2 ianuarie"
+  }
  }
 ]
