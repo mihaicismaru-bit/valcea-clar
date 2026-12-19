@@ -7229,7 +7229,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "5018a986b8b2",
    "e_stire": true,
@@ -7237,7 +7237,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Accident rutier în centrul Râmnicu Vâlcea, zona River Plaza, eveniment distinct de cele deja publicate; sursă T2, trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/188"
  },
  {
   "id": "623832485565",
@@ -7410,7 +7411,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "ccfecb5f0a81",
    "e_stire": true,
@@ -7418,7 +7419,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Control rutier în Tomșani cu alcoolemie de 0,94 mg/l. Persoana nu e numită, dar cazul ține de infracțiune și necesită redactor, sursa fiind T2."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/189"
  },
  {
   "id": "0f34b9ee318b",
