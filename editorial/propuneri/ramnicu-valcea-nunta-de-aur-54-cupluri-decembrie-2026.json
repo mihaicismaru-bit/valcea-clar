@@ -1,0 +1,76 @@
+{
+  "articol": {
+    "id": "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
+    "section": "COMUNITATE",
+    "headline": "Râmnicu Vâlcea: 54 de cupluri, premiate la „Nunta de Aur” de Primărie",
+    "dek": "Cuplurile care au împlinit 50 de ani de căsnicie au primit joi, 17 decembrie, diplome și câte 1.000 de lei în tichete valorice.",
+    "paragraphs": [
+      "Joi, 17 decembrie, Sala de festivități a Colegiului Național „Mircea cel Bătrân” din Râmnicu Vâlcea a găzduit ultima ceremonie „Nunta de Aur” din 2026. Au fost premiate 54 de cupluri, cu o Diplomă de Fidelitate și un premiu de 1.000 de lei, sub formă de tichete valorice, potrivit Opiniei de Vâlcea.",
+      "Primarul Mircia Gutău le-a urat celor prezenți să se bucure de încă mulți ani împreună. El și-a exprimat speranța ca noul an să fie bun pentru toți, cu sănătate și prosperitate.",
+      "În cele patru festivități „Nunta de Aur” din acest an, Primăria Râmnicu Vâlcea, prin Direcția de Evidență a Persoanelor, a premiat în total 211 cupluri.",
+      "Tot în pragul sărbătorilor, Primăria a premiat 14 nonagenari la intrarea în „Clubul Longevivilor”. Au primit tichete de 500 de lei (90–94 de ani) sau de 700 de lei (95–99 de ani), iar în 2026 au fost premiați 56 de vârstnici."
+    ],
+    "sources": [
+      {
+        "name": "Opinia de Vâlcea — articolul din 17 decembrie despre ceremonia „Nunta de Aur”",
+        "url": "https://www.opiniavl.ro/2026/12/17/54-de-cupluri-de-ramniceni-au-fost-premiate-de-primarie-in-prag-de-craciun-la-implinirea-a-50-de-ani-de-casnicie/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
+  },
+  "social": {
+    "facebook": "La ceremonia „Nunta de Aur” din 17 decembrie, Primăria Râmnicu Vâlcea a premiat 54 de cupluri care au împlinit 50 de ani de căsnicie. În 2026 au fost premiate 211 cupluri în total.",
+    "instagram": "54 de cupluri din Râmnicu Vâlcea au primit joi, 17 decembrie, Diploma de Fidelitate și 1.000 de lei în tichete valorice la 50 de ani de căsnicie. În cele patru ceremonii din 2026, Primăria a premiat 211 cupluri. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "4aec78972b23",
+    "sursa": "opinia-valcea",
+    "sursa_url": "https://www.opiniavl.ro/2026/12/17/54-de-cupluri-de-ramniceni-au-fost-premiate-de-primarie-in-prag-de-craciun-la-implinirea-a-50-de-ani-de-casnicie/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Primarul Mircia Gutău le-a urat celor prezenți să se bucure de încă mulți ani împreună. El și-a exprimat speranța ca noul an să fie bun pentru toți, cu sănătate și prosperitate, potrivit Opiniei de Vâlcea.",
+          "problema": "Articolul descrie declarațiile unui ales (primarul). Ghidul cere trecerea pe la redactor pentru subiectele cu aleși, cu excepția hotărârilor oficiale descrise neutru. Urările primarului nu sunt o hotărâre oficială."
+        },
+        {
+          "fragment": "Sursa citată este un articol de presă locală. Articolul nu face trimitere la un comunicat oficial al Primăriei.",
+          "problema": "Paragraf meta, nepotrivit într-un articol publicat. Nota despre sursă aparține fluxului, nu textului. În plus, articolul are 5 paragrafe, iar ultimul nu aduce informație."
+        },
+        {
+          "fragment": "Sursa citată este un articol de presă locală.",
+          "problema": "Sursa este un alt ziar (T2, Opinia de Vâlcea), nu un document oficial. Ghidul cere atribuirea explicită în corp și trecerea pe la redactor. Doar un paragraf atribuie către Opinia de Vâlcea, iar restul faptelor sunt prezentate fără atribuire."
+        },
+        {
+          "fragment": "Joi, 17 decembrie, Sala de festivități a Colegiului Național „Mircea cel Bătrân” din Râmnicu Vâlcea a găzduit ultima ceremonie „Nunta de Aur” din 2026.",
+          "problema": "Sursa nu spune „din Râmnicu Vâlcea” pentru colegiu, dar contextul o permite. Fraza e conformă în rest. Problemă minoră de atribuire: faptul vine din presa locală, nu dintr-un document oficial."
+        },
+        {
+          "fragment": "Tot în pragul sărbătorilor, Primăria a premiat 14 nonagenari la intrarea în „Clubul Longevivilor”. Au primit tichete de 500 de lei (90–94 de ani) sau de 700 de lei (95–99 de ani), iar în 2026 au fost premiați 56 de vârstnici.",
+          "problema": "Informația este corectă față de sursă, dar e un subiect distinct, din altă știre a sursei. Amestecă două subiecte într-un articol. Sursa spune că vârstnicii au primit și diplome, ceea ce articolul omite."
+        },
+        {
+          "fragment": "Cuplurile care au împlinit 50 de ani de căsnicie au primit joi, 17 decembrie, diplome și câte 1.000 de lei în tichete valorice.",
+          "problema": "Sursa spune 1.000 de lei pe cuplu (un premiu de 1.000 de lei per cuplu), nu „câte 1.000 de lei” per persoană. Formularea e ambiguă, dar compatibilă cu sursa. Dek-ul are aproximativ 120 de caractere, deci se încadrează în limită."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele și cifrele (54 de cupluri, 211 în total, 1.000 de lei, 14 nonagenari, 500/700 de lei, 56 de vârstnici) corespund sursei. Sursa este însă presă locală (T2), iar articolul include declarațiile primarului. Conform ghidului, ambele situații cer trecerea pe la redactor. Paragraful final, cu nota despre sursă, trebuie scos din text, iar atribuirea către Opinia de Vâlcea trebuie clarificată."
+    },
+    "scris": "2026-12-19T05:56:09+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Mircia Gutău",
+        "functie": "primarul Râmnicu Vâlcea",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
+}
