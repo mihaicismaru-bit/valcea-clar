@@ -1,0 +1,66 @@
+{
+ "articol": {
+  "id": "horezu-sofer-alcoolemie-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Horezu: șofer din Tomșani, prins la volan cu 0,94 mg/l alcool",
+  "dek": "Un bărbat de 47 de ani este cercetat penal după un control al polițiștilor din joi, 17 decembrie, pe strada Unirii din Horezu.",
+  "paragraphs": [
+   "Un bărbat de 47 de ani, din comuna Tomșani, este cercetat penal după ce a fost prins conducând sub influența alcoolului în Horezu. Controlul a avut loc joi, 17 decembrie, în jurul orei 15:15, pe strada Unirii.",
+   "Etilometrul a indicat 0,94 mg/l alcool pur în aerul expirat. Șoferul a fost dus la o unitate medicală, unde i-au fost recoltate probe de sânge pentru stabilirea alcoolemiei.",
+   "Polițiștii au întocmit dosar penal pentru conducerea unui vehicul sub influența alcoolului. Potrivit IPJ Vâlcea, cercetările continuă sub supravegherea parchetului competent, iar la final vor fi dispuse măsurile legale.",
+   "IPJ Vâlcea recomandă conducătorilor auto să nu se urce la volan după ce au consumat alcool."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre șoferul din Tomșani (citează IPJ Vâlcea)",
+    "url": "https://seintamplainvalcea.ro/2026/12/18/foto-sofer-din-tomsani-prins-la-volan-cu-o-alcoolemie-de-094-mg-l-in-aerul-expirat/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Un bărbat de 47 de ani din Tomșani este cercetat penal după ce a fost oprit la volan în Horezu, pe strada Unirii, cu 0,94 mg/l alcool pur în aerul expirat. Potrivit IPJ Vâlcea, cercetările continuă sub supravegherea parchetului.",
+  "instagram": "Un șofer de 47 de ani din Tomșani a fost oprit joi, 17 decembrie, pe strada Unirii din Horezu. Etilometrul a indicat 0,94 mg/l alcool pur în aerul expirat, iar bărbatul este cercetat penal. Link în bio. #valcea #horezu"
+ },
+ "redactie": {
+  "element_id": "ccfecb5f0a81",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/18/foto-sofer-din-tomsani-prins-la-volan-cu-o-alcoolemie-de-094-mg-l-in-aerul-expirat/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Horezu: șofer din Tomșani, prins la volan cu 0,94 mg/l alcool",
+     "problema": "Titlul indică localitatea de domiciliu a unei persoane private cercetate penal (Tomșani), împreună cu vârsta în dek și alte detalii, ceea ce poate duce la identificarea persoanei. Ghidul cere ca persoanele private să nu fie numite/identificabile în știri despre infracțiuni."
+    },
+    {
+     "fragment": "Un bărbat de 47 de ani, din comuna Tomșani, este cercetat penal",
+     "problema": "Vârsta exactă combinată cu comuna de domiciliu face persoana potențial identificabilă. Articolul vizează o persoană cercetată penal, deci trece obligatoriu pe la redactor (prezumția de nevinovăție)."
+    },
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre șoferul din Tomșani (citează IPJ Vâlcea)",
+     "problema": "Sursa este un ziar local (T2), nu un document oficial. Articolul îl citează în sursă, dar în text nu este menționat explicit „potrivit Se întâmplă în Vâlcea”. Ghidul cere citare explicită și trecere pe la redactor; ar trebui căutat comunicatul IPJ Vâlcea."
+    },
+    {
+     "fragment": "Potrivit IPJ Vâlcea, cercetările continuă sub supravegherea parchetului competent, iar la final vor fi dispuse măsurile legale.",
+     "problema": "Atribuirea către IPJ Vâlcea este reiterată prin intermediul articolului unui ziar, nu dintr-un document oficial identificat cu link; nu este o greșeală de fond, dar ține de sursa T2."
+    },
+    {
+     "fragment": "Controlul a avut loc joi, 17 decembrie, în jurul orei 15:15, pe strada Unirii.",
+     "problema": "Concordă cu sursa; menționat doar pentru verificare. Sursa specifică anul 2026, iar ghidul cere omiterea anului curent, deci este corect."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele (47 de ani, Tomșani, 0,94 mg/l, 15:15, strada Unirii, probe de sânge, dosar penal) corespund sursei. Totuși, articolul privește o persoană cercetată penal, are sursă T2 (presă locală) și include elemente care pot face persoana identificabilă (vârstă plus localitate de domiciliu, chiar în titlu). Conform ghidului, trebuie să treacă pe la redactor, care să decidă dacă generalizează datele și să caute comunicatul IPJ Vâlcea."
+  },
+  "scris": "2026-12-19T13:55:21+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
