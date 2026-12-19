@@ -1,9 +1,90 @@
 {
-  "updated_local": "2026-12-19T07:58:08+02:00",
+  "updated_local": "2026-12-19T07:59:06+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Râmnicu Vâlcea: 54 de cupluri, premiate la „Nunta de Aur” de Primărie",
+      "dek": "Cuplurile care au împlinit 50 de ani de căsnicie au primit joi, 17 decembrie, diplome și câte 1.000 de lei în tichete valorice.",
+      "paragraphs": [
+        "Joi, 17 decembrie, Sala de festivități a Colegiului Național „Mircea cel Bătrân” din Râmnicu Vâlcea a găzduit ultima ceremonie „Nunta de Aur” din 2026. Au fost premiate 54 de cupluri, cu o Diplomă de Fidelitate și un premiu de 1.000 de lei, sub formă de tichete valorice, potrivit Opiniei de Vâlcea.",
+        "Primarul Mircia Gutău le-a urat celor prezenți să se bucure de încă mulți ani împreună. El și-a exprimat speranța ca noul an să fie bun pentru toți, cu sănătate și prosperitate.",
+        "În cele patru festivități „Nunta de Aur” din acest an, Primăria Râmnicu Vâlcea, prin Direcția de Evidență a Persoanelor, a premiat în total 211 cupluri.",
+        "Tot în pragul sărbătorilor, Primăria a premiat 14 nonagenari la intrarea în „Clubul Longevivilor”. Au primit tichete de 500 de lei (90–94 de ani) sau de 700 de lei (95–99 de ani), iar în 2026 au fost premiați 56 de vârstnici."
+      ],
+      "sources": [
+        {
+          "name": "Opinia de Vâlcea — articolul din 17 decembrie despre ceremonia „Nunta de Aur”",
+          "url": "https://www.opiniavl.ro/2026/12/17/54-de-cupluri-de-ramniceni-au-fost-premiate-de-primarie-in-prag-de-craciun-la-implinirea-a-50-de-ani-de-casnicie/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000067,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T07:59:06+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
+      "section": "EDUCAȚIE",
+      "headline": "Râmnicu Vâlcea: directorii școlari câștigători au semnat contractele pe 4 ani",
+      "dek": "Mandatele directorilor și directorilor adjuncți încep la 1 ianuarie 2027. În județ, 38 de funcții rămân vacante și vor fi ocupate prin detașare.",
+      "paragraphs": [
+        "Directorii și directorii adjuncți care au câștigat concursul pentru funcțiile de conducere din școlile din Râmnicu Vâlcea au semnat joi, 17 decembrie, contractele de management. Documentele au fost semnate cu Inspectoratul Școlar Județean Vâlcea și cu administrația publică locală, potrivit Se întâmplă în Vâlcea.",
+        "Mandatele încep la 1 ianuarie 2027 și durează patru ani. Întâlnirea a avut loc în sala Consiliului Local din Primăria Râmnicu Vâlcea, municipiul având cel mai mare număr de directori din județ. Câștigătorii din celelalte localități vor semna cu primarii respectivi și cu ISJ Vâlcea.",
+        "În județ au fost scoase la concurs 152 de funcții de conducere. Dintre ele, 114 au fost ocupate prin examen: 84 de director și 30 de director adjunct.",
+        "Cele 38 de funcții rămase vacante, 30 de director și 8 de director adjunct, vor fi ocupate prin detașare în interesul învățământului. Inspectorii școlari de sector vor organiza întâlniri cu consiliile profesorale ale unităților în cauză.",
+        "Luni, 21 decembrie, la 14:00, toți directorii unităților de învățământ din județ sunt convocați la Colegiul Național de Informatică „Matei Basarab” din Râmnicu Vâlcea. Acolo vor primi documentele pentru ocuparea funcțiilor de conducere."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre contractele de management ale directorilor școlari",
+          "url": "https://seintamplainvalcea.ro/2026/12/18/directorii-scolari-care-au-castigat-concursul-in-ramnicu-valcea-au-semnat-contractele-de-management-pe-4-ani/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000066,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T07:59:06+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "baile-olanesti-comasare-statiuni-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -416,9 +497,9 @@
       "priority": 2000055,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/horezu-accident-motocultoare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T07:58:56+02:00",
       "image_cautat": "2026-12-18"
     },
@@ -445,9 +526,9 @@
       "priority": 2000054,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-17T19:56:48+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -5998,6 +6079,8 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
+    "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
     "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
@@ -6007,11 +6090,11 @@
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
     "horezu-incendiu-autoturism-decembrie-2026",
     "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
-    "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
-    "horezu-accident-motocultoare-decembrie-2026",
-    "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026"
+    "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026"
   ],
   "archive_story_ids": [
+    "horezu-accident-motocultoare-decembrie-2026",
+    "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
     "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
     "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
