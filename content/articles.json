@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-19T11:57:23+02:00",
+  "updated_local": "2026-12-19T11:58:27+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
+      "section": "CULTURĂ",
+      "headline": "Râmnicu Vâlcea: târg caritabil de carte la Arbusto Coffee Roasters",
+      "dek": "Târgul „Ia o poveste, fă o faptă bună” ține până duminică, 20 decembrie. Potrivit organizatorilor, donațiile merg la proiectele unei asociații culturale din Vâlcea.",
+      "paragraphs": [
+        "Târgul caritabil de carte „Ia o poveste, fă o faptă bună” se desfășoară la Arbusto Coffee Roasters din Râmnicu Vâlcea, în perioada 17–20 decembrie, potrivit Radio România Oltenia-Craiova.",
+        "Vizitatorii pot alege dintre cărțile pregătite de organizatori. Donația recomandată este de cel puțin 15 lei, sau de 30 de lei pentru volumele noi.",
+        "Fondurile merg către proiectele Asociației pentru Promovarea Culturii și Educației Vâlcea. Târgul este organizat de comunitatea de cititori CA LA CARTE Book Club, împreună cu asociația și gazda evenimentului."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Târg caritabil de carte la Râmnicu Vâlcea, până duminică”, 18 decembrie",
+          "url": "https://www.radiooltenia.ro/targ-caritabil-de-carte-la-ramnicu-valcea-pana-duminica/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-targ-caritabil-carte-decembrie-2026.jpg",
+      "editorial_product": "WEEKEND CLAR",
+      "priority": 2000069,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-targ-caritabil-carte-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-19T11:58:27+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
       "section": "EVENIMENTE",
@@ -456,9 +495,9 @@
       "priority": 2000057,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-nonagenari-premiati-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T07:58:56+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6118,6 +6157,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
     "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
@@ -6128,10 +6168,10 @@
     "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
     "calimanesti-padure-parc-inaugurare-decembrie-2026",
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
-    "horezu-incendiu-autoturism-decembrie-2026",
-    "ramnicu-valcea-nonagenari-premiati-decembrie-2026"
+    "horezu-incendiu-autoturism-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
     "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
     "horezu-accident-motocultoare-decembrie-2026",
     "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
