@@ -7188,7 +7188,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-18T16:46:45+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "73b47d5cdeec",
    "e_stire": true,
@@ -7196,7 +7196,8 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Accident rutier cu un pieton rănit la o benzinărie din Râmnicu Vâlcea, eveniment nou; sursă T2, trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/187"
  },
  {
   "id": "374312e66655",
@@ -7709,7 +7710,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a1cf8531bf2a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de eveniment din agenda comercială, fără dovadă că are loc în județul Vâlcea; tratat ca reclamă."
+  }
  },
  {
   "id": "c4ccaca4cfb5",
@@ -7721,7 +7730,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c4ccaca4cfb5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol din agenda Zile și Nopți, nu știre sau anunț util de serviciu."
+  }
  },
  {
   "id": "ed4abf1b813e",
@@ -7733,7 +7750,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ed4abf1b813e",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Program de cinema comercial, reclamă, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "ac01836c335f",
@@ -7745,7 +7770,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ac01836c335f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert, reclamă, fără dovadă de desfășurare în Vâlcea."
+  }
  },
  {
   "id": "fcc282f3f3d2",
@@ -7757,7 +7790,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fcc282f3f3d2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment din Maramureș, nu privește județul Vâlcea; reclamă."
+  }
  },
  {
   "id": "7fcddfbf7557",
@@ -7769,7 +7810,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7fcddfbf7557",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de eveniment din agendă comercială, reclamă, fără dovadă locală."
+  }
  },
  {
   "id": "6b67bdc4c715",
@@ -7781,7 +7830,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6b67bdc4c715",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert în club, reclamă comercială."
+  }
  },
  {
   "id": "ab3af37d0c2f",
@@ -7793,7 +7850,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab3af37d0c2f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de turneu, reclamă, fără utilitate editorială dovedită."
+  }
  },
  {
   "id": "bb9b9a706a06",
@@ -7805,7 +7870,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bb9b9a706a06",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agenda Zile și Nopți, reclamă."
+  }
  },
  {
   "id": "04ee53bbf18b",
@@ -7817,7 +7890,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "04ee53bbf18b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol din București promovat în agendă, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "514b1f6850f6",
@@ -7829,7 +7910,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "514b1f6850f6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de eveniment la Terasa Florilor, reclamă."
+  }
  },
  {
   "id": "9d30bbbc57bc",
@@ -7841,7 +7930,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9d30bbbc57bc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol de teatru, reclamă."
+  }
  },
  {
   "id": "40eeb7b54037",
@@ -7853,7 +7950,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "40eeb7b54037",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol, reclamă, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "d715513c331b",
@@ -7865,7 +7970,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "d715513c331b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Avertisment public al președintelui Consiliului Județean Vâlcea către constructorii de pe drumurile județene, nu e deja acoperit; declarație politică, trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/186"
  },
  {
   "id": "87d57219c9de",
@@ -7877,7 +7991,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "87d57219c9de",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "deja acoperit: DN 7, Cotmeana: autocisternă cu etanol răsturnată spre Pitești"
+  }
  },
  {
   "id": "ea65a5596d91",
@@ -7889,7 +8011,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ea65a5596d91",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Incendiu de noapte la o casă din Voicești, cu o femeie afectată. Nu apare în titlurile publicate. Sursa e T2, deci trece pe la redactor."
+  }
  },
  {
   "id": "2ea4aa34de26",
@@ -7901,7 +8031,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "2ea4aa34de26",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Retragerea unui comisar-șef de poliție din Vâlcea după aproape 30 de ani de carieră. Nu e acoperit de titlurile publicate. Sursa e T2 și numește o persoană, deci trece pe la redactor."
+  }
  },
  {
   "id": "5cc875f83388",
@@ -7913,6 +8051,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "5cc875f83388",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Agresiune într-un loc public la Călimănești, agresorul reținut de jandarmi. Nu e acoperit de titlurile publicate. Sursa e T2 și implică o infracțiune, deci trece pe la redactor."
+  }
  }
 ]
