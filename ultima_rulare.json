@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-20T10:09:51+00:00",
+ "cand": "2026-12-20T13:53:16+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -80,10 +80,10 @@
   },
   {
    "sursa": "teatrul-anton-pann",
-   "http": 200,
-   "linkuri": 86,
+   "http": 500,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "HTTP 500"
   },
   {
    "sursa": "scm-program",
@@ -96,7 +96,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 38,
-   "noi": 0,
+   "noi": 3,
    "eroare": ""
   },
   {
@@ -116,7 +116,7 @@
   {
    "sursa": "curierul-de-ramnic",
    "http": 200,
-   "linkuri": 81,
+   "linkuri": 79,
    "noi": 0,
    "eroare": ""
   },
@@ -143,10 +143,10 @@
   },
   {
    "sursa": "prefectura-valcea",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 99,
    "noi": 0,
-   "eroare": "RuntimeError: robots.txt nu permite"
+   "eroare": ""
   },
   {
    "sursa": "primaria-baile-olanesti",
