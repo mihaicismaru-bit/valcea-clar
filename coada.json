@@ -1,25 +1,5 @@
 [
  {
-  "id": "9962c375956c",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/monitorul-oficial/regulament-privind-procedurile-administrative",
-  "text": "Regulament privind procedurile administrative",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9962c375956c",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de regulament din monitorul oficial, nu o știre nouă."
-  }
- },
- {
   "id": "afc4e2f94e54",
   "sursa": "horezu",
   "sursa_nume": "Primăria Horezu — anunțuri",
@@ -8072,5 +8052,17 @@
    "prioritate": "3",
    "motiv": "Listare de spectacol din agenda Râmnicu Vâlcea, de tip program cultural, fără detalii despre dată sau sursă oficială; nu e știre, lipsesc informații verificabile."
   }
+ },
+ {
+  "id": "46cb2a8dfe9e",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/craciunul-acasa-cu-fiii-satului-montan/",
+  "text": "CRĂCIUNUL ACASĂ cu Fiii Satului Montan",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T15:41:48+00:00",
+  "stare": "nou"
  }
 ]
