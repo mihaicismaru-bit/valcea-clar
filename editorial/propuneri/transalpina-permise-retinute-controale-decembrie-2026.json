@@ -1,0 +1,70 @@
+{
+ "articol": {
+  "id": "transalpina-permise-retinute-controale-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Transalpina: șapte permise reținute sâmbătă pentru restricții încălcate",
+  "dek": "Polițiștii vâlceni au verificat 15 mașini pe DN67C, între Obârșia Lotrului și Curpăt. Controalele continuă duminică, 20 decembrie, și în zilele următoare.",
+  "paragraphs": [
+   "Șapte șoferi au rămas fără permis, sâmbătă, 19 decembrie, după ce nu au respectat restricțiile de circulație de pe Transalpina, între Obârșia Lotrului și Curpăt, în direcția Oașa, județul Alba. Polițiștii Stațiunii Voineasa și ai Serviciului Rutier Vâlcea au intensificat controalele după ce în spațiul public au apărut informații despre nerespectarea restricțiilor.",
+   "Polițiștii au verificat 15 autovehicule, au legitimat 15 persoane și au făcut teste pentru depistarea consumului de alcool. Au aplicat nouă sancțiuni contravenționale, în valoare totală de peste 9.000 de lei, și au retras un certificat de înmatriculare.",
+   "Pe sectorul DN67C dintre Obârșia Lotrului (km 59+800) și Curpăt (km 79+200), în sezonul rece accesul este permis doar între 9:00 și 17:00. Vehiculele de peste 3,5 tone nu au voie să circule, iar viteza maximă este de 30 km/h. În funcție de vreme, autoritățile pot impune restricții suplimentare sau pot închide temporar sectorul.",
+   "Potrivit IPJ Vâlcea, nerespectarea interdicției se sancționează cu amendă între 1.297,50 și 1.730 de lei și cu suspendarea dreptului de a conduce pentru 60 de zile. Acțiunile vor continua duminică, 20 decembrie, și în perioada următoare, iar polițiștii recomandă șoferilor să se informeze înainte de plecare despre vreme și restricții."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — Șapte permise reținute într-o singură zi pe Transalpina (citează IPJ Vâlcea)",
+    "url": "https://seintamplainvalcea.ro/2026/12/20/sapte-permise-retinute-intr-o-singura-zi-pe-transalpina-politistii-valceni-continua-controalele/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Șapte șoferi au rămas fără permis sâmbătă pe Transalpina, între Obârșia Lotrului și Curpăt, pentru că nu au respectat restricțiile de circulație. Potrivit IPJ Vâlcea, controalele continuă și în zilele următoare.",
+  "instagram": "Șapte permise reținute sâmbătă pe Transalpina, între Obârșia Lotrului și Curpăt. Polițiștii au verificat 15 mașini și au dat nouă sancțiuni. Controalele continuă în perioada următoare. Link în bio. #valcea #ramnicuvalcea #voineasa"
+ },
+ "redactie": {
+  "element_id": "ccbc3933bec4",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/20/sapte-permise-retinute-intr-o-singura-zi-pe-transalpina-politistii-valceni-continua-controalele/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "sources: Se întâmplă în Vâlcea ... tier T2",
+     "problema": "Sursa unică este un site de presă locală (T2), nu documentul oficial IPJ Vâlcea. Conform ghidului, articolul trebuie citat explicit ca provenind din presă („potrivit Se întâmplă în Vâlcea”) și trece obligatoriu pe la redactor."
+    },
+    {
+     "fragment": "Șapte șoferi au rămas fără permis, sâmbătă, 19 decembrie, după ce nu au respectat restricțiile",
+     "problema": "Atribuirea lipsește: faptele sunt prezentate direct, deși provin din comunicatul IPJ Vâlcea, redat de un ziar local. Articolul nu spune în primul paragraf că informația vine de la IPJ/presă."
+    },
+    {
+     "fragment": "Polițiștii vâlceni au verificat 15 mașini pe DN67C",
+     "problema": "Dek-ul spune „15 mașini”, iar sursa spune „15 autovehicule”. Dek-ul nu menționează nici cele șapte permise, deci nu spune esențialul. Anul 2026 este corect omis."
+    },
+    {
+     "fragment": "Au aplicat nouă sancțiuni contravenționale, în valoare totală de peste 9.000 de lei, și au retras un certificat de înmatriculare.",
+     "problema": "Sursa precizează că cele nouă sancțiuni sunt separate de cele șapte permise reținute („pe lângă”). Articolul nu face legătura și poate induce în eroare. Titlul „șapte permise reținute... pentru restricții încălcate” nu spune că sancțiunile sunt în total nouă."
+    },
+    {
+     "fragment": "Polițiștii Stațiunii Voineasa și ai Serviciului Rutier Vâlcea au intensificat controalele după ce în spațiul public au apărut informații",
+     "problema": "Formularea este corectă față de sursă, dar nu e atribuită explicit IPJ Vâlcea în acest paragraf."
+    },
+    {
+     "fragment": "Titlu: Transalpina: șapte permise reținute sâmbătă pentru restricții încălcate",
+     "problema": "Titlul are 71 de caractere, deci e în limite. Totuși, „sâmbătă” fără dată într-un articol publicat duminică e acceptabil. Nicio problemă majoră aici."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, datele, orele, kilometrajul și amenzile reies din sursă, fără invenții și fără persoane numite. Singura sursă este însă un ziar local (T2), deci articolul trebuie atribuit explicit presei și trece obligatoriu pe la redactor. Mai trebuie clarificat că sancțiunile sunt separate de permisele reținute și precizat că informațiile provin din comunicatul IPJ Vâlcea, redat de ziar."
+  },
+  "scris": "2026-12-20T11:05:05+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
