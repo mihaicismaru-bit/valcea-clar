@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-20T15:57:05+02:00",
+  "updated_local": "2026-12-20T15:57:53+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Cernișoara: polițiști și silvicultori au oferit daruri familiilor nevoiașe",
+      "dek": "Polițiștii Postului Cernișoara și reprezentanții Ocolului Silvic Horezu au oferit daruri copiilor, familiilor nevoiașe și vârstnicilor din comunitate.",
+      "paragraphs": [
+        "Polițiștii de la Postul de Poliție Cernișoara, împreună cu reprezentanți ai Ocolului Silvic Horezu, au făcut o acțiune umanitară în pragul sărbătorilor de iarnă, relatează Se întâmplă în Vâlcea. Ea s-a adresat persoanelor aflate în dificultate din comunitatea locală.",
+        "Copiii, familiile nevoiașe și persoanele vârstnice au primit daruri în apropierea Crăciunului.",
+        "Potrivit reprezentanților Inspectoratului de Poliție Județean Vâlcea, inițiativa reflectă implicarea polițiștilor în viața comunității, dincolo de atribuțiile profesionale, și solidaritatea față de persoanele vulnerabile."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul „Daruri de sărbători pentru familiile nevoiașe din Cernișoara, oferite de polițiști și silvicultori” din 20 decembrie",
+          "url": "https://seintamplainvalcea.ro/2026/12/20/foto-daruri-de-sarbatori-pentru-familiile-nevoiase-din-cernisoara-oferite-de-politisti-si-silvicultori/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000077,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-20T15:57:53+02:00",
+      "image_caption": "Foto de context: Cernișoara, 2010; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Armasesti_2.jpg",
+      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "transalpina-permise-retinute-controale-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -432,9 +471,9 @@
       "priority": 2000065,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/baile-olanesti-comasare-statiuni-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-19T07:58:08+02:00",
       "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
@@ -6403,6 +6442,7 @@
     }
   ],
   "current_story_ids": [
+    "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
     "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
@@ -6413,10 +6453,10 @@
     "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
-    "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
-    "baile-olanesti-comasare-statiuni-decembrie-2026"
+    "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026"
   ],
   "archive_story_ids": [
+    "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
     "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
