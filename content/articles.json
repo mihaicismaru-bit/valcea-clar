@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-12-20T11:59:51+02:00",
+  "updated_local": "2026-12-20T15:57:05+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "transalpina-permise-retinute-controale-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Transalpina: șapte permise reținute sâmbătă pentru restricții încălcate",
+      "dek": "Polițiștii vâlceni au verificat 15 autovehicule pe DN67C, între Obârșia Lotrului și Curpăt, și au reținut șapte permise. Controalele continuă duminică, 20 decembrie, și în zilele următoare.",
+      "paragraphs": [
+        "Șapte șoferi au rămas fără permis, sâmbătă, 19 decembrie, după ce nu au respectat restricțiile de circulație de pe Transalpina, între Obârșia Lotrului și Curpăt, în direcția Oașa, județul Alba, potrivit IPJ Vâlcea, citat de Se întâmplă în Vâlcea. Polițiștii Stațiunii Voineasa și ai Serviciului Rutier Vâlcea au intensificat controalele după ce în spațiul public au apărut informații despre nerespectarea restricțiilor.",
+        "Polițiștii au verificat 15 autovehicule, au legitimat 15 persoane și au făcut teste pentru depistarea consumului de alcool. Pe lângă cele șapte permise reținute, au aplicat nouă sancțiuni contravenționale, în valoare totală de peste 9.000 de lei, și au retras un certificat de înmatriculare.",
+        "Pe sectorul DN67C dintre Obârșia Lotrului (km 59+800) și Curpăt (km 79+200), în sezonul rece accesul este permis doar între 9:00 și 17:00. Vehiculele de peste 3,5 tone nu au voie să circule, iar viteza maximă este de 30 km/h. În funcție de vreme, autoritățile pot impune restricții suplimentare sau pot închide temporar sectorul.",
+        "Potrivit IPJ Vâlcea, nerespectarea interdicției se sancționează cu amendă între 1.297,50 și 1.730 de lei și cu suspendarea dreptului de a conduce pentru 60 de zile. Acțiunile vor continua duminică, 20 decembrie, și în perioada următoare, iar polițiștii recomandă șoferilor să se informeze înainte de plecare despre vreme și restricții."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — Șapte permise reținute într-o singură zi pe Transalpina (citează IPJ Vâlcea)",
+          "url": "https://seintamplainvalcea.ro/2026/12/20/sapte-permise-retinute-intr-o-singura-zi-pe-transalpina-politistii-valceni-continua-controalele/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000076,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/transalpina-permise-retinute-controale-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-20T15:57:05+02:00",
+      "image_cautat": "2026-12-20"
+    },
     {
       "id": "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
       "section": "URGENȚE",
@@ -443,9 +472,9 @@
       "priority": 2000064,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-drumuri-judetene-apa-canalizare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T22:01:23+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -6374,6 +6403,7 @@
     }
   ],
   "current_story_ids": [
+    "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
     "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
     "budesti-cadouri-craciun-copii-decembrie-2026",
@@ -6384,10 +6414,10 @@
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
     "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
-    "baile-olanesti-comasare-statiuni-decembrie-2026",
-    "valcea-drumuri-judetene-apa-canalizare-decembrie-2026"
+    "baile-olanesti-comasare-statiuni-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
     "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
