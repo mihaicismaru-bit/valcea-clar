@@ -1,0 +1,77 @@
+{
+ "articol": {
+  "id": "mihaesti-daruri-craciun-copii-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Mihăești: copiii din comună au primit daruri de Crăciun",
+  "dek": "Primăria Mihăești a oferit cadouri copiilor din comună înaintea sărbătorilor de iarnă, cu sprijinul președintelui Consiliului Județean Vâlcea.",
+  "paragraphs": [
+   "Copiii din comuna Mihăești au primit daruri de Crăciun mai devreme și în acest an, într-o acțiune organizată de administrația locală, potrivit site-ului Se întâmplă în Vâlcea.",
+   "La acțiune au fost prezenți reprezentanții primăriei, conduse de primarul Constantin Bărzăgeanu, și președintele Consiliului Județean Vâlcea, Constantin Rădulescu. Primarul i-a mulțumit pentru sprijin și pentru implicarea în acțiunile dedicate copiilor.",
+   "„Fiecare gest de sprijin contează, mai ales atunci când ne unește dorința de a aduce bucurie în sufletele celor mici”, a declarat primarul Constantin Bărzăgeanu.",
+   "Oferirea cadourilor înaintea sărbătorilor de iarnă a devenit o tradiție la Mihăești. Sursa nu precizează câți copii au primit daruri și ce conțineau acestea."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — Primăria Mihăești continuă tradiția darurilor de Crăciun pentru copii (19 decembrie)",
+    "url": "https://seintamplainvalcea.ro/2026/12/19/primaria-mihaesti-continua-traditia-darurilor-de-craciun-pentru-copii/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Copiii din comuna Mihăești au primit daruri de Crăciun de la administrația locală, în cadrul unei tradiții continuate și în acest an, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "Mihăești: copiii din comună au primit daruri de Crăciun înaintea sărbătorilor. Acțiunea a fost organizată de primărie, cu sprijinul președintelui Consiliului Județean Vâlcea. Link în bio. #valcea #mihaesti"
+ },
+ "redactie": {
+  "element_id": "0fc308541696",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/19/primaria-mihaesti-continua-traditia-darurilor-de-craciun-pentru-copii/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Mihăești: copiii din comună au primit daruri de Crăciun",
+     "problema": "Titlul are sub 50 de caractere (aprox. 52 cu spații este la limită, dar nu menționează faptul că acțiunea este anuală/organizată de primărie); problemă minoră de formulare, nu de fond."
+    },
+    {
+     "fragment": "Primăria Mihăești a oferit cadouri copiilor din comună înaintea sărbătorilor de iarnă, cu sprijinul președintelui Consiliului Județean Vâlcea.",
+     "problema": "Dek-ul nu spune când și cine e afectat concret, iar sursa nu spune că președintele CJ a oferit sprijin material; spune doar „sprijin” și „implicare”."
+    },
+    {
+     "fragment": "Copiii din comuna Mihăești au primit daruri de Crăciun mai devreme și în acest an, într-o acțiune organizată de administrația locală, potrivit site-ului Se întâmplă în Vâlcea.",
+     "problema": "Sursa unică este o publicație locală (T2), nu un document oficial. Articolul o citează, dar nu există verificare pe comunicat oficial al primăriei, deci trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "La acțiune au fost prezenți reprezentanții primăriei, conduse de primarul Constantin Bărzăgeanu, și președintele Consiliului Județean Vâlcea, Constantin Rădulescu.",
+     "problema": "Sursa spune că președintele CJ „s-a aflat alături” de reprezentanții primăriei, dar nu spune explicit că a fost prezent la momentul oferirii darurilor. Sursa menționează și că deține o casă în Mihăești, omisă din articol. Articolul atinge zona politică (aleși), ceea ce impune redactor."
+    },
+    {
+     "fragment": "Oferirea cadourilor înaintea sărbătorilor de iarnă a devenit o tradiție la Mihăești.",
+     "problema": "Afirmația este prezentată ca fapt, nu atribuită sursei sau primăriei."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol reies în general din sursă și lipsurile sunt marcate corect, dar sursa este presă locală (T2) și textul privește aleși (primar, președinte CJ), deci trebuie să treacă pe la redactor. Dek-ul sugerează un sprijin al președintelui CJ mai concret decât în sursă, iar „tradiția” ar trebui atribuită."
+  },
+  "scris": "2026-12-20T05:55:24+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Bărzăgeanu",
+    "functie": "primarul comunei Mihăești",
+    "partid": ""
+   },
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele Consiliului Județean Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
