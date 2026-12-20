@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-12-19T19:58:18+02:00",
+  "updated_local": "2026-12-20T07:57:17+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "budesti-cadouri-craciun-copii-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Budești: peste 350 de copii au primit cadouri de Crăciun de la primărie",
+      "dek": "Administrația locală a oferit pachete cu dulciuri și suc de mere unui număr de 354 de copii din comună, la o întâlnire în jurul bradului.",
+      "paragraphs": [
+        "Peste 350 de copii din comuna Budești au primit cadouri de Crăciun, la o întâlnire organizată în jurul bradului. Acțiunea a fost inițiată de primarul Ion Vlădulescu, cu sprijinul Consiliului Local, potrivit publicației Se întâmplă în Vâlcea.",
+        "Potrivit aceleiași publicații, cadourile au fost cumpărate după analizarea mai multor oferte. Pachetele cu dulciuri au fost furnizate de o societate din Râmnicu Vâlcea, la prețul de 277,36 lei plus TVA bucata. Valoarea totală a celor 354 de pachete a fost de 98.185,44 lei, fără TVA.",
+        "Fiecare copil a primit și câte trei litri de suc de mere natural. Sucul vine de la La Miron SRL, din comuna Nicolae Bălcescu, de unde primăria a cumpărat 1.062 de litri.",
+        "Primarul Ion Vlădulescu a declarat că prin această activitate administrația vrea „să păstrăm vie magia Crăciunului” și să încurajeze solidaritatea și generozitatea."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 19 decembrie despre cadourile de Crăciun de la Budești",
+          "url": "https://seintamplainvalcea.ro/2026/12/19/foto-craciun-la-budesti-peste-350-de-copii-au-primit-cadouri-din-partea-administratiei-locale/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000073,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/budesti-cadouri-craciun-copii-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-20T07:57:17+02:00",
+      "image_cautat": "2026-12-20"
+    },
     {
       "id": "voicesti-incendiu-casa-decembrie-2026",
       "section": "URGENȚE",
@@ -466,9 +495,9 @@
       "priority": 2000061,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T15:58:19+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/bcf2c9b1-ff1d-45d1-9519-127107fb3c2a.jpeg",
@@ -6276,6 +6305,7 @@
     }
   ],
   "current_story_ids": [
+    "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
     "cernisoara-hora-de-sarbatori-decembrie-2026",
     "calimanesti-agresiune-jandarmi-decembrie-2026",
@@ -6286,10 +6316,10 @@
     "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
-    "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
-    "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026"
+    "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
     "calimanesti-padure-parc-inaugurare-decembrie-2026",
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
     "horezu-incendiu-autoturism-decembrie-2026",
