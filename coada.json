@@ -1,205 +1,5 @@
 [
  {
-  "id": "962fd16bf685",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/bilanturi-contabile",
-  "text": "Bilanțuri contabile",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "962fd16bf685",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de arhivă/document permanent, nu o știre."
-  }
- },
- {
-  "id": "310cba7ed29b",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/achizitii-publice",
-  "text": "Achiziții publice",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "310cba7ed29b",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu pentru achiziții, nu o știre."
-  }
- },
- {
-  "id": "9926c10a5957",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/declaratii-de-avere-si-interese",
-  "text": "Declarații de avere și interese",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9926c10a5957",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu cu declarații de avere, nu o știre."
-  }
- },
- {
-  "id": "60437ef8b494",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/formulare-tip",
-  "text": "Formulare tip",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "60437ef8b494",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie cu formulare tip, nu o știre."
-  }
- },
- {
-  "id": "1d35b196a7a5",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/legea-361-din-2022",
-  "text": "Legea 361 din 2022",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1d35b196a7a5",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de informare despre lege, nu o știre nouă."
-  }
- },
- {
-  "id": "553c1e1399d0",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/transparenta-decizionala/agenda-publica",
-  "text": "Agenda publică",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "553c1e1399d0",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de meniu cu agenda publică, nu un eveniment anunțat."
-  }
- },
- {
-  "id": "08f7f60673cf",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/transparenta/concursuri",
-  "text": "Anunțuri concurs",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "08f7f60673cf",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie cu anunțuri de concurs, nu o știre."
-  }
- },
- {
-  "id": "c86fce6db86a",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/transparenta-decizionala/rapoarte-si-strategii",
-  "text": "Rapoarte și strategii",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c86fce6db86a",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie cu rapoarte și strategii, nu o știre."
-  }
- },
- {
-  "id": "6304e76f219d",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/transparenta-decizionala/salarii",
-  "text": "Salarii",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6304e76f219d",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie despre salarii, nu o știre."
-  }
- },
- {
-  "id": "c439eeaf5196",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/informatii-de-interes-public/strategia-nationala-anticoruptie",
-  "text": "Strategia națională anticorupție",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c439eeaf5196",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de informare generală, nu o știre nouă."
-  }
- },
- {
   "id": "8ddb5115dafb",
   "sursa": "horezu",
   "sursa_nume": "Primăria Horezu — anunțuri",
@@ -8068,5 +7868,125 @@
    "motiv": "Eveniment local nou, nu există titlu publicat despre cadourile de la Budești (titlul similar privește Păușești-Măglași). Sursă T2, deci trece pe la redactor."
   },
   "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/195"
+ },
+ {
+  "id": "1c3cd5cbd1eb",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/raoul-casa-sindicatelor-ploiesti/",
+  "text": "Raoul @ Casa de Cultură a Sindicatelor Ploieşti",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "119121758453",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/mic-si-al-dracu-3/",
+  "text": "MIC ȘI-AL DRACU’",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "34c6eb0b4dec",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/keeping-the-exhibition-alive-editia-a-vi-a/",
+  "text": "Keeping the exhibition alive, ediția a VI-a",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a71c2e8eb2d3",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/spectacolul-filantropia/",
+  "text": "Spectacolul Filantropia",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ee167fb58eaf",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/fetita-soldat-9g-la-tnb-2/",
+  "text": "Fetița soldat | 9G la TNB",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2688be7e1d0b",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/jazzy-christmas-elena-gatcin-andrei-railean-marian-ganescu-cristi-zaval/",
+  "text": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ccbc3933bec4",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/20/sapte-permise-retinute-intr-o-singura-zi-pe-transalpina-politistii-valceni-continua-controalele/",
+  "text": "Șapte permise reținute într-o singură zi pe Transalpina. Polițiștii vâlceni continuă controalele",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e0d9d6dfec62",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/20/acum-incendiu-puternic-la-nicolae-balcescu-o-locuinta-si-mai-multe-anexe-cuprinse-de-flacari/",
+  "text": "ACUM – Incendiu puternic la Nicolae Bălcescu. O locuință și mai multe anexe, cuprinse de flăcări",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "25c8506760b5",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/20/foto-incendiu-intr-un-apartament-din-ramnicu-valcea-pe-aleea-panselutelor-mobilizare-de-forte-a-pompierilor/",
+  "text": "FOTO – Incendiu într-un apartament din Râmnicu Vâlcea, pe Aleea Panseluțelor. Mobilizare de forțe a pompierilor",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b8e3567fd9d9",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/20/foto-daruri-de-sarbatori-pentru-familiile-nevoiase-din-cernisoara-oferite-de-politisti-si-silvicultori/",
+  "text": "FOTO – Daruri de sărbători pentru familiile nevoiașe din Cernișoara, oferite de polițiști și silvicultori",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-20T09:53:05+00:00",
+  "stare": "nou"
  }
 ]
