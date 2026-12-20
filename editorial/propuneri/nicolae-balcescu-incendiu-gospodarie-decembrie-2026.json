@@ -1,0 +1,66 @@
+{
+ "articol": {
+  "id": "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Nicolae Bălcescu: incendiu la o gospodărie, lichidat de pompieri",
+  "dek": "Pompierii au stins duminică dimineață un incendiu la o locuință și mai multe anexe din Nicolae Bălcescu. Proprietarul a suferit arsuri ușoare.",
+  "paragraphs": [
+   "Pompierii militari vâlceni au intervenit duminică, 20 decembrie, dimineața, la un incendiu izbucnit la o gospodărie din localitatea Nicolae Bălcescu, potrivit Se întâmplă în Vâlcea.",
+   "La fața locului au fost trimise trei autospeciale de stingere cu apă și spumă și o ambulanță a Serviciului Județean de Ambulanță. A fost alertat și Serviciul Voluntar pentru Situații de Urgență din localitate. La sosirea echipajelor, incendiul se manifesta generalizat la o locuință și la mai multe anexe gospodărești.",
+   "Proprietarul prezintă arsuri de gradul I pe aproximativ 10% din suprafața corpului. El a fost evaluat și monitorizat de echipajul ambulanței.",
+   "Incendiul a fost lichidat. Au ars 10 mp din acoperișul unei case, o bucătărie și 4 anexe gospodărești. Sursa nu precizează cauza incendiului."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — ACUM – Incendiu puternic la Nicolae Bălcescu",
+    "url": "https://seintamplainvalcea.ro/2026/12/20/acum-incendiu-puternic-la-nicolae-balcescu-o-locuinta-si-mai-multe-anexe-cuprinse-de-flacari/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Incendiu la o gospodărie din Nicolae Bălcescu: au ars o bucătărie, 10 mp de acoperiș și 4 anexe. Proprietarul a suferit arsuri de gradul I, iar focul a fost lichidat.",
+  "instagram": "Pompierii au stins duminică dimineață un incendiu la o gospodărie din Nicolae Bălcescu. Au ars 10 mp din acoperișul unei case, o bucătărie și 4 anexe. Proprietarul are arsuri de gradul I pe aproximativ 10% din corp. Link în bio. #valcea #nicolaebalcescu"
+ },
+ "redactie": {
+  "element_id": "e0d9d6dfec62",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/20/acum-incendiu-puternic-la-nicolae-balcescu-o-locuinta-si-mai-multe-anexe-cuprinse-de-flacari/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "sanatate",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "duminică, 20 decembrie, dimineața",
+     "problema": "Sursa spune doar „în această dimineață”, iar data de 20 decembrie reiese doar din lista de articole de pe pagină. Ziua săptămânii („duminică”) nu apare în sursă. În plus, ghidul cere să nu se treacă anul când e cel curent, iar aici formularea e acceptabilă, dar ziua nu e susținută de text."
+    },
+    {
+     "fragment": "Proprietarul prezintă arsuri de gradul I pe aproximativ 10% din suprafața corpului.",
+     "problema": "Articolul privește sănătatea unei persoane (arsuri), subiect care trece obligatoriu pe la redactor conform ghidului."
+    },
+    {
+     "fragment": "Pompierii au stins duminică dimineață un incendiu",
+     "problema": "Sursa nu spune că pompierii sunt ISU Vâlcea; articolul atribuie corect doar către presa locală, dar dek-ul afirmă ca fapt propriu ziua „duminică”, neprecizată în sursă."
+    },
+    {
+     "fragment": "Pe Nicolae Bălcescu: incendiu la o gospodărie, lichidat de pompieri",
+     "problema": "Titlul are 64 de caractere, deci e în limite, dar „lichidat” e formulat ca fapt, iar pagina sursă e un articol de tip „ACUM”/UPDATE; sursa e un ziar local (T2), nu document oficial."
+    },
+    {
+     "fragment": "sources: Se întâmplă în Vâlcea (T2)",
+     "problema": "Singura sursă este un ziar local (T2). Conform ghidului, articolul trebuie să treacă pe la redactor, iar ISU Vâlcea nu e citat ca sursă oficială."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele (trei autospeciale, ambulanță, SVSU, arsuri de gradul I pe 10%, 10 mp de acoperiș, bucătărie, 4 anexe, cauza necunoscută) corespund sursei. Totuși sursa e doar presa locală (T2), subiectul implică starea de sănătate a unei persoane, iar ziua „duminică” nu e în textul sursei. Articolul trebuie verificat de redactor, nu publicat automat."
+  },
+  "scris": "2026-12-20T09:55:12+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
