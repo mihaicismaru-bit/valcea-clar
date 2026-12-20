@@ -7983,7 +7983,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T15:41:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "46cb2a8dfe9e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural din agenda locală Râmnicu Vâlcea, util dar fără grabă. Sursă T2, deci de verificat din anunțul organizatorului înainte de publicare."
+  },
+  "motiv": "Sursa anunță un concert caritabil la The Coffee Shop Constituției, în București, nu în județul Vâlcea. Pagina nu conține o știre pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă), iar evenimentul are loc chiar azi, 20 decembrie."
  },
  {
   "id": "1fff8e2f4446",
@@ -7995,7 +8004,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1fff8e2f4446",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util pentru cititori dar fără urgență. Sursă T2, de verificat din anunțul organizatorului."
+  },
+  "motiv": "Sursa anunță un spectacol la Teatrul Improteca din București, nu în Vâlcea. Nu are legătură cu cititorii din județ. Textul nu menționează Râmnicu Vâlcea sau altă localitate din Vâlcea, iar sursa este T2 (agendă), nu document oficial."
  },
  {
   "id": "cd5609209f73",
@@ -8007,7 +8025,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cd5609209f73",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util dar fără grabă. Sursă T2, de verificat înainte de publicare."
+  },
+  "motiv": "Sursa anunță un spectacol de teatru la Teatrul Roșu din București, nu în județul Vâlcea. Pagina nu conține nicio informație pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de presă) și evenimentul are loc în ziua de azi, 20 decembrie."
  },
  {
   "id": "7f43f9a85cc5",
@@ -8019,7 +8046,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7f43f9a85cc5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural din agenda Râmnicu Vâlcea, util dar fără urgență. Linkul nu dă date verificabile, deci trebuie confirmat din sursa centrului."
+  },
+  "motiv": "Sursa anunță un spectacol-lectură la București (Centrul de Teatru Educațional Replika), fără legătură cu Vâlcea. Nu conține o știre pentru cititorii din Vâlcea. Este și o sursă T2, iar evenimentul se desfășoară chiar în ziua de azi."
  },
  {
   "id": "c4cbeb258039",
@@ -8031,6 +8067,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c4cbeb258039",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util pentru cititori dar fără grabă. Sursă T2, de verificat din anunțul oficial."
+  },
+  "motiv": "Sursa este o pagină de bilete pentru un spectacol al Teatrului Maria Filotti din Brăila, nu pentru Vâlcea. Textul nu menționează Râmnicu Vâlcea sau alt loc din județul Vâlcea, deci nu conține o știre pentru cititorii VÂLCEA CLAR. În plus, sursa este T2 (agendă comercială), iar pagina nu spune unde au loc reprezentațiile."
  }
 ]
