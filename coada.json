@@ -1,85 +1,5 @@
 [
  {
-  "id": "afc4e2f94e54",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/monitorul-oficial/dispozitiile-autoritatii-executive",
-  "text": "Dispozițiile autorității executive",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "afc4e2f94e54",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie din monitorul oficial, nu o știre."
-  }
- },
- {
-  "id": "2d92cbfd02eb",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/monitorul-oficial/documente-si-informatii-financiare",
-  "text": "Documente și informații financiare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2d92cbfd02eb",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de categorie cu documente financiare, nu o știre."
-  }
- },
- {
-  "id": "c97e513400b3",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/monitorul-oficial/alte-documente",
-  "text": "Alte documente",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c97e513400b3",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină generică de categorie, nu o știre."
-  }
- },
- {
-  "id": "95aafc02efd3",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/monitorul-oficial/registru-de-dispozitii",
-  "text": "Registrul de dispozitii",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "95aafc02efd3",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de secțiune a site-ului Primăriei Horezu, nu o știre sau un anunț nou."
-  }
- },
- {
   "id": "953472bb18dc",
   "sursa": "horezu",
   "sursa_nume": "Primăria Horezu — anunțuri",
@@ -8063,6 +7983,54 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T15:41:48+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "1fff8e2f4446",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/trei-surori-in-atena/",
+  "text": "Trei surori în Atena",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T17:52:54+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cd5609209f73",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/fanteziile-sotului-meu-2/",
+  "text": "Fanteziile soțului meu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T17:52:54+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7f43f9a85cc5",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/4-texte-scurte-centrul-replika/",
+  "text": "4 texte scurte // Centrul Replika",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T17:52:54+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c4cbeb258039",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/don-juan-5/",
+  "text": "Don Juan",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T17:52:54+00:00",
   "stare": "nou"
  }
 ]
