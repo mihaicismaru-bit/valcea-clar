@@ -8023,7 +8023,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T13:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5c21e380b33a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de eveniment din agenda T2, fără dovadă că se desfășoară în județul Vâlcea; titlul indică un concert la Viena, nu o știre locală."
+  }
  },
  {
   "id": "75a6cd48f53a",
@@ -8035,7 +8043,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T13:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "75a6cd48f53a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agenda T2 cu localizare la București, deci nu privește județul Vâlcea; nu e știre."
+  }
  },
  {
   "id": "4d203306e212",
@@ -8047,6 +8063,14 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T13:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4d203306e212",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Listare de spectacol din agenda Râmnicu Vâlcea, de tip program cultural, fără detalii despre dată sau sursă oficială; nu e știre, lipsesc informații verificabile."
+  }
  }
 ]
