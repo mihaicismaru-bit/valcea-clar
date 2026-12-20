@@ -7999,7 +7999,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "ccbc3933bec4",
    "e_stire": true,
@@ -8007,7 +8007,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Controale ale polițiștilor pe Transalpina, fapt local util; sursă T2, trece pe la redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/199"
  },
  {
   "id": "e0d9d6dfec62",
@@ -8061,7 +8062,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "b8e3567fd9d9",
    "e_stire": true,
@@ -8069,6 +8070,7 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Daruri de sărbători pentru familii din Cernișoara, eveniment distinct de Hora de Sărbători; sursă T2, util dar fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/200"
  }
 ]
