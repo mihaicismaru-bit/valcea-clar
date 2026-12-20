@@ -7757,7 +7757,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "02515536d2c6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment comercial din agenda altei sursă; locul (Mall Moldova) nu pare din Vâlcea, nu e informație editorială."
+  }
  },
  {
   "id": "b6bfce3eaf1a",
@@ -7769,7 +7777,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b6bfce3eaf1a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agendă, promovare comercială; nu e știre și nu rezultă că privește Vâlcea."
+  }
  },
  {
   "id": "7001a4b7b4c0",
@@ -7781,7 +7797,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7001a4b7b4c0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol din agendă, nu e știre utilă pentru cititorii din Vâlcea."
+  }
  },
  {
   "id": "c3d76a4f3e54",
@@ -7793,7 +7817,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c3d76a4f3e54",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol din agendă, fără interes editorial."
+  }
  },
  {
   "id": "124646876bce",
@@ -7805,7 +7837,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "124646876bce",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
+  }
  },
  {
   "id": "ba0ff8675c25",
@@ -7817,7 +7857,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ba0ff8675c25",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
+  }
  },
  {
   "id": "561f98b1cb5c",
@@ -7829,7 +7877,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "561f98b1cb5c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
+  }
  },
  {
   "id": "6be130a14b9d",
@@ -7841,7 +7897,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6be130a14b9d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment la Constanța, nu în județul Vâlcea."
+  }
  },
  {
   "id": "0fc308541696",
@@ -7853,7 +7917,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "0fc308541696",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Acțiune a Primăriei Mihăești pentru copii de Crăciun, util local, fără grabă; sursă T2 doar semnal."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/194"
  },
  {
   "id": "caab9f876225",
@@ -7865,7 +7938,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "caab9f876225",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la Ploiești, în afara județului Vâlcea."
+  }
  },
  {
   "id": "2a6884d03ab6",
@@ -7877,7 +7958,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2a6884d03ab6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
+  }
  },
  {
   "id": "88e1d2be0d87",
@@ -7889,7 +7978,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "88e1d2be0d87",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agendă, promovare; nu e știre, iar tema concertului cu intrare liberă e deja acoperită în titluri."
+  }
  },
  {
   "id": "8f0a3c60f4f0",
@@ -7901,7 +7998,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8f0a3c60f4f0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol din agendă, nu e știre."
+  }
  },
  {
   "id": "592af669d326",
@@ -7913,7 +8018,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "592af669d326",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de spectacol din agendă, nu e știre."
+  }
  },
  {
   "id": "8f40b73d551a",
@@ -7925,7 +8038,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8f40b73d551a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț comercial de concert din agendă, locație neclară, nu e știre pentru Vâlcea."
+  }
  },
  {
   "id": "253187647fd5",
@@ -7937,6 +8058,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "253187647fd5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment local nou, nu există titlu publicat despre cadourile de la Budești (titlul similar privește Păușești-Măglași). Sursă T2, deci trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/195"
  }
 ]
