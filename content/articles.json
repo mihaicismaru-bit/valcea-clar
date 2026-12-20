@@ -1,9 +1,78 @@
 {
-  "updated_local": "2026-12-20T07:57:17+02:00",
+  "updated_local": "2026-12-20T11:59:51+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Râmnicu Vâlcea: incendiu într-un apartament de pe Aleea Panseluțelor",
+      "dek": "Pompierii au lichidat rapid focul izbucnit într-un bloc de pe Aleea Panseluțelor, potrivit presei locale. În apartament nu se aflau persoane.",
+      "paragraphs": [
+        "Pompierii militari au intervenit pentru stingerea unui incendiu izbucnit într-un apartament dintr-un bloc de pe Aleea Panseluțelor, din Râmnicu Vâlcea, potrivit Se întâmplă în Vâlcea.",
+        "Alarma a fost dată de o persoană care a observat fum ieșind pe sub ușa locuinței. La fața locului au fost mobilizate echipaje ale Detașamentului de Pompieri Râmnicu Vâlcea, cu două autospeciale de stingere cu apă și spumă, o autospecială de intervenție și salvare de la înălțime, una de descarcerare și o ambulanță SMURD.",
+        "Incendiul a fost localizat și lichidat imediat după sosirea echipajelor, scrie aceeași publicație. În momentul izbucnirii focului, în apartament nu se aflau persoane.",
+        "Cauza incendiului și amploarea pagubelor materiale nu au fost comunicate până acum."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 20 decembrie despre incendiul de pe Aleea Panseluțelor",
+          "url": "https://seintamplainvalcea.ro/2026/12/20/foto-incendiu-intr-un-apartament-din-ramnicu-valcea-pe-aleea-panselutelor-mobilizare-de-forte-a-pompierilor/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000075,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-20T11:59:51+02:00",
+      "image_caption": "Foto de context: Calea lui Traian, zona Cozia, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Nicolae Bălcescu: incendiu la o gospodărie, lichidat de pompieri",
+      "dek": "Pompierii au stins duminică dimineață un incendiu la o locuință și mai multe anexe din Nicolae Bălcescu, potrivit presei locale. Proprietarul a suferit arsuri ușoare.",
+      "paragraphs": [
+        "Pompierii militari vâlceni au intervenit duminică, 20 decembrie, dimineața, la un incendiu izbucnit la o gospodărie din localitatea Nicolae Bălcescu, potrivit Se întâmplă în Vâlcea.",
+        "La fața locului au fost trimise trei autospeciale de stingere cu apă și spumă și o ambulanță a Serviciului Județean de Ambulanță. A fost alertat și Serviciul Voluntar pentru Situații de Urgență din localitate. La sosirea echipajelor, incendiul se manifesta generalizat la o locuință și la mai multe anexe gospodărești.",
+        "Proprietarul prezintă arsuri de gradul I pe aproximativ 10% din suprafața corpului. El a fost evaluat și monitorizat de echipajul ambulanței.",
+        "Incendiul a fost lichidat. Au ars 10 mp din acoperișul unei case, o bucătărie și 4 anexe gospodărești. Cauza incendiului nu a fost comunicată."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — ACUM – Incendiu puternic la Nicolae Bălcescu",
+          "url": "https://seintamplainvalcea.ro/2026/12/20/acum-incendiu-puternic-la-nicolae-balcescu-o-locuinta-si-mai-multe-anexe-cuprinse-de-flacari/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000074,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/nicolae-balcescu-incendiu-gospodarie-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-20T11:59:51+02:00",
+      "image_cautat": "2026-12-20"
+    },
     {
       "id": "budesti-cadouri-craciun-copii-decembrie-2026",
       "section": "COMUNITATE",
@@ -414,9 +483,9 @@
       "priority": 2000063,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/bujoreni-cuplari-gaze-naturale-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T22:01:23+02:00",
       "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
@@ -455,9 +524,9 @@
       "priority": 2000062,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-18T15:58:19+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6305,6 +6374,8 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
+    "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
     "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
     "cernisoara-hora-de-sarbatori-decembrie-2026",
@@ -6314,11 +6385,11 @@
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
     "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
     "baile-olanesti-comasare-statiuni-decembrie-2026",
-    "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
-    "bujoreni-cuplari-gaze-naturale-decembrie-2026",
-    "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026"
+    "valcea-drumuri-judetene-apa-canalizare-decembrie-2026"
   ],
   "archive_story_ids": [
+    "bujoreni-cuplari-gaze-naturale-decembrie-2026",
+    "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
     "calimanesti-padure-parc-inaugurare-decembrie-2026",
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
