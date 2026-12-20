@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-20T17:52:54+00:00",
+ "cand": "2026-12-20T20:06:02+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -96,7 +96,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 38,
-   "noi": 4,
+   "noi": 6,
    "eroare": ""
   },
   {
@@ -130,9 +130,9 @@
   {
    "sursa": "opinia-valcea",
    "http": 200,
-   "linkuri": 117,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "radio-oltenia",

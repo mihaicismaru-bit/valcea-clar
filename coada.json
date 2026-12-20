@@ -1,125 +1,5 @@
 [
  {
-  "id": "953472bb18dc",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/achizitii",
-  "text": "Anunțuri achiziții",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "953472bb18dc",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină generală cu anunțuri de achiziții, fără un eveniment concret; nu este știre."
-  }
- },
- {
-  "id": "f2b3ed85429f",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/consiliul-local/legea-17-2014",
-  "text": "Oferte vanzare legea 17/2014",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f2b3ed85429f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de arhivă despre ofertele de vânzare legea 17/2014, nu un anunț nou."
-  }
- },
- {
-  "id": "6547dcf3157a",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/consiliul-local/procese-verbale-sedinte-consiliul-local",
-  "text": "Procese verbale sedinte Consiliul Local",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6547dcf3157a",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de arhivă cu procese verbale, nu o știre."
-  }
- },
- {
-  "id": "698ac43c4741",
-  "sursa": "horezu",
-  "sursa_nume": "Primăria Horezu — anunțuri",
-  "url": "https://www.orasul-horezu.ro/index.php/primaria-horezu/birouri-si-servicii/serviciul-stare-civila/publicatii-casatorie",
-  "text": "Publicații căsătorie",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Horezu",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "698ac43c4741",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de serviciu cu publicații de căsătorie, nu o știre."
-  }
- },
- {
-  "id": "3165d5095f11",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/contributia-statului-la-capitalul-cfr-sa-creste-cu-150-de-milioane-de-lei/",
-  "text": "Contribuția statului la capitalul CFR SA crește cu 150 de milioane de lei",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3165d5095f11",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Decizie națională privind CFR SA, fără legătură specifică cu județul Vâlcea."
-  }
- },
- {
-  "id": "6b96b62476e2",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/guvernul-aloca-350-de-milioane-de-lei-pentru-transportul-feroviar-de-calatori/",
-  "text": "Guvernul alocă 350 de milioane de lei pentru transportul feroviar de călători",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6b96b62476e2",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Finanțare națională pentru transport feroviar, fără efect specific în județul Vâlcea."
-  }
- },
- {
   "id": "5e35425c34a3",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8077,5 +7957,77 @@
    "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util pentru cititori dar fără grabă. Sursă T2, de verificat din anunțul oficial."
   },
   "motiv": "Sursa este o pagină de bilete pentru un spectacol al Teatrului Maria Filotti din Brăila, nu pentru Vâlcea. Textul nu menționează Râmnicu Vâlcea sau alt loc din județul Vâlcea, deci nu conține o știre pentru cititorii VÂLCEA CLAR. În plus, sursa este T2 (agendă comercială), iar pagina nu spune unde au loc reprezentațiile."
+ },
+ {
+  "id": "e1f376b27c7a",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/raoul-de-dragul-tau-ploiesti/",
+  "text": "RAOUL – De dragul tau – Ploiesti",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6a1a7a1a80bc",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/zici-ca-i-casa-de-nebuni-toc-toc-dupa-laurent-baffie-2/",
+  "text": "Zici că-i casa de nebuni! (Toc Toc) după Laurent Baffie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "57dee0929f22",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/florin-salam-si-orchestra-in-concert-bucuresti-beraria-h-2/",
+  "text": "Florin Salam și orchestra în concert | București – Berăria H",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "001ae5ac6184",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/robert-cozma-sorin-romanescu-the-art-of-connection/",
+  "text": "Robert Cozma | Sorin Romanescu – The Art of Connection",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "4bb8cb24c44f",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/crima-la-cina-3/",
+  "text": "Crimă la cină",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "afc8f2c9f0d6",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-9/",
+  "text": "Concert de Crăciun",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
  }
 ]
