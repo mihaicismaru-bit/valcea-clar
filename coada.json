@@ -7879,7 +7879,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1c3cd5cbd1eb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol la Ploiești, nu privește județul Vâlcea; este agendă, nu știre."
+  }
  },
  {
   "id": "119121758453",
@@ -7891,7 +7899,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "119121758453",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Intrare de agendă culturală fără sursă oficială și fără fapt de știre; nu este anunț util de serviciu."
+  }
  },
  {
   "id": "34c6eb0b4dec",
@@ -7903,7 +7919,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "34c6eb0b4dec",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Listare de eveniment din agendă, fără document oficial; tratată ca reclamă culturală, nu ca știre."
+  }
  },
  {
   "id": "a71c2e8eb2d3",
@@ -7915,7 +7939,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a71c2e8eb2d3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Listare de spectacol din agendă, fără document oficial; nu este știre."
+  }
  },
  {
   "id": "ee167fb58eaf",
@@ -7927,7 +7959,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ee167fb58eaf",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol la Teatrul Național din București, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "2688be7e1d0b",
@@ -7939,7 +7979,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2688be7e1d0b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Listare de concert din agendă, fără sursă oficială; tratată ca reclamă culturală."
+  }
  },
  {
   "id": "ccbc3933bec4",
@@ -7951,7 +7999,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ccbc3933bec4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Controale ale polițiștilor pe Transalpina, fapt local util; sursă T2, trece pe la redactor."
+  }
  },
  {
   "id": "e0d9d6dfec62",
@@ -7963,7 +8019,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "e0d9d6dfec62",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Incendiu la o locuință din Nicolae Bălcescu, eveniment distinct de cele publicate; trece pe la redactor din cauza sursei T2."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/197"
  },
  {
   "id": "25c8506760b5",
@@ -7975,7 +8040,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "25c8506760b5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Incendiu într-un apartament din Râmnicu Vâlcea, eveniment distinct de cele publicate; sursă T2, trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/198"
  },
  {
   "id": "b8e3567fd9d9",
@@ -7987,6 +8061,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b8e3567fd9d9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Daruri de sărbători pentru familii din Cernișoara, eveniment distinct de Hora de Sărbători; sursă T2, util dar fără grabă."
+  }
  }
 ]
