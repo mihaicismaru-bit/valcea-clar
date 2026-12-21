@@ -1,68 +1,68 @@
 {
- "articol": {
-  "id": "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
-  "section": "COMUNITATE",
-  "headline": "Vaideeni: târg de Crăciun cu produse ale elevilor și 11 cupluri premiate",
-  "dek": "Luni, 21 decembrie, la Centrul Civic din Vaideeni, elevii și-au prezentat produsele, iar 11 cupluri au sărbătorit 50 de ani de căsătorie.",
-  "paragraphs": [
-   "Centrul Civic al satului Vaideeni a găzduit luni, 21 decembrie, Târgul de Crăciun, organizat de Școala Gimnazială „Luca Solomon”. Partenerii au fost Primăria și Consiliul Local Vaideeni și Poliția Vaideeni.",
-   "Elevii au prezentat și au pus în vânzare produse realizate de ei. Copiii din clasa a VIII-a au susținut spectacolul „E vremea colindelor!”. Târgul s-a desfășurat între 9:00 și 13:00.",
-   "Administrația locală a sărbătorit 11 cupluri din comună care au împlinit 50 de ani de căsătorie. Acestea au primit diplome, flori, cadouri și un sprijin financiar din partea administrației locale.",
-   "Primarul comunei Vaideeni, Daniel Achim Băluță, a declarat că i-a bucurat emoția copiilor și implicarea părinților și a dascălilor. Despre cele 11 cupluri, el a spus că „ne oferă o adevărată lecție de iubire, răbdare și statornicie”."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre Târgul de Crăciun de la Vaideeni",
-    "url": "https://seintamplainvalcea.ro/2026/12/21/foto-targ-de-craciun-la-vaideeni-cu-produse-realizate-de-elevi-colinde-si-premierea-cuplurilor-longevive/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Târg de Crăciun la Vaideeni, luni, 21 decembrie: elevii au prezentat produse făcute de ei, iar 11 cupluri care au împlinit 50 de ani de căsătorie au fost premiate de administrația locală.",
-  "instagram": "Târg de Crăciun la Vaideeni, organizat de Școala Gimnazială „Luca Solomon”. Elevii și-au vândut produsele, iar clasa a VIII-a a susținut spectacolul „E vremea colindelor!”. 11 cupluri care au împlinit 50 de ani de căsătorie au primit diplome, flori și cadouri. Link în bio. #valcea #vaideeni"
- },
- "redactie": {
-  "element_id": "270951c72806",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/foto-targ-de-craciun-la-vaideeni-cu-produse-realizate-de-elevi-colinde-si-premierea-cuplurilor-longevive/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "altul",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "\"tier\": \"T2\"",
-     "problema": "Singura sursă este un ziar local (T2, Se întâmplă în Vâlcea), nu un document oficial. Ghidul cere ca articolul să citeze explicit presa ca sursă și să treacă pe la redactor."
-    },
-    {
-     "fragment": "Centrul Civic al satului Vaideeni a găzduit luni, 21 decembrie, Târgul de Crăciun",
-     "problema": "Articolul nu atribuie informațiile sursei (de exemplu „potrivit Se întâmplă în Vâlcea”), deși ghidul cere citarea explicită când singura sursă e alt ziar."
-    },
-    {
-     "fragment": "Administrația locală a sărbătorit 11 cupluri din comună care au împlinit 50 de ani de căsătorie.",
-     "problema": "Ghidul cere ca articolele despre aleși (primarul e citat) să treacă pe la redactor, deși conținutul este neutru. În plus, titlul spune „premiate”, iar sursa spune doar că au primit diplome, flori, cadouri și sprijin financiar."
-    },
-    {
-     "fragment": "Primarul comunei Vaideeni, Daniel Achim Băluță, a declarat că i-a bucurat emoția copiilor",
-     "problema": "Subiect cu un ales local, citat direct. Conform ghidului, textul trebuie verificat de redactor. Citatul „ne oferă o adevărată lecție de iubire, răbdare și statornicie” este corect redat, dar sursa precizează că vorbește despre „cele 11 cupluri”, iar în articol fraza este puțin comprimată."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele (data, ora 9:00–13:00, organizatorii, partenerii, cele 11 cupluri, spectacolul, citatul) corespund sursei și nu apar cifre sau nume inventate. Singura sursă este însă presa locală (T2), iar subiectul include un primar în funcție. Ghidul cere atribuire explicită față de ziar și trecere pe la redactor, nu publicare automată."
+  "articol": {
+    "id": "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
+    "section": "COMUNITATE",
+    "headline": "Vaideeni: târg de Crăciun cu produse ale elevilor și 11 cupluri sărbătorite",
+    "dek": "Luni, 21 decembrie, la Centrul Civic din Vaideeni, elevii și-au prezentat produsele, iar 11 cupluri au sărbătorit 50 de ani de căsătorie.",
+    "paragraphs": [
+      "Centrul Civic al satului Vaideeni a găzduit luni, 21 decembrie, Târgul de Crăciun, potrivit Se întâmplă în Vâlcea. Evenimentul a fost organizat de Școala Gimnazială „Luca Solomon”. Partenerii au fost Primăria și Consiliul Local Vaideeni și Poliția Vaideeni.",
+      "Elevii au prezentat și au pus în vânzare produse realizate de ei. Copiii din clasa a VIII-a au susținut spectacolul „E vremea colindelor!”. Târgul s-a desfășurat între 9:00 și 13:00.",
+      "Administrația locală a sărbătorit 11 cupluri din comună care au împlinit 50 de ani de căsătorie. Acestea au primit diplome, flori, cadouri și un sprijin financiar din partea administrației locale.",
+      "Primarul comunei Vaideeni, Daniel Achim Băluță, a declarat că i-a bucurat emoția copiilor și implicarea părinților și a dascălilor. Despre cele 11 cupluri, el a spus că „ne oferă o adevărată lecție de iubire, răbdare și statornicie”."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre Târgul de Crăciun de la Vaideeni",
+        "url": "https://seintamplainvalcea.ro/2026/12/21/foto-targ-de-craciun-la-vaideeni-cu-produse-realizate-de-elevi-colinde-si-premierea-cuplurilor-longevive/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-21T13:55:58+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Daniel Achim Băluță",
-    "functie": "primarul comunei Vaideeni",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": null
+  "social": {
+    "facebook": "Târg de Crăciun la Vaideeni, luni, 21 decembrie: elevii au prezentat produse făcute de ei, iar 11 cupluri care au împlinit 50 de ani de căsătorie au fost sărbătorite de administrația locală.",
+    "instagram": "Târg de Crăciun la Vaideeni, organizat de Școala Gimnazială „Luca Solomon”. Elevii și-au vândut produsele, iar clasa a VIII-a a susținut spectacolul „E vremea colindelor!”. 11 cupluri care au împlinit 50 de ani de căsătorie au primit diplome, flori și cadouri. Link în bio. #valcea #vaideeni"
+  },
+  "redactie": {
+    "element_id": "270951c72806",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/foto-targ-de-craciun-la-vaideeni-cu-produse-realizate-de-elevi-colinde-si-premierea-cuplurilor-longevive/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "altul",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "\"tier\": \"T2\"",
+          "problema": "Singura sursă este un ziar local (T2, Se întâmplă în Vâlcea), nu un document oficial. Ghidul cere ca articolul să citeze explicit presa ca sursă și să treacă pe la redactor."
+        },
+        {
+          "fragment": "Centrul Civic al satului Vaideeni a găzduit luni, 21 decembrie, Târgul de Crăciun",
+          "problema": "Articolul nu atribuie informațiile sursei (de exemplu „potrivit Se întâmplă în Vâlcea”), deși ghidul cere citarea explicită când singura sursă e alt ziar."
+        },
+        {
+          "fragment": "Administrația locală a sărbătorit 11 cupluri din comună care au împlinit 50 de ani de căsătorie.",
+          "problema": "Ghidul cere ca articolele despre aleși (primarul e citat) să treacă pe la redactor, deși conținutul este neutru. În plus, titlul spune „premiate”, iar sursa spune doar că au primit diplome, flori, cadouri și sprijin financiar."
+        },
+        {
+          "fragment": "Primarul comunei Vaideeni, Daniel Achim Băluță, a declarat că i-a bucurat emoția copiilor",
+          "problema": "Subiect cu un ales local, citat direct. Conform ghidului, textul trebuie verificat de redactor. Citatul „ne oferă o adevărată lecție de iubire, răbdare și statornicie” este corect redat, dar sursa precizează că vorbește despre „cele 11 cupluri”, iar în articol fraza este puțin comprimată."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele (data, ora 9:00–13:00, organizatorii, partenerii, cele 11 cupluri, spectacolul, citatul) corespund sursei și nu apar cifre sau nume inventate. Singura sursă este însă presa locală (T2), iar subiectul include un primar în funcție. Ghidul cere atribuire explicită față de ziar și trecere pe la redactor, nu publicare automată."
+    },
+    "scris": "2026-12-21T13:55:58+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Daniel Achim Băluță",
+        "functie": "primarul comunei Vaideeni",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
 }
