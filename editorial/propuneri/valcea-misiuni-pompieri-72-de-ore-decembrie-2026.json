@@ -1,0 +1,67 @@
+{
+ "articol": {
+  "id": "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Vâlcea: pompierii au avut 128 de misiuni în ultimele 72 de ore",
+  "dek": "Între 18 și 21 decembrie, ISU Vâlcea a intervenit la 93 de cazuri medicale și 7 incendii. Pompierii cer prudență la sobe și coșuri de fum.",
+  "paragraphs": [
+   "Între 18 decembrie, ora 8:00, și 21 decembrie, ora 8:00, pompierii militari din județul Vâlcea au desfășurat 128 de misiuni, potrivit ISU Vâlcea.",
+   "Dintre acestea, 93 au fost intervenții pentru prim ajutor calificat și transportul unor persoane către spitale. Șapte au fost incendii, dintre care unul la vegetație uscată. Alte 22 au vizat protecția comunității, iar 6 au fost alte situații de urgență. Echipajele SMURD au intervenit în 93 de situații și au asistat 96 de persoane.",
+   "Pompierii au făcut și 22 de misiuni de recunoaștere pentru identificarea persoanelor fără adăpost, în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi. Nu au fost identificate persoane.",
+   "Pe 19 decembrie, pompierii au stins un incendiu la o gospodărie din localitatea Nicolae Bălcescu. La sosire, focul cuprinsese o locuință și mai multe anexe. Proprietarul, cu arsuri de gradul I pe aproximativ 10% din suprafața corpului, a fost evaluat și monitorizat de echipajul SAJ. Au ars 10 mp din acoperișul casei, o bucătărie și 4 anexe. Cauza probabilă, potrivit ISU, este un coș de fum deteriorat.",
+   "ISU Vâlcea recomandă verificarea periodică a sobelor și a coșurilor de fum de către personal specializat, supravegherea focului și montarea detectoarelor de fum. În caz de incendiu, locuința trebuie evacuată imediat, iar apelul la 112 făcut dintr-un loc sigur."
+  ],
+  "sources": [
+   {
+    "name": "ISU Vâlcea — comunicatul „Misiunile pompierilor vâlceni în ultimele 72 de ore”",
+    "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-72-de-ore-900",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "În ultimele 72 de ore, pompierii vâlceni au avut 128 de misiuni, dintre care 93 medicale și 7 incendii. ISU Vâlcea recomandă verificarea sobelor și a coșurilor de fum.",
+  "instagram": "128 de misiuni în 72 de ore pentru pompierii din Vâlcea: 93 de intervenții medicale, 7 incendii și 22 pentru protecția comunității. ISU cere verificarea sobelor și a coșurilor de fum. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "376489e6ced8",
+  "sursa": "isu-valcea-comunicate",
+  "sursa_url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-72-de-ore-900",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "sanatate",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Pe 19 decembrie, pompierii au stins un incendiu la o gospodărie din localitatea Nicolae Bălcescu.",
+     "problema": "Sursa scrie „Nicolea Bălcescu” (probabil greșeală de tipar în comunicat). Articolul a corectat singur numele fără să semnaleze, deci nu reiese din sursă. Redactorul trebuie să verifice denumirea localității."
+    },
+    {
+     "fragment": "Între 18 și 21 decembrie, ISU Vâlcea a intervenit la 93 de cazuri medicale și 7 incendii.",
+     "problema": "Cele 93 de intervenții sunt pentru prim ajutor și transport medical, nu strict „cazuri medicale”. Formularea e acceptabilă, dar aproximativă."
+    },
+    {
+     "fragment": "Dintre acestea, 93 au fost intervenții pentru prim ajutor calificat și transportul unor persoane către spitale. Șapte au fost incendii, dintre care unul la vegetație uscată. Alte 22 au vizat protecția comunității, iar 6 au fost alte situații de urgență.",
+     "problema": "Suma categoriilor (93+7+22+6) este 128 și corespunde sursei, dar articolul omite cele 4 situații de urgență suplimentare din sursă (accidente rutiere, acces în locuință, transport persoane supraponderale). Omisiune minoră."
+    },
+    {
+     "fragment": "Proprietarul, cu arsuri de gradul I pe aproximativ 10% din suprafața corpului, a fost evaluat și monitorizat de echipajul SAJ.",
+     "problema": "Articolul privește sănătatea unei persoane (rănit într-un incendiu). Conform ghidului, subiectele cu sănătatea unei persoane trec obligatoriu pe la redactor. Persoana nu este numită, dar fluxul automat nu poate publica singur."
+    },
+    {
+     "fragment": "Pe 19 decembrie, pompierii au stins un incendiu la o gospodărie",
+     "problema": "Sursa spune că incendiul a fost „localizat și lichidat, în limitele găsite”; „au stins” e o simplificare acceptabilă. Titlul nu are problemă, dar 128 de misiuni în „72 de ore” corespunde sursei."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și datele corespund sursei, iar sursa este T1 cu link. Articolul include însă o persoană rănită (sănătatea unei persoane), ceea ce impune trecerea pe la redactor, iar numele localității diferă de cel din comunicat („Nicolea Bălcescu”) și trebuie verificat. Nu sunt probleme de fond care să justifice respingerea."
+  },
+  "scris": "2026-12-21T13:28:40+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
