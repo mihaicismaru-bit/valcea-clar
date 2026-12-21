@@ -1,9 +1,9 @@
 {
- "cand": "2026-12-21T13:28:40+00:00",
- "cost_rulare_usd": 0.0559,
- "cost_luna_usd": 4.2471,
+ "cand": "2026-12-21T13:55:58+00:00",
+ "cost_rulare_usd": 0.0936,
+ "cost_luna_usd": 4.3407,
  "jurnal": [
-  "propus: Vâlcea: pompierii au avut 128 de misiuni în ultimele 72 de ore → https://github.com/mihaicismaru-bit/valcea-clar/pull/204",
-  "eroare: https://seintamplainvalcea.ro/2026/12/21/foto-doi-noi-agenti-de-politie-la-ipj-valcea-repartizati-la-milcoiu-si-lapusata/ — RuntimeError: sursa are prea puțin text (80 caractere)"
+  "propus: Râmnicu Vâlcea: lucrările de modernizare la Piața Nord încep pe 11 ianuarie → https://github.com/mihaicismaru-bit/valcea-clar/pull/205",
+  "propus: Vaideeni: târg de Crăciun cu produse ale elevilor și 11 cupluri premiate → https://github.com/mihaicismaru-bit/valcea-clar/pull/206"
  ]
 }

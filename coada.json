@@ -7702,7 +7702,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "20139ca7b71b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "8afa310fa257",
@@ -7714,7 +7722,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8afa310fa257",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "347ca975a8c0",
@@ -7726,7 +7742,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "347ca975a8c0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "a21e37b38afa",
@@ -7738,7 +7762,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a21e37b38afa",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "a763b6b5d1cd",
@@ -7750,7 +7782,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a763b6b5d1cd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "c09c0bae4979",
@@ -7762,7 +7802,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c09c0bae4979",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "e6a2f084d950",
@@ -7774,7 +7822,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e6a2f084d950",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "48715decd2d7",
@@ -7786,7 +7842,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "48715decd2d7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "44d2de83b290",
@@ -7798,7 +7862,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "44d2de83b290",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "6a25e0dc09b4",
@@ -7810,7 +7882,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a25e0dc09b4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
+  }
  },
  {
   "id": "d6d5629bc47b",
@@ -7822,7 +7902,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d6d5629bc47b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Este o urare de sărbători, nu o știre sau un anunț util."
+  }
  },
  {
   "id": "e48ee7fa1932",
@@ -7834,7 +7922,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "e48ee7fa1932",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Modernizarea Pieței Nord din 11 ianuarie afectează comercianții și cumpărătorii; subiect nou, din Râmnicu Vâlcea."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/205"
  },
  {
   "id": "270951c72806",
@@ -7846,7 +7943,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "270951c72806",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment local din Vaideeni, util dar fără grabă; nu se regăsește în titlurile publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/206"
  },
  {
   "id": "f1dbfcf4dee2",
@@ -7858,7 +7964,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f1dbfcf4dee2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de angajare, nu știre; nu se publică în redacție."
+  }
  },
  {
   "id": "6cc7f956bf2a",
@@ -7870,7 +7984,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6cc7f956bf2a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect bugetar național, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "294def0d3010",
@@ -7882,7 +8004,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "294def0d3010",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Decizie guvernamentală națională despre prețurile medicamentelor, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "cdfd950d741b",
@@ -7894,7 +8024,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cdfd950d741b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Critica sindicatelor la proiectul de buget național pentru 2027, fără legătură specifică cu Vâlcea."
+  }
  },
  {
   "id": "41c802b1f613",
@@ -7906,7 +8044,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "41c802b1f613",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Prognoză meteo regională de la Radio Oltenia Craiova, nu indică specific județul Vâlcea."
+  }
  },
  {
   "id": "2a59b194b827",
@@ -7918,6 +8064,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2a59b194b827",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Restricții de circulație în Craiova pentru un meci de fotbal, fără legătură cu județul Vâlcea."
+  }
  }
 ]
