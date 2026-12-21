@@ -7681,7 +7681,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "053824e53b72",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: incendiu într-un apartament de pe Aleea Panseluțelor"
+  }
  },
  {
   "id": "b2b7a917cfc0",
@@ -7693,7 +7701,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b2b7a917cfc0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Nicolae Bălcescu: incendiu la o gospodărie, lichidat de pompieri"
+  }
  },
  {
   "id": "764563ad9862",
@@ -7705,7 +7721,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "764563ad9862",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Voicești: o casă a fost cuprinsă de flăcări vineri seară"
+  }
  },
  {
   "id": "376489e6ced8",
@@ -7717,7 +7741,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "376489e6ced8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Comunicat ISU Vâlcea cu intervențiile din ultimele 72 de ore; util, dar fără grabă, nu repetă o știre publicată"
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/204"
  },
  {
   "id": "dc8f4e4b0030",
@@ -7729,7 +7762,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "dc8f4e4b0030",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultat intern al unui concurs de post la Teatrul Anton Pann, fără interes pentru cititori"
+  }
  },
  {
   "id": "383ac295424d",
@@ -7741,7 +7782,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "383ac295424d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă a unui site, nu un anunț nou"
+  }
  },
  {
   "id": "a7bec8471d99",
@@ -7753,7 +7802,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a7bec8471d99",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la București, nu privește județul Vâlcea"
+  }
  },
  {
   "id": "582c44bcaa8f",
@@ -7765,7 +7822,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "582c44bcaa8f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Repartizarea a doi noi polițiști la Milcoiu și Lăpușata este informație locală utilă; sursă T2, necesită verificare"
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
  },
  {
   "id": "45d4ce23d996",
@@ -7777,7 +7843,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "45d4ce23d996",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment la Biblioteca Județeană Gorj, nu din Vâlcea"
+  }
  },
  {
   "id": "9a3a5b35ba7c",
@@ -7789,7 +7863,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9a3a5b35ba7c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre o artistă, fără legătură cu Vâlcea"
+  }
  },
  {
   "id": "a44945c7215c",
@@ -7801,7 +7883,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a44945c7215c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultat al unei emisiuni TV naționale, fără legătură cu Vâlcea"
+  }
  },
  {
   "id": "133b05334aa7",
@@ -7813,7 +7903,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "133b05334aa7",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre de cinema internațional, fără legătură cu Vâlcea"
+  }
  },
  {
   "id": "4c4330ad6716",
@@ -7825,7 +7923,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4c4330ad6716",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre despre Pompeii, fără legătură cu Vâlcea"
+  }
  },
  {
   "id": "0ac7b3a32603",
@@ -7837,7 +7943,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0ac7b3a32603",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Program al Muzeului Antipa din București, nu privește Vâlcea"
+  }
  },
  {
   "id": "f3b2ea62a709",
@@ -7849,7 +7963,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f3b2ea62a709",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție la MNAR din București, nu privește Vâlcea"
+  }
  },
  {
   "id": "77b8629e8e82",
@@ -7861,7 +7983,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "77b8629e8e82",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Liceul din Novaci este în județul Gorj, nu în Vâlcea; anivesarea nu privește cititorii din județ."
+  }
  },
  {
   "id": "c250425aff5c",
@@ -7873,7 +8003,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c250425aff5c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Creșterea infecțiilor respiratorii este un tablou general, fără date sau efecte specifice pentru județul Vâlcea în titlu."
+  }
  },
  {
   "id": "97f120630011",
@@ -7885,7 +8023,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "97f120630011",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Program național de screening, fără legătură specifică cu Vâlcea; poate fi reluat dacă apare o implementare locală."
+  }
  },
  {
   "id": "9391156a4449",
@@ -7897,7 +8043,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9391156a4449",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Centru național de protonoterapie, decizie guvernamentală fără legătură directă cu județul Vâlcea."
+  }
  },
  {
   "id": "2a8101e2e92b",
@@ -7909,6 +8063,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2a8101e2e92b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "2",
+   "motiv": "Program național al spitalelor în sărbători, nu precizează spitalele din Vâlcea; de urmărit dacă apare programul Spitalului Județean Vâlcea."
+  }
  }
 ]
