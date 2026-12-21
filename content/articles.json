@@ -1,9 +1,37 @@
 {
-  "updated_local": "2026-12-20T15:57:53+02:00",
+  "updated_local": "2026-12-21T13:10:27+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
+      "section": "SĂNĂTATE",
+      "headline": "Vâlcea: mai mulți copii la Urgențe, timpii de așteptare pot fi mari",
+      "dek": "Potrivit Se întâmplă în Vâlcea, Spitalul Județean avertizează părinții că, în preajma sărbătorilor, așteptarea la UPU Pediatrie poate fi mai lungă.",
+      "paragraphs": [
+        "Unitatea de Primiri Urgențe – Pediatrie din cadrul Spitalului Județean de Urgență Vâlcea înregistrează un număr crescut de copii cu febră, tuse și alte simptome ale infecțiilor respiratorii, potrivit Se întâmplă în Vâlcea.",
+        "Reprezentanții spitalului transmit că, în contextul aglomerației dinaintea sărbătorilor, timpul de așteptare pentru consultații poate fi mai lung. Copiii sunt preluați în funcție de gravitatea simptomelor, nu de ordinea sosirii.",
+        "„Echipele noastre medicale depun toate eforturile pentru a acorda fiecărui copil îngrijirile de care are nevoie”, transmit reprezentanții SJU Vâlcea. Conducerea unității face apel la răbdare și respect reciproc și spune că personalul trece printr-o perioadă extrem de solicitantă."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre UPU Pediatrie",
+          "url": "https://seintamplainvalcea.ro/2026/12/21/tot-mai-multi-copii-ajung-la-urgente-in-valcea-spitalul-judetean-avertizeaza-ca-timpii-de-asteptare-pot-fi-mari/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000078,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-21T13:10:27+02:00",
+      "image_cautat": "2026-12-21"
+    },
     {
       "id": "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
       "section": "COMUNITATE",
@@ -431,9 +459,9 @@
       "priority": 2000066,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-19T07:59:06+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6442,6 +6470,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
@@ -6452,10 +6481,10 @@
     "calimanesti-agresiune-jandarmi-decembrie-2026",
     "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
-    "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
-    "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026"
+    "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
     "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
     "bujoreni-cuplari-gaze-naturale-decembrie-2026",
