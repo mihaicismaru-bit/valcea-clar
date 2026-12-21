@@ -1,6 +1,6 @@
 {
  "activ": true,
- "max_pe_zi": 2,
- "nota": "Reels pe știri: \"activ\". Rezumatul de seară „Vâlcea, pe scurt”: \"rezumat_activ\" (pornit după ce Mihai aprobă proba).",
- "rezumat_activ": true
+ "max_pe_zi": 4,
+ "nota": "Reels pe știri: \"activ\", cel mult \"max_pe_zi\" pe zi. Rezumatul de seară „Vâlcea, pe scurt”: \"rezumat_activ\" (oprit 2026-12-21: în medie 3 vizualizări, față de ~45 la Reels pe o știre).",
+ "rezumat_activ": false
 }

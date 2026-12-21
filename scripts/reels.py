@@ -11,7 +11,8 @@ Reguli:
   apoi fotografia oficială a sursei sau o fotografie de context reală), cu credit;
   fără ilustrații AI, fără voce, fără fețe generate;
 - cel mult `max_pe_zi` Reels pe zi (ora României) și unul pe rulare, alese după
-  secțiune (urgențe și siguranță întâi) și apoi cele mai noi;
+  interes (evenimentele concrete întâi, bilanțurile la urmă), secțiune (urgențe și
+  siguranță întâi) și apoi cele mai noi;
 - nimic dacă editorial/reels.json are "activ": false sau există sync/pauza.
 
 Evidența stă în <stare>/reels.json pe ramura redactie-stare. Videoclipul se
@@ -22,6 +23,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -46,8 +48,26 @@ ORDINE_SECTIUNI = ['URGENȚE', 'SIGURANȚĂ', 'ADMINISTRAȚIE', 'BANI PUBLICI', 
                    'EVENIMENTE', 'CULTURĂ', 'SPORT']
 
 
+# Ce a mers în decembrie 2026: evenimentele concrete (incendii, accidente, agresiuni)
+# au avut de 3–10 ori mai multe vizualizări decât bilanțurile și știrile de ședință.
+EVENIMENT = re.compile(r'incendi|explozi|accident|agresiun|a murit|deced|arestat|reținut|percheziți|'
+                       r'focuri de armă|împușc|înjunghi|dispărut|salvat|prăbuș|surp|alunecare|inundați|'
+                       r'cutremur|evacuat|blocat|cisternă|autotren', re.I)
+GENERIC = re.compile(r'misiuni în|de misiuni|recomandări|reamintește|bilanț|ședinț|ordine de zi', re.I)
+CHEMARE_IG = 'Urmărește @valceaclar pentru știrile din Vâlcea, pe scurt.'
+CHEMARE_FB = 'Urmărește pagina Vâlcea Clar pentru știrile din Vâlcea, pe scurt.'
+
+
 def config() -> dict:
     return {'activ': False, 'max_pe_zi': 2, **social.citeste_json(CONFIG, {})}
+
+
+def interes(art: dict) -> int:
+    """0 = eveniment concret, 1 = obișnuit, 2 = bilanț sau știre generică."""
+    text = f'{art.get("headline", "")} {art.get("dek", "")}'
+    if GENERIC.search(art.get('headline', '')):
+        return 2
+    return 0 if EVENIMENT.search(text) else 1
 
 
 # ---------------------------------------------------------------- fotografia
@@ -105,7 +125,7 @@ def candidati(evidenta: dict, acum: datetime) -> list[dict]:
     def cheie(a):
         s = a.get('section', '')
         rang = ORDINE_SECTIUNI.index(s) if s in ORDINE_SECTIUNI else len(ORDINE_SECTIUNI)
-        return rang, -datetime.fromisoformat(a['published']).timestamp()
+        return interes(a), rang, -datetime.fromisoformat(a['published']).timestamp()
     return sorted(rezultat, key=cheie)
 
 
@@ -123,12 +143,12 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
 
 
 def legenda_facebook(art: dict, credit: str) -> str:
-    return f'{art["facebook"].strip()}' + (f'\n\n{credit}.' if credit else '')
+    return f'{art["facebook"].strip()}' + (f'\n\n{credit}.' if credit else '') + f'\n\n{CHEMARE_FB}'
 
 
 def legenda_instagram(art: dict, credit: str) -> str:
     return (f'{art["instagram"].strip()}' + (f'\n\n{credit}.' if credit else '')
-            + '\n\nArticolul complet pe valceaclar.ro (link în bio).')
+            + f'\n\nArticolul complet pe valceaclar.ro (link în bio). {CHEMARE_IG}')
 
 
 def reel_facebook(pagina_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:

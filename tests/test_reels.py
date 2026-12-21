@@ -47,6 +47,11 @@ class TestReels(unittest.TestCase):
                                                  datetime.now(timezone.utc))]
         self.assertEqual(ids, ['b-urgente', 'a-util'])
 
+    def test_evenimentele_concrete_intai(self):
+        self.assertEqual(reels.interes({'headline': 'Incendiu la o casă din Voicești'}), 0)
+        self.assertEqual(reels.interes({'headline': 'ISU Vâlcea: 92 de misiuni în 48 de ore'}), 2)
+        self.assertEqual(reels.interes({'headline': 'Cadastrul din Bujoreni, finalizat'}), 1)
+
     def test_limita_pe_zi(self):
         acum = datetime(2026, 12, 11, 20, 0, tzinfo=timezone.utc)
         ev = {'x': {'publicat': '2026-12-11T08:00:00+00:00'}, 'y': {'publicat': '2026-12-10T22:30:00+00:00'},
@@ -105,7 +110,9 @@ class TestReels(unittest.TestCase):
 
     def test_legende_cu_credit_fara_link_in_text_fb(self):
         art = articol('a')
-        self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'), 'Text Facebook\n\nFoto: ISU Vâlcea.')
+        self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'),
+                         f'Text Facebook\n\nFoto: ISU Vâlcea.\n\n{reels.CHEMARE_FB}')
+        self.assertIn('@valceaclar', reels.legenda_instagram(art, ''))
         self.assertIn('link în bio', reels.legenda_instagram(art, ''))
 
     def test_rezumat_oprit_si_devreme(self):
@@ -169,7 +176,7 @@ class TestText(unittest.TestCase):
 
     def test_plan_durata(self):
         total = sum(s['durata'] for s in reels_video.plan(articol('a')))
-        self.assertTrue(12 <= total <= 25, total)
+        self.assertTrue(7 <= total <= 12, total)
 
 
 if __name__ == '__main__':

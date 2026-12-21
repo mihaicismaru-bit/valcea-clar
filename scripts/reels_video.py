@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Videoclipul vertical (Reel) VÂLCEA CLAR pentru o știre: 1080x1920, 15–22 s.
+"""Videoclipul vertical (Reel) VÂLCEA CLAR pentru o știre: 1080x1920, ~8–12 s.
+
+Statisticile din decembrie 2026 au arătat că lumea se uită în medie 3–5 s, deci
+titlul e pe ecran din primul cadru, urmează o singură propoziție și un final scurt
+cu îndemnul de a urmări pagina.
 
 Fotografia reală a știrii în mișcare lentă, titlul și 2–3 propoziții care apar
 pe rând pe hârtie, marca „VC.”, creditul foto mereu vizibil și, la final,
@@ -116,7 +120,8 @@ def _final() -> Image.Image:
     d.text((x + d.textlength('VC', font=fv), y), '.', font=fv, fill=ACCENT)
     for text, f, culoare, yy in (('valceaclar.ro', _font(SERIF_BOLD, 74), CERNEALA, 880),
                                   (TAGLINE, _font(SANS, 38), GRI, 990),
-                                  ('Articolul complet: link în bio și în comentarii', _font(SANS_BOLD, 30), ACCENT, 1110)):
+                                  ('Urmărește Vâlcea Clar pentru știrile din județ', _font(SANS_BOLD, 34), ACCENT, 1110),
+                                  ('Articolul complet: link în bio', _font(SANS, 30), GRI, 1170)):
         d.text(((W - d.textlength(text, font=f)) / 2, yy), text, font=f, fill=culoare)
     d.rectangle(((W - 120) / 2, 1060, (W + 120) / 2, 1066), fill=ACCENT)
     return img
@@ -240,11 +245,11 @@ def _usurare(x: float) -> float:
 
 
 def plan(art: dict) -> list[dict]:
-    """Scenele: titlul, 2–3 propoziții, finalul. Fiecare cu durata ei, în secunde."""
-    scene = [{'eticheta': None, 'text': art['headline'], 'titlu': True, 'durata': 4.6}]
-    for p in propozitii(art):
-        scene.append({'eticheta': None, 'text': p, 'titlu': False, 'durata': durata_text(p)})
-    scene.append({'final': True, 'durata': 3.0})
+    """Scenele: titlul (vizibil din primul cadru), o propoziție, finalul. Durata în secunde."""
+    scene = [{'eticheta': None, 'text': art['headline'], 'titlu': True, 'durata': 3.6}]
+    for p in propozitii(art, maxim=1):
+        scene.append({'eticheta': None, 'text': p, 'titlu': False, 'durata': min(4.5, durata_text(p))})
+    scene.append({'final': True, 'durata': 2.2})
     return scene
 
 
@@ -289,7 +294,7 @@ def randeaza(art: dict, foto: tuple[bytes, dict], iesire: Path, ffmpeg: str = 'f
             for a, b, s in limite:
                 if not a <= t < b + 0.35:
                     continue
-                intrare = _usurare((t - a) / 0.45)
+                intrare = 1.0 if a == 0 else _usurare((t - a) / 0.45)  # titlul: fără intrare
                 iesire_ = 1 - _usurare((t - (b - 0.3)) / 0.3) if t > b - 0.3 else 1.0
                 alfa = max(0.0, min(intrare, iesire_))
                 if alfa <= 0:
