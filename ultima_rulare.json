@@ -1,12 +1,12 @@
 {
- "cand": "2026-12-21T05:53:28+00:00",
+ "cand": "2026-12-21T09:53:01+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
-   "http": 200,
-   "linkuri": 61,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   {
    "sursa": "cj-valcea",
@@ -53,7 +53,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 72,
+   "linkuri": 69,
    "noi": 0,
    "eroare": ""
   },
@@ -94,24 +94,24 @@
   },
   {
    "sursa": "zilesinopti-valcea",
-   "http": "-",
-   "linkuri": 0,
-   "noi": 0,
-   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "http": 200,
+   "linkuri": 37,
+   "noi": 4,
+   "eroare": ""
   },
   {
    "sursa": "casa-sindicatelor",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 4,
    "noi": 0,
-   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "eroare": ""
   },
   {
    "sursa": "cinema-geo-saizescu",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 2,
    "noi": 0,
-   "eroare": "URLError: <urlopen error timed out>"
+   "eroare": ""
   },
   {
    "sursa": "curierul-de-ramnic",
@@ -123,7 +123,7 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 55,
+   "linkuri": 56,
    "noi": 1,
    "eroare": ""
   },
@@ -138,7 +138,7 @@
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 66,
-   "noi": 0,
+   "noi": 27,
    "eroare": ""
   },
   {
