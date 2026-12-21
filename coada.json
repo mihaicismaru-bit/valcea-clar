@@ -1,245 +1,5 @@
 [
  {
-  "id": "f23a49bfed81",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/teatrul-luceafarul-din-iasi-programeaza-28-de-reprezentatii-in-decembrie/",
-  "text": "Teatrul „Luceafărul” din Iași programează 28 de reprezentații în decembrie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f23a49bfed81",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Program al Teatrului Luceafărul din Iași, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "7e398d1020db",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/monede-din-epoca-biblica-expuse-la-complexul-muzeal-arad/",
-  "text": "Monede din epoca biblică, expuse la Complexul Muzeal Arad",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7e398d1020db",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Expoziție la Complexul Muzeal Arad, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "a044ed4467bb",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/reteaua-nationala-a-muzeelor-din-romania-are-o-noua-conducere/",
-  "text": "Rețeaua Națională a Muzeelor din România are o nouă conducere",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a044ed4467bb",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Schimbare de conducere la nivel național în muzee, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "35260ffd41d2",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/insp-are-un-laborator-pentru-masurarea-emisiilor-din-tigarete/",
-  "text": "INSP are un laborator pentru măsurarea emisiilor din țigarete",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "35260ffd41d2",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Laborator național al INSP, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "f89bdeaed0ef",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/negocierile-pentru-contractul-colectiv-de-la-ce-oltenia-se-reiau-miercuri/",
-  "text": "Negocierile pentru contractul colectiv de la CE Oltenia se reiau miercuri",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f89bdeaed0ef",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Negocierile de la CE Oltenia nu privesc județul Vâlcea."
-  }
- },
- {
-  "id": "7aaadaf73c0b",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/alerta-aeriana-emisa-pentru-dolj-gorj-si-mehedinti-a-incetat/",
-  "text": "Alerta aeriană emisă pentru Dolj, Gorj și Mehedinți a încetat",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7aaadaf73c0b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Alerta aeriană vizează Dolj, Gorj și Mehedinți, nu Vâlcea, și a încetat."
-  }
- },
- {
-  "id": "92e04d0c3b4f",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/opt-comune-din-dolj-ar-urma-sa-primeasca-microbuze-electrice-pentru-elevi/",
-  "text": "Opt comune din Dolj ar urma să primească microbuze electrice pentru elevi",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "92e04d0c3b4f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Microbuzele electrice sunt pentru comunele din Dolj."
-  }
- },
- {
-  "id": "c8182c17af22",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/doljul-propune-o-caravana-care-sa-duca-analize-gratuite-in-localitati/",
-  "text": "Doljul propune o caravană care să ducă analize gratuite în localități",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c8182c17af22",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Caravana cu analize gratuite este propusă în Dolj."
-  }
- },
- {
-  "id": "7ee276a6d7ae",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/un-proiect-din-dolj-intra-in-discutiile-hagag-si-anan-pentru-centre-de-date/",
-  "text": "Un proiect din Dolj intră în discuțiile Hagag și Anan pentru centre de date",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7ee276a6d7ae",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Proiectul de centre de date este din Dolj."
-  }
- },
- {
-  "id": "e60844b56565",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/academia-universitatii-craiova-si-prima-echipa-s-au-intalnit-la-serbarea-de-craciun/",
-  "text": "Academia Universității Craiova și prima echipă s-au întâlnit la serbarea de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e60844b56565",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect sportiv din Craiova, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "7864fb959a5f",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/un-indice-foarte-slab-al-calitatii-aerului-inregistrat-la-o-statie-din-craiova/",
-  "text": "Un indice foarte slab al calității aerului, înregistrat la o stație din Craiova",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7864fb959a5f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Indicele calității aerului este pentru o stație din Craiova."
-  }
- },
- {
-  "id": "b84ca5a8049e",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/plaiul-vulcanesti-primeste-in-continuare-apa-din-sursa-gioroc/",
-  "text": "Plaiul Vulcănești primește în continuare apă din sursa Gioroc",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b84ca5a8049e",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Nu reiese din titlu că localitatea Plaiul Vulcănești este în Vâlcea; ar trebui verificat."
-  }
- },
- {
   "id": "c3587da3e01c",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8072,5 +7832,149 @@
    "prioritate": "3",
    "motiv": "Măsură națională privind pensiile, nu privește specific județul Vâlcea."
   }
+ },
+ {
+  "id": "1947298f1a74",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/craciunul-magic-al-animalelor-2/",
+  "text": "Craciunul magic al animalelor",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "57e4dae79c78",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/concert-the-kryptonite-sparks/",
+  "text": "Concert The Kryptonite Sparks",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e71c92cb0f13",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/concert-tavi-clonda-band-i-21-decembrie-i-intrare-libera/",
+  "text": "Concert Tavi Clonda Band I 21 decembrie I Intrare liberă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e7367caf8e8a",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/magia-iernii-concert-de-craciun/",
+  "text": "“Magia iernii” | Concert de Crăciun",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "36d97a859809",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/my-queen-tribute-rock-the-christmas-at-rock-halle/",
+  "text": "My Queen ( Tribute ) – Rock The Christmas @ Rock Halle",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b2d2457e0dd5",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/regal-vienez-constanta/",
+  "text": "Regal Vienez @ Casa De Cultură a Sindicatelor Constanța",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6ae76bbf1e5c",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/craciunul-familiei-soricescu-2/",
+  "text": "Craciunul familiei Soricescu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "efa1ef4bb250",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/fantezie-de-craciun/",
+  "text": "FANTEZIE DE CRACIUN",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "bff03165723e",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/21/primarul-gutau-despre-taxa-de-2-000-de-lei-pentru-casatoriile-civile-ii-descurajez-pe-cei-care-se-casatoresc-de-sapte-ori/",
+  "text": "Primarul Gutău, despre taxa de 2.000 de lei pentru căsătoriile civile: „Îi descurajez pe cei care se căsătoresc de șapte ori”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0dfe9802cbe2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/21/video-dragasani-sarbatori-in-noroi-pentru-locuitorii-din-zlatarei-deputatul-nicolae-mindrescu-cere-explicatii-primarului/",
+  "text": "VIDEO | Drăgășani: Sărbători în noroi pentru locuitorii din Zlătărei. Deputatul Nicolae Mîndrescu cere explicații primarului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0e424567bce0",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/a-fost-aprobat-bugetul-pe-2027-guvernul-isi-va-angaja-raspunderea-in-parlament/",
+  "text": "A fost aprobat bugetul pe 2027. Guvernul își va angaja răspunderea în Parlament",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6daac1075008",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/calin-georgescu-ramane-in-arest-la-domiciliu-de-sarbatori/",
+  "text": "Călin Georgescu rămâne în arest la domiciliu de sărbători",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-21T21:04:23+00:00",
+  "stare": "nou"
  }
 ]
