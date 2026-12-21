@@ -1,0 +1,2772 @@
+{
+ "pagina": {
+  "followers_count": 0,
+  "fan_count": 0,
+  "id": "1234360446430980"
+ },
+ "instagram": {
+  "id": "17841439178488749",
+  "followers_count": 2,
+  "media_count": 167
+ },
+ "reels": {
+  "incendiu-autotren-gnl-dn7-bujoreni-2026": {
+   "publicat": "2026-12-11T12:31:29+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18102701831450034",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dgzu-sVRput/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.3,
+    "permalink_url": "/reel/1912328309949007/",
+    "created_time": "2026-12-11T12:30:31+0000",
+    "id": "1912328309949007"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-11": {
+   "publicat": "2026-12-11T16:09:09+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "17917569438475130",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg0H4N6gK8f/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 28.4,
+    "permalink_url": "/reel/4072838273024233/",
+    "created_time": "2026-12-11T16:08:07+0000",
+    "id": "4072838273024233"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "bujoreni-incendiu-autotren-dn7-decembrie-2026": {
+   "publicat": "2026-12-12T01:55:14+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18110820179576235",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg1K9NChyl6/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.933,
+    "permalink_url": "/reel/1170430572136896/",
+    "created_time": "2026-12-12T01:54:11+0000",
+    "id": "1170430572136896"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "parcul-capela-contract-executie-semnat-decembrie-2026": {
+   "publicat": "2026-12-12T08:14:41+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17922344970539567",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg12YPVBiK7/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.166,
+    "permalink_url": "/reel/1468669985446328/",
+    "created_time": "2026-12-12T08:13:38+0000",
+    "id": "1468669985446328"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-12": {
+   "publicat": "2026-12-12T20:41:53+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "18461429575123224",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg3L5bTAkTP/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 32.4,
+    "permalink_url": "/reel/1710121784050221/",
+    "created_time": "2026-12-12T20:40:58+0000",
+    "id": "1710121784050221"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "bujoreni-focuri-avertisment-dn7-decembrie-2026": {
+   "publicat": "2026-12-13T00:06:41+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18118137134613257",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg3jU9YuPCy/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.233,
+    "permalink_url": "/reel/1030906406741426/",
+    "created_time": "2026-12-13T00:05:43+0000",
+    "id": "1030906406741426"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026": {
+   "publicat": "2026-12-13T09:08:19+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18138393967679994",
+    "comments_count": 0,
+    "like_count": 1,
+    "permalink": "https://www.instagram.com/reel/Dg4hTweOrEV/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.966,
+    "permalink_url": "/reel/1014456745074281/",
+    "created_time": "2026-12-13T09:07:18+0000",
+    "id": "1014456745074281"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026": {
+   "publicat": "2026-12-14T00:51:31+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17876493903646119",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg6NOBPB5jk/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.433,
+    "permalink_url": "/reel/2246229832936401/",
+    "created_time": "2026-12-14T00:50:17+0000",
+    "id": "2246229832936401"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "vladesti-incendiu-locuinta-decembrie-2026": {
+   "publicat": "2026-12-14T09:10:29+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18657739696001982",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg7GWgngizZ/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 23,
+    "permalink_url": "/reel/3108607776142708/",
+    "created_time": "2026-12-14T09:09:30+0000",
+    "id": "3108607776142708"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "pietrari-explozie-incendiu-rulota-decembrie-2026": {
+   "publicat": "2026-12-14T22:25:42+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17972666214196644",
+    "comments_count": 0,
+    "like_count": 1,
+    "permalink": "https://www.instagram.com/reel/Dg8hWmBCspt/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.066,
+    "permalink_url": "/reel/1576980821144639/",
+    "created_time": "2026-12-14T22:24:30+0000",
+    "id": "1576980821144639"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "stanesti-incendiu-casa-decembrie-2026": {
+   "publicat": "2026-12-15T14:00:33+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18019685264969810",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg-MVt_vsya/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.233,
+    "permalink_url": "/reel/1503185628413505/",
+    "created_time": "2026-12-15T13:59:29+0000",
+    "id": "1503185628413505"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026": {
+   "publicat": "2026-12-16T01:06:41+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17921835162263124",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg_YkvoBp3S/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 23,
+    "permalink_url": "/reel/1840068990636387/",
+    "created_time": "2026-12-16T01:05:43+0000",
+    "id": "1840068990636387"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026": {
+   "publicat": "2026-12-16T07:30:48+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18028332776711957",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhAEi7QPX97/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.566,
+    "permalink_url": "/reel/1686719929612720/",
+    "created_time": "2026-12-16T07:29:54+0000",
+    "id": "1686719929612720"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-16": {
+   "publicat": "2026-12-16T16:08:28+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "17997410790025880",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhA_xoIhtwV/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 30,
+    "permalink_url": "/reel/2262675394295224/",
+    "created_time": "2026-12-16T16:07:30+0000",
+    "id": "2262675394295224"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026": {
+   "publicat": "2026-12-16T23:02:46+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18426002338093732",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhBvMOsgySx/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 23.533,
+    "permalink_url": "/reel/1143016125210030/",
+    "created_time": "2026-12-16T23:01:44+0000",
+    "id": "1143016125210030"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "bujoreni-cadastru-finalizat-decembrie-2026": {
+   "publicat": "2026-12-17T00:05:50+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18118384775595200",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhB2ZxNiM7j/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.333,
+    "permalink_url": "/reel/944155575449834/",
+    "created_time": "2026-12-17T00:04:43+0000",
+    "id": "944155575449834"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-17": {
+   "publicat": "2026-12-17T17:22:54+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "18114116593915387",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhDtFT8AEs8/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 30,
+    "permalink_url": "/reel/1508546107869254/",
+    "created_time": "2026-12-17T17:21:49+0000",
+    "id": "1508546107869254"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "dn7-cotmeana-autocisterna-etanol-decembrie-2026": {
+   "publicat": "2026-12-18T01:00:47+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17971064490081932",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhEhfiaN2EF/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.366,
+    "permalink_url": "/reel/940847679022081/",
+    "created_time": "2026-12-18T00:59:49+0000",
+    "id": "940847679022081"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026": {
+   "publicat": "2026-12-18T06:23:44+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18662187340030247",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhFGdJXAIuX/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.566,
+    "permalink_url": "/reel/3301122696742428/",
+    "created_time": "2026-12-18T06:22:47+0000",
+    "id": "3301122696742428"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-18": {
+   "publicat": "2026-12-18T16:57:16+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "18659827204036738",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhGO83sObM7/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 30.8,
+    "permalink_url": "/reel/1786959772371604/",
+    "created_time": "2026-12-18T16:56:18+0000",
+    "id": "1786959772371604"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026": {
+   "publicat": "2026-12-18T22:04:24+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17903628750395779",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhGyF-EvmFw/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 21.433,
+    "permalink_url": "/reel/1371944581626926/",
+    "created_time": "2026-12-18T22:03:18+0000",
+    "id": "1371944581626926"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "valcea-isu-recomandari-incendii-locuinte-decembrie-2026": {
+   "publicat": "2026-12-19T00:27:26+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17917600545576808",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhHCeASBc8m/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.666,
+    "permalink_url": "/reel/1639550297409939/",
+    "created_time": "2026-12-19T00:26:26+0000",
+    "id": "1639550297409939"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-19": {
+   "publicat": "2026-12-19T18:12:43+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "18126721429948861",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhI8XL9BVcE/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 30.8,
+    "permalink_url": "/reel/1668861241709476/",
+    "created_time": "2026-12-19T18:11:29+0000",
+    "id": "1668861241709476"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "voicesti-incendiu-casa-decembrie-2026": {
+   "publicat": "2026-12-19T22:35:22+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18084015059398203",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhJacQlsyqS/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.066,
+    "permalink_url": "/reel/3653403408155400/",
+    "created_time": "2026-12-19T22:34:26+0000",
+    "id": "3653403408155400"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "calimanesti-agresiune-jandarmi-decembrie-2026": {
+   "publicat": "2026-12-20T01:28:24+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17910153264355379",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhJuPjvRyz9/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 22.233,
+    "permalink_url": "/reel/2369548763824363/",
+    "created_time": "2026-12-19T22:58:55+0000",
+    "id": "2369548763824363"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "rezumat-2026-12-20": {
+   "publicat": "2026-12-20T17:40:19+00:00",
+   "rezumat": true,
+   "ig_campuri": {
+    "id": "17911702329355858",
+    "comments_count": 0,
+    "like_count": 1,
+    "permalink": "https://www.instagram.com/reel/DhLddvisojI/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 32.4,
+    "permalink_url": "/reel/1199265119286885/",
+    "created_time": "2026-12-20T16:06:01+0000",
+    "id": "1199265119286885"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026": {
+   "publicat": "2026-12-20T23:28:29+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "17893902438476642",
+    "comments_count": 0,
+    "like_count": 2,
+    "permalink": "https://www.instagram.com/reel/DhMFT9iOEPZ/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 20.966,
+    "permalink_url": "/reel/1019018597470315/",
+    "created_time": "2026-12-20T23:27:38+0000",
+    "id": "1019018597470315"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  },
+  "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026": {
+   "publicat": "2026-12-20T23:54:38+00:00",
+   "rezumat": false,
+   "ig_campuri": {
+    "id": "18443641168145980",
+    "comments_count": 0,
+    "like_count": 1,
+    "permalink": "https://www.instagram.com/reel/DhMITNsTkdu/"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_avg_watch_time": "eroare: Graph 400: cod 10/None OAuthException",
+    "ig_reels_video_view_total_time": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb_campuri": {
+    "length": 20.6,
+    "permalink_url": "/reel/1017748551096159/",
+    "created_time": "2026-12-20T23:53:36+0000",
+    "id": "1017748551096159"
+   },
+   "fb": {
+    "blue_reels_play_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_total_plays": "eroare: Graph 400: cod 100/None OAuthException",
+    "fb_reels_replay_count": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_avg_time_watched": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_view_time": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_likes_by_reaction_type": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_video_social_actions": "eroare: Graph 400: cod 100/None OAuthException"
+   }
+  }
+ },
+ "foto": {
+  "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026": {
+   "data": "2026-12-15T13:57:35+00:00",
+   "ig_campuri": {
+    "id": "18031918496875525",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-15T13:57:33+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-15T13:57:20+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132131653440772"
+   }
+  },
+  "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026": {
+   "data": "2026-12-15T13:58:31+00:00",
+   "ig_campuri": {
+    "id": "18348537589257759",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-15T13:58:28+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-15T13:58:17+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132132001440772"
+   }
+  },
+  "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026": {
+   "data": "2026-12-15T17:59:47+00:00",
+   "ig_campuri": {
+    "id": "18074981198607037",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-15T17:59:44+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-15T17:59:28+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132160903440772"
+   }
+  },
+  "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026": {
+   "data": "2026-12-15T17:59:59+00:00",
+   "ig_campuri": {
+    "id": "18056558717821294",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-15T17:59:57+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-15T17:59:47+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132161155440772"
+   }
+  },
+  "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026": {
+   "data": "2026-12-16T05:58:54+00:00",
+   "ig_campuri": {
+    "id": "18113350769303580",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-16T05:58:52+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132236359440772",
+    "created_time": "2026-12-16T05:58:42+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "otesani-accident-rutier-masina-rasturnata-decembrie-2026": {
+   "data": "2026-12-16T05:59:58+00:00",
+   "ig_campuri": {
+    "id": "18199130797399089",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-16T05:59:55+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132236983440772",
+    "created_time": "2026-12-16T05:59:39+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026": {
+   "data": "2026-12-16T06:00:17+00:00",
+   "ig_campuri": {
+    "id": "18144850891728669",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-16T06:00:14+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132237079440772",
+    "created_time": "2026-12-16T05:59:58+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "budesti-centru-varstnici-ruda-decembrie-2026": {
+   "data": "2026-12-16T10:00:12+00:00",
+   "ig_campuri": {
+    "id": "18105542447543623",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-16T10:00:09+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132263341440772",
+    "created_time": "2026-12-16T09:59:59+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "bujoreni-cadastru-finalizat-decembrie-2026": {
+   "data": "2026-12-16T14:32:36+00:00",
+   "ig_campuri": {
+    "id": "17959510986036876",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-16T14:32:33+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132295567440772",
+    "created_time": "2026-12-16T14:32:16+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026": {
+   "data": "2026-12-16T14:33:05+00:00",
+   "ig_campuri": {
+    "id": "18022733054955506",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-16T14:33:02+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-16T14:32:52+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132295729440772"
+   }
+  },
+  "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026": {
+   "data": "2026-12-17T08:10:47+00:00",
+   "ig_campuri": {
+    "id": "17883159870564929",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T08:10:45+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-17T08:10:35+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132394015440772"
+   }
+  },
+  "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026": {
+   "data": "2026-12-17T08:11:24+00:00",
+   "ig_campuri": {
+    "id": "18113639372524547",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T08:11:21+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132394327440772",
+    "created_time": "2026-12-17T08:11:11+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026": {
+   "data": "2026-12-17T09:59:40+00:00",
+   "ig_campuri": {
+    "id": "18459565147126271",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T09:59:37+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132408973440772",
+    "created_time": "2026-12-17T09:59:19+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "dn7-cotmeana-autocisterna-etanol-decembrie-2026": {
+   "data": "2026-12-17T10:00:42+00:00",
+   "ig_campuri": {
+    "id": "17921344578518408",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T10:00:38+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132409255440772",
+    "created_time": "2026-12-17T10:00:28+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026": {
+   "data": "2026-12-17T13:58:53+00:00",
+   "ig_campuri": {
+    "id": "18199347925395457",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T13:58:50+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132435313440772",
+    "created_time": "2026-12-17T13:58:33+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026": {
+   "data": "2026-12-17T13:59:57+00:00",
+   "ig_campuri": {
+    "id": "18052376000833780",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T13:59:55+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132435571440772",
+    "created_time": "2026-12-17T13:59:39+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026": {
+   "data": "2026-12-17T17:58:12+00:00",
+   "ig_campuri": {
+    "id": "18124975468988629",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-17T17:58:10+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132462157440772",
+    "created_time": "2026-12-17T17:57:58+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "horezu-accident-motocultoare-decembrie-2026": {
+   "data": "2026-12-18T06:00:25+00:00",
+   "ig_campuri": {
+    "id": "17912828910329896",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T06:00:22+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132525535440772",
+    "created_time": "2026-12-18T06:00:04+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026": {
+   "data": "2026-12-18T06:00:39+00:00",
+   "ig_campuri": {
+    "id": "18405476701207363",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T06:00:35+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-18T06:00:25+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132525643440772"
+   }
+  },
+  "ramnicu-valcea-nonagenari-premiati-decembrie-2026": {
+   "data": "2026-12-18T06:00:59+00:00",
+   "ig_campuri": {
+    "id": "18138240523748688",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T06:00:56+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-18T06:00:39+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132525793440772"
+   }
+  },
+  "horezu-incendiu-autoturism-decembrie-2026": {
+   "data": "2026-12-18T06:01:39+00:00",
+   "ig_campuri": {
+    "id": "18089578070706445",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T06:01:35+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132525967440772",
+    "created_time": "2026-12-18T06:01:21+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "valcea-isu-recomandari-incendii-locuinte-decembrie-2026": {
+   "data": "2026-12-18T13:59:24+00:00",
+   "ig_campuri": {
+    "id": "18392263408235047",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T13:59:21+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-18T13:59:04+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132579703440772"
+   }
+  },
+  "calimanesti-padure-parc-inaugurare-decembrie-2026": {
+   "data": "2026-12-18T14:05:06+00:00",
+   "ig_campuri": {
+    "id": "18164906995512474",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T14:05:03+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132580795440772",
+    "created_time": "2026-12-18T14:04:48+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026": {
+   "data": "2026-12-18T14:05:23+00:00",
+   "ig_campuri": {
+    "id": "18019706678963817",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T14:05:21+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-18T14:05:06+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132580993440772"
+   }
+  },
+  "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026": {
+   "data": "2026-12-18T14:05:41+00:00",
+   "ig_campuri": {
+    "id": "18153120388600680",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T14:05:39+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132581143440772",
+    "created_time": "2026-12-18T14:05:23+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "bujoreni-cuplari-gaze-naturale-decembrie-2026": {
+   "data": "2026-12-18T21:05:37+00:00",
+   "ig_campuri": {
+    "id": "18201106747402096",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T21:05:35+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132637141440772",
+    "created_time": "2026-12-18T21:05:20+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "valcea-drumuri-judetene-apa-canalizare-decembrie-2026": {
+   "data": "2026-12-18T21:05:54+00:00",
+   "ig_campuri": {
+    "id": "18022199105987324",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-18T21:05:52+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132637243440772",
+    "created_time": "2026-12-18T21:05:37+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "baile-olanesti-comasare-statiuni-decembrie-2026": {
+   "data": "2026-12-19T05:59:55+00:00",
+   "ig_campuri": {
+    "id": "17905884651386425",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T05:59:52+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132676333440772",
+    "created_time": "2026-12-19T05:59:42+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026": {
+   "data": "2026-12-19T06:01:05+00:00",
+   "ig_campuri": {
+    "id": "18091439048549955",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T06:01:02+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-19T06:00:47+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132676543440772"
+   }
+  },
+  "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026": {
+   "data": "2026-12-19T06:01:20+00:00",
+   "ig_campuri": {
+    "id": "17961199437290505",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T06:01:18+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132676669440772",
+    "created_time": "2026-12-19T06:01:05+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026": {
+   "data": "2026-12-19T09:59:41+00:00",
+   "ig_campuri": {
+    "id": "18103930742409908",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T09:59:39+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132698395440772",
+    "created_time": "2026-12-19T09:59:24+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-targ-caritabil-carte-decembrie-2026": {
+   "data": "2026-12-19T10:00:55+00:00",
+   "ig_campuri": {
+    "id": "18130252543699870",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T10:00:51+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-19T10:00:34+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132698677440772"
+   }
+  },
+  "calimanesti-agresiune-jandarmi-decembrie-2026": {
+   "data": "2026-12-19T18:09:47+00:00",
+   "ig_campuri": {
+    "id": "17994418506064530",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T18:09:45+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132756577440772",
+    "created_time": "2026-12-19T18:09:30+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "cernisoara-hora-de-sarbatori-decembrie-2026": {
+   "data": "2026-12-19T18:09:59+00:00",
+   "ig_campuri": {
+    "id": "18033466946872042",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T18:09:56+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-19T18:09:48+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132756715440772"
+   }
+  },
+  "voicesti-incendiu-casa-decembrie-2026": {
+   "data": "2026-12-19T18:10:39+00:00",
+   "ig_campuri": {
+    "id": "18365608414218822",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-19T18:10:36+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132756871440772",
+    "created_time": "2026-12-19T18:09:59+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "budesti-cadouri-craciun-copii-decembrie-2026": {
+   "data": "2026-12-20T05:59:40+00:00",
+   "ig_campuri": {
+    "id": "18211943944372316",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-20T05:59:37+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132826447440772",
+    "created_time": "2026-12-20T05:59:21+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "nicolae-balcescu-incendiu-gospodarie-decembrie-2026": {
+   "data": "2026-12-20T10:02:13+00:00",
+   "ig_campuri": {
+    "id": "18519286195097229",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-20T10:02:11+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132848047440772",
+    "created_time": "2026-12-20T10:02:00+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026": {
+   "data": "2026-12-20T10:02:33+00:00",
+   "ig_campuri": {
+    "id": "18005808107814016",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-20T10:02:30+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-20T10:02:14+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132848143440772"
+   }
+  },
+  "transalpina-permise-retinute-controale-decembrie-2026": {
+   "data": "2026-12-20T13:59:50+00:00",
+   "ig_campuri": {
+    "id": "17926682448551893",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-20T13:59:47+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "id": "1234360446430980_122132873571440772",
+    "created_time": "2026-12-20T13:59:30+0000",
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "reactions": {
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     },
+     "data": []
+    }
+   }
+  },
+  "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026": {
+   "data": "2026-12-20T14:00:58+00:00",
+   "ig_campuri": {
+    "id": "18119212513864610",
+    "comments_count": 0,
+    "like_count": 0,
+    "timestamp": "2026-12-20T14:00:55+0000"
+   },
+   "ig": {
+    "reach": "eroare: Graph 400: cod 10/None OAuthException",
+    "views": "eroare: Graph 400: cod 10/None OAuthException",
+    "likes": "eroare: Graph 400: cod 10/None OAuthException",
+    "comments": "eroare: Graph 400: cod 10/None OAuthException",
+    "shares": "eroare: Graph 400: cod 10/None OAuthException",
+    "saved": "eroare: Graph 400: cod 10/None OAuthException",
+    "total_interactions": "eroare: Graph 400: cod 10/None OAuthException"
+   },
+   "fb": {
+    "post_impressions_unique": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_impressions": "eroare: Graph 400: cod 100/None OAuthException",
+    "post_clicks": null,
+    "post_reactions_by_type_total": null
+   },
+   "fb_campuri": {
+    "created_time": "2026-12-20T14:00:44+0000",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 0,
+      "viewer_reaction": "NONE"
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "order": "chronological",
+      "total_count": 0,
+      "can_comment": true
+     }
+    },
+    "id": "1234360446430980_122132873889440772"
+   }
+  }
+ }
+}
