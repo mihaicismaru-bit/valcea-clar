@@ -1,77 +1,77 @@
 {
- "articol": {
-  "id": "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
-  "section": "ADMINISTRAȚIE",
-  "headline": "Râmnicu Vâlcea: lucrările de modernizare la Piața Nord încep pe 11 ianuarie",
-  "dek": "Primarul Mircia Gutău spune că suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu mai e necesară. Piața e închisă din 7 octombrie.",
-  "paragraphs": [
-   "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea vor începe pe 11 ianuarie 2027, a anunțat primarul Mircia Gutău la o conferință de presă, potrivit Se întâmplă în Vâlcea.",
-   "Piața a fost închisă pe 7 octombrie 2026, printr-o decizie a conducerii societății Piețe Prest. De atunci, comercianții își vând marfa de trei ori pe săptămână într-o piață volantă.",
-   "Primarul spune că, de la o suprafață de 600 de metri pătrați în sus, e nevoie de autorizație ISU, iar planul primit de la ISU presupunea cheltuieli mari. Potrivit lui, prin eliminarea chioșcurilor din partea dreaptă, către blocuri, suprafața scade cu 70 de metri pătrați și autorizația nu mai e necesară.",
-   "Banii care ar fi mers pe autorizație vor fi folosiți la modernizare, inclusiv la grupurile sanitare, a declarat primarul. Sursa nu spune când vor fi terminate lucrările și când se redeschide piața."
-  ],
-  "sources": [
-   {
-    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre modernizarea Pieței Nord",
-    "url": "https://seintamplainvalcea.ro/2026/12/21/piata-nord-intra-in-modernizare-pe-11-ianuarie-primarul-gutau-a-gasit-solutia-pentru-redeschiderea-pietei/",
-    "tier": "T2"
-   }
-  ],
-  "image": null,
-  "editorial_product": "VÂLCEA AZI"
- },
- "social": {
-  "facebook": "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea încep pe 11 ianuarie, a anunțat primarul Mircia Gutău. Suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu ar mai fi necesară, spune primarul.",
-  "instagram": "Piața Nord din Râmnicu Vâlcea intră în modernizare pe 11 ianuarie, a anunțat primarul Mircia Gutău. Chioșcurile din partea dreaptă, către blocuri, vor fi eliminate, iar suprafața scade cu 70 de metri pătrați. Link în bio. #valcea #ramnicuvalcea"
- },
- "redactie": {
-  "element_id": "e48ee7fa1932",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/piata-nord-intra-in-modernizare-pe-11-ianuarie-primarul-gutau-a-gasit-solutia-pentru-redeschiderea-pietei/",
-  "tier": "T2",
-  "whitelist": false,
-  "risc": "politica",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea vor începe pe 11 ianuarie 2027, a anunțat primarul Mircia Gutău la o conferință de presă, potrivit Se întâmplă în Vâlcea.",
-     "problema": "Articolul politic (declarații ale primarului) și sursa e presă locală T2, nu e pe lista albă. Trebuie să treacă pe la redactor. În plus, ghidul cere ca anul curent să lipsească din date (2027 e anul viitor, deci acceptabil, dar 7 octombrie 2026 e anul curent și nu trebuie menționat)."
-    },
-    {
-     "fragment": "Piața a fost închisă pe 7 octombrie 2026",
-     "problema": "Anul curent nu se menționează conform ghidului de stil (Date: fără anul când e cel curent)."
-    },
-    {
-     "fragment": "Primarul Mircia Gutău spune că suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu mai e necesară. Piața e închisă din 7 octombrie.",
-     "problema": "Dek-ul prezintă ca fapt că autorizația nu mai e necesară; deși atribuit primarului, nu spune cine e afectat sau când; rămâne o afirmație a primarului, nu confirmată de ISU. Articolul nu menționează că ISU nu a confirmat."
-    },
-    {
-     "fragment": "Primarul spune că, de la o suprafață de 600 de metri pătrați în sus, e nevoie de autorizație ISU, iar planul primit de la ISU presupunea cheltuieli mari.",
-     "problema": "Sursa spune că ISU cere autorizație de la 600 de metri (fără „pătrați”) și atribuie afirmația primarului; „cheltuieli mari” e o parafrazare a „câteva miliarde bune”, dar corect atribuită. Mică imprecizie: sursa nu spune că suprafața pieței e peste 600 mp."
-    },
-    {
-     "fragment": "Banii care ar fi mers pe autorizație vor fi folosiți la modernizare, inclusiv la grupurile sanitare, a declarat primarul.",
-     "problema": "Corect atribuit, dar articolul omite criticile din sursă la adresa Piețe Prest; subiectul implică politică/aleși, deci necesită redactor. Titlul are 77 de caractere, ok."
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele principale (data de 11 ianuarie, închiderea pe 7 octombrie, reducerea cu 70 mp, declarațiile primarului) reies din sursă și nu sunt inventate. Însă sursa e presă locală (T2, nu pe lista albă) și subiectul privește un ales și declarațiile lui, deci articolul trebuie să treacă pe la redactor. Mai sunt mici probleme de stil (anul curent) și de precizie (600 de metri, nu pătrați; afirmațiile primarului neconfirmate de ISU)."
+  "articol": {
+    "id": "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Primarul Gutău: modernizarea Pieței Nord din Râmnicu Vâlcea începe pe 11 ianuarie",
+    "dek": "Primarul Mircia Gutău spune că suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu mai e necesară. Piața e închisă din 7 octombrie.",
+    "paragraphs": [
+      "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea vor începe pe 11 ianuarie 2027, a anunțat primarul Mircia Gutău la o conferință de presă, potrivit Se întâmplă în Vâlcea.",
+      "Piața a fost închisă pe 7 octombrie, printr-o decizie a conducerii societății Piețe Prest. De atunci, comercianții își vând marfa de trei ori pe săptămână într-o piață volantă.",
+      "Primarul spune că, de la o suprafață de 600 de metri pătrați în sus, e nevoie de autorizație ISU, iar planul primit de la ISU presupunea cheltuieli mari. Potrivit lui, prin eliminarea chioșcurilor din partea dreaptă, către blocuri, suprafața scade cu 70 de metri pătrați și autorizația nu mai e necesară.",
+      "Banii care ar fi mers pe autorizație vor fi folosiți la modernizare, inclusiv la grupurile sanitare, a declarat primarul. Nu a fost anunțat când vor fi terminate lucrările și când se redeschide piața."
+    ],
+    "sources": [
+      {
+        "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre modernizarea Pieței Nord",
+        "url": "https://seintamplainvalcea.ro/2026/12/21/piata-nord-intra-in-modernizare-pe-11-ianuarie-primarul-gutau-a-gasit-solutia-pentru-redeschiderea-pietei/",
+        "tier": "T2"
+      }
+    ],
+    "image": null,
+    "editorial_product": "VÂLCEA AZI"
   },
-  "scris": "2026-12-21T13:55:58+00:00",
-  "model": "claude-sonnet-5-5",
-  "persoane_publice": [
-   {
-    "nume": "Mircia Gutău",
-    "functie": "primarul municipiului Râmnicu Vâlcea",
-    "partid": ""
-   },
-   {
-    "nume": "Adriana Popescu",
-    "functie": "directorul societății Piețe Prest",
-    "partid": ""
-   }
-  ]
- },
- "eveniment": null
+  "social": {
+    "facebook": "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea încep pe 11 ianuarie, a anunțat primarul Mircia Gutău. Suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu ar mai fi necesară, spune primarul.",
+    "instagram": "Piața Nord din Râmnicu Vâlcea intră în modernizare pe 11 ianuarie, a anunțat primarul Mircia Gutău. Chioșcurile din partea dreaptă, către blocuri, vor fi eliminate, iar suprafața scade cu 70 de metri pătrați. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": "e48ee7fa1932",
+    "sursa": "se-intampla-in-valcea",
+    "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/piata-nord-intra-in-modernizare-pe-11-ianuarie-primarul-gutau-a-gasit-solutia-pentru-redeschiderea-pietei/",
+    "tier": "T2",
+    "whitelist": false,
+    "risc": "politica",
+    "verificare": {
+      "ok": false,
+      "probleme": [
+        {
+          "fragment": "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea vor începe pe 11 ianuarie 2027, a anunțat primarul Mircia Gutău la o conferință de presă, potrivit Se întâmplă în Vâlcea.",
+          "problema": "Articolul politic (declarații ale primarului) și sursa e presă locală T2, nu e pe lista albă. Trebuie să treacă pe la redactor. În plus, ghidul cere ca anul curent să lipsească din date (2027 e anul viitor, deci acceptabil, dar 7 octombrie 2026 e anul curent și nu trebuie menționat)."
+        },
+        {
+          "fragment": "Piața a fost închisă pe 7 octombrie 2026",
+          "problema": "Anul curent nu se menționează conform ghidului de stil (Date: fără anul când e cel curent)."
+        },
+        {
+          "fragment": "Primarul Mircia Gutău spune că suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu mai e necesară. Piața e închisă din 7 octombrie.",
+          "problema": "Dek-ul prezintă ca fapt că autorizația nu mai e necesară; deși atribuit primarului, nu spune cine e afectat sau când; rămâne o afirmație a primarului, nu confirmată de ISU. Articolul nu menționează că ISU nu a confirmat."
+        },
+        {
+          "fragment": "Primarul spune că, de la o suprafață de 600 de metri pătrați în sus, e nevoie de autorizație ISU, iar planul primit de la ISU presupunea cheltuieli mari.",
+          "problema": "Sursa spune că ISU cere autorizație de la 600 de metri (fără „pătrați”) și atribuie afirmația primarului; „cheltuieli mari” e o parafrazare a „câteva miliarde bune”, dar corect atribuită. Mică imprecizie: sursa nu spune că suprafața pieței e peste 600 mp."
+        },
+        {
+          "fragment": "Banii care ar fi mers pe autorizație vor fi folosiți la modernizare, inclusiv la grupurile sanitare, a declarat primarul.",
+          "problema": "Corect atribuit, dar articolul omite criticile din sursă la adresa Piețe Prest; subiectul implică politică/aleși, deci necesită redactor. Titlul are 77 de caractere, ok."
+        }
+      ],
+      "recomandare": "redactor",
+      "motiv": "Faptele principale (data de 11 ianuarie, închiderea pe 7 octombrie, reducerea cu 70 mp, declarațiile primarului) reies din sursă și nu sunt inventate. Însă sursa e presă locală (T2, nu pe lista albă) și subiectul privește un ales și declarațiile lui, deci articolul trebuie să treacă pe la redactor. Mai sunt mici probleme de stil (anul curent) și de precizie (600 de metri, nu pătrați; afirmațiile primarului neconfirmate de ISU)."
+    },
+    "scris": "2026-12-21T13:55:58+00:00",
+    "model": "claude-sonnet-5-5",
+    "persoane_publice": [
+      {
+        "nume": "Mircia Gutău",
+        "functie": "primarul municipiului Râmnicu Vâlcea",
+        "partid": ""
+      },
+      {
+        "nume": "Adriana Popescu",
+        "functie": "directorul societății Piețe Prest",
+        "partid": ""
+      }
+    ]
+  },
+  "eveniment": null
 }
