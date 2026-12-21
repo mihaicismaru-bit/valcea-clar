@@ -1,0 +1,30 @@
+name: Statistici Reels (citire)
+
+on:
+  push:
+    branches: [claude/project-thread-qvtlxb]
+  workflow_dispatch:
+
+jobs:
+  statistici:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: redactie-stare
+          path: stare
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Citește statisticile
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/statistici_reels.py stare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: statistici-reels
+          path: statistici/
