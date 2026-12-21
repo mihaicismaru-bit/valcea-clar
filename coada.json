@@ -7861,7 +7861,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2cb6fac51f9e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert într-un bar, din agendă comercială, cu aspect de reclamă; nu e știre sau serviciu public."
+  }
  },
  {
   "id": "640c6cf13a8a",
@@ -7873,7 +7881,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "640c6cf13a8a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert caritabil la Constanța, nu în județul Vâlcea."
+  }
  },
  {
   "id": "64786c5f7618",
@@ -7885,7 +7901,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "64786c5f7618",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Accident rutier pe DN 67, la Copăcelu, cu două persoane rănite; nu apare în titlurile publicate. Sursă T2, necesită redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/207"
  },
  {
   "id": "5da13ede7433",
@@ -7897,7 +7922,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "5da13ede7433",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Hotărâre locală utilă: impozitele din Muereasca rămân neschimbate în 2027. Informație de interes pentru localnici, fără grabă."
+  }
  },
  {
   "id": "564172b03ce7",
@@ -7909,7 +7942,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "564172b03ce7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Călimănești: Pădurea-Parc, investiție de peste 23 de milioane de lei, se inaugurează luni"
+  }
  },
  {
   "id": "f2d7ade2eb79",
@@ -7921,7 +7962,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "f2d7ade2eb79",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Program modificat de lucru cu publicul la Primăria Râmnicu Vâlcea în preajma Crăciunului și la începutul anului. Informație practică pentru cetățeni."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/208"
  },
  {
   "id": "658182c807ed",
@@ -7933,7 +7983,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "658182c807ed",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Dublură a aceleiași informații despre programul Primăriei Râmnicu Vâlcea, deja preluată din Se întâmplă în Vâlcea."
+  }
  },
  {
   "id": "03939a16a826",
@@ -7945,7 +8003,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "03939a16a826",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect fără legătură cu județul Vâlcea (ambasador al unei fundații, sport)."
+  }
  },
  {
   "id": "6b00cc21952d",
@@ -7957,7 +8023,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6b00cc21952d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Măsură națională privind zilele libere pentru bugetari, nu specifică județul Vâlcea."
+  }
  },
  {
   "id": "adfa1825db34",
@@ -7969,7 +8043,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "adfa1825db34",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Arestare într-un dosar din Serbia, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "5e0d71b24002",
@@ -7981,6 +8063,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5e0d71b24002",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Măsură națională privind pensiile, nu privește specific județul Vâlcea."
+  }
  }
 ]
