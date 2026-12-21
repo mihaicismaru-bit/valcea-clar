@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-21T15:58:05+02:00",
+  "updated_local": "2026-12-21T15:59:12+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Vaideeni: târg de Crăciun cu produse ale elevilor și 11 cupluri sărbătorite",
+      "dek": "Luni, 21 decembrie, la Centrul Civic din Vaideeni, elevii și-au prezentat produsele, iar 11 cupluri au sărbătorit 50 de ani de căsătorie.",
+      "paragraphs": [
+        "Centrul Civic al satului Vaideeni a găzduit luni, 21 decembrie, Târgul de Crăciun, potrivit Se întâmplă în Vâlcea. Evenimentul a fost organizat de Școala Gimnazială „Luca Solomon”. Partenerii au fost Primăria și Consiliul Local Vaideeni și Poliția Vaideeni.",
+        "Elevii au prezentat și au pus în vânzare produse realizate de ei. Copiii din clasa a VIII-a au susținut spectacolul „E vremea colindelor!”. Târgul s-a desfășurat între 9:00 și 13:00.",
+        "Administrația locală a sărbătorit 11 cupluri din comună care au împlinit 50 de ani de căsătorie. Acestea au primit diplome, flori, cadouri și un sprijin financiar din partea administrației locale.",
+        "Primarul comunei Vaideeni, Daniel Achim Băluță, a declarat că i-a bucurat emoția copiilor și implicarea părinților și a dascălilor. Despre cele 11 cupluri, el a spus că „ne oferă o adevărată lecție de iubire, răbdare și statornicie”."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre Târgul de Crăciun de la Vaideeni",
+          "url": "https://seintamplainvalcea.ro/2026/12/21/foto-targ-de-craciun-la-vaideeni-cu-produse-realizate-de-elevi-colinde-si-premierea-cuplurilor-longevive/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000081,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-21T15:59:12+02:00",
+      "image_caption": "Foto de context: Vaideeni, 2019; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vaideeni_2019_(5).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
       "section": "URGENȚE",
@@ -420,9 +460,9 @@
       "priority": 2000069,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-targ-caritabil-carte-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-19T11:58:27+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6551,6 +6591,7 @@
     }
   ],
   "current_story_ids": [
+    "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
     "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
@@ -6561,10 +6602,10 @@
     "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
     "cernisoara-hora-de-sarbatori-decembrie-2026",
-    "calimanesti-agresiune-jandarmi-decembrie-2026",
-    "ramnicu-valcea-targ-caritabil-carte-decembrie-2026"
+    "calimanesti-agresiune-jandarmi-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
     "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
