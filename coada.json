@@ -7843,7 +7843,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "1947298f1a74",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment din agenda Râmnicu Vâlcea, util pentru cititori; sursă T2, necesită redactor."
+  }
  },
  {
   "id": "57e4dae79c78",
@@ -7855,7 +7863,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "57e4dae79c78",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Concert din agenda Râmnicu Vâlcea, informație utilă; sursă T2, necesită redactor."
+  }
  },
  {
   "id": "e71c92cb0f13",
@@ -7867,7 +7883,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "e71c92cb0f13",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Concert cu intrare liberă 21 decembrie din agenda Râmnicu Vâlcea; sursă T2, necesită redactor."
+  }
  },
  {
   "id": "e7367caf8e8a",
@@ -7879,7 +7903,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "e7367caf8e8a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Concert de Crăciun din agenda Râmnicu Vâlcea; sursă T2, necesită redactor."
+  }
  },
  {
   "id": "36d97a859809",
@@ -7891,7 +7923,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "36d97a859809",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment din agenda Râmnicu Vâlcea; locul exact nu reiese clar din link, sursă T2."
+  }
  },
  {
   "id": "b2d2457e0dd5",
@@ -7903,7 +7943,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b2d2457e0dd5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Evenimentul are loc la Constanța, nu privește județul Vâlcea."
+  }
  },
  {
   "id": "6ae76bbf1e5c",
@@ -7915,7 +7963,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "6ae76bbf1e5c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment din agenda Râmnicu Vâlcea; informație utilă, sursă T2, necesită redactor."
+  }
  },
  {
   "id": "efa1ef4bb250",
@@ -7927,7 +7983,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "efa1ef4bb250",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Eveniment de Crăciun din agenda Râmnicu Vâlcea; sursă T2, necesită redactor."
+  }
  },
  {
   "id": "bff03165723e",
@@ -7939,7 +8003,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "bff03165723e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Primarul Gutău despre taxa de 2.000 de lei pentru căsătorii civile; subiect nou, nu e în titlurile publicate, sursă T2."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/209"
  },
  {
   "id": "0dfe9802cbe2",
@@ -7951,7 +8024,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "0dfe9802cbe2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Zlătărei (Drăgășani): sărbători în noroi, deputat cere explicații primarului; subiect nou, sursă T2."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/210"
  },
  {
   "id": "0e424567bce0",
@@ -7963,7 +8045,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0e424567bce0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect național despre bugetul pe 2027, nu privește specific județul Vâlcea."
+  }
  },
  {
   "id": "6daac1075008",
@@ -7975,6 +8065,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6daac1075008",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Subiect național despre Călin Georgescu, fără legătură specifică cu județul Vâlcea."
+  }
  }
 ]
