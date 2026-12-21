@@ -1,0 +1,61 @@
+{
+ "articol": {
+  "id": "copacelu-accident-dn67-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Accident pe DN 67, între Copăcelu și Căzănești: două persoane rănite",
+  "dek": "Două autoturisme s-au ciocnit pe DN 67. Circulația în zonă se desfășoară îngreunat, iar șoferii sunt sfătuiți să circule cu atenție.",
+  "paragraphs": [
+   "Două autoturisme s-au ciocnit pe DN 67, pe tronsonul dintre Copăcelu și Căzănești. Două persoane au fost rănite ușor, potrivit Se întâmplă în Vâlcea.",
+   "La fața locului au intervenit echipaje de poliție și ambulanțe. Victimele primesc îngrijiri medicale, iar polițiștii fac verificări pentru a stabili cum s-a produs accidentul.",
+   "Circulația în zonă se desfășoară îngreunat. Șoferii sunt sfătuiți să circule cu atenție sporită și să respecte indicațiile polițiștilor. Sursa precizează că informațiile sunt în curs de actualizare."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre accidentul de pe DN 67, la Copăcelu",
+    "url": "https://seintamplainvalcea.ro/2026/12/21/foto-accident-pe-dn-67-la-copacelu-doua-persoane-ranite/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Două autoturisme s-au ciocnit pe DN 67, între Copăcelu și Căzănești. Două persoane au fost rănite ușor, iar circulația se desfășoară îngreunat, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "Accident pe DN 67, între Copăcelu și Căzănești: două autoturisme s-au ciocnit, iar două persoane au fost rănite ușor. Poliția face verificări, iar circulația este îngreunată. Link în bio. #valcea #copacelu"
+ },
+ "redactie": {
+  "element_id": "64786c5f7618",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/foto-accident-pe-dn-67-la-copacelu-doua-persoane-ranite/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Sursa precizează că informațiile sunt în curs de actualizare.",
+     "problema": "Formulare imprecisă: sursa spune doar „Informații în curs de actualizare”, nu că „precizează” acest lucru. Mai important, articolul nu spune explicit ce nu se știe (cauza accidentului, identitatea sau starea exactă a victimelor, ora)."
+    },
+    {
+     "fragment": "Accident pe DN 67, între Copăcelu și Căzănești: două persoane rănite",
+     "problema": "Titlul are sub 50 de caractere? Nu: dar nu include data/ora; sursa nu precizează când a avut loc accidentul, iar articolul nu spune că ora nu e menționată."
+    },
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre accidentul de pe DN 67, la Copăcelu",
+     "problema": "Sursa unică este presă locală (T2), nu este pe lista albă. Ghidul cere ca astfel de articole să treacă pe la redactor. Link-ul are anul 2026 și data 21 decembrie care nu apar în textul sursei furnizat, deci data nu poate fi verificată."
+    },
+    {
+     "fragment": "Două persoane au fost rănite ușor, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Atribuirea este corectă, dar formularea „potrivit Se întâmplă în Vâlcea” e stângace; restul faptelor (intervenția poliției și ambulanțelor, verificările) sunt prezentate fără atribuire, deși vin tot din ziar."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Conținutul faptic respectă sursa, fără cifre sau nume inventate. Singura sursă este presa locală (T2, nu e pe lista albă), deci articolul trebuie să treacă pe la redactor. Mai trebuie atribuite faptele ziarului și precizat ce nu se știe (ora, cauza accidentului), iar formularea despre actualizare trebuie corectată."
+  },
+  "scris": "2026-12-21T17:55:28+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
