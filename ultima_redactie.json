@@ -1,8 +1,12 @@
 {
- "cand": "2026-12-21T05:57:42+00:00",
- "cost_rulare_usd": 0.0237,
- "cost_luna_usd": 4.1031,
+ "cand": "2026-12-21T09:55:23+00:00",
+ "cost_rulare_usd": 0.0881,
+ "cost_luna_usd": 4.1912,
  "jurnal": [
-  "respins la scriere: https://seintamplainvalcea.ro/2026/12/20/le-ati-vazut-doua-adolescente-din-ramnicu-vacea-au-disparut-dintr-un-centru-de-protectie-a-copilului/ — Sursa este un ziar local (T2), iar știrea privește doi minori dispăruți dintr-un centru de protecție, cu nume și semnalmente. Ghidul interzice identificarea minorilor și cere trecerea pe la redactor. Nu există un comunicat oficial al Poliției Vâlcea ca sursă primară, iar articolul nu poate fi scris fără a-i face identificabili pe minori."
+  "propus: Vâlcea: mai mulți copii la Urgențe, timpii de așteptare pot fi mari → https://github.com/mihaicismaru-bit/valcea-clar/pull/202",
+  "respins la scriere: https://zilesinopti.ro/evenimente/concert-coral-de-craciun-2/ — Sursa anunță un concert la Brăila (Casa Tineretului din Brăila), nu în județul Vâlcea. Nu conține nicio informație relevantă pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de evenimente), nu un document oficial.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/ryan-matisse/ — Sursa anunță un spectacol imersiv la MINA din București, nu în Vâlcea sau în apropiere. Nu este o știre pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de presă), iar textul este sărac și conține date contradictorii (de ex. durate neclare ale spectacolelor).",
+  "respins la scriere: https://zilesinopti.ro/evenimente/strigatul-libertatii-2/ — Spectacolul se joacă la Teatrul Metropolis din București, nu în Vâlcea. Sursa, o agendă culturală (T2), nu conține nicio știre pentru cititorii din Vâlcea.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/raskolnikov-dupa-crima-si-pedeapsa-2/ — Spectacolul are loc la Teatrul Național din București, nu în Vâlcea, deci nu este o știre pentru cititorii din Vâlcea. Pagina e din agenda Zile și Nopți (T2, presă), nu dintr-o sursă oficială de pe lista albă. Mai mult, data din sursă coincide cu data de azi (21 decembrie), deci nu mai este un eveniment viitor."
  ]
 }
