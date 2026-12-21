@@ -1,0 +1,85 @@
+{
+ "articol": {
+  "id": "dragasani-strazi-zlatarei-noroi-deputat-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Drăgășani: străzi decopertate în cartierul Zlătărei, înaintea sărbătorilor",
+  "dek": "Locuitorii din Zlătărei circulă pe străzi decopertate, iar deputatul AUR Nicolae Mîndrescu cere explicații primarului Costinel Stoica.",
+  "paragraphs": [
+   "Mai multe străzi din cartierul Zlătărei din Drăgășani au fost decopertate, iar locuitorii se confruntă cu noroi în apropierea sărbătorilor de iarnă, potrivit Se întâmplă în Vâlcea. Publicația nu precizează care străzi sunt vizate și nici când au început lucrările.",
+   "Deputatul AUR de Vâlcea Nicolae Mîndrescu a mers în cartier și a publicat o filmare pe Facebook. „Acești cetățeni ai cartierului Zlătărei așteaptă asfaltul de sărbători”, a declarat el.",
+   "Deputatul a mai spus: „Oamenii din Zlătărei pot să-și ducă copiii când vine zăpada?”. El a făcut trimitere și la situația de pe strada Tudor Vladimirescu din Drăgășani, unde a pomenit o conductă de apă.",
+   "Sursa nu conține un răspuns al Primăriei Drăgășani, condusă de primarul Costinel Stoica. Nu sunt precizate nici termenul de asfaltare, nici măsuri pentru circulația locuitorilor în perioada următoare."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre străzile din Zlătărei",
+    "url": "https://seintamplainvalcea.ro/2026/12/21/video-dragasani-sarbatori-in-noroi-pentru-locuitorii-din-zlatarei-deputatul-nicolae-mindrescu-cere-explicatii-primarului/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Mai multe străzi din cartierul Zlătărei din Drăgășani au fost decopertate, iar locuitorii se plâng de noroi înaintea sărbătorilor. Deputatul Nicolae Mîndrescu cere explicații Primăriei, potrivit Se întâmplă în Vâlcea.",
+  "instagram": "Străzi decopertate în cartierul Zlătărei din Drăgășani, în pragul sărbătorilor. Deputatul AUR Nicolae Mîndrescu cere explicații primarului. Sursa nu conține încă un răspuns al Primăriei. Link în bio. #valcea #dragasani"
+ },
+ "redactie": {
+  "element_id": "0dfe9802cbe2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/video-dragasani-sarbatori-in-noroi-pentru-locuitorii-din-zlatarei-deputatul-nicolae-mindrescu-cere-explicatii-primarului/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Drăgășani: străzi decopertate în cartierul Zlătărei, înaintea sărbătorilor",
+     "problema": "Titlul prezintă ca fapt stabilit o situație descrisă doar de un ziar local (T2) și de un deputat din opoziție, fără atribuire și fără sursă oficială."
+    },
+    {
+     "fragment": "Mai multe străzi din cartierul Zlătărei din Drăgășani au fost decopertate, iar locuitorii se confruntă cu noroi",
+     "problema": "Situația din teren este prezentată ca fapt verificat, deși sursa e un articol cu ton critic și partizan. Atribuirea apare doar parțial, iar sursa nu precizează numărul străzilor („mai multe” e o presupunere)."
+    },
+    {
+     "fragment": "Deputatul a mai spus: „Oamenii din Zlătărei pot să-și ducă copiii când vine zăpada?”.",
+     "problema": "Citatul este reprodus corect, dar articolul omite cadrul politic al declarației (critică la adresa PNL și a primarului) și acuzațiile ironice ale deputatului, ceea ce deformează contextul. Subiectul e politic și cere redactor."
+    },
+    {
+     "fragment": "El a făcut trimitere și la situația de pe strada Tudor Vladimirescu din Drăgășani, unde a pomenit o conductă de apă.",
+     "problema": "Formulare vagă și înșelătoare: deputatul a întrebat dacă nu cumva se repetă la Zlătărei ce s-a întâmplat pe Tudor Vladimirescu cu conducta de apă. Sursa nu spune ce s-a întâmplat acolo."
+    },
+    {
+     "fragment": "Sursa nu conține un răspuns al Primăriei Drăgășani, condusă de primarul Costinel Stoica.",
+     "problema": "Corect ca informație, dar articolul nu menționează că sursa îl numește pe primar liberal (PNL), iar în dek deputatul e prezentat ca „cere explicații”, un cadru politic. Subiectul privește politică și aleși, deci trece obligatoriu pe la redactor."
+    },
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre străzile din Zlătărei",
+     "problema": "Sursa unică este presă locală (T2), nu un document oficial. Conform ghidului, articolul trece pe la redactor. Data „21 decembrie” provine doar din URL, nu din textul sursei."
+    },
+    {
+     "fragment": "Locuitorii din Zlătărei circulă pe străzi decopertate, iar deputatul AUR Nicolae Mîndrescu cere explicații primarului Costinel Stoica.",
+     "problema": "Dek-ul are peste 120 de caractere, dar nu spune ce schimbă știrea pentru cititor (când, cine e afectat). Sursa nu confirmă că oamenii „circulă” pe aceste străzi, ci doar că au rămas în noroi."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul e o știre politică (deputat AUR contra primarului PNL) bazată exclusiv pe un ziar local T2, deci trebuie verificat de redactor. În plus, are imprecizii față de sursă (referința la conducta de apă, „mai multe străzi”) și prezintă ca fapte afirmații din articolul-sursă, care are ton critic."
+  },
+  "scris": "2026-12-21T21:49:45+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Nicolae Mîndrescu",
+    "functie": "deputat de Vâlcea",
+    "partid": "AUR"
+   },
+   {
+    "nume": "Costinel Stoica",
+    "functie": "primarul Drăgășaniului",
+    "partid": "PNL"
+   }
+  ]
+ },
+ "eveniment": null
+}
