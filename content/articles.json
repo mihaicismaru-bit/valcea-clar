@@ -1,9 +1,90 @@
 {
-  "updated_local": "2026-12-21T13:10:27+02:00",
+  "updated_local": "2026-12-21T15:58:05+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Vâlcea: pompierii au avut 128 de misiuni în ultimele 72 de ore",
+      "dek": "Între 18 și 21 decembrie, ISU Vâlcea a intervenit la 93 de cazuri medicale și 7 incendii. Pompierii cer prudență la sobe și coșuri de fum.",
+      "paragraphs": [
+        "Între 18 decembrie, ora 8:00, și 21 decembrie, ora 8:00, pompierii militari din județul Vâlcea au desfășurat 128 de misiuni, potrivit ISU Vâlcea.",
+        "Dintre acestea, 93 au fost intervenții pentru prim ajutor calificat și transportul unor persoane către spitale. Șapte au fost incendii, dintre care unul la vegetație uscată. Alte 22 au vizat protecția comunității, iar 6 au fost alte situații de urgență. Echipajele SMURD au intervenit în 93 de situații și au asistat 96 de persoane.",
+        "Pompierii au făcut și 22 de misiuni de recunoaștere pentru identificarea persoanelor fără adăpost, în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi. Nu au fost identificate persoane.",
+        "Pe 19 decembrie, pompierii au stins un incendiu la o gospodărie din localitatea Nicolae Bălcescu. La sosire, focul cuprinsese o locuință și mai multe anexe. Proprietarul, cu arsuri de gradul I pe aproximativ 10% din suprafața corpului, a fost evaluat și monitorizat de echipajul SAJ. Au ars 10 mp din acoperișul casei, o bucătărie și 4 anexe. Cauza probabilă, potrivit ISU, este un coș de fum deteriorat.",
+        "ISU Vâlcea recomandă verificarea periodică a sobelor și a coșurilor de fum de către personal specializat, supravegherea focului și montarea detectoarelor de fum. În caz de incendiu, locuința trebuie evacuată imediat, iar apelul la 112 făcut dintr-un loc sigur."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — comunicatul „Misiunile pompierilor vâlceni în ultimele 72 de ore”",
+          "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-72-de-ore-900",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-misiuni-pompieri-72-de-ore-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000080,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-misiuni-pompieri-72-de-ore-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-21T15:58:05+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/e217b1a5-0b20-477c-9096-000079f35b27.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/e217b1a5-0b20-477c-9096-000079f35b27.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-72-de-ore-900",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Primarul Gutău: modernizarea Pieței Nord din Râmnicu Vâlcea începe pe 11 ianuarie",
+      "dek": "Primarul Mircia Gutău spune că suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu mai e necesară. Piața e închisă din 7 octombrie.",
+      "paragraphs": [
+        "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea vor începe pe 11 ianuarie 2027, a anunțat primarul Mircia Gutău la o conferință de presă, potrivit Se întâmplă în Vâlcea.",
+        "Piața a fost închisă pe 7 octombrie, printr-o decizie a conducerii societății Piețe Prest. De atunci, comercianții își vând marfa de trei ori pe săptămână într-o piață volantă.",
+        "Primarul spune că, de la o suprafață de 600 de metri pătrați în sus, e nevoie de autorizație ISU, iar planul primit de la ISU presupunea cheltuieli mari. Potrivit lui, prin eliminarea chioșcurilor din partea dreaptă, către blocuri, suprafața scade cu 70 de metri pătrați și autorizația nu mai e necesară.",
+        "Banii care ar fi mers pe autorizație vor fi folosiți la modernizare, inclusiv la grupurile sanitare, a declarat primarul. Nu a fost anunțat când vor fi terminate lucrările și când se redeschide piața."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre modernizarea Pieței Nord",
+          "url": "https://seintamplainvalcea.ro/2026/12/21/piata-nord-intra-in-modernizare-pe-11-ianuarie-primarul-gutau-a-gasit-solutia-pentru-redeschiderea-pietei/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000079,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-21T15:58:05+02:00",
+      "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
       "section": "SĂNĂTATE",
@@ -378,9 +459,9 @@
       "priority": 2000068,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-concert-bibi-patinoar-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-19T11:57:23+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -418,9 +499,9 @@
       "priority": 2000067,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-19T07:59:06+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6470,6 +6551,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
+    "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
@@ -6479,11 +6562,11 @@
     "voicesti-incendiu-casa-decembrie-2026",
     "cernisoara-hora-de-sarbatori-decembrie-2026",
     "calimanesti-agresiune-jandarmi-decembrie-2026",
-    "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
-    "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
-    "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026"
+    "ramnicu-valcea-targ-caritabil-carte-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
+    "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
     "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
     "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
