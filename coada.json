@@ -1,228 +1,5 @@
 [
  {
-  "id": "e32d1dc3003a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/aproape-2/",
-  "text": "APROAPE",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e32d1dc3003a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol cu locație nespecificată în text, Vâlcea neconfirmată."
-  }
- },
- {
-  "id": "ab949d95ce86",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/doomnezeu-the-wise-become-fools-at-rock-halle-constanta/",
-  "text": "DOOMNEZEU / THE WISE BECOME FOOLS @ Rock Halle, Constanța",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ab949d95ce86",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la Constanța, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "5e2cf0c9e897",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/16/alerta-ro-alert-si-in-judetul-arges-in-aceasta-noapte/",
-  "text": "Alertă RO-Alert și în județul Argeș, în această noapte",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "5e2cf0c9e897",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Alertă RO-Alert pentru județul Argeș, nu pentru Vâlcea."
-  }
- },
- {
-  "id": "6a71b3cbd885",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/15/opt-amendamente-ale-deputatului-aur-de-valcea-antonio-popescu-adoptate-in-comisia-pentru-afaceri-europene/",
-  "text": "Opt amendamente ale deputatului AUR de Vâlcea, Antonio Popescu, adoptate în Comisia pentru afaceri europene",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "eroare",
-  "triere": {
-   "id": "6a71b3cbd885",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Amendamente ale deputatului de Vâlcea adoptate în comisie; politică, necesită revizuire de redactor, util cu slabă urgență."
-  },
-  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
- },
- {
-  "id": "4b69550f9072",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/15/foto-doi-elevi-din-ramnicu-valcea-premiati-la-gala-olimpicilor-internationali-de-la-bucuresti/",
-  "text": "FOTO – Doi elevi din Râmnicu Vâlcea, premiați la Gala olimpicilor internaționali de la București",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "eroare",
-  "triere": {
-   "id": "4b69550f9072",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Doi elevi din Râmnicu Vâlcea premiați la gala olimpicilor, știre locală pozitivă fără urgență."
-  },
-  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
- },
- {
-  "id": "f977281b7209",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/15/alerta-ro-alert-in-judetul-vecin-populatia-avertizata-asupra-unor-posibile-obiecte-cazute-din-spatiul-aerian/",
-  "text": "Alertă RO-Alert în județul vecin. Populația, avertizată asupra unor posibile obiecte căzute din spațiul aerian",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f977281b7209",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Alertă RO-Alert în județul vecin, nu în Vâlcea."
-  }
- },
- {
-  "id": "248463905e29",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/15/facturile-la-energie-electrica-cresc-de-la-1-ianuarie-2027-cat-vor-plati-in-plus-romanii/",
-  "text": "Facturile la energie electrică cresc de la 1 ianuarie 2027. Cât vor plăti în plus românii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "248463905e29",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Măsură națională privind facturile la energie, nu una specifică județului Vâlcea."
-  }
- },
- {
-  "id": "0d7d96147e96",
-  "sursa": "opinia-valcea",
-  "sursa_nume": "Opinia Vâlcea",
-  "url": "https://www.opiniavl.ro/2026/12/15/valcea-si-alba-fac-echipa-pe-transalpina-masuri-comune-pentru-un-trafic-sigur-in-sezonul-rece/",
-  "text": "Read More Read more about Vâlcea și Alba fac echipă pe Transalpina – măsuri comune pentru un trafic sigur în sezonul rece",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "0d7d96147e96",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "2",
-   "motiv": "Măsuri comune Vâlcea și Alba pentru traficul sigur pe Transalpina iarna; util șoferilor, dar nu același eveniment ca titlul despre deschiderea iarnă a drumului."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/150"
- },
- {
-  "id": "bb51af361f5b",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ziua-partenerilor-imm-romania-provocarile-mediului-de-afaceri-in-era-inteligentei-artificiale-si-rolul-dialogului-social-in-cresterea-competitivitatii-imm-urilor/",
-  "text": "Ziua Partenerilor IMM România: provocările mediului de afaceri în era inteligenței artificiale și rolul dialogului social în creșterea competitivității IMM-urilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "bb51af361f5b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment național al IMM-urilor, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "d1424e6fc71f",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/fotografii-de-arhiva-arata-cum-s-a-construit-hidrocentrala-portile-de-fier-i/",
-  "text": "Fotografii de arhivă arată cum s-a construit hidrocentrala Porțile de Fier I",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d1424e6fc71f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Fotografii de arhivă de la Porțile de Fier I, nu privesc județul Vâlcea."
-  }
- },
- {
-  "id": "ad6726de5d14",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/milano-va-permite-accesul-mai-multor-vizitatori-la-cina-cea-de-taina/",
-  "text": "Milano va permite accesul mai multor vizitatori la „Cina cea de Taină”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T05:52:47+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ad6726de5d14",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Știre din Milano, fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "f23a49bfed81",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8073,5 +7850,137 @@
    "prioritate": "3",
    "motiv": "Restricții de circulație în Craiova pentru un meci de fotbal, fără legătură cu județul Vâlcea."
   }
+ },
+ {
+  "id": "2cb6fac51f9e",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/masterpiece-metallica-tribute-band-live-at-aby-stage-bar-ramnicu-valcea/",
+  "text": "Masterpiece – Metallica tribute band Live @ ABY STAGE BAR, Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "640c6cf13a8a",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/constanta-concert-caritabil-cargo-2/",
+  "text": "Constanta: Concert Caritabil Cargo",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "64786c5f7618",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/21/foto-accident-pe-dn-67-la-copacelu-doua-persoane-ranite/",
+  "text": "FOTO/VIDEO – Accident pe DN 67, la Copăcelu : două persoane rănite",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "5da13ede7433",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/21/impozitele-pe-locuinte-terenuri-si-autoturisme-raman-neschimbate-in-comuna-muereasca-in-2027/",
+  "text": "Impozitele pe locuințe, terenuri și autoturisme rămân neschimbate în comuna Muereasca în 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "564172b03ce7",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/21/foto-video-padurea-parc-calimanesti-a-fost-inaugurata-investitie-de-peste-23-de-milioane-de-lei-intr-o-zona-de-agrement-de-peste-20-de-hectare/",
+  "text": "FOTO/VIDEO. Pădurea-Parc Călimănești a fost inaugurată. Investiție de peste 23 de milioane de lei într-o zonă de agrement de peste 20 de hectare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f2d7ade2eb79",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/21/program-modificat-de-lucru-cu-publicul-in-preajma-craciunului-si-la-inceput-de-an-pentru-directiaeconomico-financiara-din-cadrul-primariei-ramnicului/",
+  "text": "Program modificat de lucru cu publicul în preajma Crăciunului și la început de an pentru Direcția Economico-Financiară din cadrul Primăriei Râmnicului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "658182c807ed",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/21/program-modificat-de-lucru-cu-publicul-in-preajma-craciunului-si-la-inceput-de-an-pentru-directia-economico-financiara-din-cadrul-primariei-ramnicului/",
+  "text": "Read More Read more about Program modificat de lucru cu publicul în preajma Crăciunului și la început de an pentru Direcția Economico-Financiară din cadrul Primăriei Râmnicului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "03939a16a826",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/david-popovici-ambasador-al-fundatiei-printesei-charlene-de-monaco/",
+  "text": "David Popovici, ambasador al Fundației Prințesei Charlene de Monaco",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6b00cc21952d",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/inca-trei-zile-libere-pentru-bugetari-in-2027-8-ianuarie-31-mai-si-29-noiembrie/",
+  "text": "Încă trei zile libere, pentru bugetari, în 2027: 8 ianuarie, 31 mai și 29 noiembrie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "adfa1825db34",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/fostul-premier-al-serbiei-milos-vucevic-a-fost-arestat-intr-un-dosar-de-coruptie/",
+  "text": "Fostul premier al Serbiei, Milos Vucevic, a fost arestat într-un dosar de corupție",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "5e0d71b24002",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cresc-pensiile-de-la-1-ianuarie-2027/",
+  "text": "Cresc pensiile, de la 1 ianuarie 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-21T17:53:03+00:00",
+  "stare": "nou"
  }
 ]
