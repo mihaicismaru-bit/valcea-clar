@@ -1,25 +1,5 @@
 [
  {
-  "id": "5e35425c34a3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/guvernul-ia-in-calcul-indexarea-pensiilor-cu-7-3-de-la-1-ianuarie/",
-  "text": "Guvernul ia în calcul indexarea pensiilor cu 7,3% de la 1 ianuarie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-15T09:52:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "5e35425c34a3",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Măsură națională privind pensiile, nu este specifică județului Vâlcea; eventual de urmărit mai târziu."
-  }
- },
- {
   "id": "c4ab5d608c41",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8028,6 +8008,18 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6db75082ed3b",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/20/le-ati-vazut-doua-adolescente-din-ramnicu-vacea-au-disparut-dintr-un-centru-de-protectie-a-copilului/",
+  "text": "LE-AȚI VĂZUT? Două adolescente din Râmnicu Vâcea au dispărut dintr-un centru de protecție a copilului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-21T05:53:28+00:00",
   "stare": "nou"
  }
 ]
