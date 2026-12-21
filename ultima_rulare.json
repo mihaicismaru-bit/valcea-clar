@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-21T11:50:07+00:00",
+ "cand": "2026-12-21T13:53:14+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -18,29 +18,29 @@
   {
    "sursa": "cj-valcea-hotarari",
    "http": 200,
-   "linkuri": 310,
-   "noi": 0,
+   "linkuri": 320,
+   "noi": 10,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "apavil",
    "http": 200,
-   "linkuri": 71,
-   "noi": 0,
+   "linkuri": 72,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -82,7 +82,7 @@
    "sursa": "teatrul-anton-pann",
    "http": 200,
    "linkuri": 86,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -96,7 +96,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 37,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -123,22 +123,22 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 57,
-   "noi": 1,
+   "linkuri": 56,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 66,
-   "noi": 12,
+   "linkuri": 63,
+   "noi": 5,
    "eroare": ""
   },
   {
