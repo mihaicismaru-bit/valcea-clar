@@ -7948,7 +7948,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e1f376b27c7a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert la Ploiești, în afara județului Vâlcea; este anunț de agendă, nu știre locală."
+  }
  },
  {
   "id": "6a1a7a1a80bc",
@@ -7960,7 +7968,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a1a7a1a80bc",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agendă, fără legătură verificabilă cu Vâlcea și fără noutate editorială."
+  }
  },
  {
   "id": "57dee0929f22",
@@ -7972,7 +7988,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "57dee0929f22",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Concert în București, în afara județului Vâlcea; anunț de agendă, nu știre."
+  }
  },
  {
   "id": "001ae5ac6184",
@@ -7984,7 +8008,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "001ae5ac6184",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural din agendă, fără locație și dată verificabile în link; nu este știre."
+  }
  },
  {
   "id": "4bb8cb24c44f",
@@ -7996,7 +8028,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4bb8cb24c44f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol de teatru din agendă, nu este știre și nu are legătură demonstrată cu Vâlcea."
+  }
  },
  {
   "id": "afc8f2c9f0d6",
@@ -8008,7 +8048,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "afc8f2c9f0d6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț generic din agenda locală, fără dată și loc clare în link; nu este știre, iar un eveniment similar a fost deja publicat."
+  }
  },
  {
   "id": "6db75082ed3b",
@@ -8020,6 +8068,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T05:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6db75082ed3b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "1",
+   "motiv": "Două adolescente minore din Râmnicu Vâlcea au dispărut dintr-un centru de protecție; subiect sensibil cu minori, trece pe la redactor și necesită confirmare oficială."
+  },
+  "motiv": "Sursa este un ziar local (T2), iar știrea privește doi minori dispăruți dintr-un centru de protecție, cu nume și semnalmente. Ghidul interzice identificarea minorilor și cere trecerea pe la redactor. Nu există un comunicat oficial al Poliției Vâlcea ca sursă primară, iar articolul nu poate fi scris fără a-i face identificabili pe minori."
  }
 ]
