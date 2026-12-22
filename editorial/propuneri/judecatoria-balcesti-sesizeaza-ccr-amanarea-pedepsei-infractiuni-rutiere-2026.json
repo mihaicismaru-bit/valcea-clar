@@ -1,0 +1,50 @@
+{
+ "articol": {
+  "id": "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Judecătoria Bălcești cere CCR să verifice o regulă pentru șoferii băuți la volan",
+  "dek": "Instanța din Vâlcea a trimis la Curtea Constituțională interdicția de a amâna pedeapsa în dosarele de alcool la volan și condus fără permis. Până la o decizie, regula rămâne în vigoare.",
+  "paragraphs": [
+   "Judecătoria Bălcești a sesizat Curtea Constituțională, pe 8 decembrie, într-un dosar de conducere sub influența alcoolului. Soluția apare pe portalul instanțelor de judecată. Cererea a fost făcută de inculpat, iar instanța a admis-o.",
+   "Curtea trebuie să verifice articolul 83 alineatul (2¹) din Codul penal. Textul a fost introdus prin Legea 172/2024. El interzice amânarea pedepsei pentru condusul fără permis ori sub influența alcoolului sau a altor substanțe.",
+   "La amânare, judecătorul stabilește pedeapsa, dar nu o aplică dacă persoana respectă condițiile impuse în perioada de supraveghere. Avocatul care a ridicat problema, Vasile Nester, susține într-un comunicat trimis redacției că interdicția îl împiedică pe judecător să țină cont de situația fiecărui caz.",
+   "Același avocat a obținut sesizări asemănătoare și la alte instanțe din țară, ultima la Sibiu, pe 16 decembrie, potrivit publicației Ora de Sibiu.",
+   "Sesizarea nu înseamnă că regula este neconstituțională. La Bălcești, instanța a amânat pronunțarea în dosar pentru 12 ianuarie 2027. Comunicatul avocatului nu spune când va judeca sesizarea Curtea Constituțională."
+  ],
+  "sources": [
+   {
+    "name": "Judecătoria Bălcești — soluția din 8 decembrie, portalul instanțelor de judecată",
+    "url": "https://portal.just.ro/",
+    "tier": "T1"
+   },
+   {
+    "name": "Ora de Sibiu — sesizarea Judecătoriei Sibiu, 17 decembrie",
+    "url": "https://www.oradesibiu.ro/2026/12/17/judecatoria-sibiu-sesizeaza-curtea-constitutionala-in-cazul-pedepselor-pentru-soferii-prinsi-bauti-la-volan-decizia-ar-putea-avea-efecte-in-toata-tara/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Judecătoria Bălcești a sesizat Curtea Constituțională în privința regulii care interzice amânarea pedepsei pentru alcool la volan și condus fără permis. Până la o decizie a Curții, regula rămâne în vigoare.",
+  "instagram": "Judecătoria Bălcești a trimis la Curtea Constituțională regula care interzice amânarea pedepsei pentru alcool la volan și condus fără permis. Sesizarea nu schimbă legea: regula rămâne în vigoare până la o decizie. Link în bio. #valcea #balcesti"
+ },
+ "redactie": {
+  "element_id": "posta-43",
+  "sursa": "email",
+  "sursa_url": "https://portal.just.ro/",
+  "tier": "T1",
+  "whitelist": false,
+  "risc": "justitie",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Soluția, data și termenul verificate în serviciul public al portalului instanțelor. Numele inculpatului și numărul dosarului sunt lăsate deoparte."
+  },
+  "scris": "2026-12-22T20:00:00+00:00",
+  "model": "claude-opus-5-6",
+  "persoane_publice": []
+ }
+}
