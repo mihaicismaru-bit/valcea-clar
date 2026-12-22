@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-22T14:41:45+00:00",
+ "cand": "2026-12-22T16:44:53+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
@@ -53,37 +53,37 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 72,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "brezoi",
    "http": 200,
-   "linkuri": 86,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "calimanesti",
    "http": 200,
-   "linkuri": 124,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "filarmonica",
    "http": 200,
-   "linkuri": 29,
-   "noi": 1,
-   "eroare": ""
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "teatrul-anton-pann",
    "http": 200,
-   "linkuri": 86,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "scm-program",
@@ -95,65 +95,65 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 39,
-   "noi": 2,
-   "eroare": ""
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "casa-sindicatelor",
    "http": 200,
-   "linkuri": 5,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "cinema-geo-saizescu",
    "http": 200,
-   "linkuri": 3,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "curierul-de-ramnic",
    "http": 200,
-   "linkuri": 79,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 54,
-   "noi": 5,
-   "eroare": ""
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
-   "linkuri": 117,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 63,
-   "noi": 9,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "prefectura-valcea",
-   "http": 200,
-   "linkuri": 99,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "primaria-baile-olanesti",
    "http": 200,
-   "linkuri": 136,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
   },
   {
    "sursa": "ajofm-valcea",

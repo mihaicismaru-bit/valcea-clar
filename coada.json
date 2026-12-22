@@ -1,105 +1,5 @@
 [
  {
-  "id": "58532caeb2dc",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/parlamentul-a-votat-ca-politia-locala-sa-poata-utiliza-semnale-luminoase-albastre/",
-  "text": "Parlamentul a votat ca poliția locală să poată utiliza semnale luminoase albastre",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "58532caeb2dc",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Decizie legislativă națională, fără legătură specifică cu județul Vâlcea."
-  }
- },
- {
-  "id": "b8be0ac70eac",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/grefierii-anunta-un-protest-de-doua-ore-in-instante-si-parchete/",
-  "text": "Grefierii anunță un protest de două ore în instanțe și parchete",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b8be0ac70eac",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Protest național al grefierilor, nu privește specific județul Vâlcea."
-  }
- },
- {
-  "id": "aaf1a7ac386c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/s-a-schimbat-ordinea-de-preluare-a-indexului-pentru-facturile-la-gaze/",
-  "text": "S-a schimbat ordinea de preluare a indexului pentru facturile la gaze",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "aaf1a7ac386c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Schimbare națională a procedurii de index la gaze, fără referire la județul Vâlcea."
-  }
- },
- {
-  "id": "80e70c79b651",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-dezvoltarii-a-achitat-peste-1-57-miliarde-de-lei-pentru-restantele-din-programul-anghel-saligny/",
-  "text": "Ministerul Dezvoltării a achitat peste 1,57 miliarde de lei pentru restanțele din programul „Anghel Saligny”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "80e70c79b651",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Plăți naționale din programul Anghel Saligny, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "80c8faefb5ba",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/s-a-deschis-circulatia-pe-sectorul-suplacu-de-barcau-chiribis-al-autostrazii-transilvania/",
-  "text": "S-a deschis circulația pe sectorul Suplacu de Barcău–Chiribiș al Autostrăzii Transilvania",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "80c8faefb5ba",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Deschidere de circulație pe Autostrada Transilvania, în alt județ."
-  }
- },
- {
   "id": "2614e02319ba",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8076,5 +7976,74 @@
    "prioritate": "3",
    "motiv": "Prognoză meteo națională care include și Vâlcea, utilă pentru sărbători; nu e acoperită de titlurile publicate, dar nu e urgentă."
   }
+ },
+ {
+  "id": "bdc07d248bf1",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/pnl-si-usr-amendamente-comune-la-proiectul-bugetului-de-stat-2027/",
+  "text": "PNL și USR – amendamente comune la proiectul bugetului de stat 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T16:44:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d51f491d1134",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/prognoza-meteo-22-23-decembrie-4/",
+  "text": "Prognoza meteo, 22-23 decembrie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T16:44:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-dbc50c175a",
+  "sursa": "instagram",
+  "sursa_nume": "Mircia Gutău (Instagram)",
+  "url": "https://www.instagram.com/reel/DhOTMg8NO7J/",
+  "text": "🎄 Bucuria colindelor în prag de Crăciun 🫶 Am primit și astăzi, cu mult drag și emoție, colindătorii care ne-au încântat sufletele și ne-au făcut să retrăim farmecul sărbătorilor de altădată. 🙏 Le mulțumesc din suflet pentru momentele frumoase pe care ni le-au oferit și pentru că duc mai departe trad",
+  "text_sursa": "Postare publică pe Instagram a contului @mircia.gutau\nTitular: Mircia Gutău, primarul municipiului Râmnicu Vâlcea\nData postării: 2026-12-21\n\n🎄 Bucuria colindelor în prag de Crăciun\n\n🫶 Am primit și astăzi, cu mult drag și emoție, colindătorii care ne-au încântat sufletele și ne-au făcut să retrăim farmecul sărbătorilor de altădată.\n\n🙏 Le mulțumesc din suflet pentru momentele frumoase pe care ni le-au oferit și pentru că duc mai departe tradițiile noastre românești.\n\n🎄 Să aveți parte de un Crăciun binecuvântat, cu sănătate, liniște sufletească și bucurii alături de cei dragi! ❤️\n\n#râmnicuvâlcea \n#mirciagutau \n#decembriemagic \n#vinsarbatorilevin \n#colindatori\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-22T16:46:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-adc9d9efa0",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/p/DhQCqZbKEtM/",
+  "text": "A mai rămas o zi! 🎄🏀 Mâine, de la ora 19:00, ne vedem la Sala Traian pentru duelul cu Rapid București! 🎟️ Bilete pe blt.ro sau de la casieria sălii, în ziua meciului. #CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-22\n\nA mai rămas o zi! 🎄🏀\n\nMâine, de la ora 19:00, ne vedem la Sala Traian pentru duelul cu Rapid București!\n\n🎟️ Bilete pe blt.ro sau de la casieria sălii, în ziua meciului.\n\n#CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-22T16:46:12+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-adc9d9efa0.jpg",
+   "credit": "CS Vâlcea 1924",
+   "sursa": "https://www.instagram.com/p/DhQCqZbKEtM/",
+   "legenda": "Fotografie publicată de CS Vâlcea 1924 pe Instagram."
+  }
+ },
+ {
+  "id": "ig-22d4eea037",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/reel/DhNZgsGKOS0/",
+  "text": "Primul pas în Cupa României! 🏆 23 decembrie | 19:00 CS Vâlcea 1924 – Rapid București 📍 Sala Traian Vă așteptăm în tribune! 🐺 🎟️ Bilete pe blt.ro sau la casieria Sălii Traian, în ziua meciului. #CSValcea1924 #LupiiNegri #CupaRomaniei #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-21\n\nPrimul pas în Cupa României! 🏆\n\n23 decembrie | 19:00\nCS Vâlcea 1924 – Rapid București\n📍 Sala Traian\n\nVă așteptăm în tribune! 🐺\n\n🎟️ Bilete pe blt.ro sau la casieria Sălii Traian, în ziua meciului.\n\n#CSValcea1924 #LupiiNegri #CupaRomaniei #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-22T16:46:12+00:00",
+  "stare": "nou"
  }
 ]
