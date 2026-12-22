@@ -6,6 +6,7 @@ on:
     # rulările lor așteaptă aprobare și pică la merge, trimițând emailuri.
     paths-ignore:
       - 'editorial/propuneri/**'
+      - 'editorial/foto/ig-*.jpg'
 permissions:
   contents: read
 jobs:

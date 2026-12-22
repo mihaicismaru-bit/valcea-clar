@@ -75,3 +75,9 @@ Site-urile de presă din listă (`tier: T2`) sunt doar semnale. Știrea se scrie
 ## 8. Corecturi
 
 Erorile confirmate se corectează în articol, cu o notă la final: „Actualizat pe [data]: [ce s-a corectat].” Semnalările vin la redactie@valceaclar.ro.
+
+## Postări de pe Instagram ale oamenilor cunoscuți din Vâlcea
+
+- Conturile urmărite sunt în `editorial/vedete.json`. Ce scriu acolo e afirmația lor: „a scris pe Instagram”, nu fapt verificat.
+- E știre doar dacă aflăm ceva nou și util (o lucrare, o dată, o decizie, un eveniment). Urările, felicitările și pozele de imagine nu se publică.
+- Poza se preia doar de la conturile care au fost de acord (`foto.permis`), cu credit și link la postare. Preferăm poza locului sau a lucrării, nu portretul titularului.

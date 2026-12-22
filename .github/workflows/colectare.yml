@@ -64,6 +64,13 @@ jobs:
         env:
           GMAIL_ADRESA: ${{ secrets.GMAIL_ADRESA }}
           GMAIL_PAROLA_APLICATIE: ${{ secrets.GMAIL_PAROLA_APLICATIE }}
+      - name: Postările publice de Instagram din editorial/vedete.json
+        continue-on-error: true
+        run: |
+          pip install --quiet 'pillow>=11'
+          python3 scripts/vedete.py --stare stare
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       - name: Salvează coada
         run: |
           set -euo pipefail

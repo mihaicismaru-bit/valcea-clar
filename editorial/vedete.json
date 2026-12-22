@@ -1,0 +1,15 @@
+{
+ "descriere": "Conturi publice de Instagram ale oamenilor și instituțiilor cunoscute din Vâlcea, citite prin API-ul oficial Meta (Business Discovery). Merg doar conturile profesionale (Business sau Creator). Un cont intră în `conturi` după ce proba arată că e chiar al persoanei; până atunci stă în `candidati`. `foto.permis` = true doar când titularul a fost de acord să-i preluăm pozele; `foto.acord` spune când și cum.",
+ "conturi": [],
+ "candidati": [
+  "cazanlaurentiu", "gallonerovalcea", "csvalcea1924",
+  "mirciagutau", "mircia.gutau", "gutaumircia", "primariaramnicuvalcea", "primariarmvalcea",
+  "constantinradulescu", "constantin.radulescu", "constantinradulescucj", "cjvalcea", "consiliuljudeteanvalcea",
+  "cristianbuican", "cristian.buican", "buicancristian", "nicolaemindrescu", "nicolae.mindrescu",
+  "andreigheorghiu", "andrei.gheorghiu", "andreigheorghiuusr", "andrabica", "andra.bica", "eugenneata", "eugen.neata",
+  "ovidiupopa", "mihaioprea", "prefecturavalcea", "dumitruspau", "marianrizea",
+  "psdvalcea", "pnlvalcea", "usrvalcea", "aurvalcea", "psd_valcea", "pnl_valcea", "usr_valcea", "aur_valcea",
+  "costinelstoica", "florinelconstantinescu", "primariacalimanesti", "primariahorezu", "primariadragasani", "primariabrezoi",
+  "scmramnicuvalcea", "filarmonicavalcea", "teatrulantonpann"
+ ]
+}

@@ -1,7 +1,16 @@
 name: Vedete — probă Instagram
+
+# Arată ce conturi din editorial/vedete.json se pot citi cu tokenul Meta. Nu scrie nimic.
+# Colectarea propriu-zisă e un pas din colectare.yml.
+
 on:
+  workflow_dispatch:
   pull_request:
-    paths: ['scripts/vedete*.py', '.github/workflows/vedete.yml']
+    paths:
+      - 'editorial/vedete.json'
+      - 'scripts/vedete.py'
+      - '.github/workflows/vedete.yml'
+
 jobs:
   proba:
     runs-on: ubuntu-latest
@@ -13,14 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install --quiet 'pillow>=11'
-      - env:
+      - name: Probă
+        env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-        run: >
-          python3 scripts/vedete_proba.py instagram valceaclar csvalcea1924 cazanlaurentiu gallonerovalcea pasindora
-          mirciagutau mircia.gutau mirciagutauprimar gutaumircia primariaramnicuvalcea primariarmvalcea primaria_ramnicu_valcea
-          constantinradulescu constantin.radulescu constantinradulescucj cjvalcea consiliuljudeteanvalcea consiliul_judetean_valcea
-          cristianbuican cristian.buican buicancristian nicolaemindrescu nicolae.mindrescu andreigheorghiu andrei.gheorghiu andreigheorghiuusr
-          andrabica andra.bica andra_bica eugenneata eugen.neata neataeugen ovidiupopa mihaioprea prefecturavalcea dumitruspau marianrizea
-          psdvalcea pnlvalcea usrvalcea aurvalcea psd_valcea pnl_valcea usr_valcea aur_valcea
-          costinelstoica florinelconstantinescu primariacalimanesti primariahorezu primariadragasani robertschell primariabrezoi
-          scmramnicuvalcea scmvalcea filarmonicavalcea teatrulantonpann visitvalcea ramnicuvalcea valceainfo
+        run: python3 scripts/vedete.py --proba

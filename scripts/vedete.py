@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+"""Postările publice de Instagram ale „vedetelor” din Vâlcea intră în coada redacției.
+
+Citește prin API-ul oficial Meta (Instagram Business Discovery) conturile din
+editorial/vedete.json. Merg doar conturile profesionale; Facebook-ul altora și
+conturile personale nu se pot citi pe calea asta. Fiecare postare nouă cu text:
+- intră în coada.json cu textul inclus (text_sursa), ca declarație a titularului (T2);
+- dacă titularul a fost de acord (`foto.permis`), prima ei fotografie se salvează în
+  <stare>/vedete/<id>.jpg și ajunge la articol, cu creditul din listă.
+
+Tokenul din META_PAGE_TOKEN are nevoie de instagram_basic, instagram_manage_insights
+și pages_read_engagement. Fără token sau fără drepturi, scriptul spune ce lipsește și
+nu oprește colectarea.
+
+    python3 scripts/vedete.py --stare stare
+    python3 scripts/vedete.py --proba     # arată ce conturi se pot citi, nu scrie nimic
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from social import USER_AGENT, citeste_json, deschide_pagina, graph  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+VEDETE = ROOT / 'editorial' / 'vedete.json'
+PAUZA = ROOT / 'sync' / 'pauza'
+ORE_IN_URMA = 48
+MIN_TEXT = 120
+MAX_PE_CONT = 3
+MAX_COADA = 400
+CAMPURI = ('username,name,biography,followers_count,'
+           'media.limit(10){caption,media_type,media_url,permalink,timestamp,children{media_url,media_type}}')
+
+
+def cont_public(ig_id: str, token: str, nume: str) -> dict:
+    if not re.fullmatch(r'[A-Za-z0-9._]{1,30}', nume):
+        raise ValueError(f'nume de cont nevalid: {nume!r}')
+    return graph('GET', ig_id, token, fields=f'business_discovery.username({nume}){{{CAMPURI}}}')['business_discovery']
+
+
+def prima_foto(postare: dict) -> str:
+    """Adresa primei fotografii din postare (nu din clipuri)."""
+    copii = (postare.get('children') or {}).get('data') or []
+    for m in [postare, *copii]:
+        if m.get('media_type') == 'IMAGE' and m.get('media_url'):
+            return m['media_url']
+    return ''
+
+
+def _descarca(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        date = resp.read(15_000_000)
+    if not date.startswith(b'\xff\xd8\xff'):
+        raise RuntimeError('fotografia nu e JPEG')
+    return date
+
+
+def element(cont: dict, postare: dict, acum: str) -> dict:
+    text = (postare.get('caption') or '').strip()
+    zi = postare['timestamp'][:10]
+    return {
+        'id': 'ig-' + hashlib.sha1(postare['permalink'].encode()).hexdigest()[:10],
+        'sursa': 'instagram',
+        'sursa_nume': f'{cont["nume"]} (Instagram)',
+        'url': postare['permalink'],
+        'text': ' '.join(text.split())[:300],
+        'text_sursa': (f'Postare publică pe Instagram a contului @{cont["instagram"]}\n'
+                       f'Titular: {cont["nume"]}, {cont["functie"]}\nData postării: {zi}\n\n{text}\n'),
+        'tier': 'T2',
+        'whitelist': False,
+        'zona': cont.get('zona', ''),
+        'gasit': acum,
+        'stare': 'nou',
+    }
+
+
+def ruleaza(stare: Path, conturi: list[dict], citeste, descarca=_descarca, acum: datetime | None = None) -> int:
+    acum = acum or datetime.now(timezone.utc)
+    prag = acum - timedelta(hours=ORE_IN_URMA)
+    vazute_path, coada_path = stare / 'vedete_vazute.json', stare / 'coada.json'
+    vazute = citeste_json(vazute_path, [])
+    coada = citeste_json(coada_path, [])
+    stiute = set(vazute) | {e['url'] for e in coada}
+    noi = 0
+    for cont in conturi:
+        try:
+            postari = (citeste(cont['instagram']).get('media') or {}).get('data') or []
+        except RuntimeError as err:  # un cont căzut nu oprește restul
+            print(f'@{cont["instagram"]}: {err}')
+            continue
+        adaugate = 0
+        for p in postari:
+            if adaugate >= MAX_PE_CONT:
+                break
+            if p['permalink'] in stiute or len((p.get('caption') or '').strip()) < MIN_TEXT:
+                continue
+            if datetime.strptime(p['timestamp'], '%Y-%m-%dT%H:%M:%S%z') < prag:
+                continue
+            el = element(cont, p, acum.isoformat(timespec='seconds'))
+            foto = cont.get('foto') or {}
+            url_foto = prima_foto(p) if foto.get('permis') else ''
+            if url_foto:
+                try:
+                    date = descarca(url_foto)
+                    (stare / 'vedete').mkdir(parents=True, exist_ok=True)
+                    (stare / 'vedete' / f'{el["id"]}.jpg').write_bytes(date)
+                    el['foto'] = {'fisier_stare': f'vedete/{el["id"]}.jpg', 'credit': foto['credit'],
+                                  'sursa': p['permalink'],
+                                  'legenda': f'Fotografie publicată de {cont["nume"]} pe Instagram.'}
+                except Exception as err:  # fără poză, textul rămâne bun
+                    print(f'@{cont["instagram"]}: fotografia nu s-a descărcat ({type(err).__name__})')
+            coada.append(el)
+            vazute.append(p['permalink'])
+            stiute.add(p['permalink'])
+            adaugate += 1
+        noi += adaugate
+    if noi:
+        coada = coada[-MAX_COADA:]
+        coada_path.write_text(json.dumps(coada, ensure_ascii=False, indent=1), encoding='utf-8')
+        vazute_path.write_text(json.dumps(vazute[-5000:], ensure_ascii=False, indent=0), encoding='utf-8')
+        pastrate = {e['foto']['fisier_stare'] for e in coada if e.get('foto', {}).get('fisier_stare')}
+        for f in (stare / 'vedete').glob('*.jpg'):
+            if f'vedete/{f.name}' not in pastrate:
+                f.unlink()
+    print(f'Instagram: {len(conturi)} conturi, {noi} postări noi în coadă.')
+    return noi
+
+
+def proba(nume: list[str], citeste) -> None:
+    for n in nume:
+        try:
+            c = citeste(n)
+        except RuntimeError as err:
+            print(f'-- @{n}: {err}')
+            continue
+        bio = ' '.join((c.get('biography') or '').split())[:140]
+        print(f'OK @{n} | {c.get("name")} | {c.get("followers_count")} urmăritori | {bio}')
+        for p in ((c.get('media') or {}).get('data') or [])[:3]:
+            text = ' '.join((p.get('caption') or '').split())[:90]
+            print(f'     {p["timestamp"][:10]} {p["media_type"]} foto={"da" if prima_foto(p) else "nu"} {p["permalink"]} {text}')
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--stare', type=Path)
+    ap.add_argument('--proba', action='store_true')
+    args = ap.parse_args(argv)
+    if not args.proba and not args.stare:
+        ap.error('dă --stare DIR sau --proba')
+    if PAUZA.exists() and not args.proba:
+        print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
+        return 0
+    doc = json.loads(VEDETE.read_text(encoding='utf-8'))
+    token = os.environ.get('META_PAGE_TOKEN', '')
+    if not token:
+        print('Instagram: lipsește META_PAGE_TOKEN; sar peste.')
+        return 0
+    if not args.proba and not doc['conturi']:
+        print('Instagram: niciun cont în editorial/vedete.json.')
+        return 0
+    try:
+        pagina, _ = deschide_pagina(token)
+        ig_id = pagina['instagram_business_account']['id']
+        cont_public(ig_id, token, 'instagram')  # contul Meta există mereu: verifică drepturile
+    except (RuntimeError, KeyError) as err:
+        print(f'Instagram: tokenul nu poate citi conturi publice ({err}). '
+              'Trebuie instagram_basic, instagram_manage_insights și pages_read_engagement.')
+        return 0
+
+    def citeste(nume: str) -> dict:
+        return cont_public(ig_id, token, nume)
+
+    if args.proba:
+        proba([c['instagram'] for c in doc['conturi']] + doc.get('candidati', []), citeste)
+    else:
+        ruleaza(args.stare, doc['conturi'], citeste)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
