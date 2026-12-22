@@ -276,7 +276,8 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             else:
                 linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
             linie['linkuri'] = len(linkuri)
-            if not linkuri:
+            # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
+            if not linkuri and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
                 raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')
             noi = proceseaza_sursa(sursa, linkuri, vazute, acum)
             noi = [e for e in noi if e['id'] not in ids_coada]

@@ -625,7 +625,8 @@ def titluri_recente(cate: int = 40) -> list[str]:
     return [a.get('headline', '') for a in lista[:cate] if a.get('headline')]
 
 
-def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str) -> str:
+def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
+                  documente: list[dict] = ()) -> str:
     """Textul din care se scrie articolul. La o pistă din presă, întâi pagina oficială de la care a pornit.
 
     Dacă ziarul e blocat temporar, dar sursa de bază se poate citi, scriem direct din ea.
@@ -644,7 +645,8 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str) -> s
         parti, citite = [], []
         if 'surse_de_baza' not in e:  # la reîncercare folosim ce am găsit deja
             try:
-                e['surse_de_baza'] = cautare.sursa_de_baza(redactie.client, redactie.cost, surse, e['text'], text, azi)
+                e['surse_de_baza'] = cautare.sursa_de_baza(redactie.client, redactie.cost, surse, e['text'], text, azi,
+                                                              documente)
             except Exception as err:  # căutarea e un ajutor: fără ea scriem ca înainte
                 print(f'căutarea sursei de bază a eșuat: {type(err).__name__}: {err}'[:200])
         for url in e.get('surse_de_baza', []):
@@ -725,7 +727,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
         if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
             break
         try:
-            text = text_de_lucru(redactie, surse, e, cand.strftime('%d.%m.%Y'))
+            text = text_de_lucru(redactie, surse, e, cand.strftime('%d.%m.%Y'),
+                                 cautare.documente_oficiale(coada))
             if len(text) < 200:
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
             articol = redactie.scrie(e, text, cand.strftime('%d.%m.%Y'))

@@ -620,7 +620,8 @@
       "whitelist": false,
       "area": "județ",
       "include": "(?i)/local/",
-      "nota": "Adăugată 22.12.2026."
+      "nota": "robots.txt nu permite citirea automată. Știrile lor apar ca pistă doar prin căutare.",
+      "activ": false
     },
     {
       "id": "valcea24",

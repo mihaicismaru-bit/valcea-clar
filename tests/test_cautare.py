@@ -50,6 +50,15 @@ class CautareTests(unittest.TestCase):
         self.assertEqual(cautare.sursa_de_baza(client, self.cost, SURSE, 'Pod', '', '22.12.2026'), [bun])
         self.assertGreater(self.cost.rulare, cautare.USD_PE_CAUTARE)
 
+    def test_sursa_de_baza_poate_fi_un_document_adunat_deja(self):
+        hcl = 'https://dm.primariavl.ro/dm/2026/hotarari.nsf/A/$File/HCL%20481.pdf'
+        coada = [{'url': hcl, 'text': 'HCL 481 privind acoperirea pierderilor CET', 'tier': 'T1', 'stare': 'respins'},
+                 {'url': 'https://ziar.ro/x', 'text': 'Pistă', 'tier': 'T2'}]
+        client = Client(raspuns([], f'SURSA: {hcl}\nSURSA: https://ziar.ro/x', cautari=0))
+        documente = cautare.documente_oficiale(coada)
+        self.assertEqual(cautare.sursa_de_baza(client, self.cost, SURSE, 'CET', '', '22.12.2026', documente), [hcl])
+        self.assertIn('HCL 481', client.apeluri[0]['messages'][0]['content'])
+
     def test_oficial(self):
         t1, t2 = cautare.gazde_surse(SURSE)
         for url in ('https://vl.prefectura.mai.gov.ro/a', 'https://agerpres.ro/comunicate/2026/x',
