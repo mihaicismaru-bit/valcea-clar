@@ -1,9 +1,89 @@
 {
-  "updated_local": "2026-12-22T11:59:18+02:00",
+  "updated_local": "2026-12-22T16:46:44+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
+      "section": "ENERGIE",
+      "headline": "CET Govora cumpără gaz de pe piața liberă, la preț mai mare, spune șeful CJ Vâlcea",
+      "dek": "Constantin Rădulescu spune că CET Govora nu a primit încă gaz la preț reglementat, deși Guvernul ar fi alocat 30 din cele 40 de milioane de lei necesare.",
+      "paragraphs": [
+        "Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a criticat marți, 22 decembrie, întârzierea în acordarea unei cote de gaze la preț reglementat pentru CET Govora. Potrivit declarațiilor sale, citate de Se întâmplă în Vâlcea, societatea cumpără în continuare gaz de pe piața liberă.",
+        "Rădulescu a declarat că Guvernul a alocat 30 de milioane de lei din cele 40 de milioane necesare pentru achiziția gazelor. El spune că hotărârea de guvern care permite gazul la preț reglementat este în vigoare de la 1 decembrie, iar demersurile durează de trei săptămâni.",
+        "Potrivit lui Rădulescu, prețul reglementat este de 130 de lei/MWh, iar pe piața liberă este de 500 de lei/MWh. El a spus că CET are nevoie de 30.000 MWh pe lună. Pe baza acestor cifre, publicația Se întâmplă în Vâlcea a calculat că gazul ar costa 15 milioane de lei pe lună la prețul pieței libere, față de 3,9 milioane de lei la preț reglementat.",
+        "Președintele CJ a declarat că a primit asigurări de la Romgaz și de la Ministerul Energiei și că i s-a promis rezolvarea miercuri, 23 decembrie, în jurul orei 10:00. El a spus că în Râmnicu Vâlcea este căldură, dar există probleme punctuale, iar CET a fost îndrumat să țină legătura cu Primăria."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre CET Govora",
+          "url": "https://seintamplainvalcea.ro/2026/12/22/constantin-radulescu-revoltat-de-situatia-de-la-cet-govora-guvernul-ne-a-dat-banii-dar-acelasi-stat-nu-ne-aproba-gaz-la-pret-reglementat/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000089,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T16:46:44+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: Primăria cere circa 30 de milioane de euro pentru apă și canal",
+      "dek": "Documentația include străzi din toate zonele municipiului, spune primarul Mircia Gutău. Finanțarea este deocamdată doar solicitată.",
+      "paragraphs": [
+        "Primăria Râmnicu Vâlcea solicită o finanțare de aproximativ 30 de milioane de euro pentru modernizarea și extinderea infrastructurii de apă și canalizare, relatează Radio România Oltenia. Potrivit primarului Mircia Gutău, documentația include străzi din toate zonele municipiului.",
+        "În cartierul Copăcelu, soluționarea problemei evacuării apelor uzate permite pregătirea intervențiilor în zonă, inclusiv pe strada Apusului, potrivit Radio România Oltenia.",
+        "Primarul a precizat că investițiile pot fi realizate numai pe străzile înscrise în patrimoniul public al municipiului, nu și pe drumurile private.",
+        "Finanțarea nu este aprobată, ci se află în etapa de solicitare. Nu se știe deocamdată din ce program ar veni banii și nici când ar putea fi luată o decizie."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia Craiova — „Râmnicu Vâlcea solicită 30 de milioane de euro pentru apă și canalizare”, 22 decembrie",
+          "url": "https://www.radiooltenia.ro/ramnicu-valcea-solicita-30-de-milioane-de-euro-pentru-apa-si-canalizare/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-apa-canalizare-finantare-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000088,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-apa-canalizare-finantare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T16:46:44+02:00",
+      "image_caption": "Foto de context: Parcul Capela, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
       "section": "ECONOMIE",
@@ -413,9 +493,9 @@
       "priority": 2000077,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-20T15:57:53+02:00",
       "image_caption": "Foto de context: Cernișoara, 2010; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
@@ -453,9 +533,9 @@
       "priority": 2000076,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/transalpina-permise-retinute-controale-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-20T15:57:05+02:00",
       "image_cautat": "2026-12-20"
     },
@@ -6829,6 +6909,8 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
+    "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
     "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
     "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
     "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
@@ -6838,11 +6920,11 @@
     "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
     "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
-    "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
-    "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
-    "transalpina-permise-retinute-controale-decembrie-2026"
+    "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026"
   ],
   "archive_story_ids": [
+    "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
+    "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
     "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
     "budesti-cadouri-craciun-copii-decembrie-2026",
