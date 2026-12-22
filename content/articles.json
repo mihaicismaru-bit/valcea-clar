@@ -1,9 +1,55 @@
 {
-  "updated_local": "2026-12-22T19:59:12+02:00",
+  "updated_local": "2026-12-22T21:56:19+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Judecătoria Bălcești cere CCR să verifice o regulă pentru șoferii băuți la volan",
+      "dek": "Instanța din Vâlcea a trimis la Curtea Constituțională interdicția de a amâna pedeapsa în dosarele de alcool la volan și condus fără permis. Până la o decizie, regula rămâne în vigoare.",
+      "paragraphs": [
+        "Judecătoria Bălcești a sesizat Curtea Constituțională, pe 8 decembrie, într-un dosar de conducere sub influența alcoolului. Soluția apare pe portalul instanțelor de judecată. Cererea a fost făcută de inculpat, iar instanța a admis-o.",
+        "Curtea trebuie să verifice articolul 83 alineatul (2¹) din Codul penal. Textul a fost introdus prin Legea 172/2024. El interzice amânarea pedepsei pentru condusul fără permis ori sub influența alcoolului sau a altor substanțe.",
+        "La amânare, judecătorul stabilește pedeapsa, dar nu o aplică dacă persoana respectă condițiile impuse în perioada de supraveghere. Avocatul care a ridicat problema, Vasile Nester, susține într-un comunicat trimis redacției că interdicția îl împiedică pe judecător să țină cont de situația fiecărui caz.",
+        "Același avocat a obținut sesizări asemănătoare și la alte instanțe din țară, ultima la Sibiu, pe 16 decembrie, potrivit publicației Ora de Sibiu.",
+        "Sesizarea nu înseamnă că regula este neconstituțională. La Bălcești, instanța a amânat pronunțarea în dosar pentru 12 ianuarie 2027. Comunicatul avocatului nu spune când va judeca sesizarea Curtea Constituțională."
+      ],
+      "sources": [
+        {
+          "name": "Judecătoria Bălcești — soluția din 8 decembrie, portalul instanțelor de judecată",
+          "url": "https://portal.just.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "Ora de Sibiu — sesizarea Judecătoriei Sibiu, 17 decembrie",
+          "url": "https://www.oradesibiu.ro/2026/12/17/judecatoria-sibiu-sesizeaza-curtea-constitutionala-in-cazul-pedepselor-pentru-soferii-prinsi-bauti-la-volan-decizia-ar-putea-avea-efecte-in-toata-tara/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000091,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T21:56:19+02:00",
+      "image_caption": "Foto de context: Bălcești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Biserica_%22_Sfin%C8%9Bii_Voievozi_Mihail_%C8%99i_Gavriil_%22_din_Ora%C8%99ul_B%C4%83lce%C8%99ti,_Jude%C8%9Bul_V%C3%A2lcea.jpg",
+      "image_credit": "GeorgiaD / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
       "section": "CULTURĂ",
@@ -465,9 +511,9 @@
       "priority": 2000079,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-21T15:58:05+02:00",
       "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
@@ -6948,6 +6994,7 @@
     }
   ],
   "current_story_ids": [
+    "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
@@ -6958,10 +7005,10 @@
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
     "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
     "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
-    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
-    "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026"
+    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
