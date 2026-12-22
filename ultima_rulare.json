@@ -1,18 +1,18 @@
 {
- "cand": "2026-12-22T09:52:57+00:00",
+ "cand": "2026-12-22T11:38:12+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-autorizatii",
    "http": 200,
-   "linkuri": 49,
-   "noi": 8,
+   "linkuri": 46,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "cj-valcea",
    "http": 200,
    "linkuri": 121,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -129,24 +129,24 @@
   },
   {
    "sursa": "opinia-valcea",
-   "http": 200,
+   "http": "-",
    "linkuri": 0,
    "noi": 0,
-   "eroare": "RuntimeError: niciun link găsit (pagină goală sau generată din JavaScript?)"
+   "eroare": "URLError: <urlopen error timed out>"
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 66,
-   "noi": 27,
+   "noi": 12,
    "eroare": ""
   },
   {
    "sursa": "prefectura-valcea",
-   "http": 200,
-   "linkuri": 99,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "primaria-baile-olanesti",

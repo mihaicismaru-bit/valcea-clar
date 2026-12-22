@@ -1,247 +1,5 @@
 [
  {
-  "id": "9612e3c22181",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/comisia-europeana-propune-supraveghere-umana-pentru-deciziile-algoritmice-la-munca/",
-  "text": "Comisia Europeană propune supraveghere umană pentru deciziile algoritmice la muncă",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9612e3c22181",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect european, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "59bdbb855834",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/pau-cubarsi-a-primit-trofeul-golden-boy-la-torino/",
-  "text": "Pau Cubarsí a primit trofeul Golden Boy la Torino",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "59bdbb855834",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect de fotbal internațional, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "ef9a331dfaf0",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/cristina-neagu-va-fi-inclusa-in-galeria-de-onoare-a-handbalului-european/",
-  "text": "Cristina Neagu va fi inclusă în galeria de onoare a handbalului european",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ef9a331dfaf0",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect de handbal internațional, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "fdf3f1226526",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/novak-djokovic-isi-incepe-sezonul-la-turneul-atp-din-adelaide/",
-  "text": "Novak Djokovic își începe sezonul la turneul ATP din Adelaide",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "fdf3f1226526",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect de tenis internațional, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "27099811510b",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/colinde-si-obiceiuri-de-iarna-miercuri-pe-scena-teatrului-colibri/",
-  "text": "Colinde și obiceiuri de iarnă, miercuri pe scena Teatrului Colibri",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "27099811510b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural din alt oraș, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "c0145788f5f2",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/regizoarea-elisabeta-bostan-este-inmormantata-miercuri-la-bellu-catolic/",
-  "text": "Regizoarea Elisabeta Bostan este înmormântată miercuri la Bellu Catolic",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c0145788f5f2",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Înmormântare la București, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "b8abfa198979",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/giurgiu-ar-urma-sa-aiba-din-nou-un-cinematograf-permanent/",
-  "text": "Giurgiu ar urma să aibă din nou un cinematograf permanent",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b8abfa198979",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect din județul Giurgiu, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "2f8243d4d6b5",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/filmul-fjord-al-lui-cristian-mungiu-intra-pe-trei-liste-scurte-la-oscar/",
-  "text": "Filmul „Fjord” al lui Cristian Mungiu intră pe trei liste scurte la Oscar",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T17:52:45+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2f8243d4d6b5",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect de film național, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "4605faae1dca",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/oratoriul-de-craciun-orchestra-de-camera-radio/",
-  "text": "Oratoriul de Crăciun – Orchestra de Cameră Radio",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4605faae1dca",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Agenda culturală din Râmnicu Vâlcea, un eveniment util pentru cititori. Nu se repetă cu niciun titlu publicat."
-  },
-  "motiv": "Sursa anunță un concert la Sala Radio din București (str. General Berthelot 60-64), nu în Vâlcea. Nu conține nicio știre pentru cititorii din Vâlcea. În plus, concertul are loc chiar azi, 16 decembrie, iar sursa este T2 (agendă), în afara listei albe."
- },
- {
-  "id": "340362541ebc",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/16/pausesti-maglasi-cadouri-pentru-270-de-copii-investitii-din-bugetul-local-si-noi-proiecte-pentru-2027/",
-  "text": "Păușești-Măglași: cadouri pentru 270 de copii, investiții din bugetul local și noi proiecte pentru 2027",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "340362541ebc",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Știre locală despre cadouri pentru copii și investiții din bugetul Comunei Păușești-Măglași. Nu apare în titlurile publicate."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/155"
- },
- {
-  "id": "a1b7045f456b",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/orchestra-de-camera-radio-prezinta-oratoriul-de-craciun-de-saint-saens/",
-  "text": "Orchestra de Cameră Radio prezintă Oratoriul de Crăciun de Saint-Saëns",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a1b7045f456b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert al Orchestrei de Cameră Radio din Craiova, fără legătură cu județul Vâlcea. Același eveniment apare și în linkul 4605faae1dca."
-  }
- },
- {
-  "id": "ed234ec3caed",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/filarmonica-oltenia-incheie-festivalul-craiova-muzicala-cu-un-concert-vocal-simfonic/",
-  "text": "Filarmonica Oltenia încheie festivalul „Craiova Muzicală” cu un concert vocal-simfonic",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T18:57:06+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ed234ec3caed",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Festivalul „Craiova Muzicală” din Craiova, în afara județului Vâlcea."
-  }
- },
- {
   "id": "c2b6ae05a4ea",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8078,5 +7836,149 @@
    "prioritate": "3",
    "motiv": "Sport internațional, fără legătură cu județul Vâlcea."
   }
+ },
+ {
+  "id": "f33aa459ef46",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/sc-freiburg-incheie-anul-pe-podiumul-bundesligii/",
+  "text": "SC Freiburg încheie anul pe podiumul Bundesligii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "16c3dbc6d4c0",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/doua-seri-de-colinde-si-muzica-la-taramul-cerbilor/",
+  "text": "Două seri de colinde și muzică la Tărâmul Cerbilor",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a90b7c038174",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/a-murit-frankie-valli-vocea-formatiei-the-four-seasons/",
+  "text": "A murit Frankie Valli, vocea formației The Four Seasons",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2ce2f0144dd2",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/avengers-doomsday-stabileste-un-nou-record-la-box-office/",
+  "text": "Avengers: Doomsday stabilește un nou record la box-office",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b0a2596873a3",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/valeriu-butulescu-a-prezentat-monodrama-pasarea-maiastra-la-petrosani/",
+  "text": "Valeriu Butulescu a prezentat monodrama Pasărea măiastră la Petroșani",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "63ae69031ac6",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/un-volum-de-istorie-orala-despre-revolutia-din-1989-lansat-la-sighisoara/",
+  "text": "Un volum de istorie orală despre Revoluția din 1989, lansat la Sighișoara",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "fbbcb0965da1",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/icoana-din-secolul-al-xvii-lea-prezentata-la-muzeul-de-arta-din-targoviste/",
+  "text": "Icoană din secolul al XVII-lea, prezentată la Muzeul de Artă din Târgoviște",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2fdd0c34c27f",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/buget-majorat-cu-aproape-30-pentru-ministerul-culturii/",
+  "text": "Buget majorat cu aproape 30% pentru Ministerul Culturii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a0db280075a8",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/doua-operatii-oncologice-asistate-de-la-distanta-la-oradea/",
+  "text": "Două operații oncologice asistate de la distanță, la Oradea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "467c708be61f",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/asociatiile-pacientilor-cu-cancer-lanseaza-un-barometru-al-accesului-la-tratament/",
+  "text": "Asociațiile pacienților cu cancer lansează un barometru al accesului la tratament",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "166c862ee8d9",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/constructia-centrului-de-mari-arsi-de-la-timisoara-a-fost-finalizata/",
+  "text": "Construcția Centrului de Mari Arși de la Timișoara a fost finalizată",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cf07f7644256",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/spitalul-din-piatra-neamt-pregateste-extinderea-sectiei-de-imagistica/",
+  "text": "Spitalul din Piatra-Neamț pregătește extinderea secției de imagistică",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-22T11:38:12+00:00",
+  "stare": "nou"
  }
 ]
