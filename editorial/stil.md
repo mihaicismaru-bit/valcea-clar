@@ -56,7 +56,7 @@ Fluxul automat nu publică singur, ci deschide un pull request, când articolul:
 
 ## 6. Presa locală ca semnal
 
-Site-urile de presă din listă (`tier: T2`) sunt doar semnale. Știrea se scrie din documentul oficial, dacă există. Dacă singura sursă e un alt ziar, articolul îl citează explicit („potrivit Curierului de Râmnic”) și trece pe la redactor.
+Site-urile de presă (`tier: T2`), din listă sau găsite la căutare, sunt doar semnale. De la ele mergem pe fir până la sursa de bază: comunicatul, hotărârea, anunțul sau documentul instituției, companiei ori clubului. Știrea se scrie din documentul oficial, care e și prima sursă citată. Faptele, cifrele și declarațiile se verifică acolo; formulările ziarului nu se preiau. Dacă singura sursă e un alt ziar, articolul îl citează explicit („potrivit Curierului de Râmnic”) și trece pe la redactor.
 
 ## 6b. Sport
 

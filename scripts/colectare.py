@@ -22,16 +22,18 @@ import time
 import urllib.error
 import urllib.request
 import urllib.robotparser
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urldefrag, urljoin, urlparse
+from urllib.parse import quote, urldefrag, urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
 PAUZA = ROOT / 'sync' / 'pauza'
 USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
 TIMEOUT = 25
+SITEURI_IN_PARALEL = 8
 MAX_VAZUTE_PE_SURSA = 5000
 MAX_COADA = 400
 
@@ -102,6 +104,24 @@ def extrage_linkuri(html: str, baza: str, include: str | None = None,
     return list(rezultat.values())
 
 
+def linkuri_domino(raspuns: str, baza: str) -> list[dict]:
+    """Hotărârile dintr-un registru Domino (?ReadViewEntries&OutputFormat=JSON), ca linkuri.
+
+    Lista publică de pe dm.primariavl.ro se încarcă din JavaScript; varianta JSON a
+    aceleiași liste dă titlul și adresa documentului (în butonul „Deschide”).
+    """
+    rezultat = []
+    for intrare in json.loads(raspuns, strict=False).get('viewentry', []):
+        celule = {c.get('@name'): c for c in intrare.get('entrydata', [])}
+        titlu = ' '.join(celule.get('TitluText', {}).get('text', {}).get('0', '').split())
+        cale = None
+        for c in celule.values():
+            cale = cale or re.search(r"window\.open\('([^']+)'", c.get('text', {}).get('0', ''))
+        if titlu and cale:
+            rezultat.append({'url': urljoin(baza, quote(cale.group(1), safe='/$%')), 'text': titlu[:300]})
+    return rezultat
+
+
 def id_element(url: str) -> str:
     return hashlib.sha1(url.encode('utf-8')).hexdigest()[:12]
 
@@ -130,6 +150,33 @@ def descarca(url: str) -> tuple[int, str]:
         brut = resp.read(3_000_000)
         charset = resp.headers.get_content_charset() or 'utf-8'
         return resp.status, brut.decode(charset, 'replace')
+
+
+def descarca_toate(surse: list[dict]) -> dict[str, tuple[int, str] | Exception]:
+    """Paginile surselor, pe id. Site-uri diferite merg în paralel; același site, pe rând, cu pauză."""
+    pe_site: dict[str, list[dict]] = {}
+    for sursa in surse:
+        pe_site.setdefault(urlparse(sursa['url']).netloc, []).append(sursa)
+
+    def un_site(grup: list[dict]) -> dict:
+        robots: dict = {}
+        pagini = {}
+        for i, sursa in enumerate(grup):
+            if i:
+                time.sleep(1)
+            try:
+                if not _robots_permite(sursa['url'], robots):
+                    raise RuntimeError('robots.txt nu permite')
+                pagini[sursa['id']] = descarca(sursa['url'])
+            except Exception as err:  # o sursă căzută nu oprește restul
+                pagini[sursa['id']] = err
+        return pagini
+
+    toate: dict = {}
+    with ThreadPoolExecutor(SITEURI_IN_PARALEL) as executor:
+        for pagini in executor.map(un_site, pe_site.values()):
+            toate.update(pagini)
+    return toate
 
 
 def descrie_pagina(html: str) -> str:
@@ -210,26 +257,27 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
     vazute = _citeste_json(stare / 'vazute.json', {}) if stare else {}
     coada = _citeste_json(stare / 'coada.json', []) if stare else []
     ids_coada = {e['id'] for e in coada}
-    robots: dict = {}
     raport = []
     total_noi = 0
-    for sursa in config['sources']:
-        if doar and sursa['id'] not in doar:
-            continue
-        if sursa.get('activ', True) is False and not doar:
-            continue
-        if sursa.get('canal') == 'facebook':
-            # Paginile de Facebook ale altora nu se citesc automat (fără aprobare Meta, fără scraping).
-            continue
+    # Paginile de Facebook ale altora nu se citesc automat (fără aprobare Meta, fără scraping).
+    surse = [s for s in config['sources'] if s.get('canal') != 'facebook'
+             and (s['id'] in doar if doar else s.get('activ', True) is not False)]
+    pagini = descarca_toate(surse)
+    for sursa in surse:
         linie = {'sursa': sursa['id'], 'http': '-', 'linkuri': 0, 'noi': 0, 'eroare': ''}
         try:
-            if not _robots_permite(sursa['url'], robots):
-                raise RuntimeError('robots.txt nu permite')
-            status, html = descarca(sursa['url'])
+            pagina = pagini[sursa['id']]
+            if isinstance(pagina, Exception):
+                raise pagina
+            status, html = pagina
             linie['http'] = status
-            linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
+            if sursa.get('canal') == 'domino':
+                linkuri = linkuri_domino(html, sursa['url'])
+            else:
+                linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
             linie['linkuri'] = len(linkuri)
-            if not linkuri:
+            # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
+            if not linkuri and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
                 raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')
             noi = proceseaza_sursa(sursa, linkuri, vazute, acum)
             noi = [e for e in noi if e['id'] not in ids_coada]
@@ -247,7 +295,6 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
         except Exception as err:  # o sursă căzută nu oprește restul
             linie['eroare'] = f'{type(err).__name__}: {err}'[:300]
         raport.append(linie)
-        time.sleep(1)
 
     print(f"{'sursa':28} {'http':>5} {'linkuri':>8} {'noi':>5}  eroare")
     for r in raport:
