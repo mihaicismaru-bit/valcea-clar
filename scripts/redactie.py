@@ -493,7 +493,8 @@ def corp_pr(p: dict) -> str:
         agenda = f"\n\n**Intră în „Unde ieșim”:** {ev.get('categorie')} — {ev.get('titlu')} ({detalii})"
     foto = a.get('foto')
     poza = (f"\n\n**Foto:** `{foto['fisier']}`, credit {foto['credit']}. De verificat înainte de merge: fără copii "
-            'recognoscibili, fără afiș electoral sau poză de promovare a titularului.') if foto else ''
+            'recognoscibili, fără afiș electoral sau poză de promovare a titularului. Dacă e afiș sau grafică, nu '
+            'fotografie, scoate câmpul `foto` din propunere: pe site merg doar poze reale.') if foto else ''
     return f"""**{a['editorial_product']} · {a['section']}**
 
 ### {a['headline']}
