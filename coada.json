@@ -7339,7 +7339,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "8788eb297348",
    "e_stire": true,
@@ -7347,7 +7347,8 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Eveniment cultural local (Ziua Culturii Naționale) anunțat de Filarmonica Vâlcea, sursă T1, nu e acoperit de titlurile publicate."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/226"
  },
  {
   "id": "0f9f6d68499d",
@@ -7681,7 +7682,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T16:44:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bdc07d248bf1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Amendamente parlamentare naționale, fără legătură specifică cu județul Vâlcea; sursă T2 din afara județului."
+  }
  },
  {
   "id": "d51f491d1134",
@@ -7693,7 +7702,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T16:44:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d51f491d1134",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Prognoză meteo generală, nu este specifică județului Vâlcea; sursă T2 din afara județului, nepe lista albă."
+  }
  },
  {
   "id": "ig-dbc50c175a",
@@ -7706,7 +7723,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T16:46:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-dbc50c175a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Mulțumiri și urări de la primar pe Instagram, fără fapt nou și util; postare de imagine, nu știre."
+  }
  },
  {
   "id": "ig-adc9d9efa0",
@@ -7719,12 +7744,20 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T16:46:12+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-adc9d9efa0.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhQCqZbKEtM/",
    "legenda": "Fotografie publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-adc9d9efa0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Același meci CS Vâlcea 1924 – Rapid București ca linkul ig-22d4eea037, deja anunțat; reamintire repetată."
   }
  },
  {
@@ -7738,7 +7771,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T16:46:12+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ig-22d4eea037",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Anunț util: meci de Cupa României pe 23 decembrie, ora 19:00, Sala Traian, bilete pe blt.ro; sursă a clubului, sport."
+  }
  },
  {
   "id": "f1ebcf9b80ff",
@@ -7750,7 +7791,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f1ebcf9b80ff",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Doar titlul unui eveniment din agenda Filarmonicii, fără dată sau detalii în link; pagină de eveniment, nu știre."
+  }
  },
  {
   "id": "a25e499e28f1",
@@ -7762,7 +7811,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a25e499e28f1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Doar titlul unui eveniment din agenda Filarmonicii, fără dată sau detalii în link; pagină de eveniment, nu știre."
+  }
  },
  {
   "id": "e69326ec5dcf",
@@ -7774,7 +7831,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e69326ec5dcf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Doar titlul unui eveniment din agenda Filarmonicii, fără dată sau detalii în link; pagină de eveniment, nu știre."
+  }
  },
  {
   "id": "39646ae95e33",
@@ -7786,7 +7851,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "39646ae95e33",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Doar titlul unui eveniment din agenda Filarmonicii, fără dată sau detalii în link; pagină de eveniment, nu știre."
+  }
  },
  {
   "id": "9ce3bf50d462",
@@ -7798,7 +7871,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9ce3bf50d462",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea: Centrul „Ioana” găzduiește 19 persoane fără adăpost"
+  }
  },
  {
   "id": "0d0867d075cb",
@@ -7810,7 +7891,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0d0867d075cb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea: 14 nonagenari, premiați de Primărie în „Clubul Longevivilor”"
+  }
  },
  {
   "id": "ad9ebdcb489a",
@@ -7822,7 +7911,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ad9ebdcb489a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea: 54 de cupluri, premiate la „Nunta de Aur” de Primărie"
+  }
  },
  {
   "id": "0e0e6be9a8c6",
@@ -7834,7 +7931,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0e0e6be9a8c6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Mesaj de comemorare a unei aniversări, fără fapt nou sau informație utilă pentru cititori."
+  }
  },
  {
   "id": "baa63a4ef600",
@@ -7846,7 +7951,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "baa63a4ef600",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea: Consiliul Local se întrunește pe 22 decembrie"
+  }
  },
  {
   "id": "0dcf110ef737",
@@ -7858,7 +7971,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0dcf110ef737",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rubrică distractivă cu o fotografie, fără fapt de știre sau informație utilă."
+  }
  },
  {
   "id": "b9449b4a61b7",
@@ -7870,7 +7991,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "b9449b4a61b7",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Accident pe Valea Oltului în care un pieton a fost lovit și șoferița a fugit; relatare din Vâlcea, dar sursă T2 și persoane implicate, deci trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/225"
  },
  {
   "id": "62dac0f0a1c1",
@@ -7882,7 +8012,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "62dac0f0a1c1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Text stub fără conținut util; este un omagiu comemorativ, aceeași temă ca postarea primarului, fără informație nouă."
+  }
  },
  {
   "id": "4fe1c4e92deb",
@@ -7894,7 +8032,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4fe1c4e92deb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Text stub fără conținut util; mesaj comemorativ, fără informație nouă, subiect deja tratat prin postarea primarului."
+  }
  },
  {
   "id": "1279f5367a9f",
@@ -7906,7 +8052,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1279f5367a9f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil; nu este știre și nu informează cititorii despre un fapt public util."
+  }
  },
  {
   "id": "ig-90fe6555e6",
@@ -7919,6 +8073,14 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T17:54:49+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-90fe6555e6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Postare Instagram a primarului cu omagiu și urări; nu aduce informație nouă și utilă, deci nu se publică."
+  }
  }
 ]

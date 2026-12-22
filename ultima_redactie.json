@@ -1,9 +1,9 @@
 {
- "cand": "2026-12-22T14:44:18+00:00",
- "cost_rulare_usd": 0.095,
- "cost_luna_usd": 4.9132,
+ "cand": "2026-12-22T17:55:37+00:00",
+ "cost_rulare_usd": 0.0869,
+ "cost_luna_usd": 5.0001,
  "jurnal": [
-  "propus: CET Govora cumpără gaz de pe piața liberă, deși are cotă aprobată → https://github.com/mihaicismaru-bit/valcea-clar/pull/217",
-  "propus: Râmnicu Vâlcea: accident cu o persoană rănită lângă Pasajul Hervil → https://github.com/mihaicismaru-bit/valcea-clar/pull/218"
+  "propus: Racovița: șoferiță reținută după ce ar fi lovit un pieton pe DN 7 → https://github.com/mihaicismaru-bit/valcea-clar/pull/225",
+  "propus: Râmnicu Vâlcea: concert de Ziua Culturii Naționale, pe 15 ianuarie → https://github.com/mihaicismaru-bit/valcea-clar/pull/226"
  ]
 }
