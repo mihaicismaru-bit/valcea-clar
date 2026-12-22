@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -66,7 +67,8 @@ def _descarca(url: str) -> bytes:
 
 
 def element(cont: dict, postare: dict, acum: str) -> dict:
-    text = (postare.get('caption') or '').strip()
+    # NFKC: literele „bold” din Unicode, folosite des pe Instagram, devin litere obișnuite
+    text = unicodedata.normalize('NFKC', postare.get('caption') or '').strip()
     zi = postare['timestamp'][:10]
     return {
         'id': 'ig-' + hashlib.sha1(postare['permalink'].encode()).hexdigest()[:10],
@@ -144,8 +146,8 @@ def arata_tokenul(token: str) -> None:
         print(f'Token: nu se poate verifica ({err})')
         return
     expira = d.get('expires_at')
-    cand = datetime.fromtimestamp(expira, timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if expira else 'nu expiră'
-    print(f'Token {d.get("type")}: valabil până la {cand}; permisiuni: {", ".join(sorted(d.get("scopes") or []))}')
+    cand = datetime.fromtimestamp(expira, timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if expira else 'fără dată de expirare'
+    print(f'Token {d.get("type")}: valabilitate {cand}; permisiuni: {", ".join(sorted(d.get("scopes") or []))}')
 
 
 def proba(nume: list[str], citeste) -> None:

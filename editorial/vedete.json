@@ -1,15 +1,65 @@
 {
  "descriere": "Conturi publice de Instagram ale oamenilor și instituțiilor cunoscute din Vâlcea, citite prin API-ul oficial Meta (Business Discovery). Merg doar conturile profesionale (Business sau Creator). Un cont intră în `conturi` după ce proba arată că e chiar al persoanei; până atunci stă în `candidati`. `foto.permis` = true doar când titularul a fost de acord să-i preluăm pozele; `foto.acord` spune când și cum.",
- "conturi": [],
+ "conturi": [
+  {
+   "nume": "Mircia Gutău",
+   "functie": "primarul municipiului Râmnicu Vâlcea",
+   "instagram": "mircia.gutau",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "Primăria Municipiului Râmnicu Vâlcea",
+   "functie": "instituție publică",
+   "instagram": "primariaramnicuvalcea",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "Laurențiu Cazan",
+   "functie": "președintele PNL Râmnicu Vâlcea, după descrierea contului",
+   "instagram": "cazanlaurentiu",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "USR Vâlcea",
+   "functie": "organizația județeană a partidului",
+   "instagram": "usr_valcea",
+   "zona": "județul Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "CS Vâlcea 1924",
+   "functie": "club sportiv",
+   "instagram": "csvalcea1924",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": true,
+    "credit": "CS Vâlcea 1924",
+    "acord": "Clubul pune pozele la dispoziție (Mihai, 2026-12-11)"
+   }
+  },
+  {
+   "nume": "SCM Râmnicu Vâlcea",
+   "functie": "club sportiv",
+   "instagram": "scmramnicuvalcea",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  }
+ ],
  "candidati": [
-  "cazanlaurentiu", "gallonerovalcea", "csvalcea1924",
-  "mirciagutau", "mircia.gutau", "gutaumircia", "primariaramnicuvalcea", "primariarmvalcea",
-  "constantinradulescu", "constantin.radulescu", "constantinradulescucj", "cjvalcea", "consiliuljudeteanvalcea",
-  "cristianbuican", "cristian.buican", "buicancristian", "nicolaemindrescu", "nicolae.mindrescu",
-  "andreigheorghiu", "andrei.gheorghiu", "andreigheorghiuusr", "andrabica", "andra.bica", "eugenneata", "eugen.neata",
-  "ovidiupopa", "mihaioprea", "prefecturavalcea", "dumitruspau", "marianrizea",
-  "psdvalcea", "pnlvalcea", "usrvalcea", "aurvalcea", "psd_valcea", "pnl_valcea", "usr_valcea", "aur_valcea",
-  "costinelstoica", "florinelconstantinescu", "primariacalimanesti", "primariahorezu", "primariadragasani", "primariabrezoi",
-  "scmramnicuvalcea", "filarmonicavalcea", "teatrulantonpann"
+  "gallonerovalcea",
+  "cristianbuican"
  ]
 }

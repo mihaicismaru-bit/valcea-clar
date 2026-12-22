@@ -68,6 +68,10 @@ class VedeteTest(unittest.TestCase):
             self.assertEqual(tinta.read_bytes(), JPG)
             self.assertEqual(propunere['articol']['foto']['sursa'], 'https://www.instagram.com/p/a/')
 
+    def test_literele_bold_devin_normale(self):
+        el = vedete.element(_cont(False), _postare('a', text='𝐏𝐔𝐆-𝐮𝐥 orașului'), 'acum')
+        self.assertIn('PUG-ul orașului', el['text_sursa'])
+
     def test_lista_are_campurile_cerute(self):
         doc = json.loads(vedete.VEDETE.read_text(encoding='utf-8'))
         for c in doc['conturi']:
