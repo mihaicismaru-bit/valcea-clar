@@ -7118,7 +7118,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "57e4dae79c78",
    "e_stire": true,
@@ -7126,7 +7126,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Concert din agenda Râmnicu Vâlcea, informație utilă; sursă T2, necesită redactor."
-  }
+  },
+  "motiv": "Evenimentul are loc la Teatrul Nației din Ploiești, nu în județul Vâlcea. Sursa nu conține o știre pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de presă), iar pagina nu menționează Râmnicu Vâlcea decât în titlul linkului."
  },
  {
   "id": "e71c92cb0f13",
@@ -7138,7 +7139,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "e71c92cb0f13",
    "e_stire": true,
@@ -7146,7 +7147,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Concert cu intrare liberă 21 decembrie din agenda Râmnicu Vâlcea; sursă T2, necesită redactor."
-  }
+  },
+  "motiv": "Evenimentul a avut loc pe 21 decembrie, deci data de azi (22 decembrie) este după concert, iar anunțul nu mai este util cititorilor. În plus, sursa nu spune orașul unde se află Hard Rock Cafe (nu menționează Râmnicu Vâlcea în text), nu are ora și este doar o sursă T2 (agendă), fără document oficial."
  },
  {
   "id": "e7367caf8e8a",
@@ -7158,7 +7160,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "e7367caf8e8a",
    "e_stire": true,
@@ -7166,7 +7168,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Concert de Crăciun din agenda Râmnicu Vâlcea; sursă T2, necesită redactor."
-  }
+  },
+  "motiv": "Evenimentul are loc la Ceainăria Infinitea din București, nu în Vâlcea. Titlul paginii menționează Râmnicu Vâlcea doar ca agendă, iar textul sursei nu face nicio legătură cu județul. În plus, sursa este T2 (agendă), nu un document oficial."
  },
  {
   "id": "36d97a859809",
@@ -7178,7 +7181,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "36d97a859809",
    "e_stire": true,
@@ -7186,7 +7189,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Eveniment din agenda Râmnicu Vâlcea; locul exact nu reiese clar din link, sursă T2."
-  }
+  },
+  "motiv": "Evenimentul are loc la Rock Halle din Constanța, nu în Vâlcea. Sursa nu conține o știre pentru cititorii din Vâlcea. În plus, sursa este o agendă de presă (T2), iar articolul ar trebui verificat de redactor."
  },
  {
   "id": "b2d2457e0dd5",
@@ -7218,7 +7222,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "6ae76bbf1e5c",
    "e_stire": true,
@@ -7226,7 +7230,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Eveniment din agenda Râmnicu Vâlcea; informație utilă, sursă T2, necesită redactor."
-  }
+  },
+  "motiv": "Sursa este o pagină de agendă (T2) cu text foarte sărac: doar o descriere a filmului și durata. Nu are loc, oră, preț sau o dată clară de proiecție. „21 decembrie” din titlu este deja trecută față de data de azi (22 decembrie), iar nu există un eveniment viitor verificabil. Nu există nici un document oficial."
  },
  {
   "id": "efa1ef4bb250",
@@ -7238,7 +7243,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "efa1ef4bb250",
    "e_stire": true,
@@ -7246,7 +7251,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Eveniment de Crăciun din agenda Râmnicu Vâlcea; sursă T2, necesită redactor."
-  }
+  },
+  "motiv": "Evenimentul (Fantezie de Crăciun) a avut loc luni, 21 decembrie, adică ieri față de data de azi (22 decembrie), deci nu mai este un anunț util pentru cititori. În plus, sursa este doar o pagină de agendă (T2), fără alte detalii, iar articolul ar trebui să treacă pe la redactor."
  },
  {
   "id": "bff03165723e",
@@ -7360,7 +7366,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "58bb8c8c12d6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație dintr-un dosar de autorizare, fără subiect de știre și fără context în link."
+  }
  },
  {
   "id": "855a2467bdc8",
@@ -7372,7 +7386,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "855a2467bdc8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document tehnic (fațada est) dintr-un dosar de autorizare, nu e știre."
+  }
  },
  {
   "id": "ba31a604ce81",
@@ -7384,7 +7406,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ba31a604ce81",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document tehnic (fațada sud) dintr-un dosar de autorizare, nu e știre."
+  }
  },
  {
   "id": "6f02afa33e96",
@@ -7396,7 +7426,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6f02afa33e96",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document tehnic (fațada vest) dintr-un dosar de autorizare, nu e știre."
+  }
  },
  {
   "id": "81b2560d5fbd",
@@ -7408,7 +7446,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "81b2560d5fbd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document tehnic (fațada nord) dintr-un dosar de autorizare, nu e știre."
+  }
  },
  {
   "id": "fa730f2df2dd",
@@ -7420,7 +7466,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fa730f2df2dd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document din dosarul de autorizare, fără context de știre; nu e util cititorilor ca atare."
+  }
  },
  {
   "id": "78a6de1fedd4",
@@ -7432,7 +7486,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "78a6de1fedd4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document din dosarul de autorizare, fără context de știre; nu e util cititorilor ca atare."
+  }
  },
  {
   "id": "d70b4a8ffbb8",
@@ -7444,7 +7506,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d70b4a8ffbb8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document din dosarul de autorizare, fără context de știre; nu e util cititorilor ca atare."
+  }
  },
  {
   "id": "cd412e74f403",
@@ -7456,7 +7526,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cd412e74f403",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Ședința ordinară a Consiliului Județean Vâlcea din 22 decembrie, cu hotărâri care privesc județul; nu e același eveniment cu ședința Consiliului Local Râmnicu Vâlcea."
+  },
+  "motiv": "Pagina sursă conține doar titlul ședinței ordinare din 22.12.2026, fără ordinea de zi, hotărâri, ore sau alte detalii. Restul textului este meniu de navigare, cookie-uri și declarație de accesibilitate. Nu există nicio știre care să poată fi scrisă fără a adăuga informații care nu sunt în sursă."
  },
  {
   "id": "14c71423568d",
@@ -7468,7 +7547,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "14c71423568d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional (Crucea Roșie americană), fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "39bd811b78d3",
@@ -7480,7 +7567,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "39bd811b78d3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect european (regim vamal UE-Regatul Unit), fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "b9bac284635a",
@@ -7492,7 +7587,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b9bac284635a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect din SUA (comercianți de brazi), fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "9220249f76ff",
@@ -7504,7 +7607,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9220249f76ff",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect internațional (case de licitații), fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "8438f3b48031",
@@ -7516,7 +7627,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8438f3b48031",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect american (restricții export cipuri), fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "8aec19598b8b",
@@ -7528,7 +7647,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8aec19598b8b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect din Slovenia (monitorizare viteză), fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "2adcf2dcb6a5",
@@ -7540,7 +7667,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2adcf2dcb6a5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre economică despre o companie din Bulgaria, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "c9d76ac9a4b4",
@@ -7552,7 +7687,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c9d76ac9a4b4",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Program național al supermarketurilor, nu este specific pentru județul Vâlcea."
+  }
  },
  {
   "id": "2035ad525f64",
@@ -7564,7 +7707,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2035ad525f64",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Modificare legislativă la nivel național, fără legătură directă cu Vâlcea."
+  }
  },
  {
   "id": "b3ee9b3c43aa",
@@ -7576,7 +7727,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b3ee9b3c43aa",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Date economice la nivel european și național, fără referire la Vâlcea."
+  }
  },
  {
   "id": "d0834619c442",
@@ -7588,7 +7747,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d0834619c442",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Subvenții feroviare la nivel național, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "4471a29815b3",
@@ -7600,7 +7767,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4471a29815b3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Privatizare la Galați, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "890d2104c497",
@@ -7612,7 +7787,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "890d2104c497",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Incident de securitate la o companie națională, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "c27f2ddd34fd",
@@ -7624,7 +7807,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c27f2ddd34fd",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Bilanț național al Inspecției Muncii, fără date specifice pentru Vâlcea."
+  }
  },
  {
   "id": "10b235623674",
@@ -7636,7 +7827,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "10b235623674",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect privind București, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "f1fe20140989",
@@ -7648,7 +7847,16 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "f1fe20140989",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Investiții europene în turism și eficiență energetică la Voineasa, localitate din județul Vâlcea; nu acoperă un titlu publicat."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/215"
  },
  {
   "id": "e28aff76d4c9",
@@ -7660,7 +7868,16 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "e28aff76d4c9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Impozitele pe locuințe și autoturisme din Râmnicu Vâlcea rămân în 2026; subiect diferit de titlurile publicate despre Muereasca și Primăria Râmnicu Vâlcea."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/214"
  },
  {
   "id": "879f11a1b3f2",
@@ -7672,7 +7889,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "879f11a1b3f2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Râmnicu Vâlcea solicită 30 de milioane de euro pentru apă și canalizare; nu acoperă titlul despre sectoarele de drum ale Consiliului Județean."
+  }
  },
  {
   "id": "68b871e4bce2",
@@ -7684,7 +7909,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "68b871e4bce2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție despre Gheorghe Tătărescu la Târgu Jiu, în județul Gorj."
+  }
  },
  {
   "id": "2ecc02058d06",
@@ -7696,7 +7929,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2ecc02058d06",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sancțiuni ale polițiștilor din Olt, nu din județul Vâlcea."
+  }
  },
  {
   "id": "6d63e1b96063",
@@ -7708,7 +7949,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6d63e1b96063",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Cursuri pentru șomerii din Olt, nu din județul Vâlcea."
+  }
  },
  {
   "id": "afd290e022e3",
@@ -7720,7 +7969,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "afd290e022e3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Bâlteni este o comună din Gorj, nu din Vâlcea; subiectul nu privește județul."
+  }
  },
  {
   "id": "8c8d2f273808",
@@ -7732,7 +7989,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8c8d2f273808",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect regional din Oltenia, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "3dae9826def8",
@@ -7744,7 +8009,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3dae9826def8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Prognoză generală pentru Oltenia, nu una specifică județului Vâlcea."
+  }
  },
  {
   "id": "019c02d25477",
@@ -7756,7 +8029,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "019c02d25477",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "b9a85eb9502d",
@@ -7768,7 +8049,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b9a85eb9502d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "a1090a2fd5aa",
@@ -7780,6 +8069,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a1090a2fd5aa",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport internațional, fără legătură cu județul Vâlcea."
+  }
  }
 ]

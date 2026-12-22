@@ -1,9 +1,16 @@
 {
- "cand": "2026-12-22T05:55:20+00:00",
- "cost_rulare_usd": 0.0758,
- "cost_luna_usd": 4.6005,
+ "cand": "2026-12-22T09:54:54+00:00",
+ "cost_rulare_usd": 0.1664,
+ "cost_luna_usd": 4.7669,
  "jurnal": [
-  "propus: Muereasca: impozitele pe locuințe, terenuri și mașini rămân neschimbate în 2027 → https://github.com/mihaicismaru-bit/valcea-clar/pull/211",
-  "propus: Râmnicu Vâlcea: proiecție „Crăciunul magic al animalelor” la Cinema Geo Saizescu → https://github.com/mihaicismaru-bit/valcea-clar/pull/212"
+  "respins la scriere: https://cjvalcea.ro/2026/12/22/sedinta-ordinara-22-12-2026/ — Pagina sursă conține doar titlul ședinței ordinare din 22.12.2026, fără ordinea de zi, hotărâri, ore sau alte detalii. Restul textului este meniu de navigare, cookie-uri și declarație de accesibilitate. Nu există nicio știre care să poată fi scrisă fără a adăuga informații care nu sunt în sursă.",
+  "propus: Râmnicu Vâlcea: impozitele pe locuințe și mașini rămân la nivelul din 2026 → https://github.com/mihaicismaru-bit/valcea-clar/pull/214",
+  "respins la scriere: https://zilesinopti.ro/evenimente/concert-the-kryptonite-sparks/ — Evenimentul are loc la Teatrul Nației din Ploiești, nu în județul Vâlcea. Sursa nu conține o știre pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de presă), iar pagina nu menționează Râmnicu Vâlcea decât în titlul linkului.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/concert-tavi-clonda-band-i-21-decembrie-i-intrare-libera/ — Evenimentul a avut loc pe 21 decembrie, deci data de azi (22 decembrie) este după concert, iar anunțul nu mai este util cititorilor. În plus, sursa nu spune orașul unde se află Hard Rock Cafe (nu menționează Râmnicu Vâlcea în text), nu are ora și este doar o sursă T2 (agendă), fără document oficial.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/magia-iernii-concert-de-craciun/ — Evenimentul are loc la Ceainăria Infinitea din București, nu în Vâlcea. Titlul paginii menționează Râmnicu Vâlcea doar ca agendă, iar textul sursei nu face nicio legătură cu județul. În plus, sursa este T2 (agendă), nu un document oficial.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/my-queen-tribute-rock-the-christmas-at-rock-halle/ — Evenimentul are loc la Rock Halle din Constanța, nu în Vâlcea. Sursa nu conține o știre pentru cititorii din Vâlcea. În plus, sursa este o agendă de presă (T2), iar articolul ar trebui verificat de redactor.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/craciunul-familiei-soricescu-2/ — Sursa este o pagină de agendă (T2) cu text foarte sărac: doar o descriere a filmului și durata. Nu are loc, oră, preț sau o dată clară de proiecție. „21 decembrie” din titlu este deja trecută față de data de azi (22 decembrie), iar nu există un eveniment viitor verificabil. Nu există nici un document oficial.",
+  "respins la scriere: https://zilesinopti.ro/evenimente/fantezie-de-craciun/ — Evenimentul (Fantezie de Crăciun) a avut loc luni, 21 decembrie, adică ieri față de data de azi (22 decembrie), deci nu mai este un anunț util pentru cititori. În plus, sursa este doar o pagină de agendă (T2), fără alte detalii, iar articolul ar trebui să treacă pe la redactor.",
+  "propus: Voineasa: hotel wellness și modernizarea energetică a primăriei, cu fonduri europene → https://github.com/mihaicismaru-bit/valcea-clar/pull/215"
  ]
 }
