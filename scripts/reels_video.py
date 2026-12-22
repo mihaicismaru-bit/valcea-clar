@@ -32,6 +32,7 @@ M = 64                     # marginea din stânga
 LATIME_PANOU = 900         # în dreapta rămân butoanele Reels
 JOS_PANOU = 1450           # sub el stau legenda și butoanele aplicației
 RATA = 48000
+SERIE = 'CE S-A ÎNTÂMPLAT AZI ÎN VÂLCEA'  # același început la fiecare Reel de știri
 
 
 # ---------------------------------------------------------------- text
@@ -246,7 +247,7 @@ def _usurare(x: float) -> float:
 
 def plan(art: dict) -> list[dict]:
     """Scenele: titlul (vizibil din primul cadru), o propoziție, finalul. Durata în secunde."""
-    scene = [{'eticheta': None, 'text': art['headline'], 'titlu': True, 'durata': 3.6}]
+    scene = [{'eticheta': SERIE, 'text': art['headline'], 'titlu': True, 'durata': 3.6}]
     for p in propozitii(art, maxim=1):
         scene.append({'eticheta': None, 'text': p, 'titlu': False, 'durata': min(4.5, durata_text(p))})
     scene.append({'final': True, 'durata': 2.2})
