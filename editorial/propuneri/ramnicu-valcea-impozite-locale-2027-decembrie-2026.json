@@ -1,0 +1,76 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: impozitele pe locuințe și mașini rămân la nivelul din 2026",
+  "dek": "Primarul spune că impozitele pe clădiri, terenuri și autoturisme se mențin în 2027. Unele taxe și tarife locale vor fi indexate cu 7,3%.",
+  "paragraphs": [
+   "Impozitele pe clădiri, terenuri și autoturisme din Râmnicu Vâlcea vor fi menținute în 2027 la nivelul din 2026, fără o majorare suplimentară la nivel local. Anunțul a fost făcut de primarul Mircia Gutău, potrivit Radio România Oltenia-Craiova.",
+   "În schimb, anumite taxe stabilite prin hotărâri ale Consiliului Local vor fi indexate cu 7,3%. Printre ele se numără taxele pentru afișaj și unele tarife sportive.",
+   "Edilul a precizat că administrația a analizat și reducerea unor cote, dar a invocat limitările prevăzute de noile reglementări.",
+   "Sursa spune că anunțul trebuie urmat de publicarea nivelurilor fiscale aplicabile. Acestea nu sunt încă detaliate în articol."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — „Impozitele pe locuințe și autoturisme din Râmnicu Vâlcea rămân la nivelul din 2026”, 22 decembrie",
+    "url": "https://www.radiooltenia.ro/impozitele-pe-locuinte-si-autoturisme-din-ramnicu-valcea-raman-la-nivelul-din-2026/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Impozitele pe clădiri, terenuri și autoturisme din Râmnicu Vâlcea rămân în 2027 la nivelul din 2026, a declarat primarul Mircia Gutău. Unele taxe și tarife locale vor fi indexate cu 7,3%.",
+  "instagram": "Impozitele pe clădiri, terenuri și autoturisme din Râmnicu Vâlcea se mențin în 2027 la nivelul din 2026, a declarat primarul. Taxele pentru afișaj și unele tarife sportive vor fi indexate cu 7,3%. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "e28aff76d4c9",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/impozitele-pe-locuinte-si-autoturisme-din-ramnicu-valcea-raman-la-nivelul-din-2026/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Râmnicu Vâlcea: impozitele pe locuințe și mașini rămân la nivelul din 2026",
+     "problema": "Titlul are sub 50 de caractere (aprox. 76 — de fapt în limită), dar include anul „2026” când e anul curent; ghidul cere fără anul curent. Mai important, afirmă ca fapt decizia, deși e doar o declarație a primarului."
+    },
+    {
+     "fragment": "Primarul spune că impozitele pe clădiri, terenuri și autoturisme se mențin în 2027.",
+     "problema": "Dek-ul este atribuit corect, dar titlul nu mai atribuie afirmația primarului."
+    },
+    {
+     "fragment": "Printre ele se numără taxele pentru afișaj și unele tarife sportive.",
+     "problema": "Sursa spune „inclusiv cele pentru afișaj și unele tarife sportive”; formularea „printre ele” e acceptabilă, dar nu e dovedit că lista e completă. Problemă minoră de nuanță."
+    },
+    {
+     "fragment": "Sursa spune că anunțul trebuie urmat de publicarea nivelurilor fiscale aplicabile. Acestea nu sunt încă detaliate în articol.",
+     "problema": "Formularea „Acestea nu sunt încă detaliate în articol” e ambiguă: nu e clar dacă se referă la articolul sursă sau la acest articol; sursa nu spune că nivelurile nu sunt detaliate, doar că anunțul trebuie urmat de publicare."
+    },
+    {
+     "fragment": "Radio România Oltenia-Craiova",
+     "problema": "Sursa este T2 (presă) și nu există document oficial; articolul numește un ales (primarul) și privește subiect politico-administrativ, deci trebuie să treacă pe la redactor."
+    },
+    {
+     "fragment": "Anunțul a fost făcut de primarul Mircia Gutău, potrivit Radio România Oltenia-Craiova.",
+     "problema": "Sursa spune că primarul „a declarat”; nu precizează unde sau cum a fost făcut anunțul. Numele primarului e din sursă, dar articolul nu citează un document oficial."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele reiese în general din sursă (7,3%, taxe de afișaj și tarife sportive, limitările noilor reglementări), dar sursa este doar presă (T2), iar subiectul privește un ales local și decizii fiscale. Conform ghidului, trece obligatoriu pe la redactor, care să verifice și existența unui document oficial și să corecteze formulările ambigue și titlul."
+  },
+  "scris": "2026-12-22T09:54:54+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Mircia Gutău",
+    "functie": "primarul Râmnicului Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
