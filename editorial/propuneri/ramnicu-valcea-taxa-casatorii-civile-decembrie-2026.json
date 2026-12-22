@@ -1,0 +1,75 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Cununiile civile în weekend costă 2.000 de lei la Râmnicu Vâlcea, spune primarul",
+  "dek": "Potrivit primarului Mircia Gutău, căsătoriile oficiate de luni până vineri, în program, sunt gratuite. Taxele se aplică în weekend și în afara programului.",
+  "paragraphs": [
+   "La Râmnicu Vâlcea, cununiile civile oficiate în weekend costă 2.000 de lei, iar cele din timpul săptămânii, în afara programului de lucru, 1.500 de lei, potrivit Se întâmplă în Vâlcea. Taxele au stârnit discuții în ultimele zile.",
+   "Primarul Mircia Gutău a explicat că oficierea căsătoriilor sâmbăta și duminica presupune mobilizarea personalului și cheltuieli suplimentare. „Eu plătesc angajații dublu, le dau liber, plătesc polițistul local care vine dublu”, a declarat el, referindu-se la cununiile de duminică.",
+   "Potrivit primarului, de luni până vineri, în programul obișnuit, cununia este gratuită. Cei care lucrează în timpul zilei o pot programa și după-amiaza, în programul de lucru, a arătat Gutău. Petrecerea de nuntă poate avea loc în weekend, fără legătură cu data cununiei civile."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre taxa pentru căsătoriile civile",
+    "url": "https://seintamplainvalcea.ro/2026/12/21/primarul-gutau-despre-taxa-de-2-000-de-lei-pentru-casatoriile-civile-ii-descurajez-pe-cei-care-se-casatoresc-de-sapte-ori/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "La Râmnicu Vâlcea, cununia civilă este gratuită de luni până vineri, în program. În weekend taxa este de 2.000 de lei, iar în timpul săptămânii, în afara programului, de 1.500 de lei, a explicat primarul Mircia Gutău.",
+  "instagram": "Cununiile civile din Râmnicu Vâlcea sunt gratuite de luni până vineri, în programul de lucru. În weekend taxa este de 2.000 de lei, iar în afara programului, în timpul săptămânii, de 1.500 de lei. Primarul spune că taxele acoperă cheltuieli suplimentare. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "bff03165723e",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/primarul-gutau-despre-taxa-de-2-000-de-lei-pentru-casatoriile-civile-ii-descurajez-pe-cei-care-se-casatoresc-de-sapte-ori/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Primăria Râmnicu Vâlcea percepe 2.000 de lei pentru cununiile civile oficiate în weekend și 1.500 de lei pentru cele din timpul săptămânii, în afara programului de lucru.",
+     "problema": "Faptul este prezentat ca atare, deși sursa este doar un articol de presă (T2), iar actul prin care au fost stabilite taxele nu este verificat. Conform ghidului, o știre bazată doar pe un alt ziar trebuie să îl citeze explicit și să treacă pe la redactor."
+    },
+    {
+     "fragment": "Oficierea căsătoriilor de luni până vineri, în program, rămâne gratuită.",
+     "problema": "Cuvântul „rămâne” sugerează o situație anterioară care nu apare în sursă. Afirmația este a primarului și ar trebui atribuită."
+    },
+    {
+     "fragment": "Primarul Mircia Gutău a explicat că oficierea căsătoriilor sâmbăta și duminica presupune mobilizarea personalului și cheltuieli suplimentare.",
+     "problema": "Este atribuită corect, dar articolul nu spune că citatul despre plata dublă se referă la duminică, iar sursa nu menționează „polițistul local” ca explicație pentru taxa de 1.500 de lei în timpul săptămânii."
+    },
+    {
+     "fragment": "Întrebat dacă taxele ar putea descuraja căsătoriile, Gutău a spus, în glumă: „Îi descurajez pe cei care se căsătoresc de șapte ori. Să facă o dată și bine.”",
+     "problema": "Citatul este trunchiat: sursa continuă cu „Sau pot să facă și de 100 de ori, dar să o facă de lunea până vinerea”. Sursa spune doar că discuția a avut momente de umor, iar formularea „în glumă” este interpretare. Mai mult, citatul este nepotrivit într-o știre neutră."
+    },
+    {
+     "fragment": "Sursa este un articol de presă. Informațiile nu au fost verificate într-o hotărâre oficială, iar articolul nu precizează actul prin care au fost stabilite taxele.",
+     "problema": "Paragraf meta-editorial în corpul articolului, nepotrivit pentru publicare. Ghidul cere ca știrea să fie scrisă din documentul oficial, iar citarea explicită a sursei să fie în text, nu o notă de acest tip."
+    },
+    {
+     "fragment": "Taxele au stârnit discuții în ultimele zile, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Atribuirea către Se întâmplă în Vâlcea este corectă, dar contrastează cu prima propoziție, prezentată fără atribuire. Corpul are 5 paragrafe, dintre care unul nu este conținut informativ."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Singura sursă este un articol de presă locală (T2), nu un document oficial, iar subiectul privește decizia unei primării și declarațiile primarului. Conform ghidului, articolul trebuie să treacă pe la redactor. Cifrele (2.000 și 1.500 de lei) și declarațiile corespund sursei, dar faptul principal nu este atribuit clar, un citat este trunchiat, iar ultimul paragraf este o notă internă care nu ar trebui publicată."
+  },
+  "scris": "2026-12-21T21:49:45+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Mircia Gutău",
+    "functie": "primarul municipiului Râmnicu Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
