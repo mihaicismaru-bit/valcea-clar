@@ -1,0 +1,76 @@
+{
+ "articol": {
+  "id": "muereasca-impozite-neschimbate-2027-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Muereasca: impozitele pe locuințe, terenuri și mașini nu cresc în 2027, spune primarul",
+  "dek": "Primarul Ion Ungureanu a anunțat că impozitele pe locuințe, terenuri și autoturisme nu vor fi indexate cu rata inflației de 7,3%.",
+  "paragraphs": [
+   "Impozitele pe locuințe, terenuri și autoturisme din comuna Muereasca nu se majorează în 2027, a anunțat primarul Ion Ungureanu, potrivit Se întâmplă în Vâlcea. Ele nu vor fi indexate cu rata inflației de 7,3%.",
+   "Potrivit primarului, decizia a fost adoptată prin hotărâre de Consiliu Local, în concordanță cu prevederile legale. Ion Ungureanu a explicat că, după deciziile recente de la nivel național, administrațiile locale pot decide dacă aplică sau nu majorarea prin indexare.",
+   "Primarul a declarat că a ținut cont de situația economică a populației și de creșterea cheltuielilor gospodăriilor. „Rolul primăriei nu este să pună o presiune suplimentară pe bugetul cetățenilor”, a spus el.",
+   "Potrivit edilului, menținerea taxelor nu schimbă planurile de investiții. Primăria va continua să caute surse de finanțare pentru proiectele comunei."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre impozitele din comuna Muereasca",
+    "url": "https://seintamplainvalcea.ro/2026/12/21/impozitele-pe-locuinte-terenuri-si-autoturisme-raman-neschimbate-in-comuna-muereasca-in-2027/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Impozitele pe locuințe, terenuri și autoturisme rămân neschimbate în comuna Muereasca în 2027, spune primarul Ion Ungureanu. Taxele nu se indexează cu rata inflației de 7,3%.",
+  "instagram": "Muereasca: impozitele pe locuințe, terenuri și autoturisme nu cresc în 2027, a anunțat primarul Ion Ungureanu. Taxele nu se indexează cu rata inflației de 7,3%. Link în bio. #valcea #muereasca"
+ },
+ "redactie": {
+  "element_id": "5da13ede7433",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/impozitele-pe-locuinte-terenuri-si-autoturisme-raman-neschimbate-in-comuna-muereasca-in-2027/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Informațiile provin din presa locală. Textul sursei nu precizează numărul sau data hotărârii Consiliului Local.",
+     "problema": "Paragraf de meta-comentariu despre sursă, nu conținut de știre. Atribuirea către presa locală trebuie făcută explicit în text („potrivit Se întâmplă în Vâlcea”), nu printr-o notă separată."
+    },
+    {
+     "fragment": "Impozitele pe locuințe, terenuri și autoturisme din comuna Muereasca nu se majorează în 2027. Primarul Ion Ungureanu a anunțat că ele nu vor fi indexate cu rata inflației de 7,3%.",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Articolul nu citează explicit ziarul în corp, iar hotărârea Consiliului Local nu a fost verificată."
+    },
+    {
+     "fragment": "Ion Ungureanu a explicat că administrațiile locale pot decide dacă aplică sau nu majorarea prin indexare.",
+     "problema": "Mică denaturare: în sursă contextul este „deciziile recente de la nivel național”, iar articolul omite că acestea sunt cele care au dat posibilitatea administrațiilor locale."
+    },
+    {
+     "fragment": "Primăria Muereasca nu indexează impozitele cu rata inflației de 7,3%.",
+     "problema": "Titlul și dek-ul prezintă ca fapt stabilit decizia, deși singura sursă este declarația primarului relatată de presă; lipsește atribuirea în titlu/dek. Dek-ul spune și „Taxele... rămân la nivelul actual” ca fapt neatribuit."
+    },
+    {
+     "fragment": "Muereasca: impozitele pe locuințe, terenuri și mașini rămân neschimbate în 2027",
+     "problema": "Titlul are sub 50 de caractere? Nu: are ~80, dar folosește „mașini” în loc de „autoturisme” din sursă; diferență minoră de formulare."
+    },
+    {
+     "fragment": "Primarul a declarat că a ținut cont de situația economică a populației",
+     "problema": "Subiect care privește un ales local (primar), deci intră în categoria politică/aleși și trebuie să treacă prin redactor."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol reies în general din sursă (7,3%, 2027, citatul, planurile de investiții). Sursa este însă doar presă locală (T2), iar subiectul privește un primar ales, deci trece obligatoriu pe la redactor. Paragraful final cu meta-comentariu despre sursă trebuie înlocuit cu atribuire explicită în text, iar titlul și dek-ul trebuie atribuite."
+  },
+  "scris": "2026-12-22T05:55:20+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Ion Ungureanu",
+    "functie": "primarul comunei Muereasca",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
