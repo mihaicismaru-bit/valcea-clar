@@ -1,0 +1,57 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-accident-pasajul-hervil-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Râmnicu Vâlcea: accident cu o persoană rănită lângă Pasajul Hervil",
+  "dek": "Două autoturisme s-au ciocnit la intersecția străzilor Matei Basarab și Nicolae Titulescu. Potrivit primelor informații, victima ar avea răni ușoare.",
+  "paragraphs": [
+   "Un accident rutier s-a produs în Râmnicu Vâlcea, la intersecția străzilor Matei Basarab și Nicolae Titulescu, în zona Pasajului Hervil. Au fost implicate două autoturisme, iar o persoană a fost rănită.",
+   "Potrivit primelor informații, citate de Se întâmplă în Vâlcea, victima ar fi suferit răni ușoare. Cauza preliminară ar fi neacordarea priorității de trecere.",
+   "La fața locului au intervenit trei polițiști de la Biroul Rutier și un criminalist, pentru cercetări și stabilirea împrejurărilor exacte ale accidentului."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre accidentul de la Pasajul Hervil",
+    "url": "https://seintamplainvalcea.ro/2026/12/22/foto-accident-rutier-in-ramnicu-valcea-in-zona-pasajului-hervil-o-persoana-a-fost-ranita/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Accident în Râmnicu Vâlcea, la intersecția străzilor Matei Basarab și Nicolae Titulescu, lângă Pasajul Hervil. Două autoturisme au fost implicate, iar o persoană a fost rănită ușor, potrivit primelor informații.",
+  "instagram": "Accident în Râmnicu Vâlcea, în zona Pasajului Hervil. Două autoturisme s-au ciocnit, iar o persoană ar fi suferit răni ușoare. Polițiștii fac cercetări la fața locului. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "44eaf72f8743",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/22/foto-accident-rutier-in-ramnicu-valcea-in-zona-pasajului-hervil-o-persoana-a-fost-ranita/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre accidentul de la Pasajul Hervil",
+     "problema": "Singura sursă este un ziar local (T2), nu un document oficial. Conform ghidului (secțiunile 5 și 6), articolul trebuie să treacă pe la redactor. Data de 22 decembrie nu apare în textul sursei, ci doar în link, iar sursa nu spune că polițiștii sau ISU au confirmat informațiile."
+    },
+    {
+     "fragment": "Cauza preliminară ar fi neacordarea priorității de trecere.",
+     "problema": "Cauza este atribuită doar în paragraful anterior („citate de Se întâmplă în Vâlcea”). În sursă este tot o informație preliminară, formulată cu „ar fi”. Subiectul privește un accident cu persoană rănită, deci este sensibil. Atribuirea ar trebui repetată explicit."
+    },
+    {
+     "fragment": "Un accident rutier s-a produs în Râmnicu Vâlcea, la intersecția străzilor Matei Basarab și Nicolae Titulescu, în zona Pasajului Hervil.",
+     "problema": "Primul paragraf prezintă ca fapt cert detalii luate dintr-un ziar local, fără atribuire. Nu apare nicio atribuire către Poliția Vâlcea sau altă instituție, pentru că sursa nu menționează una."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și detaliile din articol corespund sursei: două autoturisme, o persoană rănită, răni ușoare, cauza preliminară, trei polițiști și un criminalist. Nu sunt persoane private numite și nu există senzaționalism. Sursa este însă doar presă locală (T2), iar subiectul este un accident cu persoană rănită. Ghidul cere ca articolul să treacă pe la redactor, iar atribuirea trebuie întărită."
+  },
+  "scris": "2026-12-22T14:44:18+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
