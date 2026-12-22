@@ -136,6 +136,18 @@ def ruleaza(stare: Path, conturi: list[dict], citeste, descarca=_descarca, acum:
     return noi
 
 
+def arata_tokenul(token: str) -> None:
+    """Ce permisiuni are tokenul și până când e valabil (fără să-l afișeze)."""
+    try:
+        d = graph('GET', 'debug_token', token, input_token=token)['data']
+    except RuntimeError as err:
+        print(f'Token: nu se poate verifica ({err})')
+        return
+    expira = d.get('expires_at')
+    cand = datetime.fromtimestamp(expira, timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if expira else 'nu expiră'
+    print(f'Token {d.get("type")}: valabil până la {cand}; permisiuni: {", ".join(sorted(d.get("scopes") or []))}')
+
+
 def proba(nume: list[str], citeste) -> None:
     for n in nume:
         try:
@@ -168,6 +180,8 @@ def main(argv=None) -> int:
     if not args.proba and not doc['conturi']:
         print('Instagram: niciun cont în editorial/vedete.json.')
         return 0
+    if args.proba:
+        arata_tokenul(token)
     try:
         pagina, _ = deschide_pagina(token)
         ig_id = pagina['instagram_business_account']['id']
