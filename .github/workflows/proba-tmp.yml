@@ -11,4 +11,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: timeout 1000 python3 proba_tmp/descopera.py
+      - run: pip install -q 'anthropic>=2.19,<3' && python3 proba_tmp/descopera.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
