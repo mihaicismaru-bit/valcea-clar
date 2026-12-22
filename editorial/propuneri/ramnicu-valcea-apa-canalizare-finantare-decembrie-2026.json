@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: Primăria cere 30 de milioane de euro pentru apă și canalizare",
+  "dek": "Proiectul include străzi din toate zonele municipiului, inclusiv din Copăcelu. Finanțarea se află în etapa de solicitare.",
+  "paragraphs": [
+   "Primăria Râmnicu Vâlcea solicită o finanțare de aproximativ 30 de milioane de euro pentru modernizarea și extinderea infrastructurii de apă și canalizare. Potrivit primarului Mircia Gutău, documentația include străzi din toate zonele municipiului.",
+   "În cartierul Copăcelu, soluționarea problemei evacuării apelor uzate permite pregătirea intervențiilor în zonă, inclusiv pe strada Apusului.",
+   "Primarul a precizat că investițiile pot fi realizate numai pe străzile înscrise în patrimoniul public al municipiului, nu și pe drumurile private.",
+   "Potrivit sursei, finanțarea se află în etapa de solicitare. Textul nu spune de unde vin banii și nici când ar putea fi luată o decizie."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia Craiova — „Râmnicu Vâlcea solicită 30 de milioane de euro pentru apă și canalizare”, 22 decembrie",
+    "url": "https://www.radiooltenia.ro/ramnicu-valcea-solicita-30-de-milioane-de-euro-pentru-apa-si-canalizare/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Primăria Râmnicu Vâlcea solicită o finanțare de aproximativ 30 de milioane de euro pentru apă și canalizare, cu străzi din toate zonele municipiului. Finanțarea se află în etapa de solicitare, potrivit Radio România Oltenia.",
+  "instagram": "Primăria Râmnicu Vâlcea cere circa 30 de milioane de euro pentru modernizarea și extinderea rețelelor de apă și canalizare. Documentația include străzi din toate zonele municipiului, inclusiv din Copăcelu. Finanțarea este în etapa de solicitare. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "879f11a1b3f2",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/ramnicu-valcea-solicita-30-de-milioane-de-euro-pentru-apa-si-canalizare/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Proiectul include străzi din toate zonele municipiului, inclusiv din Copăcelu.",
+     "problema": "Sursa spune că documentația include străzi din toate zonele municipiului și că în Copăcelu se pregătesc intervenții. Dek-ul nu e susținut strict, dar nu e o eroare de fond. Subtitlul sursei vorbește de „mai multe cartiere”, deci formularea e ușor diferită."
+    },
+    {
+     "fragment": "Primăria cere 30 de milioane de euro",
+     "problema": "Sursa spune „aproximativ 30 de milioane de euro”. Titlul pierde nuanța „aproximativ”. Titlul are 79 de caractere și e în limite."
+    },
+    {
+     "fragment": "Textul nu spune de unde vin banii și nici când ar putea fi luată o decizie.",
+     "problema": "Formularea e acceptabilă ca precizare despre ce nu se știe, dar „Potrivit sursei” e vag. Ghidul cere atribuirea clară, de pildă „potrivit Radio România Oltenia”. Paragraful 4 reia și informația „etapa de solicitare”, deja în dek."
+    },
+    {
+     "fragment": "Radio România Oltenia Craiova",
+     "problema": "Sursa e presă (T2), nu document oficial. Conform ghidului, o știre bazată doar pe un ziar sau un post de radio trebuie citată explicit și trece pe la redactor. Nu există un comunicat oficial al Primăriei."
+    },
+    {
+     "fragment": "În cartierul Copăcelu, soluționarea problemei evacuării apelor uzate permite pregătirea intervențiilor în zonă",
+     "problema": "Formularea reproduce sursa fără atribuire clară. Nu se înțelege cine spune asta (primarul sau autorul textului). Subiectul vizează un politician (primarul Mircia Gutău), deși este o chestiune administrativă."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și faptele reies din sursă și nu sunt inventate. Sursa este însă presă (T2), iar ghidul cere ca astfel de articole să treacă pe la redactor și să citeze explicit publicația. Mai sunt mici imprecizări: „aproximativ” lipsește din titlu, iar atribuirea din corp e vagă („Potrivit sursei”)."
+  },
+  "scris": "2026-12-22T12:56:02+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Mircia Gutău",
+    "functie": "primarul municipiului Râmnicu Vâlcea",
+    "partid": ""
+   }
+  ]
+ },
+ "eveniment": null
+}
