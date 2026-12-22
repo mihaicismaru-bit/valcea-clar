@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-22T07:59:40+02:00",
+  "updated_local": "2026-12-22T11:58:34+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: impozitele pe locuințe și mașini nu cresc în 2027, spune primarul",
+      "dek": "Primarul spune că impozitele pe clădiri, terenuri și autoturisme se mențin în 2027. Unele taxe și tarife locale vor fi indexate cu 7,3%.",
+      "paragraphs": [
+        "Impozitele pe clădiri, terenuri și autoturisme din Râmnicu Vâlcea vor fi menținute în 2027 la nivelul din 2026, fără o majorare suplimentară la nivel local, a declarat primarul Mircia Gutău, potrivit Radio România Oltenia-Craiova.",
+        "În schimb, anumite taxe stabilite prin hotărâri ale Consiliului Local vor fi indexate cu 7,3%, inclusiv cele pentru afișaj și unele tarife sportive.",
+        "Edilul a precizat că administrația a analizat și reducerea unor cote, dar a invocat limitările prevăzute de noile reglementări.",
+        "Nivelurile fiscale aplicabile în 2027 urmează să fie publicate."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Impozitele pe locuințe și autoturisme din Râmnicu Vâlcea rămân la nivelul din 2026”, 22 decembrie",
+          "url": "https://www.radiooltenia.ro/impozitele-pe-locuinte-si-autoturisme-din-ramnicu-valcea-raman-la-nivelul-din-2026/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-impozite-locale-2027-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000086,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-impozite-locale-2027-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T11:58:34+02:00",
+      "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
       "section": "CULTURĂ",
@@ -442,9 +482,9 @@
       "priority": 2000074,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/nicolae-balcescu-incendiu-gospodarie-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-20T11:59:51+02:00",
       "image_cautat": "2026-12-20"
     },
@@ -6749,6 +6789,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
     "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
     "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
@@ -6759,10 +6800,10 @@
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
-    "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
-    "nicolae-balcescu-incendiu-gospodarie-decembrie-2026"
+    "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026"
   ],
   "archive_story_ids": [
+    "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
     "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
     "cernisoara-hora-de-sarbatori-decembrie-2026",
