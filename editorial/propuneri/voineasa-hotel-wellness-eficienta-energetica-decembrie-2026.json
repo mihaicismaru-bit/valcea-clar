@@ -1,0 +1,66 @@
+{
+ "articol": {
+  "id": "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
+  "section": "ECONOMIE",
+  "headline": "Voineasa: hotel wellness și modernizarea energetică a primăriei, cu fonduri europene",
+  "dek": "Două proiecte din comuna Voineasa folosesc finanțare europeană: un hotel wellness de 14,43 milioane de lei și reducerea consumului energetic la sediul primăriei.",
+  "paragraphs": [
+   "Societatea Lenory SRL pregătește construirea unui hotel wellness în comuna Voineasa, prin Programul Regional Sud-Vest Oltenia 2021–2027, potrivit Radio România Oltenia-Craiova. Valoarea totală a proiectului este de 14,43 milioane de lei.",
+   "Din această sumă, aproape 7,4 milioane de lei reprezintă finanțare nerambursabilă. Hotelul va integra servicii de cazare, alimentație și agrement.",
+   "O a doua investiție este derulată de administrația locală și urmărește reducerea consumului energetic al sediului primăriei. Proiectul are o valoare de aproximativ 1,91 milioane de lei, iar finanțarea europeană este de aproape 989.000 de lei.",
+   "Sursa nu precizează termenele de execuție și nici data la care ar putea fi gata cele două investiții."
+  ],
+  "sources": [
+   {
+    "name": "Radio România Oltenia-Craiova — „Investiții europene în turism și eficiență energetică la Voineasa”, 22 decembrie",
+    "url": "https://www.radiooltenia.ro/investitii-europene-in-turism-si-eficienta-energetica-la-voineasa/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "La Voineasa sunt pregătite două investiții cu fonduri europene: un hotel wellness de 14,43 milioane de lei și modernizarea energetică a sediului primăriei, de circa 1,91 milioane de lei.",
+  "instagram": "Voineasa are două proiecte cu finanțare europeană. Un hotel wellness, cu valoare totală de 14,43 milioane de lei, și reducerea consumului energetic la sediul primăriei, de aproximativ 1,91 milioane de lei. Link în bio. #valcea #voineasa"
+ },
+ "redactie": {
+  "element_id": "f1fe20140989",
+  "sursa": "radio-oltenia",
+  "sursa_url": "https://www.radiooltenia.ro/investitii-europene-in-turism-si-eficienta-energetica-la-voineasa/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Voineasa: hotel wellness și modernizarea energetică a primăriei, cu fonduri europene",
+     "problema": "Titlul are 83 de caractere, deci se încadrează în limită, dar nu menționează județul. Nu e o greșeală de fond; e doar o observație minoră."
+    },
+    {
+     "fragment": "Două proiecte din comuna Voineasa folosesc finanțare europeană: un hotel wellness de 14,43 milioane de lei",
+     "problema": "Sursa spune că hotelul este în pregătire („pregătește construirea”), iar proiectul primăriei „beneficiază” de finanțare. „Folosesc finanțare europeană” sugerează că banii sunt deja utilizați. În plus, 14,43 milioane de lei este valoarea totală, din care doar o parte e finanțare europeană, iar dek-ul nu face această distincție."
+    },
+    {
+     "fragment": "Hotelul va integra servicii de cazare, alimentație și agrement.",
+     "problema": "Sursa folosește aceeași formulare, dar articolul o plasează după suma finanțării, ca fapt separat, fără atribuire explicită. Este corect ca informație, însă fraza e despre hotel și în sursă apare la finalul paragrafului despre primărie, deci atribuirea trebuie verificată. Problemă minoră."
+    },
+    {
+     "fragment": "Sursa nu precizează termenele de execuție și nici data la care ar putea fi gata cele două investiții.",
+     "problema": "Este corect, dar articolul nu spune că proiectul hotelului este al unei firme private, iar nu al administrației, și nici nu precizează dacă finanțarea e deja aprobată sau doar solicitată. Sursa nu clarifică acest aspect, iar articolul nu îl semnalează."
+    },
+    {
+     "fragment": "sources: Radio România Oltenia-Craiova, tier T2",
+     "problema": "Singura sursă este presă (T2). Conform ghidului, articolul trebuie să citeze explicit sursa și să treacă pe la redactor. Articolul o citează doar în primul paragraf, nu și pentru al doilea proiect, iar documentul oficial (comunicat sau contract de finanțare) lipsește."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și faptele din articol corespund sursei, dar singura sursă este un site de presă (T2), iar regulile redacției cer ca un asemenea articol să treacă pe la redactor. Dek-ul sugerează că banii europeni sunt deja folosiți, deși sursa vorbește despre un proiect în pregătire și despre finanțare ce „beneficiază”. Atribuirea trebuie corectată pentru ambele proiecte, iar redactorul ar trebui să caute documentul oficial."
+  },
+  "scris": "2026-12-22T09:54:54+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
