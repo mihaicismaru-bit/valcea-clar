@@ -7662,7 +7662,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T17:53:03+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "5da13ede7433",
    "e_stire": true,
@@ -7670,7 +7670,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Hotărâre locală utilă: impozitele din Muereasca rămân neschimbate în 2027. Informație de interes pentru localnici, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/211"
  },
  {
   "id": "564172b03ce7",
@@ -7823,7 +7824,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-21T21:04:23+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "1947298f1a74",
    "e_stire": true,
@@ -7831,7 +7832,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Eveniment din agenda Râmnicu Vâlcea, util pentru cititori; sursă T2, necesită redactor."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/212"
  },
  {
   "id": "57e4dae79c78",
@@ -8065,6 +8067,14 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T05:53:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9002358b4aab",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Listare de eveniment din agenda unui site T2, fără detalii verificabile în text (data e ambiguă, locul nu e precizat). Este mai degrabă promovare decât știre; nu se publică automat."
+  }
  }
 ]
