@@ -2,12 +2,12 @@
  "articol": {
   "id": "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
   "section": "CULTURĂ",
-  "headline": "Râmnicu Vâlcea: concert de Ziua Culturii Naționale, pe 15 ianuarie",
-  "dek": "Corul Euphonia susține un concert vineri, 15 ianuarie, la ora 19:00, la Cinema Geo Saizescu. Intrarea se face pe bază de invitație.",
+  "headline": "Râmnicu Vâlcea: Ziua Culturii Naționale, pe 15 ianuarie 2027",
+  "dek": "Evenimentul Filarmonicii Vâlcea are loc vineri, 15 ianuarie 2027, la ora 19:00, la Cinema Geo Saizescu. Intrarea se face pe bază de invitație.",
   "paragraphs": [
    "Filarmonica Vâlcea anunță evenimentul „Ziua Culturii Naționale”, vineri, 15 ianuarie 2027, de la ora 19:00, la Cinema Geo Saizescu.",
-   "Pe afișul evenimentului apar Corul Euphonia, dirijor Marian Stroe, și Mihaela Mihai, Anca Olteanu și Cătălina Sima. Sursa nu spune ce program va fi interpretat.",
-   "Potrivit Filarmonicii, intrarea se face pe bază de invitație, în limita locurilor disponibile. Sursa nu precizează unde se pot obține invitațiile."
+   "Pe pagina evenimentului sunt anunțați Corul Euphonia, dirijor Marian Stroe, și Mihaela Mihai, Anca Olteanu și Cătălina Sima.",
+   "Potrivit Filarmonicii, intrarea se face pe bază de invitație, în limita locurilor disponibile. Pe pagina evenimentului nu este precizat de unde se pot obține invitațiile."
   ],
   "sources": [
    {
@@ -20,8 +20,8 @@
   "editorial_product": "WEEKEND CLAR"
  },
  "social": {
-  "facebook": "Filarmonica Vâlcea anunță concertul „Ziua Culturii Naționale”, vineri, 15 ianuarie, de la 19:00, la Cinema Geo Saizescu. Cântă Corul Euphonia, iar intrarea se face pe bază de invitație.",
-  "instagram": "Concert de Ziua Culturii Naționale, vineri, 15 ianuarie, ora 19:00, la Cinema Geo Saizescu din Râmnicu Vâlcea. Pe afiș: Corul Euphonia, dirijor Marian Stroe, alături de Mihaela Mihai, Anca Olteanu și Cătălina Sima. Intrarea se face pe bază de invitație, în limita locurilor disponibile. Link în bio. #valcea #ramnicuvalcea"
+  "facebook": "Filarmonica Vâlcea anunță evenimentul „Ziua Culturii Naționale”, vineri, 15 ianuarie 2027, de la 19:00, la Cinema Geo Saizescu. Participă Corul Euphonia, iar intrarea se face pe bază de invitație.",
+  "instagram": "Ziua Culturii Naționale, vineri, 15 ianuarie 2027, ora 19:00, la Cinema Geo Saizescu din Râmnicu Vâlcea. Participă Corul Euphonia, dirijor Marian Stroe, alături de Mihaela Mihai, Anca Olteanu și Cătălina Sima. Intrarea se face pe bază de invitație, în limita locurilor disponibile. Link în bio. #valcea #ramnicuvalcea"
  },
  "redactie": {
   "element_id": "8788eb297348",
@@ -59,7 +59,7 @@
  },
  "eveniment": {
   "titlu": "Ziua Culturii Naționale",
-  "categorie": "Concert",
+  "categorie": "Spectacol",
   "data": "2027-01-15",
   "data_sfarsit": "2027-01-15",
   "ora": "19:00",
