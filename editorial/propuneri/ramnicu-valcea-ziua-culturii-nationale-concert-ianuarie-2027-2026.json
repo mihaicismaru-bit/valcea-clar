@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
+  "section": "CULTURĂ",
+  "headline": "Râmnicu Vâlcea: concert de Ziua Culturii Naționale, pe 15 ianuarie",
+  "dek": "Corul Euphonia susține un concert vineri, 15 ianuarie, la ora 19:00, la Cinema Geo Saizescu. Intrarea se face pe bază de invitație.",
+  "paragraphs": [
+   "Filarmonica Vâlcea anunță evenimentul „Ziua Culturii Naționale”, vineri, 15 ianuarie 2027, de la ora 19:00, la Cinema Geo Saizescu.",
+   "Pe afișul evenimentului apar Corul Euphonia, dirijor Marian Stroe, și Mihaela Mihai, Anca Olteanu și Cătălina Sima. Sursa nu spune ce program va fi interpretat.",
+   "Potrivit Filarmonicii, intrarea se face pe bază de invitație, în limita locurilor disponibile. Sursa nu precizează unde se pot obține invitațiile."
+  ],
+  "sources": [
+   {
+    "name": "Filarmonica Vâlcea — pagina evenimentului „Ziua Culturii Naționale”",
+    "url": "https://filarmonica-valcea.ro/eveniment/ziua-culturii-nationale-2/",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "WEEKEND CLAR"
+ },
+ "social": {
+  "facebook": "Filarmonica Vâlcea anunță concertul „Ziua Culturii Naționale”, vineri, 15 ianuarie, de la 19:00, la Cinema Geo Saizescu. Cântă Corul Euphonia, iar intrarea se face pe bază de invitație.",
+  "instagram": "Concert de Ziua Culturii Naționale, vineri, 15 ianuarie, ora 19:00, la Cinema Geo Saizescu din Râmnicu Vâlcea. Pe afiș: Corul Euphonia, dirijor Marian Stroe, alături de Mihaela Mihai, Anca Olteanu și Cătălina Sima. Intrarea se face pe bază de invitație, în limita locurilor disponibile. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "8788eb297348",
+  "sursa": "filarmonica",
+  "sursa_url": "https://filarmonica-valcea.ro/eveniment/ziua-culturii-nationale-2/",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Corul Euphonia susține un concert vineri, 15 ianuarie, la ora 19:00",
+     "problema": "Sursa nu folosește cuvântul „concert” pentru acest eveniment și nu spune că Corul Euphonia „susține un concert”. Sunt menționate doar numele evenimentului și artiștii de pe afiș. Titlul vorbește tot de „concert”. Sursa are alături un link către „Concert de Anul Nou”, dar nu descrie acest eveniment drept concert."
+    },
+    {
+     "fragment": "Râmnicu Vâlcea: concert de Ziua Culturii Naționale, pe 15 ianuarie",
+     "problema": "Titlul afirmă „concert”, ceea ce nu reiese din sursă. Sursa nu menționează nici orașul Râmnicu Vâlcea pentru eveniment, ci doar „Cinema Geo Saizescu” și Filarmonica Valcea."
+    },
+    {
+     "fragment": "Filarmonica Vâlcea anunță evenimentul „Ziua Culturii Naționale”, vineri, 15 ianuarie 2027",
+     "problema": "Anul 2027 apare în articol, deși ghidul cere omiterea anului când este cel curent. Nu se poate verifica din sursă că e anul curent, deci e o posibilă neconcordanță de stil."
+    },
+    {
+     "fragment": "Pe afișul evenimentului apar Corul Euphonia, dirijor Marian Stroe, și Mihaela Mihai, Anca Olteanu și Cătălina Sima.",
+     "problema": "Sursa nu menționează un „afiș”, ci o listă de nume pe pagina evenimentului. Nu spune nici rolul lui Mihaela Mihai, Anca Olteanu și Cătălina Sima. Formularea e ușor inexactă, dar nu inventează nume."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Datele (15 ianuarie, 19:00, Cinema Geo Saizescu, invitație, nume) corespund sursei. Totuși, articolul prezintă evenimentul drept „concert”, ceea ce sursa nu spune, iar titlul și dek-ul se bazează pe această afirmație. Sunt și mici nepotriviri de formulare („afiș”, anul 2027). Probleme mici, rezolvabile de redactor."
+  },
+  "scris": "2026-12-22T17:55:37+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": {
+  "titlu": "Ziua Culturii Naționale",
+  "categorie": "Concert",
+  "data": "2027-01-15",
+  "data_sfarsit": "2027-01-15",
+  "ora": "19:00",
+  "loc": "Cinema Geo Saizescu",
+  "localitate": "Râmnicu Vâlcea",
+  "pret": "intrare pe bază de invitație",
+  "bilete_url": "",
+  "organizator": "Filarmonica Vâlcea"
+ }
+}
