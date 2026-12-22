@@ -2,9 +2,12 @@
 """Redacția automată VÂLCEA CLAR: din coada colectorului face propuneri de articole.
 
 Pentru fiecare rulare:
+  0. descoperire: o căutare pe web adaugă în coadă știri proaspete din județ (scripts/cautare.py);
   1. triere (Claude Haiku 5.5): ce elemente noi din coadă sunt știri din Vâlcea;
   2. scriere (Claude Sonnet 5.5): citește pagina sau PDF-ul sursă și scrie articolul
      după editorial/stil.md;
+     O pistă din presă (T2) e urmărită întâi până la sursa de bază: pagina oficială din care
+     a pornit știrea. Articolul se scrie din ea, iar presa rămâne pistă;
   3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa;
   4. propunere: editorial/propuneri/<id>.json, pe o ramură proprie, cu un pull request.
      Merge = publicat (scripts/integreaza.py îl mută în content/articles.json).
@@ -31,7 +34,11 @@ from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cautare  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
+SURSE = ROOT / 'editorial' / 'surse.json'
 STIL = ROOT / 'editorial' / 'stil.md'
 PROPUNERI = ROOT / 'editorial' / 'propuneri'
 PAUZA = ROOT / 'sync' / 'pauza'
@@ -280,9 +287,12 @@ class Cost:
         cache_scris = getattr(usage, 'cache_creation_input_tokens', 0) or 0
         cache_citit = getattr(usage, 'cache_read_input_tokens', 0) or 0
         usd = (intrare * pin + cache_scris * pin * 1.25 + cache_citit * pin * 0.1 + iesire * pout) / 1_000_000
+        self.adauga_suma(usd)
+        return usd
+
+    def adauga_suma(self, usd: float) -> None:
         self.rulare += usd
         self.date[self.luna] = round(self.luna_curenta + usd, 6)
-        return usd
 
     def salveaza(self) -> None:
         if self.path:
@@ -326,6 +336,10 @@ ROL_SCRIERE = (
     'Nu adăuga nimic ce nu e în sursă. Dacă sursa nu conține o știre pentru cititorii din Vâlcea, '
     'sau textul e prea sărac ori ilizibil, pune publica=false și explică în motiv_nepublicare. '
     'slug: din cuvinte-cheie, fără diacritice, cu localitatea și luna (ex. horezu-intrerupere-apa-decembrie-2026). '
+    'Dacă textul are o parte marcată SURSA DE BAZĂ, articolul se scrie din ea: faptele, cifrele și declarațiile vin de acolo, '
+    'iar la sources ea e prima, cu T1. PISTA DIN PRESĂ servește doar ca reper; ce apare numai în ea se atribuie explicit '
+    'publicației („potrivit …”) și atunci publicația intră la sources, cu T2. Dacă cele două vorbesc despre fapte diferite, '
+    'ignoră sursa de bază nepotrivită și scrie din pistă, atribuit. '
     'sources: cel puțin sursa primită, cu numele instituției și al documentului și adresa exactă. '
     'facebook: 1–3 propoziții și nimic altceva (linkul se adaugă automat). '
     'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale. '
@@ -444,6 +458,7 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'scris': cand.isoformat(),
             'model': MODEL_SCRIERE,
             'persoane_publice': articol.get('persoane_publice') or [],
+            'surse_de_baza': element.get('baza_citita') or [],
         },
         'eveniment': eveniment_din_articol(articol.get('eveniment')),
     }
@@ -494,6 +509,8 @@ def corp_pr(p: dict) -> str:
     probleme = '\n'.join(f'- „{x["fragment"]}”: {x["problema"]}' for x in v['probleme']) or '- niciuna'
     surse = '\n'.join(f'- [{s["name"]}]({s["url"]}) ({s["tier"]})' for s in a['sources'])
     corp = '\n\n'.join(a['paragraphs'])
+    baza = ', '.join(r.get('surse_de_baza') or []) or (
+        'nu am găsit pagina oficială; de întrebat instituția sau de publicat atribuit' if r['tier'] == 'T2' else r['sursa_url'])
     ev = p.get('eveniment')
     agenda = ''
     if ev:
@@ -522,6 +539,8 @@ _{a['dek']}_
 
 Probleme găsite:
 {probleme}
+
+**Sursa de bază:** {baza}
 
 **Facebook:** {p['social']['facebook']}
 
@@ -606,6 +625,46 @@ def titluri_recente(cate: int = 40) -> list[str]:
     return [a.get('headline', '') for a in lista[:cate] if a.get('headline')]
 
 
+def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str) -> str:
+    """Textul din care se scrie articolul. La o pistă din presă, întâi pagina oficială de la care a pornit.
+
+    Dacă ziarul e blocat temporar, dar sursa de bază se poate citi, scriem direct din ea.
+    """
+    blocat, text = None, e.get('text_sursa') or ''
+    if not text:
+        try:
+            text = descarca_sursa(e['url'])
+            if e_verificare_antirobot(text):
+                raise SursaBlocata('verificare anti-robot')
+        except SursaBlocata as err:
+            blocat, text = err, ''
+            if e['tier'] != 'T2':
+                raise
+    if e['tier'] == 'T2' and e.get('sursa') != 'email' and not e.get('text_sursa'):
+        parti, citite = [], []
+        if 'surse_de_baza' not in e:  # la reîncercare folosim ce am găsit deja
+            try:
+                e['surse_de_baza'] = cautare.sursa_de_baza(redactie.client, redactie.cost, surse, e['text'], text, azi)
+            except Exception as err:  # căutarea e un ajutor: fără ea scriem ca înainte
+                print(f'căutarea sursei de bază a eșuat: {type(err).__name__}: {err}'[:200])
+        for url in e.get('surse_de_baza', []):
+            try:
+                oficial = descarca_sursa(url)
+            except Exception:
+                continue
+            if len(oficial) >= 200 and not e_verificare_antirobot(oficial):
+                parti.append(f'[SURSA DE BAZĂ — {url}]\n{oficial}')
+                citite.append(url)
+        e['baza_citita'] = citite
+        if parti:
+            if text:
+                parti.append(f'[PISTA DIN PRESĂ — {e["sursa_nume"]}, {e["url"]}]\n{text}')
+            return '\n\n'.join(parti)[:MAX_TEXT_SURSA]
+    if blocat:
+        raise blocat
+    return text
+
+
 def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
@@ -623,8 +682,20 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     cand = acum_utc()
     jurnal = []
 
-    # 0. ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
+    surse = citeste_json(SURSE, {}).get('sources', [])
     publicate = urluri_publicate()
+
+    # 0. știri proaspete găsite la căutare, din orice site, nu doar din surse.json
+    try:
+        cunoscute = {_norm_url(e.get('url')) for e in coada} | publicate
+        cunoscute.update(_norm_url(u) for lista in citeste_json(stare / 'vazute.json', {}).values() for u in lista)
+        gasite = cautare.descopera(client, cost, surse, cunoscute, cand, _norm_url)
+        coada.extend(gasite)
+        jurnal.append(f'căutare: {len(gasite)} piste noi')
+    except Exception as err:  # fără căutare, redacția merge pe ce a adus colectorul
+        jurnal.append(f'căutarea de piste a eșuat: {type(err).__name__}: {err}'[:200])
+
+    # ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
     for e in coada:
         if e.get('stare') in ('nou', 'de_scris') and _norm_url(e.get('url')) in publicate:
             e['stare'] = 'deja_publicat'
@@ -654,9 +725,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
         if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
             break
         try:
-            text = e.get('text_sursa') or descarca_sursa(e['url'])
-            if e_verificare_antirobot(text):
-                raise SursaBlocata('verificare anti-robot')
+            text = text_de_lucru(redactie, surse, e, cand.strftime('%d.%m.%Y'))
             if len(text) < 200:
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
             articol = redactie.scrie(e, text, cand.strftime('%d.%m.%Y'))

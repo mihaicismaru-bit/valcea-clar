@@ -98,9 +98,10 @@ class RedactieTests(unittest.TestCase):
         cost = json.loads((self.stare / 'cost.json').read_text())
         self.assertGreater(sum(cost.values()), 0)
         # ghidul de stil e primul bloc de sistem și e marcat pentru cache
-        self.assertIn('cache_control', client.apeluri[0]['system'][0])
-        self.assertEqual(client.apeluri[1]['model'], redactie.MODEL_SCRIERE)
-        self.assertEqual(client.apeluri[1]['fallbacks'], 'default')
+        apeluri = [a for a in client.apeluri if 'system' in a]
+        self.assertIn('cache_control', apeluri[0]['system'][0])
+        self.assertEqual(apeluri[1]['model'], redactie.MODEL_SCRIERE)
+        self.assertEqual(apeluri[1]['fallbacks'], 'default')
 
     def test_verificarea_care_respinge_nu_creeaza_propunere(self):
         client = ClientFals(self._triere, ARTICOL, dict(VERIFICARE, ok=False, recomandare='respinge', motiv='ora greșită'))

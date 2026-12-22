@@ -25,7 +25,7 @@ import urllib.robotparser
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urldefrag, urljoin, urlparse
+from urllib.parse import quote, urldefrag, urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
@@ -100,6 +100,24 @@ def extrage_linkuri(html: str, baza: str, include: str | None = None,
         if url not in rezultat or len(text) > len(rezultat[url]['text']):
             rezultat[url] = {'url': url, 'text': text[:300]}
     return list(rezultat.values())
+
+
+def linkuri_domino(raspuns: str, baza: str) -> list[dict]:
+    """Hotărârile dintr-un registru Domino (?ReadViewEntries&OutputFormat=JSON), ca linkuri.
+
+    Lista publică de pe dm.primariavl.ro se încarcă din JavaScript; varianta JSON a
+    aceleiași liste dă titlul și adresa documentului (în butonul „Deschide”).
+    """
+    rezultat = []
+    for intrare in json.loads(raspuns, strict=False).get('viewentry', []):
+        celule = {c.get('@name'): c for c in intrare.get('entrydata', [])}
+        titlu = ' '.join(celule.get('TitluText', {}).get('text', {}).get('0', '').split())
+        cale = None
+        for c in celule.values():
+            cale = cale or re.search(r"window\.open\('([^']+)'", c.get('text', {}).get('0', ''))
+        if titlu and cale:
+            rezultat.append({'url': urljoin(baza, quote(cale.group(1), safe='/$%')), 'text': titlu[:300]})
+    return rezultat
 
 
 def id_element(url: str) -> str:
@@ -227,7 +245,10 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
                 raise RuntimeError('robots.txt nu permite')
             status, html = descarca(sursa['url'])
             linie['http'] = status
-            linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
+            if sursa.get('canal') == 'domino':
+                linkuri = linkuri_domino(html, sursa['url'])
+            else:
+                linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
             linie['linkuri'] = len(linkuri)
             if not linkuri:
                 raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')

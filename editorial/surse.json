@@ -15,12 +15,13 @@
     {
       "id": "primaria-rmv-hcl",
       "name": "Consiliul Local Râmnicu Vâlcea — hotărâri 2026",
-      "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn?OpenView&Count=500",
+      "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn?ReadViewEntries&OutputFormat=JSON&Count=60",
       "tier": "T1",
       "whitelist": true,
       "area": "Râmnicu Vâlcea",
-      "activ": false,
-      "nota": "Lista de hotărâri se încarcă din JavaScript, deci nu are linkuri în pagină. De citit prin ?ReadViewEntries într-o fază următoare."
+      "activ": true,
+      "nota": "Registrul public al hotărârilor, citit în format JSON. Anul e în adresă: de schimbat în ianuarie (2027).",
+      "canal": "domino"
     },
     {
       "id": "primaria-rmv-autorizatii",
@@ -219,7 +220,8 @@
       "tier": "T2",
       "whitelist": false,
       "area": "regiune",
-      "include": "(?i)(valcea|vâlcea|ramnic|râmnic|horezu|brezoi|dragasani|drăgășani|calimanesti|călimănești|olt)"
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Filtrul vechi conținea „olt”, care se potrivea cu orice adresă radiooltenia.ro; acum trec doar știrile despre Vâlcea."
     },
     {
       "id": "cs-valcea-1924",
@@ -297,7 +299,7 @@
     {
       "id": "primaria-dragasani",
       "name": "Primăria Drăgășani",
-      "url": "https://www.primariadragasani.ro/",
+      "url": "https://www.primariadragasani.ro/informatii-publice/anunturi-publice",
       "tier": "T1",
       "whitelist": true,
       "area": "Drăgășani",
@@ -316,22 +318,22 @@
     {
       "id": "primaria-ocnele-mari",
       "name": "Primăria Ocnele Mari",
-      "url": "https://www.primariaocnelemari.ro/",
+      "url": "https://ocne.ro/",
       "tier": "T1",
       "whitelist": true,
       "area": "Ocnele Mari",
-      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "nota": "Adresa corectă, găsită 22.12.2026. Prima pagină are doar meniuri; anunțurile nu au o listă separată.",
       "activ": false
     },
     {
       "id": "primaria-babeni",
       "name": "Primăria Băbeni",
-      "url": "https://www.primariababeni.ro/",
+      "url": "https://www.orasbabeni.ro/anunturi/",
       "tier": "T1",
       "whitelist": true,
       "area": "Băbeni",
-      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
-      "activ": false
+      "nota": "Adresa corectă, găsită 22.12.2026. Site-ul cere uneori verificare anti-robot; o rulare reușită recuperează.",
+      "activ": true
     },
     {
       "id": "primaria-balcesti",
@@ -366,11 +368,11 @@
     {
       "id": "spital-judetean-valcea",
       "name": "Spitalul Județean de Urgență Vâlcea",
-      "url": "https://www.spitalvalcea.ro/",
+      "url": "https://www.sjv.ro/anunturi/anunturi-utile/",
       "tier": "T1",
       "whitelist": true,
       "area": "Râmnicu Vâlcea",
-      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "nota": "Adresa corectă, găsită 22.12.2026. Site-ul nu acceptă conexiuni din GitHub; bun ca sursă de bază citită de redactor.",
       "activ": false
     },
     {
@@ -410,6 +412,454 @@
       "area": "Județ",
       "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
       "activ": false
+    },
+    {
+      "id": "cj-valcea-la-zi",
+      "name": "Consiliul Județean Vâlcea — ședințe și noutăți",
+      "url": "https://cjvalcea.ro/categorie/consiliul-judetean-la-zi/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "include": "/20\\d\\d/\\d\\d/\\d\\d/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "cj-valcea-anunturi",
+      "name": "Consiliul Județean Vâlcea — anunțuri",
+      "url": "https://cjvalcea.ro/informatii-de-interes-public/anunturi/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "include": "/20\\d\\d/\\d\\d/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "ajofm-comunicate",
+      "name": "AJOFM Vâlcea — comunicate de presă",
+      "url": "https://www.anofm.ro/valcea/categorie/comunicate-de-presa/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "arhiepiscopia-ramnicului",
+      "name": "Arhiepiscopia Râmnicului — știri",
+      "url": "https://arhiepiscopiaramnicului.ro/stiri",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "include": "/stiri/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "scm-stiri",
+      "name": "SCM Râmnicu Vâlcea — știri handbal",
+      "url": "https://scmramnicuvalcea.ro/category/stiri/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "sectiune": "SPORT",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "ajf-valcea",
+      "name": "AJF Vâlcea — fotbal județean",
+      "url": "https://www.frf-ajf.ro/valcea",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "sectiune": "SPORT",
+      "include": "/valcea/stiri/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "salrom-noutati",
+      "name": "Salrom — noutăți (Salina Ocnele Mari, Exploatarea Vâlcea)",
+      "url": "https://www.salrom.ro/noutati/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)|ocnele",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "buila-stiri",
+      "name": "Parcul Național Buila-Vânturarița — știri",
+      "url": "https://www.buila.ro/stiri",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Costești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "iabilet-valcea",
+      "name": "iaBilet — spectacole în Râmnicu Vâlcea",
+      "url": "https://www.iabilet.ro/bilete-ramnicu-valcea/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "include": "/bilete-.*valcea.*-\\d+",
+      "nota": "Adăugată 22.12.2026. Pentru agenda Unde ieșim."
+    },
+    {
+      "id": "agerpres-comunicate",
+      "name": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
+      "url": "https://agerpres.ro/comunicate",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Adăugată 22.12.2026. Aici apar comunicatele Prefecturii și Jandarmeriei Vâlcea, ale căror site-uri nu pot fi citite automat."
+    },
+    {
+      "id": "agerpres-social",
+      "name": "AGERPRES — social, știri din Vâlcea",
+      "url": "https://agerpres.ro/social",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "agerpres-administratie",
+      "name": "AGERPRES — administrație, știri din Vâlcea",
+      "url": "https://agerpres.ro/administratie",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "agerpres-economic",
+      "name": "AGERPRES — economic, știri din Vâlcea",
+      "url": "https://agerpres.ro/economic",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "adevarul-valcea",
+      "name": "Adevărul — Râmnicu Vâlcea",
+      "url": "https://adevarul.ro/stiri-locale/ramnicu-valcea",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "/stiri-locale/ramnicu-valcea/.+",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "digi24-valcea",
+      "name": "Digi24 — eticheta Vâlcea",
+      "url": "https://www.digi24.ro/eticheta/valcea",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "exclude": "/eticheta/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "g4media-valcea",
+      "name": "G4Media — eticheta Vâlcea",
+      "url": "https://www.g4media.ro/tag/valcea",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "protv-valcea",
+      "name": "Știrile ProTV — Vâlcea",
+      "url": "https://stirileprotv.ro/stiri-despre/valcea/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "exclude": "/stiri-despre/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "autostrada-a1",
+      "name": "Economica.net — autostrada Sibiu–Pitești",
+      "url": "https://www.economica.net/tag/autostrada-sibiu-pitesti",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(sibiu.*pite[sș]ti|cornetu|tigveni|boi[tț]a|curtea de arge)",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "curierul-de-valcea",
+      "name": "Curierul de Vâlcea",
+      "url": "https://www.curierul.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. Publică des și avariile Apavil."
+    },
+    {
+      "id": "cronica-valcii",
+      "name": "Cronica Vâlcii",
+      "url": "https://www.cronica-valcii.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "gazeta-de-sud-valcea",
+      "name": "Gazeta de Sud — Vâlcea",
+      "url": "https://www.gds.ro/Local/Valcea/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)/local/",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "valcea24",
+      "name": "Vâlcea 24",
+      "url": "https://valcea24.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "jurnalul-olteniei",
+      "name": "Jurnalul Olteniei — știri din Vâlcea",
+      "url": "https://jurnalulolteniei.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "include": "(?i)(v[aâ]lce|r[aâ]mnicu|horezu|brezoi|dr[aă]g[aă][sș]ani|c[aă]lim[aă]ne[sș]ti|ol[aă]ne[sș]ti|voineasa|valea[ -]oltului|\\bdn[ -]?7\\b)",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "eveniment-valcean",
+      "name": "Eveniment Vâlcean",
+      "url": "https://evenimentvalcean.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează. Foarte activ: circa 10 articole pe zi."
+    },
+    {
+      "id": "gazeta-valceana",
+      "name": "Gazeta Vâlceană",
+      "url": "https://www.gazeta-valceana.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "vocea-valcii",
+      "name": "Vocea Vâlcii",
+      "url": "https://vocea-valcii.ro/",
+      "tier": "T2",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "baile-govora",
+      "name": "Primăria Băile Govora — anunțuri",
+      "url": "https://primaria-baile-govora.ro/anunturi",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Băile Govora",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "voineasa",
+      "name": "Primăria Voineasa — anunțuri",
+      "url": "https://primariavoineasa.ro/anunturi/evenimente-recente/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Voineasa",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "cet-govora",
+      "name": "CET Govora — comunicate",
+      "url": "https://cetgovora.ro/comunicate-de-presa",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "biblioteca-antim-ivireanul",
+      "name": "Biblioteca Județeană Antim Ivireanul — evenimente",
+      "url": "https://www.bjai.ro/evenimente/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "include": "/evenimente/",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "muzeul-judetean",
+      "name": "Muzeul Județean Vâlcea — anunțuri",
+      "url": "https://www.muzee-valcea.ro/inc_anunturi.php",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "camera-de-comert",
+      "name": "Camera de Comerț și Industrie Vâlcea — noutăți",
+      "url": "https://www.ccivl.ro/category/noutati/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "dgaspc-valcea",
+      "name": "DGASPC Vâlcea — comunicate",
+      "url": "https://www.dgaspc-vl.ro/index.php?option=com_content&view=article&id=23&Itemid=24",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează. Subiecte cu copii și persoane vulnerabile: mereu pe la redactor."
+    },
+    {
+      "id": "cs-valcea-site",
+      "name": "CS Vâlcea 1924 — site oficial",
+      "url": "https://www.csvalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "sectiune": "SPORT",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "ape-olt",
+      "name": "Administrația Bazinală de Apă Olt — avertizări hidrologice",
+      "url": "https://olt.rowater.ro/avertizari/avertizari-atentionari-hidrologice-la-nivelul-bh-olt/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "nota": "Adăugată 22.12.2026. La probă a cerut verificare anti-robot, pe care nu o ocolim; o rulare reușită recuperează."
+    },
+    {
+      "id": "comuna-fartatesti",
+      "name": "Primăria Fârtățești",
+      "url": "https://comuna-fartatesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Fârtățești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-fauresti",
+      "name": "Primăria Făurești",
+      "url": "https://comuna-fauresti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Făurești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-tomsani",
+      "name": "Primăria Tomșani",
+      "url": "https://comuna-tomsani.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Tomșani",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-pietrari",
+      "name": "Primăria Pietrari",
+      "url": "https://comunapietrari.ro/blog/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Pietrari",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-stanesti",
+      "name": "Primăria Stănești",
+      "url": "https://comunastanesti.ro/category/anunturi/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Stănești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-madulari",
+      "name": "Primăria Mădulari",
+      "url": "https://primaria-madulari.ro/anunturi/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Mădulari",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-mihaesti",
+      "name": "Primăria Mihăești",
+      "url": "https://primaria-mihaesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Mihăești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-barbatesti",
+      "name": "Primăria Bărbătești",
+      "url": "https://primariabarbatesti.ro/index.php/anunturi",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Bărbătești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-vladesti",
+      "name": "Primăria Vlădești",
+      "url": "https://primariavladesti.ro/category/noutati-de-interes-general/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Vlădești",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "comuna-zatreni",
+      "name": "Primăria Zătreni",
+      "url": "https://primariazatreni.ro/comunicate",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Zătreni",
+      "nota": "Adăugată 22.12.2026."
+    },
+    {
+      "id": "dsvsa-valcea",
+      "name": "DSVSA Vâlcea — comunicate de presă",
+      "url": "https://valcea.dsvsa.ro/comunicare/comunicate-de-presa/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "activ": false,
+      "nota": "Adăugată 22.12.2026. Serverul nu acceptă conexiuni din GitHub. Comunicate săptămânale."
+    },
+    {
+      "id": "jandarmeria-valcea",
+      "name": "Jandarmeria Vâlcea",
+      "url": "https://jandarmeriavalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "activ": false,
+      "nota": "Adăugată 22.12.2026. Serverul nu acceptă conexiuni din GitHub. Comunicatele apar și pe AGERPRES."
     }
   ]
 }
