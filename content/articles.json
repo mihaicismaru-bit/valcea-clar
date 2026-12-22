@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-22T07:58:25+02:00",
+  "updated_local": "2026-12-22T07:59:40+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
+      "section": "CULTURĂ",
+      "headline": "Râmnicu Vâlcea: proiecție „Crăciunul magic al animalelor” la Cinema Geo Săizescu",
+      "dek": "Filmul se vede miercuri, 23 decembrie, de la 17:00, la Cinema Geo Săizescu. Proiecția durează 72 de minute.",
+      "paragraphs": [
+        "Cinema Geo Săizescu din Râmnicu Vâlcea programează miercuri, 23 decembrie, de la 17:00, proiecția „Crăciunul magic al animalelor”.",
+        "Potrivit descrierii din agenda Zile și Nopți, animalele sunt protagonistele unor povești moderne, care călătoresc din Franța în Japonia și în Nordul îndepărtat. Filmul durează 72 de minute.",
+        "Prețul biletului nu este afișat în agendă. Pagina evenimentului are un buton pentru cumpărarea biletelor."
+      ],
+      "sources": [
+        {
+          "name": "Zile și Nopți — agenda Râmnicu Vâlcea, pagina „Crăciunul magic al animalelor”",
+          "url": "https://zilesinopti.ro/evenimente/craciunul-magic-al-animalelor-2/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000085,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T07:59:40+02:00",
+      "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -432,9 +471,9 @@
       "priority": 2000073,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/budesti-cadouri-craciun-copii-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-20T07:57:17+02:00",
       "image_cautat": "2026-12-20"
     },
@@ -6710,6 +6749,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
     "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
     "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
@@ -6720,10 +6760,10 @@
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
-    "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
-    "budesti-cadouri-craciun-copii-decembrie-2026"
+    "nicolae-balcescu-incendiu-gospodarie-decembrie-2026"
   ],
   "archive_story_ids": [
+    "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
     "cernisoara-hora-de-sarbatori-decembrie-2026",
     "calimanesti-agresiune-jandarmi-decembrie-2026",
