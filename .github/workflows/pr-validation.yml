@@ -5,6 +5,7 @@ on:
     # PR-urile redacției (doar editorial/propuneri) sunt verificate la publicare de integrare.yml.
     paths-ignore:
       - 'editorial/propuneri/**'
+      - 'editorial/foto/ig-*.jpg'
 permissions:
   contents: read
 jobs:

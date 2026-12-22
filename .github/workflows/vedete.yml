@@ -1,0 +1,28 @@
+name: Vedete — probă Instagram
+
+# Arată ce conturi din editorial/vedete.json se pot citi cu tokenul Meta. Nu scrie nimic.
+# Colectarea propriu-zisă e un pas din colectare.yml.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'editorial/vedete.json'
+      - 'scripts/vedete.py'
+      - '.github/workflows/vedete.yml'
+
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pillow>=11'
+      - name: Probă
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/vedete.py --proba

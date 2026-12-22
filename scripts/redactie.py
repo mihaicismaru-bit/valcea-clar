@@ -22,6 +22,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import unicodedata
@@ -323,6 +324,8 @@ ROL_SCRIERE = (
     'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
     'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
     'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte. '
+    'Dacă sursa e o postare de pe Instagram, tot ce spune ea e afirmația titularului și se atribuie („a scris pe Instagram”). '
+    'O postare de imagine (urări, felicitări, poze de la eveniment fără informație nouă) nu e știre: publica=false. '
     'eveniment: pentru agenda „Unde ieșim”. exista=true doar dacă articolul anunță un eveniment public viitor '
     'la care cititorii pot merge (concert, spectacol, festival, târg, expoziție, competiție sportivă, colindat, '
     'film), cu data scrisă în sursă. Nu pentru ședințe, consultații, programări, termene sau lucrări. '
@@ -450,6 +453,28 @@ def eveniment_din_articol(ev: dict | None) -> dict | None:
     return {k: (v.strip() if isinstance(v, str) else v) for k, v in ev.items() if k != 'exista'}
 
 
+def ataseaza_foto(propunere: dict, element: dict, stare: Path) -> Path | None:
+    """Leagă la articol fotografia salvată de colector; întoarce fișierul de copiat în repo."""
+    foto = element.get('foto') or {}
+    origine = stare / foto.get('fisier_stare', '')
+    if not foto.get('fisier_stare') or not origine.is_file():
+        return None
+    propunere['articol']['foto'] = {
+        'fisier': f'editorial/foto/{origine.name}', 'credit': foto['credit'],
+        'sursa': foto['sursa'], 'legenda': foto['legenda'],
+    }
+    return origine.resolve()
+
+
+def copiaza_foto(propunere: dict, origine: Path | None) -> Path | None:
+    if not origine:
+        return None
+    tinta = ROOT / propunere['articol']['foto']['fisier']
+    tinta.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(origine, tinta)
+    return tinta
+
+
 def _git(*args: str) -> str:
     return subprocess.run(['git', *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout.strip()
 
@@ -466,6 +491,9 @@ def corp_pr(p: dict) -> str:
         detalii = ' · '.join(x for x in [ev.get('data'), ev.get('ora'), ev.get('loc'), ev.get('localitate'),
                                          ev.get('pret')] if x)
         agenda = f"\n\n**Intră în „Unde ieșim”:** {ev.get('categorie')} — {ev.get('titlu')} ({detalii})"
+    foto = a.get('foto')
+    poza = (f"\n\n**Foto:** `{foto['fisier']}`, credit {foto['credit']}. De verificat înainte de merge: fără copii "
+            'recognoscibili, fără afiș electoral sau poză de promovare a titularului.') if foto else ''
     return f"""**{a['editorial_product']} · {a['section']}**
 
 ### {a['headline']}
@@ -487,7 +515,7 @@ Probleme găsite:
 
 **Facebook:** {p['social']['facebook']}
 
-**Instagram:** {p['social']['instagram']}{agenda}
+**Instagram:** {p['social']['instagram']}{agenda}{poza}
 
 ---
 Merge = articolul se publică pe valceaclar.ro în câteva minute. Close = aruncat. Poți edita textul direct în fișierul `editorial/propuneri/{a['id']}.json` înainte de merge.
@@ -496,7 +524,7 @@ _Scris automat de redacția VÂLCEA CLAR ({r['model']}) din [sursă]({r['sursa_u
 """
 
 
-def deschide_pr(p: dict) -> str:
+def deschide_pr(p: dict, foto: Path | None = None) -> str:
     """Creează o ramură din main cu propunerea și deschide pull request-ul. Întoarce URL-ul."""
     art_id = p['articol']['id']
     ramura = f'redactie/{art_id}'
@@ -507,6 +535,9 @@ def deschide_pr(p: dict) -> str:
     try:
         scrie_json(fisier, p)
         _git('add', str(fisier.relative_to(ROOT)))
+        copie = copiaza_foto(p, foto)
+        if copie:
+            _git('add', str(copie.relative_to(ROOT)))
         _git('commit', '-q', '-m', f'Propunere: {p["articol"]["headline"]}')
         _git('push', '-q', '-f', 'origin', ramura)
         repo = os.environ['GITHUB_REPOSITORY']
@@ -634,11 +665,13 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                 e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'
                 jurnal.append(f'respins ca dublură: {articol["headline"]}')
                 continue
+            foto = ataseaza_foto(propunere, e, stare)
             if fara_pr:
+                copiaza_foto(propunere, foto)
                 scrie_json(PROPUNERI / f'{propunere["articol"]["id"]}.json', propunere)
                 e['pr'] = 'local'
             else:
-                e['pr'] = deschide_pr(propunere)
+                e['pr'] = deschide_pr(propunere, foto)
             e['stare'] = 'propus'
             scrise += 1
             jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')
