@@ -1,0 +1,72 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
+  "section": "CULTURĂ",
+  "headline": "Râmnicu Vâlcea: proiecție „Crăciunul magic al animalelor” la Cinema Geo Saizescu",
+  "dek": "Filmul se vede miercuri, 23 decembrie, de la 17:00, la Cinema Geo Saizescu. Proiecția durează 72 de minute.",
+  "paragraphs": [
+   "Cinema Geo Saizescu din Râmnicu Vâlcea programează miercuri, 23 decembrie, de la 17:00, proiecția „Crăciunul magic al animalelor”.",
+   "Potrivit descrierii din agenda Zile și Nopți, animalele sunt protagonistele unor povești moderne, care călătoresc din Franța în Japonia și în Nordul îndepărtat. Filmul durează 72 de minute.",
+   "Sursa nu precizează prețul biletului. Biletele se cumpără prin linkul „Cumpără bilete” de pe pagina evenimentului."
+  ],
+  "sources": [
+   {
+    "name": "Zile și Nopți — agenda Râmnicu Vâlcea, pagina „Crăciunul magic al animalelor”",
+    "url": "https://zilesinopti.ro/evenimente/craciunul-magic-al-animalelor-2/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Miercuri, 23 decembrie, de la 17:00, Cinema Geo Saizescu din Râmnicu Vâlcea proiectează „Crăciunul magic al animalelor”. Filmul durează 72 de minute.",
+  "instagram": "„Crăciunul magic al animalelor” se vede miercuri, 23 decembrie, de la 17:00, la Cinema Geo Saizescu din Râmnicu Vâlcea. Filmul durează 72 de minute. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "1947298f1a74",
+  "sursa": "zilesinopti-valcea",
+  "sursa_url": "https://zilesinopti.ro/evenimente/craciunul-magic-al-animalelor-2/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Potrivit descrierii din agenda Zile și Nopți, animalele sunt protagonistele unor povești moderne, care călătoresc din Franța în Japonia și în Nordul îndepărtat.",
+     "problema": "Sursa este o pagină de agendă culturală (T2, presă), nu un document oficial sau o sursă T1 de pe lista albă. Conform ghidului, articolele din surse care nu sunt pe lista albă trec obligatoriu pe la redactor."
+    },
+    {
+     "fragment": "Cinema Geo Saizescu din Râmnicu Vâlcea programează miercuri, 23 decembrie, de la 17:00",
+     "problema": "Sursa nu menționează Râmnicu Vâlcea; apare doar „Cinema Geo Saizescu”. Localizarea nu reiese din textul sursei, deși este probabil corectă."
+    },
+    {
+     "fragment": "Biletele se cumpără prin linkul „Cumpără bilete” de pe pagina evenimentului.",
+     "problema": "Sursa conține doar butonul „Cumpără bilete”, fără detalii despre modul de achiziție. Formularea „se cumpără prin link” este o ușoară extrapolare, dar în esență acceptabilă."
+    },
+    {
+     "fragment": "miercuri, 23 decembrie, de la 17:00",
+     "problema": "Sursa indică data 23/12/2026, iar ghidul cere omiterea anului curent. Verificarea anului curent nu poate fi făcută din text; redactorul trebuie să confirme."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Datele principale (titlu, dată, oră, loc, durată) corespund sursei, iar lipsa prețului este menționată explicit. Sursa este însă T2 (agendă online), nu T1 de pe lista albă, așa că articolul trebuie să treacă pe la redactor. Mai există mici nepotriviri: localitatea nu apare în sursă și formularea despre cumpărarea biletelor depășește puțin textul."
+  },
+  "scris": "2026-12-22T05:55:20+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": {
+  "titlu": "Crăciunul magic al animalelor",
+  "categorie": "Film",
+  "data": "2026-12-23",
+  "data_sfarsit": "2026-12-23",
+  "ora": "17:00",
+  "loc": "Cinema Geo Saizescu",
+  "localitate": "Râmnicu Vâlcea",
+  "pret": "",
+  "bilete_url": "",
+  "organizator": ""
+ }
+}
