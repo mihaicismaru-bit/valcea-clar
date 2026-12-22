@@ -1,8 +1,9 @@
 {
- "cand": "2026-12-22T12:56:02+00:00",
- "cost_rulare_usd": 0.0513,
- "cost_luna_usd": 4.8183,
+ "cand": "2026-12-22T14:44:18+00:00",
+ "cost_rulare_usd": 0.095,
+ "cost_luna_usd": 4.9132,
  "jurnal": [
-  "propus: Râmnicu Vâlcea: Primăria cere 30 de milioane de euro pentru apă și canalizare → https://github.com/mihaicismaru-bit/valcea-clar/pull/216"
+  "propus: CET Govora cumpără gaz de pe piața liberă, deși are cotă aprobată → https://github.com/mihaicismaru-bit/valcea-clar/pull/217",
+  "propus: Râmnicu Vâlcea: accident cu o persoană rănită lângă Pasajul Hervil → https://github.com/mihaicismaru-bit/valcea-clar/pull/218"
  ]
 }

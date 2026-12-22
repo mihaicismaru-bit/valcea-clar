@@ -7745,7 +7745,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "8788eb297348",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural local (Ziua Culturii Naționale) anunțat de Filarmonica Vâlcea, sursă T1, nu e acoperit de titlurile publicate."
+  }
  },
  {
   "id": "0f9f6d68499d",
@@ -7757,7 +7765,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0f9f6d68499d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agendă comercială, sursă T2, fără interes editorial de știre."
+  }
  },
  {
   "id": "7a6b39063e0f",
@@ -7769,7 +7785,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7a6b39063e0f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agendă comercială, sursă T2, fără interes editorial de știre."
+  }
  },
  {
   "id": "7262b6fb2f1d",
@@ -7781,7 +7805,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "7262b6fb2f1d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Declarație politică despre CET Govora, subiect doar parțial acoperit de titlurile publicate; trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/217"
  },
  {
   "id": "c69c8474915e",
@@ -7793,7 +7826,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "c69c8474915e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Daruri de Crăciun pentru copii și vârstnici din Orlești și Galicea, eveniment nou, nu se repetă niciun titlu publicat."
+  }
  },
  {
   "id": "eb82b03ae3fd",
@@ -7805,7 +7846,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "eb82b03ae3fd",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Dosar penal într-o persoană cercetată, fără nume; trece obligatoriu pe la redactor."
+  }
  },
  {
   "id": "44eaf72f8743",
@@ -7817,7 +7866,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "44eaf72f8743",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "2",
+   "motiv": "Accident rutier cu o persoană rănită la Pasajul Hervil, afectează traficul din Râmnicu Vâlcea; eveniment nou."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/218"
  },
  {
   "id": "d05b3dd483de",
@@ -7829,7 +7887,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "d05b3dd483de",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Rezultatele controalelor de consum din Vâlcea, util cititorilor, fără sursă oficială directă în text; de verificat."
+  }
  },
  {
   "id": "f128f3361576",
@@ -7841,7 +7907,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f128f3361576",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Avertizare generală despre mesaje frauduloase, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "af9ef6f310ab",
@@ -7853,7 +7927,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "af9ef6f310ab",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Proteste regionale fără mențiune clară a județului Vâlcea în text."
+  }
  },
  {
   "id": "1b1c81135118",
@@ -7865,7 +7947,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1b1c81135118",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Cugir este în județul Alba, nu în Vâlcea."
+  }
  },
  {
   "id": "9953dd809f83",
@@ -7877,7 +7967,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9953dd809f83",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Fenomen astronomic național, fără legătură specifică cu Vâlcea."
+  }
  },
  {
   "id": "51bc07a37286",
@@ -7889,7 +7987,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "51bc07a37286",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Caz politic fără legătură verificată cu județul Vâlcea; persoană numită, nu se publică."
+  }
  },
  {
   "id": "fa8e94e529ba",
@@ -7901,7 +8007,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fa8e94e529ba",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect național despre portofelul digital, fără legătură specifică cu Vâlcea."
+  }
  },
  {
   "id": "808f841c3257",
@@ -7913,7 +8027,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "808f841c3257",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Subiect istoric național, fără legătură specifică cu județul Vâlcea."
+  }
  },
  {
   "id": "ed5c188e8690",
@@ -7925,7 +8047,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ed5c188e8690",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect național despre echipamente NATO anti-dronă în România, fără legătură directă cu județul Vâlcea și fără utilitate locală imediată."
+  }
  },
  {
   "id": "c8a6641cb420",
@@ -7937,6 +8067,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "c8a6641cb420",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Prognoză meteo națională care include și Vâlcea, utilă pentru sărbători; nu e acoperită de titlurile publicate, dar nu e urgentă."
+  }
  }
 ]
