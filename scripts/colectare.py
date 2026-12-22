@@ -132,6 +132,13 @@ def descarca(url: str) -> tuple[int, str]:
         return resp.status, brut.decode(charset, 'replace')
 
 
+def descrie_pagina(html: str) -> str:
+    """Pe scurt, ce pagină am primit când n-are linkuri (de ex. o verificare anti-robot)."""
+    titlu = re.search(r'(?is)<title[^>]*>(.*?)</title>', html)
+    text = ' '.join(re.sub(r'(?is)<(script|style)\b.*?</\1>|<[^>]+>', ' ', html).split())
+    return f'{len(html)} caractere, titlu „{" ".join(titlu.group(1).split())[:60] if titlu else ""}”, text „{text[:80]}”'
+
+
 def _citeste_json(path: Path, implicit):
     try:
         return json.loads(path.read_text(encoding='utf-8'))
@@ -223,7 +230,7 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
             linie['linkuri'] = len(linkuri)
             if not linkuri:
-                raise RuntimeError('niciun link găsit (pagină goală sau generată din JavaScript?)')
+                raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')
             noi = proceseaza_sursa(sursa, linkuri, vazute, acum)
             noi = [e for e in noi if e['id'] not in ids_coada]
             ids_coada.update(e['id'] for e in noi)
@@ -238,7 +245,7 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             linie['http'] = err.code
             linie['eroare'] = f'HTTP {err.code}'
         except Exception as err:  # o sursă căzută nu oprește restul
-            linie['eroare'] = f'{type(err).__name__}: {err}'[:160]
+            linie['eroare'] = f'{type(err).__name__}: {err}'[:300]
         raport.append(linie)
         time.sleep(1)
 

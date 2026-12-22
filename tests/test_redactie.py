@@ -127,6 +127,20 @@ class RedactieTests(unittest.TestCase):
         self.assertIn('refuzat', coada['a1']['motiv'])
         client.beta.messages.create = original
 
+    def test_verificarea_antirobot_amana_articolul_nu_il_pierde(self):
+        blocat = 'Un moment, vă rog…\nLoader\nVă rugăm să așteptați până când cererea dvs. este verificată'
+        triere = {'elemente': [{'id': 'a1', 'e_stire': True, 'din_valcea': True, 'risc': 'serviciu',
+                                'prioritate': '1', 'motiv': ''}]}
+        client = ClientFals(lambda kw: triere, ARTICOL, VERIFICARE)
+        with patch.object(redactie, 'descarca_sursa', return_value=blocat):
+            redactie.ruleaza(self.stare, True, client)
+            coada = json.loads((self.stare / 'coada.json').read_text(encoding='utf-8'))
+            self.assertEqual((coada[0]['stare'], coada[0]['incercari_blocate']), ('de_scris', 1))
+            for _ in range(redactie.MAX_INCERCARI_BLOCATE):
+                redactie.ruleaza(self.stare, True, client)
+        coada = json.loads((self.stare / 'coada.json').read_text(encoding='utf-8'))
+        self.assertEqual(coada[0]['stare'], 'eroare')
+
     def test_subiect_deja_publicat_e_respins_ca_dublura(self):
         client = ClientFals(self._triere, ARTICOL, VERIFICARE)
         with patch.object(redactie, 'iduri_ocupate', return_value={'horezu-apa-oprita-luni-2026'}):
