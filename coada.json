@@ -575,7 +575,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "045ca88f33eb",
    "e_stire": true,
@@ -583,8 +583,7 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Impozitele locale din Slătioara nu cresc în 2027; subiect nou, nu apare în titlurile publicate."
-  },
-  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
+  }
  },
  {
   "id": "f2007f4fe507",
@@ -5546,7 +5545,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "582c44bcaa8f",
    "e_stire": true,
@@ -5554,8 +5553,7 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Repartizarea a doi noi polițiști la Milcoiu și Lăpușata este informație locală utilă; sursă T2, necesită verificare"
-  },
-  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
+  }
  },
  {
   "id": "45d4ce23d996",
