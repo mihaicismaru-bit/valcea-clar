@@ -1,25 +1,5 @@
 [
  {
-  "id": "c3587da3e01c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/prognoza-meteo-16-decembrie-cod-galben-de-ceata-in-localitati-din-oltenia/",
-  "text": "Prognoza meteo – 16 decembrie. Cod galben de ceață în localități din Oltenia",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-16T07:42:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c3587da3e01c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Prognoza regională nu nominalizează Vâlcea; avertizarea este generală pentru Oltenia."
-  }
- },
- {
   "id": "ca4566ce1e3d",
   "sursa": "isu-valcea-comunicate",
   "sursa_nume": "ISU Vâlcea — comunicate de presă",
@@ -8074,5 +8054,17 @@
    "prioritate": "3",
    "motiv": "Subiect național despre Călin Georgescu, fără legătură specifică cu județul Vâlcea."
   }
+ },
+ {
+  "id": "9002358b4aab",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/97-richter-friends-remember-adrian-sinner-rus/",
+  "text": "9.7 RICHTER & FRIENDS – REMEMBER ADRIAN „SINNER” RUS",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-22T05:53:01+00:00",
+  "stare": "nou"
  }
 ]
