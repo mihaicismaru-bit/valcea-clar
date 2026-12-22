@@ -7647,7 +7647,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "879f11a1b3f2",
    "e_stire": true,
@@ -7655,7 +7655,8 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Râmnicu Vâlcea solicită 30 de milioane de euro pentru apă și canalizare; nu acoperă titlul despre sectoarele de drum ale Consiliului Județean."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/216"
  },
  {
   "id": "68b871e4bce2",
@@ -7847,7 +7848,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f33aa459ef46",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Sport național german, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "16c3dbc6d4c0",
@@ -7859,7 +7868,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "16c3dbc6d4c0",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Eveniment cultural din alt oraș (Tărâmul Cerbilor), nu din județul Vâlcea."
+  }
  },
  {
   "id": "a90b7c038174",
@@ -7871,7 +7888,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a90b7c038174",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre internațională despre un artist, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "2ce2f0144dd2",
@@ -7883,7 +7908,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2ce2f0144dd2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Știre de box-office internațional, fără relevanță locală."
+  }
  },
  {
   "id": "b0a2596873a3",
@@ -7895,7 +7928,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b0a2596873a3",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Spectacol la Petroșani, în afara județului Vâlcea."
+  }
  },
  {
   "id": "63ae69031ac6",
@@ -7907,7 +7948,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "63ae69031ac6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Lansare de carte la Sighișoara, fără legătură cu Vâlcea."
+  }
  },
  {
   "id": "fbbcb0965da1",
@@ -7919,7 +7968,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fbbcb0965da1",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Expoziție la Târgoviște, în afara județului Vâlcea."
+  }
  },
  {
   "id": "2fdd0c34c27f",
@@ -7931,7 +7988,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2fdd0c34c27f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "politica",
+   "prioritate": "3",
+   "motiv": "Decizie bugetară națională, fără efect specific asupra Vâlcei."
+  }
  },
  {
   "id": "a0db280075a8",
@@ -7943,7 +8008,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a0db280075a8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Operații la Oradea, fără legătură cu județul Vâlcea."
+  }
  },
  {
   "id": "467c708be61f",
@@ -7955,7 +8028,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "467c708be61f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Barometru național al accesului la tratament, fără component local."
+  }
  },
  {
   "id": "166c862ee8d9",
@@ -7967,7 +8048,15 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "166c862ee8d9",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Centru medical din Timișoara, în afara județului Vâlcea."
+  }
  },
  {
   "id": "cf07f7644256",
@@ -7979,6 +8068,14 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T11:38:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cf07f7644256",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Extindere de secție la Piatra-Neamț, fără legătură cu Vâlcea."
+  }
  }
 ]
