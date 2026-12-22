@@ -1,0 +1,75 @@
+{
+ "articol": {
+  "id": "racovita-pieton-lovit-sofera-retinuta-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Racovița: șoferiță reținută după ce ar fi lovit un pieton pe DN 7",
+  "dek": "O femeie de 40 de ani, cetățean bulgar, a fost reținută 24 de ore. Accidentul s-a produs luni, 21 decembrie, pe DN 7, la Racovița.",
+  "paragraphs": [
+   "Polițiștii rutieri din Vâlcea au reținut pentru 24 de ore o femeie de 40 de ani, cetățean bulgar. Ea ar fi accidentat un pieton pe DN 7 și ar fi părăsit locul accidentului.",
+   "Accidentul s-a produs luni, 21 decembrie, în jurul orei 17:45, în localitatea Racovița. Potrivit polițiștilor, femeia conducea un autoturism dinspre Sibiu spre Râmnicu Vâlcea. Ea ar fi acroșat un bărbat de 42 de ani, care mergea pe partea carosabilă. Bărbatul a fost rănit.",
+   "Șoferița a fost identificată ulterior și testată pentru alcool și substanțe psihoactive. Ambele rezultate au fost negative.",
+   "Polițiștii, sub coordonarea procurorului de caz de la Parchetul de pe lângă Judecătoria Râmnicu Vâlcea, au dispus reținerea. Femeia a fost dusă la Centrul de Reținere și Arestare Preventivă Vâlcea, iar cercetările continuă.",
+   "IPJ Vâlcea precizează că, pe tot parcursul procesului penal, persoana cercetată beneficiază de drepturile procesuale și de prezumția de nevinovăție. Informațiile vin dintr-o sursă de presă și articolul trece pe la redactor."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre șoferița din Bulgaria reținută",
+    "url": "https://seintamplainvalcea.ro/2026/12/22/video-soferita-din-bulgaria-retinuta-la-valcea-a-lovit-un-pieton-pe-valea-oltului-si-a-fugit-de-la-locul-accidentului/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "O femeie de 40 de ani, cetățean bulgar, a fost reținută 24 de ore după ce ar fi lovit un pieton pe DN 7, la Racovița, și ar fi plecat de la locul accidentului. Potrivit IPJ Vâlcea, cercetările continuă, iar persoana cercetată beneficiază de prezumția de nevinovăție.",
+  "instagram": "O șoferiță de 40 de ani, cetățean bulgar, a fost reținută 24 de ore după un accident pe DN 7, la Racovița. Un bărbat de 42 de ani a fost rănit, iar femeia ar fi plecat de la locul faptei. Testele pentru alcool și substanțe au ieșit negative, iar cercetările continuă. Link în bio. #valcea #ramnicuvalcea #racovita"
+ },
+ "redactie": {
+  "element_id": "b9449b4a61b7",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/22/video-soferita-din-bulgaria-retinuta-la-valcea-a-lovit-un-pieton-pe-valea-oltului-si-a-fugit-de-la-locul-accidentului/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Racovița: șoferiță reținută după ce ar fi lovit un pieton pe DN 7",
+     "problema": "Titlul are 66 de caractere, în limită. Subiectul privește o persoană reținută și un accident cu persoană rănită, deci obligatoriu pe la redactor. Sursa este doar presă (T2), nu document oficial."
+    },
+    {
+     "fragment": "Accidentul s-a produs luni, 21 decembrie, pe DN 7, la Racovița.",
+     "problema": "Sursa spune că accidentul a avut loc pe Valea Oltului, în localitatea Racovița. „DN 7” apare doar în text ca drum al accidentului, deci este în regulă. Dek-ul este corect, dar descrie o persoană reținută, ceea ce cere verificare de redactor."
+    },
+    {
+     "fragment": "Informațiile vin dintr-o sursă de presă și articolul trece pe la redactor.",
+     "problema": "Notă internă de flux în corpul articolului, care nu trebuie publicată. Ghidul cere ca sursa să fie citată explicit în text („potrivit Se întâmplă în Vâlcea”), iar textul nu face asta."
+    },
+    {
+     "fragment": "Potrivit polițiștilor, femeia conducea un autoturism dinspre Sibiu spre Râmnicu Vâlcea.",
+     "problema": "Informația vine din articolul de presă care citează poliția, nu dintr-un comunicat IPJ verificat de redacție. Atribuirea către IPJ Vâlcea trebuie făcută prin sursa T2."
+    },
+    {
+     "fragment": "Ea ar fi acroșat un bărbat de 42 de ani, care mergea pe partea carosabilă. Bărbatul a fost rănit.",
+     "problema": "Articolul privește o victimă (rănit) și o persoană cercetată. Deși nu sunt numite, vârsta și detaliile pot contribui la identificare. Subiect sensibil, cu verificare de redactor."
+    },
+    {
+     "fragment": "Șoferița a fost identificată ulterior și testată pentru alcool și substanțe psihoactive. Ambele rezultate au fost negative.",
+     "problema": "Corect față de sursă, dar nu menționează că ar fi plecat de la locul accidentului în acest paragraf (menționat în primul). Este un detaliu sensibil pentru prezumția de nevinovăție."
+    },
+    {
+     "fragment": "IPJ Vâlcea precizează că, pe tot parcursul procesului penal, persoana cercetată beneficiază de drepturile procesuale și de prezumția de nevinovăție.",
+     "problema": "Corect față de sursă. Declarația IPJ este citată prin articolul de presă, nu direct dintr-un comunicat oficial."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol corespund sursei, fără cifre sau nume inventate. Totuși, subiectul privește o persoană reținută și o victimă rănită, iar sursa este presă locală (T2), deci ghidul cere obligatoriu verificare de redactor. Nota internă despre „trece pe la redactor” trebuie scoasă din corp, iar sursa trebuie citată explicit în text."
+  },
+  "scris": "2026-12-22T17:55:37+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
