@@ -7771,7 +7771,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-22T16:46:12+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "ig-22d4eea037",
    "e_stire": true,
@@ -7779,7 +7779,8 @@
    "risc": "serviciu",
    "prioritate": "1",
    "motiv": "Anunț util: meci de Cupa României pe 23 decembrie, ora 19:00, Sala Traian, bilete pe blt.ro; sursă a clubului, sport."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/229"
  },
  {
   "id": "f1ebcf9b80ff",
@@ -8081,6 +8082,131 @@
    "risc": "politica",
    "prioritate": "3",
    "motiv": "Postare Instagram a primarului cu omagiu și urări; nu aduce informație nouă și utilă, deci nu se publică."
+  }
+ },
+ {
+  "id": "659a9e9006dc",
+  "sursa": "cautare",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/administratie/sorin-romcescu-si-echipa-din-primarie-l-au-adus-pe-mos-craciun-in-mijlocul-copiilor-din-slatioara/",
+  "text": "Sorin Romcescu și echipa din Primărie l-au adus pe Moș Crăciun în mijlocul copiilor din Slătioara - Gazeta Vâlceană",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-22T20:00:04+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "659a9e9006dc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Eveniment festiv din Slătioara, cu un primar numit; seamănă cu seriile de cadouri de Crăciun deja publicate (Budești, Cernișoara), fără informație utilă nouă."
+  }
+ },
+ {
+  "id": "d17713ae56f1",
+  "sursa": "cautare",
+  "sursa_nume": "alba24.ro",
+  "url": "https://alba24.ro/restrictii-de-circulatie-pe-valea-oltului-pentru-camioane-in-perioada-24-26-decembrie-de-craciun-2026-ce-trebuie-sa-stie-soferii-1173993.html",
+  "text": "Restricții de circulație pe Valea Oltului pentru camioane în perioada 24–26 decembrie, de Crăciun 2026. Ce trebuie să știe șoferii - Alba24",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-22T20:00:04+00:00",
+  "stare": "propus",
+  "triere": {
+   "id": "d17713ae56f1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pentru camioane pe Valea Oltului, 24–26 decembrie. Afectează șoferii imediat și nu apare în titlurile publicate."
+  },
+  "surse_de_baza": [
+   "https://www.cnadnr.ro/ro/comunicare/comunicate-de-presa/interes-general/restric%C5%A3ii-de-circula%C5%A3ie-%C3%AEn-perioada-24-26-decembrie"
+  ],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/230"
+ },
+ {
+  "id": "7c364a9007f6",
+  "sursa": "cautare",
+  "sursa_nume": "stiri.tractionisti.ro",
+  "url": "https://stiri.tractionisti.ro/2026/12/21/restrictii-camioane-dn7-craciun-2026-valea-oltului/",
+  "text": "Restricții camioane pe DN7 de Crăciun 2026: orele exacte",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-22T20:00:04+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "7c364a9007f6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Același subiect ca id d17713ae56f1 (restricțiile camioanelor pe DN7 de Crăciun); se păstrează doar un articol."
+  }
+ },
+ {
+  "id": "dd6b10e79ccf",
+  "sursa": "cautare",
+  "sursa_nume": "oficiuldestiri.ro",
+  "url": "https://oficiuldestiri.ro/restrictii-valea-oltului-de-craciun-2026-programul-pe-dn7-in-24-25-si-26-decembrie-ce-masini-pot-circula",
+  "text": "Restricții Valea Oltului de Crăciun 2026. Programul pe DN7 în 24, 25 și 26 decembrie. Ce mașini pot circula",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-22T20:00:04+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "dd6b10e79ccf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Același subiect ca id d17713ae56f1 (restricțiile camioanelor pe DN7 de Crăciun); se păstrează doar un articol."
+  }
+ },
+ {
+  "id": "a67af5c79b48",
+  "sursa": "cautare",
+  "sursa_nume": "epitesti.ro",
+  "url": "https://epitesti.ro/evenimente-trafic-2/trafic-complet-blocat-pe-dn7-pitesti-rm-valcea",
+  "text": "Trafic complet blocat pe DN7, Pitești-Rm. Vâlcea!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-22T20:00:04+00:00",
+  "stare": "de_scris",
+  "triere": {
+   "id": "a67af5c79b48",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Trafic blocat pe DN7 între Pitești și Râmnicu Vâlcea, informație de circulație care afectează șoferii azi. Nu apare în titlurile publicate."
+  }
+ },
+ {
+  "id": "8e38aac96c0d",
+  "sursa": "cautare",
+  "sursa_nume": "ramnicuvalceaweek.ro",
+  "url": "https://www.ramnicuvalceaweek.ro/noul-cet-valcea-stadiul-lucrarilor-la-jumatatea-lui-decembrie-2026/",
+  "text": "Noul CET Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-22T20:00:04+00:00",
+  "stare": "de_scris",
+  "triere": {
+   "id": "8e38aac96c0d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Stadiul lucrărilor la Noul CET Vâlcea, la jumătatea lui decembrie. Este un proiect diferit de CET Govora din titlurile publicate, deci nu e deja acoperit."
   }
  }
 ]
