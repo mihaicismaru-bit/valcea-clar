@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-22T16:46:44+02:00",
+  "updated_local": "2026-12-22T19:59:12+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
+      "section": "CULTURĂ",
+      "headline": "Râmnicu Vâlcea: Ziua Culturii Naționale, pe 15 ianuarie 2027",
+      "dek": "Evenimentul Filarmonicii Vâlcea are loc vineri, 15 ianuarie 2027, la ora 19:00, la Cinema Geo Saizescu. Intrarea se face pe bază de invitație.",
+      "paragraphs": [
+        "Filarmonica Vâlcea anunță evenimentul „Ziua Culturii Naționale”, vineri, 15 ianuarie 2027, de la ora 19:00, la Cinema Geo Saizescu.",
+        "Pe pagina evenimentului sunt anunțați Corul Euphonia, dirijor Marian Stroe, și Mihaela Mihai, Anca Olteanu și Cătălina Sima.",
+        "Potrivit Filarmonicii, intrarea se face pe bază de invitație, în limita locurilor disponibile. Pe pagina evenimentului nu este precizat de unde se pot obține invitațiile."
+      ],
+      "sources": [
+        {
+          "name": "Filarmonica Vâlcea — pagina evenimentului „Ziua Culturii Naționale”",
+          "url": "https://filarmonica-valcea.ro/eveniment/ziua-culturii-nationale-2/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026.jpg",
+      "editorial_product": "WEEKEND CLAR",
+      "priority": 2000090,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T19:59:12+02:00",
+      "image_caption": "Foto de context: Parcul Capela, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
       "section": "ENERGIE",
@@ -465,9 +504,9 @@
       "priority": 2000078,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-21T13:10:27+02:00",
       "image_cautat": "2026-12-21"
     },
@@ -6909,6 +6948,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
     "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
@@ -6919,10 +6959,10 @@
     "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
     "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
-    "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
-    "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026"
+    "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026"
   ],
   "archive_story_ids": [
+    "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
     "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
