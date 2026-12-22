@@ -21,6 +21,7 @@ Plafon: nu cheltuiește mai mult de LIMITA_LUNARA_USD pe lună (stare/cost.json)
 from __future__ import annotations
 
 import argparse
+import codecs
 import io
 import json
 import os
@@ -36,9 +37,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cautare  # noqa: E402
+from colectare import _robots_permite  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
+ROBOTS: dict = {}  # robots.txt citite la rularea asta, pe site
 STIL = ROOT / 'editorial' / 'stil.md'
 PROPUNERI = ROOT / 'editorial' / 'propuneri'
 PAUZA = ROOT / 'sync' / 'pauza'
@@ -247,16 +250,32 @@ class SursaBlocata(RuntimeError):
     """Site-ul a răspuns cu o verificare anti-robot. Nu o ocolim; încercăm la rularea următoare."""
 
 
+class SursaInterzisa(RuntimeError):
+    """robots.txt nu permite citirea paginii. Nu mai încercăm."""
+
+
 def e_verificare_antirobot(text: str) -> bool:
     return len(text) < 600 and bool(re.search(r'(?i)un moment, vă rog|one moment, please|just a moment|cererea dvs\. este verificată', text))
 
 
+def charset_din_pagina(date: bytes) -> str:
+    """Codarea declarată în <meta>, pentru serverele care n-o trimit (hotărârile exportate din Word)."""
+    m = re.search(rb'(?i)<meta[^>]+charset=["\']?([\w-]+)', date[:4000])
+    try:
+        return codecs.lookup(m.group(1).decode('ascii')).name if m else 'utf-8'
+    except LookupError:
+        return 'utf-8'
+
+
 def descarca_sursa(url: str) -> str:
+    # adresele găsite la căutare pot fi de pe orice site, deci robots.txt se verifică aici
+    if not _robots_permite(url, ROBOTS):
+        raise SursaInterzisa('robots.txt nu permite')
     req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept-Language': 'ro'})
     with urllib.request.urlopen(req, timeout=40) as resp:
         date = resp.read(15_000_000)
         tip = resp.headers.get_content_type()
-        charset = resp.headers.get_content_charset() or 'utf-8'
+        charset = resp.headers.get_content_charset() or charset_din_pagina(date)
     if tip == 'application/pdf' or date[:5] == b'%PDF-':
         text = pdf_in_text(date)
     else:
@@ -637,7 +656,7 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
             text = descarca_sursa(e['url'])
             if e_verificare_antirobot(text):
                 raise SursaBlocata('verificare anti-robot')
-        except SursaBlocata as err:
+        except (SursaBlocata, SursaInterzisa) as err:
             blocat, text = err, ''
             if e['tier'] != 'T2':
                 raise

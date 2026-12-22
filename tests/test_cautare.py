@@ -109,6 +109,13 @@ class CautareTests(unittest.TestCase):
         with self.assertRaises(redactie.SursaBlocata):
             self._text({}, [of])
 
+    def test_robots_si_codarea_paginii(self):
+        with patch.object(redactie, '_robots_permite', return_value=False), self.assertRaises(redactie.SursaInterzisa):
+            redactie.descarca_sursa('https://a.ro/x')
+        pagina = '<meta http-equiv=Content-Type content="text/html; charset=windows-1250">HOTĂRÂREA'.encode('cp1250')
+        self.assertIn('HOTĂRÂREA', pagina.decode(redactie.charset_din_pagina(pagina)))
+        self.assertEqual(redactie.charset_din_pagina(b'<p>x'), 'utf-8')
+
     def test_fara_sursa_de_baza_ramane_textul_din_presa(self):
         text, _ = self._text({'https://ziar.ro/x': 'pista ' * 60}, [])
         self.assertTrue(text.startswith('pista'))
