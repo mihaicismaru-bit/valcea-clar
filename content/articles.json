@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-22T11:58:34+02:00",
+  "updated_local": "2026-12-22T11:59:18+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
+      "section": "ECONOMIE",
+      "headline": "Voineasa: hotel wellness și primărie modernizată energetic, cu fonduri europene",
+      "dek": "O firmă privată pregătește un hotel wellness de 14,43 milioane de lei, iar primăria vrea să reducă consumul de energie al sediului. Ambele proiecte au și finanțare europeană.",
+      "paragraphs": [
+        "Societatea Lenory SRL pregătește construirea unui hotel wellness în comuna Voineasa, prin Programul Regional Sud-Vest Oltenia 2021–2027, potrivit Radio România Oltenia-Craiova. Valoarea totală a proiectului este de 14,43 milioane de lei.",
+        "Din această sumă, aproape 7,4 milioane de lei reprezintă finanțare nerambursabilă. Hotelul va integra servicii de cazare, alimentație și agrement.",
+        "O a doua investiție este derulată de administrația locală și urmărește reducerea consumului energetic al sediului primăriei. Proiectul are o valoare de aproximativ 1,91 milioane de lei, din care aproape 989.000 de lei reprezintă finanțare europeană, potrivit aceleiași surse.",
+        "Radio România Oltenia-Craiova nu precizează când ar urma să fie gata cele două investiții."
+      ],
+      "sources": [
+        {
+          "name": "Radio România Oltenia-Craiova — „Investiții europene în turism și eficiență energetică la Voineasa”, 22 decembrie",
+          "url": "https://www.radiooltenia.ro/investitii-europene-in-turism-si-eficienta-energetica-la-voineasa/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-voineasa-hotel-wellness-eficienta-energetica-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000087,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/voineasa-hotel-wellness-eficienta-energetica-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-22T11:59:18+02:00",
+      "image_caption": "Foto de context: Voineasa, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Obarsia%20Lotrului%202021.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Obarsia%20Lotrului%202021.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Obarsia_Lotrului_2021.jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -442,9 +482,9 @@
       "priority": 2000075,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-20T11:59:51+02:00",
       "image_caption": "Foto de context: Calea lui Traian, zona Cozia, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
@@ -6789,6 +6829,7 @@
     }
   ],
   "current_story_ids": [
+    "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
     "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
     "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
     "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
@@ -6799,10 +6840,10 @@
     "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
-    "transalpina-permise-retinute-controale-decembrie-2026",
-    "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026"
+    "transalpina-permise-retinute-controale-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
     "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
     "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
