@@ -1,6 +1,13 @@
 {
- "cand": "2026-12-22T19:20:16+00:00",
+ "cand": "2026-12-22T19:50:24+00:00",
  "raport": [
+  {
+   "sursa": "primaria-rmv-hcl",
+   "http": 200,
+   "linkuri": 49,
+   "noi": 0,
+   "eroare": ""
+  },
   {
    "sursa": "primaria-rmv-autorizatii",
    "http": 200,
@@ -137,7 +144,7 @@
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 63,
+   "linkuri": 3,
    "noi": 0,
    "eroare": ""
   },
@@ -156,6 +163,13 @@
    "eroare": ""
   },
   {
+   "sursa": "primaria-babeni",
+   "http": 200,
+   "linkuri": 214,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
    "sursa": "ajofm-valcea",
    "http": 200,
    "linkuri": 152,
@@ -166,6 +180,314 @@
    "sursa": "isj-valcea",
    "http": 200,
    "linkuri": 100,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cj-valcea-la-zi",
+   "http": 200,
+   "linkuri": 11,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cj-valcea-anunturi",
+   "http": 200,
+   "linkuri": 11,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "ajofm-comunicate",
+   "http": 200,
+   "linkuri": 157,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "arhiepiscopia-ramnicului",
+   "http": 200,
+   "linkuri": 4,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "scm-stiri",
+   "http": 200,
+   "linkuri": 25,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "ajf-valcea",
+   "http": 200,
+   "linkuri": 15,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "salrom-noutati",
+   "http": 200,
+   "linkuri": 9,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "buila-stiri",
+   "http": 200,
+   "linkuri": 59,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "iabilet-valcea",
+   "http": 200,
+   "linkuri": 15,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "agerpres-comunicate",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "agerpres-social",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "agerpres-administratie",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "agerpres-economic",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "adevarul-valcea",
+   "http": 200,
+   "linkuri": 34,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "digi24-valcea",
+   "http": 200,
+   "linkuri": 33,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "g4media-valcea",
+   "http": 200,
+   "linkuri": 18,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "protv-valcea",
+   "http": 200,
+   "linkuri": 36,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "autostrada-a1",
+   "http": 200,
+   "linkuri": 27,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "curierul-de-valcea",
+   "http": 200,
+   "linkuri": 312,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cronica-valcii",
+   "http": 200,
+   "linkuri": 131,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "valcea24",
+   "http": 200,
+   "linkuri": 62,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "jurnalul-olteniei",
+   "http": 200,
+   "linkuri": 6,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "eveniment-valcean",
+   "http": 200,
+   "linkuri": 51,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "gazeta-valceana",
+   "http": 200,
+   "linkuri": 61,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "vocea-valcii",
+   "http": 200,
+   "linkuri": 113,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "baile-govora",
+   "http": 200,
+   "linkuri": 108,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "voineasa",
+   "http": 200,
+   "linkuri": 161,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cet-govora",
+   "http": 200,
+   "linkuri": 50,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "biblioteca-antim-ivireanul",
+   "http": 200,
+   "linkuri": 12,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "muzeul-judetean",
+   "http": 200,
+   "linkuri": 193,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "camera-de-comert",
+   "http": 200,
+   "linkuri": 50,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "dgaspc-valcea",
+   "http": 200,
+   "linkuri": 111,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cs-valcea-site",
+   "http": 200,
+   "linkuri": 29,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "ape-olt",
+   "http": 200,
+   "linkuri": 138,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-fartatesti",
+   "http": 200,
+   "linkuri": 135,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-fauresti",
+   "http": 200,
+   "linkuri": 1191,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-tomsani",
+   "http": 200,
+   "linkuri": 127,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-pietrari",
+   "http": 200,
+   "linkuri": 115,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-stanesti",
+   "http": 200,
+   "linkuri": 74,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-madulari",
+   "http": 200,
+   "linkuri": 119,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-mihaesti",
+   "http": 200,
+   "linkuri": 53,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-barbatesti",
+   "http": 200,
+   "linkuri": 338,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-vladesti",
+   "http": 200,
+   "linkuri": 57,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-zatreni",
+   "http": 200,
+   "linkuri": 38,
    "noi": 0,
    "eroare": ""
   }
