@@ -255,6 +255,7 @@ def inlocuieste(stare: Path, token: str, art_id: str) -> int:
         except RuntimeError as err:
             print(f'{retea}: nu s-a putut șterge ({err}); rămâne postarea veche.')
     evidenta['incercari'] = 0
+    (stare / 'carduri' / f'{art_id}.json').unlink(missing_ok=True)  # cardul se desenează din nou
     (stare / 'postate.json').write_text(json.dumps(postate, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return 0
 

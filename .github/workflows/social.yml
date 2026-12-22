@@ -59,6 +59,12 @@ jobs:
           git worktree add -B redactie-stare stare FETCH_HEAD
           git -C stare config user.name 'valcea-clar-bot'
           git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
+      - name: Șterge postările vechi (la cerere)
+        if: steps.verif.outputs.are == 'da' && inputs.inlocuieste != ''
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          ART_ID: ${{ inputs.inlocuieste }}
+        run: python3 scripts/social.py inlocuieste --stare stare --id "$ART_ID"
       - name: Desenează cardurile și le urcă
         if: steps.verif.outputs.are == 'da'
         env:
@@ -67,12 +73,6 @@ jobs:
           set -euo pipefail
           python3 scripts/social.py carduri --stare stare
           bash scripts/salveaza_stare.sh stare "social: carduri"
-      - name: Șterge postările vechi (la cerere)
-        if: steps.verif.outputs.are == 'da' && inputs.inlocuieste != ''
-        env:
-          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-          ART_ID: ${{ inputs.inlocuieste }}
-        run: python3 scripts/social.py inlocuieste --stare stare --id "$ART_ID"
       - name: Postează
         if: steps.verif.outputs.are == 'da'
         env:
