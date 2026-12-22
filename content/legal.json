@@ -13,11 +13,15 @@
   },
   "confidentialitate": {
     "title": "Politica de confidențialitate",
-    "dek": "Cum tratează VÂLCEA CLAR datele cu caracter personal pe valceaclar.ro.",
+    "dek": "Cum tratează VÂLCEA CLAR datele cu caracter personal pe valceaclar.ro și în aplicațiile noastre. Actualizată la 22 decembrie 2026.",
     "sections": [
       ["Date și scop","Putem prelucra date pe care ni le transmiți voluntar și date tehnice strict necesare funcționării și securității site-ului. Nu solicităm date care nu sunt necesare scopului declarat."],
       ["Temei și utilizare","Datele pot fi folosite pentru răspunsuri către cititori și surse, administrarea corecțiilor, securitate, prevenirea abuzurilor și respectarea obligațiilor legale."],
       ["Cookie-uri și statistici","Site-ul nu folosește cookie-uri de analiză, publicitate sau profilare. Pentru a ști câți cititori avem și ce pagini sunt citite folosim Cloudflare Web Analytics, un instrument care nu plasează cookie-uri, nu stochează adresa IP și nu urmărește cititorii de la o vizită la alta; vedem doar cifre agregate (vizite, pagini, țări, tipuri de dispozitive, site-urile de unde vin cititorii). Dacă vom adăuga instrumente care necesită consimțământ, acordul va fi cerut înainte de activare."],
+      ["Surse publice și rețele sociale","Pentru știri citim informații publicate public de instituții și de persoane publice din județul Vâlcea (de exemplu primari, prefect, parlamentari, conducători de partide), inclusiv postări publice de pe paginile lor de Facebook, prin interfețele oficiale Meta. Nu citim profiluri personale, mesaje private, comentarii sau reacții și nu colectăm date despre utilizatorii obișnuiți ai acestor platforme. Păstrăm textul, data și linkul unei postări doar cât e nevoie pentru articol; declarațiile publicate sunt atribuite clar autorului și au link către postarea originală. Nu vindem și nu transmitem aceste date altcuiva."],
+      ["Paginile noastre pe Facebook și Instagram","Aplicația noastră publică știrile VÂLCEA CLAR pe pagina de Facebook și pe contul de Instagram ale publicației. Nu folosește datele celor care ne urmăresc, apreciază sau comentează."],
+      ["Comunicate primite pe e-mail","Comunicatele de presă trimise redacției pot fi publicate, integral sau în parte, ca sursă a articolelor. Numele instituției sau al expeditorului poate apărea; adresa de e-mail a expeditorului nu este publicată."],
+      ["Ștergerea datelor","Dacă vrei să ștergem date care te privesc, inclusiv informații preluate prin aplicațiile Meta, scrie-ne la redactie@valceaclar.ro, cu linkul paginii sau postării în cauză. Răspundem în cel mult 30 de zile și confirmăm ștergerea, cu excepția informațiilor pe care trebuie să le păstrăm prin lege sau care țin de libertatea de exprimare și de informare."],
       ["Furnizori","Putem utiliza furnizori pentru găzduire, e-mail, securitate și distribuție editorială. Credențialele și tokenurile nu sunt publicate în site."],
       ["Drepturile tale","În condițiile GDPR poți avea drepturi de acces, rectificare, ștergere, restricționare, opoziție și portabilitate. Cereri: redactie@valceaclar.ro."],
       ["Contact","Pentru întrebări privind protecția datelor: redactie@valceaclar.ro."]
