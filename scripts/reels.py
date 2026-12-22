@@ -55,6 +55,7 @@ EVENIMENT = re.compile(r'incendi|explozi|accident|agresiun|a murit|deced|arestat
                        r'cutremur|evacuat|blocat|cisternă|autotren', re.I)
 GENERIC = re.compile(r'misiuni în|de misiuni|recomandări|reamintește|bilanț|ședinț|ordine de zi', re.I)
 CHEMARE_IG = 'Urmărește @valceaclar pentru știrile din Vâlcea, pe scurt.'
+PREFIX_SERIE = 'Ce s-a întâmplat azi în Vâlcea · '
 CHEMARE_FB = 'Urmărește pagina Vâlcea Clar pentru știrile din Vâlcea, pe scurt.'
 
 
@@ -143,11 +144,11 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
 
 
 def legenda_facebook(art: dict, credit: str) -> str:
-    return f'{art["facebook"].strip()}' + (f'\n\n{credit}.' if credit else '') + f'\n\n{CHEMARE_FB}'
+    return f'{PREFIX_SERIE}{art["facebook"].strip()}' + (f'\n\n{credit}.' if credit else '') + f'\n\n{CHEMARE_FB}'
 
 
 def legenda_instagram(art: dict, credit: str) -> str:
-    return (f'{art["instagram"].strip()}' + (f'\n\n{credit}.' if credit else '')
+    return (f'{PREFIX_SERIE}{art["instagram"].strip()}' + (f'\n\n{credit}.' if credit else '')
             + f'\n\nArticolul complet pe valceaclar.ro (link în bio). {CHEMARE_IG}')
 
 

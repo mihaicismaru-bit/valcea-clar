@@ -111,7 +111,7 @@ class TestReels(unittest.TestCase):
     def test_legende_cu_credit_fara_link_in_text_fb(self):
         art = articol('a')
         self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'),
-                         f'Text Facebook\n\nFoto: ISU Vâlcea.\n\n{reels.CHEMARE_FB}')
+                         f'{reels.PREFIX_SERIE}Text Facebook\n\nFoto: ISU Vâlcea.\n\n{reels.CHEMARE_FB}')
         self.assertIn('@valceaclar', reels.legenda_instagram(art, ''))
         self.assertIn('link în bio', reels.legenda_instagram(art, ''))
 

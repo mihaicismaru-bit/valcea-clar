@@ -37,6 +37,10 @@ class TestSocial(unittest.TestCase):
         self.stare.mkdir()
         self.patch = mock.patch.object(social, 'SOCIAL', self.social_dir)
         self.patch.start()
+        self.retele = baza / 'retele.json'
+        p = mock.patch.object(social, 'RETELE', self.retele)
+        p.start()
+        self.addCleanup(p.stop)
 
     def tearDown(self):
         self.patch.stop()
@@ -106,6 +110,30 @@ class TestSocial(unittest.TestCase):
         postate = {'gata': {'facebook': 'x', 'instagram': 'y'}, 'epuizat': {'incercari': 3}}
         ids = [a['id'] for a in social.de_postat(postate, datetime.now(timezone.utc))]
         self.assertEqual(ids, ['nou'])
+
+    def test_instagram_foto_oprit(self):
+        self.retele.write_text('{"instagram_foto": false}', encoding='utf-8')
+        self.scrie(articol('a1'))
+        self.scrie(articol('a2'))
+        postate = {'a1': {'facebook': 'x'}}
+        self.assertEqual([a['id'] for a in social.de_postat(postate, datetime.now(timezone.utc))], ['a2'])
+
+        def fals(metoda, cale, token, **p):
+            if cale == 'me/accounts':
+                raise RuntimeError('Graph 400: cod 100/None OAuthException')
+            if cale == 'me':
+                return {'id': 'P1', 'name': 'Vâlcea Clar', 'instagram_business_account': {'id': 'IG1'}}
+            if cale == 'P1/feed':
+                return {'id': 'P1_99'}
+            if cale == 'P1_99/comments':
+                return {'id': 'C99'}
+            raise AssertionError(cale)
+
+        with mock.patch.object(social, 'graph', fals), mock.patch.object(social, 'pagina_live', return_value=True):
+            social.posteaza(self.stare, 'tok', 'o/r')
+        postate = json.loads((self.stare / 'postate.json').read_text())
+        self.assertEqual(postate['a2']['facebook'], 'P1_99')
+        self.assertNotIn('instagram', postate['a2'])
 
     def test_posteaza_fb_si_ig(self):
         self.scrie(articol('a1'))

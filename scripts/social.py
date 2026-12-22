@@ -32,6 +32,9 @@ import social_vizual  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 SOCIAL = ROOT / 'editorial' / 'social'
 PAUZA = ROOT / 'sync' / 'pauza'
+# Rețelele: "instagram_foto": false oprește cardurile foto pe Instagram (acolo merg doar
+# Reels; statisticile din decembrie 2026 au arătat 0 vizualizări la postările foto).
+RETELE = ROOT / 'editorial' / 'retele.json'
 GRAPH = 'https://graph.facebook.com/v26.0'
 USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
 MAX_PE_RULARE = 3
@@ -131,12 +134,17 @@ def posteaza_instagram(ig_id: str, token: str, art: dict, imagine_url: str, aste
 
 # ---------------------------------------------------------------- rulare
 
+def instagram_foto() -> bool:
+    return bool(citeste_json(RETELE, {}).get('instagram_foto', True))
+
+
 def de_postat(postate: dict, acum: datetime) -> list[dict]:
     rezultat = []
+    cu_ig = instagram_foto()
     for f in sorted(SOCIAL.glob('*.json')):
         art = json.loads(f.read_text(encoding='utf-8'))
         evidenta = postate.get(art['id'], {})
-        if evidenta.get('facebook') and evidenta.get('instagram'):
+        if evidenta.get('facebook') and (evidenta.get('instagram') or not cu_ig):
             continue
         if evidenta.get('incercari', 0) >= MAX_INCERCARI:
             continue
@@ -214,7 +222,7 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
             if not evidenta.get('facebook') and art.get('facebook'):
                 evidenta['facebook'] = posteaza_facebook(pagina['id'], token, art, f'{baza}-fb.jpg' if meta else None)
                 print(f'Facebook: {art["headline"]}')
-            if ig_id and not evidenta.get('instagram') and art.get('instagram'):
+            if ig_id and instagram_foto() and not evidenta.get('instagram') and art.get('instagram'):
                 imagine = f'{baza}-ig.jpg' if meta else f'{baza}.jpg'
                 evidenta['instagram'] = posteaza_instagram(ig_id, token, art, imagine)
                 print(f'Instagram: {art["headline"]}')
