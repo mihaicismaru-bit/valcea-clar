@@ -45,6 +45,7 @@ LIMITA_LUNARA_USD = float(os.environ.get('REDACTIE_LIMITA_USD', '45'))
 MAX_ARTICOLE_PE_RULARE = int(os.environ.get('REDACTIE_MAX_ARTICOLE', '2'))
 MAX_TRIERE_PE_RULARE = 60
 MAX_TEXT_SURSA = 40_000
+MAX_INCERCARI_BLOCATE = 8  # două zile, la 4 rulări pe zi
 
 # USD per milion de tokeni: intrare, ieșire. Cache: scriere x1.25, citire x0.1.
 PRETURI = {MODEL_TRIERE: (0.10, 0.50), MODEL_SCRIERE: (2.00, 10.00)}
@@ -233,6 +234,14 @@ def pdf_in_text(date: bytes) -> str:
     reader = PdfReader(io.BytesIO(date))
     return '\n\n'.join(f'[pagina {i}]\n{(pag.extract_text() or "").strip()}'
                        for i, pag in enumerate(reader.pages[:40], 1))
+
+
+class SursaBlocata(RuntimeError):
+    """Site-ul a răspuns cu o verificare anti-robot. Nu o ocolim; încercăm la rularea următoare."""
+
+
+def e_verificare_antirobot(text: str) -> bool:
+    return len(text) < 600 and bool(re.search(r'(?i)un moment, vă rog|one moment, please|just a moment|cererea dvs\. este verificată', text))
 
 
 def descarca_sursa(url: str) -> str:
@@ -646,6 +655,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
             break
         try:
             text = e.get('text_sursa') or descarca_sursa(e['url'])
+            if e_verificare_antirobot(text):
+                raise SursaBlocata('verificare anti-robot')
             if len(text) < 200:
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
             articol = redactie.scrie(e, text, cand.strftime('%d.%m.%Y'))
@@ -676,6 +687,12 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
             e['stare'] = 'propus'
             scrise += 1
             jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')
+        except SursaBlocata as err:
+            e['incercari_blocate'] = e.get('incercari_blocate', 0) + 1
+            if e['incercari_blocate'] >= MAX_INCERCARI_BLOCATE:
+                e['stare'] = 'eroare'
+                e['motiv'] = f'{err}, după {e["incercari_blocate"]} încercări'
+            jurnal.append(f'amânat ({err}, încercarea {e["incercari_blocate"]}): {e["url"]}')
         except Exception as err:  # un element stricat nu oprește rularea
             e['stare'] = 'eroare'
             e['motiv'] = f'{type(err).__name__}: {err}'[:300]
