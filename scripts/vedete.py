@@ -118,7 +118,7 @@ def ruleaza(stare: Path, conturi: list[dict], citeste, descarca=_descarca, acum:
                     (stare / 'vedete' / f'{el["id"]}.jpg').write_bytes(date)
                     el['foto'] = {'fisier_stare': f'vedete/{el["id"]}.jpg', 'credit': foto['credit'],
                                   'sursa': p['permalink'],
-                                  'legenda': f'Fotografie publicată de {cont["nume"]} pe Instagram.'}
+                                  'legenda': f'Imagine publicată de {cont["nume"]} pe Instagram.'}
                 except Exception as err:  # fără poză, textul rămâne bun
                     print(f'@{cont["instagram"]}: fotografia nu s-a descărcat ({type(err).__name__})')
             coada.append(el)
