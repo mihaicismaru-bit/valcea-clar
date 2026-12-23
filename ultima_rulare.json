@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-23T14:14:34+00:00",
+ "cand": "2026-12-23T17:53:00+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -109,8 +109,8 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 37,
-   "noi": 1,
+   "linkuri": 15,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -123,7 +123,7 @@
   {
    "sursa": "cinema-geo-saizescu",
    "http": 200,
-   "linkuri": 3,
+   "linkuri": 2,
    "noi": 0,
    "eroare": ""
   },
@@ -138,14 +138,14 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 1,
+   "noi": 4,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 0,
+   "noi": 12,
    "eroare": ""
   },
   {
@@ -172,9 +172,9 @@
   {
    "sursa": "primaria-babeni",
    "http": 200,
-   "linkuri": 214,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12218 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "ajofm-valcea",
@@ -334,7 +334,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -348,7 +348,7 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -362,7 +362,7 @@
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 113,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
