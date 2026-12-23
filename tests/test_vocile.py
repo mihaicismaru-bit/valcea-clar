@@ -65,6 +65,36 @@ class TestVocile(unittest.TestCase):
             reels.publica_facebook('P', 't', b'v', 'd', '', dormi=lambda s: None)
         self.assertNotIn('v/comments', apeluri)
 
+    def test_starea_necitibila_nu_pierde_reelul(self):
+        citiri = []
+
+        def graph(metoda, cale, token, **kw):
+            if kw.get('upload_phase') == 'start':
+                return {'video_id': 'v', 'upload_url': 'u'}
+            if metoda == 'GET':
+                citiri.append(cale)
+                if len(citiri) == 1:
+                    raise RuntimeError('Graph 400: cod 100/33 GraphMethodException')
+                return {'status': {'video_status': 'ready'}}
+            return {}
+        with mock.patch.object(social, 'graph', side_effect=graph), mock.patch.object(reels, '_rupload'):
+            self.assertEqual(reels.publica_facebook('P', 't', b'v', 'd', '', dormi=lambda s: None), 'v')
+        self.assertEqual(len(citiri), 2)
+
+    def test_id_cunoscut_nu_se_reposteaza(self):
+        self.clip()
+        cale = self.dir / 'x.json'
+        cale.write_text(json.dumps({**json.loads(cale.read_text(encoding='utf-8')), 'facebook_id': 'fb0'}),
+                        encoding='utf-8')
+        pagina = {'id': 'P', 'instagram_business_account': {'id': 'IG'}}
+        with mock.patch.object(social, 'deschide_pagina', return_value=(pagina, 't')), \
+                mock.patch.object(reels, 'publica_facebook') as fb, \
+                mock.patch.object(reels, 'publica_instagram', return_value='ig1'):
+            self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
+        fb.assert_not_called()
+        ev = json.loads((self.stare / 'vocile.json').read_text(encoding='utf-8'))
+        self.assertEqual((ev['x']['facebook'], ev['x']['instagram']), ('fb0', 'ig1'))
+
     def test_clipul_real_e_etichetat(self):
         for f in (Path(__file__).resolve().parents[1] / 'editorial' / 'vocile').glob('*.json'):
             clip = json.loads(f.read_text(encoding='utf-8'))
