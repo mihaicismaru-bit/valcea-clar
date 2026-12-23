@@ -955,3 +955,81 @@ body.theme-editorial-2026{
   .theme-editorial-2026 .article-media{margin:18px -14px}
   .theme-editorial-2026 .article-media .photo-note{padding:0 14px}
 }
+
+/* GHIDUL DE RESTAURANTE — listă cu filtre, fișa localului, notele cititorilor */
+.ghid{max-width:1040px;margin:0 auto}
+.ghid [hidden]{display:none!important}
+.ghid .event-hero{padding:14px 0 16px}
+.ghid .event-hero h1{font-size:clamp(38px,6vw,64px);margin:6px 0 10px}
+.ghid .event-hero p{font-size:18px;margin:0}
+.ghid-ascuns{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ghid-filtre{display:grid;gap:12px}
+.ghid-cauta span{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.ghid input:not([type=radio]),.ghid textarea,.ghid select{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:400 16px/1.4 var(--ui)}
+.ghid-pastile{display:flex;flex-wrap:wrap;gap:8px}
+.ghid-pastile button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 14px/1 var(--ui);cursor:pointer}
+.ghid-pastile button:hover{border-color:var(--ink)}
+.ghid-pastile button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.ghid-antet{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.ghid-numar{margin:0;font-weight:700}
+.ghid-ordine{display:flex;align-items:center;gap:8px;font-size:14px}
+.ghid .ghid-ordine select{width:auto;font-size:14px}
+.ghid-lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+.ghid-card{display:flex;flex-direction:column;padding:20px 0;border-bottom:1px solid var(--line)}
+.ghid-card p{margin:0}
+.ghid-tip{margin:0;color:var(--accent);font-size:13px;font-weight:700}
+.ghid-card h2{margin:3px 0 5px;font:700 24px/1.15 var(--display)}
+.ghid-card h2 a{text-decoration:none}.ghid-card h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ghid-nota{color:var(--muted);font-size:14px}.ghid-nota b{color:var(--ink);font-size:16px}
+.ghid-adresa{color:#4f4b45;font-size:15px}
+.ghid-actiuni{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
+.ghid-actiuni a,.ghid-formular [type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:700 14px/1 var(--ui);text-decoration:none;cursor:pointer}
+.ghid-actiuni a:hover{background:var(--soft)}
+.ghid-actiuni .ghid-suna,.ghid-formular [type=submit]{background:var(--accent);border-color:var(--accent);color:#fff}
+.ghid-actiuni .ghid-suna:hover,.ghid-formular [type=submit]:hover{background:#6f1a26}
+.ghid-formular [type=submit]:disabled{opacity:.55;cursor:default}
+.ghid-gol{padding:28px 0;font:400 19px/1.4 var(--display)}
+.ghid-despre{margin-top:36px;max-width:44em;font-size:15px}.ghid-despre h2{margin:0 0 6px;font:700 24px/1.15 var(--display)}
+.ghid-mic{color:var(--muted);font-size:13px;line-height:1.5}
+.ghid-local{max-width:720px}
+.ghid-local .top-back{margin:0 0 20px}
+.ghid-local h1{margin:4px 0 2px;font:700 clamp(34px,6vw,54px)/1.04 var(--display);letter-spacing:-.03em;overflow-wrap:anywhere}
+.ghid-fisa{margin:26px 0;border-top:2px solid var(--ink)}
+.ghid-fisa>div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.ghid-fisa dt{color:var(--muted);font-size:14px}.ghid-fisa dd{margin:0;font-size:16px}
+.ghid-fisa small{display:block;color:var(--muted);font-size:13px}
+.ghid-recenzii{margin:36px 0}
+.ghid-recenzii>h2{margin:0 0 8px;font:700 28px/1.1 var(--display)}
+.ghid-medie{margin:0 0 8px}.ghid-medie b{font:700 40px/1 var(--display)}
+.ghid-bare{list-style:none;margin:0 0 18px;padding:0;max-width:360px}
+.ghid-bare li{display:grid;grid-template-columns:34px 1fr 28px;gap:10px;align-items:center;font-size:14px;line-height:1.7}
+.ghid-bare li span:last-child{text-align:right;color:var(--muted)}
+.ghid-bara{height:9px;border-radius:5px;background:linear-gradient(var(--accent),var(--accent)) no-repeat 0/var(--plin) 100% var(--soft)}
+.ghid-comentarii article{padding:16px 0;border-top:1px solid var(--line)}
+.ghid-comentarii p{margin:0 0 6px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px}
+.ghid-comentarii .ghid-autor{color:var(--muted);font-size:14px}.ghid-autor [role=img]{color:var(--accent);letter-spacing:.06em}.ghid-autor b{color:var(--ink)}
+.ghid-comentarii .ghid-replica{padding:10px 12px;border-radius:var(--radius);background:var(--soft);font-size:15px}
+.ghid-raport{min-height:32px;padding:0;border:0;background:none;color:var(--muted);font:400 13px/1 var(--ui);text-decoration:underline;cursor:pointer}
+.ghid-formular{display:grid;gap:16px;margin-top:20px;padding:22px;border-radius:var(--radius);background:var(--surface)}
+.ghid-formular h3{margin:0;font:700 22px/1.15 var(--display)}
+.ghid-formular>label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.ghid-formular [type=submit]{justify-self:start;font-size:16px}
+.ghid-formular p{margin:0}
+.ghid-stele{display:flex;margin:0;padding:0;border:0}
+.ghid-stele legend{padding:0;font-size:14px;font-weight:700}
+.ghid-stele label{position:relative;cursor:pointer;font-size:38px;line-height:1.2;padding-right:8px;color:var(--accent)}
+.ghid-stele input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ghid-stele label:has(~ label input:checked),.ghid-stele label:has(input:checked),.ghid-stele:not(:has(input:checked)) label{color:var(--accent)}
+.ghid-stele label:has(input:checked)~label,.ghid-stele:not(:has(input:checked)) label{color:#b9b2a6}
+.ghid-stele label:has(input:focus-visible){outline:3px solid #1a73e8;outline-offset:1px}
+@media(max-width:760px){
+  .ghid-lista{grid-template-columns:1fr}
+  .ghid .local-life-tabs a{min-height:44px;font-size:13px;text-transform:none;padding:6px 14px}
+}
+@media(max-width:620px){
+  .ghid-pastile{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:0 14px}
+  .ghid-pastile::-webkit-scrollbar{display:none}.ghid-pastile button{flex:none}
+  .ghid-fisa>div{grid-template-columns:1fr;gap:2px}
+  .ghid-card .ghid-suna{flex:1}
+  .ghid-formular{padding:18px 14px}
+}

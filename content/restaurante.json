@@ -1,0 +1,2418 @@
+{
+ "schema_version": "1.0",
+ "actualizat": "2026-12-23",
+ "nota": "Ghidul de restaurante. Nume, poziții și adrese: © colaboratorii OpenStreetMap, licența ODbL (openstreetmap.org/copyright), completate din sursele trecute la fiecare telefon. „adresa_aproximativa” = strada cea mai apropiată de punctul de pe hartă. „confirmat” = telefonul apare pe site-ul localului sau într-un ghid public citit la data din „verificat”. Id-ul leagă recenziile de local: nu se schimbă și nu se refolosește.",
+ "localuri": [
+  {
+   "id": "4people-ramnicu-valcea",
+   "nume": "4People",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Luceafărului",
+   "adresa_aproximativa": true,
+   "lat": 45.09744,
+   "lon": 24.3695,
+   "osm": "node/13254124059",
+   "confirmat": false,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Strada Henri Coandă",
+     "adresa_aproximativa": true,
+     "lat": 45.11519,
+     "lon": 24.36398
+    },
+    {
+     "adresa": "Strada General Gheorghe Magheru",
+     "adresa_aproximativa": true,
+     "lat": 45.10189,
+     "lon": 24.36491
+    },
+    {
+     "adresa": "Bulevardul Nicolae Bălcescu",
+     "adresa_aproximativa": true,
+     "lat": 45.10862,
+     "lon": 24.37025
+    }
+   ]
+  },
+  {
+   "id": "aby-stage-bar-ramnicu-valcea",
+   "nume": "Aby Stage Bar",
+   "tipuri": [
+    "pub"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0761312655",
+     "sursa": "OpenStreetMap, 2024",
+     "url": "https://www.openstreetmap.org/node/11941798811"
+    }
+   ],
+   "lat": 45.11515,
+   "lon": 24.36427,
+   "osm": "node/11941798811",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "aristo-horezu",
+   "nume": "Aristo",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0784866119",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13105969621"
+    }
+   ],
+   "program": "07:00-00:00",
+   "lat": 45.14422,
+   "lon": 24.00211,
+   "osm": "node/13105969621",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "bean-belt-bistro-ramnicu-valcea",
+   "nume": "Bean Belt Bistro",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 135",
+   "adresa_aproximativa": false,
+   "confirmat": false,
+   "verificat": "2026-09-24"
+  },
+  {
+   "id": "berlin-doner-ramnicu-valcea",
+   "nume": "Berlin Doner",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Intrarea Demnitatii",
+   "adresa_aproximativa": true,
+   "lat": 45.08794,
+   "lon": 24.36915,
+   "osm": "node/10773017856",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "birtutul-din-padure-blidari",
+   "nume": "Birtuțul din Pădure",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Blidari",
+   "adresa": "DN7",
+   "adresa_aproximativa": true,
+   "lat": 45.06252,
+   "lon": 24.44493,
+   "osm": "node/4705401191",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "bistro-leburger-ramnicu-valcea",
+   "nume": "Bistro LeBurger",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 32",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0725205132",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/413331-2/"
+    }
+   ],
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "blaga-grill-ramnicu-valcea",
+   "nume": "Blaga Grill",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Lucian Blaga 1A",
+   "adresa_aproximativa": false,
+   "program": "08:00-24:00",
+   "lat": 45.09223,
+   "lon": 24.3724,
+   "osm": "node/13252449683",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "bucataria-danielei-ramnicu-valcea",
+   "nume": "Bucătăria Danielei",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Nicolae Bălcescu",
+   "adresa_aproximativa": true,
+   "program": "Mo-Fr 10:30-17:00",
+   "lat": 45.10851,
+   "lon": 24.37499,
+   "osm": "node/13185980495",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "buno-ramnicu-valcea",
+   "nume": "Buno",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu",
+   "adresa_aproximativa": true,
+   "lat": 45.08916,
+   "lon": 24.36978,
+   "osm": "node/14319794434",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "burger-king-ramnicu-valcea",
+   "nume": "Burger King",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu",
+   "adresa_aproximativa": true,
+   "lat": 45.08906,
+   "lon": 24.36973,
+   "osm": "node/13596420369",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "burger-pizza-at-cheers-ramnicu-valcea",
+   "nume": "Burger & Pizza At Cheers",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Știrbei Vodă",
+   "adresa_aproximativa": true,
+   "lat": 45.10514,
+   "lon": 24.34924,
+   "osm": "node/10862737399",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "cabana-cozia-salatrucel",
+   "nume": "Cabana Cozia",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Sălătrucel",
+   "adresa_aproximativa": false,
+   "site": "https://www.cabana-cozia.ro/",
+   "lat": 45.319,
+   "lon": 24.33807,
+   "osm": "way/420449276",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "cartofisserie-ramnicu-valcea",
+   "nume": "Cartofisserie",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ferdinand 38A",
+   "adresa_aproximativa": false,
+   "lat": 45.11182,
+   "lon": 24.38339,
+   "osm": "node/12291747299",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "casa-veche-ramnicu-valcea",
+   "nume": "Casa Veche",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Știrbei Vodă 160-162",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0747875045",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/"
+    },
+    {
+     "numar": "0350418155",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/"
+    }
+   ],
+   "lat": 45.10574,
+   "lon": 24.34738,
+   "osm": "node/10862786897",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "chongqing-garden-ramnicu-valcea",
+   "nume": "Chongqing Garden",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Nicolae Bălcescu",
+   "adresa_aproximativa": true,
+   "program": "Mo-Su 10:30-22:00",
+   "lat": 45.10914,
+   "lon": 24.36395,
+   "osm": "node/13155707386",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "club-winners-ramnicu-valcea",
+   "nume": "Club Winners",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Dacia 17",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0735125544",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/10725136397"
+    }
+   ],
+   "site": "https://clubwinners.ro",
+   "program": "08:00-24:00",
+   "lat": 45.09855,
+   "lon": 24.36835,
+   "osm": "node/10725136397",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "coziana-calimanesti-caciulata",
+   "nume": "Coziana",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Strada Teilor",
+   "adresa_aproximativa": true,
+   "lat": 45.26787,
+   "lon": 24.3182,
+   "osm": "way/271886433",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "crystal-palace-ramnicu-valcea",
+   "nume": "Crystal Palace",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Râureni",
+   "adresa_aproximativa": false,
+   "lat": 45.0692,
+   "lon": 24.34258,
+   "osm": "node/6010978291",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "d-amici-ramnicu-valcea",
+   "nume": "D'Amici",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Regina Maria 5",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0350420777",
+     "sursa": "site-ul localului",
+     "url": "https://www.damici.ro/ristorante-damici/"
+    },
+    {
+     "numar": "0726416679",
+     "sursa": "site-ul localului",
+     "url": "https://www.damici.ro/ristorante-damici/"
+    },
+    {
+     "numar": "0771130955",
+     "sursa": "site-ul localului",
+     "url": "https://www.damici.ro/ristorante-damici/"
+    }
+   ],
+   "site": "https://www.damici.ro/ristorante-damici/",
+   "lat": 45.10315,
+   "lon": 24.36646,
+   "osm": "node/4423759090",
+   "confirmat": true,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Calea București",
+     "adresa_aproximativa": true,
+     "lat": 45.11353,
+     "lon": 24.38601
+    }
+   ]
+  },
+  {
+   "id": "dabo-doner-ramnicu-valcea",
+   "nume": "Dabo Doner",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tineretului",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0759177177",
+     "sursa": "OpenStreetMap, 2025",
+     "url": "https://www.openstreetmap.org/node/13254124078"
+    }
+   ],
+   "site": "https://dabodoner.ro",
+   "program": "11:00-23:00",
+   "lat": 45.09604,
+   "lon": 24.37266,
+   "osm": "node/13254124078",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "dada-calimanesti-caciulata",
+   "nume": "Dada",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "DN7",
+   "adresa_aproximativa": true,
+   "site": "https://www.facebook.com/DADA.Restaurant.Pensiune",
+   "lat": 45.27818,
+   "lon": 24.30636,
+   "osm": "way/858629597",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "dada-terasa-de-vara-calimanesti-caciulata",
+   "nume": "Dada, terasa de vară",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Calea lui Traian",
+   "adresa_aproximativa": true,
+   "lat": 45.26719,
+   "lon": 24.31815,
+   "osm": "node/4720457722",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "delice-dragasani",
+   "nume": "Delice",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Decebal",
+   "adresa_aproximativa": true,
+   "program": "Mo-Su 07:00-19:30",
+   "lat": 44.65697,
+   "lon": 24.26516,
+   "osm": "way/221198175",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "dine-wine-dragasani",
+   "nume": "Dine & Wine",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Regele Carol 21",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0743553032",
+     "sursa": "OpenStreetMap, 2023",
+     "url": "https://www.openstreetmap.org/node/11177395891"
+    }
+   ],
+   "program": "Mo-Th 10:30-22:30, Fr-Sa 10:30-23:30",
+   "lat": 44.65999,
+   "lon": 24.26319,
+   "osm": "node/11177395891",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "domino-s-ramnicu-valcea",
+   "nume": "Domino's",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Luceafărului",
+   "adresa_aproximativa": true,
+   "lat": 45.09819,
+   "lon": 24.36884,
+   "osm": "node/9958792864",
+   "confirmat": false,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Calea lui Traian",
+     "adresa_aproximativa": true,
+     "lat": 45.12756,
+     "lon": 24.36295
+    }
+   ]
+  },
+  {
+   "id": "elite-iskender-kebab-dragasani",
+   "nume": "Elite Iskender Kebab",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Tudor Vladimirescu 450",
+   "adresa_aproximativa": false,
+   "lat": 44.65635,
+   "lon": 24.26392,
+   "osm": "node/12111031836",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "epoque-ramnicu-valcea",
+   "nume": "Epoque",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada General Gheorghe Magheru",
+   "adresa_aproximativa": true,
+   "program": "Mo-Th 08:30-17:30; Fr 08:30-22:30; Sa 10:00-22:30; Su off",
+   "lat": 45.10674,
+   "lon": 24.36676,
+   "osm": "node/3578366440",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "fast-food-grill-voineasa",
+   "nume": "Fast Food Grill",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Voineasa",
+   "adresa_aproximativa": false,
+   "lat": 45.40074,
+   "lon": 23.695,
+   "osm": "way/1242745047",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "for-you-balcesti",
+   "nume": "For You",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Bălcești",
+   "adresa": "Strada Petrache Poenaru",
+   "adresa_aproximativa": true,
+   "lat": 44.61817,
+   "lon": 23.93958,
+   "osm": "node/13343004299",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "fryday-ramnicu-valcea",
+   "nume": "Fryday",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian",
+   "adresa_aproximativa": true,
+   "lat": 45.12613,
+   "lon": 24.36453,
+   "osm": "way/1549087859",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "gallo-nero-ramnicu-valcea",
+   "nume": "Gallo Nero",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tudor Vladimirescu 3",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0350419719",
+     "sursa": "site-ul localului",
+     "url": "https://gallo-nero.ro"
+    },
+    {
+     "numar": "0770419419",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/4718544795"
+    }
+   ],
+   "site": "https://gallo-nero.ro",
+   "program": "Mo-Sa 08:00-24:00; Su 10:00-24:00",
+   "lat": 45.10511,
+   "lon": 24.36517,
+   "osm": "node/4718544795",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "gyros-time-ramnicu-valcea",
+   "nume": "Gyros Time",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Matei Basarab 4",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0760032266",
+     "sursa": "site-ul localului",
+     "url": "https://gyros-time.ro"
+    }
+   ],
+   "site": "https://gyros-time.ro",
+   "program": "11:00-24:00",
+   "lat": 45.11417,
+   "lon": 24.36437,
+   "osm": "node/11055324138",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "hanul-haiducilor-ramnicu-valcea",
+   "nume": "Hanul Haiducilor",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 1",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0741242347",
+     "sursa": "site-ul localului",
+     "url": "https://www.hanulhaiducilor-munteni.ro"
+    },
+    {
+     "numar": "0250717956",
+     "sursa": "site-ul localului",
+     "url": "https://www.hanulhaiducilor-munteni.ro"
+    }
+   ],
+   "site": "https://www.hanulhaiducilor-munteni.ro",
+   "program": "09:00-23:00",
+   "lat": 45.11121,
+   "lon": 24.36298,
+   "osm": "node/1341258747",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "hanul-horezu-horezu",
+   "nume": "Hanul Horezu",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Căpitan Maldăr",
+   "adresa_aproximativa": true,
+   "lat": 45.1453,
+   "lon": 23.99405,
+   "osm": "node/4997948878",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "hanul-marioarei-firesti",
+   "nume": "Hanul Mărioarei",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Firești",
+   "adresa": "Strada Principală",
+   "adresa_aproximativa": false,
+   "lat": 45.10491,
+   "lon": 24.20148,
+   "osm": "way/1427103647",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "happy-garden-pub-horezu",
+   "nume": "Happy Garden Pub",
+   "tipuri": [
+    "restaurant",
+    "pizza",
+    "pub"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Vasile Alecsandri",
+   "adresa_aproximativa": true,
+   "lat": 45.14489,
+   "lon": 23.98911,
+   "osm": "node/14162036806",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "hesburger-ramnicu-valcea",
+   "nume": "Hesburger",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ferdinand 38A",
+   "adresa_aproximativa": false,
+   "lat": 45.11195,
+   "lon": 24.38329,
+   "osm": "node/12021319369",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "hotel-horezu-horezu",
+   "nume": "Hotel Horezu",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Căpitan Maldăr 2",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0250861040",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/way/120059926"
+    }
+   ],
+   "lat": 45.14506,
+   "lon": 23.99405,
+   "osm": "way/120059926",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "intim-balcesti",
+   "nume": "Intim",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Bălcești",
+   "adresa": "Strada Ecaterina Teodoroiu",
+   "adresa_aproximativa": true,
+   "lat": 44.61682,
+   "lon": 23.94029,
+   "osm": "node/13343004302",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "iskender-kebab-horezu",
+   "nume": "Iskender Kebab",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": true,
+   "lat": 45.14513,
+   "lon": 23.99124,
+   "osm": "node/4413078375",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "iskender-kebab-ramnicu-valcea",
+   "nume": "Iskender Kebab",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada General Gheorghe Magheru",
+   "adresa_aproximativa": true,
+   "program": "09:00-24:00",
+   "lat": 45.10551,
+   "lon": 24.36693,
+   "osm": "node/13144521774",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "kfc-ramnicu-valcea",
+   "nume": "KFC",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea București",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0742236867",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/8727841106"
+    },
+    {
+     "numar": "0749099043",
+     "sursa": "OpenStreetMap, 2025",
+     "url": "https://www.openstreetmap.org/node/4718544793"
+    }
+   ],
+   "site": "https://www.kfc.ro/",
+   "lat": 45.11163,
+   "lon": 24.38341,
+   "osm": "node/8727841106",
+   "confirmat": false,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Strada Carol I",
+     "adresa_aproximativa": true,
+     "lat": 45.10185,
+     "lon": 24.36217
+    }
+   ]
+  },
+  {
+   "id": "l-accademia-del-gusto-ramnicu-valcea",
+   "nume": "L'Accademia del Gusto",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Regina Maria",
+   "adresa_aproximativa": true,
+   "program": "09:00-22:00+",
+   "lat": 45.10276,
+   "lon": 24.36947,
+   "osm": "node/4078912601",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "l-artista-pub-ramnicu-valcea",
+   "nume": "L'Artista Pub",
+   "tipuri": [
+    "restaurant",
+    "pub"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Basarab Dan 13",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0350808780",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/lartista-pub/"
+    },
+    {
+     "numar": "0749058659",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13206732324"
+    }
+   ],
+   "site": "https://www.facebook.com/PubArtista/",
+   "program": "08:30-24:00",
+   "lat": 45.10588,
+   "lon": 24.36829,
+   "osm": "node/13206732324",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-catani-bratia-din-vale",
+   "nume": "La Catani",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Bratia din Vale",
+   "adresa": "DJ678",
+   "adresa_aproximativa": true,
+   "lat": 44.94257,
+   "lon": 24.28216,
+   "osm": "node/13898653773",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-coana-cami-ramnicu-valcea",
+   "nume": "La Coana Cami",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Matei Basarab",
+   "adresa_aproximativa": true,
+   "program": "Mo-Fr 08:00-20:00; Su 10:00-14:00; Sa 08:00-18:00",
+   "lat": 45.11454,
+   "lon": 24.36451,
+   "osm": "node/13473593001",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-mancaciosu-ramnicu-valcea",
+   "nume": "La Mâncăciosu",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tineretului",
+   "adresa_aproximativa": true,
+   "program": "09:00-23:00",
+   "lat": 45.09176,
+   "lon": 24.37105,
+   "osm": "node/13252449684",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-mircica-ocnele-mari",
+   "nume": "La Mircică",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Ocnele Mari",
+   "adresa": "Strada Alexandru Ioan Cuza 140",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0751512916",
+     "sursa": "OpenStreetMap, 2023",
+     "url": "https://www.openstreetmap.org/node/11226714237"
+    }
+   ],
+   "program": "Mo-Su 09:00-20:00",
+   "lat": 45.083,
+   "lon": 24.30872,
+   "osm": "node/11226714237",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-romica-ramnicu-valcea",
+   "nume": "La Romică",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tineretului",
+   "adresa_aproximativa": true,
+   "program": "Mo-Fr 06:00-20:00; Sa 08:00-16:00; Su off",
+   "lat": 45.09437,
+   "lon": 24.37351,
+   "osm": "node/14280285534",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-terasa-din-padure-malaia",
+   "nume": "La Terasa din Pădure",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Mălaia",
+   "adresa": "Strada Bucureasa",
+   "adresa_aproximativa": true,
+   "lat": 45.34516,
+   "lon": 24.01683,
+   "osm": "node/10032288343",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-trattoria-ramnicu-valcea",
+   "nume": "La Trattoria",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 43",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0757188188",
+     "sursa": "Vâlcea Turistică",
+     "url": "https://valceaturistica.ro/ramnicu-valcea/restaurant-la-trattoria/"
+    }
+   ],
+   "lat": 45.08444,
+   "lon": 24.36784,
+   "osm": "node/4380141189",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-varu-dragasani",
+   "nume": "La Văru",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Piața Pandurilor 9",
+   "adresa_aproximativa": false,
+   "program": "Mo-Fr 09:00-20:00, Sa 09:00-15:00",
+   "lat": 44.66074,
+   "lon": 24.26499,
+   "osm": "node/11176509511",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "la-vilceanu-ramnicu-valcea",
+   "nume": "La Vîlceanu",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Rapsodiei",
+   "adresa_aproximativa": true,
+   "lat": 45.11547,
+   "lon": 24.37098,
+   "osm": "node/14480887817",
+   "confirmat": false,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Strada Mihai Eminescu",
+     "adresa_aproximativa": true,
+     "lat": 45.09409,
+     "lon": 24.36915
+    }
+   ]
+  },
+  {
+   "id": "la-virgiloaia-n-tinda-brezoi",
+   "nume": "La Virgiloaia'n Tindă",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Brezoi",
+   "adresa": "Strada Văratica",
+   "adresa_aproximativa": true,
+   "lat": 45.33421,
+   "lon": 24.28162,
+   "osm": "node/14189002223",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "lut-cafe-cafenea-horezu-horezu",
+   "nume": "Lut Cafe - Cafenea Horezu",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Mânăstirii",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0766358338",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/12100218546"
+    }
+   ],
+   "program": "10:00-18:00",
+   "lat": 45.16586,
+   "lon": 24.00537,
+   "osm": "node/12100218546",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "mcdonald-s-ramnicu-valcea",
+   "nume": "McDonald's",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 2-14",
+   "adresa_aproximativa": false,
+   "lat": 45.09076,
+   "lon": 24.3702,
+   "osm": "way/994890901",
+   "confirmat": false,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Bulevardul Nicolae Bălcescu",
+     "adresa_aproximativa": true,
+     "lat": 45.10784,
+     "lon": 24.37892
+    },
+    {
+     "adresa": "Strada Carol I",
+     "adresa_aproximativa": true,
+     "lat": 45.1019,
+     "lon": 24.36263
+    }
+   ]
+  },
+  {
+   "id": "mesopotamia-ramnicu-valcea",
+   "nume": "Mesopotamia",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Constantin Dălban",
+   "adresa_aproximativa": true,
+   "lat": 45.11154,
+   "lon": 24.3831,
+   "osm": "node/12021297271",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "necci-horezu",
+   "nume": "Necci",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Alexandru Ioan Cuza",
+   "adresa_aproximativa": true,
+   "lat": 45.14413,
+   "lon": 23.99205,
+   "osm": "node/5719553157",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "o-livio-horezu",
+   "nume": "O'livio",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Independenței",
+   "adresa_aproximativa": true,
+   "lat": 45.1454,
+   "lon": 23.99183,
+   "osm": "node/5810741337",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "ok-street-pub-ramnicu-valcea",
+   "nume": "OK Street Pub",
+   "tipuri": [
+    "restaurant",
+    "pub"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada General Praporgescu 5",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0748291111",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/ok-street-pub/"
+    },
+    {
+     "numar": "0250735050",
+     "sursa": "OpenStreetMap, 2025",
+     "url": "https://www.openstreetmap.org/node/1341225645"
+    }
+   ],
+   "site": "https://restaurante-ok.ro",
+   "program": "Mo-Th,Su 09:00-23:00; Fr-Sa 09:00-04:00",
+   "lat": 45.10631,
+   "lon": 24.36479,
+   "osm": "node/1341225645",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "old-city-garden-ramnicu-valcea",
+   "nume": "Old City Garden",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 120",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0790650900",
+     "sursa": "site-ul localului",
+     "url": "https://www.oldcitygarden.ro/"
+    }
+   ],
+   "site": "https://www.oldcitygarden.ro/",
+   "program": "Mo-Th,Su 09:00-24:00; Fr-Sa 09:00-04:00",
+   "lat": 45.10541,
+   "lon": 24.36381,
+   "osm": "way/341701897",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "ostrov-pub-ramnicu-valcea",
+   "nume": "Ostrov Pub",
+   "tipuri": [
+    "restaurant",
+    "pub"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ostroveni",
+   "adresa_aproximativa": false,
+   "program": "08:00-22:00",
+   "lat": 45.09579,
+   "lon": 24.3743,
+   "osm": "node/10917649760",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "patizzeria-horezu",
+   "nume": "Patizzeria",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Nicolae Iorga",
+   "adresa_aproximativa": true,
+   "lat": 45.14633,
+   "lon": 23.99045,
+   "osm": "node/5030141445",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pensiunea-bety-tutulesti",
+   "nume": "Pensiunea Bety",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Tuțulești",
+   "adresa": "DN7",
+   "adresa_aproximativa": true,
+   "lat": 45.4006,
+   "lon": 24.29817,
+   "osm": "way/479027107",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pensiunea-rubin-pizzerie-restaurant-baile-olanesti",
+   "nume": "Pensiunea Rubin - pizzerie restaurant",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Mihai Eminescu",
+   "adresa_aproximativa": false,
+   "lat": 45.20529,
+   "lon": 24.23585,
+   "osm": "node/9964335394",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "petros-gyros-grill-ramnicu-valcea",
+   "nume": "Petros Gyros & Grill",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Nicolae Bălcescu 7",
+   "adresa_aproximativa": false,
+   "program": "11:00-01:00",
+   "lat": 45.1092,
+   "lon": 24.36529,
+   "osm": "node/7580153002",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "picior-de-plai-ramnicu-valcea",
+   "nume": "Picior de Plai",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea București",
+   "adresa_aproximativa": true,
+   "lat": 45.11188,
+   "lon": 24.38339,
+   "osm": "node/12291747300",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizza-giuliani-izvoru-rece",
+   "nume": "Pizza Giuliani",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Izvoru Rece",
+   "adresa": "Strada Principală 132",
+   "adresa_aproximativa": false,
+   "lat": 45.16716,
+   "lon": 23.93828,
+   "osm": "node/14114188103",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizza-la-rau-pietrari",
+   "nume": "Pizza „La Râu”",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Pietrari",
+   "adresa": "Strada Ogrăzi",
+   "adresa_aproximativa": false,
+   "lat": 45.11314,
+   "lon": 24.11058,
+   "osm": "node/11827367808",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizza-maestro-ramnicu-valcea",
+   "nume": "Pizza Maestro",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0374304040",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13202418033"
+    }
+   ],
+   "site": "https://pizzamaestro.ro",
+   "program": "Mo-Th 09:00-20:00; Fr 09:00-21:00; Sa-Su 10:00-21:00",
+   "lat": 45.10373,
+   "lon": 24.3641,
+   "osm": "node/13202418033",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizza-napoli-dragasani",
+   "nume": "Pizza Napoli",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Rahova bloc A1",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0737160307",
+     "sursa": "OpenStreetMap, 2024",
+     "url": "https://www.openstreetmap.org/node/11478546503"
+    }
+   ],
+   "site": "https://www.facebook.com/p/Pizza-Napoli-Dragasani-100064272274471/",
+   "program": "10:00-22:30",
+   "lat": 44.65447,
+   "lon": 24.26387,
+   "osm": "node/11478546503",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizza-vibe-ramnicu-valcea",
+   "nume": "Pizza Vibe",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tineretului",
+   "adresa_aproximativa": true,
+   "program": "10:00-22:00",
+   "lat": 45.09573,
+   "lon": 24.3734,
+   "osm": "node/13254124054",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizza-vital-ramnicu-valcea",
+   "nume": "Pizza Vital",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Mihai Viteazul",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0757084825",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13238514205"
+    },
+    {
+     "numar": "0250732051",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13238514205"
+    }
+   ],
+   "program": "Mo-Sa 11:00-22:00; Su off",
+   "lat": 45.10744,
+   "lon": 24.36986,
+   "osm": "node/13238514205",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "pizzeria-aly-aly-rugetu",
+   "nume": "Pizzeria Aly & Aly",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Rugetu",
+   "adresa": "DN67",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0770696266",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/10861034365"
+    }
+   ],
+   "program": "07:00-23:00",
+   "lat": 45.12623,
+   "lon": 23.87588,
+   "osm": "node/10861034365",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "popasul-brezoiana-calimanesti-caciulata",
+   "nume": "Popasul Brezoiană",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "DN7",
+   "adresa_aproximativa": true,
+   "lat": 45.30404,
+   "lon": 24.2862,
+   "osm": "node/4704048789",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "popasul-trei-stejari-horezu",
+   "nume": "Popasul trei Stejari",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": true,
+   "lat": 45.14057,
+   "lon": 23.9798,
+   "osm": "node/4407651622",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "premier-pallace-horezu",
+   "nume": "Premier Pallace",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": true,
+   "lat": 45.14365,
+   "lon": 24.00146,
+   "osm": "node/13105974637",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "project-burger-horezu",
+   "nume": "Project Burger",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": false,
+   "lat": 45.14426,
+   "lon": 24.00323,
+   "osm": "node/5032221868",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "proper-pizza-pasta-babeni",
+   "nume": "Proper Pizza & Pasta",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Băbeni",
+   "adresa": "Strada Dragoș Vrânceanu",
+   "adresa_aproximativa": true,
+   "lat": 44.97492,
+   "lon": 24.23518,
+   "osm": "node/13899187430",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "proper-pizza-pasta-dragasani",
+   "nume": "Proper Pizza & Pasta",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Regele Carol 33",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0746150551",
+     "sursa": "site-ul localului",
+     "url": "https://properpizza.ro/dragasani/"
+    }
+   ],
+   "site": "https://properpizza.ro/dragasani/",
+   "lat": 44.65763,
+   "lon": 24.263,
+   "osm": "node/10809347829",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "proper-pizza-pasta-horezu",
+   "nume": "Proper Pizza & Pasta",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": false,
+   "lat": 45.14579,
+   "lon": 23.99288,
+   "osm": "node/5031115600",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "proper-pizza-pasta-ramnicu-valcea",
+   "nume": "Proper Pizza & Pasta",
+   "tipuri": [
+    "fast-food",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 7",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0350420045",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13252449685"
+    },
+    {
+     "numar": "0350420046",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/13252449685"
+    }
+   ],
+   "site": "https://properpizza.ro",
+   "program": "Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 12:00-23:00",
+   "lat": 45.09137,
+   "lon": 24.37067,
+   "osm": "node/13252449685",
+   "confirmat": false,
+   "verificat": "2026-12-23",
+   "alte_puncte": [
+    {
+     "adresa": "Calea lui Traian 35B",
+     "adresa_aproximativa": false,
+     "lat": 45.10868,
+     "lon": 24.3728
+    }
+   ]
+  },
+  {
+   "id": "restaurant-2-cocosi-horezu",
+   "nume": "Restaurant 2 Cocoși",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0746129712",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/4407651609"
+    }
+   ],
+   "lat": 45.13918,
+   "lon": 23.9768,
+   "osm": "node/4407651609",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-3axe-milostea",
+   "nume": "Restaurant 3Axe",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Milostea",
+   "adresa": "DN67",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0250866501",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/2330482809"
+    }
+   ],
+   "program": "07:00-22:00",
+   "lat": 45.12575,
+   "lon": 23.83558,
+   "osm": "node/2330482809",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-autentic-autoservire-ramnicu-valcea",
+   "nume": "Restaurant Autentic - Autoservire",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada George Coșbuc",
+   "adresa_aproximativa": true,
+   "program": "Mo-Fr 08:00-19:00; Sa-Su 08:00-17:00",
+   "lat": 45.09581,
+   "lon": 24.36503,
+   "osm": "node/13147141930",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-belvedere-ramnicu-valcea",
+   "nume": "Restaurant Belvedere",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Carol I 11",
+   "adresa_aproximativa": false,
+   "program": "Mo-Fr 09:00-22:00; Sa-Su 10:00-22:00",
+   "lat": 45.10478,
+   "lon": 24.36198,
+   "osm": "node/8806708248",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-bucura-calimanesti-caciulata",
+   "nume": "Restaurant Bucura",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Calea lui Traian",
+   "adresa_aproximativa": true,
+   "lat": 45.26635,
+   "lon": 24.3187,
+   "osm": "node/4578979757",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-bulevard-ramnicu-valcea",
+   "nume": "Restaurant Bulevard",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 22",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0741021020",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/restaurant-hotel-bulevard-valcea/"
+    }
+   ],
+   "lat": 45.08776,
+   "lon": 24.36894,
+   "osm": "node/10773017892",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-castel-ramnicu-valcea",
+   "nume": "Restaurant Castel",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada General Praporgescu 5",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0745260501",
+     "sursa": "site-ul localului",
+     "url": "https://www.castelrestaurant.ro/"
+    },
+    {
+     "numar": "0250735050",
+     "sursa": "site-ul localului",
+     "url": "https://www.castelrestaurant.ro/"
+    }
+   ],
+   "site": "https://www.castelrestaurant.ro/",
+   "program": "08:00-24:00",
+   "lat": 45.10612,
+   "lon": 24.36504,
+   "osm": "node/10968779701",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-central-baile-olanesti",
+   "nume": "Restaurant Central",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Băilor",
+   "adresa_aproximativa": true,
+   "lat": 45.20403,
+   "lon": 24.23888,
+   "osm": "node/9964287061",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-flamingo-ramnicu-valcea",
+   "nume": "Restaurant Flamingo",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Henri Coandă",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0740151743",
+     "sursa": "OpenStreetMap, 2025",
+     "url": "https://www.openstreetmap.org/node/11055324140"
+    }
+   ],
+   "site": "https://www.facebook.com/people/Restaurant-Flamingo-RmValcea/61557517116812/",
+   "program": "07:00-22:00",
+   "lat": 45.11515,
+   "lon": 24.36435,
+   "osm": "node/11055324140",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-forest-spa-stanesti",
+   "nume": "Restaurant Forest Spa",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Stănești",
+   "adresa": "DJ643B",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0371367378",
+     "sursa": "site-ul localului",
+     "url": "https://www.forestspa.ro/restaurant-forest-spa/"
+    },
+    {
+     "numar": "0721511960",
+     "sursa": "site-ul localului",
+     "url": "https://www.forestspa.ro/restaurant-forest-spa/"
+    }
+   ],
+   "site": "https://www.forestspa.ro/restaurant-forest-spa/",
+   "lat": 44.75242,
+   "lon": 24.01353,
+   "osm": "node/9986157773",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-grill-noil-ramnicu-valcea",
+   "nume": "Restaurant Grill Noil",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian",
+   "adresa_aproximativa": true,
+   "lat": 45.09877,
+   "lon": 24.36229,
+   "osm": "node/13257904148",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-izvoare-calimanesti-caciulata",
+   "nume": "Restaurant Izvoare",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Calea lui Traian 565",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0350412217",
+     "sursa": "Vâlcea Turistică",
+     "url": "https://valceaturistica.ro/calimanesti-caciulata/restaurant-izvoare/"
+    }
+   ],
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-kalytero-dragasani",
+   "nume": "Restaurant Kalytero",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Decebal",
+   "adresa_aproximativa": true,
+   "lat": 44.65677,
+   "lon": 24.26489,
+   "osm": "node/11394418170",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-mezza-luna-ramnicu-valcea",
+   "nume": "Restaurant Mezza Luna",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ostroveni 99A",
+   "adresa_aproximativa": false,
+   "lat": 45.08158,
+   "lon": 24.36833,
+   "osm": "node/10921099434",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-nina-baile-olanesti",
+   "nume": "Restaurant Nina",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Doctor Carol Davilla",
+   "adresa_aproximativa": true,
+   "lat": 45.20267,
+   "lon": 24.24181,
+   "osm": "node/4017770716",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-olanesti-baile-olanesti",
+   "nume": "Restaurant Olănești",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Aleea Trandafirilor",
+   "adresa_aproximativa": true,
+   "lat": 45.20281,
+   "lon": 24.24285,
+   "osm": "node/4019125961",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-oltul-calimanesti-caciulata",
+   "nume": "Restaurant Oltul",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Strada Teilor",
+   "adresa_aproximativa": true,
+   "lat": 45.26733,
+   "lon": 24.32038,
+   "osm": "way/1033554724",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-parc-calimanesti-caciulata",
+   "nume": "Restaurant Parc",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Calea lui Traian 778",
+   "adresa_aproximativa": false,
+   "lat": 45.25982,
+   "lon": 24.32162,
+   "osm": "node/3163350439",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-pensiunea-europa-baile-olanesti",
+   "nume": "Restaurant Pensiunea Europa",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Mihai Eminescu",
+   "adresa_aproximativa": false,
+   "lat": 45.20534,
+   "lon": 24.23565,
+   "osm": "node/8823337493",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-pensiunea-izvoare-baile-olanesti",
+   "nume": "Restaurant Pensiunea Izvoare",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Mihai Eminescu",
+   "adresa_aproximativa": false,
+   "lat": 45.20538,
+   "lon": 24.23553,
+   "osm": "node/10875872303",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-pizzerie-siva-horezu",
+   "nume": "Restaurant - pizzerie Siva",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Alexandru Odobescu",
+   "adresa_aproximativa": true,
+   "lat": 45.14567,
+   "lon": 23.99039,
+   "osm": "node/5030141452",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-president-baile-olanesti",
+   "nume": "Restaurant President",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Forestierilor",
+   "adresa_aproximativa": true,
+   "lat": 45.205,
+   "lon": 24.2438,
+   "osm": "node/4018680423",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-queen-ramnicu-valcea",
+   "nume": "Restaurant Queen",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Splaiul Mircea Vodă 2",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0743503169",
+     "sursa": "site-ul localului",
+     "url": "https://restaurantqueen.ro"
+    }
+   ],
+   "site": "https://restaurantqueen.ro",
+   "program": "08:00-24:00",
+   "lat": 45.10235,
+   "lon": 24.36119,
+   "osm": "node/13808559387",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-silva-baile-govora",
+   "nume": "Restaurant Silva",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Govora",
+   "adresa": "Strada Curături",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0765255900",
+     "sursa": "OpenStreetMap, 2025",
+     "url": "https://www.openstreetmap.org/node/6254005858"
+    }
+   ],
+   "program": "Mo-Su 08:00-22:00",
+   "lat": 45.07744,
+   "lon": 24.17777,
+   "osm": "node/6254005858",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-simfonia-ramnicu-valcea",
+   "nume": "Restaurant Simfonia",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada George Enescu 42-44",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0737577606",
+     "sursa": "Zile și Nopți",
+     "url": "https://zilesinopti.ro/locuri/simfonia-restaurant/"
+    }
+   ],
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-stogu-baile-olanesti",
+   "nume": "Restaurant Stogu",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Parângului 1",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0759010663",
+     "sursa": "site-ul localului",
+     "url": "https://www.hotelstogu.ro/contact.php"
+    }
+   ],
+   "site": "https://www.hotelstogu.ro/contact.php",
+   "lat": 45.20468,
+   "lon": 24.23902,
+   "osm": "node/3400822786",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-venus-ramnicu-valcea",
+   "nume": "Restaurant Venus",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Știrbei Vodă",
+   "adresa_aproximativa": true,
+   "program": "Mo-Th 08:00-22:00; Fr 08:00-24:00; Sa-Su 08:00-02:00",
+   "lat": 45.10266,
+   "lon": 24.3614,
+   "osm": "node/13808559386",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurant-zan-hotel-voineasa",
+   "nume": "Restaurant Zan Hotel",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Voineasa",
+   "adresa": "Strada I.G. Duca 136A",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0740010567",
+     "sursa": "site-ul localului",
+     "url": "https://www.zanhotel.ro/"
+    },
+    {
+     "numar": "0250754301",
+     "sursa": "site-ul localului",
+     "url": "https://www.zanhotel.ro/"
+    }
+   ],
+   "site": "https://www.zanhotel.ro/",
+   "lat": 45.42484,
+   "lon": 23.95129,
+   "osm": "node/287398338",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "restaurantul-armonia-supca-ramnicu-valcea",
+   "nume": "Restaurantul Armonia (Supca)",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Petrache Poenaru",
+   "adresa_aproximativa": true,
+   "lat": 45.09404,
+   "lon": 24.36268,
+   "osm": "way/341005214",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "shaormeria-joe-horezu",
+   "nume": "Shaormeria JOE",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Zăvoiului",
+   "adresa_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0753842416",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/14162022221"
+    }
+   ],
+   "lat": 45.14389,
+   "lon": 23.9896,
+   "osm": "node/14162022221",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "soho-pub-play-ramnicu-valcea",
+   "nume": "SOHO Pub & Play",
+   "tipuri": [
+    "pub"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ferdinand",
+   "adresa_aproximativa": true,
+   "lat": 45.11018,
+   "lon": 24.37823,
+   "osm": "way/339981879",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "spartan-ramnicu-valcea",
+   "nume": "Spartan",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ferdinand 38A",
+   "adresa_aproximativa": false,
+   "lat": 45.11174,
+   "lon": 24.3834,
+   "osm": "node/12021319370",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "taverna-stejarul-stanesti",
+   "nume": "Taverna Stejarul",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Stănești",
+   "adresa": "DJ643B",
+   "adresa_aproximativa": true,
+   "lat": 44.75089,
+   "lon": 24.01122,
+   "osm": "node/9986157789",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "terasa-mirona-calimanesti-caciulata",
+   "nume": "Terasa Mirona",
+   "tipuri": [
+    "pub"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Strada Taberei",
+   "adresa_aproximativa": true,
+   "program": "09:00-22:00",
+   "lat": 45.25964,
+   "lon": 24.32306,
+   "osm": "node/3163350763",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "terasa-pensiunea-vidruta-voineasa",
+   "nume": "Terasă Pensiunea Vidruța",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Voineasa",
+   "adresa": "DN7A",
+   "adresa_aproximativa": true,
+   "lat": 45.42431,
+   "lon": 23.76719,
+   "osm": "node/8950578402",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "terasa-restaurant-imperial-baile-olanesti",
+   "nume": "Terasa Restaurant Imperial",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Strada Libertății",
+   "adresa_aproximativa": true,
+   "lat": 45.20403,
+   "lon": 24.23832,
+   "osm": "node/9964287063",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "the-park-horezu",
+   "nume": "The Park",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Nicolae Bălcescu 29",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0771017860",
+     "sursa": "OpenStreetMap, 2026",
+     "url": "https://www.openstreetmap.org/node/12098234544"
+    }
+   ],
+   "program": "08:00-22:00",
+   "lat": 45.14694,
+   "lon": 23.99756,
+   "osm": "node/12098234544",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "the-vibe-pub-dragasani",
+   "nume": "The Vibe Pub",
+   "tipuri": [
+    "pub"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Regele Carol 21",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0743553032",
+     "sursa": "OpenStreetMap, 2023",
+     "url": "https://www.openstreetmap.org/node/11177419045"
+    }
+   ],
+   "program": "Tu-Su 17:00-00:00",
+   "lat": 44.66003,
+   "lon": 24.26318,
+   "osm": "node/11177419045",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "turkish-delight-caffe-brezoi",
+   "nume": "Turkish Delight Caffé",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Brezoi",
+   "adresa": "Strada Eroilor",
+   "adresa_aproximativa": false,
+   "lat": 45.33291,
+   "lon": 24.2743,
+   "osm": "node/14184745203",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "turnul-comanca-baile-olanesti",
+   "nume": "Turnul Comanca",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Băile Olănești",
+   "adresa": "Aleea Izvoarelor",
+   "adresa_aproximativa": false,
+   "program": "Tu-Su 10:00-22:00",
+   "lat": 45.20667,
+   "lon": 24.23365,
+   "osm": "way/480988696",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "vitalia-horezu",
+   "nume": "Vitalia",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Tudor Vladimirescu",
+   "adresa_aproximativa": true,
+   "lat": 45.14451,
+   "lon": 23.99033,
+   "osm": "node/4413078589",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "xin-yue-ramnicu-valcea",
+   "nume": "Xin Yue",
+   "tipuri": [
+    "fast-food"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea București",
+   "adresa_aproximativa": true,
+   "lat": 45.11153,
+   "lon": 24.38341,
+   "osm": "node/12021297270",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "yummy-calimanesti-caciulata",
+   "nume": "Yummy",
+   "tipuri": [
+    "restaurant"
+   ],
+   "localitate": "Călimănești-Căciulata",
+   "adresa": "Calea lui Traian",
+   "adresa_aproximativa": true,
+   "lat": 45.24578,
+   "lon": 24.339,
+   "osm": "way/480984518",
+   "confirmat": false,
+   "verificat": "2026-12-23"
+  },
+  {
+   "id": "zadis-pizza-pasta-ramnicu-valcea",
+   "nume": "Zadis Pizza & Pasta",
+   "tipuri": [
+    "restaurant",
+    "pizza"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 76",
+   "adresa_aproximativa": false,
+   "telefoane": [
+    {
+     "numar": "0765373747",
+     "sursa": "site-ul localului",
+     "url": "https://zadis.ro/"
+    }
+   ],
+   "site": "https://zadis.ro/",
+   "program": "Mo-Sa 11:00-23:00; Su 12:00-23:00",
+   "lat": 45.09403,
+   "lon": 24.36144,
+   "osm": "node/13647281871",
+   "confirmat": true,
+   "verificat": "2026-12-23"
+  }
+ ]
+}

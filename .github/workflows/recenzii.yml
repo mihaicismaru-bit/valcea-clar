@@ -1,0 +1,57 @@
+name: Recenzii — teste și publicarea serviciului
+
+# Notele și comentariile din „Unde ieșim” (recenzii/). La PR rulează doar testele; publicarea în
+# Cloudflare se pornește manual. Cere secretele CLOUDFLARE_API_TOKEN (Workers Scripts: Edit, D1: Edit,
+# Turnstile: Edit, Account Settings: Read) și RECENZII_CHEIE_ADMIN (parola paginii /moderare).
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'recenzii/**'
+      - '.github/workflows/recenzii.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test
+        working-directory: recenzii
+
+  publica:
+    if: github.event_name == 'workflow_dispatch'
+    needs: teste
+    runs-on: ubuntu-latest
+    concurrency: recenzii-publica
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      RECENZII_CHEIE_ADMIN: ${{ secrets.RECENZII_CHEIE_ADMIN }}
+    defaults:
+      run:
+        working-directory: recenzii
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verifică secretele
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::Lipsește secretul CLOUDFLARE_API_TOKEN"; exit 1; }
+          test ${#RECENZII_CHEIE_ADMIN} -ge 12 || { echo "::error::RECENZII_CHEIE_ADMIN trebuie să aibă cel puțin 12 caractere"; exit 1; }
+      - id: cont
+        run: python3 publica.py
+      - run: npx --yes wrangler@4.177.0 d1 execute valcea-recenzii --remote --yes --file schema.sql
+      - run: npx --yes wrangler@4.177.0 deploy
+      - run: npx --yes wrangler@4.177.0 secret bulk .secrete.json
+      - name: Probă
+        run: |
+          sleep 15
+          curl --fail --silent --show-error --retry 5 --retry-all-errors --retry-delay 10 "${{ steps.cont.outputs.adresa }}/note"
+          echo "Pune în content/site.json, la recenzii.api: ${{ steps.cont.outputs.adresa }}" >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,6 @@
+{
+  "name": "valcea-recenzii",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
