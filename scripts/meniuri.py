@@ -10,13 +10,14 @@ meniu nou apare fără republicarea site-ului, iar unul vechi e ascuns de browse
 Nu copiază meniuri sau fotografii: păstrează localul, prețul, un citat scurt și linkul.
 """
 import argparse
+import html
 import json
 import os
 import re
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -45,11 +46,11 @@ def pret(text: str) -> str:
 
 
 def din_instagram(local: dict, cont: dict, acum: datetime) -> list[dict]:
-    """Postările de azi și de ieri ale localului; cele care anunță meniul zilei sunt marcate."""
+    """Postările de azi ale localului; cele care anunță meniul zilei sunt marcate."""
     randuri = []
     for postare in (cont.get('media') or {}).get('data') or []:
         moment = datetime.strptime(postare['timestamp'], '%Y-%m-%dT%H:%M:%S%z').astimezone(ORA_ROMANIEI)
-        if not timedelta(0) <= acum.date() - moment.date() <= timedelta(days=1):
+        if moment.date() != acum.date():
             continue
         text = postare.get('caption') or ''
         meniu = bool(MENIU.search(text))
@@ -77,6 +78,26 @@ def din_magazin(local: dict, produse: list, acum: datetime) -> list[dict]:
             'text': 'Meniul de azi e publicat pe site-ul restaurantului.', 'url': produs['permalink'], 'sursa': 'site',
         }]
     return []
+
+
+def confirmari(localuri: list[dict], vechi: dict, randuri: list[dict], platforma: str, acum: datetime) -> dict:
+    """Ultima zi în care fiecare local a fost găsit cu meniul zilei; pagina le ascunde pe cele mai vechi de 7 zile."""
+    azi = acum.date().isoformat()
+    gasiti = {r['local'] for r in randuri if r['meniu']}
+    gasiti |= {local['id'] for local in localuri
+               if (nume := (local.get('meniul_zilei') or {}).get('papadream')) and nume.lower() in platforma.lower()}
+    return {**vechi, **dict.fromkeys(sorted(gasiti), azi)}
+
+
+def citeste_platforma() -> str:
+    """Lista publică a restaurantelor cu meniul zilei de pe PapaDream; luăm din ea doar cine are meniu."""
+    try:
+        cerere = urllib.request.Request('https://www.papadream.ro/meniul-zilei', headers={'User-Agent': USER_AGENT})
+        with urllib.request.urlopen(cerere, timeout=20) as raspuns:
+            return html.unescape(raspuns.read(5_000_000).decode('utf-8', 'replace'))
+    except OSError as eroare:
+        print(f'PapaDream: {eroare}', file=sys.stderr)
+        return ''
 
 
 def citeste_json(url: str):
@@ -118,14 +139,21 @@ def main(argv=None) -> int:
         localuri = [{**local, 'instagram': ''} for local in localuri]
     acum = datetime.now(timezone.utc).astimezone(ORA_ROMANIEI)
     randuri, raspunsuri = aduna(localuri, acum, lambda nume: cont_public(ig_id, token, nume), citeste_json)
-    print(f'{raspunsuri} surse citite, {len(randuri)} postări recente, {sum(r["meniu"] for r in randuri)} cu meniul zilei')
+    print(f'{raspunsuri} surse citite, {len(randuri)} postări de azi, {sum(r["meniu"] for r in randuri)} cu meniul zilei')
     for rand in randuri:
         print(f'- {rand["la"]} {rand["nume"]} {"MENIU " + rand["pret"] if rand["meniu"] else ""}: {rand["text"]}')
     if not raspunsuri:
         return 1  # nu ștergem ce era bun din cauza unei pene
-    if args.stare:
-        (args.stare / 'meniuri.json').write_text(
-            json.dumps({'actualizat': acum.isoformat(timespec='minutes'), 'postari': randuri}, ensure_ascii=False, indent=1) + '\n',
+    fisier = args.stare / 'meniuri.json' if args.stare else None
+    vechi = json.loads(fisier.read_text(encoding='utf-8')).get('confirmari', {}) if fisier and fisier.exists() else {}
+    # lista PapaDream se citește o dată pe zi
+    azi = acum.date().isoformat()
+    are_azi = sum(1 for local in localuri if (local.get('meniul_zilei') or {}).get('papadream') and vechi.get(local['id']) == azi)
+    dovezi = confirmari(localuri, vechi, randuri, '' if are_azi > 1 else citeste_platforma(), acum)
+    print('Cu meniul zilei:', ', '.join(f'{k} {v}' for k, v in dovezi.items()))
+    if fisier:
+        fisier.write_text(
+            json.dumps({'actualizat': acum.isoformat(timespec='minutes'), 'postari': randuri, 'confirmari': dovezi}, ensure_ascii=False, indent=1) + '\n',
             encoding='utf-8')
     return 0
 

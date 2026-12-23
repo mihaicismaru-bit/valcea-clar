@@ -96,10 +96,7 @@
    "verificat": "2026-09-24",
    "instagram": "beanbeltbistro",
    "meniul_zilei": {
-    "pret": "35 lei",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Bean Belt"
    }
   },
   {
@@ -628,11 +625,8 @@
    "instagram": "gallonerovalcea",
    "facebook": "GalloNeroValcea",
    "meniul_zilei": {
-    "pret": "22,50–45 lei",
-    "sursa": "gallo-nero.ro",
-    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
-    "verificat": "2026-12-23",
-    "api": "https://gallo-nero.ro/wp-json/wc/store/v1/products?search=meniul+zilei"
+    "api": "https://gallo-nero.ro/wp-json/wc/store/v1/products?search=meniul+zilei",
+    "papadream": "Gallo Nero"
    }
   },
   {
@@ -691,10 +685,7 @@
    "instagram": "hanulhaiducilor.valcea",
    "facebook": "Hanul-Haiducilor-RmValcea-247330612472231",
    "meniul_zilei": {
-    "pret": "39 lei",
-    "sursa": "Instagram, 19 octombrie",
-    "url": "https://www.instagram.com/p/Deq2Jr3CNj8/",
-    "verificat": "2026-12-23"
+    "papadream": "Hanul Haiducilor"
    }
   },
   {
@@ -1246,11 +1237,7 @@
    "instagram": "old_city_garden",
    "facebook": "oldcitygarden",
    "meniul_zilei": {
-    "pret": "45 lei",
-    "interval": "12:00–16:00",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Old City Garden"
    }
   },
   {
@@ -1730,11 +1717,7 @@
    "confirmat": false,
    "verificat": "2026-12-23",
    "meniul_zilei": {
-    "pret": "22–45 lei",
-    "interval": "10:00–20:00",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Belvedere"
    }
   },
   {
@@ -1775,10 +1758,7 @@
    "verificat": "2026-12-23",
    "facebook": "BulevardValcea",
    "meniul_zilei": {
-    "pret": "55 lei în weekend",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Bulevard"
    }
   },
   {
@@ -1849,10 +1829,7 @@
    "confirmat": false,
    "verificat": "2026-12-23",
    "meniul_zilei": {
-    "pret": "34 lei",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Flamingo"
    }
   },
   {
@@ -1959,11 +1936,7 @@
    "instagram": "restaurant_mezza_luna",
    "facebook": "Mezzalunavalcea",
    "meniul_zilei": {
-    "pret": "39 sau 49 lei",
-    "interval": "luni–vineri, 11:30–14:00",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Mezza Luna"
    }
   },
   {
@@ -2115,10 +2088,7 @@
    "instagram": "restaurantqueen",
    "facebook": "restaurantqueen",
    "meniul_zilei": {
-    "pret": "35 lei",
-    "sursa": "PapaDream",
-    "url": "https://www.papadream.ro/meniul-zilei",
-    "verificat": "2026-12-23"
+    "papadream": "Restaurant Queen"
    }
   },
   {

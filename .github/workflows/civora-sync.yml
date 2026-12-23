@@ -2,6 +2,11 @@ name: VÂLCEA CLAR — CIVORA Public Sync
 
 on:
   workflow_dispatch:
+    inputs:
+      forteaza:
+        description: 'Publică și dacă știrile sunt deja la zi (de exemplu ghidul de restaurante)'
+        type: boolean
+        default: false
   schedule:
     # Probe frequently enough to bound cross-repo convergence, while the state
     # gate below skips all heavy build/deploy work when CIVORA and the public
@@ -26,6 +31,7 @@ on:
       - 'content/restaurante.js'
       - 'content/meniuri.js'
       - 'scripts/ghid_restaurante.py'
+      - 'scripts/prospetime.py'
       - 'content/site.css'
       - 'content/site.json'
       - 'content/legal.json'
@@ -148,6 +154,7 @@ jobs:
           if [ "${{ github.event_name }}" = push ] && [ "${{ github.event.head_commit.message }}" != 'sync: reconcile CIVORA canonical projection' ]; then
             structural=true
           fi
+          if [ "${{ inputs.forteaza }}" = true ]; then structural=true; fi
           deploy=false
           if [ "$changed" = true ] || [ "$live_ok" != true ] || [ "$history_live_ok" != true ] || [ "$structural" = true ]; then
             deploy=true

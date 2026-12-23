@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 import unicodedata
 
 import ghid_restaurante
+import prospetime
 from media_assets import materialize_media
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -347,6 +348,8 @@ local_life = load('local_life.json') if (C / 'local_life.json').exists() else {}
 sports = local_life.get('sports') or []
 cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
 ghid = load('restaurante.json')
+# ce nu a mai fost regăsit la sursă în termen nu ajunge pe site
+ghid['localuri'] = [prospetime.curat(row, datetime.now(ZoneInfo('Europe/Bucharest')).date()) for row in ghid['localuri']]
 restaurants = ghid['localuri']
 RECENZII_API = os.getenv('VALCEA_CLAR_RECENZII_API') or (load('site.json').get('recenzii') or {}).get('api') or ''
 fitness = local_life.get('fitness') or []

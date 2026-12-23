@@ -21,7 +21,6 @@
   const ziua = (data) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(data);
   const ora = (data) => new Intl.DateTimeFormat('ro-RO', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit' }).format(data);
   const azi = ziua(new Date());
-  const ieri = ziua(new Date(Date.now() - 864e5));
 
   function element(tip, text, clasa) {
     const e = document.createElement(tip);
@@ -32,7 +31,7 @@
   function card(p) {
     const e = element('article', '', 'meniu-card');
     const cand = new Date(p.la);
-    e.append(element('p', p.sursa === 'site' ? 'Pe site, azi' : `Pe Instagram, ${ziua(cand) === azi ? 'azi' : 'ieri'} la ${ora(cand)}`, 'ghid-tip'));
+    e.append(element('p', p.sursa === 'site' ? 'Pe site, azi' : `Pe Instagram, azi la ${ora(cand)}`, 'ghid-tip'));
     const titlu = element('h3');
     const local = element('a', p.nume);
     local.href = `${pagina.dataset.localuri}${encodeURIComponent(p.local)}/`;
@@ -63,23 +62,33 @@
   fetch(pagina.dataset.meniuri).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
-  }).then(({ actualizat, postari }) => {
-    // fișierul poate fi mai vechi decât azi: rămân doar meniurile de azi și postările de azi și ieri
-    const meniuri = postari.filter((p) => p.meniu && ziua(new Date(p.la)) === azi);
+  }).then(({ actualizat, postari, confirmari }) => {
+    // fișierul poate fi mai vechi decât azi: rămâne doar ce s-a publicat azi
+    const deAzi = postari.filter((p) => ziua(new Date(p.la)) === azi);
+    const meniuri = deAzi.filter((p) => p.meniu);
     const vazute = new Set();
-    const altele = postari.filter((p) => {
-      const zi = ziua(new Date(p.la));
-      if (p.meniu || (zi !== azi && zi !== ieri) || vazute.has(p.local)) return false;
-      return vazute.add(p.local);
-    });
+    const altele = deAzi.filter((p) => !p.meniu && !vazute.has(p.local) && vazute.add(p.local));
+    // „de obicei” înseamnă găsit cu meniu în ultimele 7 zile
+    const prag = ziua(new Date(Date.now() - 7 * 864e5));
+    let deObicei = 0;
+    for (const rand of pagina.querySelectorAll('.meniu-obicei [data-local]')) {
+      const data = confirmari[rand.dataset.local];
+      if (!data || data < prag) continue;
+      const zi = new Date(`${data}T12:00:00Z`).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+      rand.querySelector('.ghid-mic').textContent = data === azi ? 'Găsit cu meniul zilei azi.' : `Găsit ultima dată cu meniul zilei pe ${zi}.`;
+      rand.hidden = false;
+      deObicei += 1;
+    }
+    pagina.querySelector('.meniu-obicei').hidden = !deObicei;
+    const urmare = deObicei ? ' Mai jos sunt restaurantele care îl au de obicei.' : '';
     pagina.querySelector('.meniu-azi').append(...meniuri.map(card));
     pagina.querySelector('.meniu-noutati').append(...altele.map(card));
     pagina.querySelector('.meniu-noutati-bloc').hidden = !altele.length;
     const verificat = new Date(actualizat);
-    if (ziua(verificat) !== azi) stare.textContent = 'Nu am citit încă publicările de azi. Mai jos sunt restaurantele care au de obicei meniul zilei.';
-    else if (meniuri.length) stare.textContent = `Citit azi la ${ora(verificat)}.`;
-    else stare.textContent = `Până la ora ${ora(verificat)} niciun restaurant citit de noi nu și-a anunțat meniul de azi. Mai jos sunt cele care îl au de obicei.`;
+    if (ziua(verificat) !== azi) stare.textContent = `Nu am citit încă publicările de azi.${urmare}`;
+    else if (meniuri.length) stare.textContent = `Ultima citire: azi la ${ora(verificat)}.`;
+    else stare.textContent = `Până la ora ${ora(verificat)} niciun restaurant citit de noi nu și-a anunțat meniul de azi.${urmare}`;
   }).catch(() => {
-    stare.textContent = 'Lista de azi nu s-a încărcat. Mai jos sunt restaurantele care au de obicei meniul zilei.';
+    stare.textContent = 'Lista de azi nu s-a încărcat. Reîncarcă pagina peste câteva minute.';
   });
 })();
