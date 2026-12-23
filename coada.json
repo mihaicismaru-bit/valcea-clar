@@ -6429,7 +6429,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "c69c8474915e",
    "e_stire": true,
@@ -6437,7 +6437,10 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Daruri de Crăciun pentru copii și vârstnici din Orlești și Galicea, eveniment nou, nu se repetă niciun titlu publicat."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/248"
  },
  {
   "id": "eb82b03ae3fd",
@@ -7737,7 +7740,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "62e74c6bdf68",
    "e_stire": true,
@@ -7745,7 +7748,10 @@
    "risc": "politica",
    "prioritate": "2",
    "motiv": "Declarații ale șefului CJ Vâlcea despre bugetul pe 2027, nepublicate ca subiect; implică aleși, cere redactor."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/247"
  },
  {
   "id": "08e5aeee1cc2",
@@ -7825,7 +7831,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "800ead77f04e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document PDF de urbanism (fațadă) pentru o lucrare privată, nu o știre; arhivă de documente."
+  }
  },
  {
   "id": "00eb083500af",
@@ -7837,7 +7851,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "00eb083500af",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document PDF de urbanism (fațadă) pentru o lucrare privată, nu o știre; arhivă de documente."
+  }
  },
  {
   "id": "443b5a770a6e",
@@ -7849,7 +7871,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "443b5a770a6e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document PDF de urbanism (fațadă) pentru o lucrare privată, nu o știre; arhivă de documente."
+  }
  },
  {
   "id": "8e6a699d4b4e",
@@ -7861,7 +7891,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8e6a699d4b4e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Document PDF de urbanism (fațadă) pentru o lucrare privată, nu o știre; arhivă de documente."
+  }
  },
  {
   "id": "74df2dcc260e",
@@ -7873,7 +7911,15 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "74df2dcc260e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Plan de situație al unei lucrări private, nu o știre; arhivă de documente."
+  }
  },
  {
   "id": "a08cafdb2426",
@@ -7885,7 +7931,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a08cafdb2426",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de agendă a unui eveniment, nu știre; promovare de eveniment."
+  }
  },
  {
   "id": "5c03ed314002",
@@ -7897,7 +7951,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "5c03ed314002",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pompieri vâlceni întorși din Serbia după intervenții; subiect local util, sursă T2, de verificat pe sursa oficială ISU."
+  }
  },
  {
   "id": "2cddff68e1d4",
@@ -7909,7 +7971,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2cddff68e1d4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de bilete la un spectacol, reclamă comercială."
+  }
  },
  {
   "id": "869a56022c1c",
@@ -7921,7 +7991,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "869a56022c1c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: „Masă Caldă” se extinde în județ, pentru peste 1.000 de copii, spune șeful CJ Vâlcea."
+  }
  },
  {
   "id": "05c79942cb78",
@@ -7933,7 +8011,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "05c79942cb78",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Tot mai mulți copii ajung la Urgențe, în Vâlcea (aceeași situație a infecțiilor respiratorii la copii)."
+  }
  },
  {
   "id": "b38f1397dfb0",
@@ -7945,7 +8031,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b38f1397dfb0",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Premieră în sportul vâlcean stabilită de Lupii Negri; subiect sportiv local, sursă T2, de verificat pe postarea clubului."
+  }
  },
  {
   "id": "ig-751e731edf",
@@ -7958,7 +8052,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:30:10+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ig-751e731edf",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Handbalista SCM Râmnicu Vâlcea operată după accidentare; știre sportivă despre sănătatea unei sportive, de trecut pe redactor."
+  }
  },
  {
   "id": "ig-3fa68a0a83",
@@ -7971,6 +8073,54 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:30:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-3fa68a0a83",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Promovare pentru o ediție viitoare a festivalului, reclamă, fără fapt nou."
+  }
+ },
+ {
+  "id": "b0ab85efd04a",
+  "sursa": "cautare",
+  "sursa_nume": "indiscret.ro",
+  "url": "https://www.indiscret.ro/2026/12/23/baschet-cupa-romaniei-meci-mare-astazi-la-sala-sporturilor-traian-cs-valcea-se-lupta-cu-cs-rapid-bucuresti/",
+  "text": "Baschet -Cupa României.  Meci mare, astăzi, la Sala Sporturilor Traian! CS Vâlcea se luptă cu CS Rapid București. - Indiscret.ro",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T12:37:59+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "b0ab85efd04a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian."
+  }
+ },
+ {
+  "id": "3aef02fdb2fa",
+  "sursa": "cautare",
+  "sursa_nume": "tribunavalceana.ro",
+  "url": "https://www.tribunavalceana.ro/tinerii-sportivi-de-la-scm-rm-valcea-au-primit-cadouri-de-craciun-din-partea-primarului-mircia-gutau/",
+  "text": "Tinerii sportivi de la SCM Rm. Vâlcea au primit cadouri de Crăciun din partea primarului Mircia Gutău",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T12:37:59+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "3aef02fdb2fa",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Subiect minor, cadouri de Crăciun pentru sportivi, similar altor acțiuni de sărbători deja publicate; sursă T2 fără fapt nou important."
+  }
  }
 ]
