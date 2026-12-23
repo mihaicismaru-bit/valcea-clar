@@ -1,10 +1,13 @@
 {
- "cand": "2026-12-23T13:54:51+00:00",
- "cost_rulare_usd": 0.1828,
- "cost_luna_usd": 5.6281,
+ "cand": "2026-12-23T15:13:51+00:00",
+ "cost_rulare_usd": 0.3728,
+ "cost_luna_usd": 6.0009,
  "jurnal": [
   "căutare: 0 piste noi",
-  "propus: Valea Lotrului: mii de turiști așteptați de sărbători la Voineasa → https://github.com/mihaicismaru-bit/valcea-clar/pull/250",
-  "propus: Voineasa: șoferiță cu alcool în aerul expirat, cercetată pentru fals privind identitatea → https://github.com/mihaicismaru-bit/valcea-clar/pull/251"
+  "așteaptă comunicatul oficial: VIDEO. Doi tineri amenințați cu un cuțit într-un magazin din Râmnicu Vâlcea. Un bărbat a fost reținut — https://seintamplainvalcea.ro/2026/12/23/video-doi-tineri-amenintati-cu-un-cutit-intr-un-magazin-din-ramnicu-valcea-un-barbat-a-fost-retinut/",
+  "propus: Vâlcea: DSVSA a dat amenzi de 11.200 de lei după controale în 101 unități → https://github.com/mihaicismaru-bit/valcea-clar/pull/255",
+  "respins la scriere: https://www.radiooltenia.ro/anm-vreme-mai-calda-decat-normalul-in-toata-tara-de-craciun-si-de-anul-nou/ — Sursa este un articol de presă (T2) cu prognoza ANM la nivel național, fără nicio referire la Vâlcea. Nu există sursă de bază oficială (ANM) și nu e o știre locală utilă cititorilor din Vâlcea. Ar trece oricum pe la redactor.",
+  "respins la scriere: https://www.ramnicuvalceaweek.ro/noul-cet-valcea-stadiul-lucrarilor-la-jumatatea-lui-decembrie-2026/ — Singura sursă este un articol de presă locală (T2), cu mult conținut de opinie și simulări economice ipotetice. Faptele nu pot fi verificate pe un document oficial: comunicatul Consiliului Județean din 14 decembrie și Hotărârea nr. 197 din 23 octombrie 2026 nu sunt atașate. Conform ghidului, știrea se scrie din documentul instituției, nu din formulările ziarului.",
+  "propus: Dăești: lucrări de cadastru contractate cu 261.087,70 lei, gratuite pentru locuitori, potrivit presei → https://github.com/mihaicismaru-bit/valcea-clar/pull/256"
  ]
 }

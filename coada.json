@@ -6299,7 +6299,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "d05b3dd483de",
    "e_stire": true,
@@ -6307,7 +6307,10 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Rezultatele controalelor de consum din Vâlcea, util cititorilor, fără sursă oficială directă în text; de verificat."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/255"
  },
  {
   "id": "f128f3361576",
@@ -6479,7 +6482,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "c8a6641cb420",
    "e_stire": true,
@@ -6487,7 +6490,10 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Prognoză meteo națională care include și Vâlcea, utilă pentru sărbători; nu e acoperită de titlurile publicate, dar nu e urgentă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Sursa este un articol de presă (T2) cu prognoza ANM la nivel național, fără nicio referire la Vâlcea. Nu există sursă de bază oficială (ANM) și nu e o știre locală utilă cititorilor din Vâlcea. Ar trece oricum pe la redactor."
  },
  {
   "id": "bdc07d248bf1",
@@ -7017,7 +7023,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "8e38aac96c0d",
    "e_stire": true,
@@ -7025,7 +7031,10 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Stadiul lucrărilor la Noul CET Vâlcea, la jumătatea lui decembrie. Este un proiect diferit de CET Govora din titlurile publicate, deci nu e deja acoperit."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol de presă locală (T2), cu mult conținut de opinie și simulări economice ipotetice. Faptele nu pot fi verificate pe un document oficial: comunicatul Consiliului Județean din 14 decembrie și Hotărârea nr. 197 din 23 octombrie 2026 nu sunt atașate. Conform ghidului, știrea se scrie din documentul instituției, nu din formulările ziarului."
  },
  {
   "id": "2b28d7858600",
@@ -7050,7 +7059,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T00:30:13+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "9d807a442fe6",
    "e_stire": true,
@@ -7058,7 +7067,10 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Anunț util din comuna Dăești despre lucrări de cadastru gratuit, fără suprapunere cu titlurile publicate."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/256"
  },
  {
   "id": "c51ead37f256",
@@ -7203,14 +7215,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "5e5886697d90",
    "e_stire": true,
    "din_valcea": true,
    "risc": "persoane",
+   "fapt_divers": true,
    "prioritate": "3",
-   "motiv": "Incident cu cuțitul într-un magazin din Râmnicu Vâlcea și un bărbat reținut; trece pe la redactor, fără nume."
+   "motiv": "Infracțiune cu cuțit în Râmnicu Vâlcea, aflată doar din presă locală (T2); nu se scrie din presă și trece pe la redactor."
   }
  },
  {
@@ -7229,8 +7242,9 @@
    "e_stire": true,
    "din_valcea": true,
    "risc": "persoane",
+   "fapt_divers": false,
    "prioritate": "3",
-   "motiv": "Decizie ANI privind un polițist din Vâlcea, util și nepublicat anterior; trece pe la redactor."
+   "motiv": "Decizie ANI privind un polițist din Vâlcea, din presă locală; privește o persoană numită indirect și trece pe la redactor."
   }
  },
  {
@@ -7466,14 +7480,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "c182a4a104de",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "persoane",
+   "fapt_divers": true,
    "prioritate": "3",
-   "motiv": "Fapt divers despre un bărbat reținut la Râmnicu Vâlcea; nu apare în titluri, dar cere trecere pe la redactor pentru persoană reținută."
+   "motiv": "Detalii despre un bărbat reținut, din presă, fără comunicat oficial; identifică o persoană privată și nu e util pentru cititor."
   }
  },
  {
@@ -7506,14 +7521,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "976d66a7cb85",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "persoane",
+   "fapt_divers": true,
    "prioritate": "3",
-   "motiv": "Fapt divers cu bărbat reținut la Râmnicu Vâlcea, nou față de titlurile publicate; cere redactor pentru persoană reținută."
+   "motiv": "Același eveniment ca linkul 5e5886697d90 (cuțit, bărbat reținut), deja primit."
   }
  },
  {
@@ -7526,14 +7542,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "f8b26ae178d9",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "persoane",
+   "fapt_divers": true,
    "prioritate": "3",
-   "motiv": "Fapt divers cu hoț reținut la Râmnicu Vâlcea și arest pentru 30 de zile; nou față de titluri, cere redactor."
+   "motiv": "Furt eșuat și arest de 30 de zile pentru un bărbat, din presă; fapt divers minor, fără utilitate pentru cititori."
   }
  },
  {
@@ -7858,7 +7875,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T11:30:10+00:00",
-  "stare": "de_scris",
+  "stare": "deja_publicat",
   "triere": {
    "id": "ig-751e731edf",
    "e_stire": true,
@@ -7979,14 +7996,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "a7b5603548b0",
-   "e_stire": true,
-   "din_valcea": true,
+   "e_stire": false,
+   "din_valcea": false,
    "risc": "persoane",
+   "fapt_divers": true,
    "prioritate": "3",
-   "motiv": "Accident la Sibiu cu un tânăr din Vâlcea rănit; implică o persoană, deci trece pe la redactor. Relevanță locală moderată."
+   "motiv": "Accident rutier la Sibiu cu un tânăr din Vâlcea rănit; eveniment din afara județului, aflat din presă."
   }
  },
  {
@@ -8060,7 +8078,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T14:14:34+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f120f1407ab5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Titlul nu spune cine sau ce a murit și nu există sursă oficială; pagină de agendă, nu se poate verifica."
+  }
  },
  {
   "id": "9627b394fbc9",
@@ -8072,6 +8099,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T14:14:34+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9627b394fbc9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Etapă nouă a unei investiții în grădinița din Mădulari, decizie locală neutră; trebuie confirmată din document oficial."
+  }
  }
 ]
