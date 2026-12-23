@@ -1,0 +1,15 @@
+name: Probă meniuri
+on:
+  push:
+    paths: ['scripts/meniuri_proba.py']
+permissions:
+  contents: read
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet 'pillow>=11'
+      - run: python3 scripts/meniuri_proba.py
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
