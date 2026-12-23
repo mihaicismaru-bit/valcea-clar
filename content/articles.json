@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-23T11:58:40+02:00",
+  "updated_local": "2026-12-23T15:58:05+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Șeful CJ Vâlcea, nemulțumit de primele informații despre bugetul pe 2027",
+      "dek": "Constantin Rădulescu spune că județul s-ar putea să nu aibă toți banii la anumite capitole. El vrea ca bugetul național să fie adoptat în decembrie.",
+      "paragraphs": [
+        "Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, și-a exprimat nemulțumirea față de informațiile preliminare privind repartizarea fondurilor în bugetul național pe 2027. Subiectul a fost abordat la conferința de presă de după ultima ședință ordinară a Consiliului Județean din acest an, potrivit Vocii Vâlcii.",
+        "Întrebat despre adoptarea bugetului în Parlament, Rădulescu a spus că principala sa preocupare este cum vor fi împărțiți banii pentru județul Vâlcea, atât pentru administrația județeană, cât și pentru primăriile din teritoriu. „S-ar putea ca la anumite capitole să nu fim acoperiți în totalitate, să trebuiască să găsim formule”, a declarat el.",
+        "Președintele CJ a spus că instituția are nevoie de resurse pentru continuarea proiectelor de dezvoltare. El a precizat că aproximativ 70% din bugetul Consiliului Județean merge spre investiții și dezvoltare, nu spre cheltuieli salariale.",
+        "Rădulescu a mai spus că își dorește ca bugetul să fie adoptat în decembrie, pentru ca administrațiile locale să știe din timp pe ce resurse se pot baza în anul următor. Vocea Vâlcii nu precizează la ce capitole ar putea apărea lipsuri și nici sumele estimate."
+      ],
+      "sources": [
+        {
+          "name": "Vocea Vâlcii — articolul despre declarațiile lui Constantin Rădulescu privind bugetul pe 2027",
+          "url": "https://vocea-valcii.ro/administratie-2/constantin-radulescu-nemultumit-de-informatiile-despre-bugetul-pe-2027-s-ar-putea-ca-la-anumite-capitole-sa-nu-fim-acoperiti/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000098,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T15:58:05+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-ceata-drumuri-nationale-decembrie-2026",
       "section": "MOBILITATE",
@@ -463,9 +503,9 @@
       "priority": 2000086,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-impozite-locale-2027-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-22T11:58:34+02:00",
       "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
@@ -7225,6 +7265,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
     "valcea-ceata-drumuri-nationale-decembrie-2026",
     "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
@@ -7235,10 +7276,10 @@
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
-    "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
-    "ramnicu-valcea-impozite-locale-2027-decembrie-2026"
+    "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
     "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
     "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
