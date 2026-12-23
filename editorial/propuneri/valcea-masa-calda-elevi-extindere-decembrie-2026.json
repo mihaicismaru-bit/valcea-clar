@@ -1,0 +1,77 @@
+{
+ "articol": {
+  "id": "valcea-masa-calda-elevi-extindere-decembrie-2026",
+  "section": "EDUCAȚIE",
+  "headline": "Județul Vâlcea: programul „Masă Caldă” se extinde pentru peste 1.000 de elevi",
+  "dek": "Aproape 50 de localități ar urma să intre în program. Lista lor va fi stabilită la sfârșitul lunii ianuarie.",
+  "paragraphs": [
+   "Programul „Masă Caldă” pentru elevi se extinde în județul Vâlcea și va viza peste 1.000 de copii, potrivit Se întâmplă în Vâlcea. Selecția localităților va avea loc la sfârșitul lunii ianuarie.",
+   "Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a declarat că legea nu permite Consiliului Județean să plătească masa caldă a copiilor. El spune că a făcut demersuri pe lângă Guvern pentru ca programul să fie extins și în județ.",
+   "„Ne apropiem de 50 de localități în care se va derula programul Masă Caldă”, a spus Rădulescu. Lista exactă a localităților beneficiare nu este încă cunoscută și va fi stabilită la sfârșitul lunii ianuarie, când se va ști și amploarea extinderii.",
+   "Articolul nu precizează ce școli sau ce localități sunt vizate, nici de când se vor servi mesele."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre extinderea programului „Masă Caldă”",
+    "url": "https://seintamplainvalcea.ro/2026/12/22/programul-masa-calda-pentru-elevi-se-extinde-in-judetul-valcea-aproape-50-de-localitati-urmeaza-sa-beneficieze-de-acesta/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Programul „Masă Caldă” pentru elevi se extinde în județul Vâlcea și va viza peste 1.000 de copii. Lista localităților va fi stabilită la sfârșitul lunii ianuarie, potrivit presei locale.",
+  "instagram": "Programul „Masă Caldă” se extinde în județul Vâlcea și ar urma să vizeze peste 1.000 de copii, în aproape 50 de localități. Selecția localităților are loc la sfârșitul lunii ianuarie. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "2b28d7858600",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/22/programul-masa-calda-pentru-elevi-se-extinde-in-judetul-valcea-aproape-50-de-localitati-urmeaza-sa-beneficieze-de-acesta/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Județul Vâlcea: programul „Masă Caldă” se extinde pentru peste 1.000 de elevi",
+     "problema": "Titlul are 78 de caractere, deci e în limite. Sursa spune „peste 1.000 de copii”, iar titlul spune „elevi”, o ușoară nepotrivire. Mai important, în titlu nu apare nicio atribuire, deși cifra vine doar din declarația președintelui CJ."
+    },
+    {
+     "fragment": "Programul „Masă Caldă” pentru elevi se extinde în județul Vâlcea și va viza peste 1.000 de copii, potrivit Se întâmplă în Vâlcea.",
+     "problema": "Extinderea și cifra sunt prezentate ca fapte, dar sursa le dă ca declarații ale lui Constantin Rădulescu. Nu există un document oficial al Guvernului sau al Consiliului Județean care să le confirme. Ghidul cere să mergem pe fir până la documentul instituției."
+    },
+    {
+     "fragment": "Aproape 50 de localități ar urma să intre în program.",
+     "problema": "Sursa spune doar „Ne apropiem de 50 de localități”, o declarație aproximativă a președintelui CJ, neatribuită în dek. În același timp, în dek și în titlu lipsesc atribuirea și precizarea că lista nu e stabilită."
+    },
+    {
+     "fragment": "El spune că a făcut demersuri pe lângă Guvern pentru ca programul să fie extins și în județ.",
+     "problema": "Sursa spune că Rădulescu a făcut demersuri pentru includerea unui număr cât mai mare de școli, iar apoi că programul „a fost extins” și în județ. Formularea articolului este puțin diferită și omite faptul că Rădulescu a felicitat Guvernul pentru extindere."
+    },
+    {
+     "fragment": "Articolul nu precizează ce școli sau ce localități sunt vizate, nici de când se vor servi mesele.",
+     "problema": "Paragraful are un ton de meta-comentariu despre articolul-sursă. Ghidul cere formulări precum „Comunicatul nu spune…”, iar aici se citează ca sursă un alt ziar, nu un document oficial."
+    },
+    {
+     "fragment": "\"sources\": [{\"name\": \"Se întâmplă în Vâlcea — articolul din 22 decembrie...\", \"tier\": \"T2\"}]",
+     "problema": "Singura sursă este un alt ziar (T2), nu un document oficial. Conform ghidului, articolul trece obligatoriu pe la redactor și trebuie să citeze explicit ziarul, ceea ce se face doar parțial."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și datele corespund sursei, dar singura sursă este presa locală (T2), iar informațiile sunt declarații ale unui ales (președintele CJ), prezentate în titlu și dek ca fapte neatribuite. Articolul trece obligatoriu pe la redactor; atribuirea în titlu și dek trebuie corectată, iar sursa oficială ar trebui căutată."
+  },
+  "scris": "2026-12-23T05:54:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele Consiliului Județean Vâlcea",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
