@@ -1,0 +1,69 @@
+{
+ "articol": {
+  "id": "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
+  "section": "BANI PUBLICI",
+  "headline": "Vâlcea: președintele CJ, nemulțumit de informațiile despre bugetul pe 2027",
+  "dek": "Constantin Rădulescu spune că, potrivit informațiilor preliminare, unele capitole ar putea să nu fie acoperite. El vrea bugetul adoptat în decembrie.",
+  "paragraphs": [
+   "Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, și-a exprimat nemulțumirea față de informațiile preliminare privind repartizarea fondurilor în bugetul național pe 2027. Subiectul a fost abordat la conferința de presă de după ultima ședință ordinară a Consiliului Județean din acest an, potrivit Vocii Vâlcii.",
+   "Întrebat despre adoptarea bugetului în Parlament, Rădulescu a spus că principala sa preocupare este cum vor fi împărțiți banii pentru județul Vâlcea, atât pentru administrația județeană, cât și pentru primăriile din teritoriu. „S-ar putea ca la anumite capitole să nu fim acoperiți în totalitate, să trebuiască să găsim formule”, a declarat el.",
+   "Președintele CJ a spus că instituția are nevoie de resurse pentru continuarea proiectelor de dezvoltare. El a precizat că aproximativ 70% din bugetul Consiliului Județean merge spre investiții și dezvoltare, nu spre cheltuieli salariale.",
+   "Rădulescu a mai spus că își dorește ca bugetul să fie adoptat în decembrie, pentru ca administrațiile locale să știe din timp pe ce resurse se pot baza în anul următor. Articolul nu precizează la ce capitole ar putea apărea lipsuri și nici sumele estimate."
+  ],
+  "sources": [
+   {
+    "name": "Vocea Vâlcii — articolul despre declarațiile lui Constantin Rădulescu privind bugetul pe 2027",
+    "url": "https://vocea-valcii.ro/administratie-2/constantin-radulescu-nemultumit-de-informatiile-despre-bugetul-pe-2027-s-ar-putea-ca-la-anumite-capitole-sa-nu-fim-acoperiti/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, spune că, după informațiile preliminare, unele capitole din bugetul pe 2027 ar putea să nu fie acoperite. El vrea ca bugetul să fie adoptat în decembrie.",
+  "instagram": "Constantin Rădulescu, președintele Consiliului Județean Vâlcea, și-a exprimat nemulțumirea față de informațiile preliminare despre bugetul pe 2027. Potrivit lui, aproximativ 70% din bugetul CJ merge spre investiții. El vrea bugetul adoptat în decembrie. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "62e74c6bdf68",
+  "sursa": "vocea-valcii",
+  "sursa_url": "https://vocea-valcii.ro/administratie-2/constantin-radulescu-nemultumit-de-informatiile-despre-bugetul-pe-2027-s-ar-putea-ca-la-anumite-capitole-sa-nu-fim-acoperiti/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Articolul nu precizează la ce capitole ar putea apărea lipsuri și nici sumele estimate.",
+     "problema": "Formularea „Articolul” e ambiguă și îl face să pară că vorbește despre sine. Sursa e articolul Vocii Vâlcii, iar nota ar trebui atribuită explicit: „Vocea Vâlcii nu precizează…” sau „Rădulescu nu a precizat…”. Ghidul cere ca ce nu se știe să fie spus explicit, cu atribuire clară."
+    },
+    {
+     "fragment": "Vâlcea: președintele CJ, nemulțumit de informațiile despre bugetul pe 2027",
+     "problema": "Titlul are sub 50 de caractere (cca. 73 sunt ok, dar nu conține faptul concret și nu folosește numele instituției întreg). Nu e o greșeală de fond, dar formularea „președintele CJ” e abreviată. De verificat conform ghidului."
+    },
+    {
+     "fragment": "Constantin Rădulescu spune că, potrivit informațiilor preliminare, unele capitole ar putea să nu fie acoperite.",
+     "problema": "Dek-ul amestecă formularea: sursa spune că Rădulescu e nemulțumit de informațiile preliminare, iar „s-ar putea ca la anumite capitole să nu fim acoperiți” e o ipoteză a lui. „Potrivit informațiilor preliminare” nu apare ca bază a acestei afirmații în sursă."
+    },
+    {
+     "fragment": "Subiectul a fost abordat la conferința de presă de după ultima ședință ordinară a Consiliului Județean din acest an, potrivit Vocii Vâlcii.",
+     "problema": "Singura sursă este un ziar local (T2), fără document oficial. Ghidul cere trecerea pe la redactor și citarea explicită a ziarului. Articolul îl citează, dar subiectul are și latură politică (președinte de CJ, ales)."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele din articol corespund sursei (70% pentru investiții, dorința de adoptare în decembrie, citatul), fără cifre inventate. Singura sursă este însă presa locală (T2), iar subiectul privește un ales local, deci articolul trebuie să treacă obligatoriu pe la redactor. Atribuirea nota finală („Articolul nu precizează”) trebuie clarificată."
+  },
+  "scris": "2026-12-23T12:37:59+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele Consiliului Județean Vâlcea",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
