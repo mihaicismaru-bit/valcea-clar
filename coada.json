@@ -7527,7 +7527,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T00:30:13+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9d807a442fe6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Anunț util din comuna Dăești despre lucrări de cadastru gratuit, fără suprapunere cu titlurile publicate."
+  }
  },
  {
   "id": "c51ead37f256",
@@ -7539,7 +7547,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T00:30:13+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "c51ead37f256",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Informație utilă despre bazinul de la Ștrandul Ostroveni și data posibilă a deschiderii, nedublată de titlurile publicate."
+  }
  },
  {
   "id": "26bed32a335c",
@@ -7551,7 +7567,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T05:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "26bed32a335c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agendă, mai degrabă reclamă decât știre."
+  }
  },
  {
   "id": "62955dbf2062",
@@ -7563,7 +7587,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T05:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "62955dbf2062",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol din agendă, mai degrabă reclamă decât știre."
+  }
  },
  {
   "id": "a0502905403a",
@@ -7575,7 +7607,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T05:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a0502905403a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agendă, mai degrabă reclamă decât știre."
+  }
  },
  {
   "id": "155acabe9456",
@@ -7587,7 +7627,15 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T05:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "155acabe9456",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agendă, mai degrabă reclamă decât știre."
+  }
  },
  {
   "id": "a797140e3840",
@@ -7599,7 +7647,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T05:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a797140e3840",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Tendință generală de piață a muncii, fără legătură specifică cu județul Vâlcea; fragment de tip Read More."
+  }
  },
  {
   "id": "601d40c43144",
@@ -7624,7 +7680,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "5e5886697d90",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Incident cu cuțitul într-un magazin din Râmnicu Vâlcea și un bărbat reținut; trece pe la redactor, fără nume."
+  }
  },
  {
   "id": "5b357f108644",
@@ -7636,7 +7700,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "5b357f108644",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Decizie ANI privind un polițist din Vâlcea, util și nepublicat anterior; trece pe la redactor."
+  }
  },
  {
   "id": "2ea7163fbe7c",
@@ -7648,7 +7720,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2ea7163fbe7c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Link de partajare pe Facebook, nu conține articol."
+  }
  },
  {
   "id": "1d54a0093624",
@@ -7660,7 +7740,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1d54a0093624",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Link de partajare pe X, nu conține articol."
+  }
  },
  {
   "id": "02ac161a814d",
@@ -7672,7 +7760,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "02ac161a814d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Link de imprimare, nu conține articol."
+  }
  },
  {
   "id": "47db95b0311b",
@@ -7684,7 +7780,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "47db95b0311b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Povestea cercetătorului vâlcean Darius Dobre, cu informație nouă și nepublicată anterior."
+  }
  },
  {
   "id": "9c357b20c72e",
@@ -7696,7 +7800,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9c357b20c72e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț public de mediu cu decizia etapei de încadrare, util pentru comunitate, fără grabă."
+  }
  },
  {
   "id": "726ff060b915",
@@ -7708,7 +7820,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "726ff060b915",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Anunț public de mediu privind solicitarea autorizației pentru Ereste Star, util, fără grabă."
+  }
  },
  {
   "id": "77199cb140af",
@@ -7720,7 +7840,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "77199cb140af",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Comunicat privat despre finalizarea unei pensiuni, fără interes util pentru cititori; nu e știre de interes general."
+  }
  },
  {
   "id": "b700f4b4a523",
@@ -7732,7 +7860,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b700f4b4a523",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă după dată, nu un articol cu fapt nou."
+  }
  },
  {
   "id": "0b3b66e937b3",
@@ -7744,7 +7880,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0b3b66e937b3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "prioritate": "3",
+   "motiv": "Investiție nouă la Ambulatoriul Spitalului Județean din Vâlcea, util pentru cititori, fără grabă; nu apare în titlurile publicate."
+  }
  },
  {
   "id": "2a3286a9f97c",
@@ -7756,7 +7900,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2a3286a9f97c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian"
+  }
  },
  {
   "id": "712f61e8d205",
@@ -7768,7 +7920,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "712f61e8d205",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "1",
+   "motiv": "Avertizare de circulație cu vizibilitate sub 200 de metri pe drumuri din Vâlcea, util azi; nu e în titlurile publicate."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/244"
  },
  {
   "id": "c182a4a104de",
@@ -7780,7 +7943,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "c182a4a104de",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Fapt divers despre un bărbat reținut la Râmnicu Vâlcea; nu apare în titluri, dar cere trecere pe la redactor pentru persoană reținută."
+  }
  },
  {
   "id": "ea834d5630cd",
@@ -7792,7 +7963,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ea834d5630cd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Ton senzaționalist, format de tip anchetă-spectacol, fără fapt nou clar atribuit; sursă T2 de verificat."
+  }
  },
  {
   "id": "976d66a7cb85",
@@ -7804,7 +7983,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "976d66a7cb85",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Fapt divers cu bărbat reținut la Râmnicu Vâlcea, nou față de titlurile publicate; cere redactor pentru persoană reținută."
+  }
  },
  {
   "id": "f8b26ae178d9",
@@ -7816,7 +8003,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "f8b26ae178d9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Fapt divers cu hoț reținut la Râmnicu Vâlcea și arest pentru 30 de zile; nou față de titluri, cere redactor."
+  }
  },
  {
   "id": "62e74c6bdf68",
@@ -7828,7 +8023,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "62e74c6bdf68",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "prioritate": "2",
+   "motiv": "Declarații ale șefului CJ Vâlcea despre bugetul pe 2027, nepublicate ca subiect; implică aleși, cere redactor."
+  }
  },
  {
   "id": "08e5aeee1cc2",
@@ -7840,7 +8043,16 @@
   "whitelist": true,
   "zona": "Băile Govora",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "08e5aeee1cc2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "2",
+   "motiv": "Anunț oficial T1 al Primăriei Băile Govora despre plata impozitelor și taxelor la sfârșit de an; util și nou față de titluri."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/245"
  },
  {
   "id": "ig-0d172a7b6e",
@@ -7853,12 +8065,40 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T09:54:00+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-0d172a7b6e.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhSHWDyKU1e/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-0d172a7b6e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Post motivațional pe Instagram fără fapt nou sau util; nu e știre."
+  }
+ },
+ {
+  "id": "7220b5983b9d",
+  "sursa": "cautare",
+  "sursa_nume": "ramnicuvalceaweek.ro",
+  "url": "https://www.ramnicuvalceaweek.ro/chimcomplex-ramnicu-valcea-de-la-industria-chimica-traditionala-la-industria-strategica-a-europei-de-maine/",
+  "text": "Chimcomplex Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T09:54:46+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "7220b5983b9d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Text de prezentare fără fapt nou sau dată; material de fundal, nu știre pentru acum."
   }
  }
 ]

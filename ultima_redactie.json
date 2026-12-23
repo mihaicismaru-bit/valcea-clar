@@ -1,10 +1,10 @@
 {
- "cand": "2026-12-22T20:00:04+00:00",
- "cost_rulare_usd": 0.1358,
- "cost_luna_usd": 5.1359,
+ "cand": "2026-12-23T09:54:46+00:00",
+ "cost_rulare_usd": 0.1247,
+ "cost_luna_usd": 5.2606,
  "jurnal": [
-  "căutare: 6 piste noi",
-  "propus: Râmnicu Vâlcea: CS Vâlcea 1924 – Rapid București, în Cupa României → https://github.com/mihaicismaru-bit/valcea-clar/pull/229",
-  "propus: DN7 Valea Oltului: restricții pentru camioane între 24 și 26 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/230"
+  "căutare: 1 piste noi",
+  "propus: Vâlcea: ceață cu vizibilitate sub 200 de metri la Râmnicu Vâlcea, Brezoi și Vidra → https://github.com/mihaicismaru-bit/valcea-clar/pull/244",
+  "propus: Băile Govora: plățile online ale taxelor se suspendă din 24 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/245"
  ]
 }
