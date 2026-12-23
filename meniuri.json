@@ -1,16 +1,38 @@
 {
- "actualizat": "2026-12-23T11:18+02:00",
+ "actualizat": "2026-12-23T11:38+02:00",
  "postari": [
   {
    "local": "gallo-nero-ramnicu-valcea",
    "nume": "Gallo Nero",
    "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T11:18+02:00",
+   "la": "2026-12-23T11:38+02:00",
    "meniu": true,
    "pret": "22,50–45 lei",
    "text": "Meniul de azi e publicat pe site-ul restaurantului.",
    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
    "sursa": "site"
+  },
+  {
+   "local": "restaurant-mezza-luna-ramnicu-valcea",
+   "nume": "Restaurant Mezza Luna",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-23T11:37+02:00",
+   "meniu": true,
+   "pret": "",
+   "text": "🍽️ Meniul zilei 📅 Luni – Vineri 📞 Comenzi: +40 (770) 623 256 ⏰ Disponibil între 11:30 – 14:00",
+   "url": "https://www.instagram.com/p/DhSUqrKIj16/",
+   "sursa": "Instagram"
+  },
+  {
+   "local": "restaurant-simfonia-ramnicu-valcea",
+   "nume": "Restaurant Simfonia",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-23T11:21+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "Sărbători cu gust și voie bună! 🍷 Vă mulțumim pentru toate mesele petrecute împreună anul acesta. Vă dorim mese pline, oameni dragi aproape și un An Nou fericit…",
+   "url": "https://www.instagram.com/p/DhSSqYHJHcr/",
+   "sursa": "Instagram"
   },
   {
    "local": "gallo-nero-ramnicu-valcea",
@@ -30,19 +52,8 @@
    "la": "2026-12-23T10:47+02:00",
    "meniu": false,
    "pret": "",
-   "text": "Inainte si dupa Craciun ramane mereu La Trattoria. Adunati-va si hai sa impartim niste preparate noi si cele oldies pentru cele mai frumoase zile inafara casei. Booking…",
+   "text": "Inainte si dupa Craciun ramane mereu La Trattoria. Adunati-va si hai sa impartim niste preparate noi si cele oldies pentru cele mai frumoase zile in afara casei. Booking…",
    "url": "https://www.instagram.com/reel/DhSO25oR3Ar/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-mezza-luna-ramnicu-valcea",
-   "nume": "Restaurant Mezza Luna",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T09:47+02:00",
-   "meniu": true,
-   "pret": "",
-   "text": "🍽️ Meniul zilei 📅 Luni – Vineri 📞 Comenzi: +40 (770) 623 256 ⏰ Disponibil între 11:30 – 14:00",
-   "url": "https://www.instagram.com/p/DhSIANxI39a/",
    "sursa": "Instagram"
   },
   {
