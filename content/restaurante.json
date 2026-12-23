@@ -82,8 +82,7 @@
    "lon": 24.00211,
    "osm": "node/13105969621",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "bean-belt-bistro-ramnicu-valcea",
@@ -181,8 +180,7 @@
    "lon": 24.37499,
    "osm": "node/13185980495",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "buno-ramnicu-valcea",
@@ -304,8 +302,7 @@
    "lon": 24.36395,
    "osm": "node/13155707386",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "club-winners-ramnicu-valcea",
@@ -331,8 +328,7 @@
    "osm": "node/10725136397",
    "confirmat": false,
    "verificat": "2026-12-23",
-   "facebook": "clubwinnersvalcea",
-   "program_verificat": "2026-12-23"
+   "facebook": "clubwinnersvalcea"
   },
   {
    "id": "coziana-calimanesti-caciulata",
@@ -559,8 +555,7 @@
    "lon": 24.36676,
    "osm": "node/3578366440",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "fast-food-grill-voineasa",
@@ -631,7 +626,7 @@
     }
    ],
    "site": "https://gallo-nero.ro",
-   "program": "Mo-Sa 08:00-24:00; Su 10:00-24:00",
+   "program": "Mo-Sa 09:00-22:30; Su 10:00-22:30",
    "lat": 45.10511,
    "lon": 24.36517,
    "osm": "node/4718544795",
@@ -643,7 +638,11 @@
     "api": "https://gallo-nero.ro/wp-json/wc/store/v1/products?search=meniul+zilei",
     "papadream": "Gallo Nero"
    },
-   "program_verificat": "2026-12-23"
+   "program_verificat": "2026-12-23",
+   "program_sursa": {
+    "url": "https://www.gallo-nero.ro/llms.txt",
+    "text": "- Luni–sâmbătă: 09:00–22:30\n- Duminică: 10:00–22:30"
+   }
   },
   {
    "id": "gyros-time-ramnicu-valcea",
@@ -669,8 +668,7 @@
    "osm": "node/11055324138",
    "confirmat": true,
    "verificat": "2026-12-23",
-   "instagram": "gyros.time",
-   "program_verificat": "2026-12-23"
+   "instagram": "gyros.time"
   },
   {
    "id": "hanul-haiducilor-ramnicu-valcea",
@@ -706,8 +704,7 @@
    "facebook": "Hanul-Haiducilor-RmValcea-247330612472231",
    "meniul_zilei": {
     "papadream": "Hanul Haiducilor"
-   },
-   "program_verificat": "2026-12-23"
+   }
   },
   {
    "id": "hanul-horezu-horezu",
@@ -838,8 +835,7 @@
    "lon": 24.36693,
    "osm": "node/13144521774",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "kfc-ramnicu-valcea",
@@ -927,8 +923,7 @@
    "confirmat": true,
    "verificat": "2026-12-23",
    "instagram": "artistapub",
-   "facebook": "PubArtista",
-   "program_verificat": "2026-12-23"
+   "facebook": "PubArtista"
   },
   {
    "id": "la-catani-bratia-din-vale",
@@ -959,8 +954,7 @@
    "lon": 24.36451,
    "osm": "node/13473593001",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "la-mancaciosu-ramnicu-valcea",
@@ -1016,8 +1010,7 @@
    "lon": 24.37351,
    "osm": "node/14280285534",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "la-terasa-din-padure-malaia",
@@ -1135,8 +1128,7 @@
    "lon": 24.00537,
    "osm": "node/12100218546",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "mcdonald-s-ramnicu-valcea",
@@ -1272,8 +1264,7 @@
    "facebook": "oldcitygarden",
    "meniul_zilei": {
     "papadream": "Old City Garden"
-   },
-   "program_verificat": "2026-12-23"
+   }
   },
   {
    "id": "ostrov-pub-ramnicu-valcea",
@@ -1290,8 +1281,7 @@
    "lon": 24.3743,
    "osm": "node/10917649760",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "patizzeria-horezu",
@@ -1354,8 +1344,7 @@
    "lon": 24.36529,
    "osm": "node/7580153002",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "picior-de-plai-ramnicu-valcea",
@@ -1427,8 +1416,7 @@
    "lon": 24.3641,
    "osm": "node/13202418033",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "pizza-napoli-dragasani",
@@ -1470,8 +1458,7 @@
    "lon": 24.3734,
    "osm": "node/13254124054",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "pizza-vital-ramnicu-valcea",
@@ -1502,8 +1489,7 @@
    "lon": 24.36986,
    "osm": "node/13238514205",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "pizzeria-aly-aly-rugetu",
@@ -1528,8 +1514,7 @@
    "lon": 23.87588,
    "osm": "node/10861034365",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "popasul-brezoiana-calimanesti-caciulata",
@@ -1686,8 +1671,7 @@
      "lat": 45.10868,
      "lon": 24.3728
     }
-   ],
-   "program_verificat": "2026-12-23"
+   ]
   },
   {
    "id": "restaurant-2-cocosi-horezu",
@@ -1734,8 +1718,7 @@
    "lon": 23.83558,
    "osm": "node/2330482809",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "restaurant-autentic-autoservire-ramnicu-valcea",
@@ -1770,8 +1753,7 @@
    "verificat": "2026-12-23",
    "meniul_zilei": {
     "papadream": "Belvedere"
-   },
-   "program_verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-bucura-calimanesti-caciulata",
@@ -2150,8 +2132,7 @@
    "facebook": "restaurantqueen",
    "meniul_zilei": {
     "papadream": "Restaurant Queen"
-   },
-   "program_verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-silva-baile-govora",
@@ -2237,8 +2218,7 @@
    "lon": 24.3614,
    "osm": "node/13808559386",
    "confirmat": false,
-   "verificat": "2026-12-23",
-   "program_verificat": "2026-12-23"
+   "verificat": "2026-12-23"
   },
   {
    "id": "restaurant-zan-hotel-voineasa",
@@ -2424,8 +2404,7 @@
    "osm": "node/12098234544",
    "confirmat": false,
    "verificat": "2026-12-23",
-   "instagram": "theparkhorezu",
-   "program_verificat": "2026-12-23"
+   "instagram": "theparkhorezu"
   },
   {
    "id": "the-vibe-pub-dragasani",
@@ -2553,8 +2532,7 @@
    "confirmat": true,
    "verificat": "2026-12-23",
    "instagram": "zadisrmvalcea",
-   "facebook": "zaddyspizza",
-   "program_verificat": "2026-12-23"
+   "facebook": "zaddyspizza"
   }
  ]
 }

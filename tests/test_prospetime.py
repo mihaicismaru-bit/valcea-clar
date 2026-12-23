@@ -16,7 +16,8 @@ FISA = 'https://www.openstreetmap.org/node/1'
 
 def local(**schimbari):
     return {'id': 'a', 'nume': 'A', 'confirmat': True, 'osm': 'node/1', 'program': 'Mo-Fr 10:00-22:00',
-            'program_verificat': '2027-02-20', 'telefoane': [{'numar': '0350111222', 'url': SITE, 'verificat': '2027-02-20'}],
+            'program_verificat': '2027-02-20',
+            'program_sursa': {'url': SITE, 'text': 'Luni-vineri 10-22'}, 'telefoane': [{'numar': '0350111222', 'url': SITE, 'verificat': '2027-02-20'}],
             **schimbari}
 
 
@@ -27,6 +28,7 @@ class Prospetime(unittest.TestCase):
         vechi = prospetime.curat(local(program_verificat='2027-01-01',
                                        telefoane=[{'numar': '0350111222', 'url': SITE, 'verificat': '2027-01-01'}]), AZI)
         self.assertEqual((vechi['telefoane'], 'program' in vechi, vechi['confirmat']), ([], False, False))
+        self.assertNotIn('program', prospetime.curat(local(program_sursa=None), AZI), 'programul din OpenStreetMap nu se arată')
         self.assertEqual(prospetime.curat(local(telefoane=[{'numar': '0350111222', 'url': SITE}]), AZI)['telefoane'], [])
 
     def reverifica(self, pagina, editat, tags):
@@ -41,11 +43,11 @@ class Prospetime(unittest.TestCase):
         return randuri
 
     def test_regasit_la_sursa(self):
-        a, b = self.reverifica('Tel: 0350 111 222', '2026-12-01', {'phone': '+40 741 000 111', 'opening_hours': 'Mo-Fr 10:00-22:00'})
+        a, b = self.reverifica('Tel: 0350 111 222. Luni-vineri 10-22', '2026-12-01', {'phone': '+40 741 000 111'})
         self.assertEqual({a['telefoane'][0]['verificat'], b['telefoane'][0]['verificat'], a['program_verificat']}, {'2027-03-01'})
 
     def test_schimbat_sau_vechi_la_sursa(self):
-        a, b = self.reverifica('Tel: 0350 999 999', '2024-01-01', {'phone': '0741000111', 'opening_hours': 'Mo-Fr 10:00-22:00'})
+        a, b = self.reverifica('Tel: 0350 999 999', '2024-01-01', {'phone': '0741000111'})
         self.assertEqual((a['telefoane'][0]['verificat'], a['program_verificat']), ('2027-02-20', '2027-02-20'))
         self.assertNotIn('verificat', b['telefoane'][0], 'fișa OSM needitată de peste un an nu confirmă nimic')
 

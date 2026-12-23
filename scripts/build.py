@@ -1040,7 +1040,7 @@ local_life_routes = [
     ('/unde-iesim/sport/', 'SPORT — VÂLCEA CLAR', sports_page(), 'Programul meciurilor importante pentru publicul din Vâlcea.'),
     ('/unde-iesim/cinema/', 'CINEMA — VÂLCEA CLAR', cinema_page(), 'Program cinema verificat pentru Râmnicu Vâlcea.'),
     ('/unde-iesim/restaurante/', 'Restaurante din Vâlcea: adrese și telefoane — VÂLCEA CLAR', restaurants_page(),
-     f'Unde mâncăm în Vâlcea: {len(restaurants)} de restaurante, pizzerii și puburi, cu adresă, telefon și program.'),
+     f'Unde mâncăm în Vâlcea: {len(restaurants)} de restaurante, pizzerii și puburi, cu adresă, telefon și hartă.'),
     ('/unde-iesim/meniul-zilei/', 'Meniul zilei în Râmnicu Vâlcea — VÂLCEA CLAR', daily_menu_page(),
      'Meniul zilei la restaurantele din Râmnicu Vâlcea: ce au publicat azi, prețuri și telefoane.'),
     ('/unde-iesim/fitness/', 'FITNESS — VÂLCEA CLAR', fitness_page(), 'Săli și activități fitness din Vâlcea.'),
@@ -1055,9 +1055,9 @@ for route, title, body, desc in local_life_routes:
 restaurant_routes = [f'{ghid_restaurante.RUTA}{row["id"]}/' for row in restaurants]
 for row, route in zip(restaurants, restaurant_routes):
     write_route(route, shell(
-        f'{row["nume"]}, {row["localitate"]}: telefon, adresă, program — VÂLCEA CLAR',
+        f'{row["nume"]}, {row["localitate"]}: telefon și adresă — VÂLCEA CLAR',
         ghid_restaurante.pagina_local(row, RECENZII_API, u, route_url(route)),
-        f'{row["nume"]}: {ghid_restaurante.adresa(row)}. Telefon, hartă și program.',
+        f'{row["nume"]}: {ghid_restaurante.adresa(row)}. Telefon și hartă.',
         route, 'local-life-page'))
 
 section_routes = []
