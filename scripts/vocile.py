@@ -40,6 +40,9 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
     cale_ev = stare / 'vocile.json'
     evidenta = social.citeste_json(cale_ev, {})
     e = evidenta.setdefault(clip_id, {})
+    for retea in ('facebook', 'instagram'):  # postat deja, dar pierdut din evidență
+        if clip.get(f'{retea}_id') and not e.get(retea):
+            e[retea] = clip[f'{retea}_id']
     if e.get('facebook') and e.get('instagram'):
         print(f'{clip_id} e deja publicat.')
         return 0

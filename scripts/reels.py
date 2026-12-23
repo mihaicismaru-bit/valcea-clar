@@ -164,7 +164,13 @@ def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, l
     social.graph('POST', f'{pagina_id}/video_reels', token, upload_phase='finish', video_id=video_id,
                  video_state='PUBLISHED', description=descriere)
     for _ in range(30):  # așteaptă procesarea, ca să poată primi comentariul cu linkul
-        stare = social.graph('GET', video_id, token, fields='status').get('status') or {}
+        try:
+            stare = social.graph('GET', video_id, token, fields='status').get('status') or {}
+        except RuntimeError as err:
+            # Reel-ul e deja trimis: imediat după publicare, Graph poate răspunde 100/33
+            # (obiectul nu e încă vizibil). O eroare aici ar pierde id-ul și ar dubla postarea.
+            print(f'Starea Reel-ului {video_id} nu se poate citi încă ({err}).')
+            stare = {}
         if stare.get('video_status') in ('ready', 'published') or \
                 (stare.get('publishing_phase') or {}).get('status') == 'complete':
             break
