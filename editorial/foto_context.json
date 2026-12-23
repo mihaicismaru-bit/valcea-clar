@@ -2,6 +2,98 @@
  "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul).",
  "fotografii": [
   {
+   "id": "piata-centrala-craciun",
+   "fisier": "editorial/foto/piata-centrala-interior-craciun-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Piața Centrală din Râmnicu Vâlcea, în decembrie",
+   "cuvinte": [
+    "piața centrală din râmnicu",
+    "piața centrală râmnicu",
+    "piața centrală a râmnicului",
+    "piața centrală din municipiu",
+    "piața centrală a municipiului",
+    "pieței centrale din râmnicu",
+    "pieței centrale râmnicu",
+    "pieței centrale a râmnicului",
+    "pieței centrale din municipiu",
+    "pieței centrale a municipiului"
+   ],
+   "luni": [
+    12
+   ]
+  },
+  {
+   "id": "piata-centrala-legume",
+   "fisier": "editorial/foto/piata-centrala-legume-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Piața Centrală din Râmnicu Vâlcea",
+   "cuvinte": [
+    "piața centrală din râmnicu",
+    "piața centrală râmnicu",
+    "piața centrală a râmnicului",
+    "piața centrală din municipiu",
+    "piața centrală a municipiului",
+    "pieței centrale din râmnicu",
+    "pieței centrale râmnicu",
+    "pieței centrale a râmnicului",
+    "pieței centrale din municipiu",
+    "pieței centrale a municipiului"
+   ]
+  },
+  {
+   "id": "hala-piata-centrala",
+   "fisier": "editorial/foto/hala-piata-centrala-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Hala veche de lângă Piața Centrală, Râmnicu Vâlcea",
+   "cuvinte": [
+    "hala veche din râmnicu",
+    "halei vechi din râmnicu"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "casute-craciun-winmarkt",
+   "fisier": "editorial/foto/piata-casute-craciun-winmarkt-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Căsuțele de Crăciun și Winmarkt, centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "căsuțele de crăciun din râmnicu",
+    "căsuțelor de crăciun din râmnicu"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ]
+  },
+  {
+   "id": "magazin-arhiepiscopia-ramnicului",
+   "fisier": "editorial/foto/magazin-arhiepiscopia-ramnicului-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Magazinul de obiecte bisericești al Arhiepiscopiei Râmnicului",
+   "cuvinte": [
+    "arhiepiscopia râmnicului",
+    "arhiepiscopiei râmnicului"
+   ]
+  },
+  {
    "id": "parcul-capela",
    "fisier": "editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
    "sursa": "",
