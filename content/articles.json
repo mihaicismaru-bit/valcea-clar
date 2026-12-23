@@ -1,9 +1,39 @@
 {
-  "updated_local": "2026-12-23T16:30:43+02:00",
+  "updated_local": "2026-12-23T19:57:04+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Vâlcea: DSVSA a dat amenzi de 11.200 de lei după controale în 101 unități",
+      "dek": "Inspectorii au verificat între 14 și 18 decembrie restaurante, măcelării și magazine. Au aplicat șapte amenzi și 17 avertismente, scrie Se întâmplă în Vâlcea.",
+      "paragraphs": [
+        "Inspectorii DSVSA Vâlcea au aplicat șapte amenzi, în valoare totală de 11.200 de lei, după controale în 101 unități din județ. Verificările s-au desfășurat între 14 și 18 decembrie, potrivit Se întâmplă în Vâlcea.",
+        "Controalele au vizat restaurante, măcelării, carmangerii, magazine alimentare, supermarketuri și depozite alimentare. Problemele găsite au fost deficiențe de igienă, etichetare necorespunzătoare, depozitare în condiții neconforme și lipsa documentelor de trasabilitate.",
+        "Pe lângă amenzi, inspectorii au dat 17 avertismente. Au retras din circuitul alimentar, în total, două kilograme de produse neconforme (carne, preparate din carne și produse lactate), în valoare de 46 de lei. Produsele au fost trimise la neutralizare.",
+        "Au fost verificate 34 de unități de alimentație publică, 18 măcelării, trei carmangerii, 20 de magazine alimentare și 21 de supermarketuri. Controalele au inclus și trei depozite alimentare, un centru de ambalare a ouălor și o unitate de tranșare a cărnii.",
+        "DSVSA Vâlcea anunță că verificările vor continua și în perioada următoare."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — Amenzi de 11.200 de lei pentru nereguli găsite în magazine, măcelării și restaurante din Vâlcea",
+          "url": "https://seintamplainvalcea.ro/2026/12/22/amenzi-de-11-200-de-lei-pentru-nereguli-gasite-in-magazine-macelarii-si-restaurante-din-valcea-ce-au-descoperit-inspectorii/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000104,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T19:57:04+02:00",
+      "image_cautat": "2026-12-23"
+    },
     {
       "id": "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
       "section": "SPORT",
@@ -464,9 +494,9 @@
       "priority": 2000092,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T07:58:21+02:00",
       "image_cautat": "2026-12-23"
     },
@@ -7460,6 +7490,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
     "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
     "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
@@ -7470,10 +7501,10 @@
     "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
     "valcea-masa-calda-elevi-extindere-decembrie-2026",
-    "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
-    "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026"
+    "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
     "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
