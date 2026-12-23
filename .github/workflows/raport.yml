@@ -1,13 +1,15 @@
 name: Raport săptămânal
 
 # Cifrele săptămânii (scripts/raport.py). Pornit luni dimineața de o sarcină programată a lui Claude,
-# care adaugă TikTok și concluziile. Raportul e un artefact păstrat 7 zile, nu un fișier din depozit.
+# care adaugă TikTok și concluziile. Depozitul și jurnalul sunt publice, deci raportul se tipărește criptat
+# (editorial/raport-cheie-publica.pem); cheia privată e doar în fișierele proiectului.
 
 on:
   workflow_dispatch:
   pull_request:
     paths:
       - 'scripts/raport.py'
+      - 'editorial/raport-cheie-publica.pem'
       - '.github/workflows/raport.yml'
 
 permissions:
@@ -30,8 +32,8 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: python3 scripts/raport.py raport
-      - uses: actions/upload-artifact@v4
-        with:
-          name: raport
-          path: raport/
-          retention-days: 7
+      - name: Raportul criptat
+        run: |
+          set -euo pipefail
+          tar -cz -C raport . | openssl cms -encrypt -binary -aes256 -outform DER editorial/raport-cheie-publica.pem \
+            | base64 -w 120 | sed 's/^/RAPORT:/'

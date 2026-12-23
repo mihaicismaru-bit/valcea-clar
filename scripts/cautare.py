@@ -157,6 +157,17 @@ def documente_oficiale(coada: list[dict]) -> list[dict]:
     return [e for e in coada if e.get('tier') == 'T1' and e.get('text') and str(e.get('url', '')).startswith('http')][-MAX_DOCUMENTE:]
 
 
+def legaturi_oficiale(legaturi: list[tuple[str, str]], surse: list[dict]) -> list[dict]:
+    """Paginile oficiale la care trimite articolul din presă. Pot fi și bannere, deci alege tot modelul."""
+    t1, t2 = gazde_surse(surse)
+    alese = {}
+    for url, text in legaturi:
+        url = urldefrag(url)[0]
+        if url.startswith('http') and e_oficial(url, t1, t2):
+            alese.setdefault(url, {'url': url, 'text': f'[link din articol] {text}'})
+    return list(alese.values())[:20]
+
+
 def sursa_de_baza(client, cost, surse: list[dict], titlu: str, text: str, azi: str,
                   documente: list[dict] = ()) -> list[str]:
     """Adresele oficiale de la care a pornit știrea.

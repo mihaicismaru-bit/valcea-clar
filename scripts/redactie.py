@@ -37,10 +37,11 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cautare  # noqa: E402
-from colectare import TLS, _robots_permite  # noqa: E402
+from colectare import TLS, _Linkuri, _robots_permite  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
@@ -279,6 +280,10 @@ def charset_din_pagina(date: bytes) -> str:
         return 'utf-8'
 
 
+# linkurile din fiecare pagină HTML citită: presa trimite uneori chiar la documentul oficial
+LEGATURI: dict[str, list[tuple[str, str]]] = {}
+
+
 def descarca_sursa(url: str) -> str:
     # adresele găsite la căutare pot fi de pe orice site, deci robots.txt se verifică aici
     if not _robots_permite(url, ROBOTS):
@@ -291,7 +296,11 @@ def descarca_sursa(url: str) -> str:
     if tip == 'application/pdf' or date[:5] == b'%PDF-':
         text = pdf_in_text(date)
     else:
-        text = html_in_text(date.decode(charset, 'replace'))
+        html = date.decode(charset, 'replace')
+        text = html_in_text(html)
+        parser = _Linkuri()
+        parser.feed(html)
+        LEGATURI[url] = [(urljoin(url, h.strip()), t) for h, t in parser.linkuri]
     return text[:MAX_TEXT_SURSA]
 
 
@@ -756,8 +765,9 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
         parti, citite = [], []
         if 'surse_de_baza' not in e:  # la reîncercare folosim ce am găsit deja
             try:
-                e['surse_de_baza'] = cautare.sursa_de_baza(redactie.client, redactie.cost, surse, e['text'], text, azi,
-                                                              documente)
+                e['surse_de_baza'] = cautare.sursa_de_baza(
+                    redactie.client, redactie.cost, surse, e['text'], text, azi,
+                    cautare.legaturi_oficiale(LEGATURI.get(e['url'], []), surse) + list(documente))
             except Exception as err:  # căutarea e un ajutor: fără ea scriem ca înainte
                 print(f'căutarea sursei de bază a eșuat: {type(err).__name__}: {err}'[:200])
         for url in e.get('surse_de_baza', []):

@@ -151,6 +151,16 @@ class AnSiTaiereTests(unittest.TestCase):
         self.assertNotIn('/2', colectare.taie_pagina(html, 'Evenimente recomandate'))
         self.assertEqual(colectare.taie_pagina(html, 'Altceva'), html)
 
+    def test_butonul_primeste_titlul_din_rand(self):
+        html = '''<table><tr><td>197</td><td>privind aprobarea bugetului</td><td><ul><li><a href="/h197">Vizualizare</a></li></ul></td></tr>
+            <tr><td>198</td><td>privind drumul județean</td><td><a href="/h198">Descarcă PDF</a></td></tr></table>
+            <article><h2><a href="/s">Știrea zilei</a></h2><p>Rezumat lung al știrii.</p><a href="/s">Citește mai mult</a></article>
+            <a href="/liber">Vizualizare</a>'''
+        texte = {l['url']: l['text'] for l in colectare.extrage_linkuri(html, 'https://cj.ro/')}
+        self.assertEqual(texte, {'https://cj.ro/h197': '197 privind aprobarea bugetului',
+                                 'https://cj.ro/h198': '198 privind drumul județean',
+                                 'https://cj.ro/s': 'Știrea zilei', 'https://cj.ro/liber': 'Vizualizare'})
+
     def test_sursele_reale_nu_au_anul_scris_de_mana(self):
         surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
         self.assertEqual([s['id'] for s in surse['sources']
