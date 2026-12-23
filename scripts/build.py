@@ -10,6 +10,7 @@ import shutil
 from tempfile import TemporaryDirectory
 import unicodedata
 
+import ghid_restaurante
 from media_assets import materialize_media
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -345,7 +346,9 @@ article_ids = {str(article.get('id') or '') for article in articles}
 local_life = load('local_life.json') if (C / 'local_life.json').exists() else {}
 sports = local_life.get('sports') or []
 cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
-restaurants = local_life.get('restaurants') or []
+ghid = load('restaurante.json')
+restaurants = ghid['localuri']
+RECENZII_API = os.getenv('VALCEA_CLAR_RECENZII_API') or (load('site.json').get('recenzii') or {}).get('api') or ''
 daily_menus = local_life.get('daily_menus') or []
 fitness = local_life.get('fitness') or []
 LOCAL_TZ = ZoneInfo('Europe/Bucharest')
@@ -988,22 +991,7 @@ def cinema_page():
 
 
 def restaurants_page():
-    cards = ''.join(
-        '<article class="place-card">'
-        f'<div class="utility-eyebrow">{h(row.get("locality") or "Vâlcea")}</div>'
-        f'<h2>{h(row.get("name") or "Restaurant")}</h2>'
-        f'<p>{h(row.get("address") or "Adresă în curs de verificare")}</p>'
-        f'<div class="place-tags">{"".join(f"<span>{h(tag)}</span>" for tag in (row.get("tags") or []))}</div>'
-        f'<small>Verificat: {h(pretty_date(row.get("checked_at")))}</small>'
-        f'<a href="{h(row.get("source_url") or "#")}" rel="nofollow noopener">Sursa →</a>'
-        '</article>'
-        for row in restaurants
-    )
-    return (
-        '<div class="utility-page"><div class="event-hero"><div class="eyebrow">Ghid editorial</div><h1>RESTAURANTE</h1>'
-        '<p>Un ghid practic al locurilor pe care le monitorizăm. Nu transformăm ratingurile platformelor în clasament VÂLCEA CLAR.</p></div>'
-        + local_life_tabs('restaurants') + '<div class="place-grid">' + cards + '</div></div>'
-    )
+    return ghid_restaurante.pagina_lista(ghid, RECENZII_API, u, local_life_tabs('restaurants'))
 
 
 def daily_menu_page():
@@ -1076,12 +1064,24 @@ if events and not any(path == '/unde-iesim/' for path, _ in product_routes):
 local_life_routes = [
     ('/unde-iesim/sport/', 'SPORT — VÂLCEA CLAR', sports_page(), 'Programul meciurilor importante pentru publicul din Vâlcea.'),
     ('/unde-iesim/cinema/', 'CINEMA — VÂLCEA CLAR', cinema_page(), 'Program cinema verificat pentru Râmnicu Vâlcea.'),
-    ('/unde-iesim/restaurante/', 'RESTAURANTE — VÂLCEA CLAR', restaurants_page(), 'Ghid editorial de restaurante din Vâlcea.'),
+    ('/unde-iesim/restaurante/', 'Restaurante din Vâlcea: adrese și telefoane — VÂLCEA CLAR', restaurants_page(),
+     f'Unde mâncăm în Vâlcea: {len(restaurants)} de restaurante, pizzerii și puburi, cu adresă, telefon și program.'),
     ('/unde-iesim/meniul-zilei/', 'MENIUL ZILEI — VÂLCEA CLAR', daily_menu_page(), 'Meniurile zilei verificate în aceeași zi.'),
     ('/unde-iesim/fitness/', 'FITNESS — VÂLCEA CLAR', fitness_page(), 'Săli și activități fitness din Vâlcea.'),
 ]
 for route, title, body, desc in local_life_routes:
     write_route(route, shell(title, body, desc, route, 'local-life-page'))
+
+(OUT / 'assets/restaurante.js').write_text((C / 'restaurante.js').read_text(encoding='utf-8'), encoding='utf-8')
+# lista de id-uri pe care serviciul de recenzii o acceptă
+(OUT / 'assets/localuri.json').write_text(json.dumps([row['id'] for row in restaurants]), encoding='utf-8')
+restaurant_routes = [f'{ghid_restaurante.RUTA}{row["id"]}/' for row in restaurants]
+for row, route in zip(restaurants, restaurant_routes):
+    write_route(route, shell(
+        f'{row["nume"]}, {row["localitate"]}: telefon, adresă, program — VÂLCEA CLAR',
+        ghid_restaurante.pagina_local(row, RECENZII_API, u, route_url(route)),
+        f'{row["nume"]}: {ghid_restaurante.adresa(row)}. Telefon, hartă și program.',
+        route, 'local-life-page'))
 
 section_routes = []
 for section in sections:
@@ -1195,6 +1195,7 @@ for path, page_articles in product_routes + section_routes:
     sitemap_entries.append((path, page_lastmod))
 for route, _, _, _ in local_life_routes:
     sitemap_entries.append((route, latest_value))
+sitemap_entries.extend((route, '') for route in restaurant_routes)
 for article in articles:
     sitemap_entries.append((f'/stiri/{article["id"]}/', sitemap_lastmod(article.get('published'))))
 

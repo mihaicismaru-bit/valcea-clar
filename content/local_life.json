@@ -27,82 +27,7 @@
     ],
     "screenings": []
   },
-  "restaurants": [
-    {
-      "id": "restaurant-belvedere",
-      "name": "Restaurant Belvedere",
-      "locality": "Râmnicu Vâlcea",
-      "address": "Strada Carol I 11",
-      "tags": [
-        "prânz",
-        "meniu al zilei"
-      ],
-      "source_url": "https://www.papadream.ro/meniul-zilei",
-      "checked_at": "2026-09-24T08:58:38+03:00"
-    },
-    {
-      "id": "accademia-del-gusto",
-      "name": "Accademia del Gusto",
-      "locality": "Râmnicu Vâlcea",
-      "address": null,
-      "tags": [
-        "restaurant",
-        "meniu al zilei"
-      ],
-      "source_url": "https://glovoapp.com/ro/ro/ramnicu-valcea/stores/laccademia-del-gusto-rvl",
-      "checked_at": "2026-09-23T12:35:00+03:00"
-    },
-    {
-      "id": "cesars",
-      "name": "Cesar's",
-      "locality": "Râmnicu Vâlcea",
-      "address": null,
-      "tags": [
-        "restaurant",
-        "meniu al zilei",
-        "brunch"
-      ],
-      "source_url": "https://www.papadream.ro/restaurante/145-cesar%E2%80%99s-fine-bakery-%26-coffee",
-      "checked_at": "2026-09-24T08:58:38+03:00"
-    },
-    {
-      "id": "flamingo",
-      "name": "Flamingo",
-      "locality": "Râmnicu Vâlcea",
-      "address": null,
-      "tags": [
-        "restaurant",
-        "meniu al zilei"
-      ],
-      "source_url": "https://www.papadream.ro/meniul-zilei",
-      "checked_at": "2026-09-24T08:58:38+03:00"
-    },
-    {
-      "id": "mezza-luna",
-      "name": "Mezza Luna",
-      "locality": "Râmnicu Vâlcea",
-      "address": null,
-      "tags": [
-        "restaurant",
-        "meniu al zilei"
-      ],
-      "source_url": "https://www.papadream.ro/meniul-zilei",
-      "checked_at": "2026-09-24T08:58:38+03:00"
-    },
-    {
-      "id": "bean-belt-bistro",
-      "name": "Bean Belt Bistro",
-      "locality": "Râmnicu Vâlcea",
-      "address": "Calea lui Traian 135",
-      "tags": [
-        "restaurant",
-        "meniu al zilei",
-        "cafea"
-      ],
-      "source_url": "https://www.papadream.ro/restaurante/224-bean-belt-bistro",
-      "checked_at": "2026-09-24T08:58:38+03:00"
-    }
-  ],
+  "restaurants": [],
   "daily_menus": [],
   "fitness": [
     {
@@ -153,7 +78,6 @@
     "dynamic_surfaces_replace_from_civora": true,
     "cinema_expired_showtimes_removed_at_sync": true,
     "daily_menu_same_day_only": true,
-    "fitness_current_address_from_canonical_surface": true,
-    "restaurants_preserved_as_slow_directory": true
+    "fitness_current_address_from_canonical_surface": true
   }
 }

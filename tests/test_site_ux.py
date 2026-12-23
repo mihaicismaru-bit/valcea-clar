@@ -261,7 +261,7 @@ class SiteUXContract(unittest.TestCase):
             self.assertTrue((ROOT / '_site' / rel).is_file(), rel)
         self.assertIn('Următoarele meciuri importante', self.read('unde-iesim/sport/index.html'))
         self.assertIn('Program verificat', self.read('unde-iesim/cinema/index.html'))
-        self.assertIn('Ghid editorial', self.read('unde-iesim/restaurante/index.html'))
+        self.assertIn('Unde mâncăm în Vâlcea', self.read('unde-iesim/restaurante/index.html'))
         self.assertIn('Actualizare zilnică', self.read('unde-iesim/meniul-zilei/index.html'))
         self.assertIn('Mișcare în Vâlcea', self.read('unde-iesim/fitness/index.html'))
         sitemap = self.read('sitemap.xml')

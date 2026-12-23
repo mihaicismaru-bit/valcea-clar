@@ -1,0 +1,40 @@
+name: Localuri — lista din OpenStreetMap și verificarea telefoanelor
+
+# Aduce localurile din județ (nume, adresă, telefon) din OpenStreetMap. Nu publică nimic:
+# lista brută rămâne ca artefact și în log, iar ghidul se completează din ea prin PR.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/localuri_osm.py'
+      - 'scripts/localuri_verifica.py'
+      - 'editorial/localuri_surse.json'
+      - '.github/workflows/localuri.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/localuri_osm.py --strazi --out localuri-osm.json
+      - run: python3 -c "import json;d=json.load(open('localuri-osm.json'));[print('LOC',json.dumps(r,ensure_ascii=False)) for r in d['localuri']];[print('ASZ',json.dumps(r,ensure_ascii=False)) for r in d['asezari']]"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: localuri-osm
+          path: localuri-osm.json
+
+  telefoane:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/localuri_verifica.py
