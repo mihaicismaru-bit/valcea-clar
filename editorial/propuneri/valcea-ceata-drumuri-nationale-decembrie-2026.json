@@ -1,0 +1,67 @@
+{
+ "articol": {
+  "id": "valcea-ceata-drumuri-nationale-decembrie-2026",
+  "section": "MOBILITATE",
+  "headline": "Vâlcea: ceață cu vizibilitate sub 200 de metri la Râmnicu Vâlcea, Brezoi și Vidra",
+  "dek": "Șoferii sunt sfătuiți să circule prudent miercuri dimineață pe drumurile naționale din județ. Carosabilul era curat și umed la ora 6:00.",
+  "paragraphs": [
+   "Ceața reduce vizibilitatea sub 200 de metri în zonele Vidra, Brezoi și Râmnicu Vâlcea, miercuri, 23 decembrie. Informația apare într-un material de presă care citează DRDP Craiova.",
+   "Potrivit DRDP Craiova, la ora 6:00 carosabilul era curat și umed pe drumurile naționale din Vâlcea. Temperaturile din județ au variat între -3 și 8 grade Celsius, cerul era acoperit, fără precipitații, iar vântul calm.",
+   "Între 22 decembrie, ora 16:00, și 23 decembrie, ora 5:00, Secția Drumuri Naționale Vâlcea a intervenit cu 24 de autoutilaje și a folosit 42 de tone de sare, potrivit aceleiași surse.",
+   "DRDP Craiova recomandă șoferilor să adapteze viteza la condițiile de drum, să păstreze distanța față de celelalte vehicule și să folosească corect sistemele de iluminare."
+  ],
+  "sources": [
+   {
+    "name": "Eveniment Vâlcean — articolul din 23 decembrie, care citează informarea DRDP Craiova",
+    "url": "https://evenimentvalcean.ro/ceata-densa-pe-drumurile-din-valcea-vizibilitate-sub-200-de-metri-in-ramnicu-valcea-brezoi-si-vidra/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Ceață densă miercuri dimineață în Vâlcea: vizibilitatea scade sub 200 de metri la Râmnicu Vâlcea, Brezoi și Vidra. DRDP Craiova cere șoferilor prudență și viteză adaptată.",
+  "instagram": "Ceață în Vâlcea, miercuri dimineață. Vizibilitatea e sub 200 de metri la Râmnicu Vâlcea, Brezoi și Vidra, potrivit DRDP Craiova. Șoferii sunt sfătuiți să reducă viteza și să păstreze distanța. Link în bio. #valcea #ramnicuvalcea #brezoi"
+ },
+ "redactie": {
+  "element_id": "712f61e8d205",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/ceata-densa-pe-drumurile-din-valcea-vizibilitate-sub-200-de-metri-in-ramnicu-valcea-brezoi-si-vidra/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Vâlcea: ceață cu vizibilitate sub 200 de metri la Râmnicu Vâlcea, Brezoi și Vidra",
+     "problema": "Titlul are 82 de caractere, deci se încadrează, dar nu respectă exemplul de stil cu faptul principal clar; problemă minoră. Mai important, articolul se bazează doar pe o sursă T2 (presă locală), nu pe documentul oficial DRDP Craiova."
+    },
+    {
+     "fragment": "sources: Eveniment Vâlcean — articolul din 23 decembrie, care citează informarea DRDP Craiova (T2)",
+     "problema": "Singura sursă este un ziar local (T2). Ghidul cere urmărirea până la documentul oficial (informarea DRDP Craiova) ca primă sursă citată; altfel articolul trebuie să citeze explicit ziarul și să treacă pe la redactor."
+    },
+    {
+     "fragment": "Informația apare într-un material de presă care citează DRDP Craiova.",
+     "problema": "Formulare vagă; ghidul cere citarea explicită a ziarului („potrivit Eveniment Vâlcean”) când singura sursă este un alt ziar."
+    },
+    {
+     "fragment": "Sfătuiți să circule prudent miercuri dimineață pe drumurile naționale din județ. Carosabilul era curat și umed la ora 6:00.",
+     "problema": "Sursa spune că șoferii sunt „avertizați să manifeste prudență” de ziar și că DRDP recomandă adaptarea vitezei; atribuirea sfatului nu e clară în dek. Detaliu minor."
+    },
+    {
+     "fragment": "miercuri, 23 decembrie",
+     "problema": "Sursa are data „December 23, 2026” în antet, iar ziua „miercuri” apare în text. Ziua și data nu pot fi confirmate din document dincolo de această asociere; de verificat coerența calendaristică (23 decembrie 2026 e miercuri, deci e în regulă, dar anul nu trebuie menționat)."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele și faptele din articol corespund sursei (vizibilitate sub 200 m, -3 până la 8 grade, 24 de autoutilaje, 42 de tone de sare, recomandările DRDP). Totuși, singura sursă este presa locală (T2), nu documentul oficial al DRDP Craiova, așa că, conform ghidului, articolul trebuie să treacă pe la redactor și să citeze explicit ziarul.}"
+  },
+  "scris": "2026-12-23T09:54:46+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
