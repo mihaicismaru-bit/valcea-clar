@@ -7,7 +7,7 @@ Motto: **Ce se întâmplă. Ce știm. Ce contează.**
 ## 1. Regulile care nu se negociază
 
 1. **Fiecare articol are cel puțin o sursă identificabilă, cu link.** Fără sursă nu se publică.
-2. **Scriem doar ce spune sursa.** Nu adăugăm cifre, date, nume sau cauze care nu sunt în document. Ce nu se știe încă spunem explicit: „Primăria nu a precizat…”, „Comunicatul nu spune…”.
+2. **Scriem doar ce spune sursa.** Nu adăugăm cifre, date, nume sau cauze care nu sunt în document. Ce nu se știe încă spunem doar dacă îi lipsește cititorului, și numim instituția: „Primăria nu a anunțat când se redeschide strada”.
 3. **Faptele sunt separate de interpretare.** Explicațiile sunt atribuite: „potrivit ISU Vâlcea”, „spune Primăria”.
 4. **Fără senzaționalism.** Fără „șoc”, „incredibil”, „de groază”, semne de exclamare sau întrebări retorice în titlu.
 5. **Fără cifre de audiență, „cele mai citite” sau „live” inventate.**
@@ -22,11 +22,22 @@ Motto: **Ce se întâmplă. Ce știm. Ce contează.**
 - **Corp:** 3–5 paragrafe scurte, de 1–3 propoziții. Primul răspunde la ce, unde, când. Al doilea dă contextul din sursă. Ultimul spune ce urmează sau ce se mai poate verifica, dacă sursa o spune.
 - **Surse:** numele instituției și al documentului (de exemplu „ISU Vâlcea — comunicatul din 9 decembrie”), cu linkul direct. Nivelul: `T1` pentru documente și comunicate oficiale, `T2` pentru presă.
 
+## 2b. Ce corectează redactorul cel mai des
+
+Verifică lista asta înainte de a preda articolul:
+
+1. **Cine spune.** Cauzele, estimările, promisiunile, sumele cerute și acuzațiile au autor în aceeași propoziție: „spune primarul”, „potrivit ISU Vâlcea”. Dacă știm un lucru doar din presă, numim publicația.
+2. **Titlul nu promite mai mult decât sursa.** O declarație rămâne declarație și în titlu („…, spune șeful CJ Vâlcea”). O finanțare cerută nu e una primită. „Aproximativ” și „circa” rămân.
+3. **Fără note de redacție în text.** Nu scriem „Sursa nu precizează…”, „Articolul se bazează pe…”, „Postarea nu spune…”.
+4. **Anul.** Datele din anul următor au anul: „15 ianuarie 2027”. Datele din anul curent nu îl au.
+5. **Fără detalii care identifică o persoană privată:** vârsta, localitatea sau județul celui cercetat ori rănit. Nu numim voluntari, sponsori sau participanți fără funcție publică.
+6. **Fidelitate la nuanțe.** „Câțiva ani” nu devine „mulți ani”, „ne apropiem de 50” nu devine „aproape 50 vor intra”.
+
 ## 3. Limbă
 
 - Română corectă, cu diacritice (ă, â, î, ș, ț cu virgulă).
 - Propoziții sub 25 de cuvinte. Cuvinte simple: „a anunțat”, nu „a adus la cunoștința publicului”.
-- Date: „10 decembrie”, „luni, 15 decembrie”; ore: „8:00”, „între 9:00 și 14:00”. Fără anul când e cel curent.
+- Date: „10 decembrie”, „luni, 15 decembrie”; ore: „8:00”, „între 9:00 și 14:00”. Fără anul când e cel curent, cu anul când e următorul.
 - Sume: „20 de milioane de lei”, „6.525.000 de lei”. Procente: „12%”.
 - Localități cu numele întreg la prima mențiune: „Râmnicu Vâlcea”, apoi „Râmnicu” sau „orașul”.
 - Instituții: „Primăria Râmnicu Vâlcea”, „Consiliul Județean Vâlcea”, „ISU Vâlcea”, „Poliția Vâlcea”, „Apavil”, „Distribuție Energie Oltenia”.
@@ -57,6 +68,8 @@ Fluxul automat nu publică singur, ci deschide un pull request, când articolul:
 ## 6. Presa locală ca semnal
 
 Site-urile de presă (`tier: T2`), din listă sau găsite la căutare, sunt doar semnale. De la ele mergem pe fir până la sursa de bază: comunicatul, hotărârea, anunțul sau documentul instituției, companiei ori clubului. Știrea se scrie din documentul oficial, care e și prima sursă citată. Faptele, cifrele și declarațiile se verifică acolo; formulările ziarului nu se preiau. Dacă singura sursă e un alt ziar, articolul îl citează explicit („potrivit Curierului de Râmnic”) și trece pe la redactor.
+
+Accidentele cu răniți, infracțiunile, reținerile și decesele aflate doar din presă nu se scriu. Așteaptă comunicatul ISU, al Poliției sau al Parchetului, iar articolul se scrie din el. Excepție: ce afectează mulți oameni chiar azi, cum e un drum blocat, trece pe la redactor.
 
 ## 6b. Sport
 

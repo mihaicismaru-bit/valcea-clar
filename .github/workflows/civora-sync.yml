@@ -53,7 +53,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -211,6 +211,16 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
         if: steps.state.outputs.deploy == 'true'
+        continue-on-error: true
+
+      # GitHub răspunde uneori „No artifacts named github-pages” deși arhiva e urcată; după o pauză merge.
+      - name: Pauză înainte de a doua încercare
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - id: deployment2
+        uses: actions/deploy-pages@v4
+        if: steps.deployment.outcome == 'failure'
 
       - name: Public readback of canonical current state
         if: steps.state.outputs.deploy == 'true'
