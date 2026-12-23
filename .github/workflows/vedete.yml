@@ -25,4 +25,4 @@ jobs:
       - name: Probă
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-        run: python3 scripts/vedete.py --proba
+        run: python3 scripts/vedete.py --proba --cont scmramnicuvalcea
