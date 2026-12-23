@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-23T16:23:22+02:00",
+  "updated_local": "2026-12-23T16:30:43+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
+      "section": "SPORT",
+      "headline": "Fotbal: SCM Râmnicu Vâlcea se reunește pe 11 ianuarie și joacă șapte amicale",
+      "dek": "Primul meci de pregătire este pe 16 ianuarie, cu Viitorul Budești. Clubul a anunțat și despărțirea de cel puțin cinci jucători.",
+      "paragraphs": [
+        "Echipa de fotbal SCM Râmnicu Vâlcea se reunește pe 11 ianuarie 2027, pentru a pregăti reluarea campionatului Ligii a 2-a. Sunt programate șapte meciuri amicale, a anunțat clubul pe Instagram.",
+        "Adversarele din ianuarie sunt ACS Viitorul Budești (16 ianuarie), CSM Jiul Petroșani (23 ianuarie) și CS Drobeta-Turnu Severin (30 ianuarie). În februarie urmează CSM Slatina (6 februarie), AFC Inter Stars 2020 Sibiu (10 februarie), Steaua București (13 februarie) și ACS Academica Balș (20 februarie).",
+        "Ora și locul fiecărui amical vor fi anunțate cu cel puțin trei zile înainte. În programul de pe site-ul clubului, după amicale urmează meciul cu Concordia, pe 27 februarie, de la 11:00.",
+        "Antrenorii Constantin Schumacher și Valentin Năstase au chemat la pregătirea echipei mari nouă juniori ai clubului. Echipa Under 19 este pe primul loc în clasament, potrivit clubului.",
+        "În postări din 18 și 19 decembrie, clubul a anunțat încheierea colaborării cu Alexandru Mitulețu, Gino Oprescu, Sebastian Ivan, Bogdan Florescu și Rareș Tomșa. Postările nu spun cine îi va înlocui."
+      ],
+      "sources": [
+        {
+          "name": "SCM Râmnicu Vâlcea (fotbal) — programul pregătirii, postarea de pe Instagram din 20 decembrie",
+          "url": "https://www.instagram.com/p/DhKOsMaoPI8/",
+          "tier": "T2"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea (fotbal) — una dintre postările despre plecări, 19 decembrie",
+          "url": "https://www.instagram.com/p/DhIQxyAIwoV/",
+          "tier": "T2"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea — site-ul oficial, programul meciurilor",
+          "url": "https://scmramnicuvalcea.ro/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "image_cautat": "2026-12-23",
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000103,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T16:30:43+02:00"
+    },
     {
       "id": "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
       "section": "SPORT",
@@ -459,9 +499,9 @@
       "priority": 2000091,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-22T21:56:19+02:00",
       "image_caption": "Foto de context: Palatul de Justiție, Tribunalul Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/tribunalul-valcea-2026-08.jpg",
@@ -7420,6 +7460,7 @@
     }
   ],
   "current_story_ids": [
+    "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
     "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
@@ -7430,10 +7471,10 @@
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
     "valcea-masa-calda-elevi-extindere-decembrie-2026",
     "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
-    "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
-    "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026"
+    "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026"
   ],
   "archive_story_ids": [
+    "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
