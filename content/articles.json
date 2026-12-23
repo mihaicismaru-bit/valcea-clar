@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-23T11:57:31+02:00",
+  "updated_local": "2026-12-23T11:58:40+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-ceata-drumuri-nationale-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "Ceață miercuri dimineață la Râmnicu Vâlcea, Brezoi și Vidra: vizibilitate sub 200 m",
+      "dek": "DRDP Craiova le recomandă șoferilor să adapteze viteza. Pe drumurile naționale din județ, carosabilul era curat și umed la ora 6:00.",
+      "paragraphs": [
+        "Ceața a redus vizibilitatea sub 200 de metri în zonele Vidra, Brezoi și Râmnicu Vâlcea, miercuri dimineață, 23 decembrie, potrivit unei informări a DRDP Craiova, citată de Eveniment Vâlcean.",
+        "Potrivit DRDP Craiova, la ora 6:00 carosabilul era curat și umed pe drumurile naționale din Vâlcea. Temperaturile din județ au variat între -3 și 8 grade Celsius, cerul era acoperit, fără precipitații, iar vântul calm.",
+        "Între 22 decembrie, ora 16:00, și 23 decembrie, ora 5:00, Secția Drumuri Naționale Vâlcea a intervenit cu 24 de autoutilaje și a folosit 42 de tone de sare, potrivit aceleiași surse.",
+        "DRDP Craiova recomandă șoferilor să adapteze viteza la condițiile de drum, să păstreze distanța față de celelalte vehicule și să folosească corect sistemele de iluminare."
+      ],
+      "sources": [
+        {
+          "name": "Eveniment Vâlcean — articolul din 23 decembrie, care citează informarea DRDP Craiova",
+          "url": "https://evenimentvalcean.ro/ceata-densa-pe-drumurile-din-valcea-vizibilitate-sub-200-de-metri-in-ramnicu-valcea-brezoi-si-vidra/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-ceata-drumuri-nationale-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000097,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-ceata-drumuri-nationale-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T11:58:40+02:00",
+      "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg",
+      "image_credit": "Claudiupt / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-ceata-drumuri-nationale-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
       "section": "UTIL",
@@ -462,9 +502,9 @@
       "priority": 2000085,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-22T07:59:40+02:00",
       "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
@@ -7185,6 +7225,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-ceata-drumuri-nationale-decembrie-2026",
     "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
     "valcea-masa-calda-elevi-extindere-decembrie-2026",
@@ -7195,10 +7236,10 @@
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
     "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
-    "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
-    "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026"
+    "ramnicu-valcea-impozite-locale-2027-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
     "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
     "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
