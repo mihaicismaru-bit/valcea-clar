@@ -1,16 +1,27 @@
 {
- "actualizat": "2026-12-23T08:57+02:00",
+ "actualizat": "2026-12-23T09:17+02:00",
  "postari": [
   {
    "local": "gallo-nero-ramnicu-valcea",
    "nume": "Gallo Nero",
    "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T08:57+02:00",
+   "la": "2026-12-23T09:17+02:00",
    "meniu": true,
    "pret": "22,50–45 lei",
    "text": "Meniul de azi e publicat pe site-ul restaurantului.",
    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
    "sursa": "site"
+  },
+  {
+   "local": "restaurant-forest-spa-stanesti",
+   "nume": "Restaurant Forest Spa",
+   "localitate": "Stănești",
+   "la": "2026-12-23T09:00+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "🎁 Un cadou de Crăciun pentru tine și familia ta! Dacă nu ați reușit încă să vă faceți planuri și vă doriți să îi surprindeți pe cei dragi cu un Crăciun diferit, fără…",
+   "url": "https://www.instagram.com/p/DhSCrbgCuZK/",
+   "sursa": "Instagram"
   },
   {
    "local": "la-trattoria-ramnicu-valcea",
