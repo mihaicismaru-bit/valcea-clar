@@ -147,7 +147,6 @@ def arata_tokenul(token: str) -> None:
         return
     expira = d.get('expires_at')
     cand = datetime.fromtimestamp(expira, timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if expira else 'fără dată de expirare'
-    print(f'Aplicație: {d.get("application")} ({d.get("app_id")})')
     print(f'Token {d.get("type")}: valabilitate {cand}; permisiuni: {", ".join(sorted(d.get("scopes") or []))}')
 
 
@@ -163,19 +162,6 @@ def proba(nume: list[str], citeste) -> None:
         for p in ((c.get('media') or {}).get('data') or [])[:3]:
             text = ' '.join((p.get('caption') or '').split())[:90]
             print(f'     {p["timestamp"][:10]} {p["media_type"]} foto={"da" if prima_foto(p) else "nu"} {p["permalink"]} {text}')
-
-
-def proba_facebook(pagini: list[str], token: str, ale_noastre: str) -> None:
-    """Ce pagini de Facebook se pot citi prin API. Paginile altora cer Page Public Content Access."""
-    for pagina in [ale_noastre, *pagini]:
-        for ce, cale, campuri in (('date', pagina, 'id,name,category,link'),
-                                  ('postări', f'{pagina}/feed', 'created_time,permalink_url')):
-            try:
-                r = graph('GET', cale, token, fields=campuri, **({'limit': 3} if ce == 'postări' else {}))
-            except RuntimeError as err:
-                print(f'-- fb {pagina} {ce}: {err}')
-                continue
-            print(f'OK fb {pagina} {ce}:', len(r['data']) if 'data' in r else r)
 
 
 def main(argv=None) -> int:
@@ -201,8 +187,6 @@ def main(argv=None) -> int:
     try:
         pagina, _ = deschide_pagina(token)
         ig_id = pagina['instagram_business_account']['id']
-        if args.proba and doc.get('facebook_candidati'):
-            proba_facebook(doc['facebook_candidati'], token, pagina['id'])
         cont_public(ig_id, token, 'instagram')  # contul Meta există mereu: verifică drepturile
     except (RuntimeError, KeyError) as err:
         print(f'Instagram: tokenul nu poate citi conturi publice ({err}). '
