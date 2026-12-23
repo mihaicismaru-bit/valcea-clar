@@ -58,10 +58,4 @@ jobs:
         run: python3 scripts/redactie.py --stare stare
       - name: Salvează starea
         if: always() && steps.cheie.outputs.ok == 'true'
-        run: |
-          set -euo pipefail
-          cd stare
-          git add -A
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -q -m "redactie: $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push origin redactie-stare
+        run: bash scripts/salveaza_stare.sh stare "redactie"
