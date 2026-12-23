@@ -1,0 +1,47 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-ereste-star-autorizatie-mediu-decembrie-2026",
+  "section": "MEDIU",
+  "headline": "Râmnicu Vâlcea: anunț public pentru autorizația de mediu a Ereste Star C.M",
+  "dek": "Publicul poate cere informații și poate depune observații la sediul DJM Vâlcea despre solicitarea unui punct de lucru din strada Timiș.",
+  "paragraphs": [
+   "Ereste Star C.M a depus o solicitare de obținere a autorizației de mediu pentru punctul de lucru din Râmnicu Vâlcea, strada Timiș, nr. 51C. Anunțul a fost publicat de Curierul de Vâlcea.",
+   "Activitatea are codul CAEN 2920: producția de caroserii pentru autovehicule, fabricarea de remorci și semiremorci. Titularul activității este reprezentat legal de Cojocaru Marin, potrivit anunțului.",
+   "Informații despre documentația depusă se pot obține la sediul DJM Vâlcea, strada Remus Bellu, nr. 6, Râmnicu Vâlcea, de luni până vineri, între 9:00 și 14:00.",
+   "Observațiile publicului se primesc zilnic la sediul DJM Vâlcea, pe toată durata procedurii de autorizare."
+  ],
+  "sources": [
+   {
+    "name": "Curierul de Vâlcea — Ereste Star C.M, anunț privind solicitarea autorizației de mediu",
+    "url": "https://www.curierul.ro/ereste-star-c-m-anunt-privind-solicitarea-autorizatiei-de-mediu/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Ereste Star C.M a cerut autorizație de mediu pentru punctul de lucru din Râmnicu Vâlcea, strada Timiș. Documentația poate fi consultată la DJM Vâlcea, luni-vineri, între 9:00 și 14:00, iar observațiile se primesc zilnic.",
+  "instagram": "A fost anunțată o solicitare de autorizație de mediu pentru un punct de lucru din Râmnicu Vâlcea, strada Timiș, nr. 51C. Documentația se consultă la DJM Vâlcea, luni-vineri, între 9:00 și 14:00. Observațiile publicului se primesc zilnic. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "726ff060b915",
+  "sursa": "curierul-de-valcea",
+  "sursa_url": "https://www.curierul.ro/ereste-star-c-m-anunt-privind-solicitarea-autorizatiei-de-mediu/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "redactor",
+   "motiv": "Conținutul respectă sursa: toate datele, orele, adresele și codul CAEN corespund. Singura sursă este un ziar (T2), așa că articolul trece pe la redactor, conform ghidului. Nu am găsit probleme reale care să ceară schimbări în text, dar ok rămâne false din cauza observațiilor notate.}</br>"
+  },
+  "probleme_prima_ciorna": 1,
+  "scris": "2026-12-23T19:41:42+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
