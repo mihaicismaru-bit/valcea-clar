@@ -177,8 +177,9 @@ SCHEMA_VERIFICARE = {
             'items': {
                 'type': 'object',
                 'properties': {'fragment': {'type': 'string'}, 'problema': {'type': 'string'},
-                               'fel': {'type': 'string', 'enum': ['fapt', 'atribuire', 'stil']}},
-                'required': ['fragment', 'problema', 'fel'],
+                               'fel': {'type': 'string', 'enum': ['fapt', 'atribuire', 'stil']},
+                               'cere_schimbare': {'type': 'boolean'}},
+                'required': ['fragment', 'problema', 'fel', 'cere_schimbare'],
                 'additionalProperties': False,
             },
         },
@@ -414,7 +415,7 @@ ROL_VERIFICARE = (
     'loc, nume și afirmație. Orice element care nu reiese din sursă e o problemă. Verifici și regulile din ghid: '
     'persoane private numite, minori, senzaționalism, lipsa sursei, și lista „Ce corectează redactorul cel mai des”. '
     'La fiecare problemă pune fel: fapt (nu reiese din sursă sau o contrazice), atribuire (afirmație, cifră sau promisiune '
-    'fără cine o spune), stil (restul). Treci doar probleme reale, care cer o schimbare în text; nu nota ce respectă deja ghidul. '
+    'fără cine o spune), stil (restul). cere_schimbare=false dacă, după ce ai explicat, textul poate rămâne așa. Treci doar probleme reale, care cer o schimbare în text; nu nota ce respectă deja ghidul. '
     'Nu sunt probleme: anul sau ziua săptămânii, dacă se potrivesc în calendar, și reformulările fidele. '
     'Nici faptul că știrea vine din presă ori că lipsește documentul oficial nu e o problemă de text: asta o vede redactorul separat. '
     'ok=true doar dacă nu există nicio problemă. recomandare: publica (fără probleme și risc de tip serviciu), '
@@ -522,7 +523,10 @@ class Redactie:
             f'Data de azi: {azi}.\n\n<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>\n\n'
             f'<sursa>\n{text_sursa}\n</sursa>'
         )
-        return self._sonnet(ROL_VERIFICARE, continut, SCHEMA_VERIFICARE)
+        rezultat = self._sonnet(ROL_VERIFICARE, continut, SCHEMA_VERIFICARE)
+        # verificatorul notează uneori și „nu e o problemă reală”; acelea ar cere degeaba o corectură
+        rezultat['probleme'] = [p for p in rezultat['probleme'] if p.get('cere_schimbare', True)]
+        return rezultat
 
 
 # ---------------------------------------------------------------- propuneri

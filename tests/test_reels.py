@@ -67,6 +67,18 @@ class TestReels(unittest.TestCase):
             self.assertFalse(reels.mai_sunt(self.stare, datetime.now(timezone.utc)))
         fa.assert_not_called()
 
+    def test_pauza_intre_doua_reels(self):
+        self.cfg.write_text('{"activ": true, "max_pe_zi": 4}', encoding='utf-8')
+        self.scrie(articol('a'))
+        acum = datetime.now(timezone.utc)
+        for minute, chemat in ((10, False), (41, True)):
+            (self.stare / 'reels.json').write_text(
+                json.dumps({'z': {'publicat': (acum - timedelta(minutes=minute)).isoformat()}}), encoding='utf-8')
+            with mock.patch.object(social, 'pagina_live', return_value=True), \
+                    mock.patch.object(reels, 'fa_video', return_value=None) as fa:
+                reels.posteaza(self.stare, 'tok', self.stare / 'v')
+            self.assertEqual(fa.called, chemat)
+
     def test_mai_sunt_pana_la_limita_zilei(self):
         self.cfg.write_text('{"activ": true, "max_pe_zi": 1}', encoding='utf-8')
         acum = datetime.now(timezone.utc)

@@ -176,6 +176,13 @@ class RedactieTests(unittest.TestCase):
         self.assertTrue(p['articol']['id'].startswith('horezu-apa-oprita-luni'))
         self.assertEqual((p['redactie']['verificare']['ok'], p['redactie']['probleme_prima_ciorna']), (True, 1))
 
+    def test_observatia_fara_schimbare_nu_cere_corectura(self):
+        verificare = dict(VERIFICARE, probleme=[
+            {'fragment': 'x', 'problema': 'fidel, nu e o problemă', 'fel': 'stil', 'cere_schimbare': False}])
+        client = self._secvential(self._triere, [ARTICOL, verificare])
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        self.assertEqual(self._propunere()['redactie']['verificare']['probleme'], [])
+
     def test_corectura_mai_slaba_nu_inlocuieste_ciorna(self):
         o_problema = {'fragment': 'x', 'problema': 'y', 'fel': 'stil'}
         prima = dict(VERIFICARE, ok=False, recomandare='redactor', probleme=[o_problema])

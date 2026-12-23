@@ -8,9 +8,8 @@ name: Redacție — Reels
 # zilei („rezumat_activ”). Videoclipurile rămân 14 zile ca artefact al rulării.
 
 on:
-  workflow_run:
-    workflows: ['Redacție — Facebook și Instagram']
-    types: [completed]
+  # social.yml îl pornește direct: un workflow_run nu vine după rulările pornite de alt workflow,
+  # adică tocmai după publicarea articolelor noi.
   schedule:
     - cron: '20 16,17,18 * * *'
   workflow_dispatch:
@@ -77,7 +76,7 @@ jobs:
           FORTAT: ${{ inputs.rezumat && '--fortat' || '' }}
         run: python3 scripts/reels.py rezumat --stare stare --iesire reels $FORTAT
       - name: Face și publică Reel-ul
-        if: github.event_name == 'workflow_run' || (github.event_name == 'workflow_dispatch' && !inputs.doar_proba && !inputs.rezumat)
+        if: github.event_name == 'workflow_dispatch' && !inputs.doar_proba && !inputs.rezumat
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           ART_ID: ${{ inputs.id }}
