@@ -56,10 +56,57 @@
    "foto": {
     "permis": false
    }
+  },
+  {
+   "nume": "Constantin Rădulescu",
+   "functie": "președintele Consiliului Județean Vâlcea",
+   "instagram": "radulescu_constantin",
+   "zona": "județul Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "SCM Râmnicu Vâlcea (handbal)",
+   "functie": "echipa de handbal feminin",
+   "instagram": "scmrmvl",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "Teatrul Anton Pann",
+   "functie": "instituție publică de spectacole",
+   "instagram": "teatrul_anton_pann_",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "Centrul de informare turistică Vâlcea",
+   "functie": "centru public de informare turistică",
+   "instagram": "discovervalceacounty",
+   "zona": "județul Vâlcea",
+   "foto": {
+    "permis": false
+   }
+  },
+  {
+   "nume": "Carpathian Latino Fest",
+   "functie": "festival de dans din Râmnicu Vâlcea",
+   "instagram": "carpathianlatinofest",
+   "zona": "Râmnicu Vâlcea",
+   "foto": {
+    "permis": false
+   }
   }
  ],
  "candidati": [
   "gallonerovalcea",
-  "cristianbuican"
+  "cristianbuican",
+  "teatrularielvalcea",
+  "visitvalcea"
  ]
 }
