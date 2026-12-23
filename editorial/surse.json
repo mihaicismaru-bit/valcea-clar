@@ -70,8 +70,8 @@
       "tier": "T1",
       "whitelist": false,
       "area": "județ",
-      "activ": false,
-      "nota": "Certificatul HTTPS al site-ului e incomplet (lipsește lanțul intermediar); îl reactivăm când e reparat."
+      "include": "/stiri-si-media/comunicate/.",
+      "nota": "Serverul nu trimite certificatul intermediar; îl avem în editorial/certificate/."
     },
     {
       "id": "distributie-oltenia",

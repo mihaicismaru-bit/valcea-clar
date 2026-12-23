@@ -17,6 +17,7 @@ import argparse
 import hashlib
 import json
 import re
+import ssl
 import sys
 import time
 import urllib.error
@@ -32,6 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
 PAUZA = ROOT / 'sync' / 'pauza'
 USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
+CERTIFICATE = ROOT / 'editorial' / 'certificate'
 TIMEOUT = 25
 SITEURI_IN_PARALEL = 8
 MAX_VAZUTE_PE_SURSA = 5000
@@ -42,6 +44,17 @@ EXCLUDE_IMPLICIT = re.compile(
     r'youtube\.com|linkedin\.com|tiktok\.com|whatsapp|/wp-login|/login|/cont/?$|/cart|'
     r'\.(jpe?g|png|gif|webp|svg|css|js|ico)(\?|$)|/feed/?$|/tag/|/author/|/page/\d+)'
 )
+
+
+def context_tls() -> ssl.SSLContext:
+    """Verificarea obișnuită, plus intermediarele pe care unele instituții uită să le trimită (Poliția)."""
+    context = ssl.create_default_context()
+    for pem in sorted(CERTIFICATE.glob('*.pem')):
+        context.load_verify_locations(cafile=pem)
+    return context
+
+
+TLS = context_tls()
 
 
 class _Linkuri(HTMLParser):
@@ -133,7 +146,7 @@ def _robots_permite(url: str, cache: dict) -> bool:
         rp = urllib.robotparser.RobotFileParser()
         try:
             req = urllib.request.Request(radacina + '/robots.txt', headers={'User-Agent': USER_AGENT})
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            with urllib.request.urlopen(req, timeout=TIMEOUT, context=TLS) as resp:
                 rp.parse(resp.read().decode('utf-8', 'replace').splitlines())
         except urllib.error.HTTPError as err:
             # 401/403: site-ul refuză roboții; alt cod (404, 5xx): fără reguli, totul e permis.
@@ -146,7 +159,7 @@ def _robots_permite(url: str, cache: dict) -> bool:
 
 def descarca(url: str) -> tuple[int, str]:
     req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept-Language': 'ro'})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    with urllib.request.urlopen(req, timeout=TIMEOUT, context=TLS) as resp:
         brut = resp.read(3_000_000)
         charset = resp.headers.get_content_charset() or 'utf-8'
         return resp.status, brut.decode(charset, 'replace')
