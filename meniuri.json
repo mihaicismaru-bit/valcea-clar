@@ -1,115 +1,15 @@
 {
- "actualizat": "2026-12-23T21:01+02:00",
- "postari": [
-  {
-   "local": "gallo-nero-ramnicu-valcea",
-   "nume": "Gallo Nero",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T21:01+02:00",
-   "meniu": true,
-   "pret": "22,50–45 lei",
-   "text": "Meniul de azi e publicat pe site-ul restaurantului.",
-   "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
-   "sursa": "site"
-  },
-  {
-   "local": "zadis-pizza-pasta-ramnicu-valcea",
-   "nume": "Zadis Pizza & Pasta",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T15:55+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "🎄 Program de Crăciun – Zadis Pizza & Pasta 24 decembrie – PROGRAM NORMAL 25 decembrie – ÎNCHIS 26 decembrie – ÎNCHIS 27 decembrie – PROGRAM NORMAL Vă dorim sărbători…",
-   "url": "https://www.instagram.com/p/DhSyOIChdn9/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T14:48+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "THE FINAL CHAPTER of 2026 ✨ La Trattoria – Vâlcea Între magia Crăciunului și promisiunile unui nou an, ne mai rămâne un ultim capitol de scris împreună… Pe 26 decembrie…",
-   "url": "https://www.instagram.com/p/DhSqeDxKdfY/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-mezza-luna-ramnicu-valcea",
-   "nume": "Restaurant Mezza Luna",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T11:37+02:00",
-   "meniu": true,
-   "pret": "",
-   "text": "🍽️ Meniul zilei 📅 Luni – Vineri 📞 Comenzi: +40 (770) 623 256 ⏰ Disponibil între 11:30 – 14:00",
-   "url": "https://www.instagram.com/p/DhSUqrKIj16/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-simfonia-ramnicu-valcea",
-   "nume": "Restaurant Simfonia",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T11:21+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Sărbători cu gust și voie bună! 🍷 Vă mulțumim pentru toate mesele petrecute împreună anul acesta. Vă dorim mese pline, oameni dragi aproape și un An Nou fericit…",
-   "url": "https://www.instagram.com/p/DhSSqYHJHcr/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "gallo-nero-ramnicu-valcea",
-   "nume": "Gallo Nero",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T10:56+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "",
-   "url": "https://www.instagram.com/p/DhSP4w6Iqva/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T10:47+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Inainte si dupa Craciun ramane mereu La Trattoria. Adunati-va si hai sa impartim niste preparate noi si cele oldies pentru cele mai frumoase zile in afara casei. Booking…",
-   "url": "https://www.instagram.com/reel/DhSO25oR3Ar/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-forest-spa-stanesti",
-   "nume": "Restaurant Forest Spa",
-   "localitate": "Stănești",
-   "la": "2026-12-23T09:00+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "🎁 Un cadou de Crăciun pentru tine și familia ta! Dacă nu ați reușit încă să vă faceți planuri și vă doriți să îi surprindeți pe cei dragi cu un Crăciun diferit, fără…",
-   "url": "https://www.instagram.com/p/DhSCrbgCuZK/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T07:56+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Ziua 23. Penultima🥲. Ne-am bucurat alaturi de voi la fiecare zi din decembrie. Tu ce paste comanzi azi? Oferta valabila in restaurant.",
-   "url": "https://www.instagram.com/p/DhR7OX2qOf7/",
-   "sursa": "Instagram"
-  }
- ],
+ "actualizat": "2026-12-24T01:45+02:00",
+ "postari": [],
  "confirmari": {
-  "bean-belt-bistro-ramnicu-valcea": "2026-12-23",
-  "gallo-nero-ramnicu-valcea": "2026-12-23",
-  "hanul-haiducilor-ramnicu-valcea": "2026-12-23",
-  "old-city-garden-ramnicu-valcea": "2026-12-23",
-  "restaurant-belvedere-ramnicu-valcea": "2026-12-23",
-  "restaurant-bulevard-ramnicu-valcea": "2026-12-23",
-  "restaurant-flamingo-ramnicu-valcea": "2026-12-23",
-  "restaurant-mezza-luna-ramnicu-valcea": "2026-12-23",
-  "restaurant-queen-ramnicu-valcea": "2026-12-23"
+  "bean-belt-bistro-ramnicu-valcea": "2026-12-24",
+  "gallo-nero-ramnicu-valcea": "2026-12-24",
+  "hanul-haiducilor-ramnicu-valcea": "2026-12-24",
+  "old-city-garden-ramnicu-valcea": "2026-12-24",
+  "restaurant-belvedere-ramnicu-valcea": "2026-12-24",
+  "restaurant-bulevard-ramnicu-valcea": "2026-12-24",
+  "restaurant-flamingo-ramnicu-valcea": "2026-12-24",
+  "restaurant-mezza-luna-ramnicu-valcea": "2026-12-24",
+  "restaurant-queen-ramnicu-valcea": "2026-12-24"
  }
 }
