@@ -8,7 +8,10 @@ Pentru fiecare rulare:
      după editorial/stil.md;
      O pistă din presă (T2) e urmărită întâi până la sursa de bază: pagina oficială din care
      a pornit știrea. Articolul se scrie din ea, iar presa rămâne pistă;
-  3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa;
+     Accidentele și faptele penale aflate doar din presă nu se scriu: așteaptă comunicatul
+     oficial, care intră în coadă pe cont propriu (vezi asteapta_oficial);
+  3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa. Dacă găsește
+     probleme, redactorul automat le corectează o dată și articolul e verificat din nou;
   4. propunere: editorial/propuneri/<id>.json, pe o ramură proprie, cu un pull request.
      Merge = publicat (scripts/integreaza.py îl mută în content/articles.json).
 
@@ -81,10 +84,11 @@ SCHEMA_TRIERE = {
                     'e_stire': {'type': 'boolean'},
                     'din_valcea': {'type': 'boolean'},
                     'risc': {'type': 'string', 'enum': RISCURI},
+                    'fapt_divers': {'type': 'boolean'},
                     'prioritate': {'type': 'string', 'enum': ['1', '2', '3']},
                     'motiv': {'type': 'string'},
                 },
-                'required': ['id', 'e_stire', 'din_valcea', 'risc', 'prioritate', 'motiv'],
+                'required': ['id', 'e_stire', 'din_valcea', 'risc', 'fapt_divers', 'prioritate', 'motiv'],
                 'additionalProperties': False,
             },
         },
@@ -171,8 +175,9 @@ SCHEMA_VERIFICARE = {
             'type': 'array',
             'items': {
                 'type': 'object',
-                'properties': {'fragment': {'type': 'string'}, 'problema': {'type': 'string'}},
-                'required': ['fragment', 'problema'],
+                'properties': {'fragment': {'type': 'string'}, 'problema': {'type': 'string'},
+                               'fel': {'type': 'string', 'enum': ['fapt', 'atribuire', 'stil']}},
+                'required': ['fragment', 'problema', 'fel'],
                 'additionalProperties': False,
             },
         },
@@ -188,6 +193,13 @@ SCHEMA_VERIFICARE = {
 
 def acum_utc() -> datetime:
     return datetime.now(timezone.utc).replace(microsecond=0)
+
+
+ZILE = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică']
+
+
+def data_de_azi(cand: datetime) -> str:
+    return f'{ZILE[cand.weekday()]}, {cand:%d.%m.%Y}'
 
 
 def slugifica(text: str, maxim: int = 80) -> str:
@@ -320,6 +332,15 @@ class Cost:
 
 # ---------------------------------------------------------------- apeluri la model
 
+def asteapta_oficial(e: dict) -> bool:
+    """Accident sau faptă penală aflată doar din presă: redactorul o respinge oricum, deci nu plătim scrierea.
+
+    Ce afectează mulți oameni azi (prioritate 1, de exemplu un drum blocat) merge mai departe.
+    """
+    t = e.get('triere') or {}
+    return e['tier'] == 'T2' and bool(t.get('fapt_divers')) and t.get('prioritate') != '1'
+
+
 def _text_json(response) -> dict:
     if response.stop_reason == 'refusal':
         raise RuntimeError('modelul a refuzat cererea')
@@ -344,6 +365,8 @@ ROL_TRIERE = (
     '(nu meniu, nu pagină de categorie, nu arhivă veche, nu reclamă)? Privește județul Vâlcea? '
     'Ce risc editorial are (serviciu = întreruperi, avertizări, program, evenimente, hotărâri neutre; '
     'persoane = oameni numiți, accidente, infracțiuni; politica; sanatate; altul)? '
+    'fapt_divers=true pentru accidente cu răniți sau morți, infracțiuni, agresiuni, rețineri, condamnări și decese; '
+    'false pentru restul, inclusiv incendii fără victime, acțiuni de prevenire și restricții de trafic. '
     'Prioritate 1 = afectează mulți oameni azi sau mâine, 3 = util dar fără grabă. '
     'Dacă linkul relatează același eveniment ca unul dintre titlurile deja publicate primite, '
     'pune e_stire=false și motivul „deja acoperit: <titlul>”, chiar dacă vine din altă sursă. '
@@ -380,10 +403,19 @@ ROL_SCRIERE = (
 ROL_VERIFICARE = (
     'Ești verificatorul VÂLCEA CLAR. Compari un articol cu textul sursei. Verifici fiecare cifră, dată, oră, '
     'loc, nume și afirmație. Orice element care nu reiese din sursă e o problemă. Verifici și regulile din ghid: '
-    'persoane private numite, minori, senzaționalism, lipsa sursei. '
+    'persoane private numite, minori, senzaționalism, lipsa sursei, și lista „Ce corectează redactorul cel mai des”. '
+    'La fiecare problemă pune fel: fapt (nu reiese din sursă sau o contrazice), atribuire (afirmație, cifră sau promisiune '
+    'fără cine o spune), stil (restul). Treci doar probleme reale, care cer o schimbare în text; nu nota ce respectă deja ghidul. '
+    'Nu sunt probleme: anul sau ziua săptămânii, dacă se potrivesc în calendar, și reformulările fidele. '
     'ok=true doar dacă nu există nicio problemă. recomandare: publica (fără probleme și risc de tip serviciu), '
     'redactor (probleme mici sau subiect sensibil), respinge (greșeli de fond sau nu e știre).'
 )
+
+
+def _greutate(verificare: dict) -> tuple[int, int]:
+    """Întâi problemele de fapt și de atribuire, apoi totalul."""
+    grave = sum(p.get('fel') != 'stil' for p in verificare['probleme'])
+    return grave, len(verificare['probleme'])
 
 
 class Redactie:
@@ -438,10 +470,46 @@ class Redactie:
         )
         return self._sonnet(ROL_SCRIERE, continut, SCHEMA_ARTICOL)
 
-    def verifica(self, articol: dict, text_sursa: str) -> dict:
+    def corecteaza(self, element: dict, articol: dict, verificare: dict, text_sursa: str, azi: str) -> dict:
+        continut = (
+            f'Data de azi: {azi}.\nSursa: {element["sursa_nume"]} ({element["tier"]})\nAdresa: {element["url"]}\n\n'
+            'Mai jos e articolul scris de tine și problemele găsite la verificare. Rescrie articolul rezolvând fiecare '
+            'problemă și întoarce-l întreg, inclusiv textele pentru facebook și instagram, care trebuie să spună același lucru. '
+            'Schimbă doar ce cere o problemă; restul rămâne cuvânt cu cuvânt. Ce nu reiese din sursă se scoate, nu se '
+            'înlocuiește cu o presupunere.\n\n'
+            f'<articol>\n{json.dumps(articol, ensure_ascii=False, indent=1)}\n</articol>\n\n'
+            f'<probleme>\n{json.dumps(verificare["probleme"], ensure_ascii=False, indent=1)}\n</probleme>\n\n'
+            f'<sursa>\n{text_sursa}\n</sursa>'
+        )
+        return self._sonnet(ROL_SCRIERE, continut, SCHEMA_ARTICOL)
+
+    def scrie_verificat(self, element: dict, text_sursa: str, azi: str) -> tuple[dict, dict | None, int]:
+        """Articolul, verificarea lui și câte probleme avea prima ciornă. O singură rundă de corectură.
+
+        Rămâne prima ciornă dacă a doua nu e mai bună, ca o corectură nereușită să nu strice articolul.
+        """
+        articol = self.scrie(element, text_sursa, azi)
+        if not articol['publica']:
+            return articol, None, 0
+        verificare = self.verifica(articol, text_sursa, azi)
+        gasite = len(verificare['probleme'])
+        if verificare['recomandare'] == 'respinge' or not gasite or self.cost.ramas() <= 0:
+            return articol, verificare, gasite
+        try:
+            nou = self.corecteaza(element, articol, verificare, text_sursa, azi)
+            if nou['publica']:
+                a_doua = self.verifica(nou, text_sursa, azi)
+                if a_doua['recomandare'] != 'respinge' and _greutate(a_doua) < _greutate(verificare):
+                    nou['slug'] = articol['slug']
+                    return nou, a_doua, gasite
+        except Exception as err:  # corectura e un ajutor: fără ea, articolul merge la redactor ca înainte
+            print(f'corectura a eșuat: {type(err).__name__}: {err}'[:200])
+        return articol, verificare, gasite
+
+    def verifica(self, articol: dict, text_sursa: str, azi: str) -> dict:
         art = {k: articol[k] for k in ('headline', 'dek', 'paragraphs', 'sources')}
         continut = (
-            f'<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>\n\n'
+            f'Data de azi: {azi}.\n\n<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>\n\n'
             f'<sursa>\n{text_sursa}\n</sursa>'
         )
         return self._sonnet(ROL_VERIFICARE, continut, SCHEMA_VERIFICARE)
@@ -449,7 +517,8 @@ class Redactie:
 
 # ---------------------------------------------------------------- propuneri
 
-def construieste_propunere(element: dict, articol: dict, verificare: dict, cand: datetime) -> dict:
+def construieste_propunere(element: dict, articol: dict, verificare: dict, cand: datetime,
+                           probleme_ciorna: int = 0) -> dict:
     luna = cand.strftime('%Y-%m')
     slug = slugifica(articol['slug'])
     if luna[:4] not in slug:
@@ -474,6 +543,7 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'whitelist': element['whitelist'],
             'risc': articol['risc'],
             'verificare': verificare,
+            'probleme_prima_ciorna': probleme_ciorna,
             'scris': cand.isoformat(),
             'model': MODEL_SCRIERE,
             'persoane_publice': articol.get('persoane_publice') or [],
@@ -556,7 +626,7 @@ _{a['dek']}_
 **Verificare:** {'✅ fără probleme' if v['ok'] else '⚠️ are observații'} · recomandare: **{v['recomandare']}** · risc: {r['risc']}
 {v['motiv']}
 
-Probleme găsite:
+Probleme găsite (prima ciornă avea {r.get('probleme_prima_ciorna', 0)}):
 {probleme}
 
 **Sursa de bază:** {baza}
@@ -748,6 +818,12 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                                 if e.get('stare') in ('propus', 'deja_publicat') and e.get('gasit', '') >= prag]
     redactie.titluri_propuse += titluri_pr_deschise()
 
+    # trierile dinainte de „fapt_divers” se refac o dată, ca accidentele din coadă să nu se mai scrie degeaba
+    for e in coada:
+        t = e.get('triere') or {}
+        if e.get('stare') == 'de_scris' and e['tier'] == 'T2' and t.get('risc') == 'persoane' and 'fapt_divers' not in t:
+            e['stare'] = 'nou'
+
     # 1. triere
     noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
     if noi:
@@ -758,6 +834,9 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                 continue
             e['triere'] = d
             e['stare'] = 'de_scris' if (d['e_stire'] and d['din_valcea']) else 'respins'
+            if e['stare'] == 'de_scris' and asteapta_oficial(e):
+                e['stare'] = 'asteapta_oficial'
+                jurnal.append(f'așteaptă comunicatul oficial: {e["text"][:120]} — {e["url"]}')
     print(f'Triere: {len(noi)} elemente noi, {sum(e.get("stare") == "de_scris" for e in noi)} de scris.')
 
     # 2-4. scriere, verificare, propunere
@@ -768,23 +847,22 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
         if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
             break
         try:
-            text = text_de_lucru(redactie, surse, e, cand.strftime('%d.%m.%Y'),
+            text = text_de_lucru(redactie, surse, e, data_de_azi(cand),
                                  cautare.documente_oficiale(coada))
             if len(text) < 200:
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
-            articol = redactie.scrie(e, text, cand.strftime('%d.%m.%Y'))
+            articol, verificare, probleme_ciorna = redactie.scrie_verificat(e, text, data_de_azi(cand))
             if not articol['publica']:
                 e['stare'] = 'respins'
                 e['motiv'] = articol['motiv_nepublicare']
                 jurnal.append(f'respins la scriere: {e["url"]} — {articol["motiv_nepublicare"]}')
                 continue
-            verificare = redactie.verifica(articol, text)
             if verificare['recomandare'] == 'respinge':
                 e['stare'] = 'respins'
                 e['motiv'] = verificare['motiv']
                 jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
                 continue
-            propunere = construieste_propunere(e, articol, verificare, cand)
+            propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna)
             if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
                 e['stare'] = 'respins'
                 e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'

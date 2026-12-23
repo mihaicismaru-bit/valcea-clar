@@ -135,6 +135,26 @@ def linkuri_domino(raspuns: str, baza: str) -> list[dict]:
     return rezultat
 
 
+def pe_ani(sursa: dict, azi: datetime) -> list[dict]:
+    """Sursa cu {an} în adresă, pentru anul curent. În ianuarie și februarie și pentru anul trecut.
+
+    Registrul noului an apare abia la prima hotărâre, iar cele din decembrie se urcă și în ianuarie.
+    """
+    if '{an}' not in sursa['url']:
+        return [sursa]
+    ani = [azi.year, azi.year - 1] if azi.month <= 2 else [azi.year]
+    return [{**sursa, 'pagina': f"{sursa['id']}@{an}", 'url': sursa['url'].replace('{an}', str(an))} for an in ani]
+
+
+def taie_pagina(html: str, titlu: str | None) -> str:
+    """Pagina până la primul titlu (h1–h4) care conține `titlu`; întreagă dacă titlul lipsește."""
+    if titlu:
+        for m in re.finditer(r'(?is)<(h[1-4])\b[^>]*>(.*?)</\1>', html):
+            if titlu.lower() in ' '.join(re.sub(r'<[^>]+>', ' ', m[2]).split()).lower():
+                return html[:m.start()]
+    return html
+
+
 def id_element(url: str) -> str:
     return hashlib.sha1(url.encode('utf-8')).hexdigest()[:12]
 
@@ -166,7 +186,7 @@ def descarca(url: str) -> tuple[int, str]:
 
 
 def descarca_toate(surse: list[dict]) -> dict[str, tuple[int, str] | Exception]:
-    """Paginile surselor, pe id. Site-uri diferite merg în paralel; același site, pe rând, cu pauză."""
+    """Paginile surselor, pe „pagina” sau id. Site-uri diferite merg în paralel; același site, pe rând, cu pauză."""
     pe_site: dict[str, list[dict]] = {}
     for sursa in surse:
         pe_site.setdefault(urlparse(sursa['url']).netloc, []).append(sursa)
@@ -175,14 +195,15 @@ def descarca_toate(surse: list[dict]) -> dict[str, tuple[int, str] | Exception]:
         robots: dict = {}
         pagini = {}
         for i, sursa in enumerate(grup):
+            cheie = sursa.get('pagina', sursa['id'])
             if i:
                 time.sleep(1)
             try:
                 if not _robots_permite(sursa['url'], robots):
                     raise RuntimeError('robots.txt nu permite')
-                pagini[sursa['id']] = descarca(sursa['url'])
+                pagini[cheie] = descarca(sursa['url'])
             except Exception as err:  # o sursă căzută nu oprește restul
-                pagini[sursa['id']] = err
+                pagini[cheie] = err
         return pagini
 
     toate: dict = {}
@@ -275,19 +296,25 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
     # Paginile de Facebook ale altora nu se citesc automat (fără aprobare Meta, fără scraping).
     surse = [s for s in config['sources'] if s.get('canal') != 'facebook'
              and (s['id'] in doar if doar else s.get('activ', True) is not False)]
-    pagini = descarca_toate(surse)
-    for sursa in surse:
+    azi = datetime.now(timezone.utc)
+    variante = [pe_ani(s, azi) for s in surse]
+    pagini = descarca_toate([v for grup in variante for v in grup])
+    for grup in variante:
+        sursa = grup[0]
         linie = {'sursa': sursa['id'], 'http': '-', 'linkuri': 0, 'noi': 0, 'eroare': ''}
         try:
-            pagina = pagini[sursa['id']]
-            if isinstance(pagina, Exception):
-                raise pagina
-            status, html = pagina
-            linie['http'] = status
-            if sursa.get('canal') == 'domino':
-                linkuri = linkuri_domino(html, sursa['url'])
-            else:
-                linkuri = extrage_linkuri(html, sursa['url'], sursa.get('include'), sursa.get('exclude'))
+            citite = [(v, pagini[v.get('pagina', v['id'])]) for v in grup]
+            bune = [(v, p) for v, p in citite if not isinstance(p, Exception)]
+            if not bune:
+                raise citite[0][1]
+            linie['http'] = bune[0][1][0]
+            linkuri, html = [], ''
+            for v, (_status, brut) in bune:
+                html = taie_pagina(brut, v.get('pana_la'))
+                if v.get('canal') == 'domino':
+                    linkuri += linkuri_domino(html, v['url'])
+                else:
+                    linkuri += extrage_linkuri(html, v['url'], v.get('include'), v.get('exclude'))
             linie['linkuri'] = len(linkuri)
             # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
             if not linkuri and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):

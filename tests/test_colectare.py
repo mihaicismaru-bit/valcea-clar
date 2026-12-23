@@ -1,7 +1,9 @@
 import json
+import re
 import ssl
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -116,6 +118,43 @@ class RuleazaTests(unittest.TestCase):
         colectare.ruleaza(stare, proba=True)
         self.assertFalse(stare.exists())
 
+
+
+class AnSiTaiereTests(unittest.TestCase):
+    setUp = RuleazaTests.setUp
+    _descarca = RuleazaTests._descarca
+
+    AN = {'id': 'hcl', 'name': 'HCL', 'url': 'https://hcl.ro/{an}/', 'tier': 'T1'}
+
+    def test_anul_din_adresa_se_schimba_singur(self):
+        adrese = lambda *d: [s['url'] for s in colectare.pe_ani(self.AN, datetime(*d))]
+        self.assertEqual(adrese(2026, 12, 31), ['https://hcl.ro/2026/'])
+        self.assertEqual(adrese(2027, 1, 1), ['https://hcl.ro/2027/', 'https://hcl.ro/2026/'])
+        self.assertEqual(adrese(2027, 3, 1), ['https://hcl.ro/2027/'])
+
+    def test_in_ianuarie_registrul_nou_lipsa_nu_strica_sursa_iar_apoi_aduce_hotararea(self):
+        self.surse.write_text(json.dumps({'sources': [self.AN]}), encoding='utf-8')
+        self.pagini['https://hcl.ro/2026/'] = '<a href="/2026/h1">Hotărârea 1</a>'
+        stare = self.root / 'stare'
+        with patch.object(colectare, 'datetime', wraps=colectare.datetime) as ceas:
+            ceas.now.return_value = datetime(2027, 1, 5, tzinfo=timezone.utc)
+            colectare.ruleaza(stare, proba=False)
+            raport = json.loads((stare / 'ultima_rulare.json').read_text())['raport']
+            self.assertEqual([(r['sursa'], r['eroare']) for r in raport], [('hcl', '')])
+            self.pagini['https://hcl.ro/2027/'] = '<a href="/2027/h1">Prima hotărâre din 2027</a>'
+            colectare.ruleaza(stare, proba=False)
+        coada = json.loads((stare / 'coada.json').read_text())
+        self.assertEqual([e['url'] for e in coada], ['https://hcl.ro/2027/h1'])
+
+    def test_pana_la_taie_recomandarile(self):
+        html = '<h2>Oraș</h2><a href="/1">1</a><h2 class="x"> <span>Evenimente recomandate</span></h2><a href="/2">2</a>'
+        self.assertNotIn('/2', colectare.taie_pagina(html, 'Evenimente recomandate'))
+        self.assertEqual(colectare.taie_pagina(html, 'Altceva'), html)
+
+    def test_sursele_reale_nu_au_anul_scris_de_mana(self):
+        surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
+        self.assertEqual([s['id'] for s in surse['sources']
+                          if s.get('activ', True) and re.search(r'20[2-3]\d', s['url'])], [])
 
 
 class TestAmorsare(unittest.TestCase):

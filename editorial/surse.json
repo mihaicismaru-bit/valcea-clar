@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă.",
+  "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă. {an} în url devine anul curent. pana_la taie pagina la primul titlu cu acest text.",
   "sources": [
     {
       "id": "primaria-rmv",
@@ -14,19 +14,19 @@
     },
     {
       "id": "primaria-rmv-hcl",
-      "name": "Consiliul Local Râmnicu Vâlcea — hotărâri 2026",
-      "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn?ReadViewEntries&OutputFormat=JSON&Count=60",
+      "name": "Consiliul Local Râmnicu Vâlcea — hotărâri",
+      "url": "https://dm.primariavl.ro/dm/{an}/hotarari.nsf/vwHotarariByAn?ReadViewEntries&OutputFormat=JSON&Count=60",
       "tier": "T1",
       "whitelist": true,
       "area": "Râmnicu Vâlcea",
       "activ": true,
-      "nota": "Registrul public al hotărârilor, citit în format JSON. Anul e în adresă: de schimbat în ianuarie (2027).",
+      "nota": "Registrul public al hotărârilor, citit în format JSON. {an} din adresă devine singur anul curent; în ianuarie și februarie se citește și registrul anului trecut.",
       "canal": "domino"
     },
     {
       "id": "primaria-rmv-autorizatii",
       "name": "Primăria Râmnicu Vâlcea — autorizații de construire",
-      "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026",
+      "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory={an}",
       "tier": "T1",
       "whitelist": true,
       "area": "Râmnicu Vâlcea"
@@ -41,8 +41,8 @@
     },
     {
       "id": "cj-valcea-hotarari",
-      "name": "Consiliul Județean Vâlcea — hotărâri 2026",
-      "url": "https://cjvalcea.ro/monitorul-oficial-local/hotararile-autoritatii-deliberative/2026-hotararile-autoritatii-deliberative/",
+      "name": "Consiliul Județean Vâlcea — hotărâri",
+      "url": "https://cjvalcea.ro/monitorul-oficial-local/hotararile-autoritatii-deliberative/{an}-hotararile-autoritatii-deliberative/",
       "tier": "T1",
       "whitelist": true,
       "area": "județ"
@@ -156,7 +156,8 @@
       "whitelist": false,
       "area": "Râmnicu Vâlcea",
       "include": "/evenimente/(?!ramnicu-valcea)",
-      "nota": "Agregator de evenimente din toate sălile din oraș (teatru, concerte, stand-up). Pentru agenda Unde ieșim."
+      "pana_la": "Evenimente recomandate",
+      "nota": "De la „Evenimente recomandate” în jos pagina arată spectacole din toată țara, deci citim doar ce e deasupra. Agregator de evenimente din toate sălile din oraș (teatru, concerte, stand-up). Pentru agenda Unde ieșim."
     },
     {
       "id": "casa-sindicatelor",

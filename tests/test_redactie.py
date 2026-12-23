@@ -151,6 +151,54 @@ class RedactieTests(unittest.TestCase):
         self.assertIn('dublură', coada['a1']['motiv'])
         self.assertFalse(self.propuneri.exists())
 
+    def _secvential(self, triere, raspunsuri):
+        """Client care dă răspunsurile Sonnet în ordine."""
+        client = ClientFals(triere, None, None)
+        coada = iter(raspunsuri)
+
+        def create(**kw):
+            client.apeluri.append(kw)
+            return _raspuns(next(coada))
+        client.beta.messages.create = create
+        return client
+
+    def _propunere(self):
+        return json.loads(next(self.propuneri.glob('*.json')).read_text())
+
+    def test_problemele_gasite_se_corecteaza_o_data(self):
+        cu_probleme = dict(VERIFICARE, ok=False, recomandare='redactor',
+                           probleme=[{'fragment': 'x', 'problema': 'fără autor', 'fel': 'atribuire'}])
+        corectat = dict(ARTICOL, headline='Horezu: apa se oprește luni, spune Apavil', slug='alt-slug')
+        client = self._secvential(self._triere, [ARTICOL, cu_probleme, corectat, VERIFICARE])
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        p = self._propunere()
+        self.assertEqual(p['articol']['headline'], corectat['headline'])
+        self.assertTrue(p['articol']['id'].startswith('horezu-apa-oprita-luni'))
+        self.assertEqual((p['redactie']['verificare']['ok'], p['redactie']['probleme_prima_ciorna']), (True, 1))
+
+    def test_corectura_mai_slaba_nu_inlocuieste_ciorna(self):
+        o_problema = {'fragment': 'x', 'problema': 'y', 'fel': 'stil'}
+        prima = dict(VERIFICARE, ok=False, recomandare='redactor', probleme=[o_problema])
+        a_doua = dict(prima, probleme=[dict(o_problema, fel='fapt')])
+        client = self._secvential(self._triere, [ARTICOL, prima, dict(ARTICOL, headline='Altceva'), a_doua])
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        self.assertEqual(self._propunere()['articol']['headline'], ARTICOL['headline'])
+
+    def test_accidentul_din_presa_asteapta_comunicatul_fara_sa_fie_scris(self):
+        coada = json.loads((self.stare / 'coada.json').read_text())
+        coada = [dict(coada[0], tier='T2'), dict(coada[1], tier='T2'), dict(coada[0], id='c3', url='https://apavil.ro/?p=3'),
+                 # triat înainte de fapt_divers: se triază din nou
+                 dict(coada[0], id='d4', url='https://ziar.ro/4', tier='T2', stare='de_scris',
+                      triere={'risc': 'persoane', 'prioritate': '3'})]
+        (self.stare / 'coada.json').write_text(json.dumps(coada))
+        d = {'e_stire': True, 'din_valcea': True, 'risc': 'persoane', 'fapt_divers': True, 'motiv': ''}
+        triere = {'elemente': [{**d, 'id': 'a1', 'prioritate': '2'}, {**d, 'id': 'b2', 'prioritate': '1'},
+                               {**d, 'id': 'c3', 'prioritate': '2'}, {**d, 'id': 'd4', 'prioritate': '3'}]}
+        with patch.object(redactie, 'MAX_ARTICOLE_PE_RULARE', 0):
+            redactie.ruleaza(self.stare, True, ClientFals(lambda kw: triere, ARTICOL, VERIFICARE))
+        stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(stari, {'a1': 'asteapta_oficial', 'b2': 'de_scris', 'c3': 'de_scris', 'd4': 'asteapta_oficial'})
+
     def test_html_in_text_ignora_meniul_si_scripturile(self):
         text = redactie.html_in_text('<nav>Meniu</nav><script>x=1</script><h1>Titlu</h1><p>Corp  text</p>')
         self.assertEqual(text, 'Titlu\nCorp text')
