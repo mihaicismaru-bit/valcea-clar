@@ -1,16 +1,27 @@
 {
- "actualizat": "2026-12-23T15:54+02:00",
+ "actualizat": "2026-12-23T16:13+02:00",
  "postari": [
   {
    "local": "gallo-nero-ramnicu-valcea",
    "nume": "Gallo Nero",
    "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T15:54+02:00",
+   "la": "2026-12-23T16:13+02:00",
    "meniu": true,
    "pret": "22,50–45 lei",
    "text": "Meniul de azi e publicat pe site-ul restaurantului.",
    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
    "sursa": "site"
+  },
+  {
+   "local": "zadis-pizza-pasta-ramnicu-valcea",
+   "nume": "Zadis Pizza & Pasta",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-23T15:55+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "🎄 Program de Crăciun – Zadis Pizza & Pasta 24 decembrie – PROGRAM NORMAL 25 decembrie – ÎNCHIS 26 decembrie – ÎNCHIS 27 decembrie – PROGRAM NORMAL Vă dorim sărbători…",
+   "url": "https://www.instagram.com/p/DhSyOIChdn9/",
+   "sursa": "Instagram"
   },
   {
    "local": "la-trattoria-ramnicu-valcea",
