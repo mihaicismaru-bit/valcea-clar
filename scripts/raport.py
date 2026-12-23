@@ -107,27 +107,32 @@ def _titlu(text: str | None) -> str:
     linii = [l.strip() for l in (text or '').splitlines() if l.strip()]
     if len(linii) > 1 and linii[0].isupper():  # „CE S-A ÎNTÂMPLAT AZI ÎN VÂLCEA” e eticheta seriei
         linii = linii[1:]
-    return (linii or ['(fără text)'])[0][:90]
+    return (linii or ['(fără text)'])[0].removeprefix('Ce s-a întâmplat azi în Vâlcea · ')[:90]
 
 
 def instagram(graph, ig: str, token: str, fs: list) -> dict:
     rez = {'urmaritori': graph('GET', ig, token, fields='followers_count').get('followers_count')}
-    media = graph('GET', f'{ig}/media', token, limit=60,
-                  fields=f'{IG_CAMPURI},insights.metric({IG_METRICI})').get('data') or []
+    media, dupa = [], {}
+    for _ in range(4):
+        lot = graph('GET', f'{ig}/media', token, limit=50, fields=f'{IG_CAMPURI},insights.metric({IG_METRICI})', **dupa)
+        media += lot.get('data') or []
+        cursor = ((lot.get('paging') or {}).get('cursors') or {}).get('after')
+        if not cursor or not lot.get('data') or moment(lot['data'][-1]['timestamp']) < fs[1][0]:
+            break
+        dupa = {'after': cursor}
     rez['postari'] = [{'id': m['id'], 'titlu': _titlu(m.get('caption')), 'cand': m['timestamp'], 'link': m.get('permalink'),
                        'fel': m.get('media_product_type'), 'aprecieri': m.get('like_count'),
                        'comentarii': m.get('comments_count'), **_insights(m)}
                       for m in media if in_fereastra(m['timestamp'], (fs[1][0], fs[0][1]))]
-    reels = [p for p in rez['postari'] if p['fel'] == 'REELS']
-    if reels:
+    # timpul de privire se cere pe rând; doar pentru săptămâna raportată, ca să rămână puține cereri
+    for p in [p for p in rez['postari'] if p['fel'] == 'REELS' and in_fereastra(p['cand'], fs[0])][:35]:
         try:
-            timp = graph('GET', '', token, ids=','.join(p['id'] for p in reels[:50]),
-                         fields='insights.metric(ig_reels_avg_watch_time)')
-            for p in reels:
-                ms = _insights(timp.get(p['id']) or {}).get('ig_reels_avg_watch_time')
-                p['secunde_medii'] = round(ms / 1000, 1) if ms else None
+            ms = _insights({'insights': graph('GET', f'{p["id"]}/insights', token, metric='ig_reels_avg_watch_time')}
+                           ).get('ig_reels_avg_watch_time')
         except RuntimeError as err:
             rez['fara_timp'] = str(err)
+            break
+        p['secunde_medii'] = round(ms / 1000, 1) if ms else None
     for cheie, f in (('cont', fs[0]), ('cont_inainte', fs[1])):
         try:
             d = graph('GET', f'{ig}/insights', token, metric='reach,profile_views,website_clicks', period='day',
@@ -247,11 +252,13 @@ def markdown(d: dict, fs: list) -> str:
         rand('Instagram: Reels publicate', a['nr'], b['nr'])
         rand('Instagram: vizionări, total', _nr(a['total']), _nr(b['total']))
         rand('Instagram: vizionări pe Reel, mediană', _nr(a['mediana']), _nr(b['mediana']))
-        rand('Instagram: secunde privite, medie', _nr(a['secunde'], 1), _nr(b['secunde'], 1))
+        rand('Instagram: secunde privite, medie', _nr(a['secunde'], 1), '')
         ca, cb = ig['cont'], ig['cont_inainte']
         for cheie, nume in (('profile_views', 'vizite pe profil'), ('website_clicks', 'clicuri spre site')):
             if ca.get(cheie) is not None:
                 rand(f'Instagram: {nume}', _nr(ca[cheie]), _nr(cb.get(cheie)))
+        if ig.get('fara_timp'):
+            lipsa.append(f'- **Instagram, secunde privite:** {ig["fara_timp"]}')
         if ca.get('eroare'):
             lipsa.append(f'- **Instagram, vizite pe profil:** {ca["eroare"]}')
         detalii += ['', '## Instagram, cele mai văzute'] + [''] + _clasament(pe[0])
