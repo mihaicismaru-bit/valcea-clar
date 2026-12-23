@@ -31,6 +31,9 @@ class Prospetime(unittest.TestCase):
         self.assertNotIn('program', prospetime.curat(local(program_sursa=None), AZI), 'programul din OpenStreetMap nu se arată')
         self.assertEqual(prospetime.curat(local(telefoane=[{'numar': '0350111222', 'url': SITE}]), AZI)['telefoane'], [])
 
+    def test_ultima_reverificare(self):
+        self.assertEqual(prospetime.ultima([local(), local(telefoane=[{'numar': '1', 'url': SITE}])]), '2027-02-20')
+
     def reverifica(self, pagina, editat, tags):
         def citeste(url):
             if 'api.openstreetmap.org' in url:

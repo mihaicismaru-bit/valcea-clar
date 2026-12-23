@@ -22,6 +22,11 @@
   const ora = (data) => new Intl.DateTimeFormat('ro-RO', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit' }).format(data);
   const azi = ziua(new Date());
 
+  // o filă rămasă deschisă de ieri nu arată meniul de ieri
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && ziua(new Date()) !== azi) window.location.reload();
+  });
+
   function element(tip, text, clasa) {
     const e = document.createElement(tip);
     if (text) e.textContent = text;

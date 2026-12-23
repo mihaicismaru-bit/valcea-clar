@@ -72,9 +72,12 @@ jobs:
           python3 scripts/vedete.py --stare stare
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-      - name: Pornește citirea meniului zilei
+      - name: Pornește citirea meniului zilei și reverificarea ghidului
         continue-on-error: true
-        run: gh workflow run meniuri.yml --ref main
+        run: |
+          gh workflow run meniuri.yml --ref main
+          # ora din prospetime.yml poate fi sărită de GitHub: dacă ghidul nu a fost reverificat de o săptămână, îl pornim de aici
+          if python3 scripts/prospetime.py --la-zi; then echo 'Ghidul e la zi.'; else gh workflow run prospetime.yml --ref main; fi
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Salvează coada

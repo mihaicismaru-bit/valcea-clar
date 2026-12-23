@@ -51,6 +51,11 @@ def curat(local: dict, azi: date) -> dict:
     return rezultat
 
 
+def ultima(localuri: list[dict]) -> str:
+    """Ziua celei mai recente reverificări."""
+    return max(t.get('verificat', '') for local in localuri for t in local.get('telefoane') or [])
+
+
 def citeste(url: str) -> str:
     cerere = urllib.request.Request(url, headers={'User-Agent': AGENT})
     with urllib.request.urlopen(cerere, timeout=30) as raspuns:
@@ -127,9 +132,12 @@ def reverifica(localuri: list[dict], azi: date, citeste=citeste_sursa) -> list[s
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--actualizeaza', action='store_true')
+    parser.add_argument('--la-zi', action='store_true', help='iese cu 1 dacă ultima reverificare e mai veche de o săptămână')
     args = parser.parse_args()
     azi = datetime.now(ZoneInfo('Europe/Bucharest')).date()
     doc = json.loads(GHID.read_text(encoding='utf-8'))
+    if args.la_zi:
+        return int(zile(ultima(doc['localuri']), azi) >= 7)
     for rand in reverifica(doc['localuri'], azi):
         print('LIPSĂ', rand)
     curate = [curat(local, azi) for local in doc['localuri']]
