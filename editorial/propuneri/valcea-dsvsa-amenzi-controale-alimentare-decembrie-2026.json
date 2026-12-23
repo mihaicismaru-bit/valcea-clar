@@ -1,0 +1,59 @@
+{
+ "articol": {
+  "id": "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Vâlcea: DSVSA a dat amenzi de 11.200 de lei după controale în 101 unități",
+  "dek": "Inspectorii au verificat între 14 și 18 decembrie restaurante, măcelării și magazine. Au aplicat șapte amenzi și 17 avertismente, scrie Se întâmplă în Vâlcea.",
+  "paragraphs": [
+   "Inspectorii DSVSA Vâlcea au aplicat șapte amenzi, în valoare totală de 11.200 de lei, după controale în 101 unități din județ. Verificările s-au desfășurat între 14 și 18 decembrie, potrivit Se întâmplă în Vâlcea.",
+   "Controalele au vizat restaurante, măcelării, carmangerii, magazine alimentare, supermarketuri și depozite alimentare. Problemele găsite au fost deficiențe de igienă, etichetare necorespunzătoare, depozitare în condiții neconforme și lipsa documentelor de trasabilitate.",
+   "Pe lângă amenzi, inspectorii au dat 17 avertismente. Au retras din circuitul alimentar, în total, două kilograme de produse neconforme (carne, preparate din carne și produse lactate), în valoare de 46 de lei. Produsele au fost trimise la neutralizare.",
+   "Au fost verificate 34 de unități de alimentație publică, 18 măcelării, trei carmangerii, 20 de magazine alimentare și 21 de supermarketuri. Controalele au inclus și trei depozite alimentare, un centru de ambalare a ouălor și o unitate de tranșare a cărnii.",
+   "DSVSA Vâlcea anunță că verificările vor continua și în perioada următoare."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — Amenzi de 11.200 de lei pentru nereguli găsite în magazine, măcelării și restaurante din Vâlcea",
+    "url": "https://seintamplainvalcea.ro/2026/12/22/amenzi-de-11-200-de-lei-pentru-nereguli-gasite-in-magazine-macelarii-si-restaurante-din-valcea-ce-au-descoperit-inspectorii/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "DSVSA Vâlcea a controlat 101 unități alimentare între 14 și 18 decembrie. Inspectorii au dat șapte amenzi, în total 11.200 de lei, și 17 avertismente.",
+  "instagram": "Controale în restaurante, măcelării și magazine din Vâlcea: 101 unități verificate între 14 și 18 decembrie. DSVSA a dat șapte amenzi de 11.200 de lei în total și 17 avertismente. Verificările continuă. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "d05b3dd483de",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/22/amenzi-de-11-200-de-lei-pentru-nereguli-gasite-in-magazine-macelarii-si-restaurante-din-valcea-ce-au-descoperit-inspectorii/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Au retras din circuitul alimentar două kilograme de carne, preparate din carne și produse lactate, în valoare de 46 de lei.",
+     "problema": "Sursa spune două kilograme de produse neconforme, adică carne, preparate din carne și produse lactate la un loc. Articolul face să pară că două kilograme sunt doar carne, iar restul produselor se adaugă separat.",
+     "fel": "fapt"
+    },
+    {
+     "fragment": "Inspectorii au verificat între 14 și 18 decembrie restaurante, măcelării și magazine.",
+     "problema": "Dek-ul nu menționează că articolul se bazează pe presă. Sursa originală (comunicatul DSVSA Vâlcea) nu este citată, iar ghidul cere ca știrea să fie scrisă din documentul oficial, nu din formulările unui ziar.",
+     "fel": "stil"
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Singura sursă este un site de presă (T2), deci articolul trece pe la redactor, iar comunicatul DSVSA nu este citat ca sursă primară. În plus, cantitatea retrasă („două kilograme de carne, preparate din carne și produse lactate”) este formulată diferit față de sursă. Cifrele de bază (șapte amenzi, 11.200 de lei, 101 unități, 17 avertismente, 46 de lei) se potrivesc.”"
+  },
+  "probleme_prima_ciorna": 2,
+  "scris": "2026-12-23T15:13:51+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
