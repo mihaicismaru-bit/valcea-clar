@@ -407,6 +407,7 @@ ROL_VERIFICARE = (
     'La fiecare problemă pune fel: fapt (nu reiese din sursă sau o contrazice), atribuire (afirmație, cifră sau promisiune '
     'fără cine o spune), stil (restul). Treci doar probleme reale, care cer o schimbare în text; nu nota ce respectă deja ghidul. '
     'Nu sunt probleme: anul sau ziua săptămânii, dacă se potrivesc în calendar, și reformulările fidele. '
+    'Nici faptul că știrea vine din presă ori că lipsește documentul oficial nu e o problemă de text: asta o vede redactorul separat. '
     'ok=true doar dacă nu există nicio problemă. recomandare: publica (fără probleme și risc de tip serviciu), '
     'redactor (probleme mici sau subiect sensibil), respinge (greșeli de fond sau nu e știre).'
 )

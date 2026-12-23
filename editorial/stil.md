@@ -7,7 +7,7 @@ Motto: **Ce se întâmplă. Ce știm. Ce contează.**
 ## 1. Regulile care nu se negociază
 
 1. **Fiecare articol are cel puțin o sursă identificabilă, cu link.** Fără sursă nu se publică.
-2. **Scriem doar ce spune sursa.** Nu adăugăm cifre, date, nume sau cauze care nu sunt în document. Ce nu se știe încă spunem doar dacă îi lipsește cititorului, și numim instituția: „Primăria nu a anunțat când se redeschide strada”.
+2. **Scriem doar ce spune sursa.** Nu adăugăm cifre, date, nume sau cauze care nu sunt în document. Ce lipsește din sursă lăsăm pe dinafară. „Primăria nu a anunțat când se redeschide strada” scriem doar dacă sursa spune exact asta; tăcerea unui document nu e o declarație a instituției.
 3. **Faptele sunt separate de interpretare.** Explicațiile sunt atribuite: „potrivit ISU Vâlcea”, „spune Primăria”.
 4. **Fără senzaționalism.** Fără „șoc”, „incredibil”, „de groază”, semne de exclamare sau întrebări retorice în titlu.
 5. **Fără cifre de audiență, „cele mai citite” sau „live” inventate.**
