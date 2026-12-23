@@ -35,10 +35,18 @@
 "https://adevarul.ro/stiri-locale/ramnicu-valcea/sofer-strain-grav-ranit-dupa-ce-s-a-rasturnat-cu-2511891.html",
 "https://adevarul.ro/stiri-locale/ramnicu-valcea/2.html"
 ],
-"agerpres-administratie": [],
-"agerpres-comunicate": [],
-"agerpres-economic": [],
-"agerpres-social": [],
+"agerpres-administratie": [
+"https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142"
+],
+"agerpres-comunicate": [
+"https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142"
+],
+"agerpres-economic": [
+"https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142"
+],
+"agerpres-social": [
+"https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142"
+],
 "ajf-valcea": [
 "https://www.frf-ajf.ro/valcea/stiri/comunciate-ajf-1",
 "https://www.frf-ajf.ro/valcea/stiri/comunicate-cja-2",
@@ -1490,7 +1498,8 @@
 "https://cjvalcea.ro/declaratie-de-confidentialitate-ue/",
 "https://cjvalcea.ro/politica-privind-cookie-urile-ue/",
 "https://cjvalcea.ro/2026/12/18/sedinta-extraordinara-18-12-2026/",
-"https://cjvalcea.ro/2026/12/22/sedinta-ordinara-22-12-2026/"
+"https://cjvalcea.ro/2026/12/22/sedinta-ordinara-22-12-2026/",
+"https://cjvalcea.ro/avn_proiecte/program-sanatate-pentru-perioada-de-programare-2021-2027-prioritate-p1-cresterea-calitatii-serviciilor-de-asistenta-medicala-primara-comunitara-a-serviciilor-oferite-in-regim-ambulatoriu-si-imbuna/"
 ],
 "cj-valcea-anunturi": [
 "https://cjvalcea.ro/2026/12/22/sedinta-ordinara-22-12-2026/",
@@ -5031,7 +5040,9 @@
 "https://www.gazeta-valceana.ro/imunify-bot-check",
 "https://www.gazeta-valceana.ro/justitie/scandalagiul-de-la-miezul-noptii-in-arestul-politiei-ramnicu-valcea-detalii-despre-barbatul-retinut-in-cartierul-nord/",
 "https://www.gazeta-valceana.ro/anchetedezvaluri/sa-nu-treaca-vreo-zi-fara-arestati-in-judetul-valcea-gainarii-pusi-la-adapost-inainte-de-sarbatori/",
-"https://www.gazeta-valceana.ro/eveniment/sa-punem-clasamentul-in-rama-premiera-absoluta-in-sportul-valcean-stabilita-de-lupii-negri/"
+"https://www.gazeta-valceana.ro/eveniment/sa-punem-clasamentul-in-rama-premiera-absoluta-in-sportul-valcean-stabilita-de-lupii-negri/",
+"https://www.gazeta-valceana.ro/fapt-divers/accident-la-sibiu-in-urma-cu-putin-timp-un-tanar-din-valcea-este-implicat-detalii/",
+"https://www.gazeta-valceana.ro/justitie/asa-ceva-mai-rar-o-tanara-din-sibiu-a-ajuns-in-arestul-politiei-dupa-ce-a-agresat-un-barbat-din-valcea-i-a-aplicat-doua-lovituri-in-zona/"
 ],
 "horezu": [
 "https://www.orasul-horezu.ro/primaria-horezu/contact",
@@ -7039,7 +7050,9 @@
 "https://seintamplainvalcea.ro/2026/12/22/cadastru-gratuit-in-comuna-daesti-primaria-a-contractat-lucrari-in-valoare-de-peste-261-000-de-lei/",
 "https://seintamplainvalcea.ro/2026/12/23/video-doi-tineri-amenintati-cu-un-cutit-intr-un-magazin-din-ramnicu-valcea-un-barbat-a-fost-retinut/",
 "https://seintamplainvalcea.ro/2026/12/23/politist-din-valcea-declarat-incompatibil-de-ani-a-ocupat-functii-de-conducere-in-sindicat-timp-de-aproape-sase-ani/",
-"https://seintamplainvalcea.ro/2026/12/23/opt-pompieri-valceni-s-au-intors-din-serbia-dupa-sase-zile-de-interventii-in-zona-afectata-de-o-explozie/"
+"https://seintamplainvalcea.ro/2026/12/23/opt-pompieri-valceni-s-au-intors-din-serbia-dupa-sase-zile-de-interventii-in-zona-afectata-de-o-explozie/",
+"https://seintamplainvalcea.ro/2026/12/23/foto-un-deceniu-de-solidaritate-la-dragasani-anul-acesta-voluntarii-au-oferit-peste-40-de-cadouri-la-ionesti-si-stefanesti/",
+"https://seintamplainvalcea.ro/2026/12/23/foto-tanar-din-valcea-ranit-intr-un-accident-la-sibiu-o-femeie-insarcinata-a-ajuns-si-ea-la-spital/"
 ],
 "teatrul-anton-pann": [
 "https://teatrulantonpann.ro/program/",

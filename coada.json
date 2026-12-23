@@ -1,165 +1,5 @@
 [
  {
-  "id": "99de8406713e",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/alternosfera-drumuri-cu-cruci-timisoara/",
-  "text": "ALTERNOSFERA | Drumuri cu Cruci | 27 noiembrie | Timișoara",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "99de8406713e",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment la Timișoara, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "df4fdff06b55",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/urban-blues-fest-8-edition/",
-  "text": "Urban Blues Fest #8 Edition",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "df4fdff06b55",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de festival fără localizare în Vâlcea în text; nu este știre locală."
-  }
- },
- {
-  "id": "fd0adaad4fd8",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/craiova-fa-mi-loc/",
-  "text": "Craiova: Fa-mi loc!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "fd0adaad4fd8",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol la Craiova, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "1c29850f136a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/targoviste-concert-trooper/",
-  "text": "Targoviste: Concert Trooper",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1c29850f136a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la Târgoviște, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "effdbb47b976",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/micul-print-spectacol-pentru-oameni-mari-pitesti-2/",
-  "text": "Micul Print – spectacol pentru oameni mari – Pitesti",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "effdbb47b976",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol la Pitești, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "6e8219cee0fb",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/directia-5-targoviste/",
-  "text": "Direcția 5 @ Cinema Independența Târgoviște",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6e8219cee0fb",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Proiecție la Târgoviște, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "ebbafd4591c3",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/giventake-live-at-encore-club/",
-  "text": "Give’n’Take Live @Encore Club",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ebbafd4591c3",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concert fără localizare în Vâlcea în text; agendă, nu știre."
-  }
- },
- {
-  "id": "3911ccc0f1f1",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/electric-mamba-giventake-live-at-encore-club-18-decembrie/",
-  "text": "ELECTRIC MAMBA –GIVE’N’TAKE LIVE AT ENCORE CLUB | 18 DECEMBRIE",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3911ccc0f1f1",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concert, format de agendă și reclamă, fără relevanță editorială locală clară."
-  }
- },
- {
   "id": "0097e52e89b1",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8122,5 +7962,77 @@
    "prioritate": "3",
    "motiv": "Subiect minor, cadouri de Crăciun pentru sportivi, similar altor acțiuni de sărbători deja publicate; sursă T2 fără fapt nou important."
   }
+ },
+ {
+  "id": "40eea1a06276",
+  "sursa": "cj-valcea",
+  "sursa_nume": "Consiliul Județean Vâlcea",
+  "url": "https://cjvalcea.ro/avn_proiecte/program-sanatate-pentru-perioada-de-programare-2021-2027-prioritate-p1-cresterea-calitatii-serviciilor-de-asistenta-medicala-primara-comunitara-a-serviciilor-oferite-in-regim-ambulatoriu-si-imbuna/",
+  "text": "Program Sănătate pentru perioada de programare 2021-2027 Prioritate: P1.Creșterea calității serviciilor de asistență medicală primară, comunitară, a serviciilor oferite în regim ambulatoriu și îmbunătățirea și consolidarea serviciilor preventive Obiectiv specific: RSO4.5_Asigurarea accesului egal la",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-23T13:53:18+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b05c8206fe78",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/23/foto-un-deceniu-de-solidaritate-la-dragasani-anul-acesta-voluntarii-au-oferit-peste-40-de-cadouri-la-ionesti-si-stefanesti/",
+  "text": "FOTO – Un deceniu de solidaritate la Drăgășani. Anul acesta, voluntarii au oferit peste 40 de cadouri la Ionești și Ștefănești",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T13:53:18+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a7b5603548b0",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/23/foto-tanar-din-valcea-ranit-intr-un-accident-la-sibiu-o-femeie-insarcinata-a-ajuns-si-ea-la-spital/",
+  "text": "FOTO – Tânăr din Vâlcea, rănit într-un accident la Sibiu. O femeie însărcinată a ajuns și ea la spital",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T13:53:18+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "4240eb15ec58",
+  "sursa": "agerpres-comunicate",
+  "sursa_nume": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
+  "url": "https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142",
+  "text": "Vâlcea: Mii de turiști așteptați pe Valea Lotrului de sărbători; cazările din Voineasa - rezervate aproape în totalitate (GALERIE FOTO)",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T13:53:18+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "fcae63af707f",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/accident-la-sibiu-in-urma-cu-putin-timp-un-tanar-din-valcea-este-implicat-detalii/",
+  "text": "ACCIDENT la Sibiu, în urmă cu puțin timp! Un tânăr din Vâlcea este implicat. DETALII",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T13:53:18+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "240e5a7ffdda",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/justitie/asa-ceva-mai-rar-o-tanara-din-sibiu-a-ajuns-in-arestul-politiei-dupa-ce-a-agresat-un-barbat-din-valcea-i-a-aplicat-doua-lovituri-in-zona/",
+  "text": "AȘA CEVA… mai rar! O tânără din SIBIU a ajuns în arestul Poliției după ce a agresat un bărbat din VÂLCEA. „I-a aplicat două...",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T13:53:18+00:00",
+  "stare": "nou"
  }
 ]
