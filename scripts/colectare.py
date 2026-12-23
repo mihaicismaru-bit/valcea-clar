@@ -76,7 +76,7 @@ class _Linkuri(HTMLParser):
     def _inchide_rand(self) -> None:
         _tag, text, butoane = self._randuri.pop()
         intreg = ' '.join(' '.join(text).split())
-        if len(intreg) >= 15:
+        if 15 <= len(intreg) <= 800:  # mai lung = meniul întreg al site-ului
             self.context.update(dict.fromkeys(butoane, intreg))
             butoane = []
         if self._randuri:  # un <li> doar cu butonul: titlul e în rândul de deasupra
