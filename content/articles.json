@@ -1,9 +1,43 @@
 {
-  "updated_local": "2026-12-23T15:59:17+02:00",
+  "updated_local": "2026-12-23T16:23:22+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
+      "section": "SPORT",
+      "headline": "Handbal: Zoë Sprengers, extrema SCM Râmnicu Vâlcea, a fost operată la genunchi",
+      "dek": "Sportiva s-a accidentat pe 6 decembrie, la Campionatul European. Clubul spune că intervenția a decurs conform planului, dar nu anunță când revine pe teren.",
+      "paragraphs": [
+        "Zoë Sprengers, extrema stângă a echipei de handbal feminin SCM Râmnicu Vâlcea, a fost operată luni, 21 decembrie, la ligamentul încrucișat anterior. Intervenția a avut loc la o clinică din Naarden, în Țările de Jos, și a decurs conform planului, a scris clubul pe Instagram.",
+        "Sportiva s-a accidentat pe 6 decembrie, la Campionatul European, în meciul dintre Țările de Jos și Austria. Federația olandeză de handbal a anunțat a doua zi că este vorba despre genunchiul stâng și că jucătoarea părăsește turneul.",
+        "Sprengers spune, într-un mesaj transmis de club, că petrece Crăciunul alături de familie, apoi se concentrează pe recuperare. „Cu un obiectiv clar: să revin la Râmnicu Vâlcea în formă și puternică”, a transmis ea, mulțumindu-le suporterilor pentru sprijin.",
+        "Clubul nu a precizat cât va dura recuperarea."
+      ],
+      "sources": [
+        {
+          "name": "SCM Râmnicu Vâlcea (handbal) — postarea de pe Instagram din 22 decembrie",
+          "url": "https://www.instagram.com/p/DhP7hSplrm7/",
+          "tier": "T2"
+        },
+        {
+          "name": "Federația olandeză de handbal (NHV) — anunțul din 7 decembrie",
+          "url": "https://handbal.nl/zoe-sprengers-moet-ek-verlaten-lois-van-vliet-opgeroepen-als-vervanger/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "image_cautat": "2026-12-23",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000102,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T16:23:22+02:00"
+    },
     {
       "id": "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
       "section": "UTIL",
@@ -464,9 +498,9 @@
       "priority": 2000090,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-22T19:59:12+02:00",
       "image_caption": "Foto de context: Parcul Capela, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
@@ -7386,6 +7420,7 @@
     }
   ],
   "current_story_ids": [
+    "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
     "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
@@ -7396,10 +7431,10 @@
     "valcea-masa-calda-elevi-extindere-decembrie-2026",
     "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
     "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
-    "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
-    "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026"
+    "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
     "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
