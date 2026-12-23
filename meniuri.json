@@ -1,27 +1,16 @@
 {
- "actualizat": "2026-12-23T08:17+02:00",
+ "actualizat": "2026-12-23T08:37+02:00",
  "postari": [
   {
    "local": "gallo-nero-ramnicu-valcea",
    "nume": "Gallo Nero",
    "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T08:17+02:00",
+   "la": "2026-12-23T08:37+02:00",
    "meniu": true,
    "pret": "22,50–45 lei",
    "text": "Meniul de azi e publicat pe site-ul restaurantului.",
    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
    "sursa": "site"
-  },
-  {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T07:56+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Ziua 23. Penultima🥲. Ne-am bucurat alaturi de voi la fiecare zi din decembrie. Tu ce paste comanzi azi? Oferta valabila in restaurant.",
-   "url": "https://www.instagram.com/p/DhR7OX2qOf7/",
-   "sursa": "Instagram"
   }
  ],
  "confirmari": {
