@@ -135,6 +135,15 @@ class TestFotoArticole(unittest.TestCase):
                 with self.assertRaises(TypeError):  # fără Râmnicu Vâlcea în text, nicio poză de oraș
                     loc('y', 12, 'Anunț în Brezoi')
 
+    def test_acelasi_loc_primeste_poza_de_sezon(self):
+        import social_vizual as sv
+        art = {'id': 'x', 'headline': 'Program nou la Piața Centrală din Râmnicu Vâlcea', 'dek': ''}
+        with mock.patch.object(sv, '_imagine_buna', return_value=True):
+            decembrie = sv.foto_context(art, None, luna=12)[1]['url_imagine']
+            iulie = sv.foto_context(art, None, luna=7)[1]['url_imagine']
+        self.assertTrue(decembrie.endswith('piata-centrala-interior-craciun-2026-12.jpg'))
+        self.assertTrue(iulie.endswith('piata-centrala-legume-2026-12.jpg'))
+
     def test_sursele_facebook_nu_se_colecteaza(self):
         surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
         club = [s for s in surse['sources'] if s['id'].startswith('cs-valcea-1924')]
