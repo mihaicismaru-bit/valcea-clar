@@ -7714,7 +7714,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a5d94087ac71",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: CET Govora cumpără gaz de pe piața liberă, la preț mai mare, spune șeful CJ Vâlcea"
+  }
  },
  {
   "id": "051c0e6d4e1f",
@@ -7726,7 +7735,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "051c0e6d4e1f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "2",
+   "motiv": "Seism în nordul județului, util pentru cititori; sursă T2, de verificat la INFP înainte de publicare"
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/259"
  },
  {
   "id": "3921766ce11c",
@@ -7738,7 +7759,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3921766ce11c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "prioritate": "3",
+   "motiv": "Înjunghiere la Sibiu, fapt divers din presă, fără legătură cu județul; nu se scrie"
+  }
  },
  {
   "id": "c4d0e5e19bb7",
@@ -7750,7 +7780,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c4d0e5e19bb7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "prioritate": "3",
+   "motiv": "Infracțiune aflată doar din presă, persoană reținută; nu se scrie din acest link"
+  }
  },
  {
   "id": "b0b94717b00b",
@@ -7762,7 +7801,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b0b94717b00b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor, felicitare fără informație nouă utilă"
+  }
  },
  {
   "id": "6b594dea0241",
@@ -7774,7 +7822,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6b594dea0241",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al farmaciștilor, felicitare fără informație nouă utilă"
+  }
  },
  {
   "id": "fcf12bac452a",
@@ -7786,7 +7843,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fcf12bac452a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al Casei de Sănătate și al SJU, felicitare fără informație nouă"
+  }
  },
  {
   "id": "2656777c15b0",
@@ -7798,7 +7864,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2656777c15b0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al Apavil și al Direcției pentru Cultură, felicitare"
+  }
  },
  {
   "id": "dc55a50118cc",
@@ -7810,7 +7885,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "dc55a50118cc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al ISJ Vâlcea, felicitare fără informație nouă"
+  }
  },
  {
   "id": "a5b4baa1eba4",
@@ -7822,7 +7906,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a5b4baa1eba4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al Primăriei Râmnicu Vâlcea, felicitare fără informație nouă"
+  }
  },
  {
   "id": "67d775d2475c",
@@ -7834,7 +7927,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "67d775d2475c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al parlamentarilor AUR, mesaj politic de felicitare; nu se publică"
+  }
  },
  {
   "id": "bafbff234f36",
@@ -7846,7 +7948,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bafbff234f36",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al deputatului USR, felicitare politică; nu se publică"
+  }
  },
  {
   "id": "9469ffc5eae1",
@@ -7858,7 +7969,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9469ffc5eae1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al deputatului PNL, felicitare politică; nu se publică"
+  }
  },
  {
   "id": "fc684d07aab2",
@@ -7870,7 +7990,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fc684d07aab2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al parlamentarilor PSD, felicitare politică; nu se publică"
+  }
  },
  {
   "id": "42d334fe9e1c",
@@ -7882,7 +8011,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "42d334fe9e1c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al conducerii CJ Vâlcea, felicitare fără informație nouă"
+  }
  },
  {
   "id": "e9308873dc74",
@@ -7894,7 +8032,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e9308873dc74",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Textul este doar un link de navigare către un mesaj de Crăciun al prefectului, fără informație utilă de publicat."
+  }
  },
  {
   "id": "e768ec734807",
@@ -7906,7 +8053,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e768ec734807",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "prioritate": "3",
+   "motiv": "Furt și reținere a unui suspect relatate doar de o publicație locală (T2); se așteaptă comunicatul Poliției Vâlcea, iar persoana nu se numește."
+  }
  },
  {
   "id": "119fc6ac97e0",
@@ -7918,7 +8074,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "119fc6ac97e0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Serbare locală cu daruri pentru copii, cu aceeași temă ca titlurile deja publicate despre daruri de Crăciun, fără utilitate practică pentru cititori."
+  }
  },
  {
   "id": "6a56d4f73488",
@@ -7930,7 +8095,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a56d4f73488",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "prioritate": "3",
+   "motiv": "Înjunghiere într-un oraș din afara județului (Sibiu), cu persoane reținute, relatată doar din presă; nu privește Vâlcea."
+  }
  },
  {
   "id": "5725baaefaca",
@@ -7942,6 +8116,60 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T17:53:00+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5725baaefaca",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Cutremur de 3,1 grade fără efecte raportate în text; informație doar din presă (T2), de verificat la instituția competentă înainte de orice publicare."
+  }
+ },
+ {
+  "id": "501d4b464f5f",
+  "sursa": "cautare",
+  "sursa_nume": "indiscret.ro",
+  "url": "https://www.indiscret.ro/2026/12/23/program-modificat-de-lucru-cu-publicul-in-preajma-craciunului-si-la-inceput-de-an-pentru-directia-economico-financiara-din-cadrul-primariei-ramnicu-valcea/",
+  "text": "Program modificat de lucru cu publicul în preajma Crăciunului și la început de an pentru Direcția Economico-Financiară din cadrul Primăriei Râmnicu Vâlcea - Indiscret.ro",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T17:54:25+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "501d4b464f5f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Program modificat de lucru cu publicul în preajma Crăciunului și la început de an pentru Direcția Economico-Financiară din cadrul Primăriei Râmnicu Vâlcea."
+  }
+ },
+ {
+  "id": "875ab230c415",
+  "sursa": "cautare",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/administratie/primarul-stoica-de-la-dragasani-pentru-2027-nicio-majorare-a-impozitelor-si-taxelor-locale/",
+  "text": "Primarul Stoica de la Drăgășani: „Pentru 2027, nicio majorare a impozitelor și taxelor locale” - Gazeta Vâlceană",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T17:54:25+00:00",
+  "stare": "propus",
+  "triere": {
+   "id": "875ab230c415",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "2",
+   "motiv": "Noutate utilă pentru contribuabilii din Drăgășani: fără majorarea impozitelor și taxelor locale în 2027; declarație a primarului, sursă T2, trece pe la redactor."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/260"
  }
 ]
