@@ -29,13 +29,23 @@ class TestVocile(unittest.TestCase):
         self.tmp.cleanup()
 
     def clip(self, fb='Text. Personaj AI.', ig='Text. 🤖 Personaj AI'):
-        (self.dir / 'x.json').write_text(json.dumps({'id': 'x', 'video': 'x.mp4', 'facebook': fb, 'instagram': ig}),
+        (self.dir / 'x.json').write_text(json.dumps({'id': 'x', 'video': 'x.mp4', 'facebook': fb, 'instagram': ig,
+                                                       'control': dict.fromkeys(vocile.CONTROL, True)}),
                                          encoding='utf-8')
 
     def test_cere_eticheta_ai(self):
         self.clip(fb='Fără etichetă')
         with self.assertRaises(SystemExit):
             vocile.citeste_clip('x')
+
+    def test_cere_lista_de_control_bifata(self):
+        self.clip()
+        cale = self.dir / 'x.json'
+        clip = json.loads(cale.read_text(encoding='utf-8'))
+        for control in (None, {**clip['control'], 'subtitrari': False}):
+            cale.write_text(json.dumps({**clip, 'control': control}), encoding='utf-8')
+            with self.assertRaisesRegex(SystemExit, 'subtitrari'):
+                vocile.citeste_clip('x')
 
     def test_publica_o_singura_data(self):
         self.clip()

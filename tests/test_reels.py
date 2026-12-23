@@ -28,7 +28,8 @@ class TestReels(unittest.TestCase):
         self.stare = baza / 'stare'
         self.stare.mkdir()
         self.cfg = baza / 'reels.json'
-        for p in (mock.patch.object(social, 'SOCIAL', self.social_dir), mock.patch.object(reels, 'CONFIG', self.cfg)):
+        for p in (mock.patch.object(social, 'SOCIAL', self.social_dir), mock.patch.object(reels, 'CONFIG', self.cfg),
+                  mock.patch.object(reels, 'e_noapte', return_value=False)):
             p.start()
             self.addCleanup(p.stop)
 
@@ -57,6 +58,23 @@ class TestReels(unittest.TestCase):
         ev = {'x': {'publicat': '2026-12-11T08:00:00+00:00'}, 'y': {'publicat': '2026-12-10T22:30:00+00:00'},
               'z': {'publicat': '2026-12-10T12:00:00+00:00'}}
         self.assertEqual(reels.facute_azi(ev, acum), 2)  # 22:30 UTC = 00:30 pe 11 în România
+
+    def test_noaptea_nu_publica(self):
+        self.cfg.write_text('{"activ": true}', encoding='utf-8')
+        self.scrie(articol('a'))
+        with mock.patch.object(reels, 'e_noapte', return_value=True), mock.patch.object(reels, 'fa_video') as fa:
+            reels.posteaza(self.stare, 'tok', self.stare / 'v')
+            self.assertFalse(reels.mai_sunt(self.stare, datetime.now(timezone.utc)))
+        fa.assert_not_called()
+
+    def test_mai_sunt_pana_la_limita_zilei(self):
+        self.cfg.write_text('{"activ": true, "max_pe_zi": 1}', encoding='utf-8')
+        acum = datetime.now(timezone.utc)
+        self.assertFalse(reels.mai_sunt(self.stare, acum))
+        self.scrie(articol('a'))
+        self.assertTrue(reels.mai_sunt(self.stare, acum))
+        (self.stare / 'reels.json').write_text(json.dumps({'z': {'publicat': acum.isoformat()}}), encoding='utf-8')
+        self.assertFalse(reels.mai_sunt(self.stare, acum))
 
     def test_oprit_nu_face_nimic(self):
         self.cfg.write_text('{"activ": false}', encoding='utf-8')
@@ -153,6 +171,12 @@ except ImportError:
 
 
 @unittest.skipUnless(ARE_PIL, 'fără Pillow')
+class TestNoapte(unittest.TestCase):
+    def test_ora_romaniei(self):
+        la = lambda ora: reels.e_noapte(datetime(2026, 12, 23, ora, 30, tzinfo=timezone.utc))
+        self.assertEqual([la(4), la(5), la(20), la(21)], [True, False, False, True])
+
+
 class TestText(unittest.TestCase):
     def test_propozitii(self):
         art = articol('a')

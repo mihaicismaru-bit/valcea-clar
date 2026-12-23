@@ -2,7 +2,8 @@
 """Vocile Vâlcii: publică un clip pregătit (personaj AI, declarat) ca Reel pe
 Facebook și Instagram Vâlcea Clar.
 
-Fiecare clip are editorial/vocile/<id>.json (video, text facebook, text instagram)
+Fiecare clip are editorial/vocile/<id>.json (video, text facebook, text instagram,
+control: lista CONTROL de mai jos, bifată cu true după vizionarea clipului final)
 și fișierul video lângă el. Se publică doar la cerere (workflow vocile.yml), o
 singură dată: evidența e în stare/vocile.json pe ramura redactie-stare. Fără
 comentariu cu link (clipul nu are articol). Respectă sync/pauza.
@@ -22,6 +23,13 @@ import social  # noqa: E402
 
 VOCILE = social.ROOT / 'editorial' / 'vocile'
 ETICHETA_AI = 'personaj ai'
+# Lista de control, bifată la vizionarea clipului final. Fiecare punct a fost o greșeală reală.
+CONTROL = {
+    'subtitrari': 'subtitrarea e a acestui clip și se potrivește cu ce se aude',
+    'voce': 'vocea se potrivește personajului și vorbește românește curat',
+    'numere': 'nicio plăcuță de înmatriculare și nicio persoană reală recognoscibilă',
+    'miscare': 'mașinile și oamenii din fundal se mișcă firesc',
+}
 
 
 def citeste_clip(clip_id: str) -> tuple[dict, bytes]:
@@ -32,6 +40,11 @@ def citeste_clip(clip_id: str) -> tuple[dict, bytes]:
     for camp in ('facebook', 'instagram'):
         if ETICHETA_AI not in clip.get(camp, '').lower():
             raise SystemExit(f'Textul {camp} trebuie să spună că e un personaj AI.')
+    control = clip.get('control') or {}
+    if control != 'dinainte de listă':
+        lipsa = [f'{k} ({v})' for k, v in CONTROL.items() if control.get(k) is not True]
+        if lipsa:
+            raise SystemExit('Lista de control nu e completă: ' + '; '.join(lipsa))
     return clip, (VOCILE / clip['video']).read_bytes()
 
 

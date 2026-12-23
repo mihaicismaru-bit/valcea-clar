@@ -57,28 +57,60 @@ def context_tls() -> ssl.SSLContext:
 TLS = context_tls()
 
 
+# Butoane fără titlu: „Vizualizare” la hotărârile CJ. Titlul e în rândul din tabel sau din listă.
+TEXT_BUTON = re.compile(r'(?i)\W*(vizualiz\w*|vezi( \w+){0,2}|deschide\w*|desc[aă]rc\w*( \w+)?|download|detalii|pdf|aici|'
+                        r'cite[sș][tț]e( \w+){0,3}|afl[aă] mai mult\w*)?\W*')
+
+
 class _Linkuri(HTMLParser):
+    RANDURI = ('tr', 'li', 'article')
+
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.linkuri: list[tuple[str, str]] = []
+        self.context: dict[int, str] = {}  # poziția linkului-buton -> textul rândului
         self._href: str | None = None
         self._text: list[str] = []
+        self._randuri: list[tuple[str, list[str], list[int]]] = []
+
+    def _inchide_rand(self) -> None:
+        _tag, text, butoane = self._randuri.pop()
+        intreg = ' '.join(' '.join(text).split())
+        if 15 <= len(intreg) <= 800:  # mai lung = meniul întreg al site-ului
+            self.context.update(dict.fromkeys(butoane, intreg))
+            butoane = []
+        if self._randuri:  # un <li> doar cu butonul: titlul e în rândul de deasupra
+            self._randuri[-1][1].extend(text)
+            self._randuri[-1][2].extend(butoane)
 
     def handle_starttag(self, tag, attrs):
         if tag == 'a':
             href = dict(attrs).get('href')
             if href:
                 self._href, self._text = href, []
+        elif tag in self.RANDURI:
+            self._randuri.append((tag, [], []))
 
     def handle_data(self, data):
         if self._href is not None:
             self._text.append(data)
+        elif self._randuri:
+            self._randuri[-1][1].append(data)
 
     def handle_endtag(self, tag):
         if tag == 'a' and self._href is not None:
             text = ' '.join(' '.join(self._text).split())
+            if self._randuri:
+                if TEXT_BUTON.fullmatch(text):
+                    self._randuri[-1][2].append(len(self.linkuri))
+                else:
+                    self._randuri[-1][1].append(text)
             self.linkuri.append((self._href, text))
             self._href = None
+        elif tag in self.RANDURI and any(r[0] == tag for r in self._randuri):
+            while self._randuri[-1][0] != tag:
+                self._inchide_rand()
+            self._inchide_rand()
 
 
 def _acelasi_site(gazda: str, baza: str) -> bool:
@@ -96,7 +128,8 @@ def extrage_linkuri(html: str, baza: str, include: str | None = None,
     exc = re.compile(exclude) if exclude else None
     gazda_baza = urlparse(baza).hostname or ''
     rezultat: dict[str, dict] = {}
-    for href, text in parser.linkuri:
+    context: dict[str, str] = {}
+    for i, (href, text) in enumerate(parser.linkuri):
         href = href.strip()
         if not href or href.startswith('#') or EXCLUDE_IMPLICIT.search(href):
             continue
@@ -112,8 +145,15 @@ def extrage_linkuri(html: str, baza: str, include: str | None = None,
             continue
         if exc and exc.search(url):
             continue
-        if url not in rezultat or len(text) > len(rezultat[url]['text']):
+        # titlul bate butonul, chiar dacă „Citește mai mult” e mai lung; apoi textul mai lung
+        rang = (not TEXT_BUTON.fullmatch(text), len(text))
+        if url not in rezultat or rang > (not TEXT_BUTON.fullmatch(rezultat[url]['text']), len(rezultat[url]['text'])):
             rezultat[url] = {'url': url, 'text': text[:300]}
+        if i in parser.context:
+            context.setdefault(url, parser.context[i])
+    for url, rand in context.items():
+        if TEXT_BUTON.fullmatch(rezultat[url]['text']):
+            rezultat[url].update(text=rand[:300], din_rand=True)
     return list(rezultat.values())
 
 
@@ -291,7 +331,7 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
     vazute = _citeste_json(stare / 'vazute.json', {}) if stare else {}
     coada = _citeste_json(stare / 'coada.json', []) if stare else []
     ids_coada = {e['id'] for e in coada}
-    raport = []
+    raport, exemple = [], []
     total_noi = 0
     # Paginile de Facebook ale altora nu se citesc automat (fără aprobare Meta, fără scraping).
     surse = [s for s in config['sources'] if s.get('canal') != 'facebook'
@@ -316,6 +356,7 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
                 else:
                     linkuri += extrage_linkuri(html, v['url'], v.get('include'), v.get('exclude'))
             linie['linkuri'] = len(linkuri)
+            exemple += [(sursa['id'], l['text']) for l in linkuri if l.get('din_rand')][:3]
             # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
             if not linkuri and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
                 raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')
@@ -336,6 +377,9 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             linie['eroare'] = f'{type(err).__name__}: {err}'[:300]
         raport.append(linie)
 
+    if proba:  # titlurile luate din rând, la linkurile care sunt doar butoane
+        for sursa, titlu in exemple:
+            print(f'exemplu {sursa}: {titlu[:160]}')
     print(f"{'sursa':28} {'http':>5} {'linkuri':>8} {'noi':>5}  eroare")
     for r in raport:
         print(f"{r['sursa']:28} {str(r['http']):>5} {r['linkuri']:>8} {r['noi']:>5}  {r['eroare']}")

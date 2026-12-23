@@ -144,5 +144,15 @@ class SurseTests(unittest.TestCase):
         self.assertEqual(len({s['id'] for s in surse}), len(surse))
 
 
+
+class LegaturiTests(unittest.TestCase):
+    def test_doar_paginile_oficiale_din_articol(self):
+        surse = [{'id': 'isu', 'url': 'https://isuvl.igsu.ro/stiri', 'tier': 'T1'},
+                 {'id': 'ziar', 'url': 'https://ziar.ro/', 'tier': 'T2'}]
+        gasite = cautare.legaturi_oficiale([('https://isuvl.igsu.ro/comunicat/1#sus', 'comunicatul'), ('https://isuvl.igsu.ro/', 'ISU'),
+                                            ('https://ziar.ro/alt', 'x'), ('mailto:a@b.ro', 'y')], surse)
+        self.assertEqual(gasite, [{'url': 'https://isuvl.igsu.ro/comunicat/1', 'text': '[link din articol] comunicatul'}])
+
+
 if __name__ == '__main__':
     unittest.main()

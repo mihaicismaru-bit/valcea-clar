@@ -1,0 +1,39 @@
+name: Raport săptămânal
+
+# Cifrele săptămânii (scripts/raport.py). Pornit luni dimineața de o sarcină programată a lui Claude,
+# care adaugă TikTok și concluziile. Depozitul și jurnalul sunt publice, deci raportul se tipărește criptat
+# (editorial/raport-cheie-publica.pem); cheia privată e doar în fișierele proiectului.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/raport.py'
+      - 'editorial/raport-cheie-publica.pem'
+      - '.github/workflows/raport.yml'
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  raport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pillow>=11'
+      - name: Adună cifrele
+        env:
+          GH_TOKEN: ${{ github.token }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 scripts/raport.py raport
+      - name: Raportul criptat
+        run: |
+          set -euo pipefail
+          tar -cz -C raport . | openssl cms -encrypt -binary -aes256 -outform DER editorial/raport-cheie-publica.pem \
+            | base64 -w 120 | sed 's/^/RAPORT:/'

@@ -1,0 +1,26 @@
+name: Redacție — următorul Reel
+
+# Un Reel pe rulare, iar rulările veneau doar odată cu postările, deci a doua știre
+# aștepta ore. Când mai e una de publicat, reels.yml pornește pauza asta de 40 de minute,
+# separat ca să nu țină ocupată coada în care intră și clipurile Vocile Vâlcii.
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: valcea-clar-reels-urmatorul
+  cancel-in-progress: true
+
+permissions:
+  actions: write
+
+jobs:
+  pauza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - run: sleep 2400
+      - run: gh workflow run reels.yml --ref main -f doar_proba=false
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

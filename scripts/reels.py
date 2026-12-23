@@ -13,6 +13,7 @@ Reguli:
 - cel mult `max_pe_zi` Reels pe zi (ora României) și unul pe rulare, alese după
   interes (evenimentele concrete întâi, bilanțurile la urmă), secțiune (urgențe și
   siguranță întâi) și apoi cele mai noi;
+- nimic noaptea (23–7), ca știrile vechi să nu consume locurile zilei la o oră fără public;
 - nimic dacă editorial/reels.json are "activ": false sau există sync/pauza.
 
 Evidența stă în <stare>/reels.json pe ramura redactie-stare. Videoclipul se
@@ -43,6 +44,7 @@ RUPLOAD = 'https://rupload.facebook.com'
 ORA_RO = ZoneInfo('Europe/Bucharest')
 MAX_VECHIME_ORE = 36
 MAX_INCERCARI = 2
+PAUZA_MINUTE = 40  # între două Reels; aceeași valoare în reels-urmatorul.yml
 ORDINE_SECTIUNI = ['URGENȚE', 'SIGURANȚĂ', 'ADMINISTRAȚIE', 'BANI PUBLICI', 'MOBILITATE', 'SĂNĂTATE',
                    'UTIL', 'EDUCAȚIE', 'ENERGIE', 'MEDIU', 'ECONOMIE', 'LOCURI DE MUNCĂ', 'COMUNITATE',
                    'EVENIMENTE', 'CULTURĂ', 'SPORT']
@@ -110,6 +112,17 @@ def _zi(iso: str) -> str:
 def facute_azi(evidenta: dict, acum: datetime) -> int:
     azi = acum.astimezone(ORA_RO).date().isoformat()
     return sum(1 for e in evidenta.values() if e.get('publicat') and _zi(e['publicat']) == azi)
+
+
+def e_noapte(moment: datetime) -> bool:
+    return not 7 <= moment.astimezone(ORA_RO).hour < 23
+
+
+def mai_sunt(stare: Path, acum: datetime) -> bool:
+    """Mai e o știre de publicat azi, după pauza dintre Reels? reels-urmatorul.yml pornește atunci rularea."""
+    cfg, evidenta = config(), social.citeste_json(stare / 'reels.json', {})
+    return bool(cfg['activ'] and not e_noapte(acum + timedelta(minutes=PAUZA_MINUTE))
+                and facute_azi(evidenta, acum) < int(cfg['max_pe_zi']) and candidati(evidenta, acum))
 
 
 def candidati(evidenta: dict, acum: datetime) -> list[dict]:
@@ -240,6 +253,9 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
     acum = datetime.now(timezone.utc)
     if fortat:
         lista = [json.loads((social.SOCIAL / f'{fortat}.json').read_text(encoding='utf-8'))]
+    elif e_noapte(acum):
+        print('Noaptea nu publicăm Reels; reiau dimineață.')
+        return 0
     elif facute_azi(evidenta, acum) >= int(cfg['max_pe_zi']):
         print('Limita de Reels pe azi e atinsă.')
         return 0
@@ -391,7 +407,7 @@ def rezumat(stare: Path, token: str, iesire: Path, fortat: bool = False) -> int:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('etapa', choices=['proba', 'posteaza', 'proba-rezumat', 'rezumat'])
+    ap.add_argument('etapa', choices=['proba', 'posteaza', 'proba-rezumat', 'rezumat', 'mai-sunt'])
     ap.add_argument('--id', default='', help='articolul (obligatoriu la proba; la posteaza îl forțează)')
     ap.add_argument('--stare', type=Path)
     ap.add_argument('--iesire', type=Path, default=Path('reels'))
@@ -407,6 +423,9 @@ def main(argv=None) -> int:
         return 0
     if args.stare is None:
         ap.error('--stare e obligatoriu la posteaza')
+    if args.etapa == 'mai-sunt':
+        print('da' if mai_sunt(args.stare, datetime.now(timezone.utc)) else 'nu')
+        return 0
     token = os.environ.get('META_PAGE_TOKEN', '')
     if not token:
         print('Secretul META_PAGE_TOKEN lipsește; nu postez nimic.')
