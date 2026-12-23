@@ -1,145 +1,5 @@
 [
  {
-  "id": "1d7fe40af5f6",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/elevi-de-clasa-a-iv-a-la-o-lectie-de-educatie-juridica-in-tribunalul-gorj/",
-  "text": "Elevi de clasa a IV-a, la o lecție de educație juridică în Tribunalul Gorj",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1d7fe40af5f6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Lecție de educație juridică la Tribunalul Gorj, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "30a98bb61162",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/prognoza-meteo-18-decembrie-ceata-pe-alocuri-in-oltenia/",
-  "text": "Prognoza meteo – 18 decembrie. Ceață pe alocuri în Oltenia",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "30a98bb61162",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Prognoză regională pentru Oltenia, fără mențiune specifică Vâlcea și fără document oficial."
-  }
- },
- {
-  "id": "784cca460d20",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/ploiesti-concert-de-colinde-muse-quartet/",
-  "text": "Ploiesti: Concert de Colinde – Muse Quartet",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-18T10:34:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "784cca460d20",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert de colinde la Ploiești, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "a9397b910cbc",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/doua-trenuri-electrice-coradia-au-trecut-receptia-preliminara/",
-  "text": "Două trenuri electrice Coradia au trecut recepția preliminară",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T10:34:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a9397b910cbc",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Recepție preliminară a trenurilor Coradia, subiect național fără legătură dovedită cu Vâlcea."
-  }
- },
- {
-  "id": "db418d2c3a91",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/romania-primeste-981-de-milioane-de-euro-pentru-investitii-in-energie/",
-  "text": "România primește 981 de milioane de euro pentru investiții în energie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T10:34:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "db418d2c3a91",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Finanțare europeană pentru energie la nivel național, fără legătură directă dovedită cu Vâlcea."
-  }
- },
- {
-  "id": "c2b22c054bab",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/parlamentul-a-votat-reguli-suplimentare-de-protectie-pentru-victimele-minore/",
-  "text": "Parlamentul a votat reguli suplimentare de protecție pentru victimele minore",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T10:34:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c2b22c054bab",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Lege națională privind protecția victimelor minore, nu privește specific județul Vâlcea."
-  }
- },
- {
-  "id": "cd18ffd3917a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/drumarii-cer-indexarea-salariilor-si-anunta-proteste-la-sfarsitul-lunii/",
-  "text": "Drumarii cer indexarea salariilor și anunță proteste la sfârșitul lunii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T10:34:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "cd18ffd3917a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Protest al drumarilor pe plan național, fără mențiune a Vâlcei în text."
-  }
- },
- {
   "id": "cdbebbd0bd59",
   "sursa": "isu-valcea-stiri",
   "sursa_nume": "ISU Vâlcea — știri locale",
@@ -8168,5 +8028,89 @@
    "prioritate": "3",
    "motiv": "Felicitare de Crăciun a CS Vâlcea 1924 pe Instagram. Mesaj de imagine, nu știre."
   }
+ },
+ {
+  "id": "a03546a400e2",
+  "sursa": "arhiepiscopia-ramnicului",
+  "sursa_nume": "Arhiepiscopia Râmnicului — știri",
+  "url": "https://arhiepiscopiaramnicului.ro/stiri/comunicate",
+  "text": "Comunicate de Presă",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b9c956c9aa33",
+  "sursa": "agerpres-comunicate",
+  "sursa_nume": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
+  "url": "https://agerpres.ro/sport/2026/12/24/baschet-masculin-cs-valcea-cea-mai-clara-victorie-in-turul-al-doilea-al-cupei-romaniei--1625272",
+  "text": "Baschet masculin: CS Vâlcea, cea mai clară victorie în turul al doilea al Cupei României",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "861f73c41423",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/post/orar-winmarkt-ramnicu-valcea-craciun-revelion-2026-2027/",
+  "text": "Când este deschis Winmarkt Râmnicu Vâlcea de sărbători? Orele pentru fiecare zi 23 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "98c7398ab302",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-peste-150-de-cadouri-pentru-copii-la-sediul-pnl-valcea-mos-craciun-a-venit-in-mijlocul-micilor-colindatori/",
+  "text": "FOTO: Peste 150 de cadouri pentru copii, la sediul PNL Vâlcea. Moș Crăciun a venit în mijlocul micilor colindători",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "23bdc8caeaf3",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/victorie-categorica-pentru-lupii-negri-cs-valcea-1924-a-invins-rapidul-cu-108-90-in-cupa-romaniei/",
+  "text": "Victorie categorică pentru Lupii Negri! CS Vâlcea 1924 a învins Rapidul cu 108-90 în Cupa României",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2eb044312ea2",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/cutremur-in-judetul-valcea-seism-de-33-grade-in-zona-fagaras-campulung/",
+  "text": "Cutremur în județul Vâlcea! Seism de 3,3 grade, în zona Făgăraș-Câmpulung",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0e4acc8b5f54",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/peste-250-de-jandarmi-valceni-la-datorie-de-craciun-misiuni-de-ordine-publica-in-perioada-24-27-decembrie/",
+  "text": "Peste 250 de jandarmi vâlceni, la datorie de Crăciun. Misiuni de ordine publică în perioada 24–27 decembrie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
  }
 ]

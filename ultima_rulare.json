@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-23T18:59:53+00:00",
+ "cand": "2026-12-23T23:44:13+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -138,14 +138,14 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 55,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 8,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -214,8 +214,8 @@
   {
    "sursa": "arhiepiscopia-ramnicului",
    "http": 200,
-   "linkuri": 4,
-   "noi": 0,
+   "linkuri": 5,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -256,28 +256,28 @@
   {
    "sursa": "agerpres-comunicate",
    "http": 200,
-   "linkuri": 0,
-   "noi": 0,
+   "linkuri": 1,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "agerpres-social",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 2,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-administratie",
    "http": 200,
-   "linkuri": 0,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-economic",
    "http": 200,
-   "linkuri": 0,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
@@ -334,7 +334,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -348,7 +348,7 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 0,
+   "noi": 4,
    "eroare": ""
   },
   {
@@ -362,7 +362,7 @@
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 112,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
