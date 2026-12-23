@@ -3,7 +3,8 @@
 
 Regula: un telefon sau un program apare pe site doar dacă a fost regăsit la sursă în ultimele
 TERMEN zile; altfel dispare singur, la următoarea construire. Datele din OpenStreetMap se socotesc
-bune doar dacă fișa localului a fost editată în ultimul an. Meniul și prețul de azi au regula lor,
+bune doar dacă fișa localului a fost editată în ultimul an, și numai pentru telefon: programul de acolo
+s-a dovedit greșit față de site-ul localului, deci apare doar programul publicat de local. Meniul și prețul de azi au regula lor,
 în scripts/meniuri.py și content/meniuri.js: apar numai în ziua în care au fost publicate.
 
   python3 scripts/prospetime.py                 arată ce s-a regăsit
@@ -45,7 +46,7 @@ def curat(local: dict, azi: date) -> dict:
     """Localul fără telefoanele și programul care nu mai sunt verificate la zi."""
     bune = [t for t in local.get('telefoane') or [] if proaspat(t.get('verificat'), azi)]
     rezultat = {**local, 'telefoane': bune, 'confirmat': local['confirmat'] and bool(bune)}
-    if not proaspat(local.get('program_verificat'), azi):
+    if not local.get('program_sursa') or not proaspat(local.get('program_verificat'), azi):
         rezultat.pop('program', None)
     return rezultat
 
@@ -83,8 +84,7 @@ def din_osm(iduri: set[str], azi: date, citeste=citeste) -> dict[str, dict]:
 
 def reverifica(localuri: list[dict], azi: date, citeste=citeste_sursa) -> list[str]:
     """Pune data de azi pe ce se regăsește la sursă. Ce nu se regăsește își păstrează data veche și expiră."""
-    iduri = {local['osm'] for local in localuri if local.get('osm')}
-    iduri |= {m[1] for local in localuri for t in local.get('telefoane') or [] if (m := OSM.match(t['url']))}
+    iduri = {m[1] for local in localuri for t in local.get('telefoane') or [] if (m := OSM.match(t['url']))}
     fise = din_osm(iduri, azi, citeste)
     pagini = {t['url'] for local in localuri for t in local.get('telefoane') or [] if not OSM.match(t['url'])}
 
@@ -111,11 +111,16 @@ def reverifica(localuri: list[dict], azi: date, citeste=citeste_sursa) -> list[s
                 telefon['verificat'] = azi.isoformat()
             else:
                 lipsa.append(f'{local["nume"]}: {telefon["numar"]} nu se regăsește la {telefon["url"]}')
-        if local.get('program'):
-            if fise.get(local.get('osm'), {}).get('opening_hours') == local['program']:
+        if sursa := local.get('program_sursa'):
+            try:
+                regasit = sursa['text'] in citeste(sursa['url'])
+            except Exception as eroare:
+                print(f'{sursa["url"]}: {eroare}', file=sys.stderr)
+                regasit = False
+            if regasit:
                 local['program_verificat'] = azi.isoformat()
             else:
-                lipsa.append(f'{local["nume"]}: programul nu e confirmat de o fișă editată în ultimul an')
+                lipsa.append(f'{local["nume"]}: programul nu se regăsește la {sursa["url"]}')
     return lipsa
 
 

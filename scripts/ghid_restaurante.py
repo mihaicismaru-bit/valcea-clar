@@ -124,7 +124,7 @@ def pagina_lista(date, api, u, file_locale):
     return (
         f'<div class="ghid" data-ghid="lista" data-api="{h(api)}">'
         '<div class="event-hero"><div class="eyebrow">Unde ieșim</div><h1>RESTAURANTE</h1>'
-        '<p>Unde mâncăm în Vâlcea: adresa, telefonul și programul, la un loc.</p></div>'
+        '<p>Unde mâncăm în Vâlcea: adresa, telefonul și harta, la un loc.</p></div>'
         + file_locale +
         '<form class="ghid-filtre" role="search" hidden>'
         '<label class="ghid-cauta"><span>Caută un local</span>'
@@ -296,7 +296,7 @@ def pagina_local(local, api, u, url):
     program = program_citibil(local.get('program'))
     if program:
         randuri.append(('Program', '<br>'.join(f'{h(z)}: {h(o)}' for z, o in program)
-                        + f' <small>sursa: <a href="{OSM}" rel="noopener">OpenStreetMap</a>, regăsit la {zi(local["program_verificat"])}. '
+                        + f' <small>sursa: <a href="{h(local["program_sursa"]["url"])}" rel="nofollow noopener">site-ul localului</a>, regăsit la {zi(local["program_verificat"])}. '
                         'De sărbători poate fi altul, sună înainte.</small>'))
     if local.get('meniul_zilei'):
         randuri.append(('Meniul zilei', f'<a href="{u(RUTA_MENIU)}">Vezi ce s-a publicat azi</a>'))
