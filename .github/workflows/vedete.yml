@@ -5,6 +5,10 @@ name: Vedete — probă Instagram
 
 on:
   workflow_dispatch:
+    inputs:
+      cont:
+        description: 'Doar acest cont de Instagram (gol = toate)'
+        default: ''
   pull_request:
     paths:
       - 'editorial/vedete.json'
@@ -25,4 +29,5 @@ jobs:
       - name: Probă
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-        run: python3 scripts/vedete.py --proba
+          CONT: ${{ inputs.cont }}
+        run: python3 scripts/vedete.py --proba --cont "$CONT"
