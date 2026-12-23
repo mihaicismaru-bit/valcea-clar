@@ -616,7 +616,28 @@ def iduri_ocupate() -> set[str]:
     if articole.exists():
         iduri.update(a.get('id') for a in json.loads(articole.read_text(encoding='utf-8')).get('articles', []))
     iduri.update(f.stem for f in PROPUNERI.glob('*.json'))
+    # propunerile cu PR încă deschis stau pe ramuri redactie/<id>
+    try:
+        ramuri = subprocess.run(['git', 'ls-remote', '--heads', 'origin', 'refs/heads/redactie/*'],
+                                cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+        iduri.update(l.rsplit('refs/heads/redactie/', 1)[-1] for l in ramuri.splitlines() if 'refs/heads/redactie/' in l)
+    except (OSError, subprocess.SubprocessError):
+        pass
     return iduri
+
+
+def titluri_pr_deschise() -> list[str]:
+    """Titlurile propunerilor cu PR deschis (subiecte deja scrise, încă nepublicate)."""
+    repo = os.environ.get('GITHUB_REPOSITORY')
+    if not repo:
+        return []
+    try:
+        r = subprocess.run(['gh', 'api', f'repos/{repo}/pulls?state=open&per_page=100',
+                            '--jq', '.[] | select(.head.ref | startswith("redactie/")) | .title'],
+                           cwd=ROOT, capture_output=True, text=True, timeout=60)
+        return [t for t in r.stdout.splitlines() if t.strip()]
+    except (OSError, subprocess.SubprocessError):
+        return []
 
 
 def urluri_publicate() -> set[str]:
@@ -725,6 +746,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     prag = (cand - timedelta(days=3)).isoformat()
     redactie.titluri_propuse = [e['text'] for e in coada
                                 if e.get('stare') in ('propus', 'deja_publicat') and e.get('gasit', '') >= prag]
+    redactie.titluri_propuse += titluri_pr_deschise()
 
     # 1. triere
     noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
