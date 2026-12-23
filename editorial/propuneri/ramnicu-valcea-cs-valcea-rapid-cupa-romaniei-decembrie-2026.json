@@ -2,17 +2,22 @@
  "articol": {
   "id": "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
   "section": "SPORT",
-  "headline": "Râmnicu Vâlcea: CS Vâlcea 1924 – Rapid București, în Cupa României",
+  "headline": "Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian",
   "dek": "Meciul se joacă miercuri, 23 decembrie, de la 19:00, la Sala Traian. Biletele se găsesc online pe blt.ro sau la casierie, în ziua meciului.",
   "paragraphs": [
-   "CS Vâlcea 1924 joacă împotriva echipei Rapid București în Cupa României, miercuri, 23 decembrie, de la 19:00. Partida are loc la Sala Traian, potrivit unei postări a clubului pe Instagram.",
-   "Clubul scrie că este vorba despre „primul pas în Cupa României” și îi invită pe suporteri în tribune. Postarea nu precizează sportul și nici faza competiției.",
-   "Biletele se pot cumpăra pe blt.ro sau de la casieria Sălii Traian, în ziua meciului. Postarea nu spune care este prețul unui bilet."
+   "Echipa de baschet CS Vâlcea 1924 joacă împotriva echipei Rapid București în Cupa României, miercuri, 23 decembrie, de la 19:00. Partida are loc la Sala Traian, potrivit unei postări a clubului pe Instagram.",
+   "Clubul scrie că este vorba despre „primul pas în Cupa României” și îi invită pe suporteri în tribune. Partida contează pentru optimile de finală, potrivit programului de pe Flashscore.",
+   "Biletele se pot cumpăra pe blt.ro sau de la casieria Sălii Traian, în ziua meciului. Clubul nu a anunțat în postare prețul unui bilet."
   ],
   "sources": [
    {
     "name": "CS Vâlcea 1924 — postarea de pe Instagram din 21 decembrie",
     "url": "https://www.instagram.com/reel/DhNZgsGKOS0/",
+    "tier": "T2"
+   },
+   {
+    "name": "Flashscore — pagina meciului de baschet Vâlcea – Rapid București, Cupa României",
+    "url": "https://www.flashscore.co.uk/match/basketball/rapid-bucuresti-86QJobrG/valcea-CCsOgBn9/summary/stats/",
     "tier": "T2"
    }
   ],
@@ -20,8 +25,8 @@
   "editorial_product": "CE URMEAZĂ"
  },
  "social": {
-  "facebook": "CS Vâlcea 1924 joacă cu Rapid București în Cupa României, miercuri, 23 decembrie, de la 19:00, la Sala Traian din Râmnicu Vâlcea. Biletele se găsesc pe blt.ro sau la casierie, în ziua meciului.",
-  "instagram": "Primul pas în Cupa României: CS Vâlcea 1924 – Rapid București, miercuri, 23 decembrie, de la 19:00, la Sala Traian. Biletele se găsesc pe blt.ro sau la casieria sălii, în ziua meciului. Link în bio. #valcea #ramnicuvalcea"
+  "facebook": "Baschet: CS Vâlcea 1924 joacă cu Rapid București în Cupa României, miercuri, 23 decembrie, de la 19:00, la Sala Traian din Râmnicu Vâlcea. Biletele se găsesc pe blt.ro sau la casierie, în ziua meciului.",
+  "instagram": "Baschet, primul pas în Cupa României: CS Vâlcea 1924 – Rapid București, miercuri, 23 decembrie, de la 19:00, la Sala Traian. Biletele se găsesc pe blt.ro sau la casieria sălii, în ziua meciului. Link în bio. #valcea #ramnicuvalcea"
  },
  "redactie": {
   "element_id": "ig-22d4eea037",
