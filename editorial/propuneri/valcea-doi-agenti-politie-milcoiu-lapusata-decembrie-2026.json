@@ -1,0 +1,62 @@
+{
+ "articol": {
+  "id": "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "IPJ Vâlcea: doi noi agenți de poliție, repartizați la Milcoiu și Lăpușata",
+  "dek": "Doi absolvenți ai școlii de la Câmpina, promoția decembrie 2026, vor lucra la secțiile rurale din Milcoiu și Lăpușata.",
+  "paragraphs": [
+   "Doi absolvenți ai Școlii de Agenți de Poliție „Vasile Lascăr” din Câmpina, promoția decembrie 2026, se alătură Inspectoratului de Poliție Județean (IPJ) Vâlcea, potrivit unui comunicat al IPJ preluat de Se întâmplă în Vâlcea. Au terminat studiile cu mediile 9,77 și 9,60.",
+   "Unul va lucra la Secția de Poliție Rurală Milcoiu, iar celălalt la Secția de Poliție Rurală Lăpușata.",
+   "La început de carieră, tinerii polițiști vor fi sprijiniți de colegi cu experiență. IPJ Vâlcea le-a urat bun venit în echipă."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre noii agenți de la IPJ Vâlcea",
+    "url": "https://seintamplainvalcea.ro/2026/12/21/foto-doi-noi-agenti-de-politie-la-ipj-valcea-repartizati-la-milcoiu-si-lapusata/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Doi noi agenți de poliție, absolvenți ai școlii de la Câmpina, au fost repartizați la IPJ Vâlcea: unul la Secția Rurală Milcoiu, celălalt la Secția Rurală Lăpușata.",
+  "instagram": "Doi absolvenți ai Școlii de Agenți de Poliție din Câmpina se alătură IPJ Vâlcea. Vor lucra la secțiile rurale Milcoiu și Lăpușata. Link în bio. #valcea #milcoiu #lapusata"
+ },
+ "redactie": {
+  "element_id": "582c44bcaa8f",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/21/foto-doi-noi-agenti-de-politie-la-ipj-valcea-repartizati-la-milcoiu-si-lapusata/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "\"sources\": [{\"name\": \"Se întâmplă în Vâlcea — articolul din 21 decembrie ...\", \"tier\": \"T2\"}]",
+     "problema": "Singura sursă este un ziar local (T2), nu comunicatul IPJ Vâlcea. Ghidul cere să se meargă pe fir până la documentul oficial. Dacă nu se găsește, articolul trebuie să citeze explicit ziarul și să treacă pe la redactor."
+    },
+    {
+     "fragment": "Potrivit sursei, unul va lucra la Secția de Poliție Rurală Milcoiu, iar celălalt la Secția de Poliție Rurală Lăpușata.",
+     "problema": "„Potrivit sursei” este o atribuire vagă. Ghidul cere citarea explicită a ziarului („potrivit Se întâmplă în Vâlcea”) când singura sursă e un alt ziar."
+    },
+    {
+     "fragment": "IPJ Vâlcea le-a urat bun venit în echipă.",
+     "problema": "Urarea de bun venit vine din declarația IPJ Vâlcea, preluată de ziar. Articolul nu precizează că informația e citată prin ziar, nu dintr-un document oficial."
+    },
+    {
+     "fragment": "Doi absolvenți ai școlii de la Câmpina, promoția decembrie 2026, vor lucra la posturile rurale din Milcoiu și Lăpușata.",
+     "problema": "Dek-ul și corpul menționează anul curent („decembrie 2026”), deși ghidul cere să se omită anul când e cel curent. Dek-ul nu spune ce schimbă știrea pentru cititor."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele (mediile 9,77 și 9,60, Milcoiu, Lăpușata, școala din Câmpina) corespund sursei și nu apar persoane private numite. Sursa este însă doar presă locală (T2), iar atribuirea „Potrivit sursei” e vagă. Conform ghidului, un astfel de articol trece pe la redactor."
+  },
+  "scris": "2026-12-23T05:54:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
