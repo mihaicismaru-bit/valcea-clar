@@ -93,7 +93,14 @@
    "adresa": "Calea lui Traian 135",
    "adresa_aproximativa": false,
    "confirmat": false,
-   "verificat": "2026-09-24"
+   "verificat": "2026-09-24",
+   "instagram": "beanbeltbistro",
+   "meniul_zilei": {
+    "pret": "35 lei",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "berlin-doner-ramnicu-valcea",
@@ -277,7 +284,8 @@
    "lon": 24.34738,
    "osm": "node/10862786897",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "RestaurantCasaVeche"
   },
   {
    "id": "chongqing-garden-ramnicu-valcea",
@@ -317,7 +325,8 @@
    "lon": 24.36835,
    "osm": "node/10725136397",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "clubwinnersvalcea"
   },
   {
    "id": "coziana-calimanesti-caciulata",
@@ -388,7 +397,9 @@
      "lat": 45.11353,
      "lon": 24.38601
     }
-   ]
+   ],
+   "instagram": "ristorante.damici",
+   "facebook": "bucatarieitaliana"
   },
   {
    "id": "dabo-doner-ramnicu-valcea",
@@ -412,7 +423,8 @@
    "lon": 24.37266,
    "osm": "node/13254124078",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "dabo.doner.ro"
   },
   {
    "id": "dada-calimanesti-caciulata",
@@ -428,7 +440,8 @@
    "lon": 24.30636,
    "osm": "way/858629597",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "DADA.Restaurant.Pensiune"
   },
   {
    "id": "dada-terasa-de-vara-calimanesti-caciulata",
@@ -611,7 +624,16 @@
    "lon": 24.36517,
    "osm": "node/4718544795",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "gallonerovalcea",
+   "facebook": "GalloNeroValcea",
+   "meniul_zilei": {
+    "pret": "22,50–45 lei",
+    "sursa": "gallo-nero.ro",
+    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
+    "verificat": "2026-12-23",
+    "api": "https://gallo-nero.ro/wp-json/wc/store/v1/products?search=meniul+zilei"
+   }
   },
   {
    "id": "gyros-time-ramnicu-valcea",
@@ -635,7 +657,8 @@
    "lon": 24.36437,
    "osm": "node/11055324138",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "gyros.time"
   },
   {
    "id": "hanul-haiducilor-ramnicu-valcea",
@@ -664,7 +687,15 @@
    "lon": 24.36298,
    "osm": "node/1341258747",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "hanulhaiducilor.valcea",
+   "facebook": "Hanul-Haiducilor-RmValcea-247330612472231",
+   "meniul_zilei": {
+    "pret": "39 lei",
+    "sursa": "Instagram, 19 octombrie",
+    "url": "https://www.instagram.com/p/Deq2Jr3CNj8/",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "hanul-horezu-horezu",
@@ -846,7 +877,8 @@
    "lon": 24.36947,
    "osm": "node/4078912601",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "accademiavl"
   },
   {
    "id": "l-artista-pub-ramnicu-valcea",
@@ -876,7 +908,9 @@
    "lon": 24.36829,
    "osm": "node/13206732324",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "artistapub",
+   "facebook": "PubArtista"
   },
   {
    "id": "la-catani-bratia-din-vale",
@@ -1000,7 +1034,9 @@
    "lon": 24.36784,
    "osm": "node/4380141189",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "latrattoriavalcea",
+   "facebook": "LaTrattoriaValcea"
   },
   {
    "id": "la-varu-dragasani",
@@ -1136,7 +1172,8 @@
    "lon": 23.99205,
    "osm": "node/5719553157",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "necciro"
   },
   {
    "id": "o-livio-horezu",
@@ -1205,7 +1242,16 @@
    "lon": 24.36381,
    "osm": "way/341701897",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "old_city_garden",
+   "facebook": "oldcitygarden",
+   "meniul_zilei": {
+    "pret": "45 lei",
+    "interval": "12:00–16:00",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "ostrov-pub-ramnicu-valcea",
@@ -1682,7 +1728,14 @@
    "lon": 24.36198,
    "osm": "node/8806708248",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "meniul_zilei": {
+    "pret": "22–45 lei",
+    "interval": "10:00–20:00",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-bucura-calimanesti-caciulata",
@@ -1719,7 +1772,14 @@
    "lon": 24.36894,
    "osm": "node/10773017892",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "BulevardValcea",
+   "meniul_zilei": {
+    "pret": "55 lei în weekend",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-castel-ramnicu-valcea",
@@ -1787,7 +1847,13 @@
    "lon": 24.36435,
    "osm": "node/11055324140",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "meniul_zilei": {
+    "pret": "34 lei",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-forest-spa-stanesti",
@@ -1815,7 +1881,9 @@
    "lon": 24.01353,
    "osm": "node/9986157773",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "forestretreatspa",
+   "facebook": "Forestretreatspa"
   },
   {
    "id": "restaurant-grill-noil-ramnicu-valcea",
@@ -1880,7 +1948,23 @@
    "lon": 24.36833,
    "osm": "node/10921099434",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "telefoane": [
+    {
+     "numar": "0770623256",
+     "sursa": "Instagramul localului",
+     "url": "https://www.instagram.com/restaurant_mezza_luna/"
+    }
+   ],
+   "instagram": "restaurant_mezza_luna",
+   "facebook": "Mezzalunavalcea",
+   "meniul_zilei": {
+    "pret": "39 sau 49 lei",
+    "interval": "luni–vineri, 11:30–14:00",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-nina-baile-olanesti",
@@ -2027,7 +2111,15 @@
    "lon": 24.36119,
    "osm": "node/13808559387",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "restaurantqueen",
+   "facebook": "restaurantqueen",
+   "meniul_zilei": {
+    "pret": "35 lei",
+    "sursa": "PapaDream",
+    "url": "https://www.papadream.ro/meniul-zilei",
+    "verificat": "2026-12-23"
+   }
   },
   {
    "id": "restaurant-silva-baile-govora",
@@ -2069,7 +2161,9 @@
     }
    ],
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "simfoniarestaurant",
+   "facebook": "SimfoniaRestaurant"
   },
   {
    "id": "restaurant-stogu-baile-olanesti",
@@ -2092,7 +2186,8 @@
    "lon": 24.23902,
    "osm": "node/3400822786",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "facebook": "hotel.stogu.baile.olanesti"
   },
   {
    "id": "restaurant-venus-ramnicu-valcea",
@@ -2136,7 +2231,9 @@
    "lon": 23.95129,
    "osm": "node/287398338",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "zan.hotel",
+   "facebook": "ZANHotel"
   },
   {
    "id": "restaurantul-armonia-supca-ramnicu-valcea",
@@ -2287,7 +2384,8 @@
    "lon": 23.99756,
    "osm": "node/12098234544",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "theparkhorezu"
   },
   {
    "id": "the-vibe-pub-dragasani",
@@ -2412,7 +2510,9 @@
    "lon": 24.36144,
    "osm": "node/13647281871",
    "confirmat": true,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "instagram": "zadisrmvalcea",
+   "facebook": "zaddyspizza"
   }
  ]
 }
