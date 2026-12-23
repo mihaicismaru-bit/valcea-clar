@@ -207,6 +207,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--stare', type=Path)
     ap.add_argument('--proba', action='store_true')
+    ap.add_argument('--facebook', action='store_true', help='cu --proba: verifică și paginile de Facebook')
     ap.add_argument('--demo-facebook', action='store_true', help='demonstrație pentru evaluarea aplicației la Meta')
     args = ap.parse_args(argv)
     if not args.proba and not args.demo_facebook and not args.stare:
@@ -231,7 +232,7 @@ def main(argv=None) -> int:
     try:
         pagina, _ = deschide_pagina(token)
         ig_id = pagina['instagram_business_account']['id']
-        if args.proba and doc.get('facebook_candidati'):
+        if args.proba and args.facebook and doc.get('facebook_candidati'):  # ~50 de cereri: doar la nevoie
             proba_facebook(doc['facebook_candidati'], token, pagina['id'])
         cont_public(ig_id, token, 'instagram')  # contul Meta există mereu: verifică drepturile
     except (RuntimeError, KeyError) as err:
