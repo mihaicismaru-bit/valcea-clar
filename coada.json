@@ -6382,7 +6382,10 @@
    "risc": "serviciu",
    "prioritate": "3",
    "motiv": "Informație utilă despre bazinul de la Ștrandul Ostroveni și data posibilă a deschiderii, nedublată de titlurile publicate."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "26bed32a335c",
@@ -6528,7 +6531,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "5b357f108644",
    "e_stire": true,
@@ -6537,7 +6540,14 @@
    "fapt_divers": false,
    "prioritate": "3",
    "motiv": "Decizie ANI privind un polițist din Vâlcea, din presă locală; privește o persoană numită indirect și trece pe la redactor."
-  }
+  },
+  "surse_de_baza": [
+   "https://agerpres.ro/comunicate/2026/12/22/comunicat-de-presa---agentia-nationala-de-integritate--1624785"
+  ],
+  "baza_citita": [
+   "https://agerpres.ro/comunicate/2026/12/22/comunicat-de-presa---agentia-nationala-de-integritate--1624785"
+  ],
+  "motiv": "Articolul ar numi un polițist cu statut special, constatat incompatibil de ANI, adică o persoană implicată într-o abatere. Potrivit ghidului, materialele care numesc o persoană acuzată sau cercetată trec obligatoriu pe la redactor și nu se publică automat. Sursa de bază este comunicatul ANI republicat de Agerpres, iar pista din presă vine de la un ziar local (T2). Comunicatul nu spune că raportul ar fi definitiv, deci există riscul pentru prezumția de nevinovăție. Fluxul automat nu publică singur; e necesară verificarea redactorului."
  },
  {
   "id": "2ea7163fbe7c",
@@ -6609,7 +6619,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "47db95b0311b",
    "e_stire": true,
@@ -6617,7 +6627,10 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Povestea cercetătorului vâlcean Darius Dobre, cu informație nouă și nepublicată anterior."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Sursa este doar un articol din presă (Curierul de Vâlcea, T2), fără document oficial de bază. Ghidul cere ca știrile din presă să fie urmărite până la un comunicat al universității sau al organizatorilor, iar un astfel de document nu a fost furnizat. Articolul privește și persoane private, studenți tineri, numite cu realizările lor. Nu are legătură clară cu Vâlcea în textul disponibil, în afară de titlu, care îl numește pe Darius Dobre „vâlcean”. Trebuie verificat de redactor."
  },
  {
   "id": "9c357b20c72e",
@@ -6629,7 +6642,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "9c357b20c72e",
    "e_stire": true,
@@ -6637,7 +6650,10 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Anunț public de mediu cu decizia etapei de încadrare, util pentru comunitate, fără grabă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/262"
  },
  {
   "id": "726ff060b915",
@@ -6649,7 +6665,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "726ff060b915",
    "e_stire": true,
@@ -6657,7 +6673,10 @@
    "risc": "altul",
    "prioritate": "3",
    "motiv": "Anunț public de mediu privind solicitarea autorizației pentru Ereste Star, util, fără grabă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/263"
  },
  {
   "id": "77199cb140af",
@@ -7880,7 +7899,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "169862bb4478",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Bilanțul primăriei Orlești pe 2026, cu proiecte de peste 30 de milioane de lei. Informație utilă, dar din presă (T2), deci trece pe la redactor și trebuie verificată în documentele primăriei."
+  }
  },
  {
   "id": "f69f737ad8fe",
@@ -7892,7 +7920,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "f69f737ad8fe",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Popești își mută investițiile din 2027 spre utilități, educație și servicii sociale. Subiect local util, dar din presă (T2), deci trece pe la redactor."
+  }
  },
  {
   "id": "6292cf638e02",
@@ -7904,7 +7941,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "6292cf638e02",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Primăria Nicolae Bălcescu construiește un parc fotovoltaic propriu pentru reducerea facturilor la energie. Util pentru cititori, dar din presă (T2), deci trece pe la redactor."
+  }
  },
  {
   "id": "071387d062b0",
@@ -7916,7 +7962,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "071387d062b0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Băile Govora, Costești și Runcu. Urări, nu știre."
+  }
  },
  {
   "id": "79fe6d178cbd",
@@ -7928,7 +7983,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "79fe6d178cbd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Dănicei, Galicea și Mădulari. Urări, nu știre."
+  }
  },
  {
   "id": "413a27ae7112",
@@ -7940,7 +8004,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "413a27ae7112",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Vaideeni, Mateești și Slătioara. Urări, nu știre."
+  }
  },
  {
   "id": "186f85d3222e",
@@ -7952,7 +8025,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "186f85d3222e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Bunești, Fârtășești și Câineni. Urări, nu știre."
+  }
  },
  {
   "id": "d4e01e1aa4c8",
@@ -7964,7 +8046,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d4e01e1aa4c8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Ocnele Mari, Malaia și Brezoi. Urări, nu știre."
+  }
  },
  {
   "id": "781ef48573cf",
@@ -7976,7 +8067,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "781ef48573cf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Băbeni, Stoenești, Orlești și Gușoieni. Urări, nu știre."
+  }
  },
  {
   "id": "af2e3bbacd70",
@@ -7988,7 +8088,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "af2e3bbacd70",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Roești, Șirineasa și Frânceşti. Urări, nu știre."
+  }
  },
  {
   "id": "349b77c0aeef",
@@ -8000,7 +8109,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "349b77c0aeef",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun al primarilor din Bujoreni, Muereasca și Budești. Urări, nu știre."
+  }
  },
  {
   "id": "8daab4c63f15",
@@ -8012,7 +8130,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8daab4c63f15",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: CET Govora cumpără gaz de pe piața liberă, la preț mai mare, spune șeful CJ Vâlcea"
+  }
  },
  {
   "id": "ig-cbd9d62536",
@@ -8025,12 +8152,21 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-23T19:00:33+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-cbd9d62536.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhTU9u8q_M8/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-cbd9d62536",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Felicitare de Crăciun a CS Vâlcea 1924 pe Instagram. Mesaj de imagine, nu știre."
   }
  }
 ]
