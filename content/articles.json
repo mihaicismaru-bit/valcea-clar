@@ -1,9 +1,42 @@
 {
-  "updated_local": "2026-12-22T21:56:19+02:00",
+  "updated_local": "2026-12-23T07:58:21+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
+      "section": "SPORT",
+      "headline": "Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian",
+      "dek": "Meciul se joacă miercuri, 23 decembrie, de la 19:00, la Sala Traian. Biletele se găsesc online pe blt.ro sau la casierie, în ziua meciului.",
+      "paragraphs": [
+        "Echipa de baschet CS Vâlcea 1924 joacă împotriva echipei Rapid București în Cupa României, miercuri, 23 decembrie, de la 19:00. Partida are loc la Sala Traian, potrivit unei postări a clubului pe Instagram.",
+        "Clubul scrie că este vorba despre „primul pas în Cupa României” și îi invită pe suporteri în tribune. Partida contează pentru optimile de finală, potrivit programului de pe Flashscore.",
+        "Biletele se pot cumpăra pe blt.ro sau de la casieria Sălii Traian, în ziua meciului. Clubul nu a anunțat în postare prețul unui bilet."
+      ],
+      "sources": [
+        {
+          "name": "CS Vâlcea 1924 — postarea de pe Instagram din 21 decembrie",
+          "url": "https://www.instagram.com/reel/DhNZgsGKOS0/",
+          "tier": "T2"
+        },
+        {
+          "name": "Flashscore — pagina meciului de baschet Vâlcea – Rapid București, Cupa României",
+          "url": "https://www.flashscore.co.uk/match/basketball/rapid-bucuresti-86QJobrG/valcea-CCsOgBn9/summary/stats/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000092,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T07:58:21+02:00",
+      "image_cautat": "2026-12-23"
+    },
     {
       "id": "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
       "section": "SIGURANȚĂ",
@@ -471,9 +504,9 @@
       "priority": 2000080,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-misiuni-pompieri-72-de-ore-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-21T15:58:05+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/e217b1a5-0b20-477c-9096-000079f35b27.jpeg",
@@ -6994,6 +7027,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
     "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
@@ -7004,10 +7038,10 @@
     "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
     "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
-    "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
-    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026"
+    "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
     "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
