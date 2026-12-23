@@ -1,46 +1,5 @@
 [
  {
-  "id": "0097e52e89b1",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/pasiune-si-destine-concert-paul-celmare/",
-  "text": "Pasiune si Destine | Concert Paul Celmare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0097e52e89b1",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concert din agendă, fără localizare în Vâlcea în text; nu este știre."
-  }
- },
- {
-  "id": "581f0d9edce1",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/17/doi-barbati-ridicati-de-politistii-valceni-pentru-a-si-executa-pedepsele-cu-inchisoarea/",
-  "text": "Doi bărbați, ridicați de polițiștii vâlceni pentru a-și executa pedepsele cu închisoarea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T21:15:57+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "581f0d9edce1",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Știre din Vâlcea despre doi bărbați ridicați de polițiști pentru executarea pedepselor; persoanele nu sunt numite, dar trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/181"
- },
- {
   "id": "4aec78972b23",
   "sursa": "opinia-valcea",
   "sursa_nume": "Opinia Vâlcea",
@@ -8090,5 +8049,29 @@
    "prioritate": "3",
    "motiv": "Agresiune petrecută la Sibiu, cu o victimă din Vâlcea; fără legătură clară cu județul, ton senzațional, sursă T2 și implică persoane identificabile."
   }
+ },
+ {
+  "id": "f120f1407ab5",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/a-murit-bubi/",
+  "text": "A MURIT BUBI!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-23T14:14:34+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9627b394fbc9",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/23/administratia-dimulescu-pregateste-o-noua-etapa-a-investitiei-in-gradinita-din-madulari/",
+  "text": "Administrația Dimulescu pregătește o nouă etapă a investiției în grădinița din Mădulari",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T14:14:34+00:00",
+  "stare": "nou"
  }
 ]
