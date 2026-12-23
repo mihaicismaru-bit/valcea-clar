@@ -160,8 +160,13 @@ def proba(nume: list[str], citeste) -> None:
             continue
         bio = ' '.join((c.get('biography') or '').split())[:140]
         print(f'OK @{n} | {c.get("name")} | {c.get("followers_count")} urmăritori | {bio}')
-        for p in ((c.get('media') or {}).get('data') or [])[:3]:
-            text = ' '.join((p.get('caption') or '').split())[:90]
+        recente = (datetime.now(timezone.utc) - timedelta(days=5)).strftime('%Y-%m-%d')
+        for i, p in enumerate((c.get('media') or {}).get('data') or []):
+            nou = p['timestamp'][:10] >= recente
+            if i >= 3 and not nou:
+                break
+            text = unicodedata.normalize('NFKC', ' '.join((p.get('caption') or '').split()))
+            text = text if nou else text[:90]  # ultimele 5 zile, cu textul întreg
             print(f'     {p["timestamp"][:10]} {p["media_type"]} foto={"da" if prima_foto(p) else "nu"} {p["permalink"]} {text}')
 
 
