@@ -1,16 +1,27 @@
 {
- "actualizat": "2026-12-23T09:37+02:00",
+ "actualizat": "2026-12-23T09:57+02:00",
  "postari": [
   {
    "local": "gallo-nero-ramnicu-valcea",
    "nume": "Gallo Nero",
    "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-23T09:37+02:00",
+   "la": "2026-12-23T09:57+02:00",
    "meniu": true,
    "pret": "22,50–45 lei",
    "text": "Meniul de azi e publicat pe site-ul restaurantului.",
    "url": "https://www.gallo-nero.ro/product/meniul-zilei/",
    "sursa": "site"
+  },
+  {
+   "local": "restaurant-mezza-luna-ramnicu-valcea",
+   "nume": "Restaurant Mezza Luna",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-23T09:47+02:00",
+   "meniu": true,
+   "pret": "",
+   "text": "🍽️ Meniul zilei 📅 Luni – Vineri 📞 Comenzi: +40 (770) 623 256 ⏰ Disponibil între 11:30 – 14:00",
+   "url": "https://www.instagram.com/p/DhSIANxI39a/",
+   "sursa": "Instagram"
   },
   {
    "local": "restaurant-forest-spa-stanesti",
