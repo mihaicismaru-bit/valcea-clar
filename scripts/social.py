@@ -68,9 +68,8 @@ def graph(metoda: str, cale: str, token: str, **parametri) -> dict:
         except Exception:
             eroare = {}
         # Fără token sau alte date sensibile în mesaj: doar codul și tipul erorii.
-        lipsa = ' (cere Page Public Content Access)' if 'Page Public Content Access' in str(eroare.get('message')) else ''
         raise RuntimeError(f'Graph {err.code}: cod {eroare.get("code")}/{eroare.get("error_subcode")} '
-                           f'{eroare.get("type", "")}'.strip() + lipsa) from None
+                           f'{eroare.get("type", "")}'.strip()) from None
 
 
 def pagina_live(url: str) -> bool:
