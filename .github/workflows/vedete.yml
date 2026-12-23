@@ -26,3 +26,7 @@ jobs:
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python3 scripts/vedete.py --proba
+      - name: Read public Facebook Page posts
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/vedete.py --demo-facebook

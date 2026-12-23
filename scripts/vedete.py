@@ -147,6 +147,7 @@ def arata_tokenul(token: str) -> None:
         return
     expira = d.get('expires_at')
     cand = datetime.fromtimestamp(expira, timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if expira else 'fără dată de expirare'
+    print(f'Aplicație: {d.get("application")} ({d.get("app_id")})')
     print(f'Token {d.get("type")}: valabilitate {cand}; permisiuni: {", ".join(sorted(d.get("scopes") or []))}')
 
 
@@ -164,20 +165,58 @@ def proba(nume: list[str], citeste) -> None:
             print(f'     {p["timestamp"][:10]} {p["media_type"]} foto={"da" if prima_foto(p) else "nu"} {p["permalink"]} {text}')
 
 
+def proba_facebook(pagini: list[str], token: str, ale_noastre: str) -> None:
+    """Ce pagini de Facebook se pot citi prin API. Paginile altora cer Page Public Content Access."""
+    for pagina in [ale_noastre, *pagini]:
+        for ce, cale, campuri in (('date', pagina, 'id,name,category,link'),
+                                  ('postări', f'{pagina}/feed', 'created_time,permalink_url')):
+            try:
+                r = graph('GET', cale, token, fields=campuri, **({'limit': 3} if ce == 'postări' else {}))
+            except RuntimeError as err:
+                print(f'-- fb {pagina} {ce}: {err}')
+                continue
+            print(f'OK fb {pagina} {ce}:', len(r['data']) if 'data' in r else r)
+
+
+def demo_facebook(pagina: dict, token_pagina: str, alta_pagina: str) -> None:
+    """Pentru evaluatorii Meta (în engleză): citirea paginii noastre, apoi refuzul pentru pagina altcuiva."""
+    campuri = 'message,created_time,permalink_url'
+    print(f'GET /{pagina["id"]}/feed?fields={campuri}&limit=3   (our own Page, Vâlcea Clar)')
+    try:
+        for p in graph('GET', f'{pagina["id"]}/feed', token_pagina, fields=campuri, limit=3).get('data', []):
+            print('  New post -> editorial queue')
+            print(f'    created_time : {p["created_time"]}')
+            print(f'    permalink_url: {p["permalink_url"]}')
+            print(f'    message      : {" ".join((p.get("message") or "").split())[:110]}...')
+    except RuntimeError as err:
+        print(f'  Refused: {err}')
+    print(f'\nGET /{alta_pagina}/feed?fields={campuri}&limit=3   (public Page of a local official)')
+    try:
+        r = graph('GET', f'{alta_pagina}/feed', token_pagina, fields=campuri, limit=3)
+        print(f'  {len(r.get("data", []))} posts')
+    except RuntimeError as err:
+        print(f'  Refused: {err}')
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--stare', type=Path)
     ap.add_argument('--proba', action='store_true')
+    ap.add_argument('--demo-facebook', action='store_true', help='demonstrație pentru evaluarea aplicației la Meta')
     args = ap.parse_args(argv)
-    if not args.proba and not args.stare:
-        ap.error('dă --stare DIR sau --proba')
-    if PAUZA.exists() and not args.proba:
+    if not args.proba and not args.demo_facebook and not args.stare:
+        ap.error('dă --stare DIR, --proba sau --demo-facebook')
+    if PAUZA.exists() and args.stare:
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
         return 0
     doc = json.loads(VEDETE.read_text(encoding='utf-8'))
     token = os.environ.get('META_PAGE_TOKEN', '')
     if not token:
         print('Instagram: lipsește META_PAGE_TOKEN; sar peste.')
+        return 0
+    if args.demo_facebook:
+        pagina, token_pagina = deschide_pagina(token)
+        demo_facebook(pagina, token_pagina, 'CBuican')
         return 0
     if not args.proba and not doc['conturi']:
         print('Instagram: niciun cont în editorial/vedete.json.')
@@ -187,6 +226,8 @@ def main(argv=None) -> int:
     try:
         pagina, _ = deschide_pagina(token)
         ig_id = pagina['instagram_business_account']['id']
+        if args.proba and doc.get('facebook_candidati'):
+            proba_facebook(doc['facebook_candidati'], token, pagina['id'])
         cont_public(ig_id, token, 'instagram')  # contul Meta există mereu: verifică drepturile
     except (RuntimeError, KeyError) as err:
         print(f'Instagram: tokenul nu poate citi conturi publice ({err}). '
