@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-23T17:53:00+00:00",
+ "cand": "2026-12-23T18:59:53+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -137,15 +137,15 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 54,
-   "noi": 4,
+   "linkuri": 55,
+   "noi": 3,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 12,
+   "noi": 8,
    "eroare": ""
   },
   {
@@ -172,9 +172,9 @@
   {
    "sursa": "primaria-babeni",
    "http": 200,
-   "linkuri": 0,
+   "linkuri": 214,
    "noi": 0,
-   "eroare": "RuntimeError: niciun link găsit: 12218 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
+   "eroare": ""
   },
   {
    "sursa": "ajofm-valcea",
@@ -334,7 +334,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -348,7 +348,7 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -361,8 +361,8 @@
   {
    "sursa": "vocea-valcii",
    "http": 200,
-   "linkuri": 113,
-   "noi": 2,
+   "linkuri": 112,
+   "noi": 1,
    "eroare": ""
   },
   {

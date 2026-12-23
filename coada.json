@@ -1,307 +1,5 @@
 [
  {
-  "id": "b3d075ce8104",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/grindeanu-spune-ca-executivul-ar-urma-sa-isi-asume-raspunderea-pe-buget/",
-  "text": "Grindeanu spune că Executivul ar urma să își asume răspunderea pe buget",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b3d075ce8104",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Declarație politică la nivel național despre Executiv și buget, fără legătură directă cu județul Vâlcea."
-  }
- },
- {
-  "id": "30e6ce6a92af",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/antifrauda-verifica-veniturile-din-spectacole-si-evenimente-private/",
-  "text": "Antifrauda verifică veniturile din spectacole și evenimente private",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "30e6ce6a92af",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Control Antifrauda la nivel național, fără legătură specifică cu județul Vâlcea."
-  }
- },
- {
-  "id": "4335b90a78e5",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/peste-1-400-de-tone-de-alimente-au-fost-donate-la-colecta-de-craciun/",
-  "text": "Peste 1.400 de tone de alimente au fost donate la colecta de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4335b90a78e5",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Colectă națională de alimente, nu se precizează legătura cu județul Vâlcea."
-  }
- },
- {
-  "id": "d84d5ba5c26c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/o-noua-portiune-din-a0-nord-este-programata-pentru-deschidere-luni/",
-  "text": "O nouă porțiune din A0 Nord este programată pentru deschidere luni",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d84d5ba5c26c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Deschiderea unei porțiuni din A0 Nord, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "5a3d5cd328a6",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-energiei-estimeaza-ca-rezervele-acopera-consumul-de-sarbatori/",
-  "text": "Ministerul Energiei estimează că rezervele acoperă consumul de sărbători",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "5a3d5cd328a6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Informație energetică națională despre rezerve, fără legătură specifică cu județul Vâlcea."
-  }
- },
- {
-  "id": "9e49aded8e57",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/calendarul-propus-pentru-evaluarile-de-la-clasele-a-ii-a-a-iv-a-si-a-vi-a/",
-  "text": "Calendarul propus pentru evaluările de la clasele a II-a, a IV-a și a VI-a",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9e49aded8e57",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Calendar național al evaluărilor școlare, nu se referă specific la județul Vâlcea."
-  }
- },
- {
-  "id": "a1ccca252217",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/romania-a-avut-cea-mai-ridicata-inflatie-anuala-din-ue-si-in-noiembrie/",
-  "text": "România a avut cea mai ridicată inflație anuală din UE și în noiembrie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a1ccca252217",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Statistică economică națională despre inflație, fără legătură directă cu județul Vâlcea."
-  }
- },
- {
-  "id": "9fc8c535794c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/forajul-celor-zece-sonde-de-productie-din-neptun-deep-s-a-incheiat/",
-  "text": "Forajul celor zece sonde de producție din Neptun Deep s-a încheiat",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9fc8c535794c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Foraj offshore în Marea Neagră, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "2c11e96d02d3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/concert-cu-intrare-libera-si-patinoar-de-sarbatori-la-ramnicu-valcea/",
-  "text": "Concert cu intrare liberă și patinoar de sărbători la Râmnicu Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "2c11e96d02d3",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Concert cu intrare liberă și patinoar la Râmnicu Vâlcea; posibil același eveniment ca cel de colinde deja publicat, de verificat înainte de publicare."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/184"
- },
- {
-  "id": "b90bf4c6be1d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/peste-600-de-fermieri-din-gorj-primesc-despagubiri-pentru-culturile-afectate-de-seceta/",
-  "text": "Peste 600 de fermieri din Gorj primesc despăgubiri pentru culturile afectate de secetă",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b90bf4c6be1d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Despăgubiri pentru fermieri din Gorj, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "90e6cff89aa3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/targ-caritabil-de-carte-la-ramnicu-valcea-pana-duminica/",
-  "text": "Târg caritabil de carte la Râmnicu Vâlcea, până duminică",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "90e6cff89aa3",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Eveniment util în Râmnicu Vâlcea, până duminică; nu e deja publicat."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/185"
- },
- {
-  "id": "65aa0984806c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ansamblul-doina-mehedintiului-a-colindat-la-senat/",
-  "text": "Ansamblul „Doina Mehedințiului” a colindat la Senat",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "65aa0984806c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Ansamblul colindă la Senat, eveniment fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "9155727948a0",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/angajatii-hidroserv-de-la-portile-de-fier-participa-la-greva-japoneza/",
-  "text": "Angajații Hidroserv de la Porțile de Fier participă la greva japoneză",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9155727948a0",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Grevă la Hidroserv Porțile de Fier, zona Mehedinți, nu Vâlcea."
-  }
- },
- {
-  "id": "f87859f64066",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/doi-barbati-retinuti-intr-un-dosar-de-santaj-la-ramnicu-valcea/",
-  "text": "Doi bărbați, reținuți într-un dosar de șantaj la Râmnicu Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f87859f64066",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "deja acoperit: Râmnicu Vâlcea: trei percheziții într-un dosar de șantaj și mărturie mincinoasă"
-  }
- },
- {
-  "id": "5a3ce62de10d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/doua-anchete-dupa-disparitia-a-33-de-arbori-din-padurile-de-la-hurezani/",
-  "text": "Două anchete după dispariția a 33 de arbori din pădurile de la Hurezani",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T09:52:52+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "5a3ce62de10d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Dispariția arborilor de la Hurezani este în Gorj, nu în Vâlcea."
-  }
- },
- {
   "id": "1d7fe40af5f6",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8171,5 +7869,168 @@
   "surse_de_baza": [],
   "baza_citita": [],
   "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/260"
+ },
+ {
+  "id": "169862bb4478",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/23/bilant-2026-la-orlesti-proiecte-de-peste-30-de-milioane-de-lei-in-educatie-servicii-sociale-si-eficienta-energetica/",
+  "text": "Bilanț 2026 la Orlești: proiecte de peste 30 de milioane de lei în educație, servicii sociale și eficiență energetică",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f69f737ad8fe",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/23/popesti-isi-schimba-prioritatile-in-2027-dupa-asfaltari-investitiile-se-muta-spre-utilitati-educatie-si-servicii-sociale/",
+  "text": "Popești își schimbă prioritățile în 2027. După asfaltări, investițiile se mută spre utilități, educație și servicii sociale",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6292cf638e02",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/23/primaria-nicolae-balcescu-isi-construieste-propriul-parc-fotovoltaic-pentru-a-reduce-facturile-la-energie/",
+  "text": "Primăria Nicolae Bălcescu își construiește propriul parc fotovoltaic pentru a reduce facturile la energie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "071387d062b0",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-baile-govora-costesti-si-runcu-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN BĂILE GOVORA, COSTEȘTI ȘI RUNCU – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "79fe6d178cbd",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-danicei-galicea-si-madulari-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN DĂNICEI, GALICEA ȘI MĂDULARI – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "413a27ae7112",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-vaideeni-mateesti-si-slatioara-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN VAIDEENI, MATEEŞTI ȘI SLĂTIOARA – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "186f85d3222e",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-bunesti-fartatesti-si-caineni-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN BUNEȘTI, FÂRTĂȚEȘTI ȘI CÂINENI – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d4e01e1aa4c8",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-ocnele-mari-malaia-si-brezoi-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN OCNELE MARI, MALAIA ȘI BREZOI – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "781ef48573cf",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-babeni-stoenesti-orlesti-si-gusoieni-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN BĂBENI, STOENEȘTI , ORLEȘTI ȘI GUȘOIENI – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "af2e3bbacd70",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-roesti-sirineasa-si-francesti-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN ROEȘTI, ȘIRINEASA ȘI FRÂNCEŞTI – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "349b77c0aeef",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/23/mesajul-de-craciun-al-primarilor-din-bujoreni-muereasca-si-budesti-valcea/",
+  "text": "Read More Read more about MESAJUL DE CRĂCIUN AL PRIMARILOR DIN BUJORENI, MUEREASCA ȘI BUDEȘTI – VÂLCEA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8daab4c63f15",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/actualitate/cet-govora-la-mana-guvernului-gaz-cumparat-de-aproape-patru-ori-mai-scump-pe-banii-statului/",
+  "text": "CET Govora, la mâna Guvernului! Gaz cumpărat de aproape patru ori mai scump, pe banii statului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T18:59:53+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-cbd9d62536",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/p/DhTU9u8q_M8/",
+  "text": "Un cadou frumos de Crăciun pentru toți cei care sunt alături de noi! 🎁🐺 #CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea #RomaniaBasketball #lnbmbcr",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-23\n\nUn cadou frumos de Crăciun pentru toți cei care sunt alături de noi! 🎁🐺\n\n#CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea #RomaniaBasketball #lnbmbcr\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-23T19:00:33+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-cbd9d62536.jpg",
+   "credit": "CS Vâlcea 1924",
+   "sursa": "https://www.instagram.com/p/DhTU9u8q_M8/",
+   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  }
  }
 ]
