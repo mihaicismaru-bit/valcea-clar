@@ -1,4 +1,5 @@
 import json
+import ssl
 import tempfile
 import unittest
 from pathlib import Path
@@ -15,6 +16,14 @@ PAGINA = '''<html><body>
 <a href="https://alt-site.ro/stire">alt site</a>
 <a href="mailto:a@b.ro">mail</a><a href="/poza.jpg">poză</a>
 </body></html>'''
+
+
+class CertificateTests(unittest.TestCase):
+    def test_intermediarul_se_adauga_fara_sa_slabeasca_verificarea(self):
+        self.assertEqual(colectare.TLS.verify_mode, ssl.CERT_REQUIRED)
+        self.assertTrue(colectare.TLS.check_hostname)
+        nume = {v for c in colectare.TLS.get_ca_certs() for rdn in c['subject'] for _, v in rdn}
+        self.assertIn('Sectigo Public Server Authentication CA DV R36', nume)
 
 
 class ExtrageLinkuriTests(unittest.TestCase):

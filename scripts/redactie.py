@@ -37,7 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cautare  # noqa: E402
-from colectare import _robots_permite  # noqa: E402
+from colectare import TLS, _robots_permite  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
@@ -272,7 +272,7 @@ def descarca_sursa(url: str) -> str:
     if not _robots_permite(url, ROBOTS):
         raise SursaInterzisa('robots.txt nu permite')
     req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept-Language': 'ro'})
-    with urllib.request.urlopen(req, timeout=40) as resp:
+    with urllib.request.urlopen(req, timeout=40, context=TLS) as resp:
         date = resp.read(15_000_000)
         tip = resp.headers.get_content_type()
         charset = resp.headers.get_content_charset() or charset_din_pagina(date)
