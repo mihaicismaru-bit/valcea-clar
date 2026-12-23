@@ -1,0 +1,71 @@
+{
+ "articol": {
+  "id": "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
+  "section": "COMUNITATE",
+  "headline": "Orlești și Galicea: 152 de copii și vârstnici au primit daruri de Crăciun",
+  "dek": "Fundația Alex Tache a oferit alimente, dulciuri și jucării în comunele Orlești și Galicea, cu ajutorul voluntarilor, partenerilor și sponsorilor.",
+  "paragraphs": [
+   "Fundația Alex Tache a oferit daruri de Crăciun pentru 152 de copii și vârstnici din comunele Orlești și Galicea, potrivit Se întâmplă în Vâlcea. Copiii au primit alimente, dulciuri și jucării, în cadrul unei acțiuni la care au contribuit voluntari, parteneri și sponsori.",
+   "Un moment aparte a fost dedicat celor 27 de copii cu rezultate bune la învățătură. Reprezentanții fundației au aflat ce își dorește fiecare copil de Crăciun, iar dorințele lor au fost îndeplinite cu ajutorul celor care s-au alăturat inițiativei.",
+   "La acțiune au contribuit, între alții, Asociația pentru Promovarea Culturii și Educației Vâlcea și sportivele de la CS Vâlcea 1924 Volleyball. Fundația le-a mulțumit public pentru implicare.",
+   "„Uneori, cel mai frumos dar pe care îl putem oferi unui om este sentimentul că cineva s-a gândit la el”, au transmis reprezentanții Fundației Alex Tache."
+  ],
+  "sources": [
+   {
+    "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre darurile Fundației Alex Tache",
+    "url": "https://seintamplainvalcea.ro/2026/12/22/foto-daruri-de-craciun-pentru-152-de-copii-si-varstnici-din-orlesti-si-galicea-din-partea-fundatiei-alex-tache/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Fundația Alex Tache a oferit daruri de Crăciun pentru 152 de copii și vârstnici din Orlești și Galicea, potrivit Se întâmplă în Vâlcea. Cei 27 de copii cu rezultate bune la învățătură au primit cadoul dorit.",
+  "instagram": "152 de copii și vârstnici din Orlești și Galicea au primit daruri de Crăciun de la Fundația Alex Tache. Au fost alimente, dulciuri și jucării, iar 27 de copii cu rezultate bune la școală au primit cadoul pe care și l-au dorit. Link în bio. #valcea #ramnicuvalcea #orlesti"
+ },
+ "redactie": {
+  "element_id": "c69c8474915e",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_url": "https://seintamplainvalcea.ro/2026/12/22/foto-daruri-de-craciun-pentru-152-de-copii-si-varstnici-din-orlesti-si-galicea-din-partea-fundatiei-alex-tache/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Un moment aparte a fost dedicat celor 27 de copii cu rezultate bune la învățătură.",
+     "problema": "Sursa spune că momentul a fost dedicat celor 27 de copii, dar articolul omite faptul că fundația a ales să afle dorințele lor în loc să aleagă cadourile. Nu e o greșeală de fond, dar paragraful e comprimat."
+    },
+    {
+     "fragment": "Informațiile provin dintr-un articol de presă; fundația nu este citată dintr-un comunicat propriu.",
+     "problema": "Frază de metadate în corpul articolului, care nu aparține textului de știre și nu e în sursă. Atribuirea trebuie făcută natural, nu prin notă editorială."
+    },
+    {
+     "fragment": "Andrei Butuc",
+     "problema": "Persoană privată numită ca participant la acțiune. Sursa îl menționează, dar ghidul cere ca persoanele private să nu fie numite; nu e clar dacă e persoană publică."
+    },
+    {
+     "fragment": "Fundația Alex Tache a oferit daruri de Crăciun pentru 152 de copii și vârstnici",
+     "problema": "Articolul vine doar dintr-o sursă T2 (presă locală), fără document oficial al fundației; trebuie să treacă pe la redactor conform ghidului."
+    },
+    {
+     "fragment": "Copiii au primit alimente, dulciuri și jucării",
+     "problema": "Sursa spune că alimentele, dulciurile și jucăriile au fost pentru „cei mici”; articolul pune în paragraf doar copiii, ceea ce e în regulă, dar nu precizează ce au primit vârstnicii, iar sursa nu spune."
+    },
+    {
+     "fragment": "https://seintamplainvalcea.ro/2026/12/22/",
+     "problema": "Data 22 decembrie din numele sursei nu apare explicit în textul articolului-sursă furnizat; apare doar ca dată a altor știri, deci data publicării articolului nu e confirmată."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Sursa este doar presă locală (T2), fără document oficial al fundației, iar articolul conține o frază de metadate în corp și numește o persoană (Andrei Butuc). Faptele de bază (152 de beneficiari, 27 de copii, contribuitorii, citatul) corespund sursei, deci nu e caz de respingere, dar are nevoie de verificare și de corecturi de redactor."
+  },
+  "scris": "2026-12-23T12:37:59+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
