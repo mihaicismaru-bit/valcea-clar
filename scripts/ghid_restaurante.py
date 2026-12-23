@@ -143,6 +143,7 @@ def pagina_lista(date, api, u, file_locale):
         'Apariția în ghid e gratuită, iar locul în listă nu se cumpără: apar întâi localurile cu datele complete, apoi alfabetic.</p>'
         f'<p>Localurile și pozițiile lor provin din <a href="{OSM}" rel="noopener">OpenStreetMap</a> (licența ODbL), '
         'completate din site-urile localurilor și din ghiduri publice. Sursa fiecărui telefon e pe pagina localului. '
+        'Reverificăm telefoanele și programul în fiecare săptămână, iar ce nu mai regăsim la sursă în 45 de zile dispare. '
         'De sărbători programul se schimbă, așa că sună înainte.</p></aside>'
         f'<script src="{u("/assets/restaurante.js")}" defer></script></div>'
     )
@@ -206,27 +207,17 @@ def fotografii(local, u):
     return figura, pagini
 
 
-def pret_meniu(meniu):
-    return h(' · '.join(filter(None, [meniu['pret'], meniu.get('interval')])))
-
-
-def sursa_meniu(meniu):
-    return (f'sursa: <a href="{h(meniu["url"])}" rel="nofollow noopener">{h(meniu["sursa"])}</a>, '
-            f'citit la {zi(meniu["verificat"])}')
-
-
 def pagina_meniul_zilei(date, u, file_locale, meniuri=MENIURI):
-    cu_meniu = ordonate([local for local in date['localuri'] if local.get('meniul_zilei')])
+    cu_meniu = ordonate([local for local in date['localuri'] if local.get('meniul_zilei') or local.get('instagram')])
 
     def rand(local):
         telefoane = local.get('telefoane') or []
         suna = (f'<a class="ghid-suna" href="tel:+4{telefoane[0]["numar"]}">Sună {telefon_citibil(telefoane[0]["numar"])}</a>'
                 if telefoane else '')
         return (
-            f'<article class="meniu-card"><h3><a href="{u(RUTA + local["id"] + "/")}">{h(local["nume"])}</a></h3>'
-            f'<p class="meniu-pret">{pret_meniu(local["meniul_zilei"])}</p>'
+            f'<article class="meniu-card" data-local="{h(local["id"])}" hidden><h3><a href="{u(RUTA + local["id"] + "/")}">{h(local["nume"])}</a></h3>'
             f'<p class="ghid-adresa">{h(adresa(local))}</p>'
-            f'<p class="ghid-mic">Preț obișnuit, {sursa_meniu(local["meniul_zilei"])}.</p>'
+            '<p class="ghid-mic"></p>'
             + ferestre(local, suna) + '</article>')
 
     return (
@@ -238,14 +229,17 @@ def pagina_meniul_zilei(date, u, file_locale, meniuri=MENIURI):
         '<p class="meniu-stare" role="status">Se încarcă publicările de azi.</p>'
         '<noscript><p>Lista de azi are nevoie de JavaScript.</p></noscript>'
         '<div class="ghid-lista meniu-azi"></div></section>'
-        '<section><h2 class="meniu-titlu">Au de obicei meniul zilei</h2>'
-        '<p>Prețurile se pot schimba. Pe pagina lor de Facebook sau Instagram vezi ce au azi.</p>'
+        '<section class="meniu-obicei" hidden><h2 class="meniu-titlu">Au de obicei meniul zilei</h2>'
+        '<p>Prețul și felurile de azi le vezi pe pagina lor sau la telefon.</p>'
         '<div class="ghid-lista">' + ''.join(rand(local) for local in cu_meniu) + '</div></section>'
-        '<section class="meniu-noutati-bloc" hidden><h2 class="meniu-titlu">Ce au mai publicat restaurantele</h2>'
+        '<section class="meniu-noutati-bloc" hidden><h2 class="meniu-titlu">Ce au mai publicat azi restaurantele</h2>'
         '<div class="ghid-lista meniu-noutati"></div></section>'
-        '<aside class="ghid-despre"><h2>Ai un restaurant cu meniul zilei?</h2>'
-        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Meniul zilei")}">{CORECTURI}</a> cum se numește, ce preț are '
-        'meniul și contul de Instagram pe care îl publici. Apariția e gratuită. '
+        '<aside class="ghid-despre"><h2>Fără informații vechi</h2>'
+        '<p>Meniurile și prețurile apar doar în ziua în care au fost publicate. Un restaurant rămâne în lista '
+        '„Au de obicei meniul zilei” doar dacă l-am găsit cu meniu în ultimele 7 zile.</p>'
+        '<h2>Ai un restaurant cu meniul zilei?</h2>'
+        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Meniul zilei")}">{CORECTURI}</a> cum se numește '
+        'și contul de Instagram pe care îl publici. Apariția e gratuită. '
         'Dacă scrii „meniul zilei” în postare, apare aici singur.</p>'
         '<p>Butoanele Facebook și Instagram încarcă pagina localului direct de la Meta, care primește atunci date despre '
         'vizita ta. <a href="/confidentialitate/">Detalii</a></p></aside>'
@@ -279,7 +273,7 @@ def zi(data):
 def provenienta(local):
     osm = f'<a href="{OSM}" rel="noopener">OpenStreetMap</a>'
     if local['confirmat']:
-        return (f'Telefon verificat la {zi(local["verificat"])}.' + (f' Poziția pe hartă: {osm}.' if 'lat' in local else ''))
+        return ('Telefonul e de la local sau dintr-un ghid public.' + (f' Poziția pe hartă: {osm}.' if 'lat' in local else ''))
     if 'osm' in local:
         return f'Date preluate din {osm} la {zi(local["verificat"])}, neconfirmate încă de local.'
     return f'Date preluate la {zi(local["verificat"])}, neconfirmate încă de local.'
@@ -294,17 +288,18 @@ def pagina_local(local, api, u, url):
     if local.get('telefoane'):
         randuri.append(('Telefon', '<br>'.join(
             f'<a href="tel:+4{t["numar"]}">{telefon_citibil(t["numar"])}</a> '
-            f'<small>sursa: <a href="{h(t["url"])}" rel="nofollow noopener">{h(t["sursa"])}</a></small>'
+            f'<small>sursa: <a href="{h(t["url"])}" rel="nofollow noopener">{h(t["sursa"].split(",")[0])}</a>'
+            f'{", regăsit la " + zi(t["verificat"]) if t.get("verificat") else ""}</small>'
             for t in local['telefoane'])))
     else:
-        randuri.append(('Telefon', 'Nu avem încă un număr verificat.'))
+        randuri.append(('Telefon', 'Nu avem un număr verificat recent.'))
     program = program_citibil(local.get('program'))
     if program:
         randuri.append(('Program', '<br>'.join(f'{h(z)}: {h(o)}' for z, o in program)
-                        + ' <small>De sărbători poate fi altul, sună înainte.</small>'))
+                        + f' <small>sursa: <a href="{OSM}" rel="noopener">OpenStreetMap</a>, regăsit la {zi(local["program_verificat"])}. '
+                        'De sărbători poate fi altul, sună înainte.</small>'))
     if local.get('meniul_zilei'):
-        randuri.append(('Meniul zilei', f'{pret_meniu(local["meniul_zilei"])} <small>{sursa_meniu(local["meniul_zilei"])}. '
-                        f'<a href="{u(RUTA_MENIU)}">Ce au azi restaurantele</a></small>'))
+        randuri.append(('Meniul zilei', f'<a href="{u(RUTA_MENIU)}">Vezi ce s-a publicat azi</a>'))
     if local.get('site'):
         eticheta = re.sub(r'^https?://(www\.)?|/$', '', local['site']).split('/')[0]
         randuri.append(('Site', f'<a href="{h(local["site"])}" rel="nofollow noopener">{h(eticheta)}</a>'))
