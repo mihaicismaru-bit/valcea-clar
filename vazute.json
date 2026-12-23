@@ -952,7 +952,8 @@
 "https://primaria-baile-govora.ro/pagina/politica-cookie",
 "https://primaria-baile-govora.ro/pagina/termeni-de-utilizare",
 "https://primaria-baile-govora.ro/harta-site",
-"https://primaria-baile-govora.ro/preferinte-cookie"
+"https://primaria-baile-govora.ro/preferinte-cookie",
+"https://primaria-baile-govora.ro/anunt/anunt-important-privind-plata-impozitelor-si-taxelor-locale-la-sfarsit-de-an"
 ],
 "biblioteca-antim-ivireanul": [
 "https://www.bjai.ro/evenimente/?s=",
@@ -4693,7 +4694,15 @@
 "http://www.curierul.ro/arhiva-distributie-oltenia/",
 "http://www.curierul.ro/plati-anunturi/",
 "https://www.curierul.ro/feed/rss/",
-"https://www.curierul.ro/politica-de-confidentialitate/"
+"https://www.curierul.ro/politica-de-confidentialitate/",
+"https://www.curierul.ro/aventura-in-cercetare-a-valceanului-darius-dobre-continua-si-la-universitatea-bucuresti/?share=facebook",
+"https://www.curierul.ro/aventura-in-cercetare-a-valceanului-darius-dobre-continua-si-la-universitatea-bucuresti/?share=twitter",
+"https://www.curierul.ro/aventura-in-cercetare-a-valceanului-darius-dobre-continua-si-la-universitatea-bucuresti/?share=print",
+"https://www.curierul.ro/aventura-in-cercetare-a-valceanului-darius-dobre-continua-si-la-universitatea-bucuresti/",
+"https://www.curierul.ro/c-i-m-another-kind-of-math-srl-anunt-public-privind-decizia-etapei-de-incadrare/",
+"https://www.curierul.ro/ereste-star-c-m-anunt-privind-solicitarea-autorizatiei-de-mediu/",
+"https://www.curierul.ro/comunicat-de-presa-finalizare-proiect-construire-pensiune-turistica-sdp1em-fosa-septica-si-imprejmuire-proprietate-2/",
+"https://www.curierul.ro/2026/12/23/"
 ],
 "dgaspc-valcea": [
 "http://www.dgaspc-vl.ro/",
@@ -4894,7 +4903,10 @@
 "https://evenimentvalcean.ro/foto-prins-la-volan-cu-numere-false-fara-permis-de-conducere-barbat-din-babeni-retinut-de-politistii-valceni/",
 "https://evenimentvalcean.ro/foto-video-accident-pe-dn-7-la-racovita-o-soferita-din-bulgaria-retinuta-dupa-ce-a-lovit-un-pieton-si-a-fugit/",
 "https://evenimentvalcean.ro/foto-a-incercat-sa-pacaleasca-politistii-din-voineasa-prinsa-cu-alcool-la-volan-si-cu-buletinul-altei-persoane/",
-"https://evenimentvalcean.ro/restrictii-pentru-camioane-pe-dn-7-de-craciun-cnair-anunta-intervalele-in-care-traficul-va-fi-interzis/"
+"https://evenimentvalcean.ro/restrictii-pentru-camioane-pe-dn-7-de-craciun-cnair-anunta-intervalele-in-care-traficul-va-fi-interzis/",
+"https://evenimentvalcean.ro/investitii-importante-in-sanatatea-valceana-noul-ambulatoriu-al-spitalului-judetean-va-avea-doua-blocuri-operatorii-si-noua-sali-de-operatie/",
+"https://evenimentvalcean.ro/lupii-negri-vor-sa-bata-rapidul-in-cupa-romaniei/",
+"https://evenimentvalcean.ro/ceata-densa-pe-drumurile-din-valcea-vizibilitate-sub-200-de-metri-in-ramnicu-valcea-brezoi-si-vidra/"
 ],
 "filarmonica": [
 "https://filarmonica-valcea.ro/",
@@ -5015,7 +5027,9 @@
 "https://www.gazeta-valceana.ro/contact/",
 "https://www.gazeta-valceana.ro/politica-cookie-uri-ue/",
 "https://www.gazeta-valceana.ro/politica-de-confidentialitate/",
-"https://www.gazeta-valceana.ro/imunify-bot-check"
+"https://www.gazeta-valceana.ro/imunify-bot-check",
+"https://www.gazeta-valceana.ro/justitie/scandalagiul-de-la-miezul-noptii-in-arestul-politiei-ramnicu-valcea-detalii-despre-barbatul-retinut-in-cartierul-nord/",
+"https://www.gazeta-valceana.ro/anchetedezvaluri/sa-nu-treaca-vreo-zi-fara-arestati-in-judetul-valcea-gainarii-pusi-la-adapost-inainte-de-sarbatori/"
 ],
 "horezu": [
 "https://www.orasul-horezu.ro/primaria-horezu/contact",
@@ -5667,6 +5681,18 @@
 "https://www.opiniavl.ro/2026/12/22/recunostinta-vesnica-eroilor-martiri-ai-revolutiei-romane/",
 "https://www.opiniavl.ro/2026/12/22/apavil-sa-angajeaza-biolog-pe-perioada-determinata-pana-la-data-de-23-09-2028-inclusiv-in-cadrul-laboratorului-de-apa-statie-tratare-rm-valcea/",
 "https://www.opiniavl.ro/2026/12/22/angajatorii-din-vanzari-au-apasat-pedala-de-acceleratie-la-final-de-an-la-nivel-general-cei-mai-cautati-au-fost-candidatii-entry-level-si-mid-level/"
+],
+"politia-valcea": [
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798010322",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/masuri-pentru-siguranta-cetatenilor-in-perioada-sarbatorilor-de-craciun",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/arestat-preventiv-pentru-30-de-zile1798007804",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinuta-pentru-24-de-ore1798006538",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1797946456",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/depistata-de-politistii-statiunii-voineasa",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/recomandari-pentru-prevenirea-furturilor-din-locuinte-si-autoturisme",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/rezultatele-actiunii-roadpol-alcohol-drugs-la-nivelul-judetului-valcea",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/doi-noi-agenti-de-politie-in-echipa-inspectoratului-de-politie-judetean-valcea",
+"https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1797848499"
 ],
 "prefectura-valcea": [
 "https://www.gov.ro/",
@@ -7001,7 +7027,9 @@
 "https://seintamplainvalcea.ro/2026/12/22/foto-cate-infractiuni-rutiere-ar-fi-comis-un-valcean-cu-coaja-din-imagine/",
 "https://seintamplainvalcea.ro/2026/12/22/video-soferita-din-bulgaria-retinuta-la-valcea-a-lovit-un-pieton-pe-valea-oltului-si-a-fugit-de-la-locul-accidentului/",
 "https://seintamplainvalcea.ro/2026/12/22/programul-masa-calda-pentru-elevi-se-extinde-in-judetul-valcea-aproape-50-de-localitati-urmeaza-sa-beneficieze-de-acesta/",
-"https://seintamplainvalcea.ro/2026/12/22/cadastru-gratuit-in-comuna-daesti-primaria-a-contractat-lucrari-in-valoare-de-peste-261-000-de-lei/"
+"https://seintamplainvalcea.ro/2026/12/22/cadastru-gratuit-in-comuna-daesti-primaria-a-contractat-lucrari-in-valoare-de-peste-261-000-de-lei/",
+"https://seintamplainvalcea.ro/2026/12/23/video-doi-tineri-amenintati-cu-un-cutit-intr-un-magazin-din-ramnicu-valcea-un-barbat-a-fost-retinut/",
+"https://seintamplainvalcea.ro/2026/12/23/politist-din-valcea-declarat-incompatibil-de-ani-a-ocupat-functii-de-conducere-in-sindicat-timp-de-aproape-sase-ani/"
 ],
 "teatrul-anton-pann": [
 "https://teatrulantonpann.ro/program/",
@@ -7273,7 +7301,10 @@
 "https://vocea-valcii.ro/gdpr/termeni-si-conditii-de-utilizare/",
 "https://vocea-valcii.ro/gdpr/informatii-despre-cookies/",
 "https://vocea-valcii.ro/gdpr/politica-de-confidentialitate/",
-"https://vocea-valcii.ro/administratie-2/bazinul-de-la-strandul-ostroveni-a-fost-transformat-in-locuri-de-joaca-pentru-copii-cand-ar-putea-fi-deschis/"
+"https://vocea-valcii.ro/administratie-2/bazinul-de-la-strandul-ostroveni-a-fost-transformat-in-locuri-de-joaca-pentru-copii-cand-ar-putea-fi-deschis/",
+"https://vocea-valcii.ro/fapt-divers/a-amenintat-doi-tineri-cu-un-cutit-apoi-i-a-urmarit-pe-strada-barbat-de-36-de-ani-retinut-la-ramnicu-valcea/",
+"https://vocea-valcii.ro/fapt-divers/a-dat-lovitura-in-doua-firme-apoi-a-incercat-sa-fure-un-scuter-hotul-din-ramnicu-valcea-dupa-gratii-pentru-30-de-zile/",
+"https://vocea-valcii.ro/administratie-2/constantin-radulescu-nemultumit-de-informatiile-despre-bugetul-pe-2027-s-ar-putea-ca-la-anumite-capitole-sa-nu-fim-acoperiti/"
 ],
 "voineasa": [
 "https://primariavoineasa.ro",
