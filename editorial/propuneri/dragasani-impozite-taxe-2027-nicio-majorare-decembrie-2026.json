@@ -1,0 +1,74 @@
+{
+ "articol": {
+  "id": "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Drăgășani: primarul propune menținerea impozitelor și taxelor locale în 2027",
+  "dek": "Primarul Costinel Stoica spune că proiectul de hotărâre pentru 2027 nu prevede nicio majorare a impozitelor și taxelor locale, pentru persoane fizice și juridice.",
+  "paragraphs": [
+   "Primarul municipiului Drăgășani, Costinel Stoica, spune că, pentru 2027, în oraș nu vor crește impozitele și taxele locale. Mesajul său a fost redat integral de Gazeta Vâlceană pe 17 decembrie.",
+   "Potrivit primarului, va înscrie pe ordinea de zi a primei ședințe a Consiliului Local proiectul de hotărâre privind impozitele și taxele locale pentru anul fiscal 2027. Potrivit lui Stoica, proiectul păstrează nivelul stabilit pentru 2026, atât pentru persoane fizice, cât și pentru juridice, iar Consiliul Local urmează să îl dezbată și să îl aprobe.",
+   "Costinel Stoica spune că măsurile fiscale trebuie să țină cont de situația economică și socială a cetățenilor și de stabilitatea pentru mediul de afaceri local. El susține că investițiile și serviciile publice trebuie să se bazeze pe gestionarea eficientă a bugetului și pe fonduri nerambursabile, nu pe presiune financiară asupra locuitorilor.",
+   "Primarul a spus că le va cere consilierilor locali să voteze proiectul în forma propusă."
+  ],
+  "sources": [
+   {
+    "name": "Gazeta Vâlceană — mesajul primarului Costinel Stoica despre impozitele și taxele locale pentru 2027, din 17 decembrie",
+    "url": "https://www.gazeta-valceana.ro/administratie/primarul-stoica-de-la-dragasani-pentru-2027-nicio-majorare-a-impozitelor-si-taxelor-locale/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Primarul din Drăgășani, Costinel Stoica, spune că proiectul de hotărâre pentru 2027 nu prevede nicio majorare a impozitelor și taxelor locale. Proiectul urmează să fie înscris pe ordinea de zi a primei ședințe a Consiliului Local, unde trebuie dezbătut și aprobat.",
+  "instagram": "Drăgășani: primarul Costinel Stoica spune că proiectul de hotărâre pentru 2027 menține impozitele și taxele locale la nivelul din 2026. Proiectul urmează să fie înscris pe ordinea de zi a primei ședințe a Consiliului Local, unde trebuie dezbătut și aprobat. Link în bio. #valcea #dragasani"
+ },
+ "redactie": {
+  "element_id": "875ab230c415",
+  "sursa": "cautare",
+  "sursa_url": "https://www.gazeta-valceana.ro/administratie/primarul-stoica-de-la-dragasani-pentru-2027-nicio-majorare-a-impozitelor-si-taxelor-locale/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Drăgășani: primarul propune menținerea impozitelor și taxelor locale în 2027",
+     "problema": "Titlul are 78 de caractere și e corect ca lungime. Dar tema (primar, taxe locale, proiect de hotărâre) e politică/administrativă. Ghidul cere atribuire clară, iar titlul prezintă propunerea ca atare, ceea ce e fidel. Nu e o eroare de conținut.",
+     "fel": "stil"
+    },
+    {
+     "fragment": "Mesajul său a fost redat integral de Gazeta Vâlceană pe 17 decembrie.",
+     "problema": "Notă despre sursă în text, de tipul „articolul se bazează pe...”, interzisă de ghid (punctul 3 din lista redactorului). Info despre ziar nu aduce nimic cititorului.",
+     "fel": "stil"
+    },
+    {
+     "fragment": "Potrivit primarului, va înscrie pe ordinea de zi a primei ședințe a Consiliului Local proiectul de hotărâre privind impozitele și taxele locale pentru anul fiscal 2027. Potrivit lui Stoica, proiectul păstrează nivelul stabilit pentru 2026",
+     "problema": "Dublă atribuire „Potrivit primarului ... Potrivit lui Stoica” în aceeași frază, greoaie. În plus, „Consiliul Local urmează să îl dezbată și să îl aprobe” e prezentat ca fapt, deși sursa spune doar că proiectul va fi înscris pentru „dezbatere și aprobare”, nu că aprobarea e sigură.",
+     "fel": "stil"
+    },
+    {
+     "fragment": "El susține că investițiile și serviciile publice trebuie să se bazeze pe gestionarea eficientă a bugetului și pe fonduri nerambursabile, nu pe presiune financiară asupra locuitorilor.",
+     "problema": "Reformulare fidelă, atribuită corect. Nu e o problemă reală.",
+     "fel": "stil"
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Subiectul privește un primar și o hotărâre de consiliu, deci trece pe la redactor. Conținutul e în general fidel sursei, cu mici probleme de stil: notă despre sursă în text și atribuire dublă.}"
+  },
+  "probleme_prima_ciorna": 3,
+  "scris": "2026-12-23T17:54:25+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Costinel Stoica",
+    "functie": "primarul municipiului Drăgășani",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
