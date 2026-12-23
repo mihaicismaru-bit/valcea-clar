@@ -1,9 +1,161 @@
 {
-  "updated_local": "2026-12-22T21:56:19+02:00",
+  "updated_local": "2026-12-23T07:59:14+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "DN7 Valea Oltului: restricții pentru camioane între 24 și 26 decembrie",
+      "dek": "CNAIR a anunțat restricții pentru vehiculele de peste 7,5 tone pe DN7, între Pitești, Râmnicu Vâlcea și Veștem, în Ajunul și de Crăciun.",
+      "paragraphs": [
+        "Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR) a anunțat, potrivit Alba24, restricții de circulație pentru autovehiculele de mare tonaj, între 24 și 26 decembrie, pe DN7 Valea Oltului. Sectorul vizat este Pitești (intersecția DN7 cu DN7C) – Râmnicu Vâlcea – Veștem (intersecția DN7 cu DN1), pe ambele sensuri.",
+        "Restricțiile se aplică vehiculelor cu masa totală maximă autorizată de peste 7,5 tone, cu excepția celor destinate exclusiv transportului de persoane. Autoturismele nu sunt vizate.",
+        "Programul este: joi, 24 decembrie, între 18:00 și 22:00; vineri, 25 decembrie, între 6:00 și 22:00; sâmbătă, 26 decembrie, între 6:00 și 22:00.",
+        "Măsurile se bazează pe Ordinul comun al Ministerului Transporturilor și Ministerului Afacerilor Interne nr. 1249-132/2018, transmite CNAIR. Încălcarea prevederilor constituie contravenție și se sancționează cu amendă."
+      ],
+      "sources": [
+        {
+          "name": "Alba24 — Restricții de circulație pe Valea Oltului pentru camioane în perioada 24–26 decembrie (cu informații transmise de CNAIR)",
+          "url": "https://alba24.ro/restrictii-de-circulatie-pe-valea-oltului-pentru-camioane-in-perioada-24-26-decembrie-de-craciun-2026-ce-trebuie-sa-stie-soferii-1173993.html",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valea-oltului-restrictii-camioane-craciun-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000095,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valea-oltului-restrictii-camioane-craciun-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T07:59:14+02:00",
+      "image_caption": "Foto de context: Centrul Râmnicu Vâlcea, la podul Vinerea Mare, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/pod-vinerea-mare-centru-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/pod-vinerea-mare-centru-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/pod-vinerea-mare-centru-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "valcea-masa-calda-elevi-extindere-decembrie-2026",
+      "section": "EDUCAȚIE",
+      "headline": "„Masă Caldă” se extinde în județ, pentru peste 1.000 de copii, spune șeful CJ Vâlcea",
+      "dek": "Constantin Rădulescu spune că programul se apropie de 50 de localități. Lista lor va fi stabilită la sfârșitul lunii ianuarie 2027.",
+      "paragraphs": [
+        "Programul „Masă Caldă” pentru elevi se extinde în județul Vâlcea și va viza peste 1.000 de copii, a declarat președintele Consiliului Județean Vâlcea, Constantin Rădulescu, citat de Se întâmplă în Vâlcea. Selecția localităților va avea loc la sfârșitul lunii ianuarie 2027.",
+        "Rădulescu a declarat că legea nu permite Consiliului Județean să plătească masa caldă a copiilor. El spune că a făcut demersuri pe lângă Guvern pentru ca programul să fie extins și în județ.",
+        "„Ne apropiem de 50 de localități în care se va derula programul Masă Caldă”, a spus Rădulescu. Lista exactă a localităților și amploarea extinderii se vor ști după selecția din ianuarie.",
+        "Deocamdată nu a fost anunțat de când se vor servi mesele."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre extinderea programului „Masă Caldă”",
+          "url": "https://seintamplainvalcea.ro/2026/12/22/programul-masa-calda-pentru-elevi-se-extinde-in-judetul-valcea-aproape-50-de-localitati-urmeaza-sa-beneficieze-de-acesta/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-masa-calda-elevi-extindere-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000094,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-masa-calda-elevi-extindere-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T07:59:14+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-masa-calda-elevi-extindere-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "IPJ Vâlcea: doi noi agenți de poliție, repartizați la Milcoiu și Lăpușata",
+      "dek": "Doi absolvenți ai școlii de la Câmpina, promoția decembrie 2026, vor lucra la secțiile rurale din Milcoiu și Lăpușata.",
+      "paragraphs": [
+        "Doi absolvenți ai Școlii de Agenți de Poliție „Vasile Lascăr” din Câmpina, promoția decembrie 2026, se alătură Inspectoratului de Poliție Județean (IPJ) Vâlcea, potrivit unui comunicat al IPJ preluat de Se întâmplă în Vâlcea. Au terminat studiile cu mediile 9,77 și 9,60.",
+        "Unul va lucra la Secția de Poliție Rurală Milcoiu, iar celălalt la Secția de Poliție Rurală Lăpușata.",
+        "La început de carieră, tinerii polițiști vor fi sprijiniți de colegi cu experiență. IPJ Vâlcea le-a urat bun venit în echipă."
+      ],
+      "sources": [
+        {
+          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre noii agenți de la IPJ Vâlcea",
+          "url": "https://seintamplainvalcea.ro/2026/12/21/foto-doi-noi-agenti-de-politie-la-ipj-valcea-repartizati-la-milcoiu-si-lapusata/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000093,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T07:59:14+02:00",
+      "image_caption": "Foto de context: Milcoiu, 2018; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Milcou%20Romania.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Milcou%20Romania.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Milcou_Romania.jpg",
+      "image_credit": "Liilia Moroz / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
+      "section": "SPORT",
+      "headline": "Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian",
+      "dek": "Meciul se joacă miercuri, 23 decembrie, de la 19:00, la Sala Traian. Biletele se găsesc online pe blt.ro sau la casierie, în ziua meciului.",
+      "paragraphs": [
+        "Echipa de baschet CS Vâlcea 1924 joacă împotriva echipei Rapid București în Cupa României, miercuri, 23 decembrie, de la 19:00. Partida are loc la Sala Traian, potrivit unei postări a clubului pe Instagram.",
+        "Clubul scrie că este vorba despre „primul pas în Cupa României” și îi invită pe suporteri în tribune. Partida contează pentru optimile de finală, potrivit programului de pe Flashscore.",
+        "Biletele se pot cumpăra pe blt.ro sau de la casieria Sălii Traian, în ziua meciului. Clubul nu a anunțat în postare prețul unui bilet."
+      ],
+      "sources": [
+        {
+          "name": "CS Vâlcea 1924 — postarea de pe Instagram din 21 decembrie",
+          "url": "https://www.instagram.com/reel/DhNZgsGKOS0/",
+          "tier": "T2"
+        },
+        {
+          "name": "Flashscore — pagina meciului de baschet Vâlcea – Rapid București, Cupa României",
+          "url": "https://www.flashscore.co.uk/match/basketball/rapid-bucuresti-86QJobrG/valcea-CCsOgBn9/summary/stats/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000092,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-23T07:58:21+02:00",
+      "image_cautat": "2026-12-23"
+    },
     {
       "id": "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
       "section": "SIGURANȚĂ",
@@ -350,9 +502,9 @@
       "priority": 2000083,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/muereasca-impozite-neschimbate-2027-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-22T07:58:25+02:00",
       "image_caption": "Foto de context: Muereasca, 2019; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suta-Frasinei%202019%20%283%29.jpg",
@@ -390,9 +542,9 @@
       "priority": 2000082,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-program-directia-economico-financiara-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-21T19:57:26+02:00",
       "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/primaria-rmv-2026-08.jpg",
@@ -430,9 +582,9 @@
       "priority": 2000081,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-21T15:59:12+02:00",
       "image_caption": "Foto de context: Vaideeni, 2019; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
@@ -471,9 +623,9 @@
       "priority": 2000080,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-misiuni-pompieri-72-de-ore-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-21T15:58:05+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/e217b1a5-0b20-477c-9096-000079f35b27.jpeg",
@@ -6994,6 +7146,10 @@
     }
   ],
   "current_story_ids": [
+    "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
+    "valcea-masa-calda-elevi-extindere-decembrie-2026",
+    "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
+    "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
     "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
     "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
@@ -7001,13 +7157,13 @@
     "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
     "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
     "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
-    "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
+    "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026"
+  ],
+  "archive_story_ids": [
     "muereasca-impozite-neschimbate-2027-decembrie-2026",
     "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
     "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
-    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026"
-  ],
-  "archive_story_ids": [
+    "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
     "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
     "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
     "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
