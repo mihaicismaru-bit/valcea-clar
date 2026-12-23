@@ -118,6 +118,11 @@ def e_noapte(moment: datetime) -> bool:
     return not 7 <= moment.astimezone(ORA_RO).hour < 23
 
 
+def prea_devreme(evidenta: dict, acum: datetime) -> bool:
+    pauza = timedelta(minutes=PAUZA_MINUTE - 5)  # puțin sub pauză, ca rularea programată să nu cadă pe muchie
+    return any(e.get('publicat') and acum - datetime.fromisoformat(e['publicat']) < pauza for e in evidenta.values())
+
+
 def mai_sunt(stare: Path, acum: datetime) -> bool:
     """Mai e o știre de publicat azi, după pauza dintre Reels? reels-urmatorul.yml pornește atunci rularea."""
     cfg, evidenta = config(), social.citeste_json(stare / 'reels.json', {})
@@ -258,6 +263,9 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         return 0
     elif facute_azi(evidenta, acum) >= int(cfg['max_pe_zi']):
         print('Limita de Reels pe azi e atinsă.')
+        return 0
+    elif prea_devreme(evidenta, acum):
+        print('Abia am publicat un Reel; următorul vine după pauză.')
         return 0
     else:
         lista = candidati(evidenta, acum)
