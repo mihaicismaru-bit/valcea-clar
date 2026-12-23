@@ -1,186 +1,5 @@
 [
  {
-  "id": "ebabb156ddcf",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/17/noul-audi-q9-a-ajuns-in-showroom-ul-nurvil-din-ramnicu-valcea/",
-  "text": "Noul Audi Q9 a ajuns în showroom-ul Nurvil din Râmnicu Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ebabb156ddcf",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Reclamă comercială pentru un showroom auto."
-  }
- },
- {
-  "id": "0da1262ca9f6",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/11/apavil-angajeaza-doi-ingineri-in-cadrul-serviciului-mecano-energetic-compartimentul-scada-concursul-are-loc-in-ianuarie-2027/",
-  "text": "APAVIL angajează doi ingineri în cadrul Serviciului Mecano-Energetic, Compartimentul SCADA. Concursul are loc în ianuarie 2027",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0da1262ca9f6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concurs pentru angajare, fără interes editorial clar pentru cititori."
-  }
- },
- {
-  "id": "d2aaf1ed646c",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-marti-15-decembrie-in-parcarea-de-langa-catedrala-ostroveni/",
-  "text": "Râmnicu Vâlcea se alătură campaniei naționale „România Dăruiește”. Caravana Colindelor vine marți, 15 decembrie, în parcarea de lângă Catedrala Ostroveni",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d2aaf1ed646c",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Caravana Colindelor ajunge marți la Catedrala Ostroveni."
-  }
- },
- {
-  "id": "a1f9d671f6e7",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/10/apavil-demareaza-procedura-de-autorizare-a-sistemului-de-alimentare-cu-apa-din-satul-mlaceni-comuna-perisani/",
-  "text": "APAVIL demarează procedura de autorizare a sistemului de alimentare cu apă din satul Mlăceni, comuna Perișani",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a1f9d671f6e7",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Perișani și Mlăceni: Apavil depune documentația pentru autorizarea rețelei de apă."
-  }
- },
- {
-  "id": "6a05aae33584",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/10/apavil-solicita-autorizarea-sistemului-public-de-alimentare-cu-apa-si-evacuare-a-apelor-uzate-din-comuna-lungesti/",
-  "text": "APAVIL solicită autorizarea sistemului public de alimentare cu apă și evacuare a apelor uzate din comuna Lungești",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6a05aae33584",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Lungești: Apavil a depus documentația pentru autorizarea sistemului de apă."
-  }
- },
- {
-  "id": "ac2fd7463c11",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-scandal-in-jurul-bisericii-de-la-livezi-primarul-ar-fi-cerut-demontarea-sistemului-audio-donat-lacasului-de-cult-localnicii-sunt-nemultumiti/",
-  "text": "FOTO/VIDEO: Scandal în jurul bisericii de la Livezi: primarul ar fi comandat demontarea sistemului audio donat lăcașului de cult. Localnicii sunt nemulțumiți",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "ac2fd7463c11",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "2",
-   "motiv": "Conflict local la biserica din Livezi, cu un primar numit; nu e acoperit, dar necesită redactor și verificare."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/160"
- },
- {
-  "id": "3b363cc3fba6",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/romsilva-a-vandut-peste-1-6-milioane-de-metri-cubi-de-lemn-de-foc-populatiei/",
-  "text": "Romsilva a vândut peste 1,6 milioane de metri cubi de lemn de foc populației",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3b363cc3fba6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect național despre vânzarea de lemn de foc, fără legătură directă cu Vâlcea."
-  }
- },
- {
-  "id": "d6843a6c4e30",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/deputatii-au-adoptat-motiunea-pe-agricultura-si-au-respins-o-pe-cea-pe-aparare/",
-  "text": "Deputații au adoptat moțiunea pe Agricultură și au respins-o pe cea pe Apărare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d6843a6c4e30",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Vot parlamentar național, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "a2ad39639ba2",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/investitie-de-peste-721-de-milioane-de-lei-in-drumurile-din-portul-constanta/",
-  "text": "Investiție de peste 721 de milioane de lei în drumurile din Portul Constanța",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a2ad39639ba2",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Investiție în Portul Constanța, fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "43dbc1c69a10",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8208,5 +8027,41 @@
    "prioritate": "3",
    "motiv": "Stadiul lucrărilor la Noul CET Vâlcea, la jumătatea lui decembrie. Este un proiect diferit de CET Govora din titlurile publicate, deci nu e deja acoperit."
   }
+ },
+ {
+  "id": "2b28d7858600",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/22/programul-masa-calda-pentru-elevi-se-extinde-in-judetul-valcea-aproape-50-de-localitati-urmeaza-sa-beneficieze-de-acesta/",
+  "text": "Programul „Masă Caldă” pentru elevi se extinde în județul Vâlcea. Aproape 50 de localități urmează să beneficieze de acesta",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T00:30:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9d807a442fe6",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/22/cadastru-gratuit-in-comuna-daesti-primaria-a-contractat-lucrari-in-valoare-de-peste-261-000-de-lei/",
+  "text": "Cadastru gratuit în comuna Dăești. Primăria a contractat lucrări în valoare de peste 261.000 de lei",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T00:30:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c51ead37f256",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/administratie-2/bazinul-de-la-strandul-ostroveni-a-fost-transformat-in-locuri-de-joaca-pentru-copii-cand-ar-putea-fi-deschis/",
+  "text": "Bazinul de la Ștrandul Ostroveni a fost transformat în locuri de joacă pentru copii. Când ar putea fi deschis",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T00:30:13+00:00",
+  "stare": "nou"
  }
 ]
