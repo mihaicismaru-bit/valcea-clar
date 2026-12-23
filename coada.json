@@ -6292,7 +6292,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-22T14:41:45+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "eb82b03ae3fd",
    "e_stire": true,
@@ -6300,7 +6300,14 @@
    "risc": "persoane",
    "prioritate": "3",
    "motiv": "Dosar penal într-o persoană cercetată, fără nume; trece obligatoriu pe la redactor."
-  }
+  },
+  "surse_de_baza": [
+   "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/depistata-de-politistii-statiunii-voineasa"
+  ],
+  "baza_citita": [
+   "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/depistata-de-politistii-statiunii-voineasa"
+  ],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/251"
  },
  {
   "id": "44eaf72f8743",
@@ -7973,7 +7980,15 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "40eea1a06276",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Pagină de program de finanțare (Sănătate 2021-2027), fără fapt nou sau termen clar pentru cititori; mai degrabă document de referință."
+  }
  },
  {
   "id": "b05c8206fe78",
@@ -7985,7 +8000,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b05c8206fe78",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "prioritate": "3",
+   "motiv": "Acțiune de voluntari în Drăgășani, Ionești și Ștefănești, cu peste 40 de cadouri; nu se suprapune cu titlurile publicate, util local, fără grabă."
+  }
  },
  {
   "id": "a7b5603548b0",
@@ -7997,7 +8020,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "a7b5603548b0",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Accident la Sibiu cu un tânăr din Vâlcea rănit; implică o persoană, deci trece pe la redactor. Relevanță locală moderată."
+  }
  },
  {
   "id": "4240eb15ec58",
@@ -8009,7 +8040,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "4240eb15ec58",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "prioritate": "3",
+   "motiv": "Comunicat T1 despre turiști și cazări aproape complet rezervate în Voineasa de sărbători; util pentru cititori din județ, fără grabă, nu e deja publicat."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/250"
  },
  {
   "id": "fcae63af707f",
@@ -8021,7 +8061,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fcae63af707f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Același accident de la Sibiu ca id a7b5603548b0, sursă T2 și fără detalii noi; duplicat."
+  }
  },
  {
   "id": "240e5a7ffdda",
@@ -8033,6 +8081,14 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "240e5a7ffdda",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "prioritate": "3",
+   "motiv": "Agresiune petrecută la Sibiu, cu o victimă din Vâlcea; fără legătură clară cu județul, ton senzațional, sursă T2 și implică persoane identificabile."
+  }
  }
 ]
