@@ -1,0 +1,106 @@
+{
+ "articol": {
+  "id": "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
+  "section": "UTIL",
+  "headline": "Valea Lotrului: mii de turiști, așteptați de sărbători la Voineasa, scrie AGERPRES",
+  "dek": "Cazările sunt rezervate aproape în totalitate de Crăciun, potrivit AGERPRES. Instalațiile de la Transalpina-Voineasa au alt orar pe 24, 25 și 31 decembrie și pe 1 ianuarie 2027.",
+  "paragraphs": [
+   "Mii de turiști sunt așteptați pe Valea Lotrului la final de an, scrie AGERPRES. Potrivit agenției, mare parte din structurile de cazare sunt ocupate aproape în totalitate de Crăciun, iar pentru Revelion rezervările se fac și cu câțiva ani înainte.",
+   "Domeniul schiabil Transalpina-Voineasa este deschis de la sfârșitul lunii noiembrie, spun administratorii. Administratorul Adrian Iepure a declarat că stratul de zăpadă artificială este consistent și că funcționează telegondola 1, teleschiul 1 și pârtiile aferente. Tronsonul 2 al telegondolei merge pentru plimbare. Alte pârtii se pot deschide dacă ninge, a spus el.",
+   "Instalațiile sunt deschise zilnic, potrivit administratorului. Pe 24 decembrie funcționează până la 14:00, iar pe 25 decembrie, 31 decembrie și 1 ianuarie 2027 încep de la 10:00. Pe 26 decembrie, a doua zi de Crăciun, este o petrecere de deschidere, iar în weekendurile următoare va fi un DJ, a spus Iepure.",
+   "Primarul comunei Voineasa, Gabriel Năstăsescu, a declarat că în Voineasa și împrejurimi sunt circa 1.500 de locuri de cazare, ocupate în mare parte iarna. Domeniul schiabil nu are cazare proprie din cauza legislației privind scoaterea terenurilor din fond forestier, a spus el. Coordonatorul Salvamont Voineasa, Marcel Andreescu, recomandă echipament adecvat și respectarea regulilor domeniului.",
+   "Turiștii pot veni și pe Transalpina, unde sectorul dintre Curpăt și Obârșia Lotrului rămâne deschis iarna, prin decizia autorităților din Alba și Vâlcea. Circulația se face doar între 9:00 și 17:00, pentru vehicule de până la 3,5 tone."
+  ],
+  "sources": [
+   {
+    "name": "AGERPRES — Vâlcea: Mii de turiști așteptați pe Valea Lotrului de sărbători, 23 decembrie",
+    "url": "https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Mii de turiști sunt așteptați de sărbători pe Valea Lotrului, scrie AGERPRES. Instalațiile de la Transalpina-Voineasa merg pe 24 decembrie până la 14:00, iar pe 25 și 31 decembrie și pe 1 ianuarie încep de la 10:00.",
+  "instagram": "Mii de turiști sunt așteptați pe Valea Lotrului de sărbători. La Voineasa funcționează telegondola 1 și teleschiul 1, cu program special în zilele de sărbătoare. Transalpina rămâne deschisă între 9:00 și 17:00 pentru vehicule de până la 3,5 tone. Link în bio. #valcea #voineasa #valealotrului"
+ },
+ "redactie": {
+  "element_id": "4240eb15ec58",
+  "sursa": "agerpres-comunicate",
+  "sursa_url": "https://agerpres.ro/social/2026/12/23/valcea-mii-de-turisti-asteptati-pe-valea-lotrului-de-sarbatori-cazarile-din-voineasa---rezervate-apr--1625142",
+  "tier": "T1",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Valea Lotrului: mii de turiști așteptați de sărbători la Voineasa",
+     "problema": "Titlul are 66 de caractere, deci e în limite, dar „Voineasa” ca loc principal e ușor impreciz: sursa vorbește despre Valea Lotrului și zona Obârșia. Problemă minoră."
+    },
+    {
+     "fragment": "Domeniul schiabil Transalpina funcționează cu program special pe 24, 25 și 31 decembrie și 1 ianuarie.",
+     "problema": "Sursa nu spune că programul este special în toate cele patru zile. Pe 24 decembrie instalațiile merg până la 14:00, iar pe 25 decembrie, 31 decembrie și 1 ianuarie încep de la 10:00. Formularea „program special” este o interpretare."
+    },
+    {
+     "fragment": "pentru Revelion rezervările se fac cu mulți ani înainte.",
+     "problema": "Sursa spune „și cu câțiva ani înainte”, iar reprezentanta unei pensiuni spune că mai are ceva liber „undeva în 2033”. „Mulți ani” exagerează față de „câțiva ani”."
+    },
+    {
+     "fragment": "Mare parte din structurile de cazare sunt ocupate aproape în totalitate de Crăciun",
+     "problema": "Afirmația apare în articol ca fapt, dar în sursă e o constatare a reporterului AGERPRES. Singura cifră din sursă vine de la o pensiune din zona Obârșiei (aproximativ 90% ocupare de Crăciun). Articolul nu atribuie și nu menționează această cifră."
+    },
+    {
+     "fragment": "Domeniul schiabil Transalpina-Voineasa este deschis de la sfârșitul lunii trecute.",
+     "problema": "Sursa spune că s-a deschis „încă de la sfârșitul lunii trecute”, cu referire la luna noiembrie. Articolul nu precizează luna. Informația e atribuită administratorilor domeniului („susțin administratorii”), dar în articol apare ca fapt."
+    },
+    {
+     "fragment": "Administratorul Adrian Iepure a declarat că stratul de zăpadă artificială este consistent",
+     "problema": "Sursa spune că stratul de zăpadă artificială este consistent și că după aceea a și nins, deci pe pârtii e un mix de zăpadă. Articolul omite acest detaliu."
+    },
+    {
+     "fragment": "Instalațiile sunt deschise zilnic. Pe 24 decembrie funcționează până la 14:00",
+     "problema": "Sursa spune „deschiși zilnic, mai puțin pe 24 decembrie, când instalațiile vor funcționa până la ora 14,00”. Formularea din articol este acceptabilă, dar declarația aparține lui Iepure și nu e atribuită în aceeași propoziție."
+    },
+    {
+     "fragment": "A doua zi de Crăciun este o petrecere de deschidere",
+     "problema": "A doua zi de Crăciun este 26 decembrie. Sursa nu dă data, doar „a doua zi de Crăciun”, iar articolul nu o precizează. Nu e o greșeală, dar data lipsește din dek și din text."
+    },
+    {
+     "fragment": "Domeniul schiabil nu are cazare proprie din cauza dificultăților legate de scoaterea terenurilor din fond forestier, a spus el.",
+     "problema": "Primarul spune că problema este legislația grea privind scoaterea din fond forestier. Articolul atribuie corect declarația, dar omite că el vorbește despre legislație, nu doar despre „dificultăți”."
+    },
+    {
+     "fragment": "Turiștii pot veni și pe Transalpina, unde sectorul dintre Curpăt și Obârșia Lotrului rămâne deschis iarna.",
+     "problema": "Sursa spune că autoritățile din județele Alba și Vâlcea au decis să mențină deschis sectorul. Articolul nu atribuie decizia autorităților și nu menționează județele."
+    },
+    {
+     "fragment": "potrivit AGERPRES",
+     "problema": "Sursa este o agenție de presă, deci nivelul corect este T2, nu T1. Articolul trece AGERPRES la T1. Nu e un document sau comunicat oficial al unei instituții. Conform ghidului, trebuie urmărită sursa de bază (comunicatul sau documentul instituției), iar când sursa e presa, articolul trece pe la redactor."
+    },
+    {
+     "fragment": "Coordonatorul Salvamont Voineasa, Marcel Andreescu, recomandă echipament adecvat și respectarea regulilor domeniului.",
+     "problema": "Sunt numite persoane (administratorul, primarul, salvamontistul), dar ele sunt oficiali și vorbesc în calitate oficială, deci nu e o încălcare. Sursa spune însă că recomandă și atenție și adaptare la condiții, nu doar echipament. Articolul simplifică."
+    },
+    {
+     "fragment": "Mii de turiști sunt așteptați pe Valea Lotrului la final de an",
+     "problema": "Cifra „mii” e formularea reporterului AGERPRES, nu o cifră oficială dintr-o instituție. Titlul și dek-ul o prezintă ca fapt, fără atribuire."
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Singura sursă este un articol de presă (AGERPRES), nu un document oficial, deci nivelul ar trebui să fie T2, nu T1, iar ghidul cere trecerea pe la redactor. În plus, există mici nepotriviri față de sursă: „mulți ani” în loc de „câțiva ani”, „program special” ca interpretare, lipsa atribuirii pentru „mii de turiști” și pentru gradul de ocupare, plus decizia privind Transalpina neatribuită autorităților din Alba și Vâlcea. Subiectul nu e sensibil, iar corecturile sunt mici."
+  },
+  "scris": "2026-12-23T13:54:51+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Gabriel Năstăsescu",
+    "functie": "primarul comunei Voineasa",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
