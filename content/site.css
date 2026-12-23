@@ -836,10 +836,6 @@ body.theme-editorial-2026{
 .place-card small{display:block;color:var(--muted);font-size:9px;margin:7px 0}.place-card>a{font-size:9px;font-weight:900;text-transform:uppercase;color:var(--accent)}
 .place-card .hours{font-size:10px;color:var(--muted)}
 
-.daily-menu-card{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
-.daily-menu-card h2{margin:4px 0 7px;font-family:var(--display);font-size:24px}.daily-menu-card p{margin:0;color:#4f4b45}
-.daily-menu-meta{display:flex;flex-direction:column;align-items:flex-start;gap:4px}.daily-menu-meta strong{font-family:var(--display);font-size:22px}.daily-menu-meta span,.daily-menu-meta small{font-size:9px;color:var(--muted)}
-.daily-menu-meta a{margin-top:6px;font-size:9px;font-weight:900;text-transform:uppercase;color:var(--accent)}
 .empty-state{padding:24px 0;border-bottom:1px solid var(--line)}.empty-state strong{font-family:var(--display);font-size:21px}.empty-state p{color:var(--muted)}
 
 @media(max-width:760px){
@@ -856,7 +852,6 @@ body.theme-editorial-2026{
  .local-life-tabs{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}
  .sport-match{grid-template-columns:56px minmax(0,1fr);gap:12px}.sport-date strong{font-size:29px}
  .cinema-row{grid-template-columns:1fr;gap:8px}.showtimes{justify-content:flex-start}
- .daily-menu-card{grid-template-columns:1fr;gap:10px}
 }
 
 /* 2027 UX refresh
@@ -983,11 +978,20 @@ body.theme-editorial-2026{
 .ghid-nota{color:var(--muted);font-size:14px}.ghid-nota b{color:var(--ink);font-size:16px}
 .ghid-adresa{color:#4f4b45;font-size:15px}
 .ghid-actiuni{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
-.ghid-actiuni a,.ghid-formular [type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:700 14px/1 var(--ui);text-decoration:none;cursor:pointer}
-.ghid-actiuni a:hover{background:var(--soft)}
+.ghid-actiuni a,.ghid-actiuni button,.ghid-formular [type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:700 14px/1 var(--ui);text-decoration:none;cursor:pointer}
+.ghid-actiuni a:hover,.ghid-actiuni button:hover{background:var(--soft)}
 .ghid-actiuni .ghid-suna,.ghid-formular [type=submit]{background:var(--accent);border-color:var(--accent);color:#fff}
 .ghid-actiuni .ghid-suna:hover,.ghid-formular [type=submit]:hover{background:#6f1a26}
 .ghid-formular [type=submit]:disabled{opacity:.55;cursor:default}
+.ghid-actiuni [aria-expanded=true],.ghid-actiuni [aria-expanded=true]:hover{background:var(--ink);color:#fff}
+.ghid-fereastra iframe{display:block;width:100%;max-width:500px;height:600px;margin-top:14px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.ghid-poze{margin:32px 0}.ghid-poze h2,.meniu-titlu{margin:0 0 6px;font:700 28px/1.1 var(--display)}
+.ghid-foto{margin:22px 0 0}.ghid-foto img{display:block;width:100%;height:auto;border-radius:var(--radius)}.ghid-foto figcaption{margin-top:6px;color:var(--muted);font-size:13px}
+.meniu-titlu{margin-top:34px;padding-top:14px;border-top:2px solid var(--ink)}
+.meniu-card{padding:20px 0;border-bottom:1px solid var(--line);min-width:0}
+.meniu-card p{margin:0 0 6px;overflow-wrap:anywhere}.meniu-card h3{margin:3px 0 5px;font:700 24px/1.15 var(--display)}
+.meniu-card h3 a{text-decoration:none}.meniu-card h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.meniu-card .meniu-pret{font-weight:700;font-size:17px}
 .ghid-gol{padding:28px 0;font:400 19px/1.4 var(--display)}
 .ghid-despre{margin-top:36px;max-width:44em;font-size:15px}.ghid-despre h2{margin:0 0 6px;font:700 24px/1.15 var(--display)}
 .ghid-mic{color:var(--muted);font-size:13px;line-height:1.5}

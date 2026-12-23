@@ -10,10 +10,13 @@ import re
 from urllib.parse import quote
 
 RUTA = '/unde-iesim/restaurante/'
+RUTA_MENIU = '/unde-iesim/meniul-zilei/'
 TIPURI = {'restaurant': 'Restaurant', 'pizza': 'Pizza', 'fast-food': 'Fast-food', 'pub': 'Pub'}
 ZILE = {'Mo': 'luni', 'Tu': 'marți', 'We': 'miercuri', 'Th': 'joi', 'Fr': 'vineri', 'Sa': 'sâmbătă', 'Su': 'duminică'}
 CORECTURI = 'redactie@valceaclar.ro'
 OSM = 'https://www.openstreetmap.org/copyright'
+# scris de scripts/meniuri.py; citit de browser, ca un meniu nou să apară fără republicarea site-ului
+MENIURI = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/redactie-stare/meniuri.json'
 
 
 def h(value):
@@ -169,6 +172,87 @@ def bloc_recenzii(local, api):
     )
 
 
+def ferestre(local, inainte=''):
+    """Paginile localului în ferestrele oficiale Meta, încărcate doar când apasă cititorul."""
+    butoane = []
+    if local.get('facebook'):
+        pagina = f'https://www.facebook.com/{local["facebook"]}'
+        butoane.append((f'https://www.facebook.com/plugins/page.php?href={quote(pagina, safe="")}'
+                        '&tabs=timeline&width=340&height=600&small_header=true', 'Facebook'))
+    if local.get('instagram'):
+        butoane.append((f'https://www.instagram.com/{local["instagram"]}/embed/', 'Instagram'))
+    if not butoane and not inainte:
+        return ''
+    return (
+        f'<div class="ghid-ferestre"><div class="ghid-actiuni">{inainte}'
+        + ''.join(
+            f'<button type="button" data-fereastra="{h(adresa_)}" data-titlu="{h(local["nume"])} pe {retea}" '
+            f'aria-expanded="false">Vezi pe {retea}</button>' for adresa_, retea in butoane)
+        + '</div><div class="ghid-fereastra"></div></div>'
+    )
+
+
+def fotografii(local, u):
+    """Fotografia dată de local, dacă avem acordul lui, și pozele din paginile lui oficiale."""
+    foto = local.get('foto')
+    figura = (f'<figure class="ghid-foto"><img src="{h(foto["url"])}" alt="{h(foto["descriere"])}" loading="lazy">'
+              f'<figcaption>Foto: {h(foto["credit"])}</figcaption></figure>' if foto else '')
+    pagini = ferestre(local)
+    if pagini:
+        pagini = ('<section class="ghid-poze"><h2>Fotografii și noutăți de la local</h2>' + pagini +
+                  '<p class="ghid-mic">Se deschide pagina localului, încărcată direct de la Meta, care primește atunci '
+                  'date despre vizita ta. <a href="/confidentialitate/">Detalii</a></p>'
+                  f'<script src="{u("/assets/meniuri.js")}" defer></script></section>')
+    return figura, pagini
+
+
+def pret_meniu(meniu):
+    return h(' · '.join(filter(None, [meniu['pret'], meniu.get('interval')])))
+
+
+def sursa_meniu(meniu):
+    return (f'sursa: <a href="{h(meniu["url"])}" rel="nofollow noopener">{h(meniu["sursa"])}</a>, '
+            f'citit la {zi(meniu["verificat"])}')
+
+
+def pagina_meniul_zilei(date, u, file_locale, meniuri=MENIURI):
+    cu_meniu = ordonate([local for local in date['localuri'] if local.get('meniul_zilei')])
+
+    def rand(local):
+        telefoane = local.get('telefoane') or []
+        suna = (f'<a class="ghid-suna" href="tel:+4{telefoane[0]["numar"]}">Sună {telefon_citibil(telefoane[0]["numar"])}</a>'
+                if telefoane else '')
+        return (
+            f'<article class="meniu-card"><h3><a href="{u(RUTA + local["id"] + "/")}">{h(local["nume"])}</a></h3>'
+            f'<p class="meniu-pret">{pret_meniu(local["meniul_zilei"])}</p>'
+            f'<p class="ghid-adresa">{h(adresa(local))}</p>'
+            f'<p class="ghid-mic">Preț obișnuit, {sursa_meniu(local["meniul_zilei"])}.</p>'
+            + ferestre(local, suna) + '</article>')
+
+    return (
+        f'<div class="ghid" data-meniuri="{h(meniuri)}" data-localuri="{u(RUTA)}">'
+        '<div class="event-hero"><div class="eyebrow">Unde ieșim</div><h1>MENIUL ZILEI</h1>'
+        '<p>Ce au publicat azi restaurantele din Vâlcea și unde găsești de obicei meniul zilei.</p></div>'
+        + file_locale +
+        '<section><h2 class="meniu-titlu">Meniul de azi</h2>'
+        '<p class="meniu-stare" role="status">Se încarcă publicările de azi.</p>'
+        '<noscript><p>Lista de azi are nevoie de JavaScript.</p></noscript>'
+        '<div class="ghid-lista meniu-azi"></div></section>'
+        '<section><h2 class="meniu-titlu">Au de obicei meniul zilei</h2>'
+        '<p>Prețurile se pot schimba. Pe pagina lor de Facebook sau Instagram vezi ce au azi.</p>'
+        '<div class="ghid-lista">' + ''.join(rand(local) for local in cu_meniu) + '</div></section>'
+        '<section class="meniu-noutati-bloc" hidden><h2 class="meniu-titlu">Ce au mai publicat restaurantele</h2>'
+        '<div class="ghid-lista meniu-noutati"></div></section>'
+        '<aside class="ghid-despre"><h2>Ai un restaurant cu meniul zilei?</h2>'
+        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Meniul zilei")}">{CORECTURI}</a> cum se numește, ce preț are '
+        'meniul și contul de Instagram pe care îl publici. Apariția e gratuită. '
+        'Dacă scrii „meniul zilei” în postare, apare aici singur.</p>'
+        '<p>Butoanele Facebook și Instagram încarcă pagina localului direct de la Meta, care primește atunci date despre '
+        'vizita ta. <a href="/confidentialitate/">Detalii</a></p></aside>'
+        f'<script src="{u("/assets/meniuri.js")}" defer></script></div>'
+    )
+
+
 def date_structurate(local, url):
     date = {
         '@context': 'https://schema.org', '@type': 'Restaurant' if 'pub' not in local['tipuri'] else 'BarOrPub',
@@ -218,19 +302,23 @@ def pagina_local(local, api, u, url):
     if program:
         randuri.append(('Program', '<br>'.join(f'{h(z)}: {h(o)}' for z, o in program)
                         + ' <small>De sărbători poate fi altul, sună înainte.</small>'))
+    if local.get('meniul_zilei'):
+        randuri.append(('Meniul zilei', f'{pret_meniu(local["meniul_zilei"])} <small>{sursa_meniu(local["meniul_zilei"])}. '
+                        f'<a href="{u(RUTA_MENIU)}">Ce au azi restaurantele</a></small>'))
     if local.get('site'):
         eticheta = re.sub(r'^https?://(www\.)?|/$', '', local['site']).split('/')[0]
         randuri.append(('Site', f'<a href="{h(local["site"])}" rel="nofollow noopener">{h(eticheta)}</a>'))
     suna = (f'<a class="ghid-suna" href="tel:+4{local["telefoane"][0]["numar"]}">Sună '
             f'{telefon_citibil(local["telefoane"][0]["numar"])}</a>' if local.get('telefoane') else '')
+    figura, pagini = fotografii(local, u)
     return (
         '<div class="ghid ghid-local">'
         f'<a class="back top-back" href="{u(RUTA)}">← Toate restaurantele</a>'
         f'<p class="ghid-tip">{h(tipuri(local))}</p><h1>{h(local["nume"])}</h1>'
         f'<div class="ghid-actiuni">{suna}<a href="{h(harta(local))}" rel="noopener">Hartă</a>'
-        f'<a href="https://wa.me/?text={quote(local["nume"] + " " + url)}" rel="nofollow noopener">Trimite pe WhatsApp</a></div>'
+        f'<a href="https://wa.me/?text={quote(local["nume"] + " " + url)}" rel="nofollow noopener">Trimite pe WhatsApp</a></div>' + figura +
         '<dl class="ghid-fisa">' + ''.join(f'<div><dt>{t}</dt><dd>{v}</dd></div>' for t, v in randuri) + '</dl>'
-        + bloc_recenzii(local, api) +
+        + pagini + bloc_recenzii(local, api) +
         f'<p class="ghid-mic">{provenienta(local)} E localul tău sau ai găsit o greșeală? '
         f'<a href="{h(corectura(local, url))}">Trimite corectura</a>, e gratuit.</p>'
         + date_structurate(local, url)

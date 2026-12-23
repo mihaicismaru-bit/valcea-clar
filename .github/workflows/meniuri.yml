@@ -1,0 +1,51 @@
+name: Unde ieșim — meniul zilei
+
+# Citește ce au publicat azi restaurantele (Instagram oficial, site-uri) și scrie
+# meniuri.json pe ramura redactie-stare, de unde îl ia pagina „Meniul zilei”.
+# GitHub sare des peste ore, de aceea sunt mai multe, iar colectare.yml face același pas.
+# Oprire: un fișier sync/pauza pe main.
+
+on:
+  schedule:
+    - cron: '7,37 7-11 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/meniuri.py'
+      - 'content/restaurante.json'
+      - '.github/workflows/meniuri.yml'
+
+concurrency:
+  group: valcea-clar-meniuri-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  meniuri:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pillow>=11'
+      - name: Probă (nu scrie nimic)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/meniuri.py
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      - name: Citește și salvează
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          if [ -f sync/pauza ]; then echo 'Pauză.'; exit 0; fi
+          git config --global user.name 'valcea-clar-bot'
+          git config --global user.email 'valcea-clar-bot@users.noreply.github.com'
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+          python3 scripts/meniuri.py --stare stare
+          bash scripts/salveaza_stare.sh stare "meniuri"
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}

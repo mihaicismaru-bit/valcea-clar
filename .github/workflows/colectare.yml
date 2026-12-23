@@ -71,6 +71,11 @@ jobs:
           python3 scripts/vedete.py --stare stare
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      - name: Meniul zilei și postările de azi ale restaurantelor
+        continue-on-error: true
+        run: python3 scripts/meniuri.py --stare stare
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       - name: Salvează coada
         run: |
           set -euo pipefail

@@ -349,7 +349,6 @@ cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
 ghid = load('restaurante.json')
 restaurants = ghid['localuri']
 RECENZII_API = os.getenv('VALCEA_CLAR_RECENZII_API') or (load('site.json').get('recenzii') or {}).get('api') or ''
-daily_menus = local_life.get('daily_menus') or []
 fitness = local_life.get('fitness') or []
 LOCAL_TZ = ZoneInfo('Europe/Bucharest')
 css = (C / 'site.css').read_text(encoding='utf-8')
@@ -620,7 +619,7 @@ def local_life_tabs(active='events'):
         ('sport', '/unde-iesim/sport/', 'Sport', bool(sports)),
         ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings') or cinema.get('venues'))),
         ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
-        ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(daily_menus)),
+        ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(restaurants)),
         ('fitness', '/unde-iesim/fitness/', 'Fitness', bool(fitness)),
     ]
     tabs = [(key, path, label) for key, path, label, shown in tabs if shown or key == active]
@@ -638,7 +637,6 @@ def home_local_life():
     today = local_today()
     sport = next_sport()
     today_screenings = [row for row in cinema.get('screenings', []) if str(row.get('date')) == today]
-    today_menus = [row for row in daily_menus if str(row.get('date')) == today and str(row.get('status')) == 'verified']
 
     tiles = []
 
@@ -668,12 +666,6 @@ def home_local_life():
         title = str(first.get('film') or 'Program cinema')
         detail = f'{", ".join(first.get("times") or [])}' + (f' · +{more} filme' if more > 0 else '')
         tiles.append(('CINEMA AZI', title, detail, '/unde-iesim/cinema/'))
-
-    if today_menus:
-        first = today_menus[0]
-        title = f'{first.get("restaurant")} · {first.get("price")}'
-        detail = str(first.get('summary') or 'Meniu verificat azi')
-        tiles.append(('MENIUL ZILEI', title, detail, '/unde-iesim/meniul-zilei/'))
 
     if not tiles:
         # fără nimic programat, secțiunea nu se mai arată goală pe prima pagină
@@ -995,28 +987,8 @@ def restaurants_page():
 
 
 def daily_menu_page():
-    today = local_today()
-    rows = [row for row in daily_menus if str(row.get('date')) == today and str(row.get('status')) == 'verified']
-    if not rows:
-        content = '<div class="empty-state"><strong>Nu avem încă meniuri verificate pentru azi.</strong><p>Pagina se actualizează dimineața și la prânz, numai din surse curente.</p></div>'
-    else:
-        content = ''.join(
-            '<article class="daily-menu-card">'
-            f'<div><div class="utility-eyebrow">VERIFICAT AZI</div><h2>{h(row.get("restaurant") or "")}</h2>'
-            f'<p>{h(row.get("summary") or "")}</p></div>'
-            '<div class="daily-menu-meta">'
-            f'<strong>{h(row.get("price") or "Preț de verificat")}</strong>'
-            f'<span>{h(row.get("service_window") or "Interval de verificat")}</span>'
-            f'<small>{h(pretty_date(row.get("checked_at")))}</small>'
-            + (f'<a href="{h(row.get("order_url"))}" rel="nofollow noopener">Comandă / vezi sursa →</a>' if row.get('order_url') else '')
-            + '</div></article>'
-            for row in rows
-        )
-    return (
-        '<div class="utility-page"><div class="event-hero"><div class="eyebrow">Actualizare zilnică</div><h1>MENIUL ZILEI</h1>'
-        '<p>Prânzul de azi: preț, compoziție și interval, afișate numai când au fost verificate în aceeași zi.</p></div>'
-        + local_life_tabs('daily-menu') + content + '</div>'
-    )
+    return ghid_restaurante.pagina_meniul_zilei(
+        ghid, u, local_life_tabs('daily-menu'), os.environ.get('VALCEA_CLAR_MENIURI', ghid_restaurante.MENIURI))
 
 
 def fitness_page():
@@ -1066,12 +1038,14 @@ local_life_routes = [
     ('/unde-iesim/cinema/', 'CINEMA — VÂLCEA CLAR', cinema_page(), 'Program cinema verificat pentru Râmnicu Vâlcea.'),
     ('/unde-iesim/restaurante/', 'Restaurante din Vâlcea: adrese și telefoane — VÂLCEA CLAR', restaurants_page(),
      f'Unde mâncăm în Vâlcea: {len(restaurants)} de restaurante, pizzerii și puburi, cu adresă, telefon și program.'),
-    ('/unde-iesim/meniul-zilei/', 'MENIUL ZILEI — VÂLCEA CLAR', daily_menu_page(), 'Meniurile zilei verificate în aceeași zi.'),
+    ('/unde-iesim/meniul-zilei/', 'Meniul zilei în Râmnicu Vâlcea — VÂLCEA CLAR', daily_menu_page(),
+     'Meniul zilei la restaurantele din Râmnicu Vâlcea: ce au publicat azi, prețuri și telefoane.'),
     ('/unde-iesim/fitness/', 'FITNESS — VÂLCEA CLAR', fitness_page(), 'Săli și activități fitness din Vâlcea.'),
 ]
 for route, title, body, desc in local_life_routes:
     write_route(route, shell(title, body, desc, route, 'local-life-page'))
 
+(OUT / 'assets/meniuri.js').write_text((C / 'meniuri.js').read_text(encoding='utf-8'), encoding='utf-8')
 (OUT / 'assets/restaurante.js').write_text((C / 'restaurante.js').read_text(encoding='utf-8'), encoding='utf-8')
 # lista de id-uri pe care serviciul de recenzii o acceptă
 (OUT / 'assets/localuri.json').write_text(json.dumps([row['id'] for row in restaurants]), encoding='utf-8')
