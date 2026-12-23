@@ -1,127 +1,5 @@
 [
  {
-  "id": "43dbc1c69a10",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/finantele-propun-ca-bancile-de-dezvoltare-sa-poata-participa-la-fonduri-de-investitii/",
-  "text": "Finanțele propun ca băncile de dezvoltare să poată participa la fonduri de investiții",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "43dbc1c69a10",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Propunere legislativă la nivel național, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "44561f8c57f7",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/aep-a-aplicat-amenzi-de-4-6-milioane-de-lei-dupa-controale-la-partide/",
-  "text": "AEP a aplicat amenzi de 4,6 milioane de lei după controale la partide",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "44561f8c57f7",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Subiect național despre amenzi AEP către partide, fără legătură specifică cu județul Vâlcea."
-  }
- },
- {
-  "id": "37e3a641472d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ccr-a-declarat-neconstitutionale-doua-articole-privind-lucrarile-la-monumentele-istorice/",
-  "text": "CCR a declarat neconstituționale două articole privind lucrările la monumentele istorice",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-17T10:58:12+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "37e3a641472d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Decizie CCR națională despre monumentele istorice, fără legătură specifică cu județul Vâlcea și fără acoperire în titlurile publicate."
-  }
- },
- {
-  "id": "d25312de53c7",
-  "sursa": "apavil",
-  "sursa_nume": "Apavil",
-  "url": "https://apavil.ro/?p=8775",
-  "text": "COMUNICAT DE PRESĂ: Dezmințire privind informațiile false apărute în mediul online referitoare la conducta principală de transport Hobas Dn 600",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "d25312de53c7",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "2",
-   "motiv": "Comunicat oficial Apavil (T1) care dezmințește informații false despre conducta Hobas DN 600; subiect nou, util pentru consumatori."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/162"
- },
- {
-  "id": "045ca88f33eb",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/17/impozitele-locale-din-comuna-slatioara-nu-vor-fi-majorate-in-2027/",
-  "text": "Impozitele locale din comuna Slătioara nu vor fi majorate în 2027",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "de_scris",
-  "triere": {
-   "id": "045ca88f33eb",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Impozitele locale din Slătioara nu cresc în 2027; subiect nou, nu apare în titlurile publicate."
-  }
- },
- {
-  "id": "f2007f4fe507",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/17/acum-autoturism-cuprins-de-flacari-in-ramnicu-valcea-langa-supeco-pompierii-intervin/",
-  "text": "ACUM – Autoturism cuprins de flăcări în Râmnicu Vâlcea, lângă Supeco. Pompierii intervin",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-17T13:52:58+00:00",
-  "stare": "eroare",
-  "triere": {
-   "id": "f2007f4fe507",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "2",
-   "motiv": "Autoturism cuprins de flăcări în Râmnicu Vâlcea, lângă Supeco; eveniment nou cu intervenția pompierilor."
-  },
-  "motiv": "RuntimeError: sursa are prea puțin text (80 caractere)"
- },
- {
   "id": "ed1b5acc9b8b",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
@@ -8062,6 +7940,78 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T00:30:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "26bed32a335c",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/spectacol-de-teatru-comedie-sot-de-vanzare-2/",
+  "text": "Spectacol de teatru – comedie „Soț de vânzare”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-23T05:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "62955dbf2062",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/fata-one-woman-show/",
+  "text": "Fata – One Woman Show",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-23T05:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a0502905403a",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/recital-de-orga-2/",
+  "text": "Recital de orgă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-23T05:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "155acabe9456",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/regal-vienez-concert-extraordinar-de-craciun-constanta-ora-2000/",
+  "text": "REGAL VIENEZ – CONCERT EXTRAORDINAR DE CRACIUN – Constanta – ora 20:00",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-23T05:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a797140e3840",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/22/angajatorii-din-vanzari-au-apasat-pedala-de-acceleratie-la-final-de-an-la-nivel-general-cei-mai-cautati-au-fost-candidatii-entry-level-si-mid-level/",
+  "text": "Read More Read more about Angajatorii din vânzări au apăsat pedala de accelerație la final de an. La nivel general, cei mai căutați au fost candidații entry-level și mid-level",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T05:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "601d40c43144",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/ceata-brezoi-valea-oltului-23-decembrie-2026/",
+  "text": "Ceață la Brezoi, pe Valea Oltului. Vizibilitate de 150–200 de metri în raportarea CNAIR",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-23T05:53:07+00:00",
   "stare": "nou"
  }
 ]

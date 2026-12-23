@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-23T00:30:13+00:00",
+ "cand": "2026-12-23T05:53:07+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -102,8 +102,8 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 39,
-   "noi": 0,
+   "linkuri": 37,
+   "noi": 4,
    "eroare": ""
   },
   {
@@ -131,15 +131,15 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
-   "http": "-",
-   "linkuri": 0,
-   "noi": 0,
-   "eroare": "URLError: <urlopen error timed out>"
+   "http": 200,
+   "linkuri": 117,
+   "noi": 1,
+   "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
@@ -320,7 +320,7 @@
    "sursa": "cronica-valcii",
    "http": 200,
    "linkuri": 131,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -355,15 +355,15 @@
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 114,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "baile-govora",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 108,
    "noi": 0,
-   "eroare": "URLError: <urlopen error timed out>"
+   "eroare": ""
   },
   {
    "sursa": "voineasa",
