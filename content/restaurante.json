@@ -73,7 +73,8 @@
     {
      "numar": "0784866119",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13105969621"
+     "url": "https://www.openstreetmap.org/node/13105969621",
+     "verificat": "2026-12-23"
     }
    ],
    "program": "07:00-00:00",
@@ -81,7 +82,8 @@
    "lon": 24.00211,
    "osm": "node/13105969621",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "bean-belt-bistro-ramnicu-valcea",
@@ -142,7 +144,8 @@
     {
      "numar": "0725205132",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/413331-2/"
+     "url": "https://zilesinopti.ro/locuri/413331-2/",
+     "verificat": "2026-12-23"
     }
    ],
    "confirmat": true,
@@ -178,7 +181,8 @@
    "lon": 24.37499,
    "osm": "node/13185980495",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "buno-ramnicu-valcea",
@@ -269,12 +273,14 @@
     {
      "numar": "0747875045",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/"
+     "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0350418155",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/"
+     "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/",
+     "verificat": "2026-12-23"
     }
    ],
    "lat": 45.10574,
@@ -298,7 +304,8 @@
    "lon": 24.36395,
    "osm": "node/13155707386",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "club-winners-ramnicu-valcea",
@@ -313,7 +320,8 @@
     {
      "numar": "0735125544",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/10725136397"
+     "url": "https://www.openstreetmap.org/node/10725136397",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://clubwinners.ro",
@@ -323,7 +331,8 @@
    "osm": "node/10725136397",
    "confirmat": false,
    "verificat": "2026-12-23",
-   "facebook": "clubwinnersvalcea"
+   "facebook": "clubwinnersvalcea",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "coziana-calimanesti-caciulata",
@@ -368,17 +377,20 @@
     {
      "numar": "0350420777",
      "sursa": "site-ul localului",
-     "url": "https://www.damici.ro/ristorante-damici/"
+     "url": "https://www.damici.ro/ristorante-damici/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0726416679",
      "sursa": "site-ul localului",
-     "url": "https://www.damici.ro/ristorante-damici/"
+     "url": "https://www.damici.ro/ristorante-damici/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0771130955",
      "sursa": "site-ul localului",
-     "url": "https://www.damici.ro/ristorante-damici/"
+     "url": "https://www.damici.ro/ristorante-damici/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.damici.ro/ristorante-damici/",
@@ -547,7 +559,8 @@
    "lon": 24.36676,
    "osm": "node/3578366440",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "fast-food-grill-voineasa",
@@ -607,12 +620,14 @@
     {
      "numar": "0350419719",
      "sursa": "site-ul localului",
-     "url": "https://gallo-nero.ro"
+     "url": "https://gallo-nero.ro",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0770419419",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/4718544795"
+     "url": "https://www.openstreetmap.org/node/4718544795",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://gallo-nero.ro",
@@ -627,7 +642,8 @@
    "meniul_zilei": {
     "api": "https://gallo-nero.ro/wp-json/wc/store/v1/products?search=meniul+zilei",
     "papadream": "Gallo Nero"
-   }
+   },
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "gyros-time-ramnicu-valcea",
@@ -642,7 +658,8 @@
     {
      "numar": "0760032266",
      "sursa": "site-ul localului",
-     "url": "https://gyros-time.ro"
+     "url": "https://gyros-time.ro",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://gyros-time.ro",
@@ -652,7 +669,8 @@
    "osm": "node/11055324138",
    "confirmat": true,
    "verificat": "2026-12-23",
-   "instagram": "gyros.time"
+   "instagram": "gyros.time",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "hanul-haiducilor-ramnicu-valcea",
@@ -667,12 +685,14 @@
     {
      "numar": "0741242347",
      "sursa": "site-ul localului",
-     "url": "https://www.hanulhaiducilor-munteni.ro"
+     "url": "https://www.hanulhaiducilor-munteni.ro",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0250717956",
      "sursa": "site-ul localului",
-     "url": "https://www.hanulhaiducilor-munteni.ro"
+     "url": "https://www.hanulhaiducilor-munteni.ro",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.hanulhaiducilor-munteni.ro",
@@ -686,7 +706,8 @@
    "facebook": "Hanul-Haiducilor-RmValcea-247330612472231",
    "meniul_zilei": {
     "papadream": "Hanul Haiducilor"
-   }
+   },
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "hanul-horezu-horezu",
@@ -763,7 +784,8 @@
     {
      "numar": "0250861040",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/way/120059926"
+     "url": "https://www.openstreetmap.org/way/120059926",
+     "verificat": "2026-12-23"
     }
    ],
    "lat": 45.14506,
@@ -816,7 +838,8 @@
    "lon": 24.36693,
    "osm": "node/13144521774",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "kfc-ramnicu-valcea",
@@ -831,7 +854,8 @@
     {
      "numar": "0742236867",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/8727841106"
+     "url": "https://www.openstreetmap.org/node/8727841106",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0749099043",
@@ -885,12 +909,14 @@
     {
      "numar": "0350808780",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/lartista-pub/"
+     "url": "https://zilesinopti.ro/locuri/lartista-pub/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0749058659",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13206732324"
+     "url": "https://www.openstreetmap.org/node/13206732324",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.facebook.com/PubArtista/",
@@ -901,7 +927,8 @@
    "confirmat": true,
    "verificat": "2026-12-23",
    "instagram": "artistapub",
-   "facebook": "PubArtista"
+   "facebook": "PubArtista",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "la-catani-bratia-din-vale",
@@ -932,7 +959,8 @@
    "lon": 24.36451,
    "osm": "node/13473593001",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "la-mancaciosu-ramnicu-valcea",
@@ -988,7 +1016,8 @@
    "lon": 24.37351,
    "osm": "node/14280285534",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "la-terasa-din-padure-malaia",
@@ -1018,7 +1047,8 @@
     {
      "numar": "0757188188",
      "sursa": "Vâlcea Turistică",
-     "url": "https://valceaturistica.ro/ramnicu-valcea/restaurant-la-trattoria/"
+     "url": "https://valceaturistica.ro/ramnicu-valcea/restaurant-la-trattoria/",
+     "verificat": "2026-12-23"
     }
    ],
    "lat": 45.08444,
@@ -1096,7 +1126,8 @@
     {
      "numar": "0766358338",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/12100218546"
+     "url": "https://www.openstreetmap.org/node/12100218546",
+     "verificat": "2026-12-23"
     }
    ],
    "program": "10:00-18:00",
@@ -1104,7 +1135,8 @@
    "lon": 24.00537,
    "osm": "node/12100218546",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "mcdonald-s-ramnicu-valcea",
@@ -1195,7 +1227,8 @@
     {
      "numar": "0748291111",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/ok-street-pub/"
+     "url": "https://zilesinopti.ro/locuri/ok-street-pub/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0250735050",
@@ -1224,7 +1257,8 @@
     {
      "numar": "0790650900",
      "sursa": "site-ul localului",
-     "url": "https://www.oldcitygarden.ro/"
+     "url": "https://www.oldcitygarden.ro/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.oldcitygarden.ro/",
@@ -1238,7 +1272,8 @@
    "facebook": "oldcitygarden",
    "meniul_zilei": {
     "papadream": "Old City Garden"
-   }
+   },
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "ostrov-pub-ramnicu-valcea",
@@ -1255,7 +1290,8 @@
    "lon": 24.3743,
    "osm": "node/10917649760",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "patizzeria-horezu",
@@ -1318,7 +1354,8 @@
    "lon": 24.36529,
    "osm": "node/7580153002",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "picior-de-plai-ramnicu-valcea",
@@ -1380,7 +1417,8 @@
     {
      "numar": "0374304040",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13202418033"
+     "url": "https://www.openstreetmap.org/node/13202418033",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://pizzamaestro.ro",
@@ -1389,7 +1427,8 @@
    "lon": 24.3641,
    "osm": "node/13202418033",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "pizza-napoli-dragasani",
@@ -1431,7 +1470,8 @@
    "lon": 24.3734,
    "osm": "node/13254124054",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "pizza-vital-ramnicu-valcea",
@@ -1447,12 +1487,14 @@
     {
      "numar": "0757084825",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13238514205"
+     "url": "https://www.openstreetmap.org/node/13238514205",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0250732051",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13238514205"
+     "url": "https://www.openstreetmap.org/node/13238514205",
+     "verificat": "2026-12-23"
     }
    ],
    "program": "Mo-Sa 11:00-22:00; Su off",
@@ -1460,7 +1502,8 @@
    "lon": 24.36986,
    "osm": "node/13238514205",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "pizzeria-aly-aly-rugetu",
@@ -1476,7 +1519,8 @@
     {
      "numar": "0770696266",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/10861034365"
+     "url": "https://www.openstreetmap.org/node/10861034365",
+     "verificat": "2026-12-23"
     }
    ],
    "program": "07:00-23:00",
@@ -1484,7 +1528,8 @@
    "lon": 23.87588,
    "osm": "node/10861034365",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "popasul-brezoiana-calimanesti-caciulata",
@@ -1576,7 +1621,8 @@
     {
      "numar": "0746150551",
      "sursa": "site-ul localului",
-     "url": "https://properpizza.ro/dragasani/"
+     "url": "https://properpizza.ro/dragasani/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://properpizza.ro/dragasani/",
@@ -1616,12 +1662,14 @@
     {
      "numar": "0350420045",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13252449685"
+     "url": "https://www.openstreetmap.org/node/13252449685",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0350420046",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/13252449685"
+     "url": "https://www.openstreetmap.org/node/13252449685",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://properpizza.ro",
@@ -1638,7 +1686,8 @@
      "lat": 45.10868,
      "lon": 24.3728
     }
-   ]
+   ],
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "restaurant-2-cocosi-horezu",
@@ -1653,7 +1702,8 @@
     {
      "numar": "0746129712",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/4407651609"
+     "url": "https://www.openstreetmap.org/node/4407651609",
+     "verificat": "2026-12-23"
     }
    ],
    "lat": 45.13918,
@@ -1675,7 +1725,8 @@
     {
      "numar": "0250866501",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/2330482809"
+     "url": "https://www.openstreetmap.org/node/2330482809",
+     "verificat": "2026-12-23"
     }
    ],
    "program": "07:00-22:00",
@@ -1683,7 +1734,8 @@
    "lon": 23.83558,
    "osm": "node/2330482809",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "restaurant-autentic-autoservire-ramnicu-valcea",
@@ -1718,7 +1770,8 @@
    "verificat": "2026-12-23",
    "meniul_zilei": {
     "papadream": "Belvedere"
-   }
+   },
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "restaurant-bucura-calimanesti-caciulata",
@@ -1748,7 +1801,8 @@
     {
      "numar": "0741021020",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/restaurant-hotel-bulevard-valcea/"
+     "url": "https://zilesinopti.ro/locuri/restaurant-hotel-bulevard-valcea/",
+     "verificat": "2026-12-23"
     }
    ],
    "lat": 45.08776,
@@ -1774,12 +1828,14 @@
     {
      "numar": "0745260501",
      "sursa": "site-ul localului",
-     "url": "https://www.castelrestaurant.ro/"
+     "url": "https://www.castelrestaurant.ro/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0250735050",
      "sursa": "site-ul localului",
-     "url": "https://www.castelrestaurant.ro/"
+     "url": "https://www.castelrestaurant.ro/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.castelrestaurant.ro/",
@@ -1845,12 +1901,14 @@
     {
      "numar": "0371367378",
      "sursa": "site-ul localului",
-     "url": "https://www.forestspa.ro/restaurant-forest-spa/"
+     "url": "https://www.forestspa.ro/restaurant-forest-spa/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0721511960",
      "sursa": "site-ul localului",
-     "url": "https://www.forestspa.ro/restaurant-forest-spa/"
+     "url": "https://www.forestspa.ro/restaurant-forest-spa/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.forestspa.ro/restaurant-forest-spa/",
@@ -1890,7 +1948,8 @@
     {
      "numar": "0350412217",
      "sursa": "Vâlcea Turistică",
-     "url": "https://valceaturistica.ro/calimanesti-caciulata/restaurant-izvoare/"
+     "url": "https://valceaturistica.ro/calimanesti-caciulata/restaurant-izvoare/",
+     "verificat": "2026-12-23"
     }
    ],
    "confirmat": true,
@@ -1930,7 +1989,8 @@
     {
      "numar": "0770623256",
      "sursa": "Instagramul localului",
-     "url": "https://www.instagram.com/restaurant_mezza_luna/"
+     "url": "https://www.instagram.com/restaurant_mezza_luna/",
+     "verificat": "2026-12-23"
     }
    ],
    "instagram": "restaurant_mezza_luna",
@@ -2075,7 +2135,8 @@
     {
      "numar": "0743503169",
      "sursa": "site-ul localului",
-     "url": "https://restaurantqueen.ro"
+     "url": "https://restaurantqueen.ro",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://restaurantqueen.ro",
@@ -2089,7 +2150,8 @@
    "facebook": "restaurantqueen",
    "meniul_zilei": {
     "papadream": "Restaurant Queen"
-   }
+   },
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "restaurant-silva-baile-govora",
@@ -2127,7 +2189,8 @@
     {
      "numar": "0737577606",
      "sursa": "Zile și Nopți",
-     "url": "https://zilesinopti.ro/locuri/simfonia-restaurant/"
+     "url": "https://zilesinopti.ro/locuri/simfonia-restaurant/",
+     "verificat": "2026-12-23"
     }
    ],
    "confirmat": true,
@@ -2148,7 +2211,8 @@
     {
      "numar": "0759010663",
      "sursa": "site-ul localului",
-     "url": "https://www.hotelstogu.ro/contact.php"
+     "url": "https://www.hotelstogu.ro/contact.php",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.hotelstogu.ro/contact.php",
@@ -2173,7 +2237,8 @@
    "lon": 24.3614,
    "osm": "node/13808559386",
    "confirmat": false,
-   "verificat": "2026-12-23"
+   "verificat": "2026-12-23",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "restaurant-zan-hotel-voineasa",
@@ -2188,12 +2253,14 @@
     {
      "numar": "0740010567",
      "sursa": "site-ul localului",
-     "url": "https://www.zanhotel.ro/"
+     "url": "https://www.zanhotel.ro/",
+     "verificat": "2026-12-23"
     },
     {
      "numar": "0250754301",
      "sursa": "site-ul localului",
-     "url": "https://www.zanhotel.ro/"
+     "url": "https://www.zanhotel.ro/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://www.zanhotel.ro/",
@@ -2233,7 +2300,8 @@
     {
      "numar": "0753842416",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/14162022221"
+     "url": "https://www.openstreetmap.org/node/14162022221",
+     "verificat": "2026-12-23"
     }
    ],
    "lat": 45.14389,
@@ -2346,7 +2414,8 @@
     {
      "numar": "0771017860",
      "sursa": "OpenStreetMap, 2026",
-     "url": "https://www.openstreetmap.org/node/12098234544"
+     "url": "https://www.openstreetmap.org/node/12098234544",
+     "verificat": "2026-12-23"
     }
    ],
    "program": "08:00-22:00",
@@ -2355,7 +2424,8 @@
    "osm": "node/12098234544",
    "confirmat": false,
    "verificat": "2026-12-23",
-   "instagram": "theparkhorezu"
+   "instagram": "theparkhorezu",
+   "program_verificat": "2026-12-23"
   },
   {
    "id": "the-vibe-pub-dragasani",
@@ -2471,7 +2541,8 @@
     {
      "numar": "0765373747",
      "sursa": "site-ul localului",
-     "url": "https://zadis.ro/"
+     "url": "https://zadis.ro/",
+     "verificat": "2026-12-23"
     }
    ],
    "site": "https://zadis.ro/",
@@ -2482,7 +2553,8 @@
    "confirmat": true,
    "verificat": "2026-12-23",
    "instagram": "zadisrmvalcea",
-   "facebook": "zaddyspizza"
+   "facebook": "zaddyspizza",
+   "program_verificat": "2026-12-23"
   }
  ]
 }

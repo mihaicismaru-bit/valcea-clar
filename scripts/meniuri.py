@@ -89,12 +89,19 @@ def confirmari(localuri: list[dict], vechi: dict, randuri: list[dict], platforma
     return {**vechi, **dict.fromkeys(sorted(gasiti), azi)}
 
 
+def lista_platformei(pagina: str) -> str:
+    """Doar lista restaurantelor cu meniul zilei, fără recomandările din josul paginii."""
+    text = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style).*?</\1>', ' ', pagina))).split())
+    lista = re.search(r'Rezultate gasite(.*?)(?:Preparate Populare|$)', text)
+    return lista[1] if lista else ''
+
+
 def citeste_platforma() -> str:
     """Lista publică a restaurantelor cu meniul zilei de pe PapaDream; luăm din ea doar cine are meniu."""
     try:
         cerere = urllib.request.Request('https://www.papadream.ro/meniul-zilei', headers={'User-Agent': USER_AGENT})
         with urllib.request.urlopen(cerere, timeout=20) as raspuns:
-            return html.unescape(raspuns.read(5_000_000).decode('utf-8', 'replace'))
+            return lista_platformei(raspuns.read(5_000_000).decode('utf-8', 'replace'))
     except OSError as eroare:
         print(f'PapaDream: {eroare}', file=sys.stderr)
         return ''

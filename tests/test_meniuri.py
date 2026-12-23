@@ -65,6 +65,11 @@ class Meniuri(unittest.TestCase):
                                     '<b>mezza luna</b>', ACUM)
         self.assertEqual(dovezi, {'a': '2026-12-23', 'b': '2026-12-01', 'c': '2026-12-23'})
 
+    def test_recomandarile_platformei_nu_confirma_meniul(self):
+        lista = meniuri.lista_platformei('<a>Gallo</a><b>12</b> Rezultate gasite <i>Mezza Luna</i> Preparate Populare (Queen)')
+        self.assertEqual(lista.strip(), 'Mezza Luna')
+        self.assertEqual(meniuri.lista_platformei('<p>Pagina s-a schimbat: Queen</p>'), '')
+
     def test_datele_din_ghid(self):
         for local in DATE['localuri']:
             if 'instagram' in local:

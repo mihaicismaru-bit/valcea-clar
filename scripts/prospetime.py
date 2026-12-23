@@ -11,6 +11,7 @@ bune doar dacă fișa localului a fost editată în ultimul an. Meniul și preț
 """
 import argparse
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -20,6 +21,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from localuri_verifica import normalizeaza, telefoane
+from social import deschide_pagina
+from vedete import cont_public
 
 ROOT = Path(__file__).resolve().parents[1]
 GHID = ROOT / 'content' / 'restaurante.json'
@@ -53,6 +56,18 @@ def citeste(url: str) -> str:
         return raspuns.read(8_000_000).decode('utf-8', 'replace')
 
 
+def citeste_sursa(url: str) -> str:
+    """Pagina de la sursă. Descrierea de pe Instagram vine prin API-ul oficial, nu din pagina web."""
+    cont = re.match(r'https://www\.instagram\.com/([\w.]+)/$', url)
+    if not cont:
+        return citeste(url)
+    token = os.environ.get('META_PAGE_TOKEN')
+    if not token:
+        raise RuntimeError('lipsește META_PAGE_TOKEN')
+    ig_id = deschide_pagina(token)[0]['instagram_business_account']['id']
+    return cont_public(ig_id, token, cont[1]).get('biography') or ''
+
+
 def din_osm(iduri: set[str], azi: date, citeste=citeste) -> dict[str, dict]:
     """Etichetele fișelor care mai există și au fost editate în ultimul an."""
     fise = {}
@@ -66,7 +81,7 @@ def din_osm(iduri: set[str], azi: date, citeste=citeste) -> dict[str, dict]:
     return fise
 
 
-def reverifica(localuri: list[dict], azi: date, citeste=citeste) -> list[str]:
+def reverifica(localuri: list[dict], azi: date, citeste=citeste_sursa) -> list[str]:
     """Pune data de azi pe ce se regăsește la sursă. Ce nu se regăsește își păstrează data veche și expiră."""
     iduri = {local['osm'] for local in localuri if local.get('osm')}
     iduri |= {m[1] for local in localuri for t in local.get('telefoane') or [] if (m := OSM.match(t['url']))}
