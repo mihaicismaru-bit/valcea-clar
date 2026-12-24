@@ -191,6 +191,14 @@ class RedactieTests(unittest.TestCase):
         redactie.ruleaza(self.stare, fara_pr=True, client=client)
         self.assertEqual(self._propunere()['articol']['headline'], ARTICOL['headline'])
 
+    def test_imaginea_politica_nu_se_scrie(self):
+        d = {'e_stire': True, 'din_valcea': True, 'risc': 'politica', 'fapt_divers': False, 'motiv': '', 'prioritate': '2'}
+        triere = {'elemente': [{**d, 'id': 'a1', 'imagine_politica': True}, {**d, 'id': 'b2', 'imagine_politica': False}]}
+        with patch.object(redactie, 'MAX_ARTICOLE_PE_RULARE', 0):
+            redactie.ruleaza(self.stare, True, ClientFals(lambda kw: triere, ARTICOL, VERIFICARE))
+        stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual((stari['a1'], stari['b2']), ('respins', 'de_scris'))
+
     def test_accidentul_din_presa_asteapta_comunicatul_fara_sa_fie_scris(self):
         coada = json.loads((self.stare / 'coada.json').read_text())
         coada = [dict(coada[0], tier='T2'), dict(coada[1], tier='T2'), dict(coada[0], id='c3', url='https://apavil.ro/?p=3'),

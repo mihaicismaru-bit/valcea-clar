@@ -86,10 +86,11 @@ SCHEMA_TRIERE = {
                     'din_valcea': {'type': 'boolean'},
                     'risc': {'type': 'string', 'enum': RISCURI},
                     'fapt_divers': {'type': 'boolean'},
+                    'imagine_politica': {'type': 'boolean'},
                     'prioritate': {'type': 'string', 'enum': ['1', '2', '3']},
                     'motiv': {'type': 'string'},
                 },
-                'required': ['id', 'e_stire', 'din_valcea', 'risc', 'fapt_divers', 'prioritate', 'motiv'],
+                'required': ['id', 'e_stire', 'din_valcea', 'risc', 'fapt_divers', 'imagine_politica', 'prioritate', 'motiv'],
                 'additionalProperties': False,
             },
         },
@@ -377,6 +378,10 @@ ROL_TRIERE = (
     'persoane = oameni numiți, accidente, infracțiuni; politica; sanatate; altul)? '
     'fapt_divers=true pentru accidente cu răniți sau morți, infracțiuni, agresiuni, rețineri, condamnări și decese; '
     'false pentru restul, inclusiv incendii fără victime, acțiuni de prevenire și restricții de trafic. '
+    'imagine_politica=true când miezul e un politician sau un ales, oricare ar fi partidul, nu un fapt util: vizite, laude, '
+    'promisiuni fără termen sau sumă, indignări și avertismente, inaugurări, cadouri, urări, meritul lui pentru o lucrare. '
+    'false când locuitorii află ceva concret care îi privește (o taxă, o sumă, o lucrare cu termen, o hotărâre, un program), '
+    'chiar dacă îl anunță un politician, și false pentru critici documentate, anchete și incompatibilități. '
     'Prioritate 1 = afectează mulți oameni azi sau mâine, 3 = util dar fără grabă. '
     'Dacă linkul relatează același eveniment ca unul dintre titlurile deja publicate primite, '
     'pune e_stire=false și motivul „deja acoperit: <titlul>”, chiar dacă vine din altă sursă. '
@@ -398,6 +403,7 @@ ROL_SCRIERE = (
     'persoane_publice: oamenii cu funcție publică din Vâlcea numiți în sursă (aleși, prefect, subprefect, '
     'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
     'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
+    'Titlul și primul paragraf pornesc de la ce se schimbă pentru oameni, nu de la politicianul care anunță. '
     'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte. '
     'Dacă sursa e o postare de pe Instagram, tot ce spune ea e afirmația titularului și se atribuie („a scris pe Instagram”). '
     'O postare de imagine (urări, felicitări, poze de la eveniment fără informație nouă) nu e știre: publica=false. '
@@ -833,10 +839,9 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                                 if e.get('stare') in ('propus', 'deja_publicat') and e.get('gasit', '') >= prag]
     redactie.titluri_propuse += titluri_pr_deschise()
 
-    # trierile dinainte de „fapt_divers” se refac o dată, ca accidentele din coadă să nu se mai scrie degeaba
+    # trierile făcute înainte să existe un criteriu se refac o dată, ca pistele vechi să nu scape de el
     for e in coada:
-        t = e.get('triere') or {}
-        if e.get('stare') == 'de_scris' and e['tier'] == 'T2' and t.get('risc') == 'persoane' and 'fapt_divers' not in t:
+        if e.get('stare') == 'de_scris' and not {'fapt_divers', 'imagine_politica'} <= (e.get('triere') or {}).keys():
             e['stare'] = 'nou'
 
     # 1. triere
@@ -849,6 +854,9 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                 continue
             e['triere'] = d
             e['stare'] = 'de_scris' if (d['e_stire'] and d['din_valcea']) else 'respins'
+            if e['stare'] == 'de_scris' and d.get('imagine_politica'):
+                e['stare'] = 'respins'
+                jurnal.append(f'imagine politică, nu o scriem: {e["text"][:120]} — {e["url"]}')
             if e['stare'] == 'de_scris' and asteapta_oficial(e):
                 e['stare'] = 'asteapta_oficial'
                 jurnal.append(f'așteaptă comunicatul oficial: {e["text"][:120]} — {e["url"]}')
