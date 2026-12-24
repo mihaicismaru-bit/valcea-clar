@@ -1,6 +1,18 @@
 {
- "actualizat": "2026-12-24T09:55+02:00",
- "postari": [],
+ "actualizat": "2026-12-24T10:15+02:00",
+ "postari": [
+  {
+   "local": "la-trattoria-ramnicu-valcea",
+   "nume": "La Trattoria",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-24T10:04+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "Ziua 24. Si ultima din Calendarul Advent La Trattoria. Va multumim ca ne sunteti alaturi si va dorim un sincer Craciun fericit!",
+   "url": "https://www.instagram.com/p/DhUut3nxaXJ/",
+   "sursa": "Instagram"
+  }
+ ],
  "confirmari": {
   "bean-belt-bistro-ramnicu-valcea": "2026-12-24",
   "gallo-nero-ramnicu-valcea": "2026-12-24",
