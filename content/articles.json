@@ -1,9 +1,91 @@
 {
-  "updated_local": "2026-12-24T15:59:31+02:00",
+  "updated_local": "2026-12-24T16:00:48+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
+      "section": "SĂNĂTATE",
+      "headline": "Vâlcea: acord pentru screening pulmonar gratuit la persoane vulnerabile",
+      "dek": "Consiliul Județean Vâlcea a aprobat pe 22 decembrie acordul cu Institutul „Marius Nasta” pentru screening pulmonar la persoane vulnerabile din 15 localități.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a aprobat, în ședința din 22 decembrie, încheierea unui acord de asociere pentru proiectul „Screeningul cancerului pulmonar – Programul național de detectare precoce”. Partener este Institutul de Pneumoftiziologie „Marius Nasta”.",
+        "Alături de Consiliul Județean și Institut, în acord intră Direcția Generală de Asistență Socială și Protecția Copilului Vâlcea, municipiul Drăgășani, orașul Horezu și comunele Dănicei, Drăgoești, Galicea, Glăvile, Gușoeni, Laloșu, Livezi, Măldărești, Oteșani, Păușești-Măglași, Racovița, Ștefănești și Tetoiu.",
+        "Programul se adresează persoanelor vulnerabile sau defavorizate socio-economic, cu domiciliul ori reședința în aceste localități, asigurate sau nu. Criteriile din acord privesc vârsta între 50 și 75 de ani și fumatul, activ sau oprit în ultimii 15 ani. Sunt luați în calcul și alți factori de risc, cum sunt expunerea profesională, o boală pulmonară cronică sau istoricul familial. Înscrierea este voluntară.",
+        "Pachetul cuprinde o consultație de specialitate cu consiliere pentru renunțarea la fumat, spirometrie și tomografie computerizată cu doză mică. Potrivit acordului, costurile serviciilor medicale și ale transportului sunt suportate integral de Institut, iar persoanele înscrise nu plătesc tarife.",
+        "Acordul intră în vigoare la semnarea de către ultima parte și este valabil până în septembrie 2029. Calendarul se stabilește împreună cu primăriile, iar condițiile de înscriere se comunică înainte de începerea înscrierilor. Județul va organiza evenimentul oficial de deschidere a campaniei în sala mare de ședințe a Consiliului Județean."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 252 din 22 decembrie 2026",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot252_2026.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000115,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T16:00:48+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "judetul-valcea-taxe-constructii-2027-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Județul Vâlcea: unele taxe pentru construcții cresc în 2027",
+      "dek": "Consiliul Județean Vâlcea a aprobat pe 22 decembrie nivelul taxelor și tarifelor pentru 2027. Cresc unele taxe, între care cele pentru certificatul de urbanism, avize și autorizațiile în regim de urgență.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a aprobat, în ședința din 22 decembrie, hotărârea privind nivelul taxelor și tarifelor pentru anul 2027. Documentul are 12 anexe, printre altele despre construcții, închirierea de spații, drumuri județene, muzee, bibliotecă, teatru, evidența persoanelor, licențe de transport și protecția mediului.",
+        "La taxele din domeniul construcțiilor, certificatul de urbanism pentru terenuri de până la 150 m² ajunge la 9 lei, de la 8 lei în 2026. Pentru terenuri între 751 și 1.000 m², taxa trece de la 19 la 20 de lei. În zona rurală se aplică 50% din aceste taxe.",
+        "Taxa pentru autorizația de construire sau de desființare în regim de urgență, în maximum 7 zile lucrătoare, crește de la 800 la 858 de lei, plus 10% din taxa autorizației. Avizul de oportunitate pentru terenuri de până la 1.000 m² costă 143 de lei, față de 133 de lei, iar avizul pentru planurile urbanistice zonale și de detaliu ajunge la 150 de lei, de la 140 de lei.",
+        "Acordul unic costă 450 de lei. Pentru lucrările supuse procedurii simplificate, prin notificare, taxa este egală cu jumătate din taxa aferentă autorizației corespunzătoare tipului de lucrare, conform Legii nr. 169/2026, potrivit notei din anexă. Între 25 august 2026 și 25 august 2027, autorizația de regularizare se poate cere și pentru alte categorii de construcții, în condițiile prevăzute în anexă. În acest caz, taxa pentru certificatul de urbanism și pentru autorizare este de zece ori mai mare decât cea stabilită prin Codul fiscal.",
+        "Hotărârea prevede și scutiri de taxe, printre altele pentru veterani de război, lăcașuri de cult, instituții publice și lucrări la monumente istorice făcute de proprietari persoane fizice pe cheltuiala proprie. Documentul urmează să fie publicat pe site-ul Consiliului Județean și în Monitorul Oficial al Județului Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 237 din 22 decembrie 2026 privind stabilirea nivelului taxelor și tarifelor pentru anul 2027",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot237_2026.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-judetul-valcea-taxe-constructii-2027-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000114,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/judetul-valcea-taxe-constructii-2027-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T16:00:48+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "judetul-valcea-taxe-constructii-2027-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
       "section": "UTIL",
@@ -397,9 +479,9 @@
       "priority": 2000103,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T16:30:43+02:00"
     },
     {
@@ -431,9 +513,9 @@
       "priority": 2000102,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T16:23:22+02:00"
     },
     {
@@ -7807,6 +7889,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
+    "judetul-valcea-taxe-constructii-2027-decembrie-2026",
     "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
     "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
     "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
@@ -7816,11 +7900,11 @@
     "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
     "daesti-cadastru-gratuit-contract-decembrie-2026",
     "cainenii-cutremur-slab-decembrie-2026",
-    "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
-    "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
-    "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026"
+    "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026"
   ],
   "archive_story_ids": [
+    "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
+    "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
     "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
