@@ -7449,7 +7449,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "8acabcaea739",
    "e_stire": true,
@@ -7461,7 +7461,8 @@
    "motiv": "Hotărâre oficială a CJ Vâlcea privind nivelul taxelor și tarifelor pentru 2027, util pentru contribuabili."
   },
   "motiv": "Textul sursei este gol: cele 40 de pagini ale hotărârii nu conțin text lizibil (probabil document scanat). Nu există taxe, tarife, cifre sau date care să poată fi verificate, deci nu se poate scrie un articol fără a adăuga informații din afara sursei.",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/279"
  },
  {
   "id": "22dc071c9590",
@@ -8168,7 +8169,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "990112b3e56b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "cb727cfef0f7",
@@ -8180,7 +8191,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cb727cfef0f7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "8e6ac6a3d9ef",
@@ -8192,7 +8213,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "8e6ac6a3d9ef",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Program special de colectare a deșeurilor în comuna Mihăești, de sărbători, cu modificări care afectează locuitorii acum."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/278"
  },
  {
   "id": "8467d04d1241",
@@ -8204,7 +8238,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8467d04d1241",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun, urare fără fapt nou."
+  }
  },
  {
   "id": "41634a62ced4",
@@ -8216,7 +8260,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "41634a62ced4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Infracțiune cunoscută doar din presă locală; se așteaptă comunicatul Poliției Vâlcea."
+  }
  },
  {
   "id": "374c992c14e5",
@@ -8228,7 +8282,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "374c992c14e5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pastorală religioasă, mesaj spiritual fără informație practică pentru cititori."
+  }
  },
  {
   "id": "ce5310ede017",
@@ -8240,7 +8304,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ce5310ede017",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Infracțiune cunoscută doar din presă locală; se așteaptă comunicatul Poliției Vâlcea, probabil același caz ca fapt divers existent."
+  }
  },
  {
   "id": "d8dfbf5d8b4f",
@@ -8252,7 +8326,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d8dfbf5d8b4f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Galerie foto a meciului, material vizual care poate ilustra un articol, nu știre de sine stătătoare."
+  }
  },
  {
   "id": "ig-0cdc8eee65",
@@ -8265,6 +8349,38 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T13:53:53+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ig-0cdc8eee65",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Declarațiile antrenorului după victoria cu Rapid, din postarea clubului sportiv, cu informație sportivă nouă."
+  }
+ },
+ {
+  "id": "484d7357db6d",
+  "sursa": "cautare",
+  "sursa_nume": "ramnicuvalceaweek.ro",
+  "url": "https://www.ramnicuvalceaweek.ro/valcea-la-inaltimea-marilor-echipe-ale-baschetului-romanesc-cs-valcea-1924-campioana-de-toamna-si-victorioasa-in-fata-rapidului/",
+  "text": "Vâlcea, la înălțimea marilor echipe ale baschetului românesc! CS Vâlcea 1924, campioană de toamnă și victorioasă în fața Rapidului - Ramnicu Valcea Week",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:54:57+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "484d7357db6d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Presă locală despre victoria cu Rapid; același eveniment se scrie din postarea clubului, nu din acest text."
+  }
  }
 ]

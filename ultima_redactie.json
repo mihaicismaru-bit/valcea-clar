@@ -1,10 +1,10 @@
 {
- "cand": "2026-12-24T12:45:05+00:00",
- "cost_rulare_usd": 0.4751,
- "cost_luna_usd": 7.6218,
+ "cand": "2026-12-24T13:54:57+00:00",
+ "cost_rulare_usd": 0.4456,
+ "cost_luna_usd": 8.0674,
  "jurnal": [
-  "căutare: 0 piste noi",
-  "propus: Vâlcea: acord pentru screeningul gratuit al cancerului pulmonar → https://github.com/mihaicismaru-bit/valcea-clar/pull/276",
-  "propus: Vâlcea: Consiliul Județean a mandatat modificarea contractului cu Apavil → https://github.com/mihaicismaru-bit/valcea-clar/pull/277"
+  "căutare: 1 piste noi",
+  "propus: Mihăești: nu se colectează gunoiul pe 25 decembrie și 1 ianuarie → https://github.com/mihaicismaru-bit/valcea-clar/pull/278",
+  "propus: Județul Vâlcea: taxele pentru construcții cresc în 2027, de la 1 leu la 58 de lei → https://github.com/mihaicismaru-bit/valcea-clar/pull/279"
  ]
 }
