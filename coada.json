@@ -7873,7 +7873,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "245e75ecefb7",
    "e_stire": true,
@@ -7883,7 +7883,8 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "Recomandări de siguranță pentru sărbători, util pentru cititori în perioada următoare; sursă T1."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/281"
  },
  {
   "id": "20f4f1ab6838",
@@ -7961,7 +7962,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "0f5e8757c477",
    "e_stire": true,
@@ -7971,7 +7972,8 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "Activități preventive împotriva vânzării ilegale de pirotehnică minorilor, util pentru părinți înainte de sărbători; sursă T1."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/282"
  },
  {
   "id": "ebd357aee339",
@@ -8229,7 +8231,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "083accc2e0fb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de agendă pentru un eveniment de Crăciun, fără sursă T1 și fără fapt nou util; seamănă cu reclamă sau pagină de evenimente."
+  }
  },
  {
   "id": "98b416d9e397",
@@ -8241,7 +8253,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "98b416d9e397",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de agendă pentru un concert de Anul Nou, fără sursă T1; este promovare de eveniment, nu știre."
+  }
  },
  {
   "id": "8df9dc66c5ab",
@@ -8253,7 +8275,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8df9dc66c5ab",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de agendă pentru un spectacol, fără sursă T1; este promovare de eveniment, nu știre."
+  }
  },
  {
   "id": "12737b048611",
@@ -8265,7 +8297,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "12737b048611",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Infracțiune rutieră aflată doar din presă locală; de scris doar după comunicatul Poliției Vâlcea, deci trece pe la redactor."
+  }
  },
  {
   "id": "16104781a7de",
@@ -8277,7 +8319,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "16104781a7de",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: VIDEO | Drăgășani: Sărbători în noroi pentru locuitorii din Zlătărei. Deputatul Nicolae Mîndrescu cere explicații primarului"
+  }
  },
  {
   "id": "c278c16d46d2",
@@ -8289,7 +8341,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c278c16d46d2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Vâlcea: peste 250 de jandarmi, în misiune de Crăciun, 24–27 decembrie (același dispozitiv de sărbători, cifre din aceeași sursă de ordine publică)."
+  }
  },
  {
   "id": "ig-a9d7d93a83",
@@ -8302,6 +8364,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T17:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-a9d7d93a83",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare de motivare pe Instagram a unui sportiv, fără rezultat, dată sau fapt nou; nu se publică."
+  }
  }
 ]

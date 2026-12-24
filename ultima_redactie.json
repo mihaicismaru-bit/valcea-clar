@@ -1,10 +1,11 @@
 {
- "cand": "2026-12-24T13:54:57+00:00",
- "cost_rulare_usd": 0.4456,
- "cost_luna_usd": 8.0674,
+ "cand": "2026-12-24T17:54:36+00:00",
+ "cost_rulare_usd": 0.1534,
+ "cost_luna_usd": 8.2208,
  "jurnal": [
-  "căutare: 1 piste noi",
-  "propus: Mihăești: nu se colectează gunoiul pe 25 decembrie și 1 ianuarie → https://github.com/mihaicismaru-bit/valcea-clar/pull/278",
-  "propus: Județul Vâlcea: taxele pentru construcții cresc în 2027, de la 1 leu la 58 de lei → https://github.com/mihaicismaru-bit/valcea-clar/pull/279"
+  "căutare: 0 piste noi",
+  "așteaptă comunicatul oficial: Tânăr din Păușești-Măglași, prins la volan după ce a consumat cannabis — https://seintamplainvalcea.ro/2026/12/24/tanar-din-pausesti-maglasi-prins-la-volan-dupa-ce-a-consumat-cannabis/",
+  "propus: Vâlcea: cum așezi bradul de Crăciun ca să eviți incendiile, recomandă ISU → https://github.com/mihaicismaru-bit/valcea-clar/pull/281",
+  "propus: Râmnicu Vâlcea: poliția verifică vânzarea de articole pirotehnice către minori → https://github.com/mihaicismaru-bit/valcea-clar/pull/282"
  ]
 }
