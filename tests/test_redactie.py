@@ -1,3 +1,4 @@
+import io
 import json
 import tempfile
 import unittest
@@ -141,6 +142,52 @@ class RedactieTests(unittest.TestCase):
                 redactie.ruleaza(self.stare, True, client)
         coada = json.loads((self.stare / 'coada.json').read_text(encoding='utf-8'))
         self.assertEqual(coada[0]['stare'], 'eroare')
+
+    def test_primele_pagini_dintr_un_pdf_scanat(self):
+        try:
+            from pypdf import PdfReader, PdfWriter
+        except ImportError:
+            self.skipTest('pypdf nu e instalat')
+        w = PdfWriter()
+        for _ in range(15):
+            w.add_blank_page(200, 200)
+        b = io.BytesIO()
+        w.write(b)
+        self.assertTrue(redactie.e_scanat(redactie.pdf_in_text(b.getvalue())))
+        mic, total = redactie.primele_pagini(b.getvalue(), 12)
+        self.assertEqual((len(PdfReader(io.BytesIO(mic)).pages), total), (12, 15))
+
+    def test_hotararea_scanata_e_citita_din_imagine_si_reluata_o_data(self):
+        self.assertFalse(redactie.e_scanat('[pagina 1]\n' + 'text ' * 100))
+        self.assertFalse(redactie.e_scanat('pagină html scurtă'))
+        gol = '\n\n'.join(f'[pagina {i}]\n' for i in range(1, 16))
+        self.assertTrue(redactie.e_scanat(gol))
+        coada = [{'id': f'h{i}', 'sursa': 'cj', 'sursa_nume': 'CJ', 'url': f'https://cj.ro/hot{i}.pdf',
+                  'text': f'Hotărârea {i}', 'tier': 'T1', 'whitelist': True, 'zona': 'județ',
+                  'gasit': datetime.now(timezone.utc).isoformat(), 'stare': 'eroare',
+                  'motiv': 'RuntimeError: sursa are prea puțin text (37 caractere)',
+                  'triere': {'prioritate': '2', 'fapt_divers': False, 'imagine_politica': False}} for i in range(4)]
+        (self.stare / 'coada.json').write_text(json.dumps(coada), encoding='utf-8')
+        client = ClientFals(self._triere, None, None)
+        transcrieri = []
+
+        def create(**kw):
+            if isinstance(kw['messages'][0]['content'], list):
+                transcrieri.append(kw)
+                return SimpleNamespace(stop_reason='end_turn', usage=_raspuns({}).usage,
+                                       content=[SimpleNamespace(type='text', text='Taxa este 50 de lei. ' * 30)])
+            self.assertIn('Taxa este 50 de lei', kw['messages'][0]['content'])
+            self.assertIn('transcris doar parțial', kw['messages'][0]['content'])
+            return _raspuns(dict(ARTICOL, publica=False, motiv_nepublicare='nu e știre'))
+        client.beta.messages.create = create
+        scanate = {e['url']: b'%PDF-' for e in coada}
+        with patch.object(redactie, 'descarca_sursa', return_value=gol), patch.object(redactie, 'SCANATE', scanate), \
+                patch.object(redactie, 'primele_pagini', return_value=(b'%PDF-', 15)):
+            redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        dupa = json.loads((self.stare / 'coada.json').read_text())
+        self.assertEqual(len(transcrieri), redactie.MAX_SCANATE_PE_RULARE)
+        self.assertEqual([e['stare'] for e in dupa], ['respins'] * 3 + ['de_scris'])
+        self.assertTrue(all(e['reluat_scanat'] for e in dupa))
 
     def test_subiect_deja_publicat_e_respins_ca_dublura(self):
         client = ClientFals(self._triere, ARTICOL, VERIFICARE)
