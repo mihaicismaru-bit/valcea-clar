@@ -1,145 +1,5 @@
 [
  {
-  "id": "8c2d3df62f36",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/il-natale-barocco/",
-  "text": "IL NATALE BAROCCO",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8c2d3df62f36",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de eveniment din agendă, cu aspect promoțional, fără sursă oficială."
-  }
- },
- {
-  "id": "28b7573cd05c",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/mina-bucuresti-concert-de-craciun-pentru-copii/",
-  "text": "MINA București | Concert de Crăciun pentru copii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "28b7573cd05c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert în București, promovat din agendă; nu privește județul Vâlcea și nu este știre."
-  }
- },
- {
-  "id": "52b035861ef4",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/19/environment-care-waste-management-anunta-modificarea-programului-de-colectare-a-deseurilor-in-perioada-sarbatorilor-de-iarna-in-valcea/",
-  "text": "Environment Care Waste Management anunță modificarea programului de colectare a deșeurilor în perioada sărbătorilor de iarnă, în Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "52b035861ef4",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "1",
-   "motiv": "deja acoperit: Brezoi: colectarea deșeurilor se mută pe 26 decembrie și 2 ianuarie"
-  }
- },
- {
-  "id": "02515536d2c6",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/sarbatoarea-talentelor-la-mall-moldova-23-decembrie-2026/",
-  "text": "Sărbătoarea Talentelor la Mall Moldova! – 23 decembrie 2026",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "02515536d2c6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment comercial din agenda altei sursă; locul (Mall Moldova) nu pare din Vâlcea, nu e informație editorială."
-  }
- },
- {
-  "id": "b6bfce3eaf1a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/o-viata-de-doua-parale/",
-  "text": "O VIAȚĂ DE DOUĂ PARALE",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b6bfce3eaf1a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de spectacol din agendă, promovare comercială; nu e știre și nu rezultă că privește Vâlcea."
-  }
- },
- {
-  "id": "7001a4b7b4c0",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/comedy-improv-academy/",
-  "text": "Comedy Improv Academy",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7001a4b7b4c0",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol din agendă, nu e știre utilă pentru cititorii din Vâlcea."
-  }
- },
- {
-  "id": "c3d76a4f3e54",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/inteligenta-artificiala-si-prostia-naturala-sketch-comedy-show/",
-  "text": "Inteligența Artificială și Prostia Naturală Sketch Comedy Show",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c3d76a4f3e54",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol din agendă, fără interes editorial."
-  }
- },
- {
   "id": "124646876bce",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8377,5 +8237,98 @@
    "prioritate": "3",
    "motiv": "Postare de motivare pe Instagram a unui sportiv, fără rezultat, dată sau fapt nou; nu se publică."
   }
+ },
+ {
+  "id": "38e89ea14dfb",
+  "sursa": "curierul-de-ramnic",
+  "sursa_nume": "Curierul de Râmnic",
+  "url": "https://curierulderamnic.ro/2026/12/24/conducerea-si-colectivul-colegiului-farmacistilor-va-ureaza-sarbatori-cu-sanatate-liniste-si-bucurii-alese/",
+  "text": "Conducerea și colectivul Colegiului Farmaciștilor, vă urează sărbători cu sănătate, liniște și bucurii alese!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T23:28:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "435c112364d0",
+  "sursa": "curierul-de-ramnic",
+  "sursa_nume": "Curierul de Râmnic",
+  "url": "https://curierulderamnic.ro/2026/12/24/in-ajun-pentru-craciun/",
+  "text": "În Ajun, pentru Crăciun...",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T23:28:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "3d821f7088e2",
+  "sursa": "arhiepiscopia-ramnicului",
+  "sursa_nume": "Arhiepiscopia Râmnicului — știri",
+  "url": "https://arhiepiscopiaramnicului.ro/stiri/administrativ",
+  "text": "Administrativ",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T23:28:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ce32267b9478",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/post/valcea-isu-85-misiuni-21-23-decembrie/",
+  "text": "66 de persoane asistate de SMURD Vâlcea în două zile 24 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T23:28:03+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-2fa9766b90",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/p/DhWEKrxK4T9/",
+  "text": "Crăciun fericit din partea familiei CS Vâlcea 1924! 🎄 Vă dorim sărbători liniștite, cu sănătate, bucurii și momente frumoase alături de cei dragi. Mulțumim tuturor celor care ne-au fost alături și au făcut parte din povestea noastră în acest an. 🖤🤍 Sărbători fericite! 🐺 #CSValcea1924 #LupiiNegri #Ch",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-24\n\nCrăciun fericit din partea familiei CS Vâlcea 1924! 🎄\n\nVă dorim sărbători liniștite, cu sănătate, bucurii și momente frumoase alături de cei dragi.\n\nMulțumim tuturor celor care ne-au fost alături și au făcut parte din povestea noastră în acest an. 🖤🤍\n\nSărbători fericite! 🐺\n\n#CSValcea1924 #LupiiNegri #Christmas #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T23:28:44+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-2fa9766b90.jpg",
+   "credit": "CS Vâlcea 1924",
+   "sursa": "https://www.instagram.com/p/DhWEKrxK4T9/",
+   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  }
+ },
+ {
+  "id": "ig-12cbc688cf",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
+  "url": "https://www.instagram.com/p/DhWOio-lr9m/",
+  "text": "✨ Familia SCM Râmnicu Vâlcea vă urează tuturor, suporteri, vâlceni, parteneri, sponsori și iubitori ai handbalului, un Crăciun fericit și sărbători cu sănătate, bucurii și momente frumoase alături de cei dragi! 🎄❤️ Sărbători fericite! 🎅 #teamValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-24\n\n✨ Familia SCM Râmnicu Vâlcea vă urează tuturor, suporteri, vâlceni, parteneri, sponsori și iubitori ai handbalului, un Crăciun fericit și sărbători cu sănătate, bucurii și momente frumoase alături de cei dragi! 🎄❤️\n\nSărbători fericite! 🎅\n\n#teamValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T23:28:44+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-da1806c22b",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
+  "url": "https://www.instagram.com/reel/DhV8hs5o4Vn/",
+  "text": "🎄 Mesajul de sărbători al sportivelor June Krogh și Maria Lykkegaard 🎅🏻 Crăciun fericit, tuturor! #teamValcea #powerGirls",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-24\n\n🎄 Mesajul de sărbători al sportivelor June Krogh și Maria Lykkegaard\n🎅🏻 Crăciun fericit, tuturor!\n\n#teamValcea #powerGirls\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T23:28:44+00:00",
+  "stare": "nou"
  }
 ]

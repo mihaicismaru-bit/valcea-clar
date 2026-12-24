@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-24T18:45:09+00:00",
+ "cand": "2026-12-24T23:28:03+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -130,8 +130,8 @@
   {
    "sursa": "curierul-de-ramnic",
    "http": 200,
-   "linkuri": 78,
-   "noi": 0,
+   "linkuri": 79,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -144,9 +144,9 @@
   {
    "sursa": "opinia-valcea",
    "http": 200,
-   "linkuri": 117,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 1705 caractere, titlu „Bot Verification”, text „Bot Verification Verifying that you are not a robot...”"
   },
   {
    "sursa": "radio-oltenia",
@@ -215,7 +215,7 @@
    "sursa": "arhiepiscopia-ramnicului",
    "http": 200,
    "linkuri": 5,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -334,7 +334,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
