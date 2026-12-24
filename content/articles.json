@@ -1,9 +1,67 @@
 {
-  "updated_local": "2026-12-24T07:58:25+02:00",
+  "updated_local": "2026-12-24T07:59:26+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-jandarmi-craciun-misiuni-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Vâlcea: peste 250 de jandarmi, în misiune de Crăciun, 24–27 decembrie",
+      "dek": "Jandarmii vâlceni asigură ordinea publică în minivacanța de Crăciun, în zonele aglomerate. Au și recomandări pentru cetățeni.",
+      "paragraphs": [
+        "Peste 250 de jandarmi vâlceni vor desfășura, în perioada 24–27 decembrie, misiuni pentru menținerea ordinii și liniștii publice, potrivit Inspectoratului de Jandarmi Județean Vâlcea, citat de Eveniment Vâlcean. Scopul, spun jandarmii, este ca oamenii să se bucure în siguranță de sărbători.",
+        "Efectivele Inspectoratului de Jandarmi Județean Vâlcea vor fi în zonele lăcașurilor de cult, în apropierea centrelor comerciale și piețelor și în alte locuri aglomerate. Jandarmii vor da o atenție deosebită respectării legii privind deținerea, comercializarea și folosirea articolelor pirotehnice.",
+        "Misiunile se desfășoară zilnic, independent sau împreună cu alte instituții cu atribuții în domeniu, pentru prevenirea faptelor penale și contravenționale.",
+        "Jandarmii recomandă să nu fie folosite articole pirotehnice ilegal sau în locuri nepermise și să fie supravegheați copiii în zonele aglomerate. Cer și atenție la bunurile personale, evitarea conflictelor și respectarea indicațiilor forțelor de ordine. Martorii unor fapte antisociale sau ai unor situații periculoase sunt îndemnați să sune la 112."
+      ],
+      "sources": [
+        {
+          "name": "Eveniment Vâlcean — Peste 250 de jandarmi vâlceni, la datorie de Crăciun. Misiuni de ordine publică în perioada 24–27 decembrie",
+          "url": "https://evenimentvalcean.ro/peste-250-de-jandarmi-valceni-la-datorie-de-craciun-misiuni-de-ordine-publica-in-perioada-24-27-decembrie/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000110,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-jandarmi-craciun-misiuni-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T07:59:26+02:00",
+      "image_cautat": "2026-12-24"
+    },
+    {
+      "id": "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
+      "section": "MEDIU",
+      "headline": "Roșiile: decizie de încadrare pentru o instalație de stocare a energiei",
+      "dek": "Direcția Județeană de Mediu Vâlcea a luat decizia etapei de încadrare pentru un proiect în satul Zgubea. Potrivit anunțului titularului, publicul poate trimite observații în 10 zile de la publicarea acestuia pe site-ul Direcției.",
+      "paragraphs": [
+        "Direcția Județeană de Mediu Vâlcea a luat decizia etapei de încadrare pentru proiectul „Construire instalație de stocare a energiei electrice, branșamente, utilități, împrejmuire și organizare executare lucrări”. Proiectul este propus în satul Zgubea, comuna Roșiile, potrivit unui anunț public al titularului, publicat de Curierul de Vâlcea.",
+        "Titularul este firma C.I.M. Another Kind of Math SRL, cu sediul în Pitești, județul Argeș. Anunțul spune că decizia a fost luată în cadrul procedurii de evaluare a impactului asupra mediului, iar publicul poate consulta proiectul deciziei de încadrare și poate trimite observații la el.",
+        "Proiectul deciziei și motivele care o fundamentează pot fi consultate la sediul Direcției Județene de Mediu Vâlcea, de pe strada Remus Bellu nr. 6 din Râmnicu Vâlcea, de luni până vineri, între 9:00 și 14:00. Ele sunt disponibile și pe site-ul djmvl.anmap.gov.ro.",
+        "Publicul interesat poate trimite comentarii sau observații la proiectul deciziei în 10 zile de la data publicării anunțului pe pagina de internet a Direcției Județene de Mediu Vâlcea, se arată în anunț."
+      ],
+      "sources": [
+        {
+          "name": "Curierul de Vâlcea — anunțul C.I.M. Another Kind of Math SRL privind decizia etapei de încadrare",
+          "url": "https://www.curierul.ro/c-i-m-another-kind-of-math-srl-anunt-public-privind-decizia-etapei-de-incadrare/",
+          "tier": "T2"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000109,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T07:59:26+02:00",
+      "image_cautat": "2026-12-24"
+    },
     {
       "id": "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
       "section": "UTIL",
@@ -411,9 +469,9 @@
       "priority": 2000098,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T15:58:05+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -451,9 +509,9 @@
       "priority": 2000097,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-ceata-drumuri-nationale-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T11:58:40+02:00",
       "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
@@ -7649,6 +7707,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-jandarmi-craciun-misiuni-decembrie-2026",
+    "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
     "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
     "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
     "daesti-cadastru-gratuit-contract-decembrie-2026",
@@ -7658,11 +7718,11 @@
     "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
-    "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
-    "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
-    "valcea-ceata-drumuri-nationale-decembrie-2026"
+    "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
+    "valcea-ceata-drumuri-nationale-decembrie-2026",
     "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
     "valcea-masa-calda-elevi-extindere-decembrie-2026",
