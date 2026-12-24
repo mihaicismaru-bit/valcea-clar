@@ -1,225 +1,5 @@
 [
  {
-  "id": "34d3dda7ffd1",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/directorul-oms-revine-in-congo-pentru-a-evalua-raspunsul-la-epidemia-de-ebola/",
-  "text": "Directorul OMS revine în Congo pentru a evalua răspunsul la epidemia de Ebola",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "34d3dda7ffd1",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Epidemia de Ebola din Congo nu privește județul Vâlcea și nu are legătură cu județul."
-  }
- },
- {
-  "id": "9a768c8aca4d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-sanatatii-actualizeaza-preturile-medicamentelor-compensate/",
-  "text": "Ministerul Sănătății actualizează prețurile medicamentelor compensate",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9a768c8aca4d",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "2",
-   "motiv": "Actualizarea prețurilor medicamentelor compensate are efect național, deci poate interesa cititorii din Vâlcea, dar nu privește specific județul; sursă T2, necesită verificare."
-  }
- },
- {
-  "id": "28296c604dd3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/lucrarile-copiilor-din-patru-zone-ale-tarii-pot-fi-vazute-gratuit-la-galeriile-cromatic/",
-  "text": "Lucrările copiilor din patru zone ale țării pot fi văzute gratuit la Galeriile Cromatic",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "28296c604dd3",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Expoziție a copiilor din Galeriile Cromatic, la Craiova, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "f09f9b3c8102",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/mastile-de-iarna-din-colectia-muzeului-satului-alaturi-de-fotografii-si-colaje-contemporane/",
-  "text": "Măștile de iarnă din colecția Muzeului Satului, alături de fotografii și colaje contemporane",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f09f9b3c8102",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Expoziție a Muzeului Satului cu măști de iarnă, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "ab157e44a379",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/o-comedie-despre-patru-decenii-de-casnicie-in-turneu-la-craiova/",
-  "text": "O comedie despre patru decenii de căsnicie, în turneu la Craiova",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ab157e44a379",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Turneu de teatru la Craiova, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "6632d8276289",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ultimele-zile-pentru-expozitia-care-aduce-impreuna-cumintenia-pamantului-si-lucrari-de-la-craiova/",
-  "text": "Ultimele zile pentru expoziția care aduce împreună „Cumințenia Pământului” și lucrări de la Craiova",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6632d8276289",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Expoziție de la Craiova, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "b10773be4768",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/verificarea-electronica-a-calitatii-de-asigurat-va-deveni-regula/",
-  "text": "Verificarea electronică a calității de asigurat va deveni regula",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b10773be4768",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Măsură națională privind asigurații, nu are o componentă specifică pentru județul Vâlcea."
-  }
- },
- {
-  "id": "c48a614065d3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/spitalele-au-termen-pana-pe-5-ianuarie-pentru-raportarea-internarilor-din-decembrie/",
-  "text": "Spitalele au termen până pe 5 ianuarie pentru raportarea internărilor din decembrie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-18T21:10:08+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c48a614065d3",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Termen de raportare național pentru spitale, fără aplicare specifică în Vâlcea."
-  }
- },
- {
-  "id": "a1cf8531bf2a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/craciun-fara-semnal/",
-  "text": "Craciun fara semnal",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a1cf8531bf2a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de eveniment din agenda comercială, fără dovadă că are loc în județul Vâlcea; tratat ca reclamă."
-  }
- },
- {
-  "id": "c4ccaca4cfb5",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/o-poveste-de-iarna-spectacol-pentru-copii/",
-  "text": "O poveste de iarnă /spectacol pentru copii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c4ccaca4cfb5",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol din agenda Zile și Nopți, nu știre sau anunț util de serviciu."
-  }
- },
- {
-  "id": "ed4abf1b813e",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/avengers-doomsday-2d-sub/",
-  "text": "Avengers: Doomsday 2D Sub",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ed4abf1b813e",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Program de cinema comercial, reclamă, fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "ac01836c335f",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8325,5 +8105,125 @@
    "prioritate": "3",
    "motiv": "Pagină informativă despre domeniul schiabil Transalpina, nu știre nouă; relevanța e de arhivă sau catalog turistic."
   }
+ },
+ {
+  "id": "4f6d310dacf8",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-municipiul-ramnicu-valcea-910",
+  "text": "Incendiu izbucnit la o gospodărie din municipiul Râmnicu Vâlcea",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6bd6283ab369",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/actiuni-intensive-de-informare-preventiva-ale-pompierilor-valceni-in-mediul-rural-si-comunitatile-vulnerabile-908",
+  "text": "Acțiuni intensive de informare preventivă ale pompierilor vâlceni, în mediul rural și comunitățile vulnerabile",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d64c1743d958",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/misiune-internationala-indeplinita-cu-succes:-opt-pompieri-valceni-au-revenit-din-serbia-dupa-sase-zile-de-interventie-in-zona-localitatii-baric-909",
+  "text": "Misiune internațională îndeplinită cu succes: Opt pompieri vâlceni au revenit din Serbia, după șase zile de intervenție în zona localității Barič",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "54cd8cd579d6",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/pompierii-valceni-au-adus-un-omagiu-eroilor-revolutiei-din-decembrie-1989-906",
+  "text": "Pompierii vâlceni au adus un omagiu Eroilor Revoluției din Decembrie 1989",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "245e75ecefb7",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/recomandarile-pompierilor-valceni-pentru-un-craciun-in-siguranta:-cum-prevenim-incendiile-generate-de-bradul-impodobit-907",
+  "text": "Recomandările pompierilor vâlceni pentru un Crăciun în siguranță: Cum prevenim incendiile generate de bradul împodobit",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "20f4f1ab6838",
+  "sursa": "isu-valcea-comunicate",
+  "sursa_nume": "ISU Vâlcea — comunicate de presă",
+  "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-48-de-ore-904",
+  "text": "Misiunile pompierilor vâlceni în ultimele 48 de ore",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e14d55c4fa58",
+  "sursa": "isu-valcea-comunicate",
+  "sursa_nume": "ISU Vâlcea — comunicate de presă",
+  "url": "https://isuvl.igsu.ro/comunicate-de-presa/nu-lasati-incendiile-sa-va-strice-sarbatorile!-905",
+  "text": "NU LĂSAŢI INCENDIILE SĂ VĂ STRICE SĂRBĂTORILE!",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a82099201252",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/depistat-de-politistii-din-baile-olanesti1798106927",
+  "text": "DEPISTAT DE POLIȚIȘTII DIN BĂILE OLĂNEȘTI",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0f5e8757c477",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/activitati-preventive-pentru-prevenirea-comercializarii-ilegale-a-articolelor-pirotehnice-catre-minori",
+  "text": "ACTIVITĂȚI PREVENTIVE PENTRU PREVENIREA COMERCIALIZĂRII ILEGALE A ARTICOLELOR PIROTEHNICE CĂTRE MINORI",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ebd357aee339",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/24/tragedie-in-ajunul-craciunului-la-horezu-un-barbat-de-numai-46-de-ani-si-a-pus-capat-zilelor-lasand-in-urma-un-fiu-de-16-ani/",
+  "text": "Tragedie în ajunul Crăciunului, la Horezu! Un bărbat de numai 46 de ani și-a pus capăt zilelor, lăsând în urmă un fiu de 16 ani",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T11:29:14+00:00",
+  "stare": "nou"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-24T09:53:04+00:00",
+ "cand": "2026-12-24T11:29:14+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -26,35 +26,35 @@
    "sursa": "cj-valcea-hotarari",
    "http": 200,
    "linkuri": 343,
-   "noi": 23,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 0,
+   "noi": 5,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "politia-valcea",
    "http": 200,
    "linkuri": 10,
-   "noi": 1,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "apavil",
    "http": 200,
    "linkuri": 72,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -68,7 +68,7 @@
    "sursa": "horezu",
    "http": 200,
    "linkuri": 72,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -82,7 +82,7 @@
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 124,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -110,7 +110,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 16,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -129,10 +129,10 @@
   },
   {
    "sursa": "curierul-de-ramnic",
-   "http": 200,
-   "linkuri": 78,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "TimeoutError: The read operation timed out"
   },
   {
    "sursa": "se-intampla-in-valcea",
@@ -152,7 +152,7 @@
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 2,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -213,10 +213,10 @@
   },
   {
    "sursa": "arhiepiscopia-ramnicului",
-   "http": 200,
-   "linkuri": 5,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "TimeoutError: The read operation timed out"
   },
   {
    "sursa": "scm-stiri",
@@ -250,7 +250,7 @@
    "sursa": "iabilet-valcea",
    "http": 200,
    "linkuri": 16,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -341,28 +341,28 @@
    "sursa": "jurnalul-olteniei",
    "http": 200,
    "linkuri": 6,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 4,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 63,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 112,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -481,7 +481,7 @@
    "sursa": "comuna-barbatesti",
    "http": 200,
    "linkuri": 339,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
