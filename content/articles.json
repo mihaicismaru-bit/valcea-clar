@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-24T11:03:27+02:00",
+  "updated_local": "2026-12-24T15:59:31+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Mihăești: nu se colectează gunoiul pe 25 decembrie și 1 ianuarie 2027",
+      "dek": "Colectarea deșeurilor menajere se mută pe 26 decembrie și pe 2 ianuarie 2027, potrivit programului anunțat pentru comuna Mihăești.",
+      "paragraphs": [
+        "În comuna Mihăești, gunoiul menajer nu se colectează vineri, 25 decembrie, și vineri, 1 ianuarie 2027. Colectarea se reia în zilele următoare, potrivit programului special de sărbători publicat de Eveniment Vâlcean.",
+        "Echipele operatorului de salubrizare Environment Care (ECWM Salubrizare Vâlcea) colectează deșeurile sâmbătă, 26 decembrie, conform programului stabilit. Următoarea colectare este sâmbătă, 2 ianuarie 2027.",
+        "Modificările au fost anunțate de Primăria Mihăești și de operator. Ei le cer locuitorilor să țină cont de zilele în care se face efectiv colectarea."
+      ],
+      "sources": [
+        {
+          "name": "Eveniment Vâlcean — Program special de colectare a deșeurilor în comuna Mihăești, de Crăciun și de Anul Nou",
+          "url": "https://evenimentvalcean.ro/program-special-de-colectare-a-deseurilor-in-comuna-mihaesti-de-craciun-si-de-anul-nou-environment-care-anunta-modificari-in-calendarul-ridicarii-gunoiului/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000113,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T15:59:31+02:00",
+      "image_caption": "Foto de context: Mihăești, 2016; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vulpuesti%20-M.Govora%202016%20%283%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vulpuesti%20-M.Govora%202016%20%283%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vulpuesti_-M.Govora_2016_(3).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
       "section": "SPORT",
@@ -421,9 +460,9 @@
       "priority": 2000101,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T15:59:17+02:00",
       "image_caption": "Foto de context: Voineasa, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Obarsia%20Lotrului%202021.jpg",
@@ -7768,6 +7807,7 @@
     }
   ],
   "current_story_ids": [
+    "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
     "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
     "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
     "valcea-jandarmi-craciun-misiuni-decembrie-2026",
@@ -7778,10 +7818,10 @@
     "cainenii-cutremur-slab-decembrie-2026",
     "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
     "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
-    "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
-    "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026"
+    "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026"
   ],
   "archive_story_ids": [
+    "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
     "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
     "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
