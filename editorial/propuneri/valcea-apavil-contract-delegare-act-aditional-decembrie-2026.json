@@ -1,0 +1,66 @@
+{
+ "articol": {
+  "id": "valcea-apavil-contract-delegare-act-aditional-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Vâlcea: Consiliul Județean a mandatat modificarea contractului cu Apavil",
+  "dek": "Consiliul Județean Vâlcea a hotărât pe 22 decembrie ca reprezentantul județului să aprobe în asociația „APA Vâlcea” modificarea Strategiei de Tarifare și a contractului cu Apavil.",
+  "paragraphs": [
+   "Consiliul Județean Vâlcea a adoptat, în ședința ordinară din 22 decembrie, Hotărârea nr. 239. Aceasta mandatează reprezentantul județului în Adunarea Generală a Asociației de Dezvoltare Intercomunitară „APA Vâlcea” să aprobe modificarea Planului anual de evoluție a prețurilor și tarifelor la apă și canalizare (Strategia de Tarifare).",
+   "Modificarea vizează denumirea „Programului Dezvoltare Durabilă 2021-2027”, care devine „Program Dezvoltare Durabilă și Tranziție Justă 2021-2027”. Potrivit hotărârii, schimbarea se face conform rezultatelor Analizei Cost-Beneficiu din Studiul de Fezabilitate al Proiectului Regional de Dezvoltare a Infrastructurii de Apă și Apă Uzată în Județul Vâlcea.",
+   "Hotărârea mandatează și modificarea Contractului de delegare a gestiunii serviciilor publice de alimentare cu apă și de canalizare nr. 1/2008. Asociația „APA Vâlcea” va semna, prin președintele ei, în numele județului, actul adițional la contract, care se va încheia cu Apavil S.A.",
+   "Hotărârea a fost adoptată cu 31 de voturi pentru, niciunul împotrivă și nicio abținere. Ea va fi comunicată instituțiilor implicate și publicată pe site-ul Consiliului Județean și în Monitorul Oficial al Județului Vâlcea."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Județean Vâlcea — Hotărârea nr. 239 din 22 decembrie 2026",
+    "url": "https://cjvalcea.ro/storage/formidable/127/hot239_2026.pdf",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Consiliul Județean Vâlcea a mandatat reprezentantul județului în asociația „APA Vâlcea” să aprobe modificarea Strategiei de Tarifare și a contractului de delegare cu Apavil. Hotărârea a fost adoptată pe 22 decembrie cu 31 de voturi pentru.",
+  "instagram": "Consiliul Județean Vâlcea a adoptat pe 22 decembrie Hotărârea nr. 239 privind apa și canalizarea. Reprezentantul județului este mandatat să aprobe modificarea Strategiei de Tarifare și a contractului de delegare cu Apavil. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "38a84f92bd2b",
+  "sursa": "cj-valcea-hotarari",
+  "sursa_url": "https://cjvalcea.ro/storage/formidable/127/hot239_2026.pdf",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Hotărârea a fost adoptată cu 31 de voturi pentru, niciunul împotrivă și nicio abținere.",
+     "problema": "Sursa precizează că președintele și vicepreședintele Consiliului Județean nu au participat la vot. Fraza din articol poate lăsa impresia că votul a fost unanim în rândul tuturor celor prezenți, ceea ce omite o nuanță din document. Se poate adăuga că cei doi nu au votat.",
+     "fel": "fapt",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Vâlcea: Consiliul Județean a mandatat modificarea contractului cu Apavil",
+     "problema": "Titlul spune că Consiliul a mandatat modificarea contractului. În realitate, hotărârea mandatează reprezentantul județului să aprobe în asociație modificarea Strategiei de Tarifare și a contractului, iar actul adițional urmează să fie semnat de președintele asociației. Modificarea nu e încă aprobată, deci titlul promite puțin mai mult decât sursa.",
+     "fel": "fapt",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Consiliul Județean Vâlcea a hotărât pe 22 decembrie ca reprezentantul județului să aprobe în asociația „APA Vâlcea” modificarea Strategiei de Tarifare și a contractului cu Apavil.",
+     "problema": "Dek-ul are peste 220 de caractere (aprox. 225), deci depășește limita din ghid. Nu spune nici ce schimbă știrea pentru cititor, iar modificarea vizează doar denumirea programului, nu tarifele.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul e în mare parte fidel hotărârii, dar titlul sugerează o modificare deja făcută, iar dek-ul e prea lung. Votul e prezentat fără mențiunea că președintele și vicepreședintele nu au votat. Sunt probleme mici, de corectat de redactor."
+  },
+  "probleme_prima_ciorna": 3,
+  "scris": "2026-12-24T12:45:05+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
