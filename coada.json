@@ -5286,18 +5286,21 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T00:30:13+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "c51ead37f256",
    "e_stire": true,
    "din_valcea": true,
    "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Informație utilă despre bazinul de la Ștrandul Ostroveni și data posibilă a deschiderii, nedublată de titlurile publicate."
+   "motiv": "Informație locală despre un bazin de la Ștrandul Ostroveni și perioada în care ar putea fi deschis; sursă presă, de verificat la Primăria Râmnicu Vâlcea."
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "Singura sursă este un articol din presa locală (Vocea Vâlcii, T2), fără un document oficial al Primăriei Râmnicu Vâlcea. Declarațiile primarului nu pot fi verificate la sursa de bază. Articolul ar trebui să treacă pe la redactor și să citeze explicit publicația."
  },
  {
   "id": "26bed32a335c",
@@ -5640,15 +5643,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "0b3b66e937b3",
    "e_stire": true,
    "din_valcea": true,
    "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Investiție nouă la Ambulatoriul Spitalului Județean din Vâlcea, util pentru cititori, fără grabă; nu apare în titlurile publicate."
-  }
+   "motiv": "Investiție în Ambulatoriul Spitalului Județean, cu două blocuri operatorii și nouă săli; util, fără urgență, sursă presă."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/272"
  },
  {
   "id": "2a3286a9f97c",
@@ -5997,14 +6005,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "5c03ed314002",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Pompieri vâlceni întorși din Serbia după intervenții; subiect local util, sursă T2, de verificat pe sursa oficială ISU."
+   "motiv": "Întoarcerea pompierilor din Serbia are interes local, dar nu oferă utilitate practică pentru cititori."
   }
  },
  {
@@ -6077,14 +6087,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "b38f1397dfb0",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Premieră în sportul vâlcean stabilită de Lupii Negri; subiect sportiv local, sursă T2, de verificat pe postarea clubului."
+   "motiv": "Text promoțional al clubului despre o premieră, fără document oficial și fără miză practică; sursă presă."
   }
  },
  {
@@ -6199,14 +6211,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "b05c8206fe78",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Acțiune de voluntari în Drăgășani, Ionești și Ștefănești, cu peste 40 de cadouri; nu se suprapune cu titlurile publicate, util local, fără grabă."
+   "motiv": "Poveste de voluntariat cu cadouri, fără informație utilă pentru cititori."
   }
  },
  {
@@ -6329,8 +6343,9 @@
    "din_valcea": true,
    "risc": "altul",
    "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Etapă nouă a unei investiții în grădinița din Mădulari, decizie locală neutră; trebuie confirmată din document oficial."
+   "motiv": "Etapă nouă a investiției în grădinița din Mădulari, fapt concret despre o lucrare locală; sursă presă."
   }
  },
  {
@@ -6811,15 +6826,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "169862bb4478",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
-   "risc": "altul",
+   "risc": "politica",
    "fapt_divers": false,
+   "imagine_politica": true,
    "prioritate": "3",
-   "motiv": "Bilanțul primăriei Orlești pe 2026, cu proiecte de peste 30 de milioane de lei. Informație utilă, dar din presă (T2), deci trece pe la redactor și trebuie verificată în documentele primăriei."
+   "motiv": "Bilanț al primarului Orlești, cu realizări prezentate ca merit al administrației, fără miză practică nouă."
   }
  },
  {
@@ -6839,8 +6855,9 @@
    "din_valcea": true,
    "risc": "altul",
    "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Popești își mută investițiile din 2027 spre utilități, educație și servicii sociale. Subiect local util, dar din presă (T2), deci trece pe la redactor."
+   "motiv": "Schimbarea priorităților de investiții ale Popeștiului în 2027, utilă ca orientare pentru locuitori; sursă presă."
   }
  },
  {
@@ -6860,8 +6877,9 @@
    "din_valcea": true,
    "risc": "altul",
    "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Primăria Nicolae Bălcescu construiește un parc fotovoltaic propriu pentru reducerea facturilor la energie. Util pentru cititori, dar din presă (T2), deci trece pe la redactor."
+   "motiv": "Parc fotovoltaic al Primăriei Nicolae Bălcescu pentru reducerea facturilor, informație locală cu utilitate limitată; sursă presă."
   }
  },
  {
@@ -7112,15 +7130,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "b9c956c9aa33",
-   "e_stire": true,
+   "e_stire": false,
    "din_valcea": true,
    "risc": "altul",
    "fapt_divers": false,
+   "imagine_politica": false,
    "prioritate": "3",
-   "motiv": "Rezultat nou al meciului CS Vâlcea din Cupa României, din comunicat AGERPRES; publicat anterior doar programul meciului."
+   "motiv": "deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian"
   }
  },
  {
@@ -7328,7 +7347,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a47fea77f5ee",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre administrativă privind reprezentantul CJ Vâlcea în consiliul consultativ al ISJ, fără efect practic pentru cititori."
+  }
  },
  {
   "id": "7117f7f19e3b",
@@ -7340,7 +7369,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7117f7f19e3b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificare administrativă a reprezentantului în consiliul CJRAE, fără interes practic pentru cititori."
+  }
  },
  {
   "id": "0c91ba5740d3",
@@ -7352,7 +7391,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0c91ba5740d3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Constituirea unei comisii tehnice de urbanism, procedural și fără efect direct imediat pentru cititori."
+  }
  },
  {
   "id": "f195a02a189a",
@@ -7364,7 +7413,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f195a02a189a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rectificarea bugetului propriu al județului și al Teatrului Anton Pann, hotărâre neutră cu efect financiar public."
+  },
+  "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul hotărârii nu rezultă sume sau fapte care să poată fi scrise fără a adăuga informații din afara sursei."
  },
  {
   "id": "e9e86bad1fc3",
@@ -7376,7 +7436,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e9e86bad1fc3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Acord de cooperare internațional fără efect practic clar și imediat pentru cititorii din județ."
+  }
  },
  {
   "id": "c3a7b6522de0",
@@ -7388,7 +7458,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c3a7b6522de0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre administrativă internă privind valoarea de inventar a unui bun al spitalului, fără efect direct pentru cititori."
+  }
  },
  {
   "id": "12e903ffae89",
@@ -7400,7 +7480,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "12e903ffae89",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Trecere a unui bun între domenii și scoatere din funcțiune, procedură administrativă fără impact direct asupra cititorilor."
+  }
  },
  {
   "id": "9b18570da403",
@@ -7412,7 +7502,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9b18570da403",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Acord pentru screeningul cancerului pulmonar în județ, util pentru locuitori și documentat printr-o hotărâre oficială."
+  },
+  "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul linkului nu se pot extrage fapte, cifre sau termene suficiente pentru un articol fără a adăuga informații care nu sunt în sursă."
  },
  {
   "id": "fd245c5b8d1a",
@@ -7424,7 +7525,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fd245c5b8d1a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Aprobare de documentație tehnico-economică pentru lucrări la un centru de îngrijire, fără termene sau efecte directe clare pentru public."
+  }
  },
  {
   "id": "7f60595389c3",
@@ -7436,7 +7547,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "7f60595389c3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Aprobare de proiect tehnic pentru un ambulatoriu nou al Spitalului Județean Vâlcea, util pentru pacienți, fără grabă."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (185 caractere)"
  },
  {
   "id": "ae92c4b12d4f",
@@ -7448,7 +7570,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "ae92c4b12d4f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Actualizare a indicatorilor și devizului pentru sursa alternativă de apă Brădișor, relevantă pentru alimentarea cu apă a zonei."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (63 caractere)"
  },
  {
   "id": "50cc5f614003",
@@ -7460,7 +7593,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "50cc5f614003",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificarea anexelor studiului de fezabilitate pentru proiectul regional de apă și apă uzată, cu impact pe termen lung pentru locuitori."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (157 caractere)"
  },
  {
   "id": "3acbcec3fe4f",
@@ -7472,7 +7616,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3acbcec3fe4f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rezultatul reevaluării bunurilor, operațiune contabilă fără utilitate directă pentru cititori."
+  }
  },
  {
   "id": "c6ffc69ce8f5",
@@ -7484,7 +7638,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c6ffc69ce8f5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Regulament intern de închiriere a bunurilor, procedură administrativă fără informație practică urgentă."
+  }
  },
  {
   "id": "3b39a3752971",
@@ -7496,7 +7660,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3b39a3752971",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Regulament pentru distincții honorifice, fără efect practic pentru cititori."
+  }
  },
  {
   "id": "7eaf51e364e9",
@@ -7508,7 +7682,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7eaf51e364e9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificări de organizare internă ale DGASPC, fără impact direct asupra publicului."
+  }
  },
  {
   "id": "7f91a28b4390",
@@ -7520,7 +7704,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "7f91a28b4390",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rețeaua școlară de învățământ special pentru anul 2027–2028, utilă pentru familiile copiilor cu nevoi speciale."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)"
  },
  {
   "id": "c8bbcd0628d4",
@@ -7532,7 +7727,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "c8bbcd0628d4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificarea rețelei școlare de învățământ special pentru anul 2026–2027, utilă pentru părinții elevilor afectați."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)"
  },
  {
   "id": "ed2d9a7d4112",
@@ -7544,7 +7750,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ed2d9a7d4112",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Organigramă și stat de funcții ale Consiliului Județean, aspect administrativ intern fără utilitate directă."
+  }
  },
  {
   "id": "35a8d2c44fe0",
@@ -7556,7 +7772,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "35a8d2c44fe0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificare a statului de funcții al DGASPC, document administrativ intern fără impact direct pentru cititori."
+  }
  },
  {
   "id": "38a84f92bd2b",
@@ -7568,7 +7794,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "38a84f92bd2b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Hotărâre oficială a CJ Vâlcea despre modificarea planului tarifar pentru apă și canalizare, cu efect asupra consumatorilor."
+  },
+  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)"
  },
  {
   "id": "b7221a202a59",
@@ -7580,7 +7817,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b7221a202a59",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre administrativă privind tariful de pază al unui serviciu public, fără impact clar pentru cititori."
+  }
  },
  {
   "id": "8acabcaea739",
@@ -7592,7 +7839,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8acabcaea739",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Hotărâre oficială a CJ Vâlcea privind nivelul taxelor și tarifelor pentru 2027, util pentru contribuabili."
+  },
+  "motiv": "Textul sursei este gol: cele 40 de pagini ale hotărârii nu conțin text lizibil (probabil document scanat). Nu există taxe, tarife, cifre sau date care să poată fi verificate, deci nu se poate scrie un articol fără a adăuga informații din afara sursei."
  },
  {
   "id": "22dc071c9590",
@@ -7604,7 +7862,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "22dc071c9590",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Comunicat cu caracter de imagine despre gesturi de bunătate, fără informație utilă pentru cititori."
+  }
  },
  {
   "id": "e9e24c13a4b1",
@@ -7616,7 +7884,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "e9e24c13a4b1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Program de lucru modificat la registratura și casieriile Apavil, util pentru clienți în perioada sărbătorilor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/271"
  },
  {
   "id": "5d97117df416",
@@ -7628,7 +7907,18 @@
   "whitelist": true,
   "zona": "Horezu",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5d97117df416",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Anunț oficial al Primăriei Horezu despre perioada de încasare a impozitelor și taxelor la finalul anului."
+  },
+  "motiv": "Textul sursei conține doar titlul anunțului și un PDF atașat („anunt impozite.pdf”), al cărui conținut nu este disponibil. Nu există date, ore, program sau alte fapte pe care să le putem scrie fără a inventa."
  },
  {
   "id": "c7c1a18a2bdb",
@@ -7640,7 +7930,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c7c1a18a2bdb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț intern de promovare a funcționarilor din aparatul Primăriei Călimănești, fără interes pentru cititori."
+  }
  },
  {
   "id": "c3a833f7dbf7",
@@ -7652,7 +7952,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c3a833f7dbf7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Ofertă comercială de petrecere din agendă, tip reclamă, nu știre."
+  }
  },
  {
   "id": "5218adedeb09",
@@ -7664,7 +7974,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5218adedeb09",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu raportat doar de presa locală; de publicat doar după confirmare de la ISU Vâlcea."
+  }
  },
  {
   "id": "1fbb0978471b",
@@ -7676,7 +7996,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1fbb0978471b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: program modificat la Direcția Economico-Financiară"
+  }
  },
  {
   "id": "83cd96df47fb",
@@ -7688,7 +8018,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "83cd96df47fb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de recrutare, nu este știre sau informație publică utilă."
+  }
  },
  {
   "id": "943710ef1696",
@@ -7700,7 +8040,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "943710ef1696",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Listare de bilete pentru un spectacol, tip reclamă."
+  }
  },
  {
   "id": "7751e257d3fb",
@@ -7712,7 +8062,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7751e257d3fb",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Proiecte ale CJ Vâlcea de peste 330 milioane euro, din presă locală; de verificat în documentele oficiale înainte de publicare."
+  }
  },
  {
   "id": "6dbd0e179b4c",
@@ -7724,7 +8084,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6dbd0e179b4c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Articol de comemorare, fără fapt nou sau util pentru cititori."
+  }
  },
  {
   "id": "6fc1d8e70be0",
@@ -7736,7 +8106,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6fc1d8e70be0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare, nu este știre."
+  }
  },
  {
   "id": "6dec02986e32",
@@ -7748,7 +8128,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6dec02986e32",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Reportaj foto cu daruri oferite de polițiști, fără informație utilă nouă; seamănă cu alte acțiuni caritabile deja acoperite."
+  }
  },
  {
   "id": "75455ac00711",
@@ -7760,7 +8150,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "75455ac00711",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la un garaj și un autoturism pe strada Nicu Filipescu, fără victime; relatarea nu e deja publicată printre titluri."
+  }
  },
  {
   "id": "7d63ce859bdf",
@@ -7772,7 +8172,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7d63ce859bdf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același incendiu de pe strada Nicu Filipescu, cu alt link ca sursă."
+  }
  },
  {
   "id": "c3eb60f96070",
@@ -7784,7 +8194,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c3eb60f96070",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același incendiu de pe strada Nicu Filipescu, deja tratat din alt link."
+  }
  },
  {
   "id": "4be5dccc9d54",
@@ -7796,7 +8216,18 @@
   "whitelist": true,
   "zona": "Bărbătești",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "4be5dccc9d54",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial al Primăriei Bărbătești pentru un post de asistent medical generalist, util pentru persoanele interesate din comună."
+  },
+  "motiv": "InvalidURL: URL can't contain control characters. '/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF' (found at least ' ')"
  },
  {
   "id": "ig-85def7f1ee",
@@ -7809,7 +8240,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T09:53:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-85def7f1ee",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare de felicitare a clubului fără scor sau detalii noi; nu adaugă informație utilă."
+  }
  },
  {
   "id": "ig-b382841fc2",
@@ -7822,12 +8263,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T09:53:45+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-b382841fc2.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhTNz0vqOej/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-b382841fc2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Scor parțial de la pauza meciului Cupei României; rezultatul final ar trebui așteptat înainte de publicare."
   }
  },
  {
@@ -7841,6 +8292,38 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T09:53:45+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-62059c9923",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urări de sărbători și promovare a spectacolelor de la Teatrul Anton Pann, fără fapt nou."
+  }
+ },
+ {
+  "id": "5c3ced557777",
+  "sursa": "cautare",
+  "sursa_nume": "valceaturistica.ro",
+  "url": "https://valceaturistica.ro/voineasa/domeniul-schiabil-transalpina/",
+  "text": "Domeniul Schiabil Transalpina, Voineasa 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T09:54:45+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "5c3ced557777",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină informativă despre domeniul schiabil Transalpina, nu știre nouă; relevanța e de arhivă sau catalog turistic."
+  }
  }
 ]

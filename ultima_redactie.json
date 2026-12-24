@@ -1,10 +1,22 @@
 {
- "cand": "2026-12-24T05:54:29+00:00",
- "cost_rulare_usd": 0.2402,
- "cost_luna_usd": 6.8794,
+ "cand": "2026-12-24T09:54:45+00:00",
+ "cost_rulare_usd": 0.2672,
+ "cost_luna_usd": 7.1466,
  "jurnal": [
-  "căutare: 0 piste noi",
-  "propus: Râmnicu Vâlcea: programul Winmarkt de Crăciun și Anul Nou → https://github.com/mihaicismaru-bit/valcea-clar/pull/264",
-  "propus: Vâlcea: peste 250 de jandarmi, în misiune de Crăciun, 24–27 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/265"
+  "căutare: 1 piste noi",
+  "respins la scriere: https://cjvalcea.ro/storage/formidable/127/hot252_2026.pdf — Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul linkului nu se pot extrage fapte, cifre sau termene suficiente pentru un articol fără a adăuga informații care nu sunt în sursă.",
+  "eroare: https://cjvalcea.ro/storage/formidable/127/hot239_2026.pdf — RuntimeError: sursa are prea puțin text (37 caractere)",
+  "respins la scriere: https://cjvalcea.ro/storage/formidable/127/hot237_2026.pdf — Textul sursei este gol: cele 40 de pagini ale hotărârii nu conțin text lizibil (probabil document scanat). Nu există taxe, tarife, cifre sau date care să poată fi verificate, deci nu se poate scrie un articol fără a adăuga informații din afara sursei.",
+  "propus: Râmnicu Vâlcea: casieriile și registratura Apavil lucrează azi 7:00–12:00 → https://github.com/mihaicismaru-bit/valcea-clar/pull/271",
+  "respins la scriere: https://www.orasul-horezu.ro/anunt-privind-perioada-de-incasari-impozite-si-taxe-locale-aferent-finalului-de — Textul sursei conține doar titlul anunțului și un PDF atașat („anunt impozite.pdf”), al cărui conținut nu este disponibil. Nu există date, ore, program sau alte fapte pe care să le putem scrie fără a inventa.",
+  "respins la scriere: https://cjvalcea.ro/storage/formidable/127/hot256_2026.pdf — Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul hotărârii nu rezultă sume sau fapte care să poată fi scrise fără a adăuga informații din afara sursei.",
+  "eroare: https://cjvalcea.ro/storage/formidable/127/hot250_2026.pdf — RuntimeError: sursa are prea puțin text (185 caractere)",
+  "eroare: https://cjvalcea.ro/storage/formidable/127/hot249_2026.pdf — RuntimeError: sursa are prea puțin text (63 caractere)",
+  "eroare: https://cjvalcea.ro/storage/formidable/127/hot248_2026.pdf — RuntimeError: sursa are prea puțin text (157 caractere)",
+  "eroare: https://cjvalcea.ro/storage/formidable/127/hot243_2026.pdf — RuntimeError: sursa are prea puțin text (37 caractere)",
+  "eroare: https://cjvalcea.ro/storage/formidable/127/hot242_2026.pdf — RuntimeError: sursa are prea puțin text (37 caractere)",
+  "eroare: https://primariabarbatesti.ro/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF — InvalidURL: URL can't contain control characters. '/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF' (found at least ' ')",
+  "respins la scriere: https://vocea-valcii.ro/administratie-2/bazinul-de-la-strandul-ostroveni-a-fost-transformat-in-locuri-de-joaca-pentru-copii-cand-ar-putea-fi-deschis/ — Singura sursă este un articol din presa locală (Vocea Vâlcii, T2), fără un document oficial al Primăriei Râmnicu Vâlcea. Declarațiile primarului nu pot fi verificate la sursa de bază. Articolul ar trebui să treacă pe la redactor și să citeze explicit publicația.",
+  "propus: Spitalul Județean Vâlcea: noul ambulatoriu, cu nouă săli de operație, spune șeful CJ → https://github.com/mihaicismaru-bit/valcea-clar/pull/272"
  ]
 }
