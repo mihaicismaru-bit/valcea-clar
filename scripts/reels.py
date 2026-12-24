@@ -233,9 +233,12 @@ def reel_instagram(ig_id: str, token: str, video: bytes, art: dict, credit: str,
     return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi)
 
 
-def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=time.sleep) -> str:
+def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=time.sleep,
+                      coautori: list[str] | None = None) -> str:
+    """`coautori`: conturi invitate la postarea comună (Collab); apare la ele după ce acceptă invitația."""
+    extra = {'collaborators': json.dumps(coautori)} if coautori else {}
     container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', upload_type='resumable',
-                             caption=legenda, share_to_feed='true')
+                             caption=legenda, share_to_feed='true', **extra)
     _rupload(container['uri'], token, video)
     for _ in range(40):
         stare = social.graph('GET', container['id'], token, fields='status_code').get('status_code')
