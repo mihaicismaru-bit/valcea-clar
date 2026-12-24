@@ -7,6 +7,10 @@ control: lista CONTROL de mai jos, bifată cu true după vizionarea clipului fin
 și fișierul video lângă el. Se publică doar la cerere (workflow vocile.yml), o
 singură dată: evidența e în stare/vocile.json pe ramura redactie-stare. Fără
 comentariu cu link (clipul nu are articol). Respectă sync/pauza.
+
+Opțional, "instagram_coautori": ["raeilinca"] face o singură postare comună cu contul
+personajului. Clipul nu se mai urcă separat acolo: Instagram recomandă doar unul din
+două clipuri identice. Invitația se acceptă din contul personajului.
 """
 from __future__ import annotations
 
@@ -67,7 +71,8 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
             e['facebook'] = reels.publica_facebook(pagina['id'], token, video, clip['facebook'], '')
             print(f'Reel Facebook: {clip_id} ({e["facebook"]})')
         if ig_id and not e.get('instagram'):
-            e['instagram'] = reels.publica_instagram(ig_id, token, video, clip['instagram'])
+            e['instagram'] = reels.publica_instagram(ig_id, token, video, clip['instagram'],
+                                                      coautori=clip.get('instagram_coautori'))
             print(f'Reel Instagram: {clip_id} ({e["instagram"]})')
         e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
         e.pop('eroare', None)

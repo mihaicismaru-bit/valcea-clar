@@ -75,6 +75,25 @@ class TestVocile(unittest.TestCase):
             reels.publica_facebook('P', 't', b'v', 'd', '', dormi=lambda s: None)
         self.assertNotIn('v/comments', apeluri)
 
+    def test_postare_comuna_doar_la_cerere(self):
+        for coautori, asteptat in ((['raeilinca'], '["raeilinca"]'), (None, None)):
+            with mock.patch.object(social, 'graph', return_value={'id': 'c', 'uri': 'u', 'status_code': 'FINISHED'}) as g, \
+                    mock.patch.object(reels, '_rupload'):
+                reels.publica_instagram('IG', 't', b'v', 'd', dormi=lambda s: None, coautori=coautori)
+            self.assertEqual(g.call_args_list[0].kwargs.get('collaborators'), asteptat)
+
+    def test_coautorii_din_clip_ajung_la_instagram(self):
+        self.clip()
+        cale = self.dir / 'x.json'
+        cale.write_text(json.dumps({**json.loads(cale.read_text(encoding='utf-8')),
+                                    'instagram_coautori': ['raeilinca']}), encoding='utf-8')
+        pagina = {'id': 'P', 'instagram_business_account': {'id': 'IG'}}
+        with mock.patch.object(social, 'deschide_pagina', return_value=(pagina, 't')), \
+                mock.patch.object(reels, 'publica_facebook', return_value='fb1'), \
+                mock.patch.object(reels, 'publica_instagram', return_value='ig1') as ig:
+            self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
+        self.assertEqual(ig.call_args.kwargs['coautori'], ['raeilinca'])
+
     def test_starea_necitibila_nu_pierde_reelul(self):
         citiri = []
 
