@@ -135,6 +135,23 @@ class TestFotoArticole(unittest.TestCase):
                 with self.assertRaises(TypeError):  # fără Râmnicu Vâlcea în text, nicio poză de oraș
                     loc('y', 12, 'Anunț în Brezoi')
 
+    def test_poza_potrivita_cu_subiectul(self):
+        import social_vizual as sv
+        def poza(sectiune, titlu, **extra):
+            art = {'id': 'x', 'section': sectiune, 'headline': titlu, 'dek': '', **extra}
+            foto = sv.foto_context(art, lambda url, *a: b'x', luna=12)
+            return foto and foto[1]['marcaj']
+        with mock.patch.object(sv, '_imagine_buna', return_value=True):
+            # sportul nu primește poze generale de oraș, dar un loc anume da
+            self.assertIsNone(poza('SPORT', 'Handbal: SCM Râmnicu Vâlcea a câștigat'))
+            self.assertIn('Stadionul', poza('SPORT', 'Fotbal: meci pe Stadionul Municipal din Râmnicu Vâlcea'))
+            self.assertIsNotNone(poza('ADMINISTRAȚIE', 'Anunț pentru cei din Râmnicu Vâlcea'))
+            # mănăstirea apare doar la știri despre biserică
+            self.assertIsNone(poza('EVENIMENTE', 'Călimănești: Pădurea-Parc s-a deschis'))
+            self.assertIn('Călimănești', poza('CULTURĂ', 'Călimănești: hramul Mănăstirii Cozia'))
+            # propunerea poate cere explicit fără poză de context
+            self.assertIsNone(poza('UTIL', 'Anunț din Râmnicu Vâlcea', fara_foto_context=True))
+
     def test_acelasi_loc_primeste_poza_de_sezon(self):
         import social_vizual as sv
         art = {'id': 'x', 'headline': 'Program nou la Piața Centrală din Râmnicu Vâlcea', 'dek': ''}

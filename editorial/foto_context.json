@@ -1,5 +1,5 @@
 {
- "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul).",
+ "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică.",
  "fotografii": [
   {
    "id": "piata-centrala-craciun",
@@ -480,7 +480,8 @@
    "loc": "Alunu",
    "cuvinte": [
     "alunu"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-berislavesti",
@@ -515,7 +516,8 @@
    "cuvinte": [
     "babeni",
     "băbeni"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-baile-govora",
@@ -551,7 +553,8 @@
    "cuvinte": [
     "balcesti",
     "bălcești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-barbatesti",
@@ -575,7 +578,8 @@
    "cuvinte": [
     "cernisoara",
     "cernișoara"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-copaceni",
@@ -599,7 +603,8 @@
    "cuvinte": [
     "costesti",
     "costești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-caineni",
@@ -623,7 +628,8 @@
    "cuvinte": [
     "calimanesti",
     "călimănești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-dragoesti",
@@ -671,7 +677,8 @@
    "cuvinte": [
     "danicei",
     "dănicei"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-galicea",
@@ -682,7 +689,8 @@
    "loc": "Galicea",
    "cuvinte": [
     "galicea"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-ghioroiu",
@@ -693,7 +701,8 @@
    "loc": "Ghioroiu",
    "cuvinte": [
     "ghioroiu"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-golesti",
@@ -705,7 +714,8 @@
    "cuvinte": [
     "golesti",
     "golești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-gradistea",
@@ -717,7 +727,8 @@
    "cuvinte": [
     "gradistea",
     "grădiștea"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-horezu",
@@ -867,7 +878,8 @@
    "cuvinte": [
     "pausesti",
     "păușești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-pausesti-maglasi",
@@ -879,7 +891,8 @@
    "cuvinte": [
     "pausesti-maglasi",
     "păușești-măglași"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-racovita",
@@ -939,7 +952,8 @@
    "cuvinte": [
     "slatioara",
     "slătioara"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-stoenesti",
@@ -951,7 +965,8 @@
    "cuvinte": [
     "stoenesti",
     "stoenești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-stroesti",
@@ -963,7 +978,8 @@
    "cuvinte": [
     "stroesti",
     "stroești"
-   ]
+   ],
+   "subiect": "biserica"
   },
   {
    "id": "loc-salatrucel",
