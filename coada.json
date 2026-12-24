@@ -1,86 +1,5 @@
 [
  {
-  "id": "cdbebbd0bd59",
-  "sursa": "isu-valcea-stiri",
-  "sursa_nume": "ISU Vâlcea — știri locale",
-  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-localitatea-horezu-898",
-  "text": "Incendiu izbucnit la un autoturism, în localitatea Horezu",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "cdbebbd0bd59",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "deja acoperit: Horezu: un autoturism a luat foc în zona motorului, fără victime"
-  }
- },
- {
-  "id": "0db2ce982d0a",
-  "sursa": "isu-valcea-stiri",
-  "sursa_nume": "ISU Vâlcea — știri locale",
-  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-899",
-  "text": "Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "0db2ce982d0a",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Incendiu la un autoturism în municipiul Râmnicu Vâlcea, sursă ISU Vâlcea (T1); nu apare în titlurile publicate"
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/176"
- },
- {
-  "id": "59666fad030b",
-  "sursa": "isu-valcea-stiri",
-  "sursa_nume": "ISU Vâlcea — știri locale",
-  "url": "https://isuvl.igsu.ro/stiri-locale/primul-ajutor-cunostinte-care-pot-salva-vieti-897",
-  "text": "PRIMUL AJUTOR – CUNOȘTINȚE CARE POT SALVA VIEȚI",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "59666fad030b",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Material general de prim ajutor, nu este o știre nouă despre un eveniment din județ"
-  }
- },
- {
-  "id": "a10cbfe4696d",
-  "sursa": "isu-valcea-comunicate",
-  "sursa_nume": "ISU Vâlcea — comunicate de presă",
-  "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-48-de-ore-896",
-  "text": "Misiunile pompierilor vâlceni în ultimele 48 de ore",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-18T13:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a10cbfe4696d",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "deja acoperit: Vâlcea: 46 de misiuni ale pompierilor în 48 de ore, un incendiu la Șușani"
-  }
- },
- {
   "id": "e548ed060087",
   "sursa": "isu-valcea-comunicate",
   "sursa_nume": "ISU Vâlcea — comunicate de presă",
@@ -8111,6 +8030,54 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "531a2dec60c1",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/comunicat-de-presa-finalizare-proiect-construire-pensiune-turistica-sdp1em-fosa-septica-si-imprejmuire-proprietate-3/",
+  "text": "Comunicat de presă finalizare proiect „CONSTRUIRE PENSIUNE TURISTICĂ S+D+P+1E+M, FOSĂ SEPTICĂ ȘI ÎMPREJMUIRE PROPRIETATE”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T05:53:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8428e8349aa2",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/2026/12/24/",
+  "text": "24",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T05:53:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d7eb041ef66e",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/pastorala-la-sarbatoarea-nasterii-domnului-2026-nasterea-domnului-risipirea-instrainarii-si-redobandirea-comuniunii-cu-dumnezeu/",
+  "text": "Preacuviosului cin monahal, preacucernicului cler și preaiubiților credincioși din cuprinsul Arhiepiscopiei Râmnicului, Har, milă și pace de la Dumnezeu – Tatăl, Fiul și Sfântul Duh, iar de la noi, părintești binecuvântări! „Slavă […]",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T05:53:12+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7ec068b0859f",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/hot-de-laptopuri-arestat-preventiv-pentru-30-de-zile-la-ramnicu-valcea/",
+  "text": "Hoț de laptopuri arestat preventiv pentru 30 de zile, la Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T05:53:12+00:00",
   "stare": "nou"
  }
 ]
