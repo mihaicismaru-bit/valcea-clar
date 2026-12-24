@@ -7193,7 +7193,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "respins",
+  "stare": "de_scris",
   "triere": {
    "id": "f195a02a189a",
    "e_stire": true,
@@ -7204,7 +7204,8 @@
    "prioritate": "3",
    "motiv": "Rectificarea bugetului propriu al județului și al Teatrului Anton Pann, hotărâre neutră cu efect financiar public."
   },
-  "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul hotărârii nu rezultă sume sau fapte care să poată fi scrise fără a adăuga informații din afara sursei."
+  "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul hotărârii nu rezultă sume sau fapte care să poată fi scrise fără a adăuga informații din afara sursei.",
+  "reluat_scanat": true
  },
  {
   "id": "e9e86bad1fc3",
@@ -7282,7 +7283,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "respins",
+  "stare": "propus",
   "triere": {
    "id": "9b18570da403",
    "e_stire": true,
@@ -7293,7 +7294,9 @@
    "prioritate": "2",
    "motiv": "Acord pentru screeningul cancerului pulmonar în județ, util pentru locuitori și documentat printr-o hotărâre oficială."
   },
-  "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul linkului nu se pot extrage fapte, cifre sau termene suficiente pentru un articol fără a adăuga informații care nu sunt în sursă."
+  "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul linkului nu se pot extrage fapte, cifre sau termene suficiente pentru un articol fără a adăuga informații care nu sunt în sursă.",
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/276"
  },
  {
   "id": "fd245c5b8d1a",
@@ -7327,7 +7330,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "7f60595389c3",
    "e_stire": true,
@@ -7338,7 +7341,8 @@
    "prioritate": "3",
    "motiv": "Aprobare de proiect tehnic pentru un ambulatoriu nou al Spitalului Județean Vâlcea, util pentru pacienți, fără grabă."
   },
-  "motiv": "RuntimeError: sursa are prea puțin text (185 caractere)"
+  "motiv": "RuntimeError: sursa are prea puțin text (185 caractere)",
+  "reluat_scanat": true
  },
  {
   "id": "ae92c4b12d4f",
@@ -7350,7 +7354,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "ae92c4b12d4f",
    "e_stire": true,
@@ -7361,7 +7365,8 @@
    "prioritate": "3",
    "motiv": "Actualizare a indicatorilor și devizului pentru sursa alternativă de apă Brădișor, relevantă pentru alimentarea cu apă a zonei."
   },
-  "motiv": "RuntimeError: sursa are prea puțin text (63 caractere)"
+  "motiv": "RuntimeError: sursa are prea puțin text (63 caractere)",
+  "reluat_scanat": true
  },
  {
   "id": "50cc5f614003",
@@ -7373,7 +7378,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "50cc5f614003",
    "e_stire": true,
@@ -7384,7 +7389,8 @@
    "prioritate": "3",
    "motiv": "Modificarea anexelor studiului de fezabilitate pentru proiectul regional de apă și apă uzată, cu impact pe termen lung pentru locuitori."
   },
-  "motiv": "RuntimeError: sursa are prea puțin text (157 caractere)"
+  "motiv": "RuntimeError: sursa are prea puțin text (157 caractere)",
+  "reluat_scanat": true
  },
  {
   "id": "3acbcec3fe4f",
@@ -7484,7 +7490,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "7f91a28b4390",
    "e_stire": true,
@@ -7495,7 +7501,8 @@
    "prioritate": "3",
    "motiv": "Rețeaua școlară de învățământ special pentru anul 2027–2028, utilă pentru familiile copiilor cu nevoi speciale."
   },
-  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)"
+  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)",
+  "reluat_scanat": true
  },
  {
   "id": "c8bbcd0628d4",
@@ -7507,7 +7514,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "c8bbcd0628d4",
    "e_stire": true,
@@ -7518,7 +7525,8 @@
    "prioritate": "3",
    "motiv": "Modificarea rețelei școlare de învățământ special pentru anul 2026–2027, utilă pentru părinții elevilor afectați."
   },
-  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)"
+  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)",
+  "reluat_scanat": true
  },
  {
   "id": "ed2d9a7d4112",
@@ -7574,7 +7582,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "propus",
   "triere": {
    "id": "38a84f92bd2b",
    "e_stire": true,
@@ -7585,7 +7593,9 @@
    "prioritate": "2",
    "motiv": "Hotărâre oficială a CJ Vâlcea despre modificarea planului tarifar pentru apă și canalizare, cu efect asupra consumatorilor."
   },
-  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)"
+  "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)",
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/277"
  },
  {
   "id": "b7221a202a59",
@@ -7619,7 +7629,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "respins",
+  "stare": "de_scris",
   "triere": {
    "id": "8acabcaea739",
    "e_stire": true,
@@ -7630,7 +7640,8 @@
    "prioritate": "2",
    "motiv": "Hotărâre oficială a CJ Vâlcea privind nivelul taxelor și tarifelor pentru 2027, util pentru contribuabili."
   },
-  "motiv": "Textul sursei este gol: cele 40 de pagini ale hotărârii nu conțin text lizibil (probabil document scanat). Nu există taxe, tarife, cifre sau date care să poată fi verificate, deci nu se poate scrie un articol fără a adăuga informații din afara sursei."
+  "motiv": "Textul sursei este gol: cele 40 de pagini ale hotărârii nu conțin text lizibil (probabil document scanat). Nu există taxe, tarife, cifre sau date care să poată fi verificate, deci nu se poate scrie un articol fără a adăuga informații din afara sursei.",
+  "reluat_scanat": true
  },
  {
   "id": "22dc071c9590",
@@ -7996,7 +8007,7 @@
   "whitelist": true,
   "zona": "Bărbătești",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "eroare",
+  "stare": "de_scris",
   "triere": {
    "id": "4be5dccc9d54",
    "e_stire": true,
@@ -8007,7 +8018,8 @@
    "prioritate": "3",
    "motiv": "Anunț oficial al Primăriei Bărbătești pentru un post de asistent medical generalist, util pentru persoanele interesate din comună."
   },
-  "motiv": "InvalidURL: URL can't contain control characters. '/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF' (found at least ' ')"
+  "motiv": "InvalidURL: URL can't contain control characters. '/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF' (found at least ' ')",
+  "reluat_scanat": true
  },
  {
   "id": "ig-85def7f1ee",
@@ -8116,7 +8128,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4f6d310dacf8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la o gospodărie, lichidat, fără victime menționate; similar cu incendiile deja publicate și fără miză largă pentru cititori."
+  }
  },
  {
   "id": "6bd6283ab369",
@@ -8128,7 +8150,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6bd6283ab369",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Acțiuni de informare preventivă, fără termen, schimbare de trafic sau miză concretă pentru cititori."
+  }
  },
  {
   "id": "d64c1743d958",
@@ -8140,7 +8172,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "d64c1743d958",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Misiune încheiată a opt pompieri vâlceni în Serbia, fapt util dar fără grabă; sursă T1 oficială."
+  }
  },
  {
   "id": "54cd8cd579d6",
@@ -8152,7 +8194,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "54cd8cd579d6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Ceremonial de omagiu, fără informație utilă pentru cititori."
+  }
  },
  {
   "id": "245e75ecefb7",
@@ -8164,7 +8216,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "245e75ecefb7",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Recomandări de siguranță pentru sărbători, util pentru cititori în perioada următoare; sursă T1."
+  }
  },
  {
   "id": "20f4f1ab6838",
@@ -8176,7 +8238,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "20f4f1ab6838",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: pompierii au avut 128 de misiuni în ultimele 72 de ore"
+  }
  },
  {
   "id": "e14d55c4fa58",
@@ -8188,7 +8260,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e14d55c4fa58",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Avertizare generală despre incendii de sărbători, repetă aceleași recomandări deja acoperite de articolul despre bradul împodobit."
+  }
  },
  {
   "id": "a82099201252",
@@ -8200,7 +8282,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "a82099201252",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Comunicat T1 despre o persoană depistată de polițiști; infracțiune, necesită verificarea comunicatului și atenție la identitatea persoanei."
+  }
  },
  {
   "id": "0f5e8757c477",
@@ -8212,7 +8304,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0f5e8757c477",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Activități preventive împotriva vânzării ilegale de pirotehnică minorilor, util pentru părinți înainte de sărbători; sursă T1."
+  }
  },
  {
   "id": "ebd357aee339",
@@ -8224,6 +8326,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ebd357aee339",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deces cunoscut doar din presă T2, fără comunicat oficial; nu se scrie și implică o persoană privată cu familie minoră."
+  }
  }
 ]
