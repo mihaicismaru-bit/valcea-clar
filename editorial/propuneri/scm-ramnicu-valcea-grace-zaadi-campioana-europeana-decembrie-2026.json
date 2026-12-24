@@ -1,0 +1,47 @@
+{
+ "articol": {
+  "id": "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
+  "section": "SPORT",
+  "headline": "Handbal: Grâce Zaadi, de la SCM Râmnicu Vâlcea, este campioană europeană cu Franța",
+  "dek": "Franța a învins Germania cu 28-18 în finala de la Katowice, pe 20 decembrie. Tuva Høve, colega ei de la SCM, a terminat turneul pe locul al patrulea, cu Norvegia.",
+  "paragraphs": [
+   "Grâce Zaadi, jucătoarea echipei de handbal feminin SCM Râmnicu Vâlcea, a câștigat Campionatul European cu naționala Franței. În finala jucată duminică, 20 decembrie, la Katowice, în Polonia, Franța a învins Germania cu 28-18.",
+   "Potrivit clubului vâlcean, Zaadi a jucat nouă meciuri la turneu, a marcat 15 goluri și a dat 20 de pase decisive. În semifinala cu Norvegia, câștigată de Franța cu 33-32 după prelungiri, a înscris de șase ori și a fost desemnată jucătoarea meciului.",
+   "În aceeași zi, Tuva Høve, colega ei de la SCM Râmnicu Vâlcea, era în lotul Norvegiei pentru finala mică. Ungaria a câștigat meciul cu 41-38, după prelungiri, și a luat bronzul. Norvegia a contestat o fază revăzută video, dar comisia de disciplină a turneului a declarat contestația inadmisibilă, pe 21 decembrie."
+  ],
+  "sources": [
+   {
+    "name": "SCM Râmnicu Vâlcea (handbal) — postarea de pe Facebook din 21 decembrie",
+    "url": "https://www.facebook.com/photo?fbid=1773329421308689",
+    "tier": "T2"
+   },
+   {
+    "name": "Digi Sport — Franța a câștigat aurul la EHF EURO 2026, Ungaria a obținut bronzul",
+    "url": "https://www.digisport.ro/handbal/franta-a-castigat-aurul-la-ehf-euro-2026-dupa-ce-a-umilit-o-pe-germania-ungaria-a-obtinut-bronzul-4672483",
+    "tier": "T2"
+   },
+   {
+    "name": "Federația Europeană de Handbal — decizia privind contestația Norvegiei",
+    "url": "https://ehfeuro.eurohandball.com/women/2026/news/en/disciplinary-commission-rejects-protest-filed-by-norway/",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "image_cautat": "2026-12-24",
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Grâce Zaadi, de la SCM Râmnicu Vâlcea, este campioană europeană la handbal cu Franța, după 28-18 cu Germania în finală. La turneu a marcat 15 goluri și a dat 20 de pase decisive, potrivit clubului.",
+  "instagram": "Grâce Zaadi, de la SCM Râmnicu Vâlcea, este campioană europeană la handbal cu Franța, după 28-18 cu Germania în finală. Link în bio. #valcea #ramnicuvalcea #handbal"
+ },
+ "redactie": {
+  "element_id": "fb-1773329421308689",
+  "sursa": "facebook",
+  "sursa_url": "https://www.facebook.com/photo?fbid=1773329421308689",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "scris": "2026-12-24T09:15:00+00:00",
+  "persoane_publice": []
+ }
+}

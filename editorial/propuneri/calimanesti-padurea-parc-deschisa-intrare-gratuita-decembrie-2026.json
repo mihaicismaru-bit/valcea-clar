@@ -1,0 +1,42 @@
+{
+ "articol": {
+  "id": "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
+  "section": "EVENIMENTE",
+  "headline": "Călimănești: Pădurea-Parc s-a deschis, iar intrarea este gratuită",
+  "dek": "Zona de agrement de peste 20 de hectare, din spatele Hotelului Central, este deschisă publicului din 21 decembrie. Are căsuțe din povești, trasee de biciclete și alei iluminate.",
+  "paragraphs": [
+   "Pădurea-Parc din Călimănești este deschisă publicului de luni, 21 decembrie, a anunțat primăria orașului. Se află în spatele Hotelului Central, iar intrarea este gratuită, cu respectarea unui regulament, scrie Indiscret.ro.",
+   "Pentru copii sunt căsuțe și foișoare inspirate din povești, fiecare cu o poveste audio, și 23 de sculpturi cu personaje, așezate de-a lungul aleilor. Vizitatorii mai găsesc alei pentru plimbare, trasee de mountain bike cu dificultăți diferite, aparate de fitness, bănci, cișmele și toalete.",
+   "Zona are peste 20 de hectare, este împrejmuită, iluminată noaptea și supravegheată cu 40 de camere video. Potrivit aceleiași surse, gardul electric ține la distanță animalele sălbatice, iar aproximativ 97% din pădure a fost păstrată intactă.",
+   "Investiția este de aproximativ 23,44 milioane de lei și are finanțare europeană. În sursele consultate nu apare un program de vizitare."
+  ],
+  "sources": [
+   {
+    "name": "Primăria orașului Călimănești — postarea de pe Facebook din 21 decembrie",
+    "url": "https://www.facebook.com/100068995876618/posts/1499353409041174",
+    "tier": "T1"
+   },
+   {
+    "name": "Indiscret.ro — Pădurea-Parc din Călimănești s-a deschis oficial",
+    "url": "https://www.indiscret.ro/2026/12/21/padurea-parc-din-calimanesti-o-investitie-de-peste-234-milioane-de-lei-s-a-deschis-oficial-imagini-de-poveste/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Pădurea-Parc din Călimănești s-a deschis, iar intrarea este gratuită. Are peste 20 de hectare, căsuțe din povești pentru copii, trasee de biciclete, alei iluminate și aparate de fitness. O găsiți în spatele Hotelului Central.",
+  "instagram": "Pădurea-Parc din Călimănești s-a deschis, iar intrarea este gratuită: căsuțe din povești, trasee de biciclete și alei iluminate, pe peste 20 de hectare. Link în bio. #valcea #calimanesti"
+ },
+ "redactie": {
+  "element_id": "fb-1499353409041174",
+  "sursa": "facebook",
+  "sursa_url": "https://www.facebook.com/100068995876618/posts/1499353409041174",
+  "tier": "T1",
+  "whitelist": false,
+  "risc": "altul",
+  "scris": "2026-12-24T09:15:00+00:00",
+  "persoane_publice": []
+ }
+}
