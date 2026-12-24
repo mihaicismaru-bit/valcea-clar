@@ -1,0 +1,48 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Râmnicu Vâlcea: poliția le amintește comercianților să nu vândă pirotehnice sub 16 ani",
+  "dek": "Polițiștii au discutat cu comercianții din Râmnicu Vâlcea despre interdicția de a vinde articole pirotehnice persoanelor sub 16 ani. Activitățile continuă în județ.",
+  "paragraphs": [
+   "Polițiștii Biroului de Analiză și Prevenire a Criminalității din cadrul IPJ Vâlcea au desfășurat, în contextul sărbătorilor de iarnă, activități preventive pentru a opri vânzarea ilegală de articole pirotehnice către minori. Au mers la mai multe societăți comerciale din municipiul Râmnicu Vâlcea, potrivit Poliției Vâlcea.",
+   "Polițiștii au discutat cu reprezentanții firmelor și cu personalul care vinde astfel de articole. Le-au amintit prevederile legale, importanța verificării vârstei cumpărătorilor și consecințele încălcării legii.",
+   "Potrivit Poliției Vâlcea, persoanele care au împlinit 16 ani pot deține și folosi, în scop recreativ, doar articole din categoria F1, cu risc foarte scăzut și zgomot neglijabil. Vânzarea lor către cei sub 16 ani este infracțiune. Operațiunile fără drept cu articole din categoriile interzise publicului larg atrag răspunderea penală.",
+   "Polițiștii au vorbit și despre riscuri: arsuri, traumatisme, afectarea auzului și incendii. Poliția Vâlcea recomandă părinților să nu cumpere astfel de articole pentru copii, să discute cu ei despre pericolele utilizării acestor produse și să supravegheze cum își petrec timpul liber în această perioadă. Copiii nu trebuie să atingă obiectele pirotehnice abandonate sau care nu au funcționat și să anunțe un adult.",
+   "Potrivit Poliției Vâlcea, astfel de activități vor continua și în perioada următoare, la nivelul județului."
+  ],
+  "sources": [
+   {
+    "name": "Poliția Vâlcea — comunicatul din 24 decembrie 2026",
+    "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/activitati-preventive-pentru-prevenirea-comercializarii-ilegale-a-articolelor-pirotehnice-catre-minori",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Polițiștii au discutat cu comercianții din Râmnicu Vâlcea despre interdicția de a vinde articole pirotehnice minorilor sub 16 ani. Vânzarea către ei este infracțiune, iar activitățile preventive continuă în județ. Poliția Vâlcea recomandă părinților să nu cumpere astfel de articole pentru copii, să discute cu ei despre pericole și să îi supravegheze.",
+  "instagram": "Poliția Vâlcea a mers la comercianți din Râmnicu Vâlcea pentru a le reaminti că articolele pirotehnice nu se vând persoanelor sub 16 ani. Vânzarea către ei este infracțiune. Poliția Vâlcea recomandă părinților să nu cumpere astfel de articole pentru copii, să discute cu ei despre pericole și să îi supravegheze. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "0f5e8757c477",
+  "sursa": "politia-valcea",
+  "sursa_url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/activitati-preventive-pentru-prevenirea-comercializarii-ilegale-a-articolelor-pirotehnice-catre-minori",
+  "tier": "T1",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Articolul respectă sursa: activitățile preventive ale BAPC din IPJ Vâlcea la societăți comerciale din Râmnicu Vâlcea, regula pentru categoria F1 și vârsta de 16 ani, riscurile, recomandările pentru părinți și continuarea activităților în județ. Nu apar cifre sau nume inventate, iar titlul nu promite mai mult decât sursa. Sursa este T1, comunicatul din 24 decembrie 2026."
+  },
+  "probleme_prima_ciorna": 1,
+  "scris": "2026-12-24T17:54:36+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
