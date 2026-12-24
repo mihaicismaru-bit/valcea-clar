@@ -40,7 +40,7 @@ class TestReels(unittest.TestCase):
         (self.social_dir / f'{art["id"]}.json').write_text(json.dumps(art, ensure_ascii=False), encoding='utf-8')
 
     def test_ordine_urgente_intai_apoi_noi(self):
-        self.scrie(articol('a-util', 'UTIL', 1))
+        self.scrie(articol('a-util', 'UTIL', 6))
         self.scrie(articol('b-urgente', 'URGENȚE', 5))
         self.scrie(articol('c-vechi', 'URGENȚE', 50))
         self.scrie(articol('d-facut', 'URGENȚE', 1))
@@ -78,6 +78,21 @@ class TestReels(unittest.TestCase):
                     mock.patch.object(reels, 'fa_video', return_value=None) as fa:
                 reels.posteaza(self.stare, 'tok', self.stare / 'v')
             self.assertEqual(fa.called, chemat)
+
+    def test_locurile_se_deschid_pe_ture(self):
+        la = lambda ora, maxim=4: reels.locuri(datetime(2026, 12, 24, ora - 2, 5, tzinfo=timezone.utc), maxim)
+        self.assertEqual([la(8), la(10), la(12), la(16), la(20)], [1, 1, 2, 3, 4])
+        self.assertEqual([la(8, 1), la(8, 2), la(12, 2), la(20, 2)], [1, 1, 1, 2])
+
+    def test_proaspata_intai_iar_evenimentul_nu_asteapta_tura(self):
+        self.scrie({**articol('incendiu-vechi', 'URGENȚE', 10), 'headline': 'Incendiu la Voicești'})
+        self.scrie(articol('taxa-noua', 'UTIL', 1))
+        acum = datetime.now(timezone.utc)
+        self.assertEqual([a['id'] for a in reels.candidati({}, acum)], ['taxa-noua', 'incendiu-vechi'])
+        with mock.patch.object(reels, 'locuri', return_value=1), mock.patch.object(reels, 'facute_azi', return_value=1):
+            self.assertEqual(reels.de_publicat({}, acum, 4), [])
+            self.scrie({**articol('incendiu-nou', 'URGENȚE', 1), 'headline': 'Incendiu la Horezu'})
+            self.assertEqual([a['id'] for a in reels.de_publicat({}, acum, 4)], ['incendiu-nou'])
 
     def test_mai_sunt_pana_la_limita_zilei(self):
         self.cfg.write_text('{"activ": true, "max_pe_zi": 1}', encoding='utf-8')

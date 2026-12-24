@@ -10,7 +10,9 @@ Reguli:
 - doar știri cu fotografie reală (fotografia verificată a articolului de pe site,
   apoi fotografia oficială a sursei sau o fotografie de context reală), cu credit;
   fără ilustrații AI, fără voce, fără fețe generate;
-- cel mult `max_pe_zi` Reels pe zi (ora României) și unul pe rulare, alese după
+- cel mult `max_pe_zi` Reels pe zi (ora României) și unul pe rulare. Locurile se deschid
+  treptat (vezi `locuri`), ca știrile de ieri să nu le ia pe toate dimineața;
+- întâi știrile din ultimele 3 ore, apoi după
   interes (evenimentele concrete întâi, bilanțurile la urmă), secțiune (urgențe și
   siguranță întâi) și apoi cele mai noi;
 - nimic noaptea (23–7), ca știrile vechi să nu consume locurile zilei la o oră fără public;
@@ -42,7 +44,8 @@ CONFIG = ROOT / 'editorial' / 'reels.json'
 ARTICOLE = ROOT / 'content' / 'articles.json'
 RUPLOAD = 'https://rupload.facebook.com'
 ORA_RO = ZoneInfo('Europe/Bucharest')
-MAX_VECHIME_ORE = 36
+MAX_VECHIME_ORE = 24
+ORE_PROASPATA = 3  # seria se numește „Ce s-a întâmplat azi”: știrile de acum au întâietate
 MAX_INCERCARI = 2
 PAUZA_MINUTE = 40  # între două Reels; aceeași valoare în reels-urmatorul.yml
 ORDINE_SECTIUNI = ['URGENȚE', 'SIGURANȚĂ', 'ADMINISTRAȚIE', 'BANI PUBLICI', 'MOBILITATE', 'SĂNĂTATE',
@@ -127,7 +130,29 @@ def mai_sunt(stare: Path, acum: datetime) -> bool:
     """Mai e o știre de publicat azi, după pauza dintre Reels? reels-urmatorul.yml pornește atunci rularea."""
     cfg, evidenta = config(), social.citeste_json(stare / 'reels.json', {})
     return bool(cfg['activ'] and not e_noapte(acum + timedelta(minutes=PAUZA_MINUTE))
-                and facute_azi(evidenta, acum) < int(cfg['max_pe_zi']) and candidati(evidenta, acum))
+                and de_publicat(evidenta, acum, int(cfg['max_pe_zi'])))
+
+
+def e_proaspata(art: dict, acum: datetime) -> bool:
+    return acum - datetime.fromisoformat(art['published']) <= timedelta(hours=ORE_PROASPATA)
+
+
+def locuri(acum: datetime, max_pe_zi: int) -> int:
+    """Câte Reels pot fi publicate până la ora asta: câte un sfert din zi pentru fiecare tură a redacției (8, 12, 16, 20)."""
+    ora = acum.astimezone(ORA_RO).hour
+    tura = 1 + (ora >= 11) + (ora >= 15) + (ora >= 19)
+    return -(-max_pe_zi * tura // 4)
+
+
+def de_publicat(evidenta: dict, acum: datetime, max_pe_zi: int) -> list[dict]:
+    """Candidații care au loc acum. Un eveniment concret și proaspăt nu așteaptă tura următoare."""
+    facute = facute_azi(evidenta, acum)
+    if facute >= max_pe_zi:
+        return []
+    lista = candidati(evidenta, acum)
+    if facute >= locuri(acum, max_pe_zi):
+        lista = [a for a in lista if interes(a) == 0 and e_proaspata(a, acum)]
+    return lista
 
 
 def candidati(evidenta: dict, acum: datetime) -> list[dict]:
@@ -144,7 +169,7 @@ def candidati(evidenta: dict, acum: datetime) -> list[dict]:
     def cheie(a):
         s = a.get('section', '')
         rang = ORDINE_SECTIUNI.index(s) if s in ORDINE_SECTIUNI else len(ORDINE_SECTIUNI)
-        return interes(a), rang, -datetime.fromisoformat(a['published']).timestamp()
+        return not e_proaspata(a, acum), interes(a), rang, -datetime.fromisoformat(a['published']).timestamp()
     return sorted(rezultat, key=cheie)
 
 
@@ -268,7 +293,7 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         print('Abia am publicat un Reel; următorul vine după pauză.')
         return 0
     else:
-        lista = candidati(evidenta, acum)
+        lista = de_publicat(evidenta, acum, int(cfg['max_pe_zi']))
     if not lista:
         print('Nicio știre nouă pentru Reel.')
         return 0
