@@ -1,0 +1,46 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-apavil-program-casierii-registratura-24-decembrie-2026",
+  "section": "UTIL",
+  "headline": "Râmnicu Vâlcea: casieriile și registratura Apavil lucrează azi 7:00–12:00",
+  "dek": "Joi, 24 decembrie, casieriile și registratura Apavil au programul între 7:00 și 12:00.",
+  "paragraphs": [
+   "Casieriile și registratura Apavil funcționează joi, 24 decembrie, între orele 7:00 și 12:00, potrivit societății.",
+   "În zilele obișnuite, casieriile de pe strada Carol I, nr. 19, sunt deschise de luni până joi între 7:00 și 12:00 și între 12:15 și 15:30. Vineri programul este 7:00–12:00 și 12:15–13:00.",
+   "Dispeceratul Apavil funcționează non-stop, la telefoanele 0350 802 160 și 0350 801 901."
+  ],
+  "sources": [
+   {
+    "name": "Apavil — anunțul „Program de lucru registratura și casierii”",
+    "url": "https://apavil.ro/?p=8795",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Azi, 24 decembrie, casieriile și registratura Apavil lucrează între 7:00 și 12:00. Dispeceratul rămâne disponibil non-stop.",
+  "instagram": "Azi, 24 decembrie, casieriile și registratura Apavil sunt deschise între 7:00 și 12:00. Dispeceratul funcționează non-stop, la 0350 802 160 și 0350 801 901. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "e9e24c13a4b1",
+  "sursa": "apavil",
+  "sursa_url": "https://apavil.ro/?p=8795",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Toate datele din articol (data, orele, adresa, programul obișnuit al casieriilor, telefoanele dispeceratului) reies din sursa oficială Apavil. Nu sunt persoane private, nu e senzaționalism și atribuirea „potrivit societății” e prezentă. Problemele notate nu cer nicio schimbare. Sursa este T1, de la o instituție din lista de instituții menționate în ghid.}"
+  },
+  "probleme_prima_ciorna": 2,
+  "scris": "2026-12-24T09:54:45+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
