@@ -1,185 +1,5 @@
 [
  {
-  "id": "ac01836c335f",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/concert-thirty-seconds-to-mars/",
-  "text": "CONCERT THIRTY SECONDS TO MARS",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ac01836c335f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert, reclamă, fără dovadă de desfășurare în Vâlcea."
-  }
- },
- {
-  "id": "fcc282f3f3d2",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/craciun-in-maramures-2026/",
-  "text": "Crăciun în Maramureș 2026",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "fcc282f3f3d2",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment din Maramureș, nu privește județul Vâlcea; reclamă."
-  }
- },
- {
-  "id": "7fcddfbf7557",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/focus-in-dialog-2026/",
-  "text": "FOCUS ÎN DIALOG 2026",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7fcddfbf7557",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de eveniment din agendă comercială, reclamă, fără dovadă locală."
-  }
- },
- {
-  "id": "6b67bdc4c715",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/revolutia-continua-imund-noi-din-banat-w3-4r3-num83r5-dani-tobe-kasted-at-nemesis-art-club/",
-  "text": "REVOLUȚIA CONTINUĂ — Imund | Noi din Banat | W3 4R3 NUM83R5 | Dani Tobe | Kasted @ Nemesis Art Club",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6b67bdc4c715",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concert în club, reclamă comercială."
-  }
- },
- {
-  "id": "ab3af37d0c2f",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/e-an-na-turneu-fara-hotare-3/",
-  "text": "E-AN-NA • Turneu Fără Hotare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ab3af37d0c2f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de turneu, reclamă, fără utilitate editorială dovedită."
-  }
- },
- {
-  "id": "bb9b9a706a06",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/best-of-vienna-20-decembrie-2026/",
-  "text": "Best of Vienna – 20 decembrie 2026",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "bb9b9a706a06",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert din agenda Zile și Nopți, reclamă."
-  }
- },
- {
-  "id": "04ee53bbf18b",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/mina-bucuresti-sonoro-kids-spargatorul-de-nuci/",
-  "text": "MINA București | SoNoRo Kids, Spărgătorul de Nuci",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "04ee53bbf18b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol din București promovat în agendă, nu privește județul Vâlcea."
-  }
- },
- {
-  "id": "514b1f6850f6",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/pomana-porcului-2026-start-1200-concert-trei-parale-start-1600-la-terasa-florilor/",
-  "text": "Pomana Porcului 2026 (start 12:00) & Concert Trei Parale (start 16:00), la Terasa Florilor!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "514b1f6850f6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de eveniment la Terasa Florilor, reclamă."
-  }
- },
- {
-  "id": "9d30bbbc57bc",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/boeing-boeing-2/",
-  "text": "Boeing Boeing",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9d30bbbc57bc",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol de teatru, reclamă."
-  }
- },
- {
   "id": "40eeb7b54037",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8337,5 +8157,114 @@
    "prioritate": "3",
    "motiv": "Deces cunoscut doar din presă T2, fără comunicat oficial; nu se scrie și implică o persoană privată cu familie minoră."
   }
+ },
+ {
+  "id": "990112b3e56b",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/24/apavil-sa-angajeaza-mecanic-utilaj-in-cadrul-atelierului-de-reparatii-si-intretinere-serviciul-auto-mecanizare/",
+  "text": "Read More Read more about APAVIL SA – angajează mecanic utilaj în cadrul Atelierului de Reparații și Întreținere, Serviciul Auto – Mecanizare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cb727cfef0f7",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/24/apavil-sa-angajeaza-incasator-cititor-in-cadrul-serviciului-citire-incasare-centrul-exploatare-ramnicu-valcea-zona-ramnicu-valcea/",
+  "text": "Read More Read more about APAVIL SA – angajează încasator-cititor în cadrul Serviciului Citire Încasare-Centrul Exploatare Râmnicu Vâlcea, zona Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8e6ac6a3d9ef",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/program-special-de-colectare-a-deseurilor-in-comuna-mihaesti-de-craciun-si-de-anul-nou-environment-care-anunta-modificari-in-calendarul-ridicarii-gunoiului/",
+  "text": "Program special de colectare a deșeurilor în comuna Mihăești, de Crăciun și de Anul Nou. Environment Care anunță modificări în calendarul ridicării gunoiului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8467d04d1241",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/florin-epure-directorul-directiei-judetene-pentru-cultura-valceamesaj-de-craciun-pentru-valceni-lumina-credintei-pace-si-impliniri/",
+  "text": "Florin Epure, directorul Direcției Județene pentru Cultură Vâlcea,mesaj de Crăciun pentru vâlceni: „Lumina credinței, pace și împliniri!”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "41634a62ced4",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/tanar-de-24-de-ani-prins-la-volan-sub-influenta-drogurilor-in-pausesti-maglasi/",
+  "text": "Tânăr de 24 de ani, prins la volan sub influența drogurilor, în Păușești-Măglași",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "374c992c14e5",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/i/pastorala-la-sarbatoarea-nasterii-domnului-2026-nasterea-domnului-risipirea-instrainarii-si-redobandirea-comuniunii-cu-dumnezeu/",
+  "text": "Pastorală la sărbătoarea Nașterii Domnului – 2026. Nașterea Domnului, risipirea înstrăinării și redobândirea comuniunii cu Dumnezeu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ce5310ede017",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/prins-de-politisti-dupa-ce-a-fost-testat-pozitiv-la-droguri-ce-au-gasit-oamenii-legii-in-masina-unui-tanar-din-valcea/",
+  "text": "Prins de polițiști după ce a fost testat pozitiv la droguri! Ce au găsit oamenii legii în mașina unui tânăr din Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d8dfbf5d8b4f",
+  "sursa": "cs-valcea-site",
+  "sursa_nume": "CS Vâlcea 1924 — site oficial",
+  "url": "https://www.csvalcea.ro/galerie/cs-valcea-1924-cs-rapid-bucuresti-3/",
+  "text": "Galerie foto • CS Valcea 1924 – CS Rapid Bucuresti",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T13:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-0cdc8eee65",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/reel/DhVOqz1KQR-/",
+  "text": "🎙️ Antonis, despre victoria cu Rapid, returul din Cupă și obiectivele echipei pentru următoarea perioadă. Un mesaj și pentru toți suporterii Lupilor Negri, cu ocazia sărbătorilor de iarnă. 🐺 Crăciun fericit, Vâlcea! 🖤🤍 #CSValcea1924 #LupiiNegri #RomaniaBasketball #LNBMBCR #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-24\n\n🎙️ Antonis, despre victoria cu Rapid, returul din Cupă și obiectivele echipei pentru următoarea perioadă.\n\nUn mesaj și pentru toți suporterii Lupilor Negri, cu ocazia sărbătorilor de iarnă. 🐺\n\nCrăciun fericit, Vâlcea! 🖤🤍\n\n#CSValcea1924 #LupiiNegri #RomaniaBasketball #LNBMBCR  #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T13:53:53+00:00",
+  "stare": "nou"
  }
 ]

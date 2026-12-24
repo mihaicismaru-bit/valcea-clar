@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-24T11:29:14+00:00",
+ "cand": "2026-12-24T13:53:15+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -33,21 +33,21 @@
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 5,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "politia-valcea",
    "http": 200,
    "linkuri": 10,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -129,23 +129,23 @@
   },
   {
    "sursa": "curierul-de-ramnic",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 78,
    "noi": 0,
-   "eroare": "TimeoutError: The read operation timed out"
+   "eroare": ""
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 55,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -213,10 +213,10 @@
   },
   {
    "sursa": "arhiepiscopia-ramnicului",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 5,
    "noi": 0,
-   "eroare": "TimeoutError: The read operation timed out"
+   "eroare": ""
   },
   {
    "sursa": "scm-stiri",
@@ -263,7 +263,7 @@
   {
    "sursa": "agerpres-social",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
@@ -348,21 +348,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 0,
+   "noi": 3,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 63,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 112,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -418,7 +418,7 @@
    "sursa": "cs-valcea-site",
    "http": 200,
    "linkuri": 29,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
