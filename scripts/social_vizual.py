@@ -154,8 +154,18 @@ def _rotatie_oras(lista: list[dict], art: dict, luna: int) -> list[dict]:
     return pool[start:] + pool[:start]
 
 
+# Pozele cu biserici, mănăstiri și troițe merg doar la știrile despre biserică.
+DESPRE_BISERICA = re.compile(r'biseric|mănăstir|manastir|\bschit|\bslujb|\bhram|parohi|\bpreot|episcop|troiț|pelerin', re.I)
+
+
+def _se_potriveste_subiectul(f: dict, text: str) -> bool:
+    return f.get('subiect') != 'biserica' or bool(DESPRE_BISERICA.search(text))
+
+
 def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
                  luna: int | None = None) -> tuple[bytes, dict] | None:
+    if art.get('fara_foto_context'):
+        return None
     try:
         lista = json.loads(biblioteca.read_text(encoding='utf-8'))['fotografii']
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
@@ -164,10 +174,13 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
     text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
     # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume. Orașul-reședință
     # (pomenit în aproape orice știre) vine la urmă, cu o poză aleasă prin rotație.
-    potrivite = [f for f in lista if not f.get('general') and any(c.lower() in text for c in f.get('cuvinte', []))]
+    potrivite = [f for f in lista if not f.get('general') and _se_potriveste_subiectul(f, text)
+                 and any(c.lower() in text for c in f.get('cuvinte', []))]
     # La același loc, poza de sezon trece înaintea celei din alt anotimp.
     potrivite.sort(key=lambda f: (not f.get('fisier'), not _potriveste_luna(f, luna)))
-    if any(any(c.lower() in text for c in f.get('cuvinte', [])) for f in lista if f.get('general')):
+    # Știrile de sport numesc orașul doar prin numele clubului: fără poze generale de oraș.
+    sport = (art.get('section') or '').upper() == 'SPORT'
+    if not sport and any(any(c.lower() in text for c in f.get('cuvinte', [])) for f in lista if f.get('general')):
         potrivite += [f for f in _rotatie_oras(lista, art, luna) if f not in potrivite]
     for f in potrivite:
         try:

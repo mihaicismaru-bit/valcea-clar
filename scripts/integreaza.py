@@ -198,6 +198,8 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'sursa_url': (p.get('redactie') or {}).get('sursa_url', ''),
                 'whitelist': bool((p.get('redactie') or {}).get('whitelist')),
                 'foto': art.get('foto'),
+                # `image_cautat` pus în propunere = fără poză de context, nici pe site, nici pe rețele
+                'fara_foto_context': bool(art.get('image_cautat')),
             }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         for nume in invata_persoane((p.get('redactie') or {}).get('persoane_publice') or [],
                                     f'{SITE}/stiri/{art["id"]}/', cand.date().isoformat()):
