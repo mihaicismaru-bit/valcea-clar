@@ -1,169 +1,5 @@
 [
  {
-  "id": "40eeb7b54037",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/imparatul-mustelor/",
-  "text": "ÎMPĂRATUL MUȘTELOR",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "40eeb7b54037",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol, reclamă, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "d715513c331b",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/19/constantin-radulescu-avertisment-pentru-constructorii-care-intervin-pe-drumurile-judetene-nu-voi-tolera-ca-drumurile-sa-ramana-distruse/",
-  "text": "Constantin Rădulescu, avertisment pentru constructorii care intervin pe drumurile județene: „Nu voi tolera ca drumurile să rămână distruse”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "d715513c331b",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "2",
-   "motiv": "Avertisment public al președintelui Consiliului Județean Vâlcea către constructorii de pe drumurile județene, nu e deja acoperit; declarație politică, trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/186"
- },
- {
-  "id": "87d57219c9de",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/19/foto-restrictii-de-circulatie-pe-dn-7-traficul-dintre-valcea-si-pitesti-deviat-prin-curtea-de-arges/",
-  "text": "FOTO – Restricții de circulație pe DN 7. Traficul dintre Vâlcea și Pitești, deviat pe Curtea de Argeș",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "87d57219c9de",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "2",
-   "motiv": "deja acoperit: DN 7, Cotmeana: autocisternă cu etanol răsturnată spre Pitești"
-  }
- },
- {
-  "id": "ea65a5596d91",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/19/foto-casa-din-voicesti-cuprinsa-de-flacari-noaptea-trecuta-o-femeie-a-suferit-un-atac-de-panica/",
-  "text": "FOTO – Casă din Voicești cuprinsă de flăcări, noaptea trecută. O femeie a suferit un atac de panică",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "ea65a5596d91",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Incendiu de noapte la o casă din Voicești, cu o femeie afectată. Nu apare în titlurile publicate. Sursa e T2, deci trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/192"
- },
- {
-  "id": "2ea4aa34de26",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/18/comisarul-sef-cosmin-iana-a-imbracat-astazi-pentru-ultima-data-uniforma-de-politist-aproape-30-de-ani-de-cariera/",
-  "text": "Comisarul-șef Cosmin Iana a îmbrăcat astăzi, pentru ultima dată, uniforma de polițist. Aproape 30 de ani de carieră",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2ea4aa34de26",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Retragerea unui comisar-șef de poliție din Vâlcea după aproape 30 de ani de carieră. Nu e acoperit de titlurile publicate. Sursa e T2 și numește o persoană, deci trece pe la redactor."
-  },
-  "motiv": "Sursa este un material de opinie/omagiu din presa locală (T2), cu aprecieri subiective și fără un document oficial. Singura informație factuală este pensionarea unei persoane publice, iar articolul ar trebui oricum verificat de redactor. Nu conține o știre cu utilitate directă pentru cititori și nu poate fi publicat automat."
- },
- {
-  "id": "5cc875f83388",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/18/femeie-lovita-cu-pumnii-in-plina-strada-la-calimanesti-agresorul-imobilizat-de-jandarmi-aflati-in-trecere/",
-  "text": "Femeie lovită cu pumnii în plină stradă, la Călimănești. Agresorul, imobilizat de jandarmi aflați în trecere",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T10:03:24+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "5cc875f83388",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Agresiune într-un loc public la Călimănești, agresorul reținut de jandarmi. Nu e acoperit de titlurile publicate. Sursa e T2 și implică o infracțiune, deci trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/193"
- },
- {
-  "id": "d215a7818558",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/turtita-nazdravana-3/",
-  "text": "TURTIȚA NĂZDRĂVANĂ",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d215a7818558",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de agendă de evenimente, cu aspect promoțional, fără sursă oficială; nu este o știre."
-  }
- },
- {
-  "id": "f2cfe51ec71f",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/xmas-charity-blast-26-eveniment-caritabil-19-decembrie-at-expirat/",
-  "text": "Xmas Charity Blast ‘26 – Eveniment caritabil – 19 Decembrie @Expirat",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T17:52:51+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f2cfe51ec71f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment marcat ca expirat din agendă, deci informație veche și fără utilitate pentru cititori."
-  }
- },
- {
   "id": "8c2d3df62f36",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8382,5 +8218,90 @@
    "prioritate": "3",
    "motiv": "Presă locală despre victoria cu Rapid; același eveniment se scrie din postarea clubului, nu din acest text."
   }
+ },
+ {
+  "id": "083accc2e0fb",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/craciun-fara-semnal-2/",
+  "text": "Craciun fara semnal",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "98b416d9e397",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/concert-de-anul-nou-filarmonica-ramnicu-valcea/",
+  "text": "CONCERT DE ANUL NOU – Filarmonica Ramnicu Valcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8df9dc66c5ab",
+  "sursa": "zilesinopti-valcea",
+  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
+  "url": "https://zilesinopti.ro/evenimente/ce-o-fi-o-fi-doru-octavian-dumitru-ramnicu-valcea/",
+  "text": "CE-O FI, O FI! – Doru Octavian Dumitru – Ramnicu Valcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "12737b048611",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/24/tanar-din-pausesti-maglasi-prins-la-volan-dupa-ce-a-consumat-cannabis/",
+  "text": "Tânăr din Păușești-Măglași, prins la volan după ce a consumat cannabis",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "16104781a7de",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-video-in-ajun-de-craciun-locuitorii-din-zlatarei-au-o-singura-dorinta-asfalt-nicolae-mindrescu-ii-cere-primarului-din-dragasani-sa-rezolve-problema-drumurilor/",
+  "text": "FOTO/VIDEO: În Ajun de Crăciun, locuitorii din Zlătărei au o singură dorință: asfalt! Nicolae Mîndrescu îi cere primarului din Drăgășani să rezolve problema drumurilor",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c278c16d46d2",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/peste-200-de-politisti-valceni-la-datorie-de-craciun-controale-in-trafic-si-masuri-sporite-de-siguranta/",
+  "text": "Peste 200 de polițiști vâlceni, la datorie de Crăciun. Controale în trafic și măsuri sporite de siguranță",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-24T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-a9d7d93a83",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/reel/DhVeioDKqpD/",
+  "text": "Siyani Chambers privește deja spre ultima provocare a anului. Obiectivul? Victoria și primul loc! 🐺🖤🤍 #CSValcea1924 #LupiiNegri #LNBMBCR #RomaniaBasketball #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-24\n\nSiyani Chambers privește deja spre ultima provocare a anului. Obiectivul? Victoria și primul loc! 🐺🖤🤍\n\n#CSValcea1924 #LupiiNegri #LNBMBCR #RomaniaBasketball #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-24T17:53:39+00:00",
+  "stare": "nou"
  }
 ]

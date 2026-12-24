@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-24T13:53:15+00:00",
+ "cand": "2026-12-24T17:53:07+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -109,8 +109,8 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 16,
-   "noi": 0,
+   "linkuri": 19,
+   "noi": 3,
    "eroare": ""
   },
   {
@@ -123,7 +123,7 @@
   {
    "sursa": "cinema-geo-saizescu",
    "http": 200,
-   "linkuri": 2,
+   "linkuri": 3,
    "noi": 0,
    "eroare": ""
   },
@@ -137,15 +137,15 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 55,
-   "noi": 0,
+   "linkuri": 54,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -348,21 +348,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 3,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 63,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 112,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -418,7 +418,7 @@
    "sursa": "cs-valcea-site",
    "http": 200,
    "linkuri": 29,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
