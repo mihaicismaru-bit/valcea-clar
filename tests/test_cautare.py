@@ -94,7 +94,7 @@ class CautareTests(unittest.TestCase):
         e = {'url': 'https://ziar.ro/x', 'sursa': 'ziar', 'sursa_nume': 'Ziarul', 'tier': 'T2', 'text': 'Titlu'}
         with patch.object(redactie, 'descarca_sursa', descarca), \
                 patch.object(cautare, 'sursa_de_baza', return_value=gasite):
-            return redactie.text_de_lucru(NS(client=None, cost=self.cost), SURSE, e, '22.12.2026'), e
+            return redactie.text_de_lucru(redactie.Redactie(None, self.cost), SURSE, e, '22.12.2026'), e
 
     def test_articolul_se_scrie_din_sursa_de_baza(self):
         of = 'https://www.cjvalcea.ro/c'

@@ -75,7 +75,9 @@ Accidentele cu răniți, infracțiunile, reținerile și decesele aflate doar di
 
 Știrile de imagine ale aleșilor și ale politicienilor nu se scriu de rutină: vizite, laude, promisiuni fără termen sau sumă, indignări, inaugurări, cadouri, urări. Regula e aceeași pentru orice partid. Redactorul poate alege rar câte una, dacă are o miză publică.
 
-Când un politician anunță un fapt util, scriem despre fapt: „Taxa pentru căsătorii ajunge la 2.000 de lei”, nu „Primarul X, despre taxa pentru căsătorii”. Numele lui apare o dată, la atribuire, fără citate de efect și fără merit personal. Nu punem portretul lui dacă există o poză cu locul sau lucrarea.
+Când un politician anunță un fapt util, scriem despre fapt: „Taxa pentru căsătorii ajunge la 2.000 de lei”, nu „Primarul X, despre taxa pentru căsătorii”. Numele lui apare o dată, la atribuire, fără citate de efect și fără merit personal. Politicianul nu stă în titlu nici ca atribuire („…, spune șeful CJ”). Nu punem portretul lui dacă există o poză cu locul sau lucrarea.
+
+Dacă singura bază e ce spune un politician despre proiectele lui, preluat din presă, așteptăm documentul oficial sau faptul împlinit. Excepție: ceva ce oamenii trebuie să știe sau să facă acum.
 
 ## 6b. Sport
 
