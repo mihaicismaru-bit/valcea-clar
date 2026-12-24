@@ -1,9 +1,50 @@
 {
-  "updated_local": "2026-12-24T16:00:48+02:00",
+  "updated_local": "2026-12-24T19:57:05+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Râmnicu Vâlcea: poliția le amintește comercianților să nu vândă pirotehnice sub 16 ani",
+      "dek": "Polițiștii au discutat cu comercianții din Râmnicu Vâlcea despre interdicția de a vinde articole pirotehnice persoanelor sub 16 ani. Activitățile continuă în județ.",
+      "paragraphs": [
+        "Polițiștii Biroului de Analiză și Prevenire a Criminalității din cadrul IPJ Vâlcea au desfășurat, în contextul sărbătorilor de iarnă, activități preventive pentru a opri vânzarea ilegală de articole pirotehnice către minori. Au mers la mai multe societăți comerciale din municipiul Râmnicu Vâlcea, potrivit Poliției Vâlcea.",
+        "Polițiștii au discutat cu reprezentanții firmelor și cu personalul care vinde astfel de articole. Le-au amintit prevederile legale, importanța verificării vârstei cumpărătorilor și consecințele încălcării legii.",
+        "Potrivit Poliției Vâlcea, persoanele care au împlinit 16 ani pot deține și folosi, în scop recreativ, doar articole din categoria F1, cu risc foarte scăzut și zgomot neglijabil. Vânzarea lor către cei sub 16 ani este infracțiune. Operațiunile fără drept cu articole din categoriile interzise publicului larg atrag răspunderea penală.",
+        "Polițiștii au vorbit și despre riscuri: arsuri, traumatisme, afectarea auzului și incendii. Poliția Vâlcea recomandă părinților să nu cumpere astfel de articole pentru copii, să discute cu ei despre pericolele utilizării acestor produse și să supravegheze cum își petrec timpul liber în această perioadă. Copiii nu trebuie să atingă obiectele pirotehnice abandonate sau care nu au funcționat și să anunțe un adult.",
+        "Potrivit Poliției Vâlcea, astfel de activități vor continua și în perioada următoare, la nivelul județului."
+      ],
+      "sources": [
+        {
+          "name": "Poliția Vâlcea — comunicatul din 24 decembrie 2026",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/activitati-preventive-pentru-prevenirea-comercializarii-ilegale-a-articolelor-pirotehnice-catre-minori",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000116,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T19:57:05+02:00",
+      "image_caption": "Foto de context: Hala veche de lângă Piața Centrală, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/hala-piata-centrala-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/hala-piata-centrala-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/hala-piata-centrala-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
       "section": "SĂNĂTATE",
@@ -440,9 +481,9 @@
       "priority": 2000104,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T19:57:04+02:00",
       "image_cautat": "2026-12-23"
     },
@@ -7891,6 +7932,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
     "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
     "judetul-valcea-taxe-constructii-2027-decembrie-2026",
     "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
@@ -7901,10 +7943,10 @@
     "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
     "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
     "daesti-cadastru-gratuit-contract-decembrie-2026",
-    "cainenii-cutremur-slab-decembrie-2026",
-    "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026"
+    "cainenii-cutremur-slab-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
     "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
     "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
