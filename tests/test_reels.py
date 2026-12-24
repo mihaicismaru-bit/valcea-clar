@@ -75,6 +75,7 @@ class TestReels(unittest.TestCase):
             (self.stare / 'reels.json').write_text(
                 json.dumps({'z': {'publicat': (acum - timedelta(minutes=minute)).isoformat()}}), encoding='utf-8')
             with mock.patch.object(social, 'pagina_live', return_value=True), \
+                    mock.patch.object(reels, 'locuri', return_value=4), \
                     mock.patch.object(reels, 'fa_video', return_value=None) as fa:
                 reels.posteaza(self.stare, 'tok', self.stare / 'v')
             self.assertEqual(fa.called, chemat)
