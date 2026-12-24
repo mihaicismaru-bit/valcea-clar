@@ -1,9 +1,92 @@
 {
-  "updated_local": "2026-12-24T07:59:26+02:00",
+  "updated_local": "2026-12-24T11:03:27+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
+      "section": "SPORT",
+      "headline": "Handbal: Grâce Zaadi, de la SCM Râmnicu Vâlcea, este campioană europeană cu Franța",
+      "dek": "Franța a învins Germania cu 28-18 în finala de la Katowice, pe 20 decembrie. Tuva Høve, colega ei de la SCM, a terminat turneul pe locul al patrulea, cu Norvegia.",
+      "paragraphs": [
+        "Grâce Zaadi, jucătoarea echipei de handbal feminin SCM Râmnicu Vâlcea, a câștigat Campionatul European cu naționala Franței. În finala jucată duminică, 20 decembrie, la Katowice, în Polonia, Franța a învins Germania cu 28-18.",
+        "Potrivit clubului vâlcean, Zaadi a jucat nouă meciuri la turneu, a marcat 15 goluri și a dat 20 de pase decisive. În semifinala cu Norvegia, câștigată de Franța cu 33-32 după prelungiri, a înscris de șase ori și a fost desemnată jucătoarea meciului.",
+        "În aceeași zi, Tuva Høve, colega ei de la SCM Râmnicu Vâlcea, era în lotul Norvegiei pentru finala mică. Ungaria a câștigat meciul cu 41-38, după prelungiri, și a luat bronzul. Norvegia a contestat o fază revăzută video, dar comisia de disciplină a turneului a declarat contestația inadmisibilă, pe 21 decembrie."
+      ],
+      "sources": [
+        {
+          "name": "SCM Râmnicu Vâlcea (handbal) — postarea de pe Facebook din 21 decembrie",
+          "url": "https://www.facebook.com/photo?fbid=1773329421308689",
+          "tier": "T2"
+        },
+        {
+          "name": "Digi Sport — Franța a câștigat aurul la EHF EURO 2026, Ungaria a obținut bronzul",
+          "url": "https://www.digisport.ro/handbal/franta-a-castigat-aurul-la-ehf-euro-2026-dupa-ce-a-umilit-o-pe-germania-ungaria-a-obtinut-bronzul-4672483",
+          "tier": "T2"
+        },
+        {
+          "name": "Federația Europeană de Handbal — decizia privind contestația Norvegiei",
+          "url": "https://ehfeuro.eurohandball.com/women/2026/news/en/disciplinary-commission-rejects-protest-filed-by-norway/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "image_cautat": "2026-12-24",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000112,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T11:03:27+02:00"
+    },
+    {
+      "id": "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Călimănești: Pădurea-Parc s-a deschis, iar intrarea este gratuită",
+      "dek": "Zona de agrement de peste 20 de hectare, din spatele Hotelului Central, este deschisă publicului din 21 decembrie. Are căsuțe din povești, trasee de biciclete și alei iluminate.",
+      "paragraphs": [
+        "Pădurea-Parc din Călimănești este deschisă publicului de luni, 21 decembrie, a anunțat primăria orașului. Se află în spatele Hotelului Central, iar intrarea este gratuită, cu respectarea unui regulament, scrie Indiscret.ro.",
+        "Pentru copii sunt căsuțe și foișoare inspirate din povești, fiecare cu o poveste audio, și 23 de sculpturi cu personaje, așezate de-a lungul aleilor. Vizitatorii mai găsesc alei pentru plimbare, trasee de mountain bike cu dificultăți diferite, aparate de fitness, bănci, cișmele și toalete.",
+        "Zona are peste 20 de hectare, este împrejmuită, iluminată noaptea și supravegheată cu 40 de camere video. Potrivit aceleiași surse, gardul electric ține la distanță animalele sălbatice, iar aproximativ 97% din pădure a fost păstrată intactă.",
+        "Investiția este de aproximativ 23,44 milioane de lei și are finanțare europeană. În sursele consultate nu apare un program de vizitare."
+      ],
+      "sources": [
+        {
+          "name": "Primăria orașului Călimănești — postarea de pe Facebook din 21 decembrie",
+          "url": "https://www.facebook.com/100068995876618/posts/1499353409041174",
+          "tier": "T1"
+        },
+        {
+          "name": "Indiscret.ro — Pădurea-Parc din Călimănești s-a deschis oficial",
+          "url": "https://www.indiscret.ro/2026/12/21/padurea-parc-din-calimanesti-o-investitie-de-peste-234-milioane-de-lei-s-a-deschis-oficial-imagini-de-poveste/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000111,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T11:03:27+02:00",
+      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-jandarmi-craciun-misiuni-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -389,9 +472,9 @@
       "priority": 2000100,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/voineasa-sofer-alcool-fals-identitate-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T15:59:17+02:00",
       "image_caption": "Foto de context: Voineasa, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Obarsia%20Lotrului%202021.jpg",
@@ -429,9 +512,9 @@
       "priority": 2000099,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T15:59:17+02:00",
       "image_caption": "Foto de context: Galicea, 2019; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
@@ -7707,6 +7790,8 @@
     }
   ],
   "current_story_ids": [
+    "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
+    "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
     "valcea-jandarmi-craciun-misiuni-decembrie-2026",
     "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
     "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
@@ -7716,11 +7801,11 @@
     "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
     "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
     "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
-    "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
-    "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
-    "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026"
+    "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026"
   ],
   "archive_story_ids": [
+    "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
+    "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
     "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
     "valcea-ceata-drumuri-nationale-decembrie-2026",
     "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
