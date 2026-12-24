@@ -1,13 +1,10 @@
 {
- "cand": "2026-12-23T19:41:42+00:00",
- "cost_rulare_usd": 0.3857,
- "cost_luna_usd": 6.6392,
+ "cand": "2026-12-24T05:54:29+00:00",
+ "cost_rulare_usd": 0.2402,
+ "cost_luna_usd": 6.8794,
  "jurnal": [
   "căutare: 0 piste noi",
-  "amânat (verificare anti-robot, încercarea 1): https://vocea-valcii.ro/administratie-2/bazinul-de-la-strandul-ostroveni-a-fost-transformat-in-locuri-de-joaca-pentru-copii-cand-ar-putea-fi-deschis/",
-  "respins la scriere: https://seintamplainvalcea.ro/2026/12/23/politist-din-valcea-declarat-incompatibil-de-ani-a-ocupat-functii-de-conducere-in-sindicat-timp-de-aproape-sase-ani/ — Articolul ar numi un polițist cu statut special, constatat incompatibil de ANI, adică o persoană implicată într-o abatere. Potrivit ghidului, materialele care numesc o persoană acuzată sau cercetată trec obligatoriu pe la redactor și nu se publică automat. Sursa de bază este comunicatul ANI republicat de Agerpres, iar pista din presă vine de la un ziar local (T2). Comunicatul nu spune că raportul ar fi definitiv, deci există riscul pentru prezumția de nevinovăție. Fluxul automat nu publică singur; e necesară verificarea redactorului.",
-  "respins la scriere: https://www.curierul.ro/aventura-in-cercetare-a-valceanului-darius-dobre-continua-si-la-universitatea-bucuresti/ — Sursa este doar un articol din presă (Curierul de Vâlcea, T2), fără document oficial de bază. Ghidul cere ca știrile din presă să fie urmărite până la un comunicat al universității sau al organizatorilor, iar un astfel de document nu a fost furnizat. Articolul privește și persoane private, studenți tineri, numite cu realizările lor. Nu are legătură clară cu Vâlcea în textul disponibil, în afară de titlu, care îl numește pe Darius Dobre „vâlcean”. Trebuie verificat de redactor.",
-  "propus: Roșiile: decizie de încadrare pentru o instalație de stocare a energiei → https://github.com/mihaicismaru-bit/valcea-clar/pull/262",
-  "propus: Râmnicu Vâlcea: anunț public pentru autorizația de mediu a Ereste Star C.M → https://github.com/mihaicismaru-bit/valcea-clar/pull/263"
+  "propus: Râmnicu Vâlcea: programul Winmarkt de Crăciun și Anul Nou → https://github.com/mihaicismaru-bit/valcea-clar/pull/264",
+  "propus: Vâlcea: peste 250 de jandarmi, în misiune de Crăciun, 24–27 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/265"
  ]
 }

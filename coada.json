@@ -7958,7 +7958,16 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a03546a400e2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Pagină de index cu comunicate, nu o știre concretă."
+  }
  },
  {
   "id": "b9c956c9aa33",
@@ -7970,7 +7979,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b9c956c9aa33",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Rezultat nou al meciului CS Vâlcea din Cupa României, din comunicat AGERPRES; publicat anterior doar programul meciului."
+  }
  },
  {
   "id": "861f73c41423",
@@ -7982,7 +8000,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "861f73c41423",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "prioritate": "2",
+   "motiv": "Program util de sărbători pentru Winmarkt Râmnicu Vâlcea; sursă T2, de verificat pe site-ul magazinului."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/264"
  },
  {
   "id": "98c7398ab302",
@@ -7994,7 +8024,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "98c7398ab302",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Activitate de imagine a unui partid (PNL Vâlcea), fără informație utilă pentru cititori."
+  }
  },
  {
   "id": "23bdc8caeaf3",
@@ -8006,7 +8045,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "23bdc8caeaf3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit de linkul AGERPRES b9c956c9aa33, același rezultat al meciului."
+  }
  },
  {
   "id": "2eb044312ea2",
@@ -8018,7 +8066,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2eb044312ea2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Câineni, cutremur slab (magnitudine diferită, dar același seism în nordul județului, 4,6 km adâncime)."
+  }
  },
  {
   "id": "0e4acc8b5f54",
@@ -8030,7 +8087,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T23:44:13+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "0e4acc8b5f54",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "prioritate": "2",
+   "motiv": "Misiuni de ordine publică și restricții de circulație în perioada 24–27 decembrie, util pentru cititori; sursă T2."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/265"
  },
  {
   "id": "531a2dec60c1",
@@ -8042,7 +8111,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T05:53:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "531a2dec60c1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Comunicat de finalizare a unui proiect privat de construcție, fără interes general."
+  }
  },
  {
   "id": "8428e8349aa2",
@@ -8054,7 +8132,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T05:53:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8428e8349aa2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă pe dată, nu un articol."
+  }
  },
  {
   "id": "d7eb041ef66e",
@@ -8066,7 +8153,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T05:53:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d7eb041ef66e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "prioritate": "3",
+   "motiv": "Pastorală religioasă, mesaj către credincioși, fără fapt de știre."
+  }
  },
  {
   "id": "7ec068b0859f",
@@ -8078,6 +8174,15 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T05:53:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7ec068b0859f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "prioritate": "3",
+   "motiv": "Infracțiune aflată doar din presă T2; se așteaptă comunicatul Poliției sau al Parchetului."
+  }
  }
 ]
