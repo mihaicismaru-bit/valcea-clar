@@ -71,6 +71,12 @@ Site-urile de presă (`tier: T2`), din listă sau găsite la căutare, sunt doar
 
 Accidentele cu răniți, infracțiunile, reținerile și decesele aflate doar din presă nu se scriu. Așteaptă comunicatul ISU, al Poliției sau al Parchetului, iar articolul se scrie din el. Excepție: ce afectează mulți oameni chiar azi, cum e un drum blocat, trece pe la redactor.
 
+## 6a. Fără promovare pentru politicieni
+
+Știrile de imagine ale aleșilor și ale politicienilor nu se scriu de rutină: vizite, laude, promisiuni fără termen sau sumă, indignări, inaugurări, cadouri, urări. Regula e aceeași pentru orice partid. Redactorul poate alege rar câte una, dacă are o miză publică.
+
+Când un politician anunță un fapt util, scriem despre fapt: „Taxa pentru căsătorii ajunge la 2.000 de lei”, nu „Primarul X, despre taxa pentru căsătorii”. Numele lui apare o dată, la atribuire, fără citate de efect și fără merit personal. Nu punem portretul lui dacă există o poză cu locul sau lucrarea.
+
 ## 6b. Sport
 
 - Sursa principală pentru sport este **CS Vâlcea 1924 („Lupii Negri”)**, clubul multisport al orașului: pagina oficială de Facebook a clubului și paginile secțiilor (volei, fotbal feminin, judo), listate în `editorial/surse.json`. Pentru handbal, programul SCM Râmnicu Vâlcea.
