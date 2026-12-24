@@ -6849,7 +6849,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "f195a02a189a",
    "e_stire": true,
@@ -6861,7 +6861,8 @@
    "motiv": "Rectificarea bugetului propriu al județului și al Teatrului Anton Pann, hotărâre neutră cu efect financiar public."
   },
   "motiv": "Textul sursei este gol: paginile PDF-ului nu conțin text lizibil, iar din titlul hotărârii nu rezultă sume sau fapte care să poată fi scrise fără a adăuga informații din afara sursei.",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/283"
  },
  {
   "id": "e9e86bad1fc3",
@@ -6986,7 +6987,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "7f60595389c3",
    "e_stire": true,
@@ -6998,7 +6999,8 @@
    "motiv": "Aprobare de proiect tehnic pentru un ambulatoriu nou al Spitalului Județean Vâlcea, util pentru pacienți, fără grabă."
   },
   "motiv": "RuntimeError: sursa are prea puțin text (185 caractere)",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/284"
  },
  {
   "id": "ae92c4b12d4f",
