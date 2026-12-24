@@ -84,6 +84,7 @@ class TestReels(unittest.TestCase):
         la = lambda ora, maxim=4: reels.locuri(datetime(2026, 12, 24, ora - 2, 5, tzinfo=timezone.utc), maxim)
         self.assertEqual([la(8), la(10), la(12), la(16), la(20)], [1, 1, 2, 3, 4])
         self.assertEqual([la(8, 1), la(8, 2), la(12, 2), la(20, 2)], [1, 1, 1, 2])
+        self.assertEqual([la(8, 6), la(12, 6), la(16, 6), la(20, 6)], [2, 3, 5, 6])
 
     def test_proaspata_intai_iar_evenimentul_nu_asteapta_tura(self):
         self.scrie({**articol('incendiu-vechi', 'URGENȚE', 10), 'headline': 'Incendiu la Voicești'})
