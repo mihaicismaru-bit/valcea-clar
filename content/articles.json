@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-23T19:58:33+02:00",
+  "updated_local": "2026-12-24T07:58:25+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Râmnicu Vâlcea: programul Winmarkt de Crăciun și Anul Nou",
+      "dek": "Centrul comercial este închis pe 25 decembrie 2026 și 1 ianuarie 2027. Pe 26 decembrie și 2 ianuarie 2027 este deschis doar parterul, iar pe 24 și 31 decembrie programul este 9:00–18:00.",
+      "paragraphs": [
+        "Winmarkt Râmnicu Vâlcea are program special de sărbători, potrivit Vâlcea 24. Pe 24 și 31 decembrie centrul comercial este deschis între 9:00 și 18:00. Pe 26 decembrie programul este tot 9:00–18:00, dar este deschis doar parterul, iar etajele 1–3 rămân închise.",
+        "Pe 25 decembrie și 1 ianuarie 2027 centrul este închis. Pe 2 ianuarie 2027 programul este 9:00–18:00, din nou doar la parter.",
+        "Programul unui magazin sau serviciu din incintă poate fi diferit de cel al galeriei. Cine merge la un anumit magazin, restaurant, cinematograf sau serviciu poate verifica orarul acelui operator."
+      ],
+      "sources": [
+        {
+          "name": "Vâlcea 24 — Când este deschis Winmarkt Râmnicu Vâlcea de sărbători? Orele pentru fiecare zi",
+          "url": "https://valcea24.ro/post/orar-winmarkt-ramnicu-valcea-craciun-revelion-2026-2027/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000108,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-24T07:58:25+02:00",
+      "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -451,9 +490,9 @@
       "priority": 2000096,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T11:57:31+02:00",
       "image_caption": "Fotografie publicată de Primăria Băile Govora odată cu comunicatul.",
       "image_origin_url": "https://primaria-baile-govora.ro/anunt-fisier/189",
@@ -7610,6 +7649,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
     "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
     "daesti-cadastru-gratuit-contract-decembrie-2026",
     "cainenii-cutremur-slab-decembrie-2026",
@@ -7620,10 +7660,10 @@
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
     "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
     "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
-    "valcea-ceata-drumuri-nationale-decembrie-2026",
-    "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026"
+    "valcea-ceata-drumuri-nationale-decembrie-2026"
   ],
   "archive_story_ids": [
+    "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
     "valcea-masa-calda-elevi-extindere-decembrie-2026",
     "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
