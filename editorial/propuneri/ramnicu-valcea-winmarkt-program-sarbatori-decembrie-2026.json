@@ -1,0 +1,54 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
+  "section": "UTIL",
+  "headline": "Râmnicu Vâlcea: programul Winmarkt de Crăciun și Anul Nou",
+  "dek": "Centrul comercial este închis pe 25 decembrie și 1 ianuarie 2027. Pe 26 decembrie și 2 ianuarie este deschis doar parterul, iar pe 24 și 31 decembrie programul este 9:00–18:00.",
+  "paragraphs": [
+   "Winmarkt Râmnicu Vâlcea are program special de sărbători, potrivit Vâlcea 24. Pe 24 și 31 decembrie centrul comercial este deschis între 9:00 și 18:00. Pe 26 decembrie programul este tot 9:00–18:00, dar este deschis doar parterul.",
+   "Pe 25 decembrie și 1 ianuarie 2027 centrul este închis. Pe 2 ianuarie 2027 programul este tot 9:00–18:00, cu doar parterul deschis.",
+   "Pe 26 decembrie și 2 ianuarie este deschis doar parterul, iar etajele 1–3 rămân închise.",
+   "Programul unui magazin sau serviciu din incintă poate fi diferit de cel al galeriei. Cine merge la un anumit magazin, restaurant, cinematograf sau serviciu poate verifica orarul acelui operator."
+  ],
+  "sources": [
+   {
+    "name": "Vâlcea 24 — Când este deschis Winmarkt Râmnicu Vâlcea de sărbători? Orele pentru fiecare zi",
+    "url": "https://valcea24.ro/post/orar-winmarkt-ramnicu-valcea-craciun-revelion-2026-2027/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Winmarkt Râmnicu Vâlcea este închis pe 25 decembrie și 1 ianuarie 2027. Pe 24 și 31 decembrie programul este 9:00–18:00, iar pe 26 decembrie și 2 ianuarie, tot între 9:00 și 18:00, este deschis doar parterul.",
+  "instagram": "Programul Winmarkt Râmnicu Vâlcea de sărbători: închis pe 25 decembrie și 1 ianuarie 2027. Pe 24 și 31 decembrie centrul e deschis între 9:00 și 18:00. Pe 26 decembrie și 2 ianuarie, tot între 9:00 și 18:00, funcționează doar parterul. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "861f73c41423",
+  "sursa": "valcea24",
+  "sursa_url": "https://valcea24.ro/post/orar-winmarkt-ramnicu-valcea-craciun-revelion-2026-2027/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Pe 26 decembrie și 2 ianuarie este deschis doar parterul, iar etajele 1–3 rămân închise.",
+     "problema": "Informația apare deja în paragraful 1 (26 decembrie) și în paragraful 2 (2 ianuarie); paragraful 3 repetă ce s-a spus. Redundanță care poate fi eliminată prin comasare.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, orele și datele corespund sursei, iar anul 2027 este corect pus la datele din anul următor. Singura observație care cere schimbare este repetiția dintre paragrafe. Sursa este presă (T2), deci articolul trece oricum pe la redactor.}"
+  },
+  "probleme_prima_ciorna": 2,
+  "scris": "2026-12-24T05:54:29+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
