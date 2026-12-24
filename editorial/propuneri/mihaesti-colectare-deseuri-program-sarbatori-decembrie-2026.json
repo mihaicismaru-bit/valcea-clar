@@ -1,0 +1,46 @@
+{
+ "articol": {
+  "id": "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
+  "section": "UTIL",
+  "headline": "Mihăești: nu se colectează gunoiul pe 25 decembrie și 1 ianuarie",
+  "dek": "Colectarea deșeurilor menajere se mută pe 26 decembrie și pe 2 ianuarie 2027, potrivit programului anunțat pentru comuna Mihăești.",
+  "paragraphs": [
+   "În comuna Mihăești, gunoiul menajer nu se colectează vineri, 25 decembrie, și vineri, 1 ianuarie 2027. Colectarea se reia în zilele următoare, potrivit programului special de sărbători.",
+   "Echipele operatorului de salubrizare Environment Care (ECWM Salubrizare Vâlcea) colectează deșeurile sâmbătă, 26 decembrie, conform programului stabilit. Următoarea colectare este sâmbătă, 2 ianuarie 2027.",
+   "Modificările au fost anunțate de Primăria Mihăești și de operator. Cetățenii sunt îndemnați să țină cont de zilele în care se face efectiv colectarea."
+  ],
+  "sources": [
+   {
+    "name": "Eveniment Vâlcean — Program special de colectare a deșeurilor în comuna Mihăești, de Crăciun și de Anul Nou",
+    "url": "https://evenimentvalcean.ro/program-special-de-colectare-a-deseurilor-in-comuna-mihaesti-de-craciun-si-de-anul-nou-environment-care-anunta-modificari-in-calendarul-ridicarii-gunoiului/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "În comuna Mihăești nu se colectează gunoiul vineri, 25 decembrie, și vineri, 1 ianuarie. Ridicarea deșeurilor se face sâmbătă, 26 decembrie, și sâmbătă, 2 ianuarie.",
+  "instagram": "Program special de sărbători pentru colectarea deșeurilor în comuna Mihăești. Vineri, 25 decembrie, și vineri, 1 ianuarie, nu se colectează. Echipele revin sâmbătă, 26 decembrie, și sâmbătă, 2 ianuarie. Link în bio. #valcea #mihaesti"
+ },
+ "redactie": {
+  "element_id": "8e6ac6a3d9ef",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/program-special-de-colectare-a-deseurilor-in-comuna-mihaesti-de-craciun-si-de-anul-nou-environment-care-anunta-modificari-in-calendarul-ridicarii-gunoiului/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Datele, zilele și numele instituțiilor se potrivesc cu sursa. 25 decembrie 2026 și 1 ianuarie 2027 cad vineri, iar 26 decembrie și 2 ianuarie cad sâmbătă. Anul 2027 apare la datele din anul următor, iar cel curent lipsește. Articolul nu are persoane private, senzaționalism sau politicieni. Faptul că sursa e din presă nu e o problemă de text."
+  },
+  "probleme_prima_ciorna": 0,
+  "scris": "2026-12-24T13:54:57+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
