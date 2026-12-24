@@ -1,0 +1,66 @@
+{
+ "articol": {
+  "id": "valcea-ambulatoriu-spitalul-judetean-blocuri-operatorii-decembrie-2026",
+  "section": "SĂNĂTATE",
+  "headline": "Spitalul Județean Vâlcea: noul ambulatoriu, cu nouă săli de operație, spune șeful CJ",
+  "dek": "Ambulatoriul, o investiție de peste 4 milioane de euro cu fonduri europene, va fi prezentat la începutul lui februarie 2027, a anunțat șeful CJ Vâlcea.",
+  "paragraphs": [
+   "Noul ambulatoriu al Spitalului Județean de Urgență Vâlcea va avea două blocuri operatorii și nouă săli de operație. Investiția depășește 4 milioane de euro și este făcută cu fonduri europene, potrivit lui Constantin Rădulescu, președintele Consiliului Județean Vâlcea, citat de Eveniment Vâlcean.",
+   "Șeful CJ Vâlcea a vorbit despre proiect la conferința de presă de marți, 22 decembrie. El a spus că ambulatoriul „intră în linie dreaptă” și că va fi prezentat la începutul lui februarie 2027.",
+   "Tot la conferința de presă, Rădulescu a anunțat că la sfârșitul lui ianuarie 2027 va avea loc prezentarea redeschiderii secției „Spitalul Vechi” a Spitalului Județean. Potrivit lui, lucrările la Maternitate au început, iar ulterior vor începe și cele pentru ambulatoriul din curtea acesteia.",
+   "Pentru clădirea destinată serviciilor de paliație a fost desemnat câștigătorul licitației, a precizat președintele CJ Vâlcea. Potrivit lui, aici vor ajunge pacienți cu afecțiuni în stadiu terminal."
+  ],
+  "sources": [
+   {
+    "name": "Eveniment Vâlcean — articolul din 23 decembrie despre investițiile în sănătatea vâlceană",
+    "url": "https://evenimentvalcean.ro/investitii-importante-in-sanatatea-valceana-noul-ambulatoriu-al-spitalului-judetean-va-avea-doua-blocuri-operatorii-si-noua-sali-de-operatie/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Noul ambulatoriu al Spitalului Județean de Urgență Vâlcea va avea două blocuri operatorii și nouă săli de operație, spune președintele CJ Vâlcea. Investiția, de peste 4 milioane de euro, ar urma să fie prezentată la începutul lui februarie 2027.",
+  "instagram": "Noul ambulatoriu al Spitalului Județean Vâlcea va avea două blocuri operatorii și nouă săli de operație, spune președintele CJ Vâlcea. Investiția, de peste 4 milioane de euro, e făcută cu fonduri europene. Prezentarea e anunțată pentru începutul lui februarie 2027. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "0b3b66e937b3",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/investitii-importante-in-sanatatea-valceana-noul-ambulatoriu-al-spitalului-judetean-va-avea-doua-blocuri-operatorii-si-noua-sali-de-operatie/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Noul ambulatoriu al Spitalului Județean de Urgență Vâlcea va avea două blocuri operatorii și nouă săli de operație.",
+     "problema": "Paragraful de deschidere prezintă ca fapt dotările viitoare ale ambulatoriului, deși le știm doar din declarația președintelui CJ. Atribuirea apare abia în propoziția următoare, iar ghidul cere ca afirmațiile și promisiunile să aibă autorul în aceeași propoziție.",
+     "fel": "atribuire",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Investiția depășește 4 milioane de euro și este făcută cu fonduri europene",
+     "problema": "Cifra și sursa finanțării sunt date ca fapt în prima parte a propoziției. Atribuirea către Rădulescu apare doar la final, iar în sursă formularea este „peste 4 milioane de euro”, afirmată de președintele CJ.",
+     "fel": "atribuire",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul respectă în mare sursa. Două afirmații din primul paragraf (dotările și costul ambulatoriului) apar ca fapt, iar atribuirea vine abia la final sau în propoziția următoare. Subiectul privește un oficial ales, iar sursa e doar presă (T2), deci trece pe la redactor.}"
+  },
+  "probleme_prima_ciorna": 5,
+  "scris": "2026-12-24T09:54:45+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Constantin Rădulescu",
+    "functie": "președintele Consiliului Județean Vâlcea",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
