@@ -7733,7 +7733,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T13:53:53+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "ig-0cdc8eee65",
    "e_stire": true,
@@ -7743,7 +7743,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Declarațiile antrenorului după victoria cu Rapid, din postarea clubului sportiv, cu informație sportivă nouă."
-  }
+  },
+  "motiv": "Postarea este doar o prezentare a unui interviu video cu antrenorul și o urare de sărbători. Textul nu conține scorul, data sau alte fapte noi despre victoria cu Rapid, returul din Cupă sau obiectivele echipei. Declarațiile sunt doar în video, iar textul sursei nu permite o știre fără a adăuga informații."
  },
  {
   "id": "484d7357db6d",
@@ -8441,7 +8442,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T17:55:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-e4965cd484",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători a sportivelor, fără informație nouă și utilă; ghidul exclude urările și postările de imagine."
+  }
  },
  {
   "id": "ig-0942588940",
@@ -8454,6 +8465,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T17:55:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-0942588940",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători a sportivelor, fără informație nouă și utilă; ghidul exclude urările și postările de imagine."
+  }
  }
 ]
