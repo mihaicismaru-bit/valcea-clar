@@ -1,109 +1,5 @@
 [
  {
-  "id": "2688be7e1d0b",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/jazzy-christmas-elena-gatcin-andrei-railean-marian-ganescu-cristi-zaval/",
-  "text": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2688be7e1d0b",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Listare de concert din agendă, fără sursă oficială; tratată ca reclamă culturală."
-  }
- },
- {
-  "id": "ccbc3933bec4",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/20/sapte-permise-retinute-intr-o-singura-zi-pe-transalpina-politistii-valceni-continua-controalele/",
-  "text": "Șapte permise reținute într-o singură zi pe Transalpina. Polițiștii vâlceni continuă controalele",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "ccbc3933bec4",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Controale ale polițiștilor pe Transalpina, fapt local util; sursă T2, trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/199"
- },
- {
-  "id": "e0d9d6dfec62",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/20/acum-incendiu-puternic-la-nicolae-balcescu-o-locuinta-si-mai-multe-anexe-cuprinse-de-flacari/",
-  "text": "ACUM – Incendiu puternic la Nicolae Bălcescu. O locuință și mai multe anexe, cuprinse de flăcări",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "e0d9d6dfec62",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "2",
-   "motiv": "Incendiu la o locuință din Nicolae Bălcescu, eveniment distinct de cele publicate; trece pe la redactor din cauza sursei T2."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/197"
- },
- {
-  "id": "25c8506760b5",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/20/foto-incendiu-intr-un-apartament-din-ramnicu-valcea-pe-aleea-panselutelor-mobilizare-de-forte-a-pompierilor/",
-  "text": "FOTO – Incendiu într-un apartament din Râmnicu Vâlcea, pe Aleea Panseluțelor. Mobilizare de forțe a pompierilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "25c8506760b5",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "2",
-   "motiv": "Incendiu într-un apartament din Râmnicu Vâlcea, eveniment distinct de cele publicate; sursă T2, trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/198"
- },
- {
-  "id": "b8e3567fd9d9",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/20/foto-daruri-de-sarbatori-pentru-familiile-nevoiase-din-cernisoara-oferite-de-politisti-si-silvicultori/",
-  "text": "FOTO – Daruri de sărbători pentru familiile nevoiașe din Cernișoara, oferite de polițiști și silvicultori",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "b8e3567fd9d9",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Daruri de sărbători pentru familii din Cernișoara, eveniment distinct de Hora de Sărbători; sursă T2, util dar fără grabă."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/200"
- },
- {
   "id": "5c21e380b33a",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8476,5 +8372,65 @@
    "prioritate": "3",
    "motiv": "Urare de sărbători a sportivelor, fără informație nouă și utilă; ghidul exclude urările și postările de imagine."
   }
+ },
+ {
+  "id": "10005324d0d2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/25/placa-din-bronz-furata-din-parcul-zavoi-la-doar-trei-zile-de-la-montare/",
+  "text": "Placă din bronz, furată din Parcul Zăvoi la doar trei zile de la montare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T18:44:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "50dad124653c",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/ramnicu-valcea-nu-majoreaza-impozitele-pe-case-terenuri-si-masini-in-2027-ce-spune-mircia-gutau-despre-taxe/",
+  "text": "Râmnicu Vâlcea nu majorează impozitele pe case, terenuri și mașini în 2027. Ce spune Mircia Gutău despre taxe",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T18:44:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e121162ddc45",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/proiectul-mirajul-muntelui-depus-la-comisia-europeana-si-la-guvern-constantin-radulescu-anunta-investitii-strategice/",
+  "text": "Proiectul „Mirajul Muntelui”, depus la Comisia Europeană și la Guvern. Constantin Rădulescu anunță investiții strategice",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T18:44:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7fe993302172",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/portofel-pierdut-intr-un-mall-din-valcea-pe-22-decembrie-o-tanara-face-apel-la-cei-care-l-ar-fi-luat-ce-risca-daca-nu-il-returneaza/",
+  "text": "Portofel pierdut într-un mall din Vâlcea, pe 22 decembrie. O tânără face apel la cei care l-ar fi luat. Ce riscă dacă nu îl returnează?",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T18:44:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "bc661a51892e",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-politistii-din-valcea-controale-la-comerciantii-de-articole-pirotehnice-minorii-in-atentia-oamenilor-legii/",
+  "text": "FOTO: Polițiștii din Vâlcea, controale la comercianții de articole pirotehnice. Minorii, în atenția oamenilor legii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T18:44:06+00:00",
+  "stare": "nou"
  }
 ]
