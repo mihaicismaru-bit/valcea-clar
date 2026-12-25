@@ -1,25 +1,5 @@
 [
  {
-  "id": "124646876bce",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/redswing-trio-have-yourself-a-merry-little-christmas/",
-  "text": "RedSwing Trio “Have yourself a merry little Christmas”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "124646876bce",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
-  }
- },
- {
   "id": "ba0ff8675c25",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8329,6 +8309,19 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T23:28:44+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-ba7ea48bfd",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
+  "url": "https://www.instagram.com/p/DhWcN4EILwL/",
+  "text": "✨ Familia SCM Râmnicu Vâlcea vă urează tuturor, suporteri, vâlceni, parteneri, sponsori și iubitori ai handbalului, un Crăciun fericit și sărbători cu sănătate, bucurii și momente frumoase alături de cei dragi! 🎄❤️ Sărbători fericite! 🎅 #teamValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-25\n\n✨ Familia SCM Râmnicu Vâlcea vă urează tuturor, suporteri, vâlceni, parteneri, sponsori și iubitori ai handbalului, un Crăciun fericit și sărbători cu sănătate, bucurii și momente frumoase alături de cei dragi! 🎄❤️\n\nSărbători fericite! 🎅\n\n#teamValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-25T05:54:27+00:00",
   "stare": "nou"
  }
 ]
