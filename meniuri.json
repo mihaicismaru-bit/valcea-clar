@@ -1,6 +1,18 @@
 {
- "actualizat": "2026-12-25T10:56+02:00",
- "postari": [],
+ "actualizat": "2026-12-25T11:16+02:00",
+ "postari": [
+  {
+   "local": "zadis-pizza-pasta-ramnicu-valcea",
+   "nume": "Zadis Pizza & Pasta",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-25T11:12+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "🎄 Echipa Zadis Pizza & Pasta vă urează un Crăciun fericit, plin de bucurie, liniște și momente frumoase alături de cei dragi! Vă mulțumim că ne sunteți alături! ❤",
+   "url": "https://www.instagram.com/p/DhXbUPDgwuU/",
+   "sursa": "Instagram"
+  }
+ ],
  "confirmari": {
   "bean-belt-bistro-ramnicu-valcea": "2026-12-25",
   "gallo-nero-ramnicu-valcea": "2026-12-25",
