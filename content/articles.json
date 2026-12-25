@@ -1,9 +1,71 @@
 {
-  "updated_local": "2026-12-25T11:59:43+02:00",
+  "updated_local": "2026-12-25T13:33:22+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-urare-craciun-fericit-decembrie-2026",
+      "section": "COMUNITATE",
+      "headline": "Crăciun fericit, Vâlcea: urarea redacției Vâlcea Clar",
+      "dek": "Vă dorim sărbători cu sănătate, liniște și oameni dragi aproape. Pentru a doua zi de Crăciun, am strâns și câteva informații utile.",
+      "paragraphs": [
+        "Redacția Vâlcea Clar vă urează Crăciun fericit. Vă dorim sănătate în fiecare casă, liniște și oameni dragi la masă.",
+        "Un gând bun merge către cei care lucrează astăzi: medici și asistenți, pompieri, polițiști, jandarmi, șoferi și toți ceilalți care țin județul în mișcare. Ne gândim și la vâlcenii care petrec sărbătorile departe de casă.",
+        "Pentru sâmbătă, 26 decembrie: parterul Winmarkt din Râmnicu Vâlcea este deschis între 9:00 și 18:00, potrivit Vâlcea 24. Pe DN7 Valea Oltului, camioanele de peste 7,5 tone au restricții între 6:00 și 22:00, potrivit CNAIR, citată de Alba24. În Mihăești se colectează gunoiul menajer, scrie Eveniment Vâlcean.",
+        "Dacă aveți bradul împodobit, ISU Vâlcea recomandă ca instalația să nu rămână aprinsă noaptea sau când nu e nimeni în cameră. Pentru orice urgență, numărul este 112.",
+        "Vă mulțumim că ne citiți. Ne puteți scrie la redactie@valceaclar.ro. La mulți ani!"
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — Recomandările pompierilor vâlceni pentru un Crăciun în siguranță",
+          "url": "https://isuvl.igsu.ro/stiri-locale/recomandarile-pompierilor-valceni-pentru-un-craciun-in-siguranta:-cum-prevenim-incendiile-generate-de-bradul-impodobit-907",
+          "tier": "T1"
+        },
+        {
+          "name": "Vâlcea 24 — Când este deschis Winmarkt Râmnicu Vâlcea de sărbători? Orele pentru fiecare zi",
+          "url": "https://valcea24.ro/post/orar-winmarkt-ramnicu-valcea-craciun-revelion-2026-2027/",
+          "tier": "T2"
+        },
+        {
+          "name": "Alba24 — Restricții de circulație pe Valea Oltului pentru camioane în perioada 24–26 decembrie (cu informații transmise de CNAIR)",
+          "url": "https://alba24.ro/restrictii-de-circulatie-pe-valea-oltului-pentru-camioane-in-perioada-24-26-decembrie-de-craciun-2026-ce-trebuie-sa-stie-soferii-1173993.html",
+          "tier": "T2"
+        },
+        {
+          "name": "Eveniment Vâlcean — Program special de colectare a deșeurilor în comuna Mihăești, de Crăciun și de Anul Nou",
+          "url": "https://evenimentvalcean.ro/program-special-de-colectare-a-deseurilor-in-comuna-mihaesti-de-craciun-si-de-anul-nou-environment-care-anunta-modificari-in-calendarul-ridicarii-gunoiului/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-valcea-urare-craciun-fericit-decembrie-2026.jpg",
+      "foto": {
+        "fisier": "editorial/foto/targ-craciun-pasaj-centru-2026-12.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "",
+        "legenda": "Luminile de Crăciun din centrul municipiului Râmnicu Vâlcea, decembrie 2026."
+      },
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000124,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-urare-craciun-fericit-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-25T13:33:22+02:00",
+      "image_caption": "Luminile de Crăciun din centrul municipiului Râmnicu Vâlcea, decembrie 2026.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/targ-craciun-pasaj-centru-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/targ-craciun-pasaj-centru-2026-12.jpg",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/recomandarile-pompierilor-valceni-pentru-un-craciun-in-siguranta:-cum-prevenim-incendiile-generate-de-bradul-impodobit-907",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-urare-craciun-fericit-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
       "section": "EDUCAȚIE",
@@ -485,9 +547,9 @@
       "priority": 2000112,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-24T11:03:27+02:00"
     },
     {
@@ -8216,6 +8278,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-urare-craciun-fericit-decembrie-2026",
     "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
     "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
     "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
@@ -8226,10 +8289,10 @@
     "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
     "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
     "judetul-valcea-taxe-constructii-2027-decembrie-2026",
-    "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
-    "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026"
+    "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026"
   ],
   "archive_story_ids": [
+    "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
     "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
     "valcea-jandarmi-craciun-misiuni-decembrie-2026",
     "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
