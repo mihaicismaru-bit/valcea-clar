@@ -59,6 +59,37 @@ class TestReels(unittest.TestCase):
               'z': {'publicat': '2026-12-10T12:00:00+00:00'}}
         self.assertEqual(reels.facute_azi(ev, acum), 2)  # 22:30 UTC = 00:30 pe 11 în România
 
+    def test_aceeasi_fotografie_trece_la_stirea_urmatoare(self):
+        self.cfg.write_text('{"activ": true, "max_pe_zi": 4}', encoding='utf-8')
+        self.scrie(articol('a-repetata', 'URGENȚE'))
+        self.scrie(articol('b-noua'))
+        acum = datetime.now(timezone.utc)
+        poze = {'a-repetata': (b'poza1', {}), 'b-noua': (b'poza2', {})}
+        ev = {'vechi': {'publicat': (acum - timedelta(hours=5)).isoformat(),
+                        'foto': reels.hashlib.sha1(b'poza1').hexdigest()}}
+        (self.stare / 'reels.json').write_text(json.dumps(ev), encoding='utf-8')
+
+        def randeaza(art, foto, cale):
+            cale.write_bytes(b'video')
+            return {'durata': 10}
+        with mock.patch.dict(sys.modules, {'reels_video': mock.Mock(randeaza=randeaza)}), \
+                mock.patch.object(reels, 'foto_reala', side_effect=lambda art: poze[art['id']]), \
+                mock.patch.object(reels, 'locuri', return_value=4), \
+                mock.patch.object(social, 'pagina_live', return_value=True), \
+                mock.patch.object(social, 'deschide_pagina', return_value=({'id': 'P'}, 't')), \
+                mock.patch.object(reels, 'reel_facebook', return_value='fb1') as fb:
+            reels.posteaza(self.stare, 'tok', self.stare / 'v')
+        self.assertEqual(fb.call_args.args[3]['id'], 'b-noua')
+        dupa = json.loads((self.stare / 'reels.json').read_text(encoding='utf-8'))
+        self.assertTrue(dupa['a-repetata']['foto_repetata'])
+        self.assertIn('foto', dupa['b-noua'])
+        self.assertEqual(reels.candidati(dupa, acum), [])  # nu mai pornește degeaba pauza de 40 de minute
+
+    def test_fotografia_veche_se_poate_refolosi(self):
+        acum = datetime.now(timezone.utc)
+        ev = {'v': {'publicat': (acum - timedelta(hours=49)).isoformat(), 'foto': 'x'}}
+        self.assertEqual(reels.foto_recente(ev, acum), set())
+
     def test_noaptea_nu_publica(self):
         self.cfg.write_text('{"activ": true}', encoding='utf-8')
         self.scrie(articol('a'))

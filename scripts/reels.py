@@ -15,6 +15,8 @@ Reguli:
 - întâi știrile din ultimele 3 ore, apoi după
   interes (evenimentele concrete întâi, bilanțurile la urmă), secțiune (urgențe și
   siguranță întâi) și apoi cele mai noi;
+- nu aceeași fotografie ca într-un Reel din ultimele ORE_FOTO_DIFERITA ore: pe 25 decembrie 2026,
+  al doilea Reel cu aceeași poză, la 45 de minute, a rămas la 1–3 vizualizări pe Facebook (primul: 687);
 - nimic noaptea (23–7), ca știrile vechi să nu consume locurile zilei la o oră fără public;
 - nimic dacă editorial/reels.json are "activ": false sau există sync/pauza.
 
@@ -24,6 +26,7 @@ urcă direct la Meta (încărcare reluabilă), deci nu trebuie găzduit nicăier
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -47,10 +50,12 @@ ORA_RO = ZoneInfo('Europe/Bucharest')
 MAX_VECHIME_ORE = 24
 ORE_PROASPATA = 3  # seria se numește „Ce s-a întâmplat azi”: știrile de acum au întâietate
 MAX_INCERCARI = 2
+ORE_FOTO_DIFERITA = 48
 PAUZA_MINUTE = 40  # între două Reels; aceeași valoare în reels-urmatorul.yml
-ORDINE_SECTIUNI = ['URGENȚE', 'SIGURANȚĂ', 'ADMINISTRAȚIE', 'BANI PUBLICI', 'MOBILITATE', 'SĂNĂTATE',
+# Sănătatea și sportul au urcat pe 25 decembrie 2026: știrile cu cele mai multe vizualizări pe Facebook.
+ORDINE_SECTIUNI = ['URGENȚE', 'SIGURANȚĂ', 'SĂNĂTATE', 'SPORT', 'ADMINISTRAȚIE', 'BANI PUBLICI', 'MOBILITATE',
                    'UTIL', 'EDUCAȚIE', 'ENERGIE', 'MEDIU', 'ECONOMIE', 'LOCURI DE MUNCĂ', 'COMUNITATE',
-                   'EVENIMENTE', 'CULTURĂ', 'SPORT']
+                   'EVENIMENTE', 'CULTURĂ']
 
 
 # Ce a mers în decembrie 2026: evenimentele concrete (incendii, accidente, agresiuni)
@@ -160,7 +165,7 @@ def candidati(evidenta: dict, acum: datetime) -> list[dict]:
     for f in sorted(social.SOCIAL.glob('*.json')):
         art = json.loads(f.read_text(encoding='utf-8'))
         e = evidenta.get(art['id'], {})
-        if e.get('publicat') or e.get('fara_foto') or e.get('incercari', 0) >= MAX_INCERCARI:
+        if e.get('publicat') or e.get('fara_foto') or e.get('foto_repetata') or e.get('incercari', 0) >= MAX_INCERCARI:
             continue
         if acum - datetime.fromisoformat(art['published']) > timedelta(hours=MAX_VECHIME_ORE):
             continue
@@ -254,16 +259,29 @@ def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=
 
 # ---------------------------------------------------------------- rulare
 
-def fa_video(art: dict, iesire: Path, foto=None) -> tuple[Path, dict] | None:
+class FotoRepetata(Exception):
+    """Fotografia a apărut deja într-un Reel recent."""
+
+
+def foto_recente(evidenta: dict, acum: datetime) -> set[str]:
+    limita = acum - timedelta(hours=ORE_FOTO_DIFERITA)
+    return {e['foto'] for e in evidenta.values()
+            if e.get('foto') and e.get('publicat') and datetime.fromisoformat(e['publicat']) > limita}
+
+
+def fa_video(art: dict, iesire: Path, foto=None, evitate: set[str] = frozenset()) -> tuple[Path, dict] | None:
     import reels_video
     foto = foto or foto_reala(art)
     if not foto:
         return None
+    amprenta = hashlib.sha1(foto[0]).hexdigest()
+    if amprenta in evitate:
+        raise FotoRepetata(art['id'])
     iesire.mkdir(parents=True, exist_ok=True)
     cale = iesire / f'{art["id"]}.mp4'
     info = reels_video.randeaza(art, foto, cale)
     print(f'Video: {cale.name}, {info["durata"]} s, {cale.stat().st_size // 1024} KB, {foto[1].get("credit")}')
-    return cale, foto[1]
+    return cale, {**foto[1], 'amprenta': amprenta}
 
 
 def proba(art_id: str, iesire: Path) -> int:
@@ -306,7 +324,12 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         if not social.pagina_live(art['url']):
             print(f'Încă nu e pe site: {art["url"]}')
             continue
-        facut = fa_video(art, iesire)
+        try:
+            facut = fa_video(art, iesire, evitate=set() if fortat else foto_recente(evidenta, acum))
+        except FotoRepetata:
+            e['foto_repetata'] = True  # știrea expiră înainte de ORE_FOTO_DIFERITA, deci nu mai revine
+            print(f'Aceeași fotografie ca într-un Reel recent, sar peste: {art["id"]}')
+            continue
         if not facut:
             e['fara_foto'] = True
             print(f'Fără fotografie reală, sar peste: {art["id"]}')
@@ -325,6 +348,8 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
                 e['instagram'] = reel_instagram(ig_id, token, video, art, credit)
                 print(f'Reel Instagram: {art["headline"]}')
             e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+            if meta.get('amprenta'):
+                e['foto'] = meta['amprenta']
             e.pop('eroare', None)
         except Exception as err:
             e['eroare'] = str(err)[:200]
