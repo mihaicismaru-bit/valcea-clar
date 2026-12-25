@@ -6889,7 +6889,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "7f91a28b4390",
    "e_stire": true,
@@ -6901,7 +6901,8 @@
    "motiv": "Rețeaua școlară de învățământ special pentru anul 2027–2028, utilă pentru familiile copiilor cu nevoi speciale."
   },
   "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/290"
  },
  {
   "id": "c8bbcd0628d4",
@@ -6913,7 +6914,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "c8bbcd0628d4",
    "e_stire": true,
@@ -6925,7 +6926,8 @@
    "motiv": "Modificarea rețelei școlare de învățământ special pentru anul 2026–2027, utilă pentru părinții elevilor afectați."
   },
   "motiv": "RuntimeError: sursa are prea puțin text (37 caractere)",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/291"
  },
  {
   "id": "ed2d9a7d4112",
@@ -8337,7 +8339,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3d61125bbfdb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Relatează un cutremur la nivel național, nu unul din județ, și pare să acopere același eveniment ca titlul deja publicat despre cutremurul slab de la Câineni. Sursă T2."
+  }
  },
  {
   "id": "cf30bc945b46",
@@ -8349,7 +8361,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cf30bc945b46",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Miezul este o donație de cadouri făcută de Costel Crăciun, o persoană cu imagine publică, fără fapt util concret pentru cititori. Promovare, nu știre. Sursă T2."
+  }
  },
  {
   "id": "88f2a3b9dd1c",
@@ -8361,7 +8383,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "88f2a3b9dd1c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Felicitare pentru o elevă premiată la un festival, fără un fapt util pentru cititori și fără miză publică. Sursă T2."
+  }
  },
  {
   "id": "ig-6995cfc55d",
@@ -8374,6 +8406,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T09:54:05+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-6995cfc55d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de sărbători al sportivelor de pe Instagram: urare, nu știre, conform regulilor pentru postările din social media. Sursă T2."
+  }
  }
 ]

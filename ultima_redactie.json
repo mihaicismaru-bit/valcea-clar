@@ -1,10 +1,10 @@
 {
- "cand": "2026-12-25T05:55:23+00:00",
- "cost_rulare_usd": 0.5025,
- "cost_luna_usd": 9.4341,
+ "cand": "2026-12-25T09:55:02+00:00",
+ "cost_rulare_usd": 0.274,
+ "cost_luna_usd": 9.7081,
  "jurnal": [
-  "căutare: 1 piste noi",
-  "propus: Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei → https://github.com/mihaicismaru-bit/valcea-clar/pull/286",
-  "propus: Județul Vâlcea: proiectul regional de apă și apă uzată, cu indicatori revizuiți → https://github.com/mihaicismaru-bit/valcea-clar/pull/287"
+  "căutare: 0 piste noi",
+  "propus: Vâlcea: patru unități de învățământ special în rețeaua școlară 2027-2028 → https://github.com/mihaicismaru-bit/valcea-clar/pull/290",
+  "propus: Școala primară „Licurici” intră în rețeaua școlară de învățământ special din Vâlcea → https://github.com/mihaicismaru-bit/valcea-clar/pull/291"
  ]
 }
