@@ -6852,7 +6852,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "ae92c4b12d4f",
    "e_stire": true,
@@ -6864,7 +6864,8 @@
    "motiv": "Actualizare a indicatorilor și devizului pentru sursa alternativă de apă Brădișor, relevantă pentru alimentarea cu apă a zonei."
   },
   "motiv": "RuntimeError: sursa are prea puțin text (63 caractere)",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/286"
  },
  {
   "id": "50cc5f614003",
@@ -6876,7 +6877,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "50cc5f614003",
    "e_stire": true,
@@ -6888,7 +6889,8 @@
    "motiv": "Modificarea anexelor studiului de fezabilitate pentru proiectul regional de apă și apă uzată, cu impact pe termen lung pentru locuitori."
   },
   "motiv": "RuntimeError: sursa are prea puțin text (157 caractere)",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/287"
  },
  {
   "id": "3acbcec3fe4f",
@@ -8228,7 +8230,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T23:28:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "38e89ea14dfb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători a Colegiului Farmaciștilor, fără informație nouă sau utilă pentru cititori."
+  }
  },
  {
   "id": "435c112364d0",
@@ -8240,7 +8252,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T23:28:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "435c112364d0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Titlu vag, fără subiect clar; nu indică o știre sau un anunț util."
+  }
  },
  {
   "id": "3d821f7088e2",
@@ -8252,7 +8274,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T23:28:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3d821f7088e2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de categorie („Administrativ”), nu un articol."
+  }
  },
  {
   "id": "ce32267b9478",
@@ -8264,7 +8296,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T23:28:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ce32267b9478",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rezumat statistic al intervențiilor SMURD, fără informație concretă care să ceară acțiune din partea cititorilor; sursă T2 neînscrisă pe lista albă."
+  }
  },
  {
   "id": "ig-2fa9766b90",
@@ -8277,12 +8319,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T23:28:44+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-2fa9766b90.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhWEKrxK4T9/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-2fa9766b90",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Felicitare de Crăciun a clubului, nu e știre."
   }
  },
  {
@@ -8296,7 +8348,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T23:28:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-12cbc688cf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Felicitare de Crăciun a clubului de handbal, nu e știre."
+  }
  },
  {
   "id": "ig-da1806c22b",
@@ -8309,7 +8371,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-24T23:28:44+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-da1806c22b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de sărbători al sportivelor, nu e știre utilă."
+  }
  },
  {
   "id": "ig-ba7ea48bfd",
@@ -8322,6 +8394,38 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T05:54:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-ba7ea48bfd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Felicitare de Crăciun duplicată, nu e știre."
+  }
+ },
+ {
+  "id": "9a0684651357",
+  "sursa": "cautare",
+  "sursa_nume": "ziarobiectiv.ro",
+  "url": "https://ziarobiectiv.ro/restrictii-de-circulatie-pe-dn7-intre-pitesti-si-sibiu-de-craciun-cnair-anunta-interdictii-timp-de-trei-zile/",
+  "text": "Restricții de circulație pe DN7, între Pitești și Sibiu, de Crăciun! CNAIR anunță interdicții timp de trei zile!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T05:55:23+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "9a0684651357",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: Vâlcea: restricții pentru camioane între 24 și 26 decembrie (DN7 Valea Oltului)"
+  }
  }
 ]

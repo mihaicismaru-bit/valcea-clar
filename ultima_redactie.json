@@ -1,10 +1,10 @@
 {
- "cand": "2026-12-24T19:38:59+00:00",
- "cost_rulare_usd": 0.7108,
- "cost_luna_usd": 8.9316,
+ "cand": "2026-12-25T05:55:23+00:00",
+ "cost_rulare_usd": 0.5025,
+ "cost_luna_usd": 9.4341,
  "jurnal": [
-  "căutare: 0 piste noi",
-  "propus: Județul Vâlcea: bugetul pe 2026 crește cu 1,4 milioane de lei, din sume pentru instituții de spectacole → https://github.com/mihaicismaru-bit/valcea-clar/pull/283",
-  "propus: Râmnicu Vâlcea: proiectul tehnic al ambulatoriului Spitalului Județean, aprobat → https://github.com/mihaicismaru-bit/valcea-clar/pull/284"
+  "căutare: 1 piste noi",
+  "propus: Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei → https://github.com/mihaicismaru-bit/valcea-clar/pull/286",
+  "propus: Județul Vâlcea: proiectul regional de apă și apă uzată, cu indicatori revizuiți → https://github.com/mihaicismaru-bit/valcea-clar/pull/287"
  ]
 }
