@@ -14,7 +14,7 @@
   "sources": [
    {
     "name": "Primăria Bărbătești — anunțul nr. 8598 din 22 decembrie 2026 (post asistent medical generalist)",
-    "url": "https://primariabarbatesti.ro/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF",
+    "url": "https://primariabarbatesti.ro/upload/anunturi/Anunt%20nr.%208598%20din%2022.12.2026%20-%20post%20asistent%20medical%20generalist.PDF",
     "tier": "T1"
    }
   ],
@@ -28,7 +28,7 @@
  "redactie": {
   "element_id": "4be5dccc9d54",
   "sursa": "comuna-barbatesti",
-  "sursa_url": "https://primariabarbatesti.ro/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF",
+  "sursa_url": "https://primariabarbatesti.ro/upload/anunturi/Anunt%20nr.%208598%20din%2022.12.2026%20-%20post%20asistent%20medical%20generalist.PDF",
   "tier": "T1",
   "whitelist": true,
   "risc": "serviciu",
