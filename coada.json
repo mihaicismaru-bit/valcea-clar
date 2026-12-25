@@ -1,85 +1,5 @@
 [
  {
-  "id": "2a6884d03ab6",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/taraf-de-caliu-fane-dumitrache-taraf-dubluconcert-la-beraria-h/",
-  "text": "Taraf de Caliu + Fane Dumitrache & Taraf | #DubluConcert la Berăria H",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2a6884d03ab6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
-  }
- },
- {
-  "id": "88e1d2be0d87",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/concert-funhouse-i-intrare-libera/",
-  "text": "Concert Funhouse I Intrare liberă",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "88e1d2be0d87",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concert din agendă, promovare; nu e știre, iar tema concertului cu intrare liberă e deja acoperită în titluri."
-  }
- },
- {
-  "id": "8f0a3c60f4f0",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/simion-bogdan-mihai-3/",
-  "text": "Simion Bogdan Mihai",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8f0a3c60f4f0",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol din agendă, nu e știre."
-  }
- },
- {
-  "id": "592af669d326",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/adrian-norocel/",
-  "text": "Adrian Norocel",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "592af669d326",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de spectacol din agendă, nu e știre."
-  }
- },
- {
   "id": "8f40b73d551a",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8417,5 +8337,61 @@
    "prioritate": "3",
    "motiv": "Mesaj de sărbători al sportivelor de pe Instagram: urare, nu știre, conform regulilor pentru postările din social media. Sursă T2."
   }
+ },
+ {
+  "id": "075af28c0a2d",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/valcenii-vor-plati-mai-mult-pentru-energia-electrica-de-la-1-ianuarie-2027-cat-creste-factura/",
+  "text": "Vâlcenii vor plăti mai mult pentru energia electrică de la 1 ianuarie 2027. Cât crește factura",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T11:32:35+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "28c651da4e61",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/giulia-fetita-din-lungesti-care-lupta-in-fiecare-zi-pentru-o-sansa-la-o-viata-mai-buna-are-nevoie-de-ajutorul-nostru/",
+  "text": "Giulia, fetița din Lungești care luptă în fiecare zi pentru o șansă la o viață mai bună. Are nevoie de ajutorul nostru!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T11:32:35+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-43fbc5a6b7",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/p/DhXlcaHlonO/",
+  "text": "Anul acesta, Moș Crăciun a trecut și pe la Sala Traian. Se pare că n-a uitat pe nimeni. 🎅🐺 Crăciun fericit! 🖤🤍 #CSValcea1924 #LupiiNegri #CraciunFericit #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-25\n\nAnul acesta, Moș Crăciun a trecut și pe la Sala Traian. Se pare că n-a uitat pe nimeni. 🎅🐺\n\nCrăciun fericit! 🖤🤍\n\n#CSValcea1924 #LupiiNegri #CraciunFericit #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-25T11:33:06+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-43fbc5a6b7.jpg",
+   "credit": "CS Vâlcea 1924",
+   "sursa": "https://www.instagram.com/p/DhXlcaHlonO/",
+   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  }
+ },
+ {
+  "id": "ig-c90e640a54",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
+  "url": "https://www.instagram.com/reel/DhXi4U5ojU6/",
+  "text": "🎄 Mesajul de sărbători al sportivelor Emilie Arntzen și Ștefania Stoica 🎅🏻 Crăciun fericit, tuturor! #teamValcea #powerGirls",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-25\n\n🎄 Mesajul de sărbători al sportivelor Emilie Arntzen și Ștefania Stoica\n🎅🏻 Crăciun fericit, tuturor!\n\n#teamValcea #powerGirls\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-25T11:33:06+00:00",
+  "stare": "nou"
  }
 ]
