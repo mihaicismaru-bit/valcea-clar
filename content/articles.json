@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-25T08:00:15+02:00",
+  "updated_local": "2026-12-25T11:58:26+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
+      "section": "EDUCAȚIE",
+      "headline": "Școala primară „Licurici” intră în rețeaua școlară de învățământ special din Vâlcea",
+      "dek": "Consiliul Județean Vâlcea a completat, pe 22 decembrie, rețeaua școlară de învățământ special pentru anul școlar 2026-2027 cu o școală primară particulară din Râmnicu Vâlcea.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a aprobat, în ședința din 22 decembrie, completarea rețelei școlare de învățământ special din județ pentru anul școlar 2026-2027. Se adaugă Școala Primară „Licurici” din Râmnicu Vâlcea, unitate de învățământ particular, cu sediul în Splaiul Mircea Vodă nr. 15.",
+        "Școala va funcționa la nivelul primar, în învățământ special, cu limba de predare română, la forma de învățământ cu frecvență, zi. Hotărârea modifică Hotărârea Consiliului Județean nr. 245 din 22 decembrie 2025, prin care fusese aprobată rețeaua pentru anul școlar 2026-2027.",
+        "Potrivit hotărârii, rețeaua de învățământ special cuprinde acum patru unități: Centrul Școlar pentru Educație Incluzivă Băbeni, Liceul Tehnologic Special Bistrița din comuna Costești, Grădinița „Licuricii Exploratori” din Râmnicu Vâlcea și Școala primară „Licurici” din Râmnicu Vâlcea.",
+        "Hotărârea a fost adoptată cu avizul conform al Ministerului Educației și Cercetării. Ea urmează să fie comunicată, printre alții, Inspectoratului Școlar Județean Vâlcea și să fie publicată pe site-ul Consiliului Județean și în Monitorul Oficial al Județului Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 242 din 22 decembrie 2026",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot242_2026.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000122,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-25T11:58:26+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -467,9 +507,9 @@
       "priority": 2000110,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-jandarmi-craciun-misiuni-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-24T07:59:26+02:00",
       "image_cautat": "2026-12-24"
     },
@@ -8136,6 +8176,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
     "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
@@ -8146,10 +8187,10 @@
     "judetul-valcea-taxe-constructii-2027-decembrie-2026",
     "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
     "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
-    "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
-    "valcea-jandarmi-craciun-misiuni-decembrie-2026"
+    "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-jandarmi-craciun-misiuni-decembrie-2026",
     "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
     "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
     "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
