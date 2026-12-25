@@ -8383,7 +8383,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T18:44:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "10005324d0d2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Infracțiune (furt) aflată doar din presă T2, fără comunicat al Poliției; nu se scrie până nu apare documentul oficial."
+  }
  },
  {
   "id": "50dad124653c",
@@ -8395,7 +8405,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T18:44:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "50dad124653c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Informație utilă despre taxe și impozite locale pentru 2027 în Râmnicu Vâlcea, nu e acoperită de titlurile publicate; sursa e T2, deci trece pe la redactor și se verifică în hotărârea oficială."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol din presa locală (T2, Eveniment Vâlcean), fără documentul oficial de bază (hotărâre sau comunicat al Primăriei). Baza e ce spune primarul despre taxele locale, preluat din presă. Articolul ar trebui să aștepte hotărârea Consiliului Local sau comunicatul oficial și ar trece oricum pe la redactor."
  },
  {
   "id": "e121162ddc45",
@@ -8407,7 +8430,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T18:44:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e121162ddc45",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Promovarea unui proiect de către un ales, fără termen, sumă sau fapt verificabil în document; nu e știre utilă pentru cititori acum."
+  }
  },
  {
   "id": "7fe993302172",
@@ -8419,7 +8452,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T18:44:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7fe993302172",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Caz personal de portofel pierdut, fără interes public general și fără document oficial."
+  }
  },
  {
   "id": "bc661a51892e",
@@ -8431,6 +8474,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T18:44:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bc661a51892e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea: poliția le amintește comercianților să nu vândă pirotehnice sub 16 ani"
+  }
  }
 ]
