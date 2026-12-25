@@ -1,106 +1,5 @@
 [
  {
-  "id": "8f40b73d551a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/cargo-christmas-rock-14-ani-music-for-autism-at-club-phoenix/",
-  "text": "CARGO Christmas Rock 14 ani Music for Autism @Club Phoenix",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8f40b73d551a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert din agendă, locație neclară, nu e știre pentru Vâlcea."
-  }
- },
- {
-  "id": "253187647fd5",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/19/foto-craciun-la-budesti-peste-350-de-copii-au-primit-cadouri-din-partea-administratiei-locale/",
-  "text": "FOTO – Crăciun la Budești: peste 350 de copii au primit cadouri din partea administrației locale",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "253187647fd5",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment local nou, nu există titlu publicat despre cadourile de la Budești (titlul similar privește Păușești-Măglași). Sursă T2, deci trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/195"
- },
- {
-  "id": "1c3cd5cbd1eb",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/raoul-casa-sindicatelor-ploiesti/",
-  "text": "Raoul @ Casa de Cultură a Sindicatelor Ploieşti",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1c3cd5cbd1eb",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de spectacol la Ploiești, nu privește județul Vâlcea; este agendă, nu știre."
-  }
- },
- {
-  "id": "119121758453",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/mic-si-al-dracu-3/",
-  "text": "MIC ȘI-AL DRACU’",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "119121758453",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Intrare de agendă culturală fără sursă oficială și fără fapt de știre; nu este anunț util de serviciu."
-  }
- },
- {
-  "id": "34c6eb0b4dec",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/keeping-the-exhibition-alive-editia-a-vi-a/",
-  "text": "Keeping the exhibition alive, ediția a VI-a",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T09:53:05+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "34c6eb0b4dec",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Listare de eveniment din agendă, fără document oficial; tratată ca reclamă culturală, nu ca știre."
-  }
- },
- {
   "id": "a71c2e8eb2d3",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8438,5 +8337,67 @@
    "prioritate": "3",
    "motiv": "Mesaj de sărbători al sportivelor, fără fapt nou. Urările și felicitările nu se publică."
   }
+ },
+ {
+  "id": "0289e5e62671",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/25/noua-sali-de-operatie-redeschiderea-spitalului-vechi-si-un-centru-de-paliatie-ce-se-pregateste-pentru-pacientii-din-valcea-in-2027/",
+  "text": "Nouă săli de operație, redeschiderea Spitalului Vechi și un centru de paliație. Ce se pregătește pentru pacienții din Vâlcea în 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T13:53:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "49edef1f8a8c",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/25/accident-pe-a1-in-dimineata-de-craciun-un-tanar-baut-si-fara-permis-ar-fi-furat-o-masina-dintr-o-benzinarie/",
+  "text": "Accident pe A1, în dimineața de Crăciun. Un tânăr băut și fără permis ar fi furat o mașină dintr-o benzinărie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T13:53:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "87049421f8ca",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/post/valcea-smurd-66-persoane-48-ore-decembrie-2026/",
+  "text": "66 de persoane asistate de SMURD Vâlcea între 21 și 23 decembrie 25 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T13:53:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-933e1f47f0",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/reel/DhX0bfMtVOL/",
+  "text": "CRĂCIUN FERICIT, HAITĂ! 🎄🐺 Anul acesta ne-am bucurat împreună și am trăit emoții împreună, iar voi ați fost alături de echipă la fiecare meci, acasă sau în deplasare. Asta ne face o familie. Vă dorim sărbători liniștite, cu bucurie în suflet și cu cei dragi aproape! Ne revedem în Sala Traian, la fel",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-25\n\nCRĂCIUN FERICIT, HAITĂ! 🎄🐺\n\nAnul acesta ne-am bucurat împreună și am trăit emoții împreună, iar voi ați fost alături de echipă la fiecare meci, acasă sau în deplasare.\n\nAsta ne face o familie.\n\nVă dorim sărbători liniștite, cu bucurie în suflet și cu cei dragi aproape!\n\nNe revedem în Sala Traian, la fel de uniți ca până acum!\n\nPuterea Haitei! 🖤\n\n#CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-25T13:54:02+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-5b90e19404",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
+  "url": "https://www.instagram.com/reel/DhXy5Bzor-D/",
+  "text": "🎄 Mesajul de sărbători al sportivelor Marie-Hélène DuBose și Gabrijela Bartulović 🎅🏻 Crăciun fericit, tuturor! #teamValcea #powerGirls",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-25\n\n🎄 Mesajul de sărbători al sportivelor Marie-Hélène DuBose și Gabrijela Bartulović\n🎅🏻 Crăciun fericit, tuturor!\n\n#teamValcea #powerGirls\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-25T13:54:02+00:00",
+  "stare": "nou"
  }
 ]

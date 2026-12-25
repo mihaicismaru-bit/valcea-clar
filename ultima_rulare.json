@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-25T11:32:35+00:00",
+ "cand": "2026-12-25T13:53:27+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -137,8 +137,8 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 54,
-   "noi": 0,
+   "linkuri": 55,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -334,7 +334,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -348,7 +348,7 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
