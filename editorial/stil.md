@@ -79,6 +79,15 @@ Când un politician anunță un fapt util, scriem despre fapt: „Taxa pentru c�
 
 Dacă singura bază e ce spune un politician despre proiectele lui, preluat din presă, așteptăm documentul oficial sau faptul împlinit. Excepție: ceva ce oamenii trebuie să știe sau să facă acum.
 
+## 6a-bis. Echidistanți, dar cu știri care merg mai departe
+
+Hotărârile și lucrările administrației se distribuie mult, deci contează cum le scriem:
+
+- **Titlul și prima propoziție pun în față ce se schimbă pentru oameni**, dacă sursa o spune, nu actul administrativ: „Ambulatoriul nou din Râmnicu Vâlcea va avea 8 cabinete”, nu „Proiectul tehnic al ambulatoriului, aprobat”.
+- **Spunem exact stadiul:** aprobat, finanțat, contractat, început sau terminat. Un proiect aprobat nu e o lucrare făcută.
+- **Punem și costul, termenul și cine plătește**, când sunt în document. Dacă documentul arată o întârziere, o scumpire sau un deficit, le scriem la fel de vizibil ca realizarea.
+- **Aceeași măsură pentru orice instituție și orice partid:** o știre incomodă se scrie și se publică după aceleași reguli ca una bună.
+
 ## 6b. Sport
 
 - Sursa principală pentru sport este **CS Vâlcea 1924 („Lupii Negri”)**, clubul multisport al orașului: pagina oficială de Facebook a clubului și paginile secțiilor (volei, fotbal feminin, judo), listate în `editorial/surse.json`. Pentru handbal, programul SCM Râmnicu Vâlcea.
