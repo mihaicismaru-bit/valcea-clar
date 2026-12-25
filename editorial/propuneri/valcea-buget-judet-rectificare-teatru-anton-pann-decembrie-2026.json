@@ -1,0 +1,47 @@
+{
+ "articol": {
+  "id": "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
+  "section": "BANI PUBLICI",
+  "headline": "Județul Vâlcea: bugetul pe 2026 crește cu 1,4 milioane de lei, din sume pentru instituții de spectacole",
+  "dek": "Consiliul Județean Vâlcea a rectificat bugetul pe 2026 în ședința din 22 decembrie. Sumele pentru instituțiile de spectacole cresc cu 1.413,54 mii de lei.",
+  "paragraphs": [
+   "Consiliul Județean Vâlcea a aprobat pe 22 decembrie rectificarea Bugetului propriu al județului pe 2026. Hotărârea privește și bugetul de venituri și cheltuieli al Teatrului „Anton Pann” din Râmnicu Vâlcea.",
+   "Potrivit anexelor hotărârii, totalul veniturilor și al cheltuielilor crește de la 1.080.070,16 mii de lei la 1.081.483,70 mii de lei. Diferența este de 1.413,54 mii de lei.",
+   "Creșterea vine din linia „Sume repartizate pentru finanțarea instituțiilor de spectacole și concerte”. Aceasta urcă de la 2.514,02 mii de lei la 3.927,56 mii de lei. În hotărâre este amintită Hotărârea Guvernului nr. 1065/2026, privind repartizarea sumelor pentru teatre, opere și filarmonici din subordinea autorităților locale.",
+   "Hotărârea a fost adoptată cu 33 de voturi pentru, niciunul împotrivă și nicio abținere. Ea urmează să fie publicată pe site-ul Consiliului Județean și în Monitorul Oficial al Județului Vâlcea."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Județean Vâlcea — Hotărârea nr. 256 din 22 decembrie 2026 privind rectificarea bugetului propriu și a bugetului Teatrului „Anton Pann”",
+    "url": "https://cjvalcea.ro/storage/formidable/127/hot256_2026.pdf",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Județean Vâlcea a rectificat bugetul pe 2026: totalul urcă la 1.081.483,70 mii de lei, cu 1.413,54 mii de lei mai mult din sumele repartizate pentru instituțiile de spectacole, potrivit hotărârii din 22 decembrie.",
+  "instagram": "Bugetul județului Vâlcea pe 2026 a fost rectificat pe 22 decembrie. Totalul crește cu 1.413,54 mii de lei, din sumele repartizate pentru instituțiile de spectacole, linie care urcă la 3.927,56 mii de lei. Hotărârea privește și bugetul Teatrului „Anton Pann”. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "f195a02a189a",
+  "sursa": "cj-valcea-hotarari",
+  "sursa_url": "https://cjvalcea.ro/storage/formidable/127/hot256_2026.pdf",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Cifrele, datele, numele documentelor și votul se potrivesc cu hotărârea. Sursa e oficială (T1), fără persoane private, politicieni în titlu sau senzaționalism. Observațiile sunt informative și nu cer modificări."
+  },
+  "probleme_prima_ciorna": 1,
+  "scris": "2026-12-24T19:38:59+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
