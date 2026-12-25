@@ -1,0 +1,49 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Râmnicu Vâlcea: un garaj și o mașină au ars pe strada Nicu Filipescu",
+  "dek": "Pompierii au stins în timpul nopții un incendiu la un garaj cu mansardă. Locuința din apropiere a fost salvată, fără victime, potrivit ISU Vâlcea.",
+  "paragraphs": [
+   "Un incendiu a izbucnit în cursul nopții la o anexă gospodărească de pe strada Nicu Filipescu din Râmnicu Vâlcea. Pompierii militari au intervenit cu două autospeciale de stingere cu apă și spumă și o ambulanță SMURD, potrivit ISU Vâlcea.",
+   "La sosirea echipajelor, incendiul se manifesta generalizat la un garaj cu mansardă, cu pericol de propagare la construcțiile din apropiere. Focul a fost localizat în scurt timp și lichidat.",
+   "Au ars un garaj de aproximativ 55 de metri pătrați și un autoturism. Au fost salvate locuința învecinată, podul și acoperișul garajului.",
+   "Cauza probabilă a incendiului este jarul căzut din sistemul de încălzire, potrivit ISU Vâlcea. Nu au fost victime."
+  ],
+  "sources": [
+   {
+    "name": "ISU Vâlcea — știrea „Incendiu izbucnit la o gospodărie din municipiul Râmnicu Vâlcea”",
+    "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-municipiul-ramnicu-valcea-910",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Un garaj și un autoturism au ars în timpul nopții pe strada Nicu Filipescu din Râmnicu Vâlcea. Pompierii au salvat locuința învecinată, fără victime, potrivit ISU Vâlcea.",
+  "instagram": "Un incendiu a distrus un garaj de aproximativ 55 de mp și un autoturism pe strada Nicu Filipescu din Râmnicu Vâlcea. Pompierii au salvat locuința din apropiere, fără victime. Cauza probabilă, potrivit ISU Vâlcea: jar căzut din sistemul de încălzire. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "75455ac00711",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/incendiu-pe-strada-nicu-filipescu-din-ramnicu-valcea-un-garaj-si-un-autoturism-au-fost-mistuite-de-flacari/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Articolul respectă sursa ISU Vâlcea: locul, mijloacele de intervenție, suprafața de aproximativ 55 mp, bunurile arse și salvate, cauza probabilă atribuită ISU și lipsa victimelor. Nu apar persoane private, minori sau senzaționalism. Titlul are 69 de caractere, iar dek-ul are sub 220. Sursa T1 este citată cu link."
+  },
+  "probleme_prima_ciorna": 1,
+  "scris": "2026-12-25T13:55:09+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": [
+   "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-municipiul-ramnicu-valcea-910"
+  ]
+ },
+ "eveniment": null
+}
