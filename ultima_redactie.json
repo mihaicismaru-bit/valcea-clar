@@ -1,10 +1,11 @@
 {
- "cand": "2026-12-25T09:55:02+00:00",
- "cost_rulare_usd": 0.274,
- "cost_luna_usd": 9.7081,
+ "cand": "2026-12-25T12:33:42+00:00",
+ "cost_rulare_usd": 0.3046,
+ "cost_luna_usd": 10.0127,
  "jurnal": [
   "căutare: 0 piste noi",
-  "propus: Vâlcea: patru unități de învățământ special în rețeaua școlară 2027-2028 → https://github.com/mihaicismaru-bit/valcea-clar/pull/290",
-  "propus: Școala primară „Licurici” intră în rețeaua școlară de învățământ special din Vâlcea → https://github.com/mihaicismaru-bit/valcea-clar/pull/291"
+  "respins la scriere: https://evenimentvalcean.ro/valcenii-vor-plati-mai-mult-pentru-energia-electrica-de-la-1-ianuarie-2027-cat-creste-factura/ — Singura sursă este un articol din presă locală (T2, Eveniment Vâlcean), fără o sursă de bază oficială (decizia ANRE sau comunicatul Distribuție Energie Oltenia). Ghidul cere urmărirea până la documentul oficial, iar un articol bazat doar pe alt ziar trece pe la redactor. Cifrele pentru zona Distribuție Energie Oltenia (4,3 bani/kWh) sunt calcule ale ziarului, neverificate în documentul ANRE.",
+  "propus: Bărbătești: concurs pentru un post de asistent medical generalist → https://github.com/mihaicismaru-bit/valcea-clar/pull/293",
+  "propus: Opt pompieri din Vâlcea s-au întors din Serbia, după o misiune CBRN de șase zile → https://github.com/mihaicismaru-bit/valcea-clar/pull/294"
  ]
 }

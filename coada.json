@@ -7329,7 +7329,7 @@
   "whitelist": true,
   "zona": "Bărbătești",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "4be5dccc9d54",
    "e_stire": true,
@@ -7341,7 +7341,8 @@
    "motiv": "Anunț oficial al Primăriei Bărbătești pentru un post de asistent medical generalist, util pentru persoanele interesate din comună."
   },
   "motiv": "InvalidURL: URL can't contain control characters. '/upload/anunturi/Anunt nr. 8598 din 22.12.2026 - post asistent medical generalist.PDF' (found at least ' ')",
-  "reluat_scanat": true
+  "reluat_scanat": true,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/293"
  },
  {
   "id": "ig-85def7f1ee",
@@ -7494,7 +7495,7 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "d64c1743d958",
    "e_stire": true,
@@ -7504,7 +7505,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Misiune încheiată a opt pompieri vâlceni în Serbia, fapt util dar fără grabă; sursă T1 oficială."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/294"
  },
  {
   "id": "54cd8cd579d6",
@@ -8348,7 +8350,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T11:32:35+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "075af28c0a2d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Creșterea facturii la energie electrică de la 1 ianuarie 2027 afectează mulți locuitori din județ. Sursa este presa locală (T2), deci articolul trece pe la redactor și se scrie din documentul de bază."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol din presă locală (T2, Eveniment Vâlcean), fără o sursă de bază oficială (decizia ANRE sau comunicatul Distribuție Energie Oltenia). Ghidul cere urmărirea până la documentul oficial, iar un articol bazat doar pe alt ziar trece pe la redactor. Cifrele pentru zona Distribuție Energie Oltenia (4,3 bani/kWh) sunt calcule ale ziarului, neverificate în documentul ANRE."
  },
  {
   "id": "28c651da4e61",
@@ -8360,7 +8375,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T11:32:35+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "28c651da4e61",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Apel de ajutor pentru o fetiță privată, minoră, despre o problemă de sănătate. Nu este știre sau anunț util pentru cititori, ci o campanie de strângere de fonduri."
+  }
  },
  {
   "id": "ig-43fbc5a6b7",
@@ -8373,12 +8398,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T11:33:06+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-43fbc5a6b7.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhXlcaHlonO/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-43fbc5a6b7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de Crăciun și postare de imagine a clubului, fără informație nouă și utilă. Urările nu se publică."
   }
  },
  {
@@ -8392,6 +8427,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T11:33:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-c90e640a54",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de sărbători al sportivelor, fără fapt nou. Urările și felicitările nu se publică."
+  }
  }
 ]
