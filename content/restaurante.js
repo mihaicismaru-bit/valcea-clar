@@ -25,29 +25,60 @@
   }
 
   function lista() {
+    const PAGINA = 20;
     const formular = ghid.querySelector('.ghid-filtre');
     const cutie = ghid.querySelector('.ghid-lista');
     const carduri = [...cutie.children];
     const ordine = ghid.querySelector('.ghid-ordine');
-    const ales = { localitate: '', tip: '' };
-    const cunoscute = new Set([...formular.querySelectorAll('[data-filtru=localitate]')].map((b) => b.dataset.valoare));
+    const inca = ghid.querySelector('.ghid-inca');
+    const mesaj = ghid.querySelector('.ghid-mesaj');
+    const aproape = ghid.querySelector('.ghid-aproape');
+    const comuta = ghid.querySelector('.ghid-comuta');
+    const locHarta = ghid.querySelector('.ghid-harta');
+    const texte = new Map(carduri.map((c) => [c, fara(c.textContent)]));
+    const ales = { loc: '', tip: '' };
+    const cunoscute = new Set([...formular.querySelectorAll('[data-filtru=loc]')].map((b) => b.dataset.valoare));
+    let limita = history.state?.limita ?? PAGINA;
+    let gasite = carduri;
     let note = {};
+    let harta;
 
-    function arata() {
-      const cautat = fara(formular.nume.value.trim());
-      let vizibile = 0;
-      for (const card of carduri) {
-        const { localitate, tipuri, nume } = card.dataset;
-        const potrivit = (!ales.localitate || localitate === ales.localitate
-            || (ales.localitate === '*' && !cunoscute.has(localitate)))
-          && (!ales.tip || tipuri.split(' ').includes(ales.tip))
-          && (!cautat || fara(nume).includes(cautat));
-        card.hidden = !potrivit;
-        vizibile += potrivit;
+    const numar = (n) => (n === 1 ? '1 local' : `${n} ${n === 0 || (n % 100 >= 1 && n % 100 <= 19) ? '' : 'de '}localuri`);
+
+    // filtrele stau în adresă, ca lista să poată fi trimisă și regăsită cu butonul Înapoi
+    function tineMinte() {
+      const adresa = new URL(window.location.href);
+      for (const [cheie, valoare] of Object.entries({ ...ales, q: formular.q.value.trim() })) {
+        if (valoare) adresa.searchParams.set(cheie, valoare); else adresa.searchParams.delete(cheie);
       }
-      ghid.querySelector('.ghid-numar').textContent = vizibile === 1 ? '1 local'
-        : `${vizibile} ${vizibile % 100 >= 1 && vizibile % 100 <= 19 ? '' : vizibile ? 'de ' : ''}localuri`;
-      ghid.querySelector('.ghid-gol').hidden = vizibile > 0;
+      history.replaceState({ limita }, '', adresa);
+    }
+    function arata() {
+      const cuvinte = fara(formular.q.value).split(/\s+/).filter(Boolean);
+      gasite = [...cutie.children].filter((card) => {
+        const { localitate, tipuri } = card.dataset;
+        return (!ales.loc || localitate === ales.loc || (ales.loc === '*' && !cunoscute.has(localitate)))
+          && (!ales.tip || tipuri.split(' ').includes(ales.tip))
+          && cuvinte.every((c) => texte.get(card).includes(c));
+      });
+      const vizibile = new Set(gasite.slice(0, limita));
+      for (const card of carduri) card.hidden = !vizibile.has(card);
+      for (const b of formular.querySelectorAll('[data-filtru]')) {
+        b.setAttribute('aria-pressed', String(ales[b.dataset.filtru] === b.dataset.valoare));
+      }
+      const peHarta = !locHarta.hidden;
+      const rest = gasite.length - vizibile.size;
+      ghid.querySelector('.ghid-numar').textContent = numar(gasite.length);
+      ghid.querySelector('.ghid-gol').hidden = gasite.length > 0;
+      cutie.hidden = peHarta;
+      inca.hidden = peHarta || rest <= 0;
+      inca.textContent = `Arată încă ${Math.min(rest, PAGINA)} din ${rest}`;
+      if (peHarta) harta?.(gasite);
+    }
+    function schimba() {
+      limita = PAGINA;
+      arata();
+      tineMinte();
     }
     function ordoneaza() {
       const dupa = ordine.querySelector('select').value;
@@ -61,21 +92,140 @@
         randuri.sort((a, b) => m(b) - m(a) || nota(b).numar - nota(a).numar);
       }
       cutie.append(...randuri);
+      schimba();
+    }
+    function spune(text) {
+      mesaj.textContent = text;
+      mesaj.hidden = !text;
     }
 
+    // Poziția rămâne în telefon: distanțele se calculează aici și nu pleacă nicăieri.
+    function kilometri(card, eu) {
+      if (!card.dataset.lat) return Infinity;
+      const rad = Math.PI / 180;
+      const lat = Number(card.dataset.lat);
+      const x = (Number(card.dataset.lon) - eu.longitude) * rad * Math.cos(((lat + eu.latitude) / 2) * rad);
+      return 6371 * Math.hypot(x, (lat - eu.latitude) * rad);
+    }
+    const distanta = (km) => (km < 0.95 ? `la ${Math.max(50, Math.round(km * 100) * 10)} m`
+      : `la ${km < 10 ? zecimal(km) : Math.round(km)} km`);
+    function faraDistante() {
+      aproape.setAttribute('aria-pressed', 'false');
+      for (const d of cutie.querySelectorAll('.ghid-distanta')) d.remove();
+    }
+    aproape.addEventListener('click', () => {
+      if (aproape.getAttribute('aria-pressed') === 'true') {
+        faraDistante();
+        ordoneaza();
+        return;
+      }
+      if (!navigator.geolocation) {
+        spune('Browserul tău nu poate afla poziția. Alege localitatea din listă.');
+        return;
+      }
+      spune('Aflu unde ești.');
+      navigator.geolocation.getCurrentPosition(({ coords }) => {
+        spune('');
+        faraDistante();
+        aproape.setAttribute('aria-pressed', 'true');
+        const km = new Map(carduri.map((c) => [c, kilometri(c, coords)]));
+        cutie.append(...[...carduri].sort((a, b) => (km.get(a) < km.get(b) ? -1 : 1)));
+        for (const [card, k] of km) {
+          if (k < Infinity) card.querySelector('.ghid-tip').append(element('span', `, ${distanta(k)}`, 'ghid-distanta'));
+        }
+        schimba();
+      }, () => spune('Nu am primit poziția. Permite accesul la locație sau alege localitatea din listă.'),
+      { timeout: 10000, maximumAge: 300000 });
+    });
+
+    // Biblioteca și harta OpenStreetMap se încarcă doar când apasă cititorul.
+    async function pregatesteHarta() {
+      const stil = element('link');
+      stil.rel = 'stylesheet';
+      stil.href = `${ghid.dataset.leaflet}leaflet.css`;
+      const script = element('script');
+      script.src = `${ghid.dataset.leaflet}leaflet.js`;
+      await Promise.all([stil, script].map((e) => new Promise((gata, eroare) => {
+        e.addEventListener('load', gata);
+        e.addEventListener('error', eroare);
+        document.head.append(e);
+      })));
+      const { L } = window;
+      const plan = L.map(locHarta, { scrollWheelZoom: false });
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      }).addTo(plan);
+      const puncte = L.layerGroup().addTo(plan);
+      return (localuri) => {
+        puncte.clearLayers();
+        const cuPozitie = localuri.filter((c) => c.dataset.lat);
+        for (const c of cuPozitie) {
+          const fisa = element('div', '', 'ghid-bula');
+          const legatura = element('a', c.dataset.nume);
+          legatura.href = c.querySelector('h2 a').href;
+          fisa.append(legatura, element('p', c.querySelector('.ghid-tip').textContent), element('p', c.querySelector('.ghid-adresa').textContent));
+          const suna = c.querySelector('.ghid-suna');
+          if (suna) fisa.append(suna.cloneNode(true));
+          L.circleMarker([c.dataset.lat, c.dataset.lon], { radius: 10, color: '#fff', weight: 2, fillColor: '#8b2130', fillOpacity: 1 })
+            .bindPopup(fisa).addTo(puncte);
+        }
+        plan.invalidateSize();
+        // cu „Aproape de mine” pornit, harta arată întâi cele mai apropiate localuri
+        const incadrate = aproape.getAttribute('aria-pressed') === 'true' ? cuPozitie.slice(0, 8) : cuPozitie;
+        if (incadrate.length) plan.fitBounds(incadrate.map((c) => [c.dataset.lat, c.dataset.lon]), { padding: [30, 30], maxZoom: 16 });
+      };
+    }
+    comuta.addEventListener('click', async () => {
+      locHarta.hidden = !locHarta.hidden;
+      try {
+        if (!locHarta.hidden) harta ??= await pregatesteHarta();
+        spune('');
+      } catch {
+        locHarta.hidden = true;
+        spune('Harta nu s-a încărcat. Încearcă din nou peste câteva momente.');
+      }
+      comuta.setAttribute('aria-pressed', String(!locHarta.hidden));
+      arata();
+    });
+
     formular.hidden = false;
-    formular.addEventListener('submit', (e) => e.preventDefault());
-    formular.addEventListener('input', arata);
+    ghid.querySelector('.ghid-unelte').hidden = false;
+    formular.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formular.q.blur(); // închide tastatura telefonului
+    });
+    formular.addEventListener('input', schimba);
     formular.addEventListener('click', (e) => {
       const buton = e.target.closest('[data-filtru]');
       if (!buton) return;
       ales[buton.dataset.filtru] = buton.dataset.valoare;
-      for (const b of formular.querySelectorAll(`[data-filtru=${buton.dataset.filtru}]`)) {
-        b.setAttribute('aria-pressed', String(b === buton));
-      }
-      arata();
+      schimba();
     });
-    ordine.addEventListener('change', ordoneaza);
+    ghid.querySelector('.ghid-sterge').addEventListener('click', () => {
+      Object.assign(ales, { loc: '', tip: '' });
+      formular.q.value = '';
+      schimba();
+    });
+    inca.addEventListener('click', () => {
+      const urmatorul = gasite[limita];
+      limita += PAGINA;
+      arata();
+      tineMinte();
+      urmatorul?.querySelector('h2 a').focus({ preventScroll: true });
+    });
+    ordine.addEventListener('change', () => {
+      faraDistante();
+      ordoneaza();
+    });
+
+    const cerut = new URLSearchParams(window.location.search);
+    formular.q.value = cerut.get('q') ?? '';
+    for (const cheie of ['loc', 'tip']) {
+      const buton = [...formular.querySelectorAll(`[data-filtru=${cheie}]`)].find((b) => b.dataset.valoare === cerut.get(cheie));
+      if (!buton) continue;
+      ales[cheie] = buton.dataset.valoare;
+      buton.parentElement.scrollLeft = buton.offsetLeft - buton.parentElement.offsetLeft - 14;
+    }
     arata();
     if (!api) return;
     cere('/note').then((primite) => {

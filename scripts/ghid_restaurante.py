@@ -6,10 +6,13 @@ din recenzii/; cât timp adresa lui lipsește din content/site.json, paginile nu
 """
 import html
 import json
+import math
 import re
+import unicodedata
 from urllib.parse import quote
 
 RUTA = '/unde-iesim/restaurante/'
+PAGINA_PROPRIE = 8  # localuri; sub atât, un oraș are doar filtru, fiindcă pagina lui ar fi prea săracă
 RUTA_MENIU = '/unde-iesim/meniul-zilei/'
 TIPURI = {'restaurant': 'Restaurant', 'pizza': 'Pizza', 'fast-food': 'Fast-food', 'pub': 'Pub'}
 ZILE = {'Mo': 'luni', 'Tu': 'marți', 'We': 'miercuri', 'Th': 'joi', 'Fr': 'vineri', 'Sa': 'sâmbătă', 'Su': 'duminică'}
@@ -91,53 +94,80 @@ def pastile(nume, eticheta, optiuni):
 
 
 def card(local, u):
-    ruta = u(f'{RUTA}{local["id"]}/')
     telefoane = local.get('telefoane') or []
     alte = local.get('alte_puncte') or []
-    suna = (f'<a class="ghid-suna" href="tel:+4{telefoane[0]["numar"]}">Sună {telefon_citibil(telefoane[0]["numar"])}</a>'
+    pozitie = f' data-lat="{local["lat"]}" data-lon="{local["lon"]}"' if 'lat' in local else ''
+    suna = (f'<a class="ghid-suna" href="tel:+4{telefoane[0]["numar"]}" aria-label="Sună la {h(local["nume"])}, '
+            f'{telefon_citibil(telefoane[0]["numar"])}">Sună<span> {telefon_citibil(telefoane[0]["numar"])}</span></a>'
             if telefoane else '')
     return (
         f'<article class="ghid-card" data-id="{h(local["id"])}" data-localitate="{h(local["localitate"])}" '
-        f'data-tipuri="{h(" ".join(local["tipuri"]))}" data-nume="{h(local["nume"])}">'
+        f'data-tipuri="{h(" ".join(local["tipuri"]))}" data-nume="{h(local["nume"])}"{pozitie}>'
+        f'<div><h2><a href="{u(RUTA + local["id"] + "/")}">{h(local["nume"])}</a></h2>'
         f'<p class="ghid-tip">{h(tipuri(local))}</p>'
-        f'<h2><a href="{ruta}">{h(local["nume"])}</a></h2>'
-        '<p class="ghid-nota" hidden></p>'
         f'<p class="ghid-adresa">{h(adresa(local))}'
         + (f' și în încă {len(alte)} {"loc" if len(alte) == 1 else "locuri"}' if alte else '')
-        + '</p>'
-        f'<div class="ghid-actiuni">{suna}<a href="{h(harta(local))}" rel="noopener">Hartă</a></div>'
-        '</article>'
+        + f'</p><p class="ghid-nota" hidden></p></div>{suna}</article>'
     )
 
 
-def pagina_lista(date, api, u, file_locale):
-    localuri = ordonate(date['localuri'])
+def ruta_localitate(localitate):
+    text = unicodedata.normalize('NFD', localitate.lower()).encode('ascii', 'ignore').decode()
+    return f'{RUTA}localitate/{re.sub(r"[^a-z0-9]+", "-", text).strip("-")}/'
+
+
+def numar_localuri(n):
+    return '1 local' if n == 1 else f'{n} {"" if 1 <= n % 100 <= 19 else "de "}localuri'
+
+
+def localitati_principale(localuri, prag=3):
+    """Localitățile cu cel puțin `prag` localuri, cele mai multe întâi."""
     numar = {}
     for local in localuri:
         numar[local['localitate']] = numar.get(local['localitate'], 0) + 1
-    principale = [loc for loc, n in sorted(numar.items(), key=lambda p: -p[1]) if n >= 3]
-    localitati = [('', 'Tot județul')] + [(loc, loc) for loc in principale]
-    if len(principale) < len(numar):
-        localitati.append(('*', 'Alte localități'))
+    return {loc: n for loc, n in sorted(numar.items(), key=lambda p: -p[1]) if n >= prag}
+
+
+def json_ld(date):
+    text = json.dumps(date, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+    return f'<script type="application/ld+json">{text}</script>'
+
+
+def pagina_lista(date, api, u, file_locale, localitate='', baza='https://valceaclar.ro'):
+    """Lista întregului județ sau, cu `localitate`, pagina unui singur oraș."""
+    toate = ordonate(date['localuri'])
+    localuri = [local for local in toate if not localitate or local['localitate'] == localitate]
+    principale = localitati_principale(toate)
+    localitati = [('', 'Tot județul')] + [(loc, loc) for loc in principale] + [('*', 'Alte localități')]
     folosite = {t for local in localuri for t in local['tipuri']}
     filtre = [('', 'Toate')] + [(t, text) for t, text in TIPURI.items() if t in folosite]
+    titlu = f'<h1 class="ghid-oras">Restaurante în {h(localitate)}</h1>' if localitate else '<h1>RESTAURANTE</h1>'
+    note = '<option value="nota">Nota cititorilor</option><option value="numar">Cele mai multe note</option>' if api else ''
+    exemplu = 'Nume, stradă sau „pizza”' if localitate else 'Caută: „pizza Horezu”'
     return (
-        f'<div class="ghid" data-ghid="lista" data-api="{h(api)}">'
-        '<div class="event-hero"><div class="eyebrow">Unde ieșim</div><h1>RESTAURANTE</h1>'
-        '<p>Unde mâncăm în Vâlcea: adresa, telefonul și harta, la un loc.</p></div>'
+        f'<div class="ghid" data-ghid="lista" data-api="{h(api)}" data-leaflet="{u("/assets/leaflet/")}">'
+        f'<div class="event-hero">{titlu}</div>'
         + file_locale +
         '<form class="ghid-filtre" role="search" hidden>'
-        '<label class="ghid-cauta"><span>Caută un local</span>'
-        '<input type="search" name="nume" placeholder="Numele localului" autocomplete="off"></label>'
-        + pastile('localitate', 'Localitate', localitati)
+        '<label class="ghid-cauta"><span class="ghid-ascuns">Caută după nume, stradă, localitate sau fel de local</span>'
+        f'<input type="search" name="q" placeholder="{exemplu}" autocomplete="off"></label>'
+        + ('' if localitate else pastile('loc', 'Localitate', localitati))
         + pastile('tip', 'Fel de local', filtre)
         + '</form>'
-        f'<div class="ghid-antet"><p class="ghid-numar" role="status">{len(localuri)} localuri</p>'
-        '<label class="ghid-ordine" hidden>Ordine <select><option value="">Date complete</option>'
-        '<option value="nota">Nota cititorilor</option><option value="numar">Cele mai multe note</option>'
+        f'<div class="ghid-antet"><p class="ghid-numar" role="status">{numar_localuri(len(localuri))}</p>'
+        '<div class="ghid-unelte" hidden><button type="button" class="ghid-aproape" aria-pressed="false">Aproape de mine</button>'
+        '<button type="button" class="ghid-comuta" aria-pressed="false">Hartă</button></div>'
+        f'<label class="ghid-ordine" hidden>Ordine <select name="ord"><option value="">Date complete</option>{note}'
         '<option value="nume">Alfabetic</option></select></label></div>'
+        '<p class="ghid-mesaj" role="status" hidden></p>'
+        '<div class="ghid-harta" hidden></div>'
         '<div class="ghid-lista">' + ''.join(card(local, u) for local in localuri) + '</div>'
-        '<p class="ghid-gol" hidden>Niciun local nu se potrivește. Încearcă altă localitate sau șterge căutarea.</p>'
+        '<div class="ghid-gol" hidden><p>Niciun local nu se potrivește.</p><button type="button" class="ghid-sterge">Șterge filtrele</button></div>'
+        '<button type="button" class="ghid-inca" hidden></button>'
+        '<nav class="ghid-orase" aria-label="Pe localități"><h2>Pe localități</h2>'
+        + (f'<a href="{u(RUTA)}">Tot județul</a>' if localitate else '')
+        + ''.join(f'<a href="{u(ruta_localitate(loc))}">{h(loc)} ({n})</a>' for loc, n in localitati_principale(toate, PAGINA_PROPRIE).items() if loc != localitate)
+        + '</nav>'
         '<aside class="ghid-despre"><h2>Lipsește un local sau e ceva greșit?</h2>'
         f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul de restaurante")}">{CORECTURI}</a>. '
         'Apariția în ghid e gratuită, iar locul în listă nu se cumpără: apar întâi localurile cu datele complete, apoi alfabetic.</p>'
@@ -145,8 +175,37 @@ def pagina_lista(date, api, u, file_locale):
         'completate din site-urile localurilor și din ghiduri publice. Sursa fiecărui telefon e pe pagina localului. '
         'Reverificăm telefoanele și programul în fiecare săptămână, iar ce nu mai regăsim la sursă în 45 de zile dispare. '
         'De sărbători programul se schimbă, așa că sună înainte.</p></aside>'
-        f'<script src="{u("/assets/restaurante.js")}" defer></script></div>'
+        + json_ld({'@context': 'https://schema.org', '@type': 'ItemList', 'numberOfItems': len(localuri),
+                   'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': local['nume'],
+                                        'url': f'{baza}{RUTA}{local["id"]}/'} for i, local in enumerate(localuri, 1)]})
+        + f'<script src="{u("/assets/restaurante.js")}" defer></script></div>'
     )
+
+
+def distanta(a, b):
+    """Kilometri în linie dreaptă."""
+    x = math.radians(b['lon'] - a['lon']) * math.cos(math.radians((a['lat'] + b['lat']) / 2))
+    return 6371 * math.hypot(x, math.radians(b['lat'] - a['lat']))
+
+
+def in_apropiere(local, localuri, cate=4, raza=5):
+    if 'lat' not in local:
+        return []
+    alte = [(distanta(local, alt), alt) for alt in localuri if 'lat' in alt and alt['id'] != local['id']]
+    return [(km, alt) for km, alt in sorted(alte, key=lambda p: p[0]) if km <= raza][:cate]
+
+
+def bloc_apropiere(local, localuri, u):
+    vecini = in_apropiere(local, localuri)
+    if not vecini:
+        return ''
+
+    def cat(km):
+        return f'{max(50, round(km * 1000, -1)):.0f} m' if km < 0.95 else f'{km:.1f} km'.replace('.', ',')
+
+    return ('<section class="ghid-vecini"><h2>În apropiere</h2><ul>' + ''.join(
+        f'<li><a href="{u(RUTA + alt["id"] + "/")}">{h(alt["nume"])}</a><span>{h(tipuri(alt))}, la {cat(km)}</span></li>'
+        for km, alt in vecini) + '</ul></section>')
 
 
 def bloc_recenzii(local, api):
@@ -217,15 +276,15 @@ def pagina_meniul_zilei(date, u, file_locale, meniuri=MENIURI):
         return (
             f'<article class="meniu-card" data-local="{h(local["id"])}" hidden><h3><a href="{u(RUTA + local["id"] + "/")}">{h(local["nume"])}</a></h3>'
             f'<p class="ghid-adresa">{h(adresa(local))}</p>'
-            '<p class="ghid-mic"></p>'
+            f'<p class="ghid-mic" data-platforma="{"PapaDream" if (local.get("meniul_zilei") or {}).get("papadream") else ""}"></p>'
             + ferestre(local, suna) + '</article>')
 
     return (
         f'<div class="ghid" data-meniuri="{h(meniuri)}" data-localuri="{u(RUTA)}">'
-        '<div class="event-hero"><div class="eyebrow">Unde ieșim</div><h1>MENIUL ZILEI</h1>'
-        '<p>Ce au publicat azi restaurantele din Vâlcea și unde găsești de obicei meniul zilei.</p></div>'
+        '<div class="event-hero"><h1>MENIUL ZILEI</h1></div>'
         + file_locale +
         '<section><h2 class="meniu-titlu">Meniul de azi</h2>'
+        '<p class="meniu-sarbatoare" hidden>Azi e sărbătoare legală. Multe restaurante sunt închise sau nu au meniul zilei, așa că sună înainte.</p>'
         '<p class="meniu-stare" role="status">Se încarcă publicările de azi.</p>'
         '<noscript><p>Lista de azi are nevoie de JavaScript.</p></noscript>'
         '<div class="ghid-lista meniu-azi"></div></section>'
@@ -236,7 +295,7 @@ def pagina_meniul_zilei(date, u, file_locale, meniuri=MENIURI):
         '<div class="ghid-lista meniu-noutati"></div></section>'
         '<aside class="ghid-despre"><h2>Fără informații vechi</h2>'
         '<p>Meniurile și prețurile apar doar în ziua în care au fost publicate. Un restaurant rămâne în lista '
-        '„Au de obicei meniul zilei” doar dacă l-am găsit cu meniu în ultimele 7 zile.</p>'
+        '„Au de obicei meniul zilei” doar dacă i-am găsit meniul în ultimele 7 zile, publicat de el sau pe PapaDream.</p>'
         '<h2>Ai un restaurant cu meniul zilei?</h2>'
         f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Meniul zilei")}">{CORECTURI}</a> cum se numește '
         'și contul de Instagram pe care îl publici. Apariția e gratuită. '
@@ -260,8 +319,7 @@ def date_structurate(local, url):
         date['address']['streetAddress'] = local['adresa']
     if local.get('telefoane'):
         date['telephone'] = '+4' + local['telefoane'][0]['numar']
-    text = json.dumps(date, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-    return f'<script type="application/ld+json">{text}</script>'
+    return json_ld(date)
 
 
 def zi(data):
@@ -279,7 +337,7 @@ def provenienta(local):
     return f'Date preluate la {zi(local["verificat"])}, neconfirmate încă de local.'
 
 
-def pagina_local(local, api, u, url):
+def pagina_local(local, api, u, url, localuri=()):
     randuri = [('Adresă', f'{h(adresa(local))} <a href="{h(harta(local))}" rel="noopener">Vezi pe hartă</a>')]
     if local.get('alte_puncte'):
         randuri.append(('Și la', '<br>'.join(
@@ -313,7 +371,7 @@ def pagina_local(local, api, u, url):
         f'<div class="ghid-actiuni">{suna}<a href="{h(harta(local))}" rel="noopener">Hartă</a>'
         f'<a href="https://wa.me/?text={quote(local["nume"] + " " + url)}" rel="nofollow noopener">Trimite pe WhatsApp</a></div>' + figura +
         '<dl class="ghid-fisa">' + ''.join(f'<div><dt>{t}</dt><dd>{v}</dd></div>' for t, v in randuri) + '</dl>'
-        + pagini + bloc_recenzii(local, api) +
+        + pagini + bloc_recenzii(local, api) + bloc_apropiere(local, localuri, u) +
         f'<p class="ghid-mic">{provenienta(local)} E localul tău sau ai găsit o greșeală? '
         f'<a href="{h(corectura(local, url))}">Trimite corectura</a>, e gratuit.</p>'
         + date_structurate(local, url)

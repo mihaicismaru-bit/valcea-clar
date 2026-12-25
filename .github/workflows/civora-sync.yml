@@ -30,6 +30,7 @@ on:
       - 'content/restaurante.json'
       - 'content/restaurante.js'
       - 'content/meniuri.js'
+      - 'content/vendor/**'
       - 'scripts/ghid_restaurante.py'
       - 'scripts/prospetime.py'
       - 'content/site.css'
