@@ -1,0 +1,48 @@
+{
+ "articol": {
+  "id": "barbatesti-concurs-asistent-medical-decembrie-2026",
+  "section": "LOCURI DE MUNCĂ",
+  "headline": "Bărbătești: concurs pentru un post de asistent medical generalist",
+  "dek": "Primăria Bărbătești scoate la concurs un post de asistent medical generalist debutant. Dosarele se depun până la 14 ianuarie 2027, ora 12:00.",
+  "paragraphs": [
+   "Primăria comunei Bărbătești, județul Vâlcea, organizează concurs pentru un post vacant de asistent medical generalist, grad profesional debutant. Postul este cu normă întreagă, pe perioadă nedeterminată, în Compartimentul Asistență medicală Școlară.",
+   "Potrivit anunțului nr. 8598 din 22 decembrie 2026, scopul postului este asistența medicală preventivă și curativă pentru preșcolari și menținerea sănătății copiilor din colectivitate. Candidații au nevoie de diplomă de bacalaureat, studii postliceale sanitare, certificat de membru OAMGMAMR și adeverință de participare la concurs eliberată de OAMGMAMR.",
+   "Dosarele se depun până la 14 ianuarie 2027, ora 12:00, la Compartimentul Resurse Umane al Primăriei Bărbătești. Proba scrisă are loc pe 21 ianuarie 2027, de la 10:00, iar interviul pe 28 ianuarie 2027, de la 10:00.",
+   "Pentru a fi declarați admiși, candidații trebuie să obțină minimum 50 de puncte la proba scrisă și 50 de puncte la interviu. Rezultatele finale vor fi afișate pe 1 februarie 2027, la 15:00.",
+   "Persoana de contact este Nicula Eli, la telefon 0724129157 sau la adresa de e-mail primaria_barbatesti@yahoo.com. Anunțul poate fi consultat și pe www.primariabarbatesti.ro și pe posturi.gov.ro."
+  ],
+  "sources": [
+   {
+    "name": "Primăria Bărbătești — anunțul nr. 8598 din 22 decembrie 2026 (post asistent medical generalist)",
+    "url": "https://primariabarbatesti.ro/upload/anunturi/Anunt%20nr.%208598%20din%2022.12.2026%20-%20post%20asistent%20medical%20generalist.PDF",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Primăria Bărbătești scoate la concurs un post de asistent medical generalist în cadrul asistenței medicale școlare. Dosarele se depun până la 14 ianuarie 2027, ora 12:00.",
+  "instagram": "Primăria Bărbătești organizează concurs pentru un post de asistent medical generalist, grad debutant, cu normă întreagă. Dosarele se depun până la 14 ianuarie 2027, ora 12:00, iar proba scrisă are loc pe 21 ianuarie 2027. Link în bio. #valcea #barbatesti"
+ },
+ "redactie": {
+  "element_id": "4be5dccc9d54",
+  "sursa": "comuna-barbatesti",
+  "sursa_url": "https://primariabarbatesti.ro/upload/anunturi/Anunt%20nr.%208598%20din%2022.12.2026%20-%20post%20asistent%20medical%20generalist.PDF",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Articolul respectă sursa: datele, orele, condițiile, pragul de 50 de puncte, persoana de contact și site-urile corespund anunțului nr. 8598 din 22 decembrie 2026. Anul 2027 e indicat corect pentru datele din anul următor. Nu sunt persoane private numite, ci doar persoana de contact din anunț. Titlul e afirmativ și are locul și faptul principal. Sursa e oficială, T1, cu link."
+  },
+  "probleme_prima_ciorna": 0,
+  "scris": "2026-12-25T12:33:42+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
