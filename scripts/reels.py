@@ -17,6 +17,8 @@ Reguli:
   siguranță întâi) și apoi cele mai noi;
 - nu aceeași fotografie ca într-un Reel din ultimele ORE_FOTO_DIFERITA ore: pe 25 decembrie 2026,
   al doilea Reel cu aceeași poză, la 45 de minute, a rămas la 1–3 vizualizări pe Facebook (primul: 687);
+- dacă există editorial/reels/<id>.mp4, se publică acel videoclip pregătit (ex. o urare), cu
+  textul din câmpul `reel`, fără eticheta seriei de știri;
 - nimic noaptea (23–7), ca știrile vechi să nu consume locurile zilei la o oră fără public;
 - nimic dacă editorial/reels.json are "activ": false sau există sync/pauza.
 
@@ -44,6 +46,7 @@ import social_vizual  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / 'editorial' / 'reels.json'
+PREGATITE = ROOT / 'editorial' / 'reels'
 ARTICOLE = ROOT / 'content' / 'articles.json'
 RUPLOAD = 'https://rupload.facebook.com'
 ORA_RO = ZoneInfo('Europe/Bucharest')
@@ -192,10 +195,14 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
 
 
 def legenda_facebook(art: dict, credit: str) -> str:
+    if art.get('reel'):
+        return art['reel'].strip() + (f'\n\n{credit}.' if credit else '')
     return f'{PREFIX_SERIE}{art["facebook"].strip()}' + (f'\n\n{credit}.' if credit else '') + f'\n\n{CHEMARE_FB}'
 
 
 def legenda_instagram(art: dict, credit: str) -> str:
+    if art.get('reel'):
+        return art['instagram'].strip() + (f'\n\n{credit}.' if credit else '')
     return (f'{PREFIX_SERIE}{art["instagram"].strip()}' + (f'\n\n{credit}.' if credit else '')
             + f'\n\nArticolul complet pe valceaclar.ro (link în bio). {CHEMARE_IG}')
 
@@ -270,6 +277,10 @@ def foto_recente(evidenta: dict, acum: datetime) -> set[str]:
 
 
 def fa_video(art: dict, iesire: Path, foto=None, evitate: set[str] = frozenset()) -> tuple[Path, dict] | None:
+    pregatit = PREGATITE / f'{art["id"]}.mp4'
+    if pregatit.is_file():
+        print(f'Video pregătit: {pregatit.name}')
+        return pregatit, {'credit': 'Foto: Vâlcea Clar'}
     import reels_video
     foto = foto or foto_reala(art)
     if not foto:

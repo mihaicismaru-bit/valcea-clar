@@ -193,6 +193,15 @@ class TestReels(unittest.TestCase):
         self.assertIn('@valceaclar', reels.legenda_instagram(art, ''))
         self.assertIn('link în bio', reels.legenda_instagram(art, ''))
 
+    def test_videoclip_pregatit_cu_textul_lui(self):
+        art = {**articol('urare'), 'reel': 'Crăciun fericit!'}
+        with mock.patch.object(reels, 'PREGATITE', self.stare):
+            (self.stare / 'urare.mp4').write_bytes(b'video')
+            cale, meta = reels.fa_video(art, self.stare / 'v')
+        self.assertEqual(cale.read_bytes(), b'video')
+        self.assertEqual(reels.legenda_facebook(art, meta['credit']), 'Crăciun fericit!\n\nFoto: Vâlcea Clar.')
+        self.assertNotIn(reels.PREFIX_SERIE, reels.legenda_instagram(art, ''))
+
     def test_rezumat_oprit_si_devreme(self):
         self.cfg.write_text('{"rezumat_activ": false}', encoding='utf-8')
         with mock.patch.object(reels, 'fa_rezumat') as fa:
