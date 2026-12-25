@@ -642,5 +642,10 @@
   "incercari": 1,
   "facebook": "1234360446430980_122133523101440772",
   "ultima_incercare": "2026-12-24T18:03:01+00:00"
+ },
+ "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026": {
+  "incercari": 1,
+  "eroare": "Graph 400: cod 324/2069019 OAuthException",
+  "ultima_incercare": "2026-12-25T06:01:38+00:00"
  }
 }
