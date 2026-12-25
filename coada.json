@@ -1,106 +1,5 @@
 [
  {
-  "id": "ba0ff8675c25",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/bosquito-at-doors/",
-  "text": "Bosquito @Doors",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ba0ff8675c25",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
-  }
- },
- {
-  "id": "561f98b1cb5c",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/walter-ghicolescu-at-doors/",
-  "text": "Walter Ghicolescu @doors",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "561f98b1cb5c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț comercial de concert din agendă, promovare, nu știre."
-  }
- },
- {
-  "id": "6be130a14b9d",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/constanta-craciun-de-poveste/",
-  "text": "Constanta: Craciun de Poveste",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6be130a14b9d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment la Constanța, nu în județul Vâlcea."
-  }
- },
- {
-  "id": "0fc308541696",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/19/primaria-mihaesti-continua-traditia-darurilor-de-craciun-pentru-copii/",
-  "text": "Primăria Mihăești continuă tradiția darurilor de Crăciun pentru copii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-19T19:50:36+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "0fc308541696",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Acțiune a Primăriei Mihăești pentru copii de Crăciun, util local, fără grabă; sursă T2 doar semnal."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/194"
- },
- {
-  "id": "caab9f876225",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/cargo-christmas-rock-at-ploiesti/",
-  "text": "Cargo – Christmas Rock @Ploiești",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-19T23:02:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "caab9f876225",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la Ploiești, în afara județului Vâlcea."
-  }
- },
- {
   "id": "2a6884d03ab6",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8427,5 +8326,54 @@
    "prioritate": "1",
    "motiv": "deja acoperit: Vâlcea: restricții pentru camioane între 24 și 26 decembrie (DN7 Valea Oltului)"
   }
+ },
+ {
+  "id": "3d61125bbfdb",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/25/cutremur-in-prima-zi-de-craciun-ce-au-inregistrat-aparatele-de-monitorizare-din-romania/",
+  "text": "Cutremur în prima zi de Crăciun. Ce au înregistrat aparatele de monitorizare din România",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cf30bc945b46",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/de-craciun-costel-craciun-ofera-cadouri-care-deschid-lumi-carti-pentru-copii/",
+  "text": "De Crăciun, Costel Crăciun oferă cadouri care deschid lumi: cărți pentru copii!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "88f2a3b9dd1c",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-o-eleva-de-la-liceul-sanitar-antim-ivireanu-din-ramnicu-valcea-premiata-la-festivalul-datini-si-obiceiuri-de-iarna/",
+  "text": "FOTO: O elevă de la Liceul Sanitar „Antim Ivireanu” din Râmnicu Vâlcea, premiată la Festivalul „Datini și obiceiuri de iarnă”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-6995cfc55d",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
+  "url": "https://www.instagram.com/reel/DhXOQOMIRtD/",
+  "text": "🎄 Mesajul de sărbători al sportivelor Amalie Wulff și Sarah Dekker 🎅🏻 Crăciun fericit, tuturor! #teamValcea #powerGirls",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-25\n\n🎄 Mesajul de sărbători al sportivelor Amalie Wulff și Sarah Dekker\n🎅🏻 Crăciun fericit, tuturor!\n\n#teamValcea #powerGirls\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-25T09:54:05+00:00",
+  "stare": "nou"
  }
 ]
