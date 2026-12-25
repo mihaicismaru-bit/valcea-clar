@@ -1049,6 +1049,7 @@ for route, title, body, desc in local_life_routes:
     write_route(route, shell(title, body, desc, route, 'local-life-page'))
 
 (OUT / 'assets/meniuri.js').write_text((C / 'meniuri.js').read_text(encoding='utf-8'), encoding='utf-8')
+shutil.copytree(C / 'vendor/leaflet', OUT / 'assets/leaflet', dirs_exist_ok=True)
 (OUT / 'assets/restaurante.js').write_text((C / 'restaurante.js').read_text(encoding='utf-8'), encoding='utf-8')
 # lista de id-uri pe care serviciul de recenzii o acceptă
 (OUT / 'assets/localuri.json').write_text(json.dumps([row['id'] for row in restaurants]), encoding='utf-8')
@@ -1056,9 +1057,18 @@ restaurant_routes = [f'{ghid_restaurante.RUTA}{row["id"]}/' for row in restauran
 for row, route in zip(restaurants, restaurant_routes):
     write_route(route, shell(
         f'{row["nume"]}, {row["localitate"]}: telefon și adresă — VÂLCEA CLAR',
-        ghid_restaurante.pagina_local(row, RECENZII_API, u, route_url(route)),
+        ghid_restaurante.pagina_local(row, RECENZII_API, u, route_url(route), restaurants),
         f'{row["nume"]}: {ghid_restaurante.adresa(row)}. Telefon și hartă.',
         route, 'local-life-page'))
+
+for loc, n in ghid_restaurante.localitati_principale(restaurants, ghid_restaurante.PAGINA_PROPRIE).items():
+    route = ghid_restaurante.ruta_localitate(loc)
+    write_route(route, shell(
+        f'Restaurante în {loc}: adrese și telefoane — VÂLCEA CLAR',
+        ghid_restaurante.pagina_lista(ghid, RECENZII_API, u, local_life_tabs('restaurants'), loc),
+        f'Unde mâncăm în {loc}: {ghid_restaurante.numar_localuri(n)}, cu adresă, telefon și hartă.',
+        route, 'local-life-page'))
+    restaurant_routes.append(route)
 
 section_routes = []
 for section in sections:

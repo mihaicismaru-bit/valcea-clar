@@ -51,6 +51,24 @@ class GhidRestaurante(unittest.TestCase):
         self.assertEqual(pagina.count('class="ghid-card"'), len(DATE['localuri']))
         self.assertIn('openstreetmap.org/copyright', pagina)
 
+    def test_pagina_unui_oras_are_doar_localurile_lui(self):
+        horezu = [x for x in DATE['localuri'] if x['localitate'] == 'Horezu']
+        pagina = ghid.pagina_lista(DATE, '', u, '', 'Horezu')
+        self.assertEqual(pagina.count('<article'), len(horezu))
+        self.assertNotIn('data-filtru="loc"', pagina)
+        lista = json.loads(re.search(r'ld\+json">(.*?)</script>', pagina)[1])
+        self.assertEqual(lista['numberOfItems'], len(horezu))
+        self.assertEqual(ghid.ruta_localitate('Călimănești-Căciulata'), ghid.RUTA + 'localitate/calimanesti-caciulata/')
+
+    def test_vecinii_sunt_in_ordinea_distantei_si_aproape(self):
+        a = {'id': 'a', 'lat': 45.1, 'lon': 24.37}
+        localuri = [a, {'id': 'departe', 'lat': 45.9, 'lon': 24.37}, {'id': 'c', 'lat': 45.12, 'lon': 24.37},
+                    {'id': 'b', 'lat': 45.101, 'lon': 24.37}, {'id': 'faralocatie'}]
+        vecini = ghid.in_apropiere(a, localuri)
+        self.assertEqual([x['id'] for _, x in vecini], ['b', 'c'])
+        self.assertAlmostEqual(vecini[0][0], 0.111, places=2)
+        self.assertEqual(ghid.in_apropiere({'id': 'x'}, localuri), [])
+
     def test_textul_din_date_nu_devine_html(self):
         local = {'id': 'x', 'nume': '</script><b>X', 'tipuri': ['restaurant'], 'localitate': 'Horezu',
                  'adresa': 'Strada A', 'confirmat': False, 'verificat': '2026-12-23'}

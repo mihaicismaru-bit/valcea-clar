@@ -151,16 +151,19 @@ def main(argv=None) -> int:
         print(f'- {rand["la"]} {rand["nume"]} {"MENIU " + rand["pret"] if rand["meniu"] else ""}: {rand["text"]}')
     if not raspunsuri:
         return 1  # nu ștergem ce era bun din cauza unei pene
+    # „publicari” = localul și-a anunțat singur meniul; „confirmari” ține și ce am găsit pe PapaDream
     fisier = args.stare / 'meniuri.json' if args.stare else None
-    vechi = json.loads(fisier.read_text(encoding='utf-8')).get('confirmari', {}) if fisier and fisier.exists() else {}
+    stare = json.loads(fisier.read_text(encoding='utf-8')) if fisier and fisier.exists() else {}
+    vechi = stare.get('confirmari', {})
     # lista PapaDream se citește o dată pe zi
     azi = acum.date().isoformat()
     are_azi = sum(1 for local in localuri if (local.get('meniul_zilei') or {}).get('papadream') and vechi.get(local['id']) == azi)
     dovezi = confirmari(localuri, vechi, randuri, '' if are_azi > 1 else citeste_platforma(), acum)
+    publicari = {**stare.get('publicari', {}), **{r['local']: azi for r in randuri if r['meniu']}}
     print('Cu meniul zilei:', ', '.join(f'{k} {v}' for k, v in dovezi.items()))
     if fisier:
         fisier.write_text(
-            json.dumps({'actualizat': acum.isoformat(timespec='minutes'), 'postari': randuri, 'confirmari': dovezi}, ensure_ascii=False, indent=1) + '\n',
+            json.dumps({'actualizat': acum.isoformat(timespec='minutes'), 'postari': randuri, 'confirmari': dovezi, 'publicari': publicari}, ensure_ascii=False, indent=1) + '\n',
             encoding='utf-8')
     return 0
 

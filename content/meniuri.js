@@ -63,11 +63,22 @@
     return e;
   }
 
+  // sărbătorile legale: cele cu dată fixă și cele legate de Paștele ortodox
+  function sarbatoare(data) {
+    if (['01-01', '01-02', '01-06', '01-07', '01-24', '05-01', '06-01', '08-15', '11-30', '12-01', '12-25', '12-26'].includes(data.slice(5))) return true;
+    const an = Number(data.slice(0, 4));
+    const d = (19 * (an % 19) + 15) % 30;
+    const e = (2 * (an % 4) + 4 * (an % 7) - d + 34) % 7;
+    const paste = Date.UTC(an, 2, 22 + d + e + 13); // 13 zile între calendarul iulian și cel gregorian
+    return [-2, 0, 1, 49, 50].includes(Math.round((Date.parse(data) - paste) / 864e5));
+  }
+  pagina.querySelector('.meniu-sarbatoare').hidden = !sarbatoare(azi);
+
   const stare = pagina.querySelector('.meniu-stare');
   fetch(pagina.dataset.meniuri).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
-  }).then(({ actualizat, postari, confirmari }) => {
+  }).then(({ actualizat, postari, confirmari, publicari = {} }) => {
     // fișierul poate fi mai vechi decât azi: rămâne doar ce s-a publicat azi
     const deAzi = postari.filter((p) => ziua(new Date(p.la)) === azi);
     const meniuri = deAzi.filter((p) => p.meniu);
@@ -79,8 +90,17 @@
     for (const rand of pagina.querySelectorAll('.meniu-obicei [data-local]')) {
       const data = confirmari[rand.dataset.local];
       if (!data || data < prag) continue;
-      const zi = new Date(`${data}T12:00:00Z`).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', timeZone: 'UTC' });
-      rand.querySelector('.ghid-mic').textContent = data === azi ? 'Găsit cu meniul zilei azi.' : `Găsit ultima dată cu meniul zilei pe ${zi}.`;
+      const publicat = publicari[rand.dataset.local];
+      const text = rand.querySelector('.ghid-mic');
+      if (publicat >= prag) {
+        const zi = new Date(`${publicat}T12:00:00Z`).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+        text.textContent = publicat === azi ? 'Și-a publicat meniul azi.' : `Și-a publicat ultima dată meniul pe ${zi}.`;
+      } else if (text.dataset.platforma) {
+        const sursa = element('a', text.dataset.platforma);
+        sursa.href = 'https://www.papadream.ro/meniul-zilei';
+        sursa.rel = 'nofollow noopener';
+        text.replaceChildren('Are meniul zilei pe ', sursa, '. Nu știm dacă îl servește azi.');
+      }
       rand.hidden = false;
       deObicei += 1;
     }
