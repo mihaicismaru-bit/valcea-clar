@@ -1,9 +1,131 @@
 {
-  "updated_local": "2026-12-25T07:59:18+02:00",
+  "updated_local": "2026-12-25T08:00:15+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Județul Vâlcea: proiectul regional de apă și apă uzată, cu indicatori revizuiți",
+      "dek": "Consiliul Județean Vâlcea a modificat indicatorii proiectului de apă și apă uzată. Investiția totală este de 152.116.480,82 de euro, fără TVA.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a adoptat, în ședința din 22 decembrie, o hotărâre prin care modifică și completează studiul de fezabilitate și indicatorii tehnico-economici ai „Proiectului Regional de Dezvoltare a Infrastructurii de Apă și Apă Uzată în Județul Vâlcea”. Documentul modifică anexele la Hotărârea nr. 92 din 28 mai 2026.",
+        "Potrivit hotărârii, valoarea totală a investiției este de 152.116.480,82 de euro, fără TVA, adică 770.530.821,97 de lei. Deficitul de finanțare este de 142.989.491,97 de euro, 94% din valoarea eligibilă. Din el, Fondul European de Dezvoltare Regională acoperă 85%, bugetul de stat 13%, iar bugetul local 2%. Cofinanțarea beneficiarului este de 9.126.988,85 de euro, 6% din valoarea eligibilă.",
+        "Lucrările de alimentare cu apă sunt propuse în șapte sisteme: Băile Govora, Brezoi, Horezu, Drăgășani, Frâncești, Mănăilești și Voineasa. Colectarea și tratarea apei uzate sunt propuse în șapte aglomerări, între care Râmnicu Vâlcea, Horezu și Vaideeni.",
+        "Printre indicatori sunt 57,520 km de conducte noi sau optimizate pentru apă și 186,891 km pentru colectarea apelor uzate. Alte ținte sunt 22.753 de persoane racordate la rețele îmbunătățite de apă și 20.165 de persoane racordate cel puțin la tratare secundară a apelor uzate. Proiectul include și două stații de epurare noi, 81 de stații de pompare a apei uzate și trei parcuri fotovoltaice.",
+        "Hotărârea a fost adoptată cu 33 de voturi pentru, niciunul împotrivă și nicio abținere. Consiliul Județean dă mandat special reprezentantului județului în Adunarea Generală a Asociației de Dezvoltare Intercomunitară „APA Vâlcea” să aprobe modificările."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 248 din 22 decembrie 2026",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot248_2026.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000121,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-25T08:00:15+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Județul Vâlcea: bugetul pe 2026 crește cu 1,4 milioane de lei, din sume pentru instituții de spectacole",
+      "dek": "Consiliul Județean Vâlcea a rectificat bugetul pe 2026 în ședința din 22 decembrie. Sumele pentru instituțiile de spectacole cresc cu 1.413,54 mii de lei.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a aprobat pe 22 decembrie rectificarea Bugetului propriu al județului pe 2026. Hotărârea privește și bugetul de venituri și cheltuieli al Teatrului „Anton Pann” din Râmnicu Vâlcea.",
+        "Potrivit anexelor hotărârii, totalul veniturilor și al cheltuielilor crește de la 1.080.070,16 mii de lei la 1.081.483,70 mii de lei. Diferența este de 1.413,54 mii de lei.",
+        "Creșterea vine din linia „Sume repartizate pentru finanțarea instituțiilor de spectacole și concerte”. Aceasta urcă de la 2.514,02 mii de lei la 3.927,56 mii de lei. În hotărâre este amintită Hotărârea Guvernului nr. 1065/2026, privind repartizarea sumelor pentru teatre, opere și filarmonici din subordinea autorităților locale.",
+        "Hotărârea a fost adoptată cu 33 de voturi pentru, niciunul împotrivă și nicio abținere. Ea urmează să fie publicată pe site-ul Consiliului Județean și în Monitorul Oficial al Județului Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 256 din 22 decembrie 2026 privind rectificarea bugetului propriu și a bugetului Teatrului „Anton Pann”",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot256_2026.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000120,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-25T08:00:15+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei",
+      "dek": "Consiliul Județean Vâlcea a actualizat valoarea investiției din zona Brezoi și Malaia. Potrivit hotărârii, durata de realizare a investiției este de 18 luni.",
+      "paragraphs": [
+        "Consiliul Județean Vâlcea a aprobat pe 22 decembrie actualizarea indicatorilor tehnico-economici pentru construirea unei surse alternative de alimentare cu apă pentru zona de captare Brădișor. Valoarea totală a investiției, cu TVA, este de 31.378.519 de lei.",
+        "Din această sumă, 17.502.294 de lei sunt pentru construcții și montaj. Fără TVA, devizul general are 26.036.033 de lei. Valorile sunt calculate la faza de proiect tehnic de execuție, în prețuri din 31 mai 2026.",
+        "Amplasamentul este în orașul Brezoi și în comuna Malaia. Proiectul prevede o priză în front, o conductă de aducțiune din oțel cu diametrul de 600 mm și lungimea de 1.050 de metri, echipamente mecanice, reabilitarea distribuitorului aval al Barajului Brădișor și un racord electric.",
+        "Durata de realizare a investiției este de 18 luni. Potrivit hotărârii, finanțarea se asigură din fonduri proprii sau din alte fonduri legal constituite.",
+        "Hotărârea actualizează indicatorii aprobați prin Hotărârea Consiliului Județean Vâlcea nr. 240 din 8 decembrie 2022. Proiectantul este AQUAPROIECT S.A."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 249 din 22 decembrie 2026",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot249_2026.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000119,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-25T08:00:15+02:00",
+      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
       "section": "SĂNĂTATE",
@@ -374,9 +496,9 @@
       "priority": 2000109,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-24T07:59:26+02:00",
       "image_cautat": "2026-12-24"
     },
@@ -402,9 +524,9 @@
       "priority": 2000108,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-24T07:58:25+02:00",
       "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
@@ -442,9 +564,9 @@
       "priority": 2000107,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-23T19:58:33+02:00",
       "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
@@ -8014,6 +8136,9 @@
     }
   ],
   "current_story_ids": [
+    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
+    "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
+    "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
     "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
     "valcea-brad-craciun-prevenire-incendii-decembrie-2026",
     "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
@@ -8022,12 +8147,12 @@
     "mihaesti-colectare-deseuri-program-sarbatori-decembrie-2026",
     "scm-ramnicu-valcea-grace-zaadi-campioana-europeana-decembrie-2026",
     "calimanesti-padurea-parc-deschisa-intrare-gratuita-decembrie-2026",
-    "valcea-jandarmi-craciun-misiuni-decembrie-2026",
-    "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
-    "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
-    "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026"
+    "valcea-jandarmi-craciun-misiuni-decembrie-2026"
   ],
   "archive_story_ids": [
+    "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
+    "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
+    "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
     "daesti-cadastru-gratuit-contract-decembrie-2026",
     "cainenii-cutremur-slab-decembrie-2026",
     "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
