@@ -1,0 +1,48 @@
+{
+ "articol": {
+  "id": "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
+  "section": "BANI PUBLICI",
+  "headline": "Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei",
+  "dek": "Consiliul Județean Vâlcea a actualizat valoarea investiției din zona Brezoi și Malaia. Potrivit hotărârii, durata de realizare a investiției este de 18 luni.",
+  "paragraphs": [
+   "Consiliul Județean Vâlcea a aprobat pe 22 decembrie actualizarea indicatorilor tehnico-economici pentru construirea unei surse alternative de alimentare cu apă pentru zona de captare Brădișor. Valoarea totală a investiției, cu TVA, este de 31.378.519 de lei.",
+   "Din această sumă, 17.502.294 de lei sunt pentru construcții și montaj. Fără TVA, devizul general are 26.036.033 de lei. Valorile sunt calculate la faza de proiect tehnic de execuție, în prețuri din 31 mai 2026.",
+   "Amplasamentul este în orașul Brezoi și în comuna Malaia. Proiectul prevede o priză în front, o conductă de aducțiune din oțel cu diametrul de 600 mm și lungimea de 1.050 de metri, echipamente mecanice, reabilitarea distribuitorului aval al Barajului Brădișor și un racord electric.",
+   "Durata de realizare a investiției este de 18 luni. Potrivit hotărârii, finanțarea se asigură din fonduri proprii sau din alte fonduri legal constituite.",
+   "Hotărârea actualizează indicatorii aprobați prin Hotărârea Consiliului Județean Vâlcea nr. 240 din 8 decembrie 2022. Proiectantul este AQUAPROIECT S.A."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Județean Vâlcea — Hotărârea nr. 249 din 22 decembrie 2026",
+    "url": "https://cjvalcea.ro/storage/formidable/127/hot249_2026.pdf",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Județean Vâlcea a actualizat valoarea investiției pentru o sursă alternativă de apă la Brădișor, în Brezoi și Malaia: 31.378.519 de lei cu TVA. Potrivit hotărârii, durata de realizare a investiției este de 18 luni.",
+  "instagram": "Valoarea investiției pentru sursa alternativă de apă din zona de captare Brădișor a fost actualizată la 31.378.519 de lei cu TVA, potrivit hotărârii Consiliului Județean Vâlcea. Investiția se face în Brezoi și Malaia, iar durata de realizare este de 18 luni, potrivit hotărârii. Link în bio. #valcea #brezoi #malaia"
+ },
+ "redactie": {
+  "element_id": "ae92c4b12d4f",
+  "sursa": "cj-valcea-hotarari",
+  "sursa_url": "https://cjvalcea.ro/storage/formidable/127/hot249_2026.pdf",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Cifrele, datele, amplasamentul, capacitățile, durata și finanțarea reies din hotărâre și anexe. Nu apar persoane private, senzaționalism sau afirmații neatribuite. Observațiile de mai sus nu cer nicio schimbare în text. Sursa este T1 și are link, iar articolul respectă ghidul.}"
+  },
+  "probleme_prima_ciorna": 2,
+  "scris": "2026-12-25T05:55:23+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
