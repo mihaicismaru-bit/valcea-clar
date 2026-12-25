@@ -1,25 +1,5 @@
 [
  {
-  "id": "5c21e380b33a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/imperial-christmas-gala-7-schoenbrunn-palace-orchestra-vienna/",
-  "text": "Imperial Christmas Gala 7 – Schoenbrunn Palace Orchestra Vienna",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T13:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "5c21e380b33a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de eveniment din agenda T2, fără dovadă că se desfășoară în județul Vâlcea; titlul indică un concert la Viena, nu o știre locală."
-  }
- },
- {
   "id": "75a6cd48f53a",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8485,5 +8465,17 @@
    "prioritate": "3",
    "motiv": "Deja acoperit: Râmnicu Vâlcea: poliția le amintește comercianților să nu vândă pirotehnice sub 16 ani"
   }
+ },
+ {
+  "id": "9b3e3896352f",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/25/romania-zguduita-de-sapte-cutremure-in-ziua-de-craciun/",
+  "text": "România, zguduită de șapte cutremure în ziua de Crăciun",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-25T23:26:35+00:00",
+  "stare": "nou"
  }
 ]

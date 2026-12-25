@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-25T18:44:06+00:00",
+ "cand": "2026-12-25T23:26:35+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -67,7 +67,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 69,
+   "linkuri": 70,
    "noi": 0,
    "eroare": ""
   },
@@ -137,7 +137,7 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 55,
+   "linkuri": 54,
    "noi": 1,
    "eroare": ""
   },
@@ -214,7 +214,7 @@
   {
    "sursa": "arhiepiscopia-ramnicului",
    "http": 200,
-   "linkuri": 4,
+   "linkuri": 5,
    "noi": 0,
    "eroare": ""
   },
@@ -249,7 +249,7 @@
   {
    "sursa": "iabilet-valcea",
    "http": 200,
-   "linkuri": 16,
+   "linkuri": 15,
    "noi": 0,
    "eroare": ""
   },
@@ -332,10 +332,10 @@
   },
   {
    "sursa": "valcea24",
-   "http": 200,
-   "linkuri": 62,
+   "http": 500,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "HTTP 500"
   },
   {
    "sursa": "jurnalul-olteniei",
@@ -348,7 +348,7 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 4,
+   "noi": 0,
    "eroare": ""
   },
   {
