@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-25T11:58:26+02:00",
+  "updated_at": "2026-12-25T11:59:43+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
     {
