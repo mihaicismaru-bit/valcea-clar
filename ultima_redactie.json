@@ -1,11 +1,14 @@
 {
- "cand": "2026-12-25T12:33:42+00:00",
- "cost_rulare_usd": 0.3046,
- "cost_luna_usd": 10.0127,
+ "cand": "2026-12-25T13:55:09+00:00",
+ "cost_rulare_usd": 0.4081,
+ "cost_luna_usd": 10.4208,
  "jurnal": [
   "căutare: 0 piste noi",
-  "respins la scriere: https://evenimentvalcean.ro/valcenii-vor-plati-mai-mult-pentru-energia-electrica-de-la-1-ianuarie-2027-cat-creste-factura/ — Singura sursă este un articol din presă locală (T2, Eveniment Vâlcean), fără o sursă de bază oficială (decizia ANRE sau comunicatul Distribuție Energie Oltenia). Ghidul cere urmărirea până la documentul oficial, iar un articol bazat doar pe alt ziar trece pe la redactor. Cifrele pentru zona Distribuție Energie Oltenia (4,3 bani/kWh) sunt calcule ale ziarului, neverificate în documentul ANRE.",
-  "propus: Bărbătești: concurs pentru un post de asistent medical generalist → https://github.com/mihaicismaru-bit/valcea-clar/pull/293",
-  "propus: Opt pompieri din Vâlcea s-au întors din Serbia, după o misiune CBRN de șase zile → https://github.com/mihaicismaru-bit/valcea-clar/pull/294"
+  "respins la scriere: https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/depistat-de-politistii-din-baile-olanesti1798106927 — Comunicatul privește o infracțiune (conducere sub influența substanțelor psihoactive) și un tânăr cercetat, identificabil prin vârstă și localitate. Asemenea materiale trec obligatoriu pe la redactor, iar fluxul automat nu le publică singur. Nu are nici o miză de serviciu public pentru cititori.",
+  "propus: Mădulari: grădinița din Iacovile intră în pregătirea licitației pentru consolidare → https://github.com/mihaicismaru-bit/valcea-clar/pull/295",
+  "respins la scriere: https://seintamplainvalcea.ro/2026/12/23/popesti-isi-schimba-prioritatile-in-2027-dupa-asfaltari-investitiile-se-muta-spre-utilitati-educatie-si-servicii-sociale/ — Singura sursă este un articol din presa locală (T2), fără document oficial de bază. Textul se sprijină pe planurile și proiectele primarului din Popești, deci intră la regula fără promovare pentru politicieni. Proiectele de canalizare și supraveghere video sunt doar în pregătire, fără finanțare obținută. Cititorii nu au nimic de făcut sau de știut acum. Se așteaptă documentul oficial (anunțul primăriei, contractul de finanțare sau hotărârea consiliului local).",
+  "respins la scriere: https://seintamplainvalcea.ro/2026/12/23/primaria-nicolae-balcescu-isi-construieste-propriul-parc-fotovoltaic-pentru-a-reduce-facturile-la-energie/ — Singura sursă este un articol din presa locală (T2, Se întâmplă în Vâlcea), fără un document oficial de bază (hotărârea Consiliului Local, proiectul tehnic sau anunțul primăriei). Ghidul cere să așteptăm documentul oficial. Textul pune accent pe proiectul primarului și are ton de promovare, iar o parte dintre cifre (ofertă, producție) vin din presă și ar trebui verificate. Articolul trebuie să treacă pe la redactor, după verificarea hotărârii din 12 noiembrie 2026 și a datelor din SEAP.",
+  "respins la scriere: https://jurnalulolteniei.ro/cj-valcea-pregateste-proiecte-de-peste-330-milioane-euro/ — Singura sursă este un articol de presă (T2), fără document oficial de bază. Tot textul se sprijină pe ce spune președintele CJ Vâlcea despre proiectele și meritele instituției sale (proiecte depuse, „campion regional” la contracte). Nu e nimic ce cititorii trebuie să știe sau să facă acum. Conform ghidului, se așteaptă documentul oficial sau faptul împlinit.",
+  "propus: Râmnicu Vâlcea: un garaj și o mașină au ars pe strada Nicu Filipescu → https://github.com/mihaicismaru-bit/valcea-clar/pull/296"
  ]
 }

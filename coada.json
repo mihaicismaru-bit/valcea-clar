@@ -5330,7 +5330,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T14:14:34+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "9627b394fbc9",
    "e_stire": true,
@@ -5340,7 +5340,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Etapă nouă a investiției în grădinița din Mădulari, fapt concret despre o lucrare locală; sursă presă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/295"
  },
  {
   "id": "a5d94087ac71",
@@ -5842,7 +5845,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "f69f737ad8fe",
    "e_stire": true,
@@ -5852,7 +5855,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Schimbarea priorităților de investiții ale Popeștiului în 2027, utilă ca orientare pentru locuitori; sursă presă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol din presa locală (T2), fără document oficial de bază. Textul se sprijină pe planurile și proiectele primarului din Popești, deci intră la regula fără promovare pentru politicieni. Proiectele de canalizare și supraveghere video sunt doar în pregătire, fără finanțare obținută. Cititorii nu au nimic de făcut sau de știut acum. Se așteaptă documentul oficial (anunțul primăriei, contractul de finanțare sau hotărârea consiliului local)."
  },
  {
   "id": "6292cf638e02",
@@ -5864,7 +5870,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-23T18:59:53+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "6292cf638e02",
    "e_stire": true,
@@ -5874,7 +5880,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Parc fotovoltaic al Primăriei Nicolae Bălcescu pentru reducerea facturilor, informație locală cu utilitate limitată; sursă presă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol din presa locală (T2, Se întâmplă în Vâlcea), fără un document oficial de bază (hotărârea Consiliului Local, proiectul tehnic sau anunțul primăriei). Ghidul cere să așteptăm documentul oficial. Textul pune accent pe proiectul primarului și are ton de promovare, iar o parte dintre cifre (ofertă, producție) vin din presă și ar trebui verificate. Articolul trebuie să treacă pe la redactor, după verificarea hotărârii din 12 noiembrie 2026 și a datelor din SEAP."
  },
  {
   "id": "071387d062b0",
@@ -7074,7 +7083,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "7751e257d3fb",
    "e_stire": true,
@@ -7084,7 +7093,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Proiecte ale CJ Vâlcea de peste 330 milioane euro, din presă locală; de verificat în documentele oficiale înainte de publicare."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol de presă (T2), fără document oficial de bază. Tot textul se sprijină pe ce spune președintele CJ Vâlcea despre proiectele și meritele instituției sale (proiecte depuse, „campion regional” la contracte). Nu e nimic ce cititorii trebuie să știe sau să facă acum. Conform ghidului, se așteaptă documentul oficial sau faptul împlinit."
  },
  {
   "id": "6dbd0e179b4c",
@@ -7162,7 +7174,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T09:53:04+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "75455ac00711",
    "e_stire": true,
@@ -7172,7 +7184,14 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Incendiu la un garaj și un autoturism pe strada Nicu Filipescu, fără victime; relatarea nu e deja publicată printre titluri."
-  }
+  },
+  "surse_de_baza": [
+   "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-municipiul-ramnicu-valcea-910"
+  ],
+  "baza_citita": [
+   "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-municipiul-ramnicu-valcea-910"
+  ],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/296"
  },
  {
   "id": "7d63ce859bdf",
@@ -7506,7 +7525,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-24T11:29:14+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "a82099201252",
    "e_stire": true,
@@ -7516,7 +7535,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Comunicat T1 despre o persoană depistată de polițiști; infracțiune, necesită verificarea comunicatului și atenție la identitatea persoanei."
-  }
+  },
+  "motiv": "Comunicatul privește o infracțiune (conducere sub influența substanțelor psihoactive) și un tânăr cercetat, identificabil prin vârstă și localitate. Asemenea materiale trec obligatoriu pe la redactor, iar fluxul automat nu le publică singur. Nu are nici o miză de serviciu public pentru cititori."
  },
  {
   "id": "0f5e8757c477",
@@ -8348,7 +8368,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T13:53:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0289e5e62671",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Investiții importante în sănătatea vâlceană! Noul Ambulatoriu al Spitalului Județean va avea două blocuri operatorii și nouă săli de operație. Articolul din presă locală adaugă doar perspective pentru 2027, fără document oficial nou."
+  }
  },
  {
   "id": "49edef1f8a8c",
@@ -8360,7 +8390,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T13:53:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "49edef1f8a8c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident și furt din presă locală, fără comunicat al Poliției sau ISU Vâlcea și fără locație clară în județ. Nu se scrie din presă, iar faptele de tip divers nu sunt publicate automat."
+  }
  },
  {
   "id": "87049421f8ca",
@@ -8372,7 +8412,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T13:53:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "87049421f8ca",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Bilanț de intervenții SMURD din presă locală, fără document oficial și fără informație utilă de făcut. Lipsește și un eveniment cu impact asupra cititorilor."
+  }
  },
  {
   "id": "ig-933e1f47f0",
@@ -8385,7 +8435,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T13:54:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-933e1f47f0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Crăciun fericit de la club, deja acoperit de titlul cu urarea redacției și de regula că urările nu se publică."
+  }
  },
  {
   "id": "ig-5b90e19404",
@@ -8398,6 +8458,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-25T13:54:02+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-5b90e19404",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de sărbători de pe Instagram, fără informație nouă și utilă. Urările nu se publică."
+  }
  }
 ]
