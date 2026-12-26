@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
+  "section": "SPORT",
+  "headline": "Râmnicu Vâlcea: SCM joacă pe 6 ianuarie 2027 cu CSM Iași, în Sala Traian",
+  "dek": "Primul meci oficial din 2027 al SCM Râmnicu Vâlcea e pe 6 ianuarie 2027, cu CSM Iași, în Sala Sporturilor Traian. Handbalistele se reunesc pe 28 decembrie.",
+  "paragraphs": [
+   "SCM Râmnicu Vâlcea va întâlni CSM Iași pe 6 ianuarie 2027, în Sala Sporturilor Traian, într-o partidă din campionatul intern, potrivit Eveniment Vâlcean.",
+   "Reunirea lotului este programată pe 28 decembrie. Zaadi, Smits și Hove vor lipsi de la prima întâlnire, iar antrenamentele în formulă completă încep pe 2 ianuarie 2027.",
+   "În pauza campionatului, echipa pregătită de Florentin Pera a jucat meciuri de verificare cu HC Zalău, CSM Târgu Jiu, Știința București și Universitatea Craiova. Un alt meci de pregătire, cu CSM București, programat pe 30 decembrie, nu se mai joacă, fiindcă a fost anulat de echipa bucureșteană.",
+   "Pe 10 ianuarie 2027, SCM debutează în noul an și în EHF European League, cu o deplasare în Suedia, la IK Sävehof."
+  ],
+  "sources": [
+   {
+    "name": "Eveniment Vâlcean — SCM Râmnicu Vâlcea revine la antrenamente! Primul meci oficial din 2027, pe 6 ianuarie, în Sala Traian",
+    "url": "https://evenimentvalcean.ro/scm-ramnicu-valcea-revine-la-antrenamente-primul-meci-oficial-din-2027-pe-6-ianuarie-in-sala-traian/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "SCM Râmnicu Vâlcea joacă pe 6 ianuarie 2027, în Sala Sporturilor Traian, cu CSM Iași, în campionatul intern. Lotul se reunește pe 28 decembrie, iar pe 10 ianuarie 2027 echipa debutează în EHF European League, în Suedia.",
+  "instagram": "Handbalistele de la SCM Râmnicu Vâlcea revin la antrenamente. Primul meci oficial din 2027 este pe 6 ianuarie, în Sala Traian, cu CSM Iași. Pe 10 ianuarie 2027 urmează deplasarea din Suedia, în EHF European League. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "45fa50e1802b",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/scm-ramnicu-valcea-revine-la-antrenamente-primul-meci-oficial-din-2027-pe-6-ianuarie-in-sala-traian/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Un alt meci de pregătire, cu CSM București, programat pe 30 decembrie, nu se mai joacă, fiindcă a fost anulat de echipa bucureșteană.",
+     "problema": "Sursa spune că partida a fost anulată de echipa bucureșteană, dar nu spune cu ce motiv. „Fiindcă” sugerează o cauză, deși de fapt repetă doar constatarea. Formularea trebuie să fie neutră.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele (date, adversari, loc, lot, nume) reies din sursă. Singura schimbare necesară este formularea cu „fiindcă” la meciul anulat, care dă o cauză neprecizată în sursă. Sursa e din presă (T2), deci articolul trece oricum pe la redactor.}"
+  },
+  "probleme_prima_ciorna": 3,
+  "scris": "2026-12-26T11:53:43+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": {
+  "titlu": "SCM Râmnicu Vâlcea – CSM Iași",
+  "categorie": "Sport",
+  "data": "2027-01-06",
+  "data_sfarsit": "2027-01-06",
+  "ora": "",
+  "loc": "Sala Sporturilor Traian",
+  "localitate": "Râmnicu Vâlcea",
+  "pret": "",
+  "bilete_url": "",
+  "organizator": "SCM Râmnicu Vâlcea"
+ }
+}
