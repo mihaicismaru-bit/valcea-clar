@@ -8214,7 +8214,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "7ab1a12a40ba",
    "e_stire": true,
@@ -8227,7 +8227,8 @@
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "Singura sursă este un site de presă locală (T2), iar articolul se sprijină pe declarațiile președintelui CJ Vâlcea despre proiectele administrației, fără un document oficial (comunicat, hotărâre) care să confirme faptele. Nu există o dată sau o lună anunțată pentru primele stenturi. Ghidul cere să așteptăm documentul oficial sau faptul împlinit, iar subiectul privește și un politician și sănătatea, deci ar trece oricum pe la redactor."
  },
  {
   "id": "568b2018975e",
@@ -8239,7 +8240,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "568b2018975e",
    "e_stire": true,
@@ -8252,7 +8253,8 @@
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "Singura sursă este un articol din presa locală (T2), fără un document oficial al ITM Vâlcea (comunicat) la care să ajungem. Textul este o propunere generală, fără termen, fără decizie și fără pași concreți, iar în esență se sprijină pe declarația directorului unei instituții despre propria idee. Conform ghidului, articolul ar trebui să treacă oricum pe la redactor, iar fără sursa de bază oficială nu se publică automat."
  },
  {
   "id": "4bbe6a298e46",
@@ -8308,7 +8310,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "45fa50e1802b",
    "e_stire": true,
@@ -8321,7 +8323,8 @@
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/301"
  },
  {
   "id": "21b90a7bf287",
@@ -8389,7 +8392,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "a32d1df00d50",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Dosare penale și contravenții din controale rutiere în Vâlcea, în noaptea de Crăciun. Infracțiuni din presă T2, deci trece pe la redactor. Același subiect cu celelalte linkuri despre șoferi băuți."
+  }
  },
  {
   "id": "c4c74ce74eeb",
@@ -8401,7 +8414,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c4c74ce74eeb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident fără victime confirmate, cunoscut doar din presă T2 (Se întâmplă în Vâlcea). Nu se scrie fără comunicat oficial, iar subiectul șoferului fără permis e acoperit de a32d1df00d50."
+  }
  },
  {
   "id": "efee121237c6",
@@ -8413,7 +8436,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "efee121237c6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificare națională a sistemului RO-ALERT, nu un fapt specific județului Vâlcea. Este doar un proiect de modificare, fără decizie luată."
+  }
  },
  {
   "id": "47d948d65b39",
@@ -8425,7 +8458,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "47d948d65b39",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Două dosare penale și cinci contravenții, în urma controalelor rutiere din Vâlcea, în noaptea de Crăciun. Același eveniment, din altă sursă T2."
+  }
  },
  {
   "id": "909fe878e3a9",
@@ -8437,7 +8480,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "909fe878e3a9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Două dosare penale și cinci contravenții, în urma controalelor rutiere din Vâlcea, în noaptea de Crăciun. Același eveniment, din altă sursă T2."
+  }
  },
  {
   "id": "ig-7f66a116d0",
@@ -8450,12 +8503,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-26T10:59:46+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-7f66a116d0.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhaKWDXqqlV/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-7f66a116d0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare promoțională a CS Vâlcea 1924 pe Instagram, fără dată, loc sau rezultat în text. Nu e știre utilă până nu apare programul meciului."
   }
  }
 ]
