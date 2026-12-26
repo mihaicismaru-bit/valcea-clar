@@ -1,9 +1,50 @@
 {
-  "updated_local": "2026-12-26T15:58:11+02:00",
+  "updated_local": "2026-12-26T19:56:51+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "bujoreni-caini-fara-stapan-adapost-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Bujoreni: ridicarea câinilor fără stăpân nu are încă o dată stabilită",
+      "dek": "Potrivit Primăriei Bujoreni, nu există încă o dată pentru capturarea câinilor fără stăpân. Locuitorii pot trimite sesizări la o adresă de e-mail.",
+      "paragraphs": [
+        "Primăria Bujoreni anunță că intervenția pentru capturarea și ridicarea câinilor fără stăpân nu a putut fi programată până acum. Potrivit informării Primăriei, relatată de Eveniment Vâlcean, problema este semnalată de localnici, mai ales în zonele circulate și lângă școli.",
+        "Primăria spune că a cerut ajutorul Direcției Administrării Domeniului Public Râmnicu Vâlcea în iulie (adresa nr. 12825/15.07.2026), în septembrie (nr. 15327/09.09.2026) și la începutul lui decembrie (nr. 19068/02.12.2026). Ultima solicitare cerea programarea cu prioritate a unei acțiuni, în baza protocolului de colaborare dintre cele două instituții.",
+        "Potrivit Primăriei Bujoreni, Direcția a răspuns că adăpostul pentru câini funcționează la capacitate maximă și nu are locuri libere. Cererea Bujoreniului va fi analizată cu prioritate după eliberarea unor locuri, iar o dată concretă pentru intervenție nu a fost comunicată.",
+        "Potrivit Primăriei, Poliția Locală Bujoreni poate constata contravenții, aplica sancțiuni și sesiza serviciile specializate, dar nu face capturarea propriu-zisă. Sesizările se trimit la bujoreni@vl.e-adm.ro, cu mențiunea „În atenția Compartimentului Poliției Locale Bujoreni”, și trebuie să includă locul exact, data și ora, numărul aproximativ al câinilor și eventuale manifestări agresive. Fotografiile sau filmările pot fi atașate dacă se pot face în siguranță.",
+        "Administrația locală recomandă evitarea animalelor agresive și supravegherea atentă a copiilor. În caz de atac sau pericol imediat, se sună la 112."
+      ],
+      "sources": [
+        {
+          "name": "Eveniment Vâlcean — Câinii fără stăpân, o problemă încă nerezolvată în Bujoreni",
+          "url": "https://evenimentvalcean.ro/cainii-fara-stapan-o-problema-inca-nerezolvata-in-bujoreni-primaria-asteapta-interventia-serviciului-specializat/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-bujoreni-caini-fara-stapan-adapost-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000132,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/bujoreni-caini-fara-stapan-adapost-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-26T19:56:51+02:00",
+      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
+      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "bujoreni-caini-fara-stapan-adapost-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
       "section": "SPORT",
@@ -479,9 +520,9 @@
       "priority": 2000120,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T08:00:15+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -8547,6 +8588,7 @@
     }
   ],
   "current_story_ids": [
+    "bujoreni-caini-fara-stapan-adapost-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
@@ -8557,10 +8599,10 @@
     "valcea-urare-craciun-fericit-decembrie-2026",
     "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
     "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
-    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
-    "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026"
+    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
     "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
     "valcea-brad-craciun-prevenire-incendii-decembrie-2026",
