@@ -8476,6 +8476,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-25T23:26:35+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9b3e3896352f",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Știre despre seisme la nivel național, fără legătură specifică cu județul Vâlcea în titlu. Cutremurele din Vâlcea sunt deja acoperite de titlurile publicate, iar sursa e un site T2, doar semnal."
+  }
  }
 ]
