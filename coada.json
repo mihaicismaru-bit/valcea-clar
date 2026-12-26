@@ -8434,7 +8434,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "52d3b74c88c8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Relatare doar din presă (T2) despre retragerea permiselor pe DN 64; se așteaptă comunicatul IPJ Vâlcea înainte de scriere. Eveniment unic, cu cele trei surse din presă tratate ca același subiect."
+  }
  },
  {
   "id": "00ad5930283a",
@@ -8446,7 +8456,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "00ad5930283a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Problemă locală utilă: câinii fără stăpân din Bujoreni rămân nerezolvați, Primăria așteaptă serviciul specializat. Sursă T2, deci trece pe la redactor pentru verificare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/302"
  },
  {
   "id": "9974ef8d381d",
@@ -8458,7 +8481,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9974ef8d381d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Declarație generală a primarului din Mateești despre colaborare și dispute politice, fără fapt util concret pentru cititori; știre de imagine politică."
+  }
  },
  {
   "id": "a0eae6be0edd",
@@ -8470,7 +8503,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a0eae6be0edd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: FOTO: 15 șoferi au rămas fără permis pe DN 64 (același eveniment ca id 52d3b74c88c8, doar din presă)."
+  }
  },
  {
   "id": "452cd7591a35",
@@ -8482,6 +8525,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "452cd7591a35",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: 15 șoferi au rămas fără permis pe DN 64 (același eveniment ca id 52d3b74c88c8, doar din presă)."
+  }
  }
 ]
