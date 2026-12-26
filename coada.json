@@ -1,127 +1,5 @@
 [
  {
-  "id": "57dee0929f22",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/florin-salam-si-orchestra-in-concert-bucuresti-beraria-h-2/",
-  "text": "Florin Salam și orchestra în concert | București – Berăria H",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "57dee0929f22",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert în București, în afara județului Vâlcea; anunț de agendă, nu știre."
-  }
- },
- {
-  "id": "001ae5ac6184",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/robert-cozma-sorin-romanescu-the-art-of-connection/",
-  "text": "Robert Cozma | Sorin Romanescu – The Art of Connection",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "001ae5ac6184",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural din agendă, fără locație și dată verificabile în link; nu este știre."
-  }
- },
- {
-  "id": "4bb8cb24c44f",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/crima-la-cina-3/",
-  "text": "Crimă la cină",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4bb8cb24c44f",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de spectacol de teatru din agendă, nu este știre și nu are legătură demonstrată cu Vâlcea."
-  }
- },
- {
-  "id": "afc8f2c9f0d6",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-9/",
-  "text": "Concert de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "afc8f2c9f0d6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț generic din agenda locală, fără dată și loc clare în link; nu este știre, iar un eveniment similar a fost deja publicat."
-  }
- },
- {
-  "id": "6db75082ed3b",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/20/le-ati-vazut-doua-adolescente-din-ramnicu-vacea-au-disparut-dintr-un-centru-de-protectie-a-copilului/",
-  "text": "LE-AȚI VĂZUT? Două adolescente din Râmnicu Vâcea au dispărut dintr-un centru de protecție a copilului",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-21T05:53:28+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6db75082ed3b",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "1",
-   "motiv": "Două adolescente minore din Râmnicu Vâlcea au dispărut dintr-un centru de protecție; subiect sensibil cu minori, trece pe la redactor și necesită confirmare oficială."
-  },
-  "motiv": "Sursa este un ziar local (T2), iar știrea privește doi minori dispăruți dintr-un centru de protecție, cu nume și semnalmente. Ghidul interzice identificarea minorilor și cere trecerea pe la redactor. Nu există un comunicat oficial al Poliției Vâlcea ca sursă primară, iar articolul nu poate fi scris fără a-i face identificabili pe minori."
- },
- {
-  "id": "ab81ada94457",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/ryan-matisse/",
-  "text": "Ryan + Matisse",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ab81ada94457",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Eveniment din agenda locală Râmnicu Vâlcea, util cititorilor, fără urgență; nu e deja acoperit de titlurile publicate."
-  },
-  "motiv": "Sursa anunță un spectacol imersiv la MINA din București, nu în Vâlcea sau în apropiere. Nu este o știre pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de presă), iar textul este sărac și conține date contradictorii (de ex. durate neclare ale spectacolelor)."
- },
- {
   "id": "571fca738059",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8499,6 +8377,85 @@
    "imagine_politica": false,
    "prioritate": "1",
    "motiv": "deja acoperit: Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion"
+  }
+ },
+ {
+  "id": "a32d1df00d50",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/foto-doua-dosare-penale-si-cinci-contraventii-in-urma-controalelor-rutiere-din-valcea-in-noaptea-de-craciun/",
+  "text": "FOTO | Două dosare penale și cinci contravenții, în urma controalelor rutiere din Vâlcea, în noaptea de Crăciun",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T10:59:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c4c74ce74eeb",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/accident-in-seara-de-craciun-intr-o-comuna-din-valcea-fara-permis-si-sub-influenta-alcoolului-s-a-rasturnat-cu-masina/",
+  "text": "Accident în seara de Crăciun, într-o comună din Vâlcea. Fără permis și sub influența alcoolului, s-a răsturnat cu mașina",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T10:59:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "efee121237c6",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/ro-alert-ar-putea-fi-modificat-nu-toate-mesajele-vor-mai-declansa-alarma-telefonului/",
+  "text": "RO-ALERT ar putea fi modificat. Nu toate mesajele vor mai declanșa alarma telefonului",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T10:59:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "47d948d65b39",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-doi-soferi-prinsi-bauti-la-volan-in-valcea-in-noaptea-de-craciun-unul-nu-avea-permis-iar-celalalt-a-refuzat-recoltarea-probelor-biologice/",
+  "text": "FOTO: Doi șoferi prinși băuți la volan în Vâlcea, în noaptea de Crăciun. Unul nu avea permis, iar celălalt a refuzat recoltarea probelor biologice",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T10:59:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "909fe878e3a9",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/craciun-cu-dosare-penale-in-valcea-un-sofer-fara-permis-s-a-rasturnat-cu-masina-altul-a-refuzat-probele-de-sange/",
+  "text": "Crăciun cu dosare penale în Vâlcea! Un șofer fără permis s-a răsturnat cu mașina, altul a refuzat probele de sânge",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T10:59:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-7f66a116d0",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/p/DhaKWDXqqlV/",
+  "text": "FINAL DERBY: LOCUL 1 vs. LOCUL 2 ÎN LNBM! 🔥 Încheiem anul cu meciul pe care îl așteaptă toată suflarea baschetbalistică. Un duel la vârf, cu o încărcătură uriașă, în care fiecare voce din sală contează! 🐺 Chiar dacă suntem între sărbători și gândul fuge la vacanță... Chiar dacă e mai ușor în fața ec",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-26\n\nFINAL DERBY: LOCUL 1 vs. LOCUL 2 ÎN LNBM! 🔥\n\nÎncheiem anul cu meciul pe care îl așteaptă toată suflarea baschetbalistică. Un duel la vârf, cu o încărcătură uriașă, în care fiecare voce din sală contează! 🐺\n\nChiar dacă suntem între sărbători și gândul fuge la vacanță...\nChiar dacă e mai ușor în fața ecranelor, la căldură...\nChiar dacă oboseala unui an întreg se simte în picioare...\nChiar dacă nu avem toate piesele pe tablă la acest ultim act...\nChiar dacă în fața noastră stă un adversar redutabil...\nChiar dacă vocea va răguși până la finalul sfertului patru...\n\nÎmpreună, putem face diferența!\n\nSperanțele noastre stau în voi și în puterea incredibilă a publicului vâlcean! Doar atunci când vom ști că am făcut mai mult decât tot ce am făcut de obicei, ne putem uita liniștiți în urmă spunându-ne cât de mult am iubit acest club. 🖤🐺\n\nHaideți să fim toți acolo, să lăsăm ecranele și să transformăm Sala Sporturilor „Traian” într-o adevărată fortăreață! 💪\n\n🆚 CS Vâlcea 1924 vs. CSO Voluntari\n📅 Luni, 28 decembrie\n⏰ Ora 20:00\n\nTOȚI LA SALĂ! TOȚI ÎN NEGRU!\nÎmpreună scriem cel mai frumos final de an! 🖤\n\n🚗 Partener de mobilitate: Chery\n\nPuterea Haitei!\n\n#CSValcea1924 #CheryRomania #ConsiliulJudeteanValcea #RomaniaBasketball #LNBMBCR\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-26T10:59:46+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-7f66a116d0.jpg",
+   "credit": "CS Vâlcea 1924",
+   "sursa": "https://www.instagram.com/p/DhaKWDXqqlV/",
+   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
   }
  }
 ]
