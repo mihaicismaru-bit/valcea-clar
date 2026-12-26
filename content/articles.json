@@ -1,9 +1,58 @@
 {
-  "updated_local": "2026-12-26T10:27:47+02:00",
+  "updated_local": "2026-12-26T10:33:22+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion",
+      "dek": "Nu au fost victime, potrivit Centrului Infotrafic. Traficul pe DN 7 a fost reluat întâi alternativ, apoi pe ambele sensuri, scrie Ora de Sibiu.",
+      "paragraphs": [
+        "Traficul pe DN 7 Râmnicu Vâlcea – Sibiu a fost oprit sâmbătă dimineață, 26 decembrie, în apropiere de Brezoi. Un ansamblu rutier a derapat și a rămas blocat pe carosabil, potrivit alertei emise la ora 7:30 de Centrul Infotrafic al Poliției Române. Nu au fost victime.",
+        "Accidentul s-a produs la kilometrul 206, iar camionul circula fără încărcătură, potrivit IPJ Vâlcea, citat de Gazeta Vâlceană. Primele verificări ale polițiștilor arată că derapajul ar fi fost cauzat de scurgeri de combustibil din rezervorul camionului.",
+        "Circulația a fost reluată mai întâi alternativ. La ora 10:03, Ora de Sibiu scria că pe DN 7, la Brezoi, se circulă în condiții normale pe ambele sensuri."
+      ],
+      "sources": [
+        {
+          "name": "Poliția Română, Centrul Infotrafic — alerta „Județul Vâlcea: trafic oprit pe DN 7”, 26 decembrie 2026, ora 7:30",
+          "url": "https://politiaromana.ro/ro/info-trafic/judetul-valcea-trafic-oprit-pe-dn-71798263400",
+          "tier": "T1"
+        },
+        {
+          "name": "Gazeta Vâlceană — accidentul de pe DN 7, cu informații de la IPJ Vâlcea",
+          "url": "https://www.gazeta-valceana.ro/fapt-divers/foto-video-accident-pe-dn-7-valea-oltului-in-aceasta-dimineata-circulatie-blocata/",
+          "tier": "T2"
+        },
+        {
+          "name": "Ora de Sibiu — reluarea traficului pe Valea Oltului",
+          "url": "https://www.oradesibiu.ro/2026/12/26/un-camion-a-derapat-pe-valea-oltului-si-a-blocat-ambele-sensuri-de-mers-traficul-se-desfasoara-alternativ/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000130,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-26T10:33:22+02:00",
+      "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg",
+      "image_credit": "Claudiupt / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "vrancea-11-cutremure-craciun-decembrie-2026",
       "section": "URGENȚE",
@@ -483,9 +532,9 @@
       "priority": 2000118,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T07:59:18+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -8469,6 +8518,7 @@
     }
   ],
   "current_story_ids": [
+    "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
     "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
@@ -8479,10 +8529,10 @@
     "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
     "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
-    "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
-    "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026"
+    "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
     "valcea-brad-craciun-prevenire-incendii-decembrie-2026",
     "ramnicu-valcea-articole-pirotehnice-minori-decembrie-2026",
     "valcea-screening-cancer-pulmonar-acord-asociere-decembrie-2026",
