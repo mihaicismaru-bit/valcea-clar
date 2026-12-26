@@ -8489,7 +8489,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9a6b8c16d2f9",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: 11 cutremure în Vrancea, pe 25 și 26 decembrie. Cel mai puternic a avut magnitudinea 4,3"
+  }
  },
  {
   "id": "29e52d7e7b82",
@@ -8501,6 +8511,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T13:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "29e52d7e7b82",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Lucrări locale la drumuri și la serviciul de apă și canalizare din Oteșani, fără titlu similar publicat. Sursă T2: de verificat în documentul primăriei sau al operatorului înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Singura sursă este un articol de presă (Eveniment Vâlcean, T2), fără document oficial de bază. Tot articolul se sprijină pe ce spune primarul despre proiectele administrației lui (bilanț de final de an, recepție așteptată, angajări viitoare), fără termene sau sume. Conform ghidului, se așteaptă documentul oficial sau faptul împlinit (recepția lucrării, anunțul de concurs pentru posturi)."
  }
 ]
