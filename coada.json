@@ -1,47 +1,5 @@
 [
  {
-  "id": "571fca738059",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/strigatul-libertatii-2/",
-  "text": "STRIGATUL LIBERTATII",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "571fca738059",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural din agenda locală Râmnicu Vâlcea, util pentru cititori, fără urgență; nu e deja acoperit."
-  },
-  "motiv": "Spectacolul se joacă la Teatrul Metropolis din București, nu în Vâlcea. Sursa, o agendă culturală (T2), nu conține nicio știre pentru cititorii din Vâlcea."
- },
- {
-  "id": "31bc80898ab2",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/concert-coral-de-craciun-2/",
-  "text": "Concert coral de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "31bc80898ab2",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "2",
-   "motiv": "Concert de Crăciun din agenda locală, util în perioada sărbătorilor; nu e deja acoperit de titlurile publicate."
-  },
-  "motiv": "Sursa anunță un concert la Brăila (Casa Tineretului din Brăila), nu în județul Vâlcea. Nu conține nicio informație relevantă pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de evenimente), nu un document oficial."
- },
- {
   "id": "e5b7b45bb8fe",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8520,5 +8478,29 @@
    "prioritate": "3",
    "motiv": "Postare promoțională a CS Vâlcea 1924 pe Instagram, fără dată, loc sau rezultat în text. Nu e știre utilă până nu apare programul meciului."
   }
+ },
+ {
+  "id": "9a6b8c16d2f9",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/doua-noi-cutremure-in-romania-dupa-cele-noua-seisme-inregistrate-in-ziua-de-craciun/",
+  "text": "Două noi cutremure în România, după cele nouă seisme înregistrate în ziua de Crăciun",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T13:53:18+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "29e52d7e7b82",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/otesani-incheie-anul-cu-drumuri-asfaltate-si-pasi-importanti-pentru-serviciul-de-apa-si-canalizare/",
+  "text": "Oteșani încheie anul cu drumuri asfaltate și pași importanți pentru serviciul de apă și canalizare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T13:53:18+00:00",
+  "stare": "nou"
  }
 ]
