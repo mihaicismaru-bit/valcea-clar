@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-26T10:33:22+02:00",
+  "updated_at": "2026-12-26T15:58:11+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
     {
@@ -42,6 +42,27 @@
       "organiser": "Filiala PNL Vâlcea",
       "source_url": "https://seintamplainvalcea.ro/2026/12/11/pnl-valcea-organizeaza-cea-de-a-xvi-a-editie-a-cupei-i-g-duca-la-tenis-de-masa-competitia-va-avea-loc-pe-27-decembrie/",
       "checked_at": "2026-12-14T11:30:00+02:00",
+      "status": "scheduled",
+      "canonical_source": "VÂLCEA CLAR"
+    },
+    {
+      "id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
+      "event_id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
+      "story_id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
+      "title": "SCM Râmnicu Vâlcea – CSM Iași",
+      "category": "Sport",
+      "start": "2027-01-06T00:00:00+02:00",
+      "event_start": "2027-01-06",
+      "event_end": "2027-01-06",
+      "start_time": null,
+      "venue": "Sala Sporturilor Traian",
+      "locality": "Râmnicu Vâlcea",
+      "price_status": "unknown",
+      "price": null,
+      "ticket_url": null,
+      "organiser": "SCM Râmnicu Vâlcea",
+      "source_url": "https://evenimentvalcean.ro/scm-ramnicu-valcea-revine-la-antrenamente-primul-meci-oficial-din-2027-pe-6-ianuarie-in-sala-traian/",
+      "checked_at": "2026-12-26T15:58:11+02:00",
       "status": "scheduled",
       "canonical_source": "VÂLCEA CLAR"
     },
