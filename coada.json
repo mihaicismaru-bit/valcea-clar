@@ -1,107 +1,5 @@
 [
  {
-  "id": "e5b7b45bb8fe",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/raskolnikov-dupa-crima-si-pedeapsa-2/",
-  "text": "Raskolnikov, după Crimă și pedeapsă",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e5b7b45bb8fe",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util pentru cititori, fără urgență; nu e deja acoperit."
-  },
-  "motiv": "Spectacolul are loc la Teatrul Național din București, nu în Vâlcea, deci nu este o știre pentru cititorii din Vâlcea. Pagina e din agenda Zile și Nopți (T2, presă), nu dintr-o sursă oficială de pe lista albă. Mai mult, data din sursă coincide cu data de azi (21 decembrie), deci nu mai este un eveniment viitor."
- },
- {
-  "id": "d851ef5a6090",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/21/tot-mai-multi-copii-ajung-la-urgente-in-valcea-spitalul-judetean-avertizeaza-ca-timpii-de-asteptare-pot-fi-mari/",
-  "text": "Tot mai mulți copii ajung la Urgențe, în Vâlcea. Spitalul Județean avertizează că timpii de așteptare pot fi mari",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "d851ef5a6090",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "sanatate",
-   "prioritate": "1",
-   "motiv": "Avertisment al Spitalului Județean Vâlcea despre timpii mari de așteptare la Urgențe pentru copii; afectează mulți părinți acum. Nu e deja acoperit."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/202"
- },
- {
-  "id": "bd3bc24df7ad",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/statele-ue-nu-au-ajuns-la-un-acord-asupra-regulilor-industriale-made-in-europe/",
-  "text": "Statele UE nu au ajuns la un acord asupra regulilor industriale Made in Europe",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "bd3bc24df7ad",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect european, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "687c021c1f1d",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/egiptul-construieste-un-nou-coridor-comercial-prin-peninsula-sinai/",
-  "text": "Egiptul construiește un nou coridor comercial prin Peninsula Sinai",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "687c021c1f1d",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect internațional (Egipt), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "d83c236e39a5",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/cancelarul-universitatii-cambridge-isi-suspenda-temporar-unele-atributii/",
-  "text": "Cancelarul Universității Cambridge își suspendă temporar unele atribuții",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d83c236e39a5",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect internațional (Universitatea Cambridge), fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "f2499694b8dc",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8525,5 +8423,65 @@
   "surse_de_baza": [],
   "baza_citita": [],
   "motiv": "Singura sursă este un articol de presă (Eveniment Vâlcean, T2), fără document oficial de bază. Tot articolul se sprijină pe ce spune primarul despre proiectele administrației lui (bilanț de final de an, recepție așteptată, angajări viitoare), fără termene sau sume. Conform ghidului, se așteaptă documentul oficial sau faptul împlinit (recepția lucrării, anunțul de concurs pentru posturi)."
+ },
+ {
+  "id": "52d3b74c88c8",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/foto-15-soferi-au-ramas-fara-permis-in-doar-doua-ore-si-jumatate-pe-dn-64-in-ramnicu-valcea/",
+  "text": "FOTO | 15 șoferi au rămas fără permis în doar două ore și jumătate, pe DN 64, în Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "00ad5930283a",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/cainii-fara-stapan-o-problema-inca-nerezolvata-in-bujoreni-primaria-asteapta-interventia-serviciului-specializat/",
+  "text": "Câinii fără stăpân, o problemă încă nerezolvată în Bujoreni. Primăria așteaptă intervenția serviciului specializat",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9974ef8d381d",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/cosmin-anghelescu-primarul-din-mateesti-dezvoltarea-comunitatilor-se-face-prin-colaborare-nu-prin-dispute-politice/",
+  "text": "Cosmin Anghelescu, primarul din Mateești: „Dezvoltarea comunităților se face prin colaborare, nu prin dispute politice”",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a0eae6be0edd",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto15-soferi-au-ramas-fara-permis-pe-dn-64-in-ramnicu-valcea-amenzi-de-29-000-de-lei-intr-o-singura-ora-si-jumatate/",
+  "text": "FOTO:15 șoferi au rămas fără permis pe DN 64, în Râmnicu Vâlcea! Amenzi de 29.000 de lei într-o singură oră și jumătate",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T17:53:07+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "452cd7591a35",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/15-soferi-au-ramas-fara-permise-in-doar-90-de-minute-amenzi-de-29-000-de-lei-pe-dn-64/",
+  "text": "15 șoferi au rămas fără permise în doar 90 de minute! Amenzi de 29.000 de lei pe DN 64",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T17:53:07+00:00",
+  "stare": "nou"
  }
 ]
