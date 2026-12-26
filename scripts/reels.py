@@ -280,7 +280,7 @@ def fa_video(art: dict, iesire: Path, foto=None, evitate: set[str] = frozenset()
     pregatit = PREGATITE / f'{art["id"]}.mp4'
     if pregatit.is_file():
         print(f'Video pregătit: {pregatit.name}')
-        return pregatit, {'credit': 'Foto: Vâlcea Clar'}
+        return pregatit, {'credit': art.get('reel_credit', 'Foto: Vâlcea Clar')}
     import reels_video
     foto = foto or foto_reala(art)
     if not foto:
