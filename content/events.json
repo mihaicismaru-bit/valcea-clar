@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-25T16:00:31+02:00",
+  "updated_at": "2026-12-26T10:27:47+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
     {
@@ -21,27 +21,6 @@
       "organiser": "Primăria Comunei Cernișoara",
       "source_url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
       "checked_at": "2026-12-19T19:58:18+02:00",
-      "status": "scheduled",
-      "canonical_source": "VÂLCEA CLAR"
-    },
-    {
-      "id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-      "event_id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-      "story_id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-      "title": "Bal de Crăciun la Căminul Cultural Mogești",
-      "category": "Comunitate",
-      "start": "2026-12-25T19:00:00+02:00",
-      "event_start": "2026-12-25",
-      "event_end": "2026-12-25",
-      "start_time": "19:00",
-      "venue": "Căminul Cultural Mogești",
-      "locality": "Slătioara",
-      "price_status": "unknown",
-      "price": null,
-      "ticket_url": null,
-      "organiser": "Primăria Slătioara",
-      "source_url": "https://seintamplainvalcea.ro/2026/12/15/primaria-slatioara-a-pregatit-programul-sarbatorilor-de-iarna-copiii-tinerii-si-familiile-din-comuna-vor-fi-premiati/",
-      "checked_at": "2026-12-16T07:58:07+02:00",
       "status": "scheduled",
       "canonical_source": "VÂLCEA CLAR"
     },
