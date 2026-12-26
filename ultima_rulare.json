@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-25T23:26:35+00:00",
+ "cand": "2026-12-26T05:53:31+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -45,10 +45,10 @@
   },
   {
    "sursa": "politia-valcea",
-   "http": 200,
-   "linkuri": 10,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "apavil",
@@ -67,37 +67,37 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 70,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12075 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "brezoi",
    "http": 200,
-   "linkuri": 86,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12121 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "calimanesti",
    "http": 200,
-   "linkuri": 124,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12084 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "filarmonica",
    "http": 200,
-   "linkuri": 33,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12087 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "teatrul-anton-pann",
    "http": 200,
-   "linkuri": 86,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12064 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "scm-program",
@@ -109,44 +109,44 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 19,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12119 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "casa-sindicatelor",
    "http": 200,
-   "linkuri": 4,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12163 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "cinema-geo-saizescu",
    "http": 200,
-   "linkuri": 3,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12173 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "curierul-de-ramnic",
    "http": 200,
-   "linkuri": 79,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 11944 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 54,
-   "noi": 1,
-   "eroare": ""
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "RuntimeError: niciun link găsit: 12119 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "opinia-valcea",
-   "http": 200,
-   "linkuri": 117,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error timed out>"
   },
   {
    "sursa": "radio-oltenia",
@@ -157,24 +157,24 @@
   },
   {
    "sursa": "prefectura-valcea",
-   "http": 200,
-   "linkuri": 99,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "primaria-baile-olanesti",
    "http": 200,
-   "linkuri": 136,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12246 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "primaria-babeni",
    "http": 200,
-   "linkuri": 214,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12116 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "ajofm-valcea",
@@ -347,86 +347,86 @@
   {
    "sursa": "eveniment-valcean",
    "http": 200,
-   "linkuri": 52,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12147 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
-   "linkuri": 63,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 11988 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
-   "linkuri": 112,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12009 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "baile-govora",
-   "http": 200,
-   "linkuri": 108,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "sursa": "voineasa",
    "http": 200,
-   "linkuri": 161,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12154 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "cet-govora",
    "http": 200,
-   "linkuri": 50,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 11978 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "biblioteca-antim-ivireanul",
    "http": 200,
-   "linkuri": 12,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12061 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "muzeul-judetean",
    "http": 200,
-   "linkuri": 193,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12057 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "camera-de-comert",
    "http": 200,
-   "linkuri": 50,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12070 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "dgaspc-valcea",
    "http": 200,
-   "linkuri": 111,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12157 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "cs-valcea-site",
    "http": 200,
-   "linkuri": 29,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12180 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "ape-olt",
    "http": 200,
-   "linkuri": 138,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12069 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "comuna-fartatesti",
