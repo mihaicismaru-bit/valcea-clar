@@ -1,190 +1,5 @@
 [
  {
-  "id": "75a6cd48f53a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/magia-craciunului-calatorie-muzicala-in-jurul-lumii-bucuresti/",
-  "text": "MAGIA CRACIUNULUI – Calatorie muzicala in jurul lumii – Bucuresti",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T13:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "75a6cd48f53a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de concert din agenda T2 cu localizare la București, deci nu privește județul Vâlcea; nu e știre."
-  }
- },
- {
-  "id": "4d203306e212",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/incurcatura-la-nivel-inalt-3/",
-  "text": "Încurcătură la nivel înalt",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T13:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4d203306e212",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Listare de spectacol din agenda Râmnicu Vâlcea, de tip program cultural, fără detalii despre dată sau sursă oficială; nu e știre, lipsesc informații verificabile."
-  }
- },
- {
-  "id": "46cb2a8dfe9e",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/craciunul-acasa-cu-fiii-satului-montan/",
-  "text": "CRĂCIUNUL ACASĂ cu Fiii Satului Montan",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T15:41:48+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "46cb2a8dfe9e",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural din agenda locală Râmnicu Vâlcea, util dar fără grabă. Sursă T2, deci de verificat din anunțul organizatorului înainte de publicare."
-  },
-  "motiv": "Sursa anunță un concert caritabil la The Coffee Shop Constituției, în București, nu în județul Vâlcea. Pagina nu conține o știre pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă), iar evenimentul are loc chiar azi, 20 decembrie."
- },
- {
-  "id": "1fff8e2f4446",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/trei-surori-in-atena/",
-  "text": "Trei surori în Atena",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1fff8e2f4446",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util pentru cititori dar fără urgență. Sursă T2, de verificat din anunțul organizatorului."
-  },
-  "motiv": "Sursa anunță un spectacol la Teatrul Improteca din București, nu în Vâlcea. Nu are legătură cu cititorii din județ. Textul nu menționează Râmnicu Vâlcea sau altă localitate din Vâlcea, iar sursa este T2 (agendă), nu document oficial."
- },
- {
-  "id": "cd5609209f73",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/fanteziile-sotului-meu-2/",
-  "text": "Fanteziile soțului meu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "cd5609209f73",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util dar fără grabă. Sursă T2, de verificat înainte de publicare."
-  },
-  "motiv": "Sursa anunță un spectacol de teatru la Teatrul Roșu din București, nu în județul Vâlcea. Pagina nu conține nicio informație pentru cititorii din Vâlcea. În plus, sursa este T2 (agendă de presă) și evenimentul are loc în ziua de azi, 20 decembrie."
- },
- {
-  "id": "7f43f9a85cc5",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/4-texte-scurte-centrul-replika/",
-  "text": "4 texte scurte // Centrul Replika",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7f43f9a85cc5",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural din agenda Râmnicu Vâlcea, util dar fără urgență. Linkul nu dă date verificabile, deci trebuie confirmat din sursa centrului."
-  },
-  "motiv": "Sursa anunță un spectacol-lectură la București (Centrul de Teatru Educațional Replika), fără legătură cu Vâlcea. Nu conține o știre pentru cititorii din Vâlcea. Este și o sursă T2, iar evenimentul se desfășoară chiar în ziua de azi."
- },
- {
-  "id": "c4cbeb258039",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/don-juan-5/",
-  "text": "Don Juan",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T17:52:54+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c4cbeb258039",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Spectacol din agenda locală Râmnicu Vâlcea, util pentru cititori dar fără grabă. Sursă T2, de verificat din anunțul oficial."
-  },
-  "motiv": "Sursa este o pagină de bilete pentru un spectacol al Teatrului Maria Filotti din Brăila, nu pentru Vâlcea. Textul nu menționează Râmnicu Vâlcea sau alt loc din județul Vâlcea, deci nu conține o știre pentru cititorii VÂLCEA CLAR. În plus, sursa este T2 (agendă comercială), iar pagina nu spune unde au loc reprezentațiile."
- },
- {
-  "id": "e1f376b27c7a",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/raoul-de-dragul-tau-ploiesti/",
-  "text": "RAOUL – De dragul tau – Ploiesti",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e1f376b27c7a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la Ploiești, în afara județului Vâlcea; este anunț de agendă, nu știre locală."
-  }
- },
- {
-  "id": "6a1a7a1a80bc",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/zici-ca-i-casa-de-nebuni-toc-toc-dupa-laurent-baffie-2/",
-  "text": "Zici că-i casa de nebuni! (Toc Toc) după Laurent Baffie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-20T20:06:02+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6a1a7a1a80bc",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de spectacol din agendă, fără legătură verificabilă cu Vâlcea și fără noutate editorială."
-  }
- },
- {
   "id": "57dee0929f22",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -8487,5 +8302,113 @@
    "prioritate": "3",
    "motiv": "Știre despre seisme la nivel național, fără legătură specifică cu județul Vâlcea în titlu. Cutremurele din Vâlcea sunt deja acoperite de titlurile publicate, iar sursa e un site T2, doar semnal."
   }
+ },
+ {
+  "id": "53fa3a9c5eab",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/rezultatele-actiunii-alcool-si-droguri",
+  "text": "REZULTATELE ACȚIUNII „ALCOOL ȘI DROGURI”",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7ab1a12a40ba",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/anul-nou-incepe-cu-stenturi-la-spitalul-judetean-de-urgenta-valcea/",
+  "text": "Anul nou începe cu stenturi la Spitalul Județean de Urgență Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "568b2018975e",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/nepregatiti-pentru-primul-loc-de-munca-itm-valcea-propune-introducerea-unei-noi-discipline-in-licee/",
+  "text": "Nepregătiți pentru primul loc de muncă. ITM Vâlcea propune introducerea unei noi discipline în licee",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "4bbe6a298e46",
+  "sursa": "adevarul-valcea",
+  "sursa_nume": "Adevărul — Râmnicu Vâlcea",
+  "url": "https://adevarul.ro/stiri-locale/ramnicu-valcea/accident-pe-valea-oltului-in-a-doua-zi-de-2581825.html",
+  "text": "Traficul rutier a fost blocat sâmbătă, 26 decembrie, pe Valea Oltului, după ce un camion a derapat și a rămas imobilizat pe carosabil, în apropierea localității Brezoi, județul Vâlcea.",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "edffa1b8a26f",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/florin-maracine-primarul-din-galicea-apel-catre-localnici-dupa-ce-a-fost-descoperita-o-noua-rampa-de-gunoi-clandestina-la-cocoru/",
+  "text": "Florin Mărăcine, primarul din Galicea, apel către localnici după ce a fost descoperită o nouă rampă de gunoi clandestină la Cocoru",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "45fa50e1802b",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/scm-ramnicu-valcea-revine-la-antrenamente-primul-meci-oficial-din-2027-pe-6-ianuarie-in-sala-traian/",
+  "text": "SCM Râmnicu Vâlcea revine la antrenamente! Primul meci oficial din 2027, pe 6 ianuarie, în Sala Traian",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "21b90a7bf287",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/trafic-blocat-pe-dn-7-in-zona-brezoi-dupa-ce-un-autocamion-a-derapat-circulatia-a-fost-reluata-alternativ/",
+  "text": "Trafic blocat pe DN 7, în zona Brezoi, după ce un autocamion a derapat. Circulația a fost reluată alternativ",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ef473caaf935",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/foto-video-accident-pe-dn-7-valea-oltului-in-aceasta-dimineata-circulatie-blocata/",
+  "text": "FOTO/VIDEO. Accident pe DN 7 – Valea Oltului, în această dimineață. Circulație blocată!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b45b55d1baf1",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/autocamion-derapat-pe-dn7-la-brezoi-traficul-a-fost-blocat-complet/",
+  "text": "Autocamion derapat pe DN7, la Brezoi! Traficul a fost blocat complet",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T09:53:11+00:00",
+  "stare": "nou"
  }
 ]
