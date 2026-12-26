@@ -8313,7 +8313,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "53fa3a9c5eab",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Comunicat T1 al Poliției Vâlcea cu rezultatele acțiunii „Alcool și droguri”, despre conducători auto depistați sub influența alcoolului sau drogurilor, fără persoane numite. Util, dar fără grabă."
+  },
+  "motiv": "SursaInterzisa: robots.txt nu permite"
  },
  {
   "id": "7ab1a12a40ba",
@@ -8325,7 +8336,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7ab1a12a40ba",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Stenturi noi la Spitalul Județean Vâlcea, util pentru pacienți. Sursă T2: de verificat pe comunicatul spitalului înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "568b2018975e",
@@ -8337,7 +8361,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "568b2018975e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "ITM Vâlcea propune o disciplină nouă în licee, pentru primul loc de muncă. Propunere, nu decizie. Sursă T2: de verificat pe documentul ITM."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "4bbe6a298e46",
@@ -8349,7 +8386,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4bbe6a298e46",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion"
+  }
  },
  {
   "id": "edffa1b8a26f",
@@ -8361,7 +8408,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "edffa1b8a26f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Apelul primarului Galicea despre o rampă clandestină de gunoi la Cocoru. Miezul este un avertisment al primarului; subiectul e util pentru localnici. Sursă T2, de verificat pe documentele Primăriei."
+  }
  },
  {
   "id": "45fa50e1802b",
@@ -8373,7 +8430,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "45fa50e1802b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "SCM Râmnicu Vâlcea (handbal) revine la antrenamente și are primul meci oficial din 2027, pe 6 ianuarie, în Sala Traian. Sursă T2, de verificat pe postarea clubului."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "21b90a7bf287",
@@ -8385,7 +8455,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "21b90a7bf287",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion"
+  }
  },
  {
   "id": "ef473caaf935",
@@ -8397,7 +8477,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "deja_publicat"
  },
  {
   "id": "b45b55d1baf1",
@@ -8409,6 +8489,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b45b55d1baf1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion"
+  }
  }
 ]
