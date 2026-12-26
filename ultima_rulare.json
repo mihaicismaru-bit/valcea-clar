@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-26T17:53:07+00:00",
+ "cand": "2026-12-26T20:54:37+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -348,20 +348,20 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 3,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
-   "linkuri": 63,
-   "noi": 0,
+   "linkuri": 62,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
-   "linkuri": 111,
+   "linkuri": 110,
    "noi": 1,
    "eroare": ""
   },

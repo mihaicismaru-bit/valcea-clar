@@ -1,85 +1,5 @@
 [
  {
-  "id": "f2499694b8dc",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/prejudiciul-investigat-dupa-atacul-cibernetic-asupra-credit-mutuel-arkea-a-crescut/",
-  "text": "Prejudiciul investigat după atacul cibernetic asupra Crédit Mutuel Arkéa a crescut",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f2499694b8dc",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect internațional (atac cibernetic în Franța), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "9ebe42872ff9",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/banca-centrala-olandeza-revizuieste-in-crestere-prognozele-economice/",
-  "text": "Banca centrală olandeză revizuiește în creștere prognozele economice",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9ebe42872ff9",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Economie din Olanda, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "2cef0ecc708a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/nike-anunta-masuri-de-reducere-a-cheltuielilor/",
-  "text": "Nike anunță măsuri de reducere a cheltuielilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2cef0ecc708a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Companie internațională (Nike), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "93fb4653bb9a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/hotelurile-de-lux-din-paris-reduc-tarifele-inainte-de-craciun/",
-  "text": "Hotelurile de lux din Paris reduc tarifele înainte de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "93fb4653bb9a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect din Paris, fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "460ab1edfb79",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8536,5 +8456,53 @@
    "prioritate": "3",
    "motiv": "deja acoperit: 15 șoferi au rămas fără permis pe DN 64 (același eveniment ca id 52d3b74c88c8, doar din presă)."
   }
+ },
+ {
+  "id": "40cfffb1348f",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/26/incendiu-la-calimanesti-o-casa-de-50-de-metri-patrati-cuprinsa-in-intregime-de-flacari/",
+  "text": "Incendiu la Călimănești. O casă de 50 de metri pătrați, cuprinsă în întregime de flăcări",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T20:54:37+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "100a12fbb552",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/incendiu-de-proportii-la-o-locuinta-din-calimanesti-focul-a-cuprins-intreaga-casa/",
+  "text": "Incendiu de proporții la o locuință din Călimănești. Focul a cuprins întreaga casă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T20:54:37+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8b25a3e57e06",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/incendiu-in-aceasta-seara-intr-o-statiune-din-judetul-valcea-detalii/",
+  "text": "INCENDIU în această seară, într-o stațiune din județul Vâlcea. DETALII",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T20:54:37+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f74a6f28a425",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/actualitate/incendiu-puternic-la-o-casa-din-calimanesti-locuinta-de-50-mp-cuprinsa-de-flacari/",
+  "text": "Incendiu puternic la o casă din Călimănești! Locuința de 50 mp, cuprinsă de flăcări",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-26T20:54:37+00:00",
+  "stare": "nou"
  }
 ]
