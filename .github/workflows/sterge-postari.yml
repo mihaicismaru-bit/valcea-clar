@@ -33,4 +33,5 @@ jobs:
           NUMAR: ${{ inputs.sterge }}
         run: python3 scripts/sterge_postari.py --stare stare --sterge "$NUMAR"
       - if: always() && inputs.sterge != '0'
-        run: bash scripts/salveaza_stare.sh stare "social: postări șterse"
+        run: |
+          bash scripts/salveaza_stare.sh stare "social: postări șterse"
