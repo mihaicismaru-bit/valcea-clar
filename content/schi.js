@@ -16,7 +16,8 @@
     const zile = zileDeLa(text.slice(0, 10));
     return `${zile === 0 ? 'azi' : zile === 1 ? 'ieri' : zi(text.slice(0, 10))} la ${text.slice(11)}`;
   };
-  const cifra = (n) => String(n).replace('.', ',');
+  const interval = (z) => `${z.min}…${z.max} °C`.replaceAll('-', '−');
+  const cifra = (n) => String(n).replace('.', ',').replace('-', '−');
   const cate = (n, unu, multe) => (n === 1 ? `o ${unu}` : `${n}${n % 100 > 19 || (n && n % 100 === 0) ? ' de' : ''} ${multe}`);
 
   function el(tip, continut, clasa) {
@@ -162,7 +163,7 @@
       const zua = (id) => (total[id] && set(id) ? `${total[id].skipass + set(id) + total[id].parcare} lei` : '');
       const vremea = (s) => {
         const z = prognozaAzi(s.id);
-        return z ? `${z.min} … ${z.max} °C, ${cer(z)}, vânt ${z.vant} km/h` : '';
+        return z ? `${interval(z)}, ${cer(z)}, vânt ${z.vant} km/h` : '';
       };
       const randuri = [
         ['Pârtii deschise', stare ? [`${deschise(stare.partii)} din ${stare.partii.length}`, el('small', `lista din ${zi(stare.actualizat)}`)] : '',
@@ -171,7 +172,7 @@
         ['Instalațiile merg', operator ? operator.program.instalatii : '', pretRanca ? '09:00 – 18:00' : ''],
         ['Skipass, 1 zi, adult', total.transalpina ? lei(total.transalpina.skipass) : '', total.ranca ? lei(total.ranca.skipass) : ''],
         ['Schiuri, clăpari, bețe', lei(set('transalpina')), lei(set('ranca'))],
-        ['Parcare', pretTransalpina ? lei(pretTransalpina.parcare) : '', ''],
+        ['Parcare', pretTransalpina ? lei(pretTransalpina.parcare) : '', 'fără preț publicat'],
         ['O zi, un adult', zua('transalpina'), zua('ranca')],
       ];
       const corp = pagina.querySelector('.schi-comparatie tbody');
@@ -222,7 +223,7 @@
         cale.append(el('p', 'Prognoza nu s-a încărcat azi.'));
         return;
       }
-      const grade = (z) => (z ? `${z.min} … ${z.max} °C` : '');
+      const grade = (z) => (z ? el('span', interval(z), 'schi-grade') : '');
       cale.append(tabel(['Ziua', `Sus, ${s.sus.altitudine.toLocaleString('ro-RO')} m`, `Jos, ${s.jos.altitudine.toLocaleString('ro-RO')} m`, 'Vremea', 'Vânt'],
         sus.map((z) => [z.zi === azi ? 'azi' : zi(z.zi, { weekday: 'short', day: 'numeric' }), grade(z), grade(jos[z.zi]), cer(z), `${z.vant} km/h`])));
       cale.append(mic(`Prognoză MET Norway, citită ${citita(`prognoza_${s.id}_sus`)}. Zăpada nouă e estimată din cantitatea de precipitații, 1 mm cam 1 cm.`));
