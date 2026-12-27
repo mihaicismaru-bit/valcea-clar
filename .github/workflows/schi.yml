@@ -1,0 +1,52 @@
+name: Unde ieșim — schi la Transalpina și Rânca
+
+# Citește starea pârtiilor, vremea, drumurile și prețurile și scrie schi.json pe ramura
+# redactie-stare, de unde îl iau paginile de schi. Merge doar în sezon, noiembrie–aprilie.
+# GitHub sare des peste ore, de aceea colectare.yml îl pornește și el.
+# Oprire: un fișier sync/pauza pe main.
+
+on:
+  schedule:
+    - cron: '40 4,8,12,16 * 1-4,11,12 *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/schi.py'
+      - 'content/schi.json'
+      - '.github/workflows/schi.yml'
+
+concurrency:
+  group: valcea-clar-schi-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  schi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pypdf>=6'
+      - name: Probă (nu scrie nimic)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/schi.py
+      - name: Citește și salvează
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          if [ -f sync/pauza ]; then echo 'Pauză.'; exit 0; fi
+          git config --global user.name 'valcea-clar-bot'
+          git config --global user.email 'valcea-clar-bot@users.noreply.github.com'
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+          python3 scripts/schi.py --stare stare
+          bash scripts/salveaza_stare.sh stare "schi"
+          gh workflow run civora-sync.yml --ref main -f forteaza=true
+        env:
+          GH_TOKEN: ${{ github.token }}

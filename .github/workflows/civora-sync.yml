@@ -16,9 +16,6 @@ on:
     branches: [main]
     paths:
       - 'sync/run-now'
-      - 'scripts/check_civora_projection_ready.py'
-      - 'scripts/sync_civora.py'
-      - 'scripts/reconcile_civora_currentness_events.py'
       - 'scripts/build.py'
       - 'scripts/history_projection.py'
       - 'scripts/enrich_metadata.py'
@@ -30,6 +27,9 @@ on:
       - 'content/restaurante.json'
       - 'content/restaurante.js'
       - 'content/meniuri.js'
+      - 'content/schi.js'
+      - 'content/schi.json'
+      - 'scripts/ghid_schi.py'
       - 'content/vendor/**'
       - 'scripts/ghid_restaurante.py'
       - 'scripts/prospetime.py'
@@ -66,7 +66,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if git diff --quiet -- content/articles.json content/events.json content/local_life.json sync/civora_state.json; then
+          if git diff --quiet -- content/articles.json content/events.json content/local_life.json; then
             changed=false
           else
             changed=true
@@ -200,6 +200,10 @@ jobs:
       - name: Verify production artifact
         if: steps.state.outputs.deploy == 'true'
         run: python3 scripts/verify.py
+
+      - name: Datele de azi pentru meniuri și schi
+        if: steps.state.outputs.deploy == 'true'
+        run: bash scripts/date_zilei.sh
 
       - uses: actions/configure-pages@v5
         if: steps.state.outputs.deploy == 'true'
@@ -360,7 +364,7 @@ jobs:
           set -euo pipefail
           git config user.name 'valcea-clar-bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add content/articles.json content/events.json content/local_life.json sync/civora_state.json
+          git add content/articles.json content/events.json content/local_life.json
           if git diff --cached --quiet; then
             echo 'Canonical projection unchanged.'
             exit 0

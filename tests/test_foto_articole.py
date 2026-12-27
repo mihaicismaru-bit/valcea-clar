@@ -78,7 +78,7 @@ class TestFotoArticole(unittest.TestCase):
             art = json.loads(cale.read_text(encoding='utf-8'))['articles'][0]
         self.assertEqual(art['image_credit'], 'CS Vâlcea 1924')
         self.assertEqual(art['image_fetch_url'],
-                         'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/meci.jpg')
+                         'editorial/foto/meci.jpg')
         self.assertEqual(art['image_source_url'], 'https://www.facebook.com/csvalcea1924/posts/1')
         self.assertEqual(art['image_caption'], 'Fotografie pusă la dispoziție de CS Vâlcea 1924.')
         self.assertFalse(art['image_contextual_archive'])
@@ -101,9 +101,9 @@ class TestFotoArticole(unittest.TestCase):
                 raise AssertionError('nu trebuie descărcat nimic')
             with mock.patch.object(sv, 'ROOT', root), mock.patch.object(sv, '_imagine_buna', return_value=True):
                 _, meta = sv.foto_context(art, descarca, bib)
-        url = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/tribunal.jpg'
+        url = 'editorial/foto/tribunal.jpg'
         self.assertEqual(meta['url_imagine'], url)
-        self.assertEqual(meta['sursa'], url)
+        self.assertEqual(meta['sursa'], '')
         self.assertEqual(meta['marcaj'], 'FOTO DE CONTEXT · Tribunalul Vâlcea, 2026')
 
     def test_stirile_generale_din_oras_primesc_poze_diferite_dupa_sezon(self):

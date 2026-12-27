@@ -70,6 +70,7 @@ class TestSocial(unittest.TestCase):
         html = '<meta property="og:image" content="/img/foto.jpg">'
         self.assertEqual(sv.og_image(html, 'https://isu.ro/x'), 'https://isu.ro/img/foto.jpg')
         self.assertIsNone(sv.og_image('<meta property="og:image" content="/logo.png">', 'https://isu.ro/'))
+        self.assertIsNone(sv.og_image('<meta property="og:image" content="/storage/cjvalcea-noimg.jpg">', 'https://cjvalcea.ro/'))
         with mock.patch.object(sv, '_imagine_buna', return_value=True):
             foto = sv.alege_foto(art, descarca=lambda u, *a: html.encode() if u.endswith('/x') else b'jpg',
                                  genereaza=lambda a: self.fail('nu trebuia ilustrație'))

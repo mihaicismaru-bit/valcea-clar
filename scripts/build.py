@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from pathlib import Path
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from urllib.parse import quote
 import html
@@ -11,6 +11,8 @@ from tempfile import TemporaryDirectory
 import unicodedata
 
 import ghid_restaurante
+import ghid_schi
+import imobiliare
 import prospetime
 from media_assets import materialize_media
 
@@ -128,7 +130,7 @@ def image_html(article, hero=False):
     attribution = ''
     if provenance and article.get('image_credit'):
         credit = h(article['image_credit'])
-        if article.get('image_source_url'):
+        if article.get('image_source_url'):  # fotografiile proprii au doar credit
             credit = f'<a href="{h(article["image_source_url"])}" rel="nofollow noopener">{credit}</a>'
         attribution = f' · Foto: {credit}'
         if article.get('image_license_url'):
@@ -145,6 +147,19 @@ def reading_time(article):
     text = ' '.join(str(value or '') for value in article.get('paragraphs') or [])
     words = len(text.split())
     return max(1, round(words / 220))
+
+
+# De la această dată știrile sunt scrise cu modelele din scripts/redactie.py; arhiva mai veche nu poartă nota.
+REDACTARE_AI_DIN = '2026-12-10'
+
+
+def nota_ai(article):
+    if str(article.get('published') or '')[:10] < REDACTARE_AI_DIN:
+        return ''
+    return (
+        '<p class="nota-ai">Text redactat cu inteligență artificială (Claude). '
+        f'<a href="{u("/despre/")}#inteligenta-artificiala">Cum lucrăm</a></p>'
+    )
 
 
 def story_meta(article, compact=False):
@@ -288,8 +303,8 @@ def product_kicker(article):
     section = str(article.get('section') or 'ȘTIRI')
     return (
         '<div class="kicker product-kicker">'
-        f'<span class="product-badge">{h(product)}</span>'
-        f'<span class="section-badge">{h(section)}</span>'
+        + (f'<span class="product-badge">{h(product)}</span>' if product != 'VÂLCEA AZI' else '')
+        + f'<span class="section-badge">{h(section)}</span>'
         '</div>'
     )
 
@@ -348,6 +363,7 @@ local_life = load('local_life.json') if (C / 'local_life.json').exists() else {}
 sports = local_life.get('sports') or []
 cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
 ghid = load('restaurante.json')
+schi = load('schi.json')
 # ce nu a mai fost regăsit la sursă în termen nu ajunge pe site
 ghid['localuri'] = [prospetime.curat(row, datetime.now(ZoneInfo('Europe/Bucharest')).date()) for row in ghid['localuri']]
 restaurants = ghid['localuri']
@@ -362,38 +378,28 @@ for article in articles:
         sections.append(section)
 
 
-def related_articles(article, limit=3):
-    article_id = str(article.get('id') or '')
-    product = article_product(article)
-    section = str(article.get('section') or '')
-    candidates = [row for row in articles if str(row.get('id') or '') != article_id]
-    candidates.sort(
-        key=lambda row: (
-            1 if article_product(row) == product else 0,
-            1 if str(row.get('section') or '') == section else 0,
-            int(row.get('priority') or 0),
-            str(row.get('published') or ''),
-        ),
-        reverse=True,
-    )
-    return candidates[:limit]
+def related_articles(article, limit=4):
+    """Cele mai noi știri: întâi din aceeași secțiune, apoi din restul site-ului."""
+    section = article.get('section')
+    candidates = [row for row in articles if row['id'] != article['id']]
+    candidates.sort(key=lambda row: str(row.get('published') or ''), reverse=True)
+    # cel mult două din aceeași secțiune, ca cititorul venit de pe Facebook să vadă și restul site-ului
+    # și numai din ultima lună: altfel sub un concurs apar concursuri cu termenul trecut
+    recent = (date.today() - timedelta(days=30)).isoformat()
+    same = [row for row in candidates if row.get('section') == section and str(row.get('published') or '') >= recent][:2]
+    rest = [row for row in candidates if row.get('section') != section]
+    return (same + rest)[:limit]
 
 
 def related_block(article):
-    rows = related_articles(article)
+    rows = ''.join(stream_story(row) for row in related_articles(article))
     if not rows:
         return ''
-    items = ''.join(
-        '<li>'
-        f'<a href="{story_href(row)}"><span>{h(article_product(row))} · {h(row.get("section") or "ȘTIRI")}</span>'
-        f'<strong>{h(row["headline"])}</strong></a>'
-        '</li>'
-        for row in rows
-    )
     return (
         '<section class="related-stories"><div class="section-head"><h2>Mai citește</h2></div>'
-        f'<ul>{items}</ul></section>'
+        f'<div class="story-stream">{rows}</div></section>'
     )
+
 
 with TemporaryDirectory(prefix='valcea-verified-media-') as previous_build:
     previous_media = Path(previous_build) / 'media'
@@ -404,6 +410,8 @@ with TemporaryDirectory(prefix='valcea-verified-media-') as previous_build:
     OUT.mkdir()
     (OUT / 'assets').mkdir()
     (OUT / 'assets/site.css').write_text(css, encoding='utf-8')
+    for name in ('icon.png', 'share.png'):
+        shutil.copy(C / 'brand' / name, OUT / 'assets' / name)
     AVAILABLE_MEDIA = materialize_media(OUT / 'media', previous_media_dir=previous_media)
 
 available_products = {article_product(article) for article in articles}
@@ -411,37 +419,39 @@ product_nav_order = [
     'VÂLCEA AZI', 'PE SCURT', 'CLARIFICĂM', 'VERIFICAT',
     'CE URMEAZĂ', 'DOSAR', 'UNDE IEȘIM', 'PROFIL/OAMENI', 'ANCHETĂ'
 ]
-primary_product_links = ''.join(
-    f'<a href="{u(product_path(product))}">{h(product)}</a>'
-    for product in product_nav_order
-    if product in available_products and product != 'UNDE IEȘIM'
-)
-event_nav_link = f'<a class="nav-event-link" href="{u("/unde-iesim/")}">Unde ieșim</a>'
 section_nav_order = [
     'ACTUALITATE', 'ADMINISTRAȚIE', 'ECONOMIE', 'SIGURANȚĂ',
-    'UTIL', 'CULTURĂ', 'SPORT', 'EVENIMENTE'
+    'UTIL', 'EDUCAȚIE', 'CULTURĂ', 'SPORT', 'EVENIMENTE'
 ]
 topic_links = ''.join(
     f'<a href="{u(section_path(section))}">{h(section.replace("_", " ").title())}</a>'
-    for section in section_nav_order if section in sections
+    for section in section_nav_order if section in sections and section != 'EVENIMENTE'
 )
 nav = (
     '<div class="nav-stack">'
     '<nav class="nav nav-primary" aria-label="Navigație principală">'
     f'<a class="nav-latest" href="{u("/stiri/")}">Ultimele</a>'
+    f'<a class="nav-event-link" href="{u("/unde-iesim/")}">Unde ieșim</a>'
+    f'<a href="{u(imobiliare.RUTA)}">Imobiliare</a>'
     f'{topic_links}'
-    f'{event_nav_link}'
     '</nav>'
     '</div>'
 )
 
-# Every editorial format keeps a stable link (enrich_metadata.py checks for
-# these paths and would otherwise re-insert them into the main navigation).
+# „Evenimente” rămâne în subsol: în meniu se confunda cu agenda din „Unde ieșim”.
+# Formatele fără niciun articol nu apar în subsol; paginile lor rămân la aceeași adresă.
 FOOTER_FORMATS = (
     ('/valcea-azi/', 'Vâlcea azi'), ('/pe-scurt/', 'Pe scurt'),
     ('/clarificam/', 'Clarificăm'), ('/verificat/', 'Verificat'),
     ('/ce-urmeaza/', 'Ce urmează'), ('/dosar/', 'Dosar'),
     ('/profil-oameni/', 'Profil/Oameni'), ('/ancheta/', 'Anchetă'),
+)
+EVENT_HREF = 'mailto:redactie@valceaclar.ro?subject=' + quote('Eveniment pentru agendă') + '&amp;body=' + quote(
+    'Numele evenimentului:\nData și ora:\nLocul și localitatea:\nPreț sau intrare liberă:\nOrganizator:\nLink public (site, Facebook, bilete):\n')
+RETELE = (
+    ('Facebook', 'https://www.facebook.com/valceaclar'),
+    ('Instagram', 'https://www.instagram.com/valceaclar/'),
+    ('TikTok', 'https://www.tiktok.com/@valceaclar'),
 )
 TIP_HREF = 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
 footer_html = (
@@ -450,7 +460,8 @@ footer_html = (
     f'<a class="footer-brand" href="{u("/")}">VÂLCEA CLAR</a>'
     '<p>Știri locale din județul Vâlcea, cu sursele la vedere. Ce se întâmplă. Ce știm. Ce contează.</p>'
     f'<p><a class="footer-tip" href="{TIP_HREF}">Trimite o informație →</a></p>'
-    '<p class="footer-mail">redactie@valceaclar.ro</p>'
+    '<p class="footer-mail"><a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a></p>'
+    '<p class="footer-social">' + ''.join(f'<a href="{url}" rel="noopener">{name}</a>' for name, url in RETELE) + '</p>'
     '</div>'
     '<nav aria-label="Secțiuni"><h2>Secțiuni</h2>'
     f'<a href="{u("/")}">Acasă</a><a href="{u("/stiri/")}">Ultimele știri</a>'
@@ -460,10 +471,12 @@ footer_html = (
     )
     + '</nav>'
     '<nav aria-label="Formate"><h2>Formate</h2>'
-    + ''.join(f'<a href="{u(path)}">{h(label)}</a>' for path, label in FOOTER_FORMATS)
-    + f'<a href="{u("/unde-iesim/")}">Unde ieșim</a></nav>'
+    + ''.join(f'<a href="{u(path)}">{h(label)}</a>' for path, label in FOOTER_FORMATS if label.upper() in available_products)
+    + f'<a href="{u("/unde-iesim/")}">Unde ieșim</a>'
+    f'<a href="{u(imobiliare.RUTA)}">Imobiliare</a></nav>'
     '<nav aria-label="Despre"><h2>Redacția</h2>'
     f'<a href="{u("/despre/")}">Despre</a>'
+    f'<a href="{u("/pentru-firme/")}">Pentru firme și organizatori</a>'
     f'<a href="{u("/termeni/")}">Termeni</a>'
     f'<a href="{u("/confidentialitate/")}">Confidențialitate</a>'
     '</nav>'
@@ -471,9 +484,19 @@ footer_html = (
 )
 
 
+def urmareste():
+    """Invitația de a reveni: cei mai mulți cititori vin o dată, dintr-o postare."""
+    return (
+        '<aside class="urmareste"><div><strong>Știrile din Vâlcea, pe Facebook</strong>'
+        '<p>Urmărește pagina și vezi știrile noi când apar.</p></div>'
+        f'<a class="buton" href="{RETELE[0][1]}" rel="noopener">Urmărește Vâlcea Clar</a></aside>'
+    )
+
+
 def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_path='/', body_class=''):
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else ''
     canonical = route_url(canonical_path)
+    page_nav = nav.replace(f'href="{u(canonical_path)}"', f'href="{u(canonical_path)}" aria-current="page"')
     return f'''<!doctype html>
 <html lang="ro">
 <head>
@@ -487,6 +510,8 @@ def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_p
 <meta property="og:title" content="{h(title)}">
 <meta property="og:description" content="{h(desc)}">
 <meta property="og:url" content="{h(canonical)}">
+<link rel="icon" href="{u('/assets/icon.png')}" type="image/png">
+<link rel="apple-touch-icon" href="{u('/assets/icon.png')}">
 <link rel="stylesheet" href="{u('/assets/site.css')}">
 </head>
 <body class="theme-editorial-2026 {h(body_class)}">
@@ -497,7 +522,7 @@ def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_p
     <div class="tag">Știri locale verificate · județul Vâlcea</div>
     <a class="tip-link" href="{TIP_HREF}">Trimite o informație</a>
   </div>
-  {nav}
+  {page_nav}
 </header>
 <main id="main">{body}</main>
 {footer_html}
@@ -529,19 +554,10 @@ def stream_story(article):
     )
 
 
-# Each current story appears once on the homepage: lead, rail, the
-# "Pe scurt" strip (only when there are enough stories to fill it without
-# repeating), then the stream. Section blocks show only stories not yet shown.
+# Each current story appears once on the homepage: lead, rail, then the stream.
 lead = current_articles[0] if current_articles else None
 rail_articles = current_articles[1:4]
-_rest = current_articles[4:]
-strip_articles = _rest[:3] if len(_rest) >= 6 else []
-stream_articles = _rest[len(strip_articles):]
-home_shown_ids = {str(a.get('id') or '') for a in current_articles[:4] + strip_articles + stream_articles}
-latest_links = ''.join(
-    f'<a href="{story_href(a)}"><span>{h(article_product(a))} · {h(a["section"])}</span>{h(a["headline"])}</a>'
-    for a in strip_articles
-)
+stream_articles = current_articles[4:]
 
 
 def edition_status():
@@ -549,8 +565,8 @@ def edition_status():
     fresh = bool(latest) and (datetime.now(LOCAL_TZ) - latest).days < 2
     label = 'Ediție continuă' if fresh else 'Ultima ediție'
     return (
-        f'<div class="status"><div><b>{label}</b> · tot județul Vâlcea</div>'
-        f'<div>Ultima actualizare: {h(pretty_date(current_articles[0].get("published")))}</div></div>'
+        f'<div class="status"><b>{label}</b>'
+        f'<div>Actualizat {h(short_date(current_articles[0].get("published")))}</div></div>'
     )
 
 def local_today():
@@ -615,17 +631,32 @@ def next_sport():
     return rows[0] if rows else None
 
 
-def local_life_tabs(active='events'):
+def local_life_sections():
     # Filele fără date nu se mai arată: o filă goală arată ca o promisiune neținută.
-    tabs = [
+    return [
         ('events', '/unde-iesim/', 'Evenimente', True),
         ('sport', '/unde-iesim/sport/', 'Sport', bool(sports)),
         ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings') or cinema.get('venues'))),
         ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
         ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(restaurants)),
+        ('ski', ghid_schi.RUTA, 'Schi', ghid_schi.in_sezon(date.fromisoformat(local_today()))),
         ('fitness', '/unde-iesim/fitness/', 'Fitness', bool(fitness)),
     ]
-    tabs = [(key, path, label) for key, path, label, shown in tabs if shown or key == active]
+
+
+def acces_rapid():
+    """Pe prima pagină, scurtături spre ghidurile folosite zilnic, cele mai căutate întâi."""
+    ordine = ['daily-menu', 'restaurants', 'ski', 'events', 'cinema', 'sport', 'fitness']
+    ghiduri = {key: (path, label) for key, path, label, shown in local_life_sections() if shown}
+    return (
+        '<nav class="local-life-tabs acces-rapid" aria-label="Ghiduri utile">'
+        + ''.join(f'<a href="{u(ghiduri[key][0])}">{h(ghiduri[key][1])}</a>' for key in ordine if key in ghiduri)
+        + f'<a href="{u(imobiliare.RUTA)}">Prețuri la case</a></nav>'
+    )
+
+
+def local_life_tabs(active='events'):
+    tabs = [(key, path, label) for key, path, label, shown in local_life_sections() if shown or key == active]
     return (
         '<nav class="local-life-tabs" aria-label="Ghid local">'
         + ''.join(
@@ -677,7 +708,6 @@ def home_local_life():
         '<section class="home-local-life home-events" aria-label="Vâlcea, în oraș">'
         '<div class="home-local-life-head"><div><span>Agenda VÂLCEA CLAR</span><h2>Vâlcea, în oraș</h2></div>'
         f'<a href="{u("/unde-iesim/")}">Vezi ghidul complet →</a></div>'
-        + local_life_tabs(active='')
         + ((
             '<div class="home-local-life-grid">'
             + ''.join(
@@ -691,11 +721,15 @@ def home_local_life():
     )
 
 
+# în sezon, esențialul de la Transalpina stă imediat după știrea principală
+home_schi = (ghid_schi.caseta_acasa(u, os.environ.get('VALCEA_CLAR_SCHI', ghid_schi.DATE))
+             if ghid_schi.in_sezon(date.fromisoformat(local_today())) else '')
+
 if current_articles:
     home = (
         '<div data-layout="continuous-story-first">'
         + edition_status()
-        + (f'<aside class="headline-strip" aria-label="Pe scurt"><span>Pe scurt</span>{latest_links}</aside>' if strip_articles else '')
+        + acces_rapid()
         + '<section class="lead-grid" aria-label="Principal">'
         '<article class="hero">'
         f'{image_html(lead, True)}'
@@ -707,35 +741,15 @@ if current_articles:
         + ''.join(mini_story(a) for a in rail_articles)
         + f'<a class="more-link" href="{u("/stiri/")}">Toate știrile →</a></aside>'
         '</section>'
+        + home_schi
         + '<section class="section latest-section">'
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
         '</section>'
         + home_local_life()
+        + urmareste()
     )
-    
-    for section in sections:
-        section_articles = [
-            a for a in current_articles
-            if a.get('section') == section and str(a.get('id') or '') not in home_shown_ids
-        ]
-        if not section_articles:
-            continue
-        home += (
-            f'<section class="section section-block" id="home-{h(section.lower())}">'
-            f'<div class="section-head"><h2>{h(section.title())}</h2>'
-            f'<a href="{u(section_path(section))}">Vezi secțiunea →</a></div>'
-            '<div class="cards">'
-            + ''.join(
-                '<article class="card">'
-                f'{image_html(a)}{product_kicker(a)}'
-                f'<h3><a href="{story_href(a)}">{h(a["headline"])}</a></h3>'
-                f'<p>{h(a["dek"])}</p>{story_meta(a, True)}'
-                '</article>'
-                for a in section_articles[:3]
-            )
-            + '</div></section>'
-        )
+
     home += '</div>'
 else:
     home = (
@@ -746,6 +760,7 @@ else:
         '<p>Preferăm un flux gol unei știri vechi, reciclate sau fără miză locală. Arhiva rămâne disponibilă, iar informațiile utile continuă în ghidul local.</p>'
         f'<p><a class="more-link" href="{u("/stiri/")}">Vezi fluxul curent →</a></p>'
         '</section>'
+        + home_schi
         + home_local_life()
         + '</div>'
     )
@@ -755,31 +770,21 @@ else:
     encoding='utf-8',
 )
 
-rows = ''
-current_sections = []
-for article in current_articles:
-    section = article.get('section', 'ȘTIRI')
-    if section not in current_sections:
-        current_sections.append(section)
-
-for section in current_sections:
-    section_articles = [a for a in current_articles if a.get('section') == section]
-    rows += f'<section class="news-section" id="{h(section.lower())}"><div class="section-head"><h2>{h(section.title())}</h2></div>'
-    for a in section_articles:
-        thumb = image_html(a) if a.get('image') else ''
-        rows += (
-            '<article class="list-row">'
-            f'<div class="list-media">{thumb}</div>'
-            f'<div>{product_kicker(a)}<h2><a href="{story_href(a)}">{h(a["headline"])}</a></h2>'
-            f'<p>{h(a["dek"])}</p>{story_meta(a, True)}</div></article>'
-        )
-    rows += '</section>'
-
+latest_articles = sorted(current_articles, key=lambda row: str(row.get('published') or ''), reverse=True)
 stiri_body = (
-    '<div class="page-head"><div class="eyebrow">Flux editorial</div><h1 class="page-title">Ultimele știri</h1>'
-    '<p class="page-dek">Fluxul curent VÂLCEA CLAR: numai materialele care sunt încă relevante acum. Articolele ieșite din actualitate rămân accesibile în arhivă și în secțiunile tematice.</p></div>'
-    + ('<div class="zero-current-state" data-current-story-count="0"><strong>Nicio știre curentă nu trece acum pragul editorial.</strong><p>Nu completăm fluxul cu articole vechi sau filler.</p></div>' if not current_articles else '')
-    + f'<div class="list">{rows}</div>'
+    '<div class="page-head"><h1 class="page-title">Ultimele știri</h1></div>'
+    + (
+        '<div class="story-stream archive-stream">' + ''.join(stream_story(a) for a in latest_articles) + '</div>'
+        if latest_articles else
+        '<div class="zero-current-state" data-current-story-count="0"><strong>Nu avem acum o știre nouă.</strong></div>'
+    )
+    + '<nav class="mai-vechi" aria-label="Știri mai vechi"><h2>Știri mai vechi, pe secțiuni</h2>'
+    + ''.join(
+        f'<a href="{u(section_path(section))}">{h(section.title())}</a>'
+        for section in section_nav_order if section in sections
+    )
+    + '</nav>'
+    + urmareste()
 )
 
 
@@ -846,12 +851,6 @@ def event_card(event):
 
 def event_discovery_page():
     upcoming = upcoming_events()
-    categories = []
-    for event in upcoming:
-        category = str(event.get('category') or 'Eveniment')
-        if category not in categories:
-            categories.append(category)
-
     month_names = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie']
     months = []
     for event in upcoming:
@@ -862,19 +861,13 @@ def event_discovery_page():
     def month_anchor(year, month):
         return f'{month_names[month - 1]}-{year}'
 
-    date_chips = (
+    # la câteva evenimente, lista se vede oricum întreagă
+    date_chips = '' if len(upcoming) < 6 else (
         '<div class="event-date-chips" aria-label="Perioadă">'
         '<a href="#agenda">Următoarele</a>'
         + ''.join(f'<a href="#{month_anchor(y, m)}">{h(month_names[m - 1].title())}</a>' for y, m in months)
         + '</div>'
     )
-    category_chips = (
-        '<div class="event-filter-row" aria-label="Categorii">'
-        '<span>Filtre</span>'
-        + ''.join(f'<a href="#cat-{h(slugify(category))}">{h(category)}</a>' for category in categories)
-        + '</div>'
-    )
-
     groups = []
     for year, month in months:
         rows = [event for event in upcoming
@@ -886,25 +879,20 @@ def event_discovery_page():
             + '</section>'
         )
 
-    empty_note = ''
-    if len(upcoming) < 6:
-        empty_note = (
-            '<aside class="event-inventory-note"><strong>Calendar în extindere</strong>'
-            '<p>Publicăm numai evenimente pentru care data și sursa au fost verificate. '
-            'Redacția completează agenda pe măsură ce organizatorii publică programele și accesul.</p></aside>'
-        )
     return (
         '<div class="event-hub">'
         '<div class="event-hero"><div class="eyebrow">Ghid local · VÂLCEA CLAR</div>'
         '<h1>UNDE IEȘIM</h1>'
         '<p>Concerte, spectacole, festivaluri și lucruri de făcut în Vâlcea — ordonate după dată și verificate editorial.</p></div>'
-        + local_life_tabs('events') + date_chips + category_chips + empty_note +
+        + local_life_tabs('events') + date_chips +
         '<section class="event-agenda" id="agenda"><div class="event-agenda-title"><h2>Agenda verificată</h2>'
         f'<span>{len(upcoming)} {"eveniment programat" if len(upcoming) == 1 else "evenimente programate"}</span></div>'
         + ''.join(groups) +
         '</section>'
         '<aside class="event-tip"><strong>Știi un eveniment care lipsește?</strong>'
-        '<span>Trimite-ne organizatorul, data și o sursă publică la redactie@valceaclar.ro.</span></aside>'
+        '<span>Apariția în agendă e gratuită. Ne trebuie data, locul și un link public.</span>'
+        f'<a class="buton" href="{EVENT_HREF}">Trimite evenimentul</a></aside>'
+        + urmareste() +
         '</div>'
     )
 
@@ -1048,6 +1036,12 @@ local_life_routes = [
 for route, title, body, desc in local_life_routes:
     write_route(route, shell(title, body, desc, route, 'local-life-page'))
 
+write_route(imobiliare.RUTA, shell(
+    'Imobiliare în Vâlcea: vânzări și prețuri cerute — VÂLCEA CLAR',
+    imobiliare.pagina(load('imobiliare.json'), articles, u, datetime.now(LOCAL_TZ).date()),
+    'Câte case, apartamente și terenuri se vând în județul Vâlcea și ce prețuri se cer, lună de lună, cu surse.',
+    imobiliare.RUTA, 'local-life-page'))
+
 (OUT / 'assets/meniuri.js').write_text((C / 'meniuri.js').read_text(encoding='utf-8'), encoding='utf-8')
 shutil.copytree(C / 'vendor/leaflet', OUT / 'assets/leaflet', dirs_exist_ok=True)
 (OUT / 'assets/restaurante.js').write_text((C / 'restaurante.js').read_text(encoding='utf-8'), encoding='utf-8')
@@ -1069,6 +1063,22 @@ for loc, n in ghid_restaurante.localitati_principale(restaurants, ghid_restauran
         f'Unde mâncăm în {loc}: {ghid_restaurante.numar_localuri(n)}, cu adresă, telefon și hartă.',
         route, 'local-life-page'))
     restaurant_routes.append(route)
+
+# --- schi: datele de zi cu zi le citește browserul din schi.json ---
+(OUT / 'assets/schi.js').write_text((C / 'schi.js').read_text(encoding='utf-8'), encoding='utf-8')
+schi_date = os.environ.get('VALCEA_CLAR_SCHI', ghid_schi.DATE)
+schi_stiri = {row['id']: ghid_schi.stiri(row, articles, date.fromisoformat(local_today()), parse_dt, story_href) for row in schi['statiuni']}
+schi_routes = [(
+    ghid_schi.RUTA, 'Schi la Transalpina și Rânca azi: pârtii, zăpadă, prețuri — VÂLCEA CLAR',
+    ghid_schi.pagina_comparatie(schi, u, local_life_tabs('ski'), schi_stiri['transalpina'], schi_date),
+    'Transalpina sau Rânca? Pârtii deschise, vremea, drumurile, skipass și închirieri, comparate azi.')]
+schi_routes += [(
+    ghid_schi.ruta(row), f'Schi la {row["nume"]}: pârtii, webcam, vreme și prețuri azi — VÂLCEA CLAR',
+    ghid_schi.pagina_statiune(row, schi, u, local_life_tabs('ski'), schi_stiri[row['id']], schi_date),
+    f'{row["nume"]} azi: starea pârtiilor, camere live, prognoza, drumul, prețuri la skipass și echipament, unde mâncăm.')
+    for row in schi['statiuni']]
+for route, title, body, desc in schi_routes:
+    write_route(route, shell(title, body, desc, route, 'local-life-page'))
 
 section_routes = []
 for section in sections:
@@ -1100,6 +1110,25 @@ for old_section, new_section in SECTION_ALIASES.items():
     )
 
 
+# Ghidul propus sub articol. Secțiunea SIGURANȚĂ lipsește intenționat: sub un accident nu recomandăm restaurante.
+GHID_PE_SECTIUNE = {
+    **dict.fromkeys(('SPORT', 'CULTURĂ', 'EVENIMENTE'), ('/unde-iesim/', 'Ce mai e în Vâlcea', 'Agenda cu evenimente, locuri și ore')),
+    **dict.fromkeys(('ADMINISTRAȚIE', 'ECONOMIE'), (imobiliare.RUTA, 'Cât costă o locuință în Vâlcea', 'Vânzări și prețuri cerute, cu surse')),
+    **dict.fromkeys(('UTIL', 'EDUCAȚIE', 'ACTUALITATE'), (
+        ghid_restaurante.RUTA, 'Unde mâncăm în Vâlcea', f'{ghid_restaurante.numar_localuri(len(restaurants))}, cu telefon și hartă')),
+}
+
+
+def ghid_potrivit(article):
+    if article.get('section') not in GHID_PE_SECTIUNE:
+        return ''
+    path, title, detail = GHID_PE_SECTIUNE[article['section']]
+    return (
+        f'<a class="ghid-propus" href="{u(path)}"><span>Ghidurile Vâlcea Clar</span>'
+        f'<strong>{h(title)} →</strong><small>{h(detail)}</small></a>'
+    )
+
+
 for article in articles:
     canonical_path = '/stiri/' + article['id'] + '/'
     canonical = route_url(canonical_path)
@@ -1123,14 +1152,16 @@ for article in articles:
         f'<p class="dek">{h(article["dek"])}</p>{story_meta(article)}'
         f'{article_media_block}'
         f'{product_signpost(article)}'
-        '<div class="share-bar" aria-label="Distribuie articolul"><span>Distribuie</span>'
+        f'<div class="article-body">{paragraphs}</div>'
+        '<div class="share-bar" aria-label="Distribuie articolul"><span>Trimite mai departe</span>'
         f'<a href="{h(fb)}" rel="nofollow noopener">Facebook</a>'
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
         f'<a href="{h(mail)}">Email</a></div>'
-        f'<div class="article-body">{paragraphs}</div>'
-        f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul></section>'
+        f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul>{nota_ai(article)}</section>'
         f'{related_block(article)}'
-        f'<a class="back" href="{u("/stiri/")}">← Înapoi la flux</a>'
+        f'{ghid_potrivit(article)}'
+        f'{urmareste()}'
+        f'<a class="back" href="{u("/stiri/")}">Toate știrile →</a>'
         '</article>'
     )
     write_route(
@@ -1142,9 +1173,34 @@ about = (
     '<div class="legal article"><div class="kicker">Despre publicație</div><h1>VÂLCEA CLAR</h1>'
     '<p class="dek">VÂLCEA. CLAR. — Ce se întâmplă. Ce știm. Ce contează.</p>'
     '<section><h2>Principiul editorial</h2><p>Separăm faptele confirmate de interpretări, folosim documente și surse identificabile și marcăm explicit limitele informației disponibile.</p></section>'
-    '<section><h2>Publicare continuă</h2><p>Fluxul este actualizat pe măsură ce apar informații relevante. Automatizarea poate descoperi și pregăti materiale, însă controalele de risc rămân fail-closed.</p></section></div>'
+    '<section><h2>Publicare continuă</h2><p>Fluxul este actualizat pe măsură ce apar informații relevante.</p></section>'
+    '<section id="inteligenta-artificiala"><h2>Cum folosim inteligența artificială</h2>'
+    '<p>Știrile sunt redactate cu ajutorul inteligenței artificiale. Folosim modelele Claude, făcute de compania Anthropic: '
+    'Claude Haiku 5.5 caută și sortează informațiile, iar Claude Sonnet 5.5 scrie textul și îl compară apoi cu sursele.</p>'
+    '<p>Și inteligența artificială poate greși. De aceea sursele sunt la finalul fiecărei știri, iar greșelile le poți semnala la '
+    '<a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a>.</p></section></div>'
 )
 write_route('despre', shell('Despre — VÂLCEA CLAR', about, canonical_path='/despre/'))
+
+firme = (
+    '<div class="legal article"><h1>Pentru firme și organizatori</h1>'
+    '<p class="dek">Cum apari corect în ghidurile Vâlcea Clar și cum ne trimiți noutăți. Toate cele de mai jos sunt gratuite.</p>'
+    '<section><h2>Ai un restaurant, o pizzerie sau un pub</h2>'
+    f'<p>Caută-ți localul în <a href="{u(ghid_restaurante.RUTA)}">ghidul de restaurante</a>. Dacă lipsește ori telefonul, adresa sau programul sunt greșite, scrie-ne și corectăm. '
+    f'Dacă publici zilnic meniul pe Instagram, îl putem prelua în pagina <a href="{u(ghid_restaurante.RUTA_MENIU)}">Meniul zilei</a>. Locul în listă nu se cumpără.</p>'
+    f'<p><a class="buton" href="mailto:redactie@valceaclar.ro?subject={quote("Localul meu în ghid")}">Scrie-ne despre local</a></p></section>'
+    '<section><h2>Organizezi un eveniment</h2>'
+    f'<p>Trimite-ne data, locul și un link public, iar noi îl verificăm înainte să apară în <a href="{u("/unde-iesim/")}">agendă</a>.</p>'
+    f'<p><a class="buton" href="{EVENT_HREF}">Trimite evenimentul</a></p></section>'
+    '<section><h2>Ai un comunicat de presă</h2>'
+    '<p>Redacția decide ce devine știre. Trimiterea unui comunicat nu garantează publicarea.</p>'
+    f'<p><a class="buton" href="mailto:redactie@valceaclar.ro?subject={quote("Comunicat de presă")}">Trimite comunicatul</a></p></section>'
+    '<section><h2>Reclamă</h2>'
+    '<p>Acum nu publicăm reclamă plătită. Știrile și locurile în ghiduri nu sunt de vânzare.</p></section></div>'
+)
+write_route('pentru-firme', shell(
+    'Pentru firme și organizatori — VÂLCEA CLAR', firme,
+    'Cum apar localurile și evenimentele în ghidurile Vâlcea Clar și cum trimiți un comunicat.', '/pentru-firme/'))
 
 for slug in ['termeni', 'confidentialitate']:
     item = legal[slug]
@@ -1172,6 +1228,7 @@ sitemap_entries = [
     ('/', latest_value),
     ('/stiri/', latest_value),
     ('/despre/', ''),
+    ('/pentru-firme/', ''),
     ('/termeni/', ''),
     ('/confidentialitate/', ''),
 ]
@@ -1182,7 +1239,8 @@ for path, page_articles in product_routes + section_routes:
     sitemap_entries.append((path, page_lastmod))
 for route, _, _, _ in local_life_routes:
     sitemap_entries.append((route, latest_value))
-sitemap_entries.extend((route, '') for route in restaurant_routes)
+sitemap_entries.append((imobiliare.RUTA, ''))
+sitemap_entries.extend((route, '') for route in restaurant_routes + [row[0] for row in schi_routes])
 for article in articles:
     sitemap_entries.append((f'/stiri/{article["id"]}/', sitemap_lastmod(article.get('published'))))
 

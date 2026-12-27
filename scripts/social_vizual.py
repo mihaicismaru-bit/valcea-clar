@@ -73,7 +73,7 @@ def og_image(html: str, baza: str) -> str | None:
         m = re.search(r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]*>' % re.escape(prop), html, re.I)
         if m:
             c = re.search(r'content=["\']([^"\']+)', m.group(0), re.I)
-            if c and not re.search(r'logo|sigla|favicon|default|/images/system/|_cat_', c.group(1), re.I):
+            if c and not re.search(r'logo|sigla|favicon|default|no-?im(g|age)|placeholder|/images/system/|_cat_', c.group(1), re.I):
                 return urllib.parse.urljoin(baza, c.group(1).strip())
     return None
 
@@ -95,7 +95,7 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
     # og:image întâi, apoi primele imagini mari din pagină (afișe, fotografii de eveniment).
     candidati = [c for c in [og_image(html, url)] if c]
     for src in re.findall(r'(?:src|data-src|data-lazy-src|data-orig-file|href)=["\']([^"\'\s]+?\.(?:jpe?g|png|webp))(?:\?[^"\']*)?["\']', html, re.I):
-        if not re.search(r'logo|sigla|favicon|icon|banner|flag|steag|preloader|sprite|/images/system/|_cat_', src, re.I):
+        if not re.search(r'logo|sigla|favicon|no-?im(g|age)|placeholder|icon|banner|flag|steag|preloader|sprite|/images/system/|_cat_', src, re.I):
             candidati.append(urllib.parse.urljoin(url, src))
     vazute = set()
     for img_url in candidati[:6]:
@@ -109,9 +109,6 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
         if _imagine_buna(date):
             return date, {'tip': 'oficiala', 'credit': f'Foto: {_nume_sursa(art)}', 'sursa': img_url, 'url_imagine': img_url}
     return None
-
-
-RAW = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/'
 
 
 def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
@@ -130,7 +127,7 @@ def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
     if not _imagine_buna(date):
         return None
     return date, {'tip': 'oficiala', 'credit': f'Foto: {f["credit"]}', 'sursa': f.get('sursa', ''),
-                  'url_imagine': RAW + f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
+                  'url_imagine': f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
 
 
 def _potriveste_luna(f: dict, luna: int) -> bool:
@@ -188,9 +185,9 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
         except Exception:
             continue
         if _imagine_buna(date):
-            # Pozele proprii (fisier) se servesc din repo, ca site-ul să le poată descărca.
-            url = RAW + f['fisier'] if f.get('fisier') else f.get('url', '')
-            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or url, 'url_imagine': url,
+            # Pozele proprii (fisier) se citesc din depozit la build, deci nu au un URL de sursă.
+            url = f.get('fisier') or f.get('url', '')
+            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or f.get('url', ''), 'url_imagine': url,
                           'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
     return None
 

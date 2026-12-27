@@ -143,6 +143,8 @@ def de_postat(postate: dict, acum: datetime) -> list[dict]:
     cu_ig = instagram_foto()
     for f in sorted(SOCIAL.glob('*.json')):
         art = json.loads(f.read_text(encoding='utf-8'))
+        if art.get('doar_reel'):  # video fără articol: se publică doar ca Reel
+            continue
         evidenta = postate.get(art['id'], {})
         if evidenta.get('facebook') and (evidenta.get('instagram') or not cu_ig):
             continue
@@ -290,7 +292,7 @@ def main(argv=None) -> int:
         return verifica(token)
     if args.etapa == 'inlocuieste':
         return inlocuieste(args.stare, token, args.id or '')
-    return posteaza(args.stare, token, os.environ.get('GITHUB_REPOSITORY', 'mihaicismaru-bit/valcea-clar'))
+    return posteaza(args.stare, token, os.environ['GITHUB_REPOSITORY'])
 
 
 if __name__ == '__main__':

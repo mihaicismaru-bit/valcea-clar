@@ -84,6 +84,11 @@ def e_oficial(url: str, t1: set[str], t2: set[str]) -> bool:
     return not _in(host, t2) and (_in(host, t1) or bool(OFICIAL.search(host)))
 
 
+def e_presa(url: str, t2: set[str]) -> bool:
+    """Pagina unui ziar sau a unui agregator. Comunicatele de pe AGERPRES sunt ale instituțiilor."""
+    return _in(gazda(url), t2) and not (gazda(url) == 'agerpres.ro' and urlparse(url).path.startswith('/comunicate/'))
+
+
 def cauta(client, cost, cerere: str, maxim: int) -> tuple[list[dict], str]:
     """Rulează căutarea și întoarce rezultatele brute (url, titlu, vechime) și textul modelului."""
     mesaje = [{'role': 'user', 'content': cerere}]
