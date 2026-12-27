@@ -123,6 +123,21 @@ class Stare(unittest.TestCase):
         self.assertNotIn('actualizat', schi.aduna({}, {'a': cade}, {'07': False}, 'azi')[0])
 
 
+class Camere(unittest.TestCase):
+    def test_imaginea_inghetata_nu_trece_drept_live(self):
+        self.assertFalse(schi.transmite('<div class="wcr"><img src="latest.jpg"><a>webcamromania.ro · transmisiune întreruptă</a></div>'))
+        self.assertTrue(schi.transmite('<div class="wcr"><script>window.WRPlayer.mount()</script></div>'))
+        with self.assertRaises(ValueError):
+            schi.transmite('<title>Un moment, vă rog…</title>')
+
+    def test_starea_de_pe_camere_live(self):
+        pagina = ('<a class="card" href="https://x/a/" data-i="0"><div><span class="badge live">LIVE</span></div></a>'
+                  '<a class="card" href="https://x/b/" data-i="1"><div><span class="badge off">OFFLINE</span></div></a>')
+        self.assertEqual(schi.camere_live(pagina, ['https://x/a/', 'https://x/b/', 'https://x/c/']), {'https://x/a/': True, 'https://x/b/': False, 'https://x/c/': False})
+        with self.assertRaises(ValueError):
+            schi.camere_live('<html></html>', ['https://x/a/'])
+
+
 class Pagini(unittest.TestCase):
     def test_sezon(self):
         self.assertTrue(ghid_schi.in_sezon(date(2027, 1, 5)))

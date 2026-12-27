@@ -36,6 +36,7 @@ RANCA_ECHIPAMENT = 'https://skiranca.ro/inchiriere-echipamente/'
 ROBERT_RENT = 'https://inchirieri-ski-transalpina.ro/preturi'
 ANM = 'https://www.meteoromania.ro/wp-json/meteoapi/v2/'
 BULETIN = 'https://www.meteoromania.ro/Upload-Produse/nivologie/nivologie.pdf'
+CAMERE_LIVE = 'https://camere-live.ro/'
 CNAIR = 'https://dispecerat.andnet.ro/index.php'
 MET = 'https://api.met.no/weatherapi/locationforecast/2.0/complete?lat={lat}&lon={lon}&altitude={altitudine}'
 # localitățile de pe drumul spre pârtii, așa cum apar în atenționările ANM
@@ -343,6 +344,23 @@ def drumuri(pagina: str) -> list[dict]:
     return rezultat
 
 
+# --- Camerele: arătăm doar ce transmite acum, nu imagini înghețate ---
+
+def transmite(pagina: str) -> bool:
+    """WebcamRomania lasă ultima imagine când transmisia cade, uneori veche de săptămâni, cu o notă mică."""
+    if 'class="wcr' not in pagina:
+        raise ValueError('pagina camerei nu mai are forma știută')
+    return 'transmisiune întreruptă' not in pagina and ('WRPlayer.mount' in pagina or '<iframe' in pagina)
+
+
+def camere_live(pagina: str, adrese: list[str]) -> dict:
+    """camere-live.ro scrie pe fiecare cameră LIVE sau OFFLINE."""
+    stari = dict(re.findall(r'<a class="card" href="([^"]+)".*?class="badge (\w+)"', pagina, re.S))
+    if not stari:
+        raise ValueError('lista de camere nu mai are forma știută')
+    return {a: stari.get(a) == 'live' for a in adrese}
+
+
 # --- Totul la un loc ---
 
 def surse(ghid: dict) -> dict:
@@ -356,6 +374,8 @@ def surse(ghid: dict) -> dict:
         'avertizari': lambda: avertizari(citeste_json(ANM + 'avertizari-generale'), citeste_json(ANM + 'avertizari-nowcasting')),
         'avalanse': lambda: avalanse(text_pdf(citeste(BULETIN))),
         'drumuri': lambda: drumuri(citeste_text(CNAIR)),
+        'camere': lambda: {c['url']: transmite(citeste_text(c['url'])) for s in ghid['statiuni'] for c in s['camere']},
+        'camere_linkuri': lambda: camere_live(citeste_text(CAMERE_LIVE), [c['url'] for s in ghid['statiuni'] for c in s['camere_linkuri']]),
     }
     for s in ghid['statiuni']:
         for loc in ('sus', 'jos'):

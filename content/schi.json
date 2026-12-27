@@ -18,12 +18,16 @@
    "statie": "VOINEASA",
    "camere": [
     {
-     "nume": "Pârtia și baza",
+     "nume": "Pârtia de sus",
      "url": "https://webcamromania.ro/embed/webcam-partia-transalpina/"
     },
     {
+     "nume": "Telegondola și baza",
+     "url": "https://webcamromania.ro/embed/webcam-ski-resort-transalpina/"
+    },
+    {
      "nume": "Cota 2000",
-     "url": "https://www.youtube-nocookie.com/embed/mKr1AWBOY3U"
+     "url": "https://webcamromania.ro/embed/webcam-domeniul-transalpina/"
     }
    ],
    "camere_sursa": {
@@ -59,7 +63,8 @@
      "site": "https://cabanaobarsialotrului.ro/"
     }
    ],
-   "stiri": "transalpin|obârșia lotrului|pârti"
+   "stiri": "transalpin|obârșia lotrului|pârti",
+   "camere_linkuri": []
   },
   {
    "id": "ranca",
@@ -79,12 +84,8 @@
    "statie": "RANCA",
    "camere": [
     {
-     "nume": "Pârtia principală",
+     "nume": "Pârtia și panorama",
      "url": "https://webcamromania.ro/embed/webcam-ranca/"
-    },
-    {
-     "nume": "Baza pârtiei",
-     "url": "https://webcamromania.ro/embed/webcam-partie-ranca/"
     }
    ],
    "camere_sursa": {
@@ -127,7 +128,41 @@
      "site": "https://tavernaolteanului.ro/"
     }
    ],
-   "stiri": "rânca|transalpin"
+   "stiri": "rânca|transalpin",
+   "camere_linkuri": [
+    {
+     "nume": "Pârtia M1",
+     "url": "https://camere-live.ro/webcam-ranca-m1/"
+    },
+    {
+     "nume": "Telescaunul M3",
+     "url": "https://camere-live.ro/camera-live-ranca-telescaun-m3/"
+    },
+    {
+     "nume": "Pârtia M3",
+     "url": "https://camere-live.ro/camera-live-ranca-partie-m3/"
+    },
+    {
+     "nume": "Baza telescaunului",
+     "url": "https://camere-live.ro/webcam-live-ranca-telescaun-baza/"
+    },
+    {
+     "nume": "Pârtia de sanie",
+     "url": "https://camere-live.ro/ranca-partie-saniute/"
+    },
+    {
+     "nume": "Stațiunea și Păpușa",
+     "url": "https://camere-live.ro/webcam-ranca-papusa/"
+    },
+    {
+     "nume": "Drumul din stațiune",
+     "url": "https://camere-live.ro/webcam-statiunea-ranca-camera-1/"
+    },
+    {
+     "nume": "Panorama de sus",
+     "url": "https://camere-live.ro/ranca-panorama/"
+    }
+   ]
   }
  ]
 }
