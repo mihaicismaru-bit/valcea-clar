@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import unittest
 from datetime import date
@@ -133,6 +134,12 @@ class Pagini(unittest.TestCase):
             self.assertNotIn('<iframe', pagina)
             for f in s['inchirieri'] + s['mancare']:
                 self.assertRegex(pagina, rf'data-telefon="{f["telefon"]}" hidden')
+
+    def test_caseta_de_pe_prima_pagina_trimite_la_sectiuni_care_exista(self):
+        caseta = ghid_schi.caseta_acasa(lambda c: c)
+        pagina = ghid_schi.pagina_statiune(GHID['statiuni'][0], GHID, lambda c: c, '', '')
+        for ancora in re.findall(r'transalpina/#(\w+)', caseta):
+            self.assertIn(f'<section id="{ancora}">', pagina)
 
 
 if __name__ == '__main__':

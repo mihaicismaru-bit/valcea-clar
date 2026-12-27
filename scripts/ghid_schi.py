@@ -74,6 +74,21 @@ def pagina(corp, statiuni, u, file_locale, titlu, date, id_=''):
     )
 
 
+def caseta_acasa(u, date=DATE):
+    """Prima pagină: starea de azi la Transalpina, din aceleași date și cu aceleași limite ca ghidul."""
+    transalpina = u(f'{RUTA}transalpina/')
+    return (
+        f'<section class="schi-acasa" data-schi="{h(date)}" data-acasa aria-labelledby="schi-acasa-titlu">'
+        f'<div class="section-head"><h2 id="schi-acasa-titlu"><a href="{transalpina}">Transalpina azi</a></h2>'
+        f'<a href="{transalpina}">Tot ghidul →</a></div>'
+        '<div class="schi-alerte"></div><dl></dl>'
+        '<p class="schi-citire" role="status">Se încarcă datele de azi.</p>'
+        f'<div class="schi-acasa-linkuri"><a href="{transalpina}#camere">Camere live</a>'
+        f'<a href="{transalpina}#drum">Drumul</a><a href="{transalpina}#mancare">Unde mâncăm</a><a href="{u(RUTA)}">Compară cu Rânca</a></div>'
+        f'<script src="{u("/assets/schi.js")}" defer></script></section>'
+    )
+
+
 def pagina_comparatie(ghid, u, file_locale, stiri_html, date=DATE):
     statiuni = ghid['statiuni']
     corp = (
@@ -102,17 +117,17 @@ def pagina_statiune(statiune, ghid, u, file_locale, stiri_html, date=DATE):
         for c in s['camere'])
     corp = (
         '<section><h2>Azi pe pârtie</h2><div data-parte="partie"></div></section>'
-        f'<section><h2>Camere live</h2><div class="ghid-actiuni">{camere}</div><div class="schi-cadru"></div>'
+        f'<section id="camere"><h2>Camere live</h2><div class="ghid-actiuni">{camere}</div><div class="schi-cadru"></div>'
         f'<p class="ghid-mic">Imaginea se încarcă de la WebcamRomania sau YouTube abia după ce apeși. Mai multe camere sunt pe '
         f'<a href="{h(s["camere_sursa"]["url"])}" rel="nofollow noopener">{h(s["camere_sursa"]["nume"])}</a>.</p></section>'
         '<section><h2>Vremea</h2><div data-parte="vreme"></div></section>'
         '<section><h2>Zăpada</h2><div data-parte="zapada"></div></section>'
-        '<section><h2>Drumul</h2><ul>' + ''.join(f'<li>{h(a)}</li>' for a in s['acces']) + '</ul><div data-parte="drumuri"></div>'
+        '<section id="drum"><h2>Drumul</h2><ul>' + ''.join(f'<li>{h(a)}</li>' for a in s['acces']) + '</ul><div data-parte="drumuri"></div>'
         f'<div class="ghid-actiuni"><a href="https://www.google.com/maps/dir/?api=1&amp;destination={destinatie}" rel="noopener">Traseu pe hartă</a></div></section>'
         '<section><h2>Skipass</h2><div data-parte="skipass"></div></section>'
         '<section><h2>Închirieri și școală de schi</h2><div data-parte="echipament"></div>'
         f'<div class="schi-firme">{firme(s["inchirieri"])}</div></section>'
-        f'<section><h2>Unde mâncăm</h2><div class="schi-firme" data-parte="mancare">{firme(s["mancare"])}</div>'
+        f'<section id="mancare"><h2>Unde mâncăm</h2><div class="schi-firme" data-parte="mancare">{firme(s["mancare"])}</div>'
         f'<p>Pentru restul județului vezi <a href="{u("/unde-iesim/restaurante/")}">ghidul de restaurante</a>.</p></section>'
         '<section><h2>La nevoie</h2><p>Sună la 112 sau la Salvamont, <a href="tel:0725826668">0725 826 668</a> (0SALVAMONT).</p></section>' + stiri_html)
     return pagina(corp, ghid['statiuni'], u, file_locale, f'Schi la {s["nume"]}', date, s['id'])

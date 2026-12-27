@@ -2,7 +2,8 @@
 (() => {
   const pagina = document.querySelector('[data-schi]');
   if (!pagina) return;
-  const statiuni = JSON.parse(pagina.querySelector('.schi-config').textContent);
+  const acasa = 'acasa' in pagina.dataset; // caseta de pe prima pagină
+  const statiuni = acasa ? [] : JSON.parse(pagina.querySelector('.schi-config').textContent);
   const ORA = 36e5;
   const acum = Date.now();
   // „2026-12-27T10:31”, ora României: se compară ca text cu datele fără fus de la ANM și CNAIR
@@ -58,7 +59,7 @@
     buton.setAttribute('aria-expanded', 'true');
   });
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && Date.now() - acum > ORA) window.location.reload();
+    if (!acasa && !document.hidden && Date.now() - acum > ORA) window.location.reload();
   });
 
   const CER = [[/snow/, 'ninsoare'], [/sleet/, 'lapoviță'], [/rain/, 'ploaie'], [/clearsky/, 'senin'], [/fair/, 'mai mult senin'],
@@ -278,6 +279,27 @@
       cale.after(mic(['Restaurantele sunt cele de pe lista ', link('https://transalpinaski.ro/#cazare', 'domeniului schiabil'), '. Sună înainte, mai ales de sărbători.']));
     }
 
+    if (acasa) {
+      const randuri = [];
+      const rand = (nume, valoare, nota) => randuri.push(el('div', [el('dt', nume), el('dd', [valoare, nota ? el('small', nota) : ''])]));
+      const z = prognozaAzi('transalpina');
+      if (z) rand('Sus, la 1.974 m', interval(z), `${cer(z)}, vânt ${z.vant} km/h`);
+      if (stare) rand('Pârtii deschise', `${deschise(stare.partii)} din ${stare.partii.length}`, `lista operatorului din ${zi(stare.actualizat)}`);
+      const lista = parte('drumuri', 26);
+      if (lista) {
+        const valabile = lista.filter((d) => !(d.pana && d.pana.replace(' ', 'T') < acumLocal));
+        const stari = valabile.filter((d) => d.drum === 'DN7A').map((d) => d.stare);
+        const spreRanca = valabile.some((d) => d.drum === 'DN67C' && d.stare === 'închis') ? 'DN67C spre Rânca e închis' : '';
+        rand('Drumul, DN7A', stari.includes('închis') ? 'Închis pe un sector' : stari.length ? 'Îngreunat' : 'Fără probleme anunțate', spreRanca || 'potrivit CNAIR');
+      }
+      if (pretTransalpina) rand('Skipass, o zi', `${pretTransalpina.abonamente[0].adult} lei`, `adult${pretTransalpina.parcare ? `, plus parcare ${pretTransalpina.parcare} lei` : ''}`);
+      pagina.querySelector('dl').append(...randuri);
+      // o singură oră pentru toată caseta: a celei mai vechi citiri arătate
+      const vechi = [z && 'prognoza_transalpina_sus', (stare || pretTransalpina) && 'transalpina', lista && 'drumuri'].filter(Boolean).map((n) => date[n].la).sort()[0];
+      pagina.querySelector('.schi-citire').textContent = randuri.length ? `Citit ${moment(vechi)}. Surse: operatorul, MET Norway, CNAIR.` : 'Nu avem date recente. Vezi camerele live.';
+      return;
+    }
+
     const s = statiuni.find((x) => x.id === pagina.dataset.statiune);
     if (s) {
       partie(s); vreme(s); skipass(s); inchirieri(s); mancare(s);
@@ -288,6 +310,6 @@
     citire.textContent = date.actualizat ? `Surse citite ${moment(date.actualizat)}.` : '';
     if (![11, 12, 1, 2, 3, 4].includes(Number(azi.slice(5, 7)))) citire.textContent = 'Sezonul de schi s-a încheiat. Reluăm actualizarea în noiembrie.';
   }).catch(() => {
-    pagina.querySelector('.schi-citire').textContent = 'Datele de azi nu s-au încărcat. Reîncarcă pagina peste câteva minute.';
+    pagina.querySelector('.schi-citire').textContent = acasa ? 'Datele de azi nu s-au încărcat. Vezi camerele live.' : 'Datele de azi nu s-au încărcat. Reîncarcă pagina peste câteva minute.';
   });
 })();

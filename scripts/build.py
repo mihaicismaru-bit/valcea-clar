@@ -673,9 +673,6 @@ def home_local_life():
         detail = f'{", ".join(first.get("times") or [])}' + (f' · +{more} filme' if more > 0 else '')
         tiles.append(('CINEMA AZI', title, detail, '/unde-iesim/cinema/'))
 
-    if ghid_schi.in_sezon(date.fromisoformat(today)):
-        tiles.append(('SCHI', 'Transalpina și Rânca, azi', 'Pârtii, vreme, drumuri și prețuri', ghid_schi.RUTA))
-
     if not tiles:
         # fără nimic programat, secțiunea nu se mai arată goală pe prima pagină
         return ''
@@ -697,6 +694,10 @@ def home_local_life():
     )
 
 
+# în sezon, esențialul de la Transalpina stă imediat după știrea principală
+home_schi = (ghid_schi.caseta_acasa(u, os.environ.get('VALCEA_CLAR_SCHI', ghid_schi.DATE))
+             if ghid_schi.in_sezon(date.fromisoformat(local_today())) else '')
+
 if current_articles:
     home = (
         '<div data-layout="continuous-story-first">'
@@ -713,6 +714,7 @@ if current_articles:
         + ''.join(mini_story(a) for a in rail_articles)
         + f'<a class="more-link" href="{u("/stiri/")}">Toate știrile →</a></aside>'
         '</section>'
+        + home_schi
         + '<section class="section latest-section">'
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
@@ -752,6 +754,7 @@ else:
         '<p>Preferăm un flux gol unei știri vechi, reciclate sau fără miză locală. Arhiva rămâne disponibilă, iar informațiile utile continuă în ghidul local.</p>'
         f'<p><a class="more-link" href="{u("/stiri/")}">Vezi fluxul curent →</a></p>'
         '</section>'
+        + home_schi
         + home_local_life()
         + '</div>'
     )
