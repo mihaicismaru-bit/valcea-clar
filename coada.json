@@ -8476,7 +8476,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "940f6b81b0c4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Util pentru cititori (instructori pentru copii la bazinul din Goranu), dar sursa e doar presă T2; de confirmat în comunicatul Primăriei înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "698e19168bfd",
@@ -8488,7 +8501,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "698e19168bfd",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Incident rutier cu adolescente rănite, minore; trece pe la redactor. Sursă doar T2, de verificat în documentul oficial al ISU sau Poliției."
+  }
  },
  {
   "id": "87c6aa7bbce1",
@@ -8500,7 +8523,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "87c6aa7bbce1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Identifică un tânăr din Horezu, persoană privată, și e doar un caz de viteză, parțial acoperit de acțiunea pe viteză excesivă; sursă T2."
+  }
  },
  {
   "id": "521322f90275",
@@ -8512,7 +8545,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "521322f90275",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: cinci șoferi cu alcoolemie pozitivă, depistați în noapte și dimineață"
+  }
  },
  {
   "id": "92897ce1d46f",
@@ -8524,7 +8567,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T13:53:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "92897ce1d46f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deces al unui copil și apel privat pentru familie; victimă minoră identificabilă, nu se publică."
+  }
  },
  {
   "id": "ig-4c53d77d60",
@@ -8537,6 +8590,38 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-27T13:54:12+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-4c53d77d60",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: derby la Sala Traian, luni, 28 decembrie, de la 20:00"
+  }
+ },
+ {
+  "id": "0b458458c954",
+  "sursa": "cautare",
+  "sursa_nume": "beloud.com",
+  "url": "https://www.beloud.com/news/154346298",
+  "text": "CS Vâlcea 1924 joacă luni, 28 decembrie, de la ora 20:00, derby-ul cu CSO Voluntari, Vâlcea, Râmnicu Vâlcea Beloud",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T13:55:36+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "0b458458c954",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: derby la Sala Traian, luni, 28 decembrie, de la 20:00"
+  }
  }
 ]
