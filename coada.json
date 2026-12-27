@@ -8439,7 +8439,7 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-27T09:53:48+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "ig-970f14293d",
    "e_stire": true,
@@ -8449,7 +8449,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Anunț al clubului CS Vâlcea 1924 cu data, ora și locul meciului de luni 28 decembrie, sursa principală pentru sport."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/311"
  },
  {
   "id": "ig-b3a15efa2d",
@@ -8484,7 +8485,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T11:10:27+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "f5d0a06c1613",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicat oficial T1 al Poliției Vâlcea cu rezultatele unei acțiuni împotriva consumului de alcool și droguri la volan. Are infracțiuni și persoane implicate, deci trece pe la redactor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/310"
  },
  {
   "id": "5a353dd73f3c",
@@ -8496,7 +8508,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T11:10:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5a353dd73f3c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: ACȚIUNE PUNCTUALĂ PENTRU COMBATEREA VITEZEI EXCESIVE"
+  }
  },
  {
   "id": "367871f067fe",
@@ -8508,7 +8530,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-27T11:10:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "367871f067fe",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de spectacol (program de eveniment), fără miză publică. Ține de agendă sau reclamă, nu de știre."
+  }
  },
  {
   "id": "9ecfe5fa8fa5",
@@ -8520,7 +8552,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T11:10:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9ecfe5fa8fa5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: ACȚIUNE PUNCTUALĂ PENTRU COMBATEREA VITEZEI EXCESIVE. Sursă T2 care identifică tânărul după localitate, ceea ce nu se publică."
+  }
  },
  {
   "id": "f6bf2b5e61c9",
@@ -8532,6 +8574,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T11:10:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f6bf2b5e61c9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deces al unui copil și cerere de ajutor pentru familie, aflate din presă T2. Persoane private și minor, deci nu se scrie din acest link."
+  }
  }
 ]
