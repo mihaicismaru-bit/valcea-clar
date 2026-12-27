@@ -397,21 +397,21 @@
     {
       "id": "drdp-craiova",
       "name": "DRDP Craiova — drumuri naționale",
-      "url": "https://www.drdpcraiova.ro/",
+      "url": "https://craiova.cnadnr.ro/",
       "tier": "T1",
       "whitelist": true,
       "area": "Județ",
-      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "nota": "Proba din 27.12.2026: rețeaua GitHub nu ajunge la site; întrebări prin e-mail.",
       "activ": false
     },
     {
       "id": "apm-valcea",
-      "name": "APM Vâlcea — calitatea mediului",
-      "url": "http://apmvl.anpm.ro/",
+      "name": "Direcția Județeană de Mediu Vâlcea",
+      "url": "https://djmvl.anmap.gov.ro/",
       "tier": "T1",
       "whitelist": true,
       "area": "Județ",
-      "nota": "Proba din 14.12.2026: domeniu negăsit; de căutat adresa corectă.",
+      "nota": "Fosta APM. Proba din 27.12.2026: site-ul nu răspunde din GitHub; întrebări prin e-mail.",
       "activ": false
     },
     {
@@ -862,6 +862,102 @@
       "area": "județ",
       "activ": false,
       "nota": "Adăugată 22.12.2026. Serverul nu acceptă conexiuni din GitHub. Comunicatele apar și pe AGERPRES."
+    },
+    {
+      "id": "politia-valcea-stiri",
+      "name": "IPJ Vâlcea — știri",
+      "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "activ": true
+    },
+    {
+      "id": "scm-handbal",
+      "name": "SCM Râmnicu Vâlcea — handbal",
+      "url": "https://scmrmvalcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Râmnicu Vâlcea",
+      "activ": true,
+      "include": "/scm/20\\d\\d/"
+    },
+    {
+      "id": "frh",
+      "name": "Federația Română de Handbal",
+      "url": "https://frh.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "activ": true,
+      "include": "(?i)v[aâ]lcea",
+      "nota": "Doar meciurile și știrile în care apare Vâlcea."
+    },
+    {
+      "id": "infotrafic",
+      "name": "Poliția Română — Infotrafic",
+      "url": "https://politiaromana.ro/ro/info-trafic",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "activ": true,
+      "include": "(?i)v[aâ]lcea|valea oltului|\\bDN ?(7A?|64A?|65C|67B?)\\b",
+      "nota": "Doar alertele de pe drumurile din județ."
+    },
+    {
+      "id": "comuna-rosiile",
+      "name": "Primăria Roșiile",
+      "url": "https://primariarosiile.ro/anunturi",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Roșiile",
+      "activ": true
+    },
+    {
+      "id": "comuna-pausesti-maglasi",
+      "name": "Primăria Păușești-Măglași",
+      "url": "https://primariapausesti-maglasi.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Păușești-Măglași",
+      "activ": true
+    },
+    {
+      "id": "comuna-galicea",
+      "name": "Primăria Galicea",
+      "url": "https://primariagalicea-valcea.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Galicea",
+      "activ": true
+    },
+    {
+      "id": "comuna-budesti",
+      "name": "Primăria Budești",
+      "url": "https://primaria-budesti.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Budești",
+      "activ": true
+    },
+    {
+      "id": "comuna-nicolae-balcescu",
+      "name": "Primăria Nicolae Bălcescu",
+      "url": "https://nicolae-balcescu.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Nicolae Bălcescu",
+      "activ": true
+    },
+    {
+      "id": "cj-valcea-sedinte",
+      "name": "CJ Vâlcea — anunțuri ședințe",
+      "url": "https://cjvalcea.ro/monitorul-oficial-local/alte-documente/anunturi-sedinte/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Județ",
+      "activ": true,
+      "include": "(?i)/sedinta-"
     }
   ]
 }
