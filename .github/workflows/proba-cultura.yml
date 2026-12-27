@@ -1,0 +1,34 @@
+name: Probă temporară cultură
+on:
+  push:
+    branches: ['claude/project-thread-jxn2sa']
+    paths: ['.github/workflows/proba-cultura.yml']
+permissions: {contents: read}
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          mkdir p; cd p; UA='ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
+          ia() { c=$(curl -sSL --max-time 40 -A "$UA" -o "$1" -w '%{http_code} %{content_type} %{size_download} %{url_effective}' "$2" 2>&1 | tail -1); echo "STATUS $1 $c"; sleep 1; }
+          for h in www.cinemacity.ro www.cinemageosaizescu.ro www.bilete.ro filarmonica-valcea.ro teatrulantonpann.ro www.arieltheatre.ro casasindicatelorvalcea.ro ticketstore.ro m.iabilet.ro www.iabilet.ro; do ia robots_$h https://$h/robots.txt; done
+          A=https://www.cinemacity.ro/ro/data-api-service/v1/quickbook/10107
+          ia cc_cinemas "$A/cinemas/with-event/until/2027-12-27?attr=&lang=ro_RO"
+          D=$(date +%F)
+          ID=$(python3 -c "import json;print(next(c['id'] for c in json.load(open('cc_cinemas'))['body']['cinemas'] if 'lcea' in c['displayName']))"); echo "ID=$ID"
+          ia cc_dates "$A/dates/in-cinema/$ID/until/2027-12-27?attr=&lang=ro_RO"
+          ia cc_day "$A/film-events/in-cinema/$ID/at-date/$D?attr=&lang=ro_RO"
+          ia bilete_geo https://www.bilete.ro/en/venues/MK735GW7ZC/cinema-geo-saizescu
+          ia bilete_ev https://www.bilete.ro/en/tickets/M4ZDGM5A7V/take-ianke-si-cadir-22-ian-2027
+          ia fil https://filarmonica-valcea.ro/evenimente/
+          ia fil_ev https://filarmonica-valcea.ro/eveniment/fantezii-de-iarna/
+          ia teatru_home https://teatrulantonpann.ro/
+          ia ariel https://www.arieltheatre.ro/
+          ia ariel_ev https://www.arieltheatre.ro/evenimente/take-ianke-si-cadir-22-ianuarie-2027
+          ia ccs https://casasindicatelorvalcea.ro/
+          ia ts https://ticketstore.ro/ro/oras/Ramnicu-Valcea
+          ia ts_ev https://ticketstore.ro/ro/bilete/10846/mizerabilii-ramnicu-valcea
+          ia iab https://m.iabilet.ro/bilete-in-ramnicu-valcea/
+          ia iab_ev https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-ioana-state-si-george-tanase-133908/
+          cd ..; tar czf - p | base64 -w 4000 | sed 's/^/B64 /'
