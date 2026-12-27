@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-27T13:53:14+00:00",
+ "cand": "2026-12-27T17:23:23+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -94,10 +94,10 @@
   },
   {
    "sursa": "teatrul-anton-pann",
-   "http": 200,
-   "linkuri": 86,
+   "http": 500,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "HTTP 500"
   },
   {
    "sursa": "scm-program",
@@ -123,16 +123,16 @@
   {
    "sursa": "cinema-geo-saizescu",
    "http": 200,
-   "linkuri": 3,
+   "linkuri": 2,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "curierul-de-ramnic",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 79,
    "noi": 0,
-   "eroare": "TimeoutError: The read operation timed out"
+   "eroare": ""
   },
   {
    "sursa": "se-intampla-in-valcea",
@@ -327,7 +327,7 @@
    "sursa": "cronica-valcii",
    "http": 200,
    "linkuri": 131,
-   "noi": 0,
+   "noi": 10,
    "eroare": ""
   },
   {
@@ -348,21 +348,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 62,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
-   "linkuri": 110,
-   "noi": 3,
+   "linkuri": 109,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -495,6 +495,76 @@
    "sursa": "comuna-zatreni",
    "http": 200,
    "linkuri": 38,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "politia-valcea-stiri",
+   "http": 200,
+   "linkuri": 72,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "scm-handbal",
+   "http": 200,
+   "linkuri": 8,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "frh",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "infotrafic",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-rosiile",
+   "http": 200,
+   "linkuri": 177,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-pausesti-maglasi",
+   "http": 200,
+   "linkuri": 52,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-galicea",
+   "http": 200,
+   "linkuri": 14,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-budesti",
+   "http": 200,
+   "linkuri": 85,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-nicolae-balcescu",
+   "http": 200,
+   "linkuri": 75,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cj-valcea-sedinte",
+   "http": 200,
+   "linkuri": 5,
    "noi": 0,
    "eroare": ""
   }

@@ -1,327 +1,5 @@
 [
  {
-  "id": "b2b7a917cfc0",
-  "sursa": "isu-valcea-stiri",
-  "sursa_nume": "ISU Vâlcea — știri locale",
-  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-localitatea-nicolae-balcescu-903",
-  "text": "Incendiu izbucnit la o gospodărie din localitatea Nicolae Bălcescu",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b2b7a917cfc0",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "deja acoperit: Nicolae Bălcescu: incendiu la o gospodărie, lichidat de pompieri"
-  }
- },
- {
-  "id": "764563ad9862",
-  "sursa": "isu-valcea-stiri",
-  "sursa_nume": "ISU Vâlcea — știri locale",
-  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-locuinta-din-localitatea-voicesti-901",
-  "text": "Incendiu izbucnit la o locuință din localitatea Voicești",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "764563ad9862",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "deja acoperit: Voicești: o casă a fost cuprinsă de flăcări vineri seară"
-  }
- },
- {
-  "id": "376489e6ced8",
-  "sursa": "isu-valcea-comunicate",
-  "sursa_nume": "ISU Vâlcea — comunicate de presă",
-  "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-72-de-ore-900",
-  "text": "Misiunile pompierilor vâlceni în ultimele 72 de ore",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "376489e6ced8",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Comunicat ISU Vâlcea cu intervențiile din ultimele 72 de ore; util, dar fără grabă, nu repetă o știre publicată"
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/204"
- },
- {
-  "id": "dc8f4e4b0030",
-  "sursa": "teatrul-anton-pann",
-  "sursa_nume": "Teatrul Anton Pann",
-  "url": "https://teatrulantonpann.ro/anunt-rezultat-proba-interviu-post-vacant-inspector-de-specialitate-cu-atributii-psi-si-ssm/",
-  "text": "Anunt rezultat proba interviu post vacant – Inspector de specialitate cu atributii PSI si SSM",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "dc8f4e4b0030",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Rezultat intern al unui concurs de post la Teatrul Anton Pann, fără interes pentru cititori"
-  }
- },
- {
-  "id": "383ac295424d",
-  "sursa": "teatrul-anton-pann",
-  "sursa_nume": "Teatrul Anton Pann",
-  "url": "https://teatrulantonpann.ro/2026/12/21/",
-  "text": "December 21, 2026",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "383ac295424d",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de arhivă a unui site, nu un anunț nou"
-  }
- },
- {
-  "id": "a7bec8471d99",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/horia-brenciu-hb-orchestra-in-concert-bucuresti-beraria-h/",
-  "text": "Horia Brenciu & HB Orchestra în concert // București – Berăria H",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a7bec8471d99",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Concert la București, nu privește județul Vâlcea"
-  }
- },
- {
-  "id": "582c44bcaa8f",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/21/foto-doi-noi-agenti-de-politie-la-ipj-valcea-repartizati-la-milcoiu-si-lapusata/",
-  "text": "FOTO – Doi noi agenți de poliție la IPJ Vâlcea, repartizați la Milcoiu și Lăpușata",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "582c44bcaa8f",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Repartizarea a doi noi polițiști la Milcoiu și Lăpușata este informație locală utilă; sursă T2, necesită verificare"
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/233"
- },
- {
-  "id": "45d4ce23d996",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/colinde-si-cantece-religioase-la-biblioteca-judeteana-gorj/",
-  "text": "Colinde și cântece religioase la Biblioteca Județeană Gorj",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "45d4ce23d996",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment la Biblioteca Județeană Gorj, nu din Vâlcea"
-  }
- },
- {
-  "id": "9a3a5b35ba7c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/kylie-minogue-a-lansat-o-versiune-caritabila-a-piesei-xmas/",
-  "text": "Kylie Minogue a lansat o versiune caritabilă a piesei XMAS",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9a3a5b35ba7c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Știre internațională despre o artistă, fără legătură cu Vâlcea"
-  }
- },
- {
-  "id": "a44945c7215c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/teodora-sava-a-castigat-cea-de-a-14-a-editie-a-emisiunii-vocea-romaniei/",
-  "text": "Teodora Sava a câștigat cea de-a 14-a ediție a emisiunii Vocea României",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a44945c7215c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Rezultat al unei emisiuni TV naționale, fără legătură cu Vâlcea"
-  }
- },
- {
-  "id": "133b05334aa7",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/filmul-the-dreamed-adventure-inscris-de-bulgaria-se-afla-pe-lista-scurta-a-oscarurilor/",
-  "text": "Filmul The Dreamed Adventure, înscris de Bulgaria, se află pe lista scurtă a Oscarurilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "133b05334aa7",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Știre de cinema internațional, fără legătură cu Vâlcea"
-  }
- },
- {
-  "id": "4c4330ad6716",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/situri-aflate-in-restaurare-la-pompeii-deschise-temporar-vizitatorilor/",
-  "text": "Situri aflate în restaurare la Pompeii, deschise temporar vizitatorilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4c4330ad6716",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Știre despre Pompeii, fără legătură cu Vâlcea"
-  }
- },
- {
-  "id": "0ac7b3a32603",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/muzeul-antipa-anunta-programul-de-vizitare-din-perioada-craciunului/",
-  "text": "Muzeul Antipa anunță programul de vizitare din perioada Crăciunului",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0ac7b3a32603",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Program al Muzeului Antipa din București, nu privește Vâlcea"
-  }
- },
- {
-  "id": "f3b2ea62a709",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/expozitia-aiud-1964-reeducarea-prin-arta-in-comunism-se-deschide-la-mnar/",
-  "text": "Expoziția Aiud, 1964. Reeducarea prin artă, în comunism, se deschide la MNAR",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f3b2ea62a709",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Expoziție la MNAR din București, nu privește Vâlcea"
-  }
- },
- {
-  "id": "77b8629e8e82",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/liceul-teoretic-novaci-a-sarbatorit-70-de-ani-de-existenta/",
-  "text": "Liceul Teoretic Novaci a sărbătorit 70 de ani de existență",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "77b8629e8e82",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Liceul din Novaci este în județul Gorj, nu în Vâlcea; anivesarea nu privește cititorii din județ."
-  }
- },
- {
-  "id": "c250425aff5c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/infectiile-respiratorii-au-crescut-cu-peste-o-treime-intr-o-saptamana/",
-  "text": "Infecțiile respiratorii au crescut cu peste o treime într-o săptămână",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c250425aff5c",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Creșterea infecțiilor respiratorii este un tablou general, fără date sau efecte specifice pentru județul Vâlcea în titlu."
-  }
- },
- {
   "id": "97f120630011",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8622,6 +8300,193 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "deja acoperit: Râmnicu Vâlcea: derby la Sala Traian, luni, 28 decembrie, de la 20:00"
+  }
+ },
+ {
+  "id": "87f4010d0719",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/27/foto-cu-atv-ul-prin-ostroveni-dupa-ce-a-consumat-alcool-alte-patru-cazuri-depistate-in-valcea/",
+  "text": "FOTO – Cu ATV-ul prin Ostroveni, după ce a consumat alcool. Alte patru cazuri depistate în Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "87e2edad409e",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/bazin-inot-goranu-ramnicu-valcea-copii-scoala-altfel/",
+  "text": "Bazinul din Goranu: acces gratuit la înot pentru copii prin „Școala altfel”, după finalizare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "750b2de8a675",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/spitalul-vechi-valcea-ambulatoriu-nou-sali-operatie-2027/",
+  "text": "Spitalul Vechi și noul ambulatoriu din Vâlcea: calendarul anunțat pentru începutul lui 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f84119c57625",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/scoala-valea-mare-babeni-renovare-licitatie-11-ianuarie-2027/",
+  "text": "Școala din Valea Mare, Băbeni: licitație pentru renovare, cu termen pe 11 ianuarie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8289553e49b3",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/aleea-de-cura-calimanesti-caciulata-modernizare-proiect/",
+  "text": "Aleea de cură Călimănești–Căciulata: modernizare în pregătire pentru traseul de la izvorul 7",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2bc59c81f4b9",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/taxe-impozite-ramnicu-valcea-program-30-decembrie-2026-ianuarie-2027/",
+  "text": "Taxe și impozite la Râmnicu Vâlcea: programul din 30 decembrie și începutul lui 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "3ec64beed525",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/itm-valcea-siguranta-la-munca-disciplina-licee-propunere/",
+  "text": "Siguranța la primul loc de muncă, propusă ca materie în licee de ITM Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cf2e38e3d5c6",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/vremea-valcea-28-decembrie-2026-ramnicu-valcea-dragasani-brezoi-horezu/",
+  "text": "Vremea în Vâlcea pe 28 decembrie: prognoza pentru Râmnicu Vâlcea, Drăgășani, Brezoi și Horezu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "78182de825cb",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/scm-ramnicu-valcea-program-ehf-european-league-ianuarie-2027/",
+  "text": "SCM Râmnicu Vâlcea în EHF European League: programul meciurilor din ianuarie 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a35f7d1ee4be",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/winter-run-valcea-buridava-ocnele-mari-6-7-februarie-2027-trasee/",
+  "text": "Winter Run Vâlcea–Buridava, la Ocnele Mari: traseele de 6 și 21 km pentru februarie 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "439cca657491",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/cs-valcea-1924-cso-voluntari-28-decembrie-2026-sala-traian/",
+  "text": "CS Vâlcea 1924–CSO Voluntari, pe 28 decembrie: derby la Sala Traian, de la 20:00",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "716add669600",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/dj-676-intra-in-reabilitare-pe-tronsonul-gorunesti-mogesti-materialul-rezultat-din-frezare-va-fi-folosit-pentru-drumurile-din-slatioara/",
+  "text": "DJ 676 intră în reabilitare pe tronsonul Gorunești – Mogești. Materialul rezultat din frezare va fi folosit pentru drumurile din Slătioara",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "03329fedd33f",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/trei-soferi-prinsi-bauti-la-volan-in-valcea-unul-avea-o-alcoolemie-de-aproape-1-mg-l-la-etilotest/",
+  "text": "Trei șoferi prinși băuți la volan, în Vâlcea! Unul avea o alcoolemie de aproape 1 mg/l la etilotest",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d407e951c290",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/actualitate/barajul-bradisor-pregatiri-pentru-golire-cj-valcea-cere-32-de-milioane-de-lei-de-la-guvern-pentru-o-sursa-alternativa-de-apa/",
+  "text": "Barajul Brădișor, pregătiri pentru golire! CJ Vâlcea cere 32 de milioane de lei de la Guvern pentru o sursă alternativă de apă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T17:23:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-554372b9ad",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/p/DhdR2AJRN9n/",
+  "text": "HAITA SE ADUNĂ! 🐺 Luni, de la ora 20:00, în Sala Traian, se joacă duelul pentru primul loc. Fiecare om din tribună contează mai mult ca oricând. Voi ați fost alături de echipă tot anul. Ați umplut tribunele în serile mari, ați făcut deplasări, ați cântat până la ultima secundă și ați crezut în Lupi ",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-27\n\nHAITA SE ADUNĂ! 🐺\n\nLuni, de la ora 20:00, în Sala Traian, se joacă duelul pentru primul loc. Fiecare om din tribună contează mai mult ca oricând.\n\nVoi ați fost alături de echipă tot anul. Ați umplut tribunele în serile mari, ați făcut deplasări, ați cântat până la ultima secundă și ați crezut în Lupi și atunci când a fost greu. De atâtea ori, energia voastră ne-a dat acel plus de care am avut nevoie.\n\nȘtim că, în aceste zile de sărbători, mulți dintre voi sunteți departe și veți putea susține echipa doar de la distanță. Tocmai de aceea, avem o misiune specială.\n\nPe teren, când unul dintre băieți lipsește, ceilalți dau mai mult, iar absența lui nu se simte. Așa facem și noi: cei care suntem aici ținem locul celor care nu pot fi prezenți. Strângem rândurile, venim, aducem pe cineva cu noi și nu lăsăm niciun loc gol în tribună.\n\nDacă ai venit acasă de sărbători, de la studii sau de la muncă, din altă parte a țării ori din străinătate, și ești încă în oraș, te așteptăm alături de noi.\n\nIar dacă știi de Lupi sau tocmai ai aflat de ei, dar încă n-ai fost la un meci la noi, luni ai ocazia să descoperi ce înseamnă baschetul trăit la Vâlcea.\n\nPrimim vizita Voluntariului, unul dintre cei mai puternici adversari din campionat. Confruntările noastre au fost mereu intense, spectaculoase și cu victorii de ambele părți. Ne așteaptă o nouă încleștare pe măsură. Va fi greu, dar împreună putem face diferența. O victorie ne-ar păstra acolo unde suntem.\n\nTe așteaptă tribune care cântă, emoție și spectacol pe tot parcursul meciului. O comunitate care te primește cu brațele deschise și în care te simți ca acasă din primul minut.\n\nAici nimeni nu e străin: cine vine o dată la Lupi devine unul de-al nostru.\n\n🏀 CS Vâlcea 1924 – CSO Voluntari\n📅 Luni, 28 decembrie, ora 20:00\n📍 Sala Traian\n🎟️ Bilete pe blt.ro și la casieria sălii\n\n🚗 Partener de mobilitate: Chery\n\nToți la sală! Toți în negru!\n\nPuterea Haitei! 🖤\n\n#CSValcea1924 #CheryRomania #ConsiliulJudeteanValcea #RomaniaBasketball #LNBMBCR\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-27T17:24:18+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-554372b9ad.jpg",
+   "credit": "CS Vâlcea 1924",
+   "sursa": "https://www.instagram.com/p/DhdR2AJRN9n/",
+   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
   }
  }
 ]
