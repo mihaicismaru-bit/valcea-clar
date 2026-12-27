@@ -8312,7 +8312,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "87f4010d0719",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: REZULTATELE ACȚIUNII „ALCOOL ȘI DROGURI”. Același val de controale cu șoferi băuți."
+  }
  },
  {
   "id": "87e2edad409e",
@@ -8324,7 +8334,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "87e2edad409e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Acces gratuit la înotul din bazinul Goranu pentru copii, prin Școala altfel. Informație utilă, nepublicată până acum."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "750b2de8a675",
@@ -8336,7 +8359,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "750b2de8a675",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: proiectul tehnic al ambulatoriului Spitalului Județean, aprobat. Calendarul vine din aceeași lucrare."
+  }
  },
  {
   "id": "f84119c57625",
@@ -8348,7 +8381,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "f84119c57625",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Licitație pentru renovarea școlii din Valea Mare, Băbeni, cu termen pe 11 ianuarie. Termen concret, util pentru cititori."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "8289553e49b3",
@@ -8360,7 +8406,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "8289553e49b3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modernizarea Aleii de cură Călimănești–Căciulata este în pregătire. Lucrare publică nouă, cu stadiu clar."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "2bc59c81f4b9",
@@ -8372,7 +8431,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "2bc59c81f4b9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Program de taxe și impozite la Râmnicu Vâlcea pentru 30 decembrie și începutul lui 2027. Afectează mulți oameni în curând."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "3ec64beed525",
@@ -8384,7 +8456,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "3ec64beed525",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "ITM Vâlcea propune introducerea siguranței muncii în licee. Propunere instituțională, utilă, fără urgență."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "cf2e38e3d5c6",
@@ -8396,7 +8481,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cf2e38e3d5c6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Prognoză meteo periodică, nu știre. Nu se publică ca articol."
+  }
  },
  {
   "id": "78182de825cb",
@@ -8408,7 +8503,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "78182de825cb",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Programul meciurilor SCM Râmnicu Vâlcea în EHF European League, ianuarie 2027. Nu se repetă cu meciul de pe 6 ianuarie."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "a35f7d1ee4be",
@@ -8420,7 +8528,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "a35f7d1ee4be",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Winter Run Vâlcea–Buridava la Ocnele Mari, 6 și 7 februarie 2027, cu trasee de 6 și 21 km. Eveniment util, fără grabă."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "439cca657491",
@@ -8432,7 +8553,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "439cca657491",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: CS Vâlcea 1924 joacă ultimul meci al anului luni, la Sala Traian. Același derby."
+  }
  },
  {
   "id": "716add669600",
@@ -8444,7 +8575,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "716add669600",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "DJ 676 intră în reabilitare pe tronsonul Gorunești–Mogești. Lucrare cu impact pe trafic, nepublicată până acum."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "03329fedd33f",
@@ -8456,7 +8600,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "03329fedd33f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: cinci șoferi depistați pozitiv la etilotest, pe 26 și 27 decembrie, potrivit poliției. Același val de controale."
+  }
  },
  {
   "id": "d407e951c290",
@@ -8468,7 +8622,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T17:23:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d407e951c290",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "deja acoperit: Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei. Același subiect."
+  }
  },
  {
   "id": "ig-554372b9ad",
@@ -8481,12 +8645,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-27T17:24:18+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-554372b9ad.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhdR2AJRN9n/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-554372b9ad",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: CS Vâlcea 1924 joacă ultimul meci al anului luni, la Sala Traian. Postare de încurajare, fără informație nouă."
   }
  }
 ]
