@@ -122,18 +122,14 @@ def common_block(title: str, description: str, canonical: str, image_url: str | 
         lines.append(meta_tag("robots", "max-image-preview:large", name=True))
     lines.extend(
         [
-            meta_tag("twitter:card", "summary_large_image" if image_url else "summary", name=True),
+            meta_tag("twitter:card", "summary_large_image", name=True),
             meta_tag("twitter:title", title, name=True),
             meta_tag("twitter:description", description, name=True),
         ]
     )
-    if image_url:
-        lines.extend(
-            [
-                meta_tag("og:image", image_url),
-                meta_tag("twitter:image", image_url, name=True),
-            ]
-        )
+    # fără fotografie, linkul distribuit arată numele publicației, nu un chenar gol
+    share_image = image_url or f"{SITE}/assets/share.png"
+    lines.extend([meta_tag("og:image", share_image), meta_tag("twitter:image", share_image, name=True)])
     lines.append(END)
     return lines
 
@@ -220,7 +216,7 @@ def _empty_product_page(slug: str, title: str, description: str) -> str:
 <body class="theme-editorial-2026"><a class="skip" href="#main">Sari la conținut</a>
 {header}
 <main id="main"><div class="page-head"><div class="eyebrow">Format editorial</div><h1 class="page-title">{esc(title)}</h1><p class="page-dek">{esc(description)}</p></div>
-<div class="empty-state"><strong>Niciun material activ în acest format.</strong><p>Ruta rămâne stabilă și indexabilă; publicăm aici numai când există un material care trece standardele editoriale.</p></div></main>
+<div class="empty-state"><strong>Încă nu am publicat nimic aici.</strong><p><a href="/stiri/">Vezi ultimele știri din Vâlcea →</a></p></div></main>
 {footer}</body></html>'''
     return f'''<!doctype html>
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -231,7 +227,7 @@ def _empty_product_page(slug: str, title: str, description: str) -> str:
 <header class="site-header"><div class="mast"><div class="mast-meta">Vâlcea · publicație locală</div><a class="brand" href="/">VÂLCEA CLAR</a><div class="tag">Ce se întâmplă. Ce știm. Ce contează.</div></div>
 <nav class="nav nav-primary" aria-label="Navigație principală"><a href="/">Acasă</a><a href="/stiri/">Ultimele</a>{nav}<a class="nav-event-link" href="/unde-iesim/">UNDE IEȘIM</a><a href="/despre/">Despre</a></nav></header>
 <main id="main"><div class="page-head"><div class="eyebrow">Format editorial</div><h1 class="page-title">{esc(title)}</h1><p class="page-dek">{esc(description)}</p></div>
-<div class="empty-state"><strong>Niciun material activ în acest format.</strong><p>Ruta rămâne stabilă și indexabilă; publicăm aici numai când există un material care trece standardele editoriale.</p></div></main>
+<div class="empty-state"><strong>Încă nu am publicat nimic aici.</strong><p><a href="/stiri/">Vezi ultimele știri din Vâlcea →</a></p></div></main>
 <footer><strong>VÂLCEA CLAR</strong> · redactie@valceaclar.ro</footer></body></html>'''
 
 

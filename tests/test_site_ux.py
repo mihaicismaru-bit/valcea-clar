@@ -2,6 +2,7 @@ import html
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -32,9 +33,6 @@ class SiteUXContract(unittest.TestCase):
             self.assertIn('În Vâlcea, acum', home)
             self.assertIn('class="status"', home)
             self.assertNotIn('class="mission-strip"', home)
-            current = [a for a in self.articles if a['id'] in set(self.content['current_story_ids'])]
-            if len(current) >= 10:
-                self.assertIn('class="headline-strip"', home)
             # Each current story appears once (headline, plus its image link at most).
             for story_id in self.content['current_story_ids']:
                 self.assertLessEqual(home.count(f'/stiri/{story_id}/"'), 2, story_id)
@@ -94,8 +92,9 @@ class SiteUXContract(unittest.TestCase):
         article_id = self.lead['id']
         article = self.read(f'stiri/{article_id}/index.html')
         self.assertIn('data-product="', article)
-        self.assertIn('class="product-badge"', article)
         self.assertIn('class="section-badge"', article)
+        # „VÂLCEA AZI” e formatul obișnuit: ca etichetă pe fiecare știre nu spune nimic
+        self.assertNotIn('<span class="product-badge">VÂLCEA AZI</span>', article)
         css = self.read('assets/site.css')
         self.assertIn('Product-aware editorial grammar', css)
         self.assertIn('article[data-product="DOSAR"]', css)
@@ -208,8 +207,6 @@ class SiteUXContract(unittest.TestCase):
     def test_unde_iesim_is_event_discovery_product(self):
         page = self.read('unde-iesim/index.html')
         self.assertIn('class="event-hub"', page)
-        self.assertIn('class="event-date-chips"', page)
-        self.assertIn('class="event-filter-row"', page)
         self.assertIn('Agenda verificată', page)
         self.assertIn('Verificat:', page)
         events = json.loads((ROOT / 'content' / 'events.json').read_text(encoding='utf-8')).get('events') or []
@@ -218,6 +215,8 @@ class SiteUXContract(unittest.TestCase):
                     and str(e.get('status') or '') not in {'cancelled', 'past'}]
         past = [e for e in events if e not in upcoming]
         self.assertEqual(page.count('class="event-card"'), len(upcoming))
+        self.assertEqual('class="event-date-chips"' in page, len(upcoming) >= 6)
+        self.assertIn('Trimite evenimentul', page)
         for event in upcoming:
             self.assertIn(html.escape(str(event['title'])), page)
         for event in past:
@@ -242,15 +241,12 @@ class SiteUXContract(unittest.TestCase):
 
     def test_local_life_hub_routes_and_compact_home_ux(self):
         home = self.read('index.html')
-        if 'class="home-local-life home-events"' in home:
-            self.assertIn('Vâlcea, în oraș', home)
-            for label in ('RESTAURANTE', 'FITNESS'):
-                self.assertIn(label, home.upper())
-            # filele fără date (azi: sport) nu apar; cinema are cinematografele
-            nav = home.split('class="local-life-tabs"', 1)[1].split('</nav>', 1)[0]
-            self.assertNotIn('/unde-iesim/sport/', nav)
-            self.assertIn('/unde-iesim/meniul-zilei/', nav)
-            self.assertIn('/unde-iesim/cinema/', nav)
+        # scurtăturile spre ghiduri sunt mereu sus; cele fără date (azi: sport) nu apar
+        nav = home.split('acces-rapid"', 1)[1].split('</nav>', 1)[0]
+        self.assertLess(home.index('acces-rapid"'), home.index('class="lead-grid"'))
+        self.assertNotIn('/unde-iesim/sport/', nav)
+        for path in ('/unde-iesim/meniul-zilei/', '/unde-iesim/restaurante/', '/unde-iesim/cinema/', '/imobiliare/'):
+            self.assertIn(f'href="{path}"', nav)
         routes = (
             'unde-iesim/sport/index.html',
             'unde-iesim/cinema/index.html',
@@ -277,6 +273,53 @@ class SiteUXContract(unittest.TestCase):
         css = self.read('assets/site.css')
         self.assertIn('LOCAL LIFE HUB — compact discovery UX', css)
         self.assertIn('.home-local-life-grid', css)
+
+    def test_readers_are_invited_back(self):
+        article = self.read(f'stiri/{self.lead["id"]}/index.html')
+        for page in (self.read('index.html'), self.read('stiri/index.html'), article):
+            self.assertIn('class="urmareste"', page)
+            self.assertIn('href="https://www.facebook.com/valceaclar"', page)
+        # distribuirea vine după text, când cititorul știe dacă merită
+        self.assertLess(article.index('class="article-body"'), article.index('class="share-bar"'))
+
+    def test_no_guide_promotion_under_safety_news(self):
+        safety = [a for a in self.articles if a['section'] in ('SIGURANȚĂ', 'URGENȚE')]
+        self.assertTrue(safety)
+        for article in safety:
+            self.assertNotIn('class="ghid-propus"', self.read(f'stiri/{article["id"]}/index.html'), article['id'])
+        self.assertTrue(any(
+            'class="ghid-propus"' in self.read(f'stiri/{a["id"]}/index.html') for a in self.articles if a not in safety))
+
+    def test_related_stories_are_recent(self):
+        article = self.read(f'stiri/{self.lead["id"]}/index.html')
+        related = article.split('class="related-stories"', 1)[1].split('</section>', 1)[0]
+        self.assertEqual(related.count('class="stream-story'), 4)
+        by_date = sorted((a for a in self.articles if a['id'] != self.lead['id']), key=lambda a: a['published'], reverse=True)
+        self.assertIn(f'/stiri/{by_date[0]["id"]}/', related)
+
+    def test_latest_is_chronological(self):
+        page = self.read('stiri/index.html')
+        times = re.findall(r'<time datetime="([^"]+)"', page)
+        self.assertEqual(times, sorted(times, reverse=True))
+
+    def test_every_page_has_icon_and_shared_links_have_image(self):
+        self.assertTrue((ROOT / '_site/assets/icon.png').is_file())
+        self.assertTrue((ROOT / '_site/assets/share.png').is_file())
+        for rel in ['index.html'] + [f'stiri/{a["id"]}/index.html' for a in self.articles]:
+            page = self.read(rel)
+            self.assertIn('rel="icon"', page)
+            self.assertEqual(page.count('property="og:image"'), 1, rel)
+
+    def test_footer_lists_only_formats_with_articles(self):
+        footer = self.read('index.html').split('<nav aria-label="Formate">', 1)[1].split('</nav>', 1)[0]
+        for path in re.findall(r'href="(/[^"]+/)"', footer):
+            self.assertNotIn('class="empty-state"', self.read(path.strip('/') + '/index.html'), path)
+
+    def test_business_page_sells_nothing(self):
+        page = self.read('pentru-firme/index.html')
+        self.assertIn('Acum nu publicăm reclamă plătită', page)
+        self.assertIn('href="/pentru-firme/"', self.read('index.html'))
+        self.assertIn('https://valceaclar.ro/pentru-firme/', self.read('sitemap.xml'))
 
     def test_site_verifier_still_passes(self):
         result = subprocess.run(
