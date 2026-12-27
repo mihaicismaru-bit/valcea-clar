@@ -113,12 +113,16 @@ def pagina_statiune(statiune, ghid, u, file_locale, stiri_html, date=DATE):
     s = statiune
     destinatie = f'{s["jos"]["lat"]},{s["jos"]["lon"]}'
     camere = ''.join(
-        f'<button type="button" data-camera="{h(c["url"])}" data-titlu="{h(s["nume"])}: {h(c["nume"])}" aria-expanded="false">{h(c["nume"])}</button>'
+        f'<button type="button" data-camera="{h(c["url"])}" data-titlu="{h(s["nume"])}: {h(c["nume"])}" aria-expanded="false" data-verificata="camere" hidden>{h(c["nume"])}</button>'
         for c in s['camere'])
+    # camerele care se pot vedea doar pe site-ul lor
+    linkuri = ''.join(f'<a href="{h(c["url"])}" data-verificata="camere_linkuri" rel="nofollow noopener" hidden>{h(c["nume"])}</a>' for c in s['camere_linkuri'])
+    if linkuri:
+        linkuri = f'<div class="schi-camere-linkuri" hidden><p>Se deschid pe camere-live.ro:</p><div class="ghid-actiuni">{linkuri}</div></div>'
     corp = (
         '<section><h2>Azi pe pârtie</h2><div data-parte="partie"></div></section>'
-        f'<section id="camere"><h2>Camere live</h2><div class="ghid-actiuni">{camere}</div><div class="schi-cadru"></div>'
-        f'<p class="ghid-mic">Imaginea se încarcă de la WebcamRomania sau YouTube abia după ce apeși. Mai multe camere sunt pe '
+        f'<section id="camere"><h2>Camere live</h2><div class="ghid-actiuni">{camere}</div><div class="schi-cadru"></div>{linkuri}<p class="schi-camere-stare"></p>'
+        f'<p class="ghid-mic">Imaginea se încarcă de la WebcamRomania sau YouTube abia după ce apeși. Vezi și camerele de pe '
         f'<a href="{h(s["camere_sursa"]["url"])}" rel="nofollow noopener">{h(s["camere_sursa"]["nume"])}</a>.</p></section>'
         '<section><h2>Vremea</h2><div data-parte="vreme"></div></section>'
         '<section><h2>Zăpada</h2><div data-parte="zapada"></div></section>'

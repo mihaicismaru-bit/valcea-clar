@@ -1098,3 +1098,5 @@ body.theme-editorial-2026{
   .schi-acasa dl{grid-template-columns:1fr 1fr;gap:16px 18px;min-height:190px}
   .schi-acasa dd{font-size:20px}
 }
+.schi section[id]{scroll-margin-top:110px}
+.schi-camere-linkuri{margin-top:16px}.schi-camere-linkuri p{margin:0 0 8px}.schi-camere-stare{margin:10px 0 0}.schi-camere-stare:empty{display:none}

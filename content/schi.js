@@ -84,6 +84,17 @@
       a.hidden = !(acum - Date.parse(telefoane[a.dataset.telefon]) <= 45 * 24 * ORA);
     }
 
+    // camerele care nu transmiteau la ultima citire rămân ascunse, ca să nu arătăm o imagine veche
+    const camere = [...pagina.querySelectorAll('[data-verificata]')];
+    for (const c of camere) c.hidden = !(parte(c.dataset.verificata, 26) || {})[c.dataset.camera || c.href];
+    const grup = pagina.querySelector('.schi-camere-linkuri');
+    if (grup) grup.hidden = !grup.querySelector('a:not([hidden])');
+    if (camere.length) {
+      const oprite = camere.filter((c) => c.hidden).length;
+      pagina.querySelector('.schi-camere-stare').textContent = oprite === camere.length ? 'Nicio cameră verificată nu transmite acum. Încearcă pe site-ul de mai jos.'
+        : oprite === 1 ? 'Lipsește o cameră care nu transmitea la ultima verificare.' : oprite ? `Lipsesc ${oprite} camere care nu transmiteau la ultima verificare.` : '';
+    }
+
     const operator = parte('transalpina', 36);
     // lista pârtiilor are data ei, pusă de operator
     const vechime = operator ? zileDeLa(operator.actualizat) : Infinity;
