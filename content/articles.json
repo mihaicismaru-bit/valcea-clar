@@ -1,9 +1,60 @@
 {
-  "updated_local": "2026-12-27T15:59:48+02:00",
+  "updated_local": "2026-12-27T16:03:08+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Vâlcea: raport cerut de la Apavil în Consiliul Județean, după avaria din Goranu",
+      "dek": "În ședința din 22 decembrie s-au cerut o procedură mai rapidă la avarii și un raport despre petițiile și racordările la apă întârziate în 2026.",
+      "paragraphs": [
+        "Avaria de apă de la începutul lunii din Goranu a ajuns în discuția Consiliului Județean Vâlcea, în ședința ordinară din 22 decembrie. În plen s-a cerut ca Apavil să prezinte un punct de vedere despre o procedură mai transparentă și mai rapidă pentru astfel de situații.",
+        "Pe 8 decembrie, Apavil anunța că apa este oprită în cartierul Goranu, în comunele Budești, Golești și, parțial, Mihăești, precum și în orașul Băbeni. Compania punea întreruperea pe seama avariilor repetate la conducta principală din zona Goranu, care au golit rezervorul de la Fețeni.",
+        "Aceeași intervenție din plen a cerut și un raport despre petițiile primite de Apavil în 2026 și despre racordările individuale. Potrivit vorbitorului, unii locuitori așteaptă răspuns de luni întregi, iar pe unele străzi există un singur contor pentru toate casele.",
+        "Cel care conducea ședința a spus că avaria a fost gestionată prost ca mod de comunicare. El a cerut ca, la avarii, angajații să meargă din poartă în poartă și să le spună oamenilor cât va dura întreruperea. Tot el a transmis că, potrivit reprezentantului județului în relația cu Apavil, compania răspunde acum la cereri.",
+        "Discuția a avut loc la proiectul prin care reprezentantul județului în Asociația „APA Vâlcea” a primit mandat pentru modificări legate de serviciul de apă. Proiectul a devenit Hotărârea nr. 239. În aceeași zi au fost adoptate 23 de hotărâri, între care cele despre proiectul regional de apă și despre sursa alternativă de la Brădișor."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Județean Vâlcea — înregistrarea ședinței ordinare din 22 decembrie 2026 (minutele 12–19)",
+          "url": "https://cjvalcea.ro/2026/12/22/sedinta-ordinara-22-12-2026/",
+          "tier": "T1"
+        },
+        {
+          "name": "Consiliul Județean Vâlcea — Hotărârea nr. 239 din 22 decembrie 2026",
+          "url": "https://cjvalcea.ro/storage/formidable/127/hot239_2026.pdf",
+          "tier": "T1"
+        },
+        {
+          "name": "Apavil — anunțul despre întreruperea apei, actualizat pe 8 decembrie",
+          "url": "https://apavil.ro/?p=8746",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000136,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T16:03:08+02:00",
+      "image_caption": "Fotografie publicată de Consiliul Județean Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://cjvalcea.ro/storage/2025/12/cjvalcea-noimg.jpg",
+      "image_fetch_url": "https://cjvalcea.ro/storage/2025/12/cjvalcea-noimg.jpg",
+      "image_source_url": "https://cjvalcea.ro/2026/12/22/sedinta-ordinara-22-12-2026/",
+      "image_credit": "Consiliul Județean Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
       "section": "SPORT",
@@ -436,9 +487,9 @@
       "priority": 2000122,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T11:58:26+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -5228,6 +5279,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
@@ -5238,10 +5290,10 @@
     "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
     "barbatesti-concurs-asistent-medical-decembrie-2026",
     "valcea-urare-craciun-fericit-decembrie-2026",
-    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
-    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026"
+    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
     "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
