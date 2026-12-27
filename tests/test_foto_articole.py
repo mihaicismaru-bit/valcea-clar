@@ -3,7 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -125,7 +125,7 @@ class TestFotoArticole(unittest.TestCase):
             with mock.patch.object(sv, 'ROOT', root), mock.patch.object(sv, '_imagine_buna', return_value=True):
                 def loc(id_, luna, titlu='Anunț pentru cei din Râmnicu Vâlcea'):
                     art = {'id': id_, 'headline': titlu, 'dek': ''}
-                    return sv.foto_context(art, None, bib, luna=luna)[1]['marcaj'].split(' · ')[1].split(',')[0]
+                    return sv.foto_context(art, None, bib, azi=date(2026, luna, 15))[1]['marcaj'].split(' · ')[1].split(',')[0]
                 decembrie = {loc(f'stire-{i}', 12) for i in range(30)}
                 iulie = {loc(f'stire-{i}', 7) for i in range(30)}
                 self.assertEqual(decembrie, {'Lacul', 'craciun1', 'craciun2'})
@@ -139,7 +139,7 @@ class TestFotoArticole(unittest.TestCase):
         import social_vizual as sv
         def poza(sectiune, titlu, **extra):
             art = {'id': 'x', 'section': sectiune, 'headline': titlu, 'dek': '', **extra}
-            foto = sv.foto_context(art, lambda url, *a: b'x', luna=12)
+            foto = sv.foto_context(art, lambda url, *a: b'x', azi=date(2026, 12, 15))
             return foto and foto[1]['marcaj']
         with mock.patch.object(sv, '_imagine_buna', return_value=True):
             # sportul nu primește poze generale de oraș, dar un loc anume da
@@ -152,12 +152,27 @@ class TestFotoArticole(unittest.TestCase):
             # propunerea poate cere explicit fără poză de context
             self.assertIsNone(poza('UTIL', 'Anunț din Râmnicu Vâlcea', fara_foto_context=True))
 
+    def test_luminile_de_sarbatori_dispar_dupa_ziua_stabilita(self):
+        import social_vizual as sv
+        biblioteca = json.loads(sv.FOTO_CONTEXT.read_text(encoding='utf-8'))['fotografii']
+        sarbatori = {f['fisier'] for f in biblioteca if f.get('pana_la')}
+        def poze(titlu, azi):
+            with mock.patch.object(sv, '_imagine_buna', return_value=True):
+                return {sv.foto_context({'id': f's{i}', 'headline': titlu, 'dek': ''}, lambda *a: b'x', azi=azi)[1]['url_imagine']
+                        for i in range(60)}
+        oras, brad = 'Anunț pentru Râmnicu Vâlcea', 'Bradul de Crăciun din Râmnicu Vâlcea a fost strâns'
+        self.assertTrue(poze(oras, date(2027, 1, 8)) & sarbatori)
+        self.assertEqual(poze(brad, date(2026, 12, 28)), {'editorial/foto/brad-centru-2026-12-27.jpg'})
+        for azi in (date(2027, 1, 9), date(2027, 2, 10), date(2027, 7, 1)):
+            self.assertFalse(poze(oras, azi) & sarbatori)
+            self.assertFalse(poze(brad, azi) & sarbatori)
+
     def test_acelasi_loc_primeste_poza_de_sezon(self):
         import social_vizual as sv
         art = {'id': 'x', 'headline': 'Program nou la Piața Centrală din Râmnicu Vâlcea', 'dek': ''}
         with mock.patch.object(sv, '_imagine_buna', return_value=True):
-            decembrie = sv.foto_context(art, None, luna=12)[1]['url_imagine']
-            iulie = sv.foto_context(art, None, luna=7)[1]['url_imagine']
+            decembrie = sv.foto_context(art, None, azi=date(2026, 12, 15))[1]['url_imagine']
+            iulie = sv.foto_context(art, None, azi=date(2026, 7, 15))[1]['url_imagine']
         self.assertTrue(decembrie.endswith('piata-centrala-interior-craciun-2026-12.jpg'))
         self.assertTrue(iulie.endswith('piata-centrala-legume-2026-12.jpg'))
 

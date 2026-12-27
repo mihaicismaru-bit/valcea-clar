@@ -27,7 +27,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,11 +131,15 @@ def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
                   'url_imagine': f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
 
 
-def _potriveste_luna(f: dict, luna: int) -> bool:
-    return not f.get('luni') or luna in f['luni']
+def _in_sezon(f: dict, azi: date) -> bool:
+    """Luna e printre cele din `luni` și, în ultima lună, nu a trecut ziua din `pana_la` (LL-ZZ)."""
+    if f.get('luni') and azi.month not in f['luni']:
+        return False
+    luna, zi = map(int, f.get('pana_la', '0-0').split('-'))
+    return azi.month != luna or azi.day <= zi
 
 
-def _rotatie_oras(lista: list[dict], art: dict, luna: int) -> list[dict]:
+def _rotatie_oras(lista: list[dict], art: dict, azi: date) -> list[dict]:
     """Pozele generale ale orașului, în altă ordine pentru fiecare știre.
 
     Intră cele marcate `general` (vederea de bază) și `oras` (pozele de străzi și
@@ -144,7 +148,7 @@ def _rotatie_oras(lista: list[dict], art: dict, luna: int) -> list[dict]:
     Ordinea vine din id-ul știrii, deci site-ul, cardul și reel-ul aceleiași știri
     primesc aceeași poză, iar știri diferite primesc poze diferite.
     """
-    pool = [f for f in lista if (f.get('general') or f.get('oras')) and _potriveste_luna(f, luna)]
+    pool = [f for f in lista if (f.get('general') or f.get('oras')) and _in_sezon(f, azi)]
     if not pool:
         return []
     cheie = art.get('id') or art.get('headline', '')
@@ -161,25 +165,27 @@ def _se_potriveste_subiectul(f: dict, text: str) -> bool:
 
 
 def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
-                 luna: int | None = None) -> tuple[bytes, dict] | None:
+                 azi: date | None = None) -> tuple[bytes, dict] | None:
     if art.get('fara_foto_context'):
         return None
     try:
         lista = json.loads(biblioteca.read_text(encoding='utf-8'))['fotografii']
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
         return None
-    luna = luna or datetime.now(timezone.utc).month
+    azi = azi or datetime.now(timezone.utc).date()
     text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
     # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume. Orașul-reședință
     # (pomenit în aproape orice știre) vine la urmă, cu o poză aleasă prin rotație.
     potrivite = [f for f in lista if not f.get('general') and _se_potriveste_subiectul(f, text)
-                 and any(c.lower() in text for c in f.get('cuvinte', []))]
+                 and any(c.lower() in text for c in f.get('cuvinte', []))
+                 # Luminile de sărbători nu apar după ce se scot, nici la știrile despre acel loc.
+                 and (not f.get('pana_la') or _in_sezon(f, azi))]
     # La același loc, poza de sezon trece înaintea celei din alt anotimp.
-    potrivite.sort(key=lambda f: (not f.get('fisier'), not _potriveste_luna(f, luna)))
+    potrivite.sort(key=lambda f: (not f.get('fisier'), not _in_sezon(f, azi)))
     # Știrile de sport numesc orașul doar prin numele clubului: fără poze generale de oraș.
     sport = (art.get('section') or '').upper() == 'SPORT'
     if not sport and any(any(c.lower() in text for c in f.get('cuvinte', [])) for f in lista if f.get('general')):
-        potrivite += [f for f in _rotatie_oras(lista, art, luna) if f not in potrivite]
+        potrivite += [f for f in _rotatie_oras(lista, art, azi) if f not in potrivite]
     for f in potrivite:
         try:
             date = (ROOT / f['fisier']).read_bytes() if f.get('fisier') else descarca(f['url'])

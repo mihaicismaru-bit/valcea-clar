@@ -1,6 +1,44 @@
 {
- "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică.",
+ "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică. \"pana_la\" (LL-ZZ) scoate poza de tot după acea zi, până în decembrie: pozele cu luminile de sărbători.",
  "fotografii": [
+  {
+   "id": "brad-craciun-centru",
+   "fisier": "editorial/foto/brad-centru-2026-12-27.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Bradul de Crăciun din centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "bradul de crăciun din râmnicu",
+    "bradului de crăciun din râmnicu",
+    "bradul din centrul râmnicului"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "arcada-la-multi-ani",
+   "fisier": "editorial/foto/arcada-la-multi-ani-2026-12-27.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Luminile de sărbători din centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "luminile de sărbători din râmnicu",
+    "luminilor de sărbători din râmnicu",
+    "iluminatul festiv din râmnicu"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
   {
    "id": "piata-centrala-craciun",
    "fisier": "editorial/foto/piata-centrala-interior-craciun-2026-12.jpg",
@@ -79,7 +117,8 @@
    "luni": [
     12,
     1
-   ]
+   ],
+   "pana_la": "01-08"
   },
   {
    "id": "magazin-arhiepiscopia-ramnicului",
@@ -205,7 +244,8 @@
    "luni": [
     12,
     1
-   ]
+   ],
+   "pana_la": "01-08"
   },
   {
    "id": "targ-craciun-centru-rmv",
@@ -228,7 +268,8 @@
    "luni": [
     12,
     1
-   ]
+   ],
+   "pana_la": "01-08"
   },
   {
    "id": "winmarkt-rmv",
@@ -244,7 +285,8 @@
    "luni": [
     12,
     1
-   ]
+   ],
+   "pana_la": "01-08"
   },
   {
    "id": "calea-lui-traian",
@@ -261,7 +303,8 @@
    "luni": [
     12,
     1
-   ]
+   ],
+   "pana_la": "01-08"
   },
   {
    "id": "nova-luxury-santier",
