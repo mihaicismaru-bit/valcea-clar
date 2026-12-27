@@ -2063,37 +2063,6 @@
       "published": "2026-11-17T22:54:47+02:00"
     },
     {
-      "id": "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
-      "section": "UTILITAR",
-      "priority": 2000003,
-      "headline": "Pe Valea Oltului, șoferii scapă de opririle pentru montarea plaselor",
-      "dek": "Din 16 noiembrie, traficul pe DN7 între Râmnicu Vâlcea și Râu Vadului nu mai este oprit pentru montarea plaselor și a barierelor care rețin pietrele.",
-      "paragraphs": [
-        "Echipele au terminat lucrările de protecție a versanților cu aproximativ nouă luni înainte de termenul din contract, potrivit Direcției Regionale de Drumuri și Poduri Craiova. Anunțul privește sectorul dintre Râmnicu Vâlcea și Râu Vadului.",
-        "Mai rămân de curățat rigolele și șanțurile și de strâns materialele de pe șantier. Ridicarea restricțiilor anunțate pentru montarea plaselor nu exclude opriri din alte cauze pe DN7."
-      ],
-      "sources": [
-        {
-          "name": "DRDP Craiova — precizările din 13 noiembrie, reproduse de Radio România",
-          "url": "https://www.radioromania.ro/stiri-locale/de-saptamana-viitoare-se-ridica-restrictiile-de-circulatie-pe-valea-oltului-intre-ramnicu-valcea-si-rau-vadului-id238587.html",
-          "tier": "T2"
-        },
-        {
-          "name": "TVR Info — lucrările rămase pe DN7, 16 noiembrie",
-          "url": "https://tvrinfo.ro/se-ridica-restrictiile-pe-valea-oltului-lucrarile-de-protejare-a-versantilor-incheiate-cu-noua-luni-mai-devreme/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/valea-oltului-dn7-opriri-plase-versanti-16-noiembrie/",
-      "editorial_product": "PE SCURT",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-11-17T22:54:47+02:00"
-    },
-    {
       "id": "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
       "section": "ADMINISTRAȚIE",
       "priority": 2000002,
@@ -2470,43 +2439,6 @@
       "archive_status": "archived"
     },
     {
-      "id": "a1-cisnadie-boita-inchidere-dn7-20261005",
-      "section": "MOBILITATE",
-      "priority": 1000000,
-      "source_priority": 98,
-      "canonical_rank": 9,
-      "headline": "A1 se închide între Boița și Șelimbăr până pe 19 decembrie; DN7 preia traficul deviat",
-      "dek": "IPJ Vâlcea și IPJ Sibiu au anunțat închiderea sectorului A1 dintre Boița și Șelimbăr/Cisnădie. Traficul este deviat pe DN7 și DN1, iar polițiștii avertizează asupra unor posibile coloane și timpi mai mari de parcurs.",
-      "paragraphs": [
-        "IPJ Vâlcea și IPJ Sibiu au anunțat că sectorul A1 dintre Boița și Șelimbăr/Cisnădie este închis în perioada 5 octombrie–19 decembrie 2026.",
-        "Pentru ambele sensuri, traficul este deviat pe DN7 între Boița, Tălmaciu și Veștem, apoi pe DN1 către Cisnădie, respectiv pe traseul invers.",
-        "Polițiștii avertizează că preluarea traficului poate crește valorile de circulație pe DN7, inclusiv pe sectorul din județul Vâlcea, cu posibile coloane și timpi mai mari de parcurs.",
-        "Închiderea este legată de lucrările de construire a viaductului din zona Boița, la conexiunea rutieră unde traficul se descarcă spre DN7.",
-        "Șoferii care tranzitează Valea Oltului ar trebui să planifice timp suplimentar și să urmărească eventualele schimbări ale restricției și ale rutei de deviere."
-      ],
-      "sources": [
-        {
-          "name": "Radio România — informare IPJ Vâlcea, 05.10.2026",
-          "url": "https://www.radioromania.ro/Actualitate/traficul-pe-autostrada-a1-intre-sibiu-si-selimbar-inchis-pana-pe-19-decembrie-id224916.html"
-        },
-        {
-          "name": "Radio România Oltenia-Craiova — informare IPJ Vâlcea/DRDP Craiova, 05.10.2026",
-          "url": "https://www.radiooltenia.ro/se-inchide-autostrada-a1-sibiu-pitesti-intre-boita-si-selimbar-pana-pe-19-decembrie/"
-        },
-        {
-          "name": "Tribuna Sibiu — informare IPJ Sibiu, 05.10.2026",
-          "url": "https://www.tribuna.ro/a1-sibiu-boita-se-inchide-pana-in-19-decembrie-traficul-va-fi-deviat-pe-dn1-si-dn7/"
-        }
-      ],
-      "published": "2026-10-06T08:53:53+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/a1-cisnadie-boita-inchidere-dn7-20261005/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "caineni-sef-serviciu-alimentare-apa-20261005",
       "section": "LOCURI DE MUNCĂ",
       "priority": 999999,
@@ -2835,106 +2767,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "valcea-campanie-antirabica-toamna-20260925",
-      "section": "UTIL",
-      "priority": 999988,
-      "source_priority": 88,
-      "canonical_rank": 21,
-      "headline": "Vâlcea: campania antirabică de toamnă a început; momeli vaccinale pentru vulpi și vaccinarea câinilor și pisicilor din octombrie",
-      "dek": "DSVSA Vâlcea anunță două etape: distribuirea momelilor vaccinale pentru vulpi în 25–30 septembrie și vaccinarea obligatorie a câinilor și pisicilor în perioada 1 octombrie–31 decembrie 2026.",
-      "paragraphs": [
-        "În județul Vâlcea, campania de vaccinare antirabică în mediul silvatic se desfășoară în perioada 25–30 septembrie 2026, prin distribuirea aeriană și manuală a momelilor vaccinale.",
-        "Vaccinarea obligatorie a câinilor și pisicilor se desfășoară între 1 octombrie și 31 decembrie 2026.",
-        "Momelile vaccinale nu trebuie atinse sau mutate.",
-        "Pentru câinii cu stăpân, vaccinul antirabic și manopera sunt suportate de la bugetul de stat; identificarea prin microcip este obligatorie și costul identificării este suportat de proprietar."
-      ],
-      "sources": [
-        {
-          "name": "Radio România Oltenia-Craiova — informare DSVSA Vâlcea, 25.09.2026",
-          "url": "https://www.radiooltenia.ro/valcea-incepe-campania-de-toamna-pentru-vaccinarea-antirabica/"
-        },
-        {
-          "name": "Radio România — informare DSVSA Vâlcea, 26.09.2026",
-          "url": "https://www.radioromania.ro/stiri-locale/valcea-incepe-campania-de-toamna-pentru-vaccinarea-antirabica-id222079.html"
-        },
-        {
-          "name": "Informare locală Călimănești pe traseul Prefectură Vâlcea / DSVSA Vâlcea",
-          "url": "https://criterii.ro/valcea/primaria-calimanesti-campanie-de-vaccinare-a-vulpilor-impotriva-rabiei-turbarii-perioada-25-30-septembrie-2026/"
-        }
-      ],
-      "published": "2026-09-27T22:29:14+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/valcea-campanie-antirabica-toamna-20260925/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "baile-olanesti-incendiu-iezer-13ha-20260925",
-      "section": "URGENȚE",
-      "priority": 999987,
-      "source_priority": 99,
-      "canonical_rank": 22,
-      "headline": "Băile Olănești: incendiul de la Iezer a ajuns la 27 de hectare; duminică seara nu era localizat",
-      "dek": "ISU Vâlcea a transmis duminică seara că suprafața afectată de incendiul din fondul forestier de la Băile Olănești a ajuns la 27 de hectare. La ora retragerii forțelor, incendiul nu era localizat, iar operațiunile urmau să fie reluate dimineața.",
-      "paragraphs": [
-        "ISU Vâlcea a estimat duminică seara suprafața afectată la 27 de hectare.",
-        "La momentul retragerii forțelor, ISU Vâlcea a transmis că incendiul nu era localizat.",
-        "În cursul zilei au intervenit 62 de pompieri militari cu șapte autospeciale și o dronă, cu sprijin local și silvic."
-      ],
-      "sources": [
-        {
-          "name": "AGERPRES — informații ISU Vâlcea, 27.09.2026 20:01",
-          "url": "https://agerpres.ro/social/2026/09/27/isu-valcea-incendiul-de-la-baile-olanesti-nu-este-localizat-suprafata-afectata---27-de-hectare--1597412"
-        }
-      ],
-      "published": "2026-09-26T19:32:51+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/baile-olanesti-incendiu-iezer-13ha-20260925/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "transalpina-program-0900-1800-20260926",
-      "section": "MOBILITATE",
-      "priority": 999986,
-      "source_priority": 97,
-      "canonical_rank": 23,
-      "headline": "Transalpina: din 26 septembrie, circulația între Rânca și Obârșia Lotrului este permisă doar 09:00–18:00",
-      "dek": "CNAIR a scurtat programul zilnic pe sectorul DN67C Rânca–Obârșia Lotrului din cauza condițiilor meteo de la altitudine. În afara intervalului 09:00–18:00, sectorul este închis circulației.",
-      "paragraphs": [
-        "Începând din 26 septembrie, circulația pe DN67C între Rânca (km 34+800) și Obârșia Lotrului (km 59+800) este permisă zilnic numai între 09:00 și 18:00.",
-        "DRDP Craiova avertizează că în perioada de închidere nu se fac revizii pe sector și că există porțiuni fără semnal de telefon mobil, motiv pentru care șoferii trebuie să respecte programul și semnalizarea.",
-        "CNAIR a motivat modificarea prin condițiile meteorologice nefavorabile de la altitudini de peste 1.500 de metri, inclusiv ploi, lapoviță și ninsori.",
-        "În 25 septembrie, programul încă permitea circulația până la ora 20:00; noua limită reduce cu două ore fereastra zilnică de acces.",
-        "Pentru traseele dinspre Vâlcea către Rânca, trecerea prin Obârșia Lotrului trebuie planificată în interiorul intervalului 09:00–18:00."
-      ],
-      "sources": [
-        {
-          "name": "AGERPRES — anunț CNAIR și declarație DRDP Craiova, 25.09.2026",
-          "url": "https://agerpres.ro/social/2026/09/25/gorj-se-modifica-programul-de-circulatie-pe-transalpina-incepand-de-sambata--1596913"
-        },
-        {
-          "name": "Radio România Oltenia-Craiova — anunț CNAIR, 25.09.2026",
-          "url": "https://www.radiooltenia.ro/programul-de-circulatie-pe-transalpina-dn67c-se-modifica/"
-        },
-        {
-          "name": "AMOS News — comunicare CNAIR, 25.09.2026",
-          "url": "https://www.amosnews.ro/programul-de-circulatie-pe-transalpina-dn67c-se-modifica-incepand-de-sambata-26-septembrie/"
-        }
-      ],
-      "published": "2026-09-26T19:32:51+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/transalpina-program-0900-1800-20260926/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "dragasani-ct-radiologie-program-clarificare-20260924",
       "section": "SĂNĂTATE",
       "priority": 999985,
@@ -3054,33 +2886,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "valcea-somaj-august-2026",
-      "section": "ECONOMIE",
-      "priority": 999980,
-      "source_priority": 93,
-      "canonical_rank": 29,
-      "headline": "Șomajul urcă la 3,03%. Aproape două treimi dintre cei înregistrați sunt din mediul rural",
-      "dek": "Curierul de Vâlcea publică date atribuite AJOFM: 4.214 șomeri înregistrați la sfârșitul lui august, dintre care 2.768 în mediul rural.",
-      "paragraphs": [
-        "La sfârșitul lunii august, Vâlcea avea 4.214 șomeri înregistrați, iar rata șomajului ajunsese la 3,03%, potrivit datelor atribuite AJOFM de Curierul de Vâlcea în materialul publicat pe 21 septembrie. Creșterea este de 0,10 puncte procentuale față de iulie.",
-        "Dintre persoanele înregistrate, 2.768 provin din mediul rural și 1.446 din mediul urban. Ponderea ruralului, calculată din aceste valori, este de aproximativ 65,7%.",
-        "Lectura redacției: cifrele justifică întrebări despre transportul către locurile de muncă și accesul la formare în comune. Ele nu demonstrează singure cauzele șomajului și nu reprezintă totalul tuturor persoanelor fără serviciu."
-      ],
-      "sources": [
-        {
-          "name": "Curierul de Vâlcea, date atribuite AJOFM",
-          "url": "https://www.curierul.ro/rata-somajului-usoara-crestere-in-valcea/"
-        }
-      ],
-      "published": "2026-09-22T17:50:46+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/valcea-somaj-august-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "brezoi-ziua-recoltei-pregatiri-20260922",
       "section": "COMUNITATE",
       "priority": 999978,
@@ -3104,48 +2909,6 @@
       "canonical_source": "CIVORA",
       "canonical_path": "/stiri/brezoi-ziua-recoltei-pregatiri-20260922/",
       "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "scm-valcea-fc-bihor-20260920",
-      "section": "SPORT",
-      "priority": 999977,
-      "source_priority": 86,
-      "canonical_rank": 32,
-      "headline": "SCM Râmnicu Vâlcea câștigă acasă după o revenire în repriza a doua",
-      "dek": "SCM a învins FC Bihor cu 3–2, după ce era condusă la pauză, potrivit cronicii Curierului de Vâlcea. Lemac și Huiban au înscris în repriza a doua.",
-      "paragraphs": [
-        "SCM Râmnicu Vâlcea a învins FC Bihor cu 3–2 în partida de duminică, 20 septembrie, potrivit cronicii publicate luni de Curierul de Vâlcea.",
-        "Oaspeții conduceau cu 2–1 la pauză. Lemac a egalat în minutul 49, iar Huiban a înscris golul victoriei în minutul 56. Primul gol al gazdelor fusese marcat de Danciu.",
-        "Publicația prezintă rezultatul drept primul succes pe teren propriu al formației vâlcene în actuala ediție de campionat."
-      ],
-      "sources": [
-        {
-          "name": "cronica semnată de Gabriel Săndulescu, Curierul de Vâlcea",
-          "url": "https://www.curierul.ro/liga-2-scm-ramnicu-valcea-la-intaiul-succes-pe-teren-propriu-jocul-bun-al-lui-danciu-centrarile-lui-pitulac-si-primul-gol-al-lui-huiban/"
-        }
-      ],
-      "published": "2026-09-22T17:50:46+03:00",
-      "image": "civora-560f68dd9a63de0f.jpg",
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/scm-valcea-fc-bihor-20260920/",
-      "archive_only": true,
-      "image_caption": "Foto de context a Stadionului Municipal Râmnicu Vâlcea, 2016; imaginea nu surprinde partida SCM Râmnicu Vâlcea – FC Bihor din 20 septembrie 2026.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal.jpg",
-      "image_credit": "Tiia Monto / Wikimedia Commons — CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_captured_at": "2016-05-22",
-      "image_story_id": "scm-valcea-fc-bihor-20260920",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_depicts_real_scene": null,
-      "image_asset_role": "site_visual",
       "active_now": false,
       "archive_status": "published_archive"
     },
@@ -4104,39 +3867,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "ramnicu-parcare-nord-20260904",
-      "section": "ACTUALITATE",
-      "priority": 999946,
-      "source_priority": 88,
-      "canonical_rank": 57,
-      "headline": "Parcare pe două niveluri și teren de sport cu nocturnă, deschise în cartierul Nord din Râmnicu Vâlcea",
-      "dek": "Noua amenajare din curtea Liceului Forestier oferă aproximativ 160 de locuri de parcare, iar terenul de sport al școlii a fost refăcut deasupra construcției.",
-      "paragraphs": [
-        "O parcare pe două niveluri a fost inaugurată în seara de 4 septembrie 2026 în cartierul Nord din Râmnicu Vâlcea, în curtea Liceului Forestier.",
-        "Amenajarea se află în cartierul Nord, într-o zonă în care fluxul către Spitalul Județean de Urgență contribuie la presiunea pe trafic și locurile de parcare.",
-        "Parcarea are aproximativ 80 de locuri pe fiecare nivel, în jur de 160 de locuri în total.",
-        "Deasupra parcării a fost construit un teren de sport pentru Liceul Forestier, prevăzut cu nocturnă și vestiare.",
-        "Accesul folosește recunoașterea numărului de înmatriculare, iar parcarea este anunțată gratuită în prima lună, până la reglarea sistemului de plată cu cardul."
-      ],
-      "sources": [
-        {
-          "name": "AGERPRES — parcare pe două niveluri cu teren de sport în Râmnicu Vâlcea, 04.09.2026",
-          "url": "https://agerpres.ro/administratie/2026/09/04/parcare-pe-doua-niveluri-cu-teren-de-sport-cu-nocturna-realizata-in-ramnicu-valcea-printr-o-investit--1590920"
-        },
-        {
-          "name": "EUROVÂLCEA — noua parcare etajată din Nord, 05.09.2026",
-          "url": "https://www.eurovalcea.ro/2026/09/05/ramnicu-valcea-noua-parcare-etajata-din-nord-inaugurata-160-de-locuri-si-teren-de-sport-deasupra/"
-        }
-      ],
-      "published": "2026-09-14T16:48:58+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/ramnicu-parcare-nord-20260904/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "bujoreni-11-zidari-4582-6000-20260818",
       "section": "LOCURI DE MUNCĂ",
       "priority": 999945,
@@ -4513,62 +4243,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "dn7-valea-oltului-restrictii-august-20260824",
-      "section": "SERVICII",
-      "priority": 999934,
-      "source_priority": 100,
-      "canonical_rank": 75,
-      "headline": "DN7, Valea Oltului: restricțiile pentru vehiculele de peste 7,5 tone rămân până la sfârșitul lui august",
-      "dek": "Pe sectorul Călimănești–Câineni, restricțiile pentru autovehiculele cu masa totală maximă autorizată de peste 7,5 tone se mențin în intervalul 08:00–17:30, pentru continuarea lucrărilor de punere în siguranță a versanților.",
-      "paragraphs": [
-        "RESTRICȚIA. Poliția Rutieră Vâlcea a anunțat prelungirea până la sfârșitul lunii august a restricțiilor de circulație pe DN7, pe sectorul dintre Călimănești și Câineni, pentru continuarea lucrărilor de consolidare și punere în siguranță a versanților.",
-        "PENTRU TRAFICUL GREU. Pentru autovehiculele cu masa totală maximă autorizată mai mare de 7,5 tone, intervalul de restricție se menține între 08:00 și 17:30. Prelungirea a fost anunțată după un aviz comun CNAIR și IGPR – Direcția Rutieră.",
-        "DE CE CONTEAZĂ. Valea Oltului are valori ridicate de trafic în perioada estivală, iar polițiștii rutieri au anunțat dispozitive pentru fluidizarea circulației. Autoritățile recomandă șoferilor să folosească numai rutele alternative comunicate oficial.",
-        "PENTRU ȘOFERI. Poliția Rutieră Vâlcea avertizează că unele variante sugerate de aplicațiile GPS prin Țara Loviștei includ drumuri înguste sau aflate în lucru. VÂLCEA CLAR va actualiza materialul dacă autoritățile modifică intervalul ori perioada restricțiilor."
-      ],
-      "sources": [
-        {
-          "name": "AGERPRES — IPJ Vâlcea: restricțiile pe Valea Oltului se prelungesc până la sfârșitul lunii august",
-          "url": "https://agerpres.ro/sport/2026/07/31/x--1581160"
-        }
-      ],
-      "published": "2026-08-24T08:05:53+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/dn7-valea-oltului-restrictii-august-20260824/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "ramnicu-valcea-remus-bellu-incendiu-autobuz-20260822",
-      "section": "ACTUALITATE",
-      "priority": 999933,
-      "source_priority": 99,
-      "canonical_rank": 76,
-      "headline": "Incendiul de pe strada Remus Bellu: un autobuz și o autoutilitară au fost distruse. Nu au fost raportate victime",
-      "dek": "Pompierii din Râmnicu Vâlcea au intervenit cu două autospeciale după incendiul izbucnit în seara de 22 august lângă Shopping City. Alte două autoutilitare au fost afectate parțial, iar cauza probabilă nu este încă stabilită în informațiile publice verificate.",
-      "paragraphs": [
-        "INCENDIUL. În seara de 22 august, un autobuz parcat pe strada Remus Bellu, în apropierea Shopping City Râmnicu Vâlcea, a fost cuprins de flăcări, iar incendiul s-a extins la autoutilitarele aflate în imediata apropiere, potrivit informațiilor relatate de Digi24.",
-        "INTERVENȚIA. Pompierii militari de la Detașamentul Râmnicu Vâlcea au intervenit cu două autospeciale de stingere cu apă și spumă și au lichidat incendiul, împiedicând extinderea lui.",
-        "PAGUBELE. Autobuzul și o autoutilitară au fost distruse în totalitate, iar alte două autoutilitare au fost afectate parțial. Nu au fost raportate persoane rănite.",
-        "CAUZA. Informațiile publice verificate arată că pompierii urmau să stabilească, prin cercetarea de la fața locului, cauza probabilă a incendiului. VÂLCEA CLAR nu atribuie o cauză până la comunicarea unei concluzii verificabile."
-      ],
-      "sources": [
-        {
-          "name": "Digi24 — Incendiu puternic lângă Shopping City Râmnicu Vâlcea, 23.08.2026",
-          "url": "https://www.digi24.ro/stiri/actualitate/incendiu-puternic-langa-shopping-city-ramnicu-valcea-3917317"
-        }
-      ],
-      "published": "2026-08-24T08:05:53+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/ramnicu-valcea-remus-bellu-incendiu-autobuz-20260822/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "cantecele-oltului-2026-parada-concurs-20260822",
       "section": "EVENIMENTE",
       "priority": 999932,
@@ -4602,53 +4276,6 @@
       "image_contextual_archive": true,
       "image_captured_at": "1901-1904",
       "image_story_id": "cantecele-oltului-2026-parada-concurs-20260822",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_depicts_real_scene": null,
-      "image_asset_role": "site_visual",
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "buila-vanturarita-accident-20260822",
-      "section": "ACTUALITATE",
-      "priority": 999931,
-      "source_priority": 100,
-      "canonical_rank": 77,
-      "headline": "Accident mortal în Buila–Vânturarița: o mașină a căzut circa 300 de metri într-o prăpastie",
-      "dek": "Un bărbat a murit, doi au fost transportați la UPU Vâlcea, iar un al treilea a refuzat transportul după accidentul produs pe drumul spre Schitul Hădărău. Informațiile sunt atribuite ISU Vâlcea de TVR Info și Digi24.",
-      "paragraphs": [
-        "ACCIDENTUL. Un autoturism în care se aflau patru bărbați a căzut, în dimineața de 22 august, aproximativ 300 de metri într-o prăpastie din zona Buila–Vânturarița, pe drumul spre Schitul Hădărău, potrivit informațiilor transmise de ISU Vâlcea și relatate concordant de TVR Info și Digi24. Mașina a fost cuprinsă de flăcări și a ars în totalitate.",
-        "VICTIMELE. Trei dintre ocupanți au reușit să se autoevacueze. A patra persoană a fost găsită decedată la aproximativ 50 de metri de autoturism. Două dintre persoanele autoevacuate, conștiente și cooperante, au fost transportate la Unitatea de Primiri Urgențe a Spitalului Județean Vâlcea, iar cea de-a treia a refuzat transportul la spital.",
-        "INTERVENȚIA. În zona greu accesibilă au intervenit salvamontiști, pompieri voluntari din Băile Olănești, pompieri militari din Râmnicu Vâlcea, un echipaj SMURD și un echipaj al Serviciului de Ambulanță Județean. Echipajele au coborât pedestru spre locul în care se afla autoturismul.",
-        "INCENDIUL. După arderea autoturismului, focul s-a extins și la vegetația uscată din apropiere, pe o suprafață relatată de aproximativ 40 de metri pătrați. VÂLCEA CLAR nu atribuie o cauză accidentului până la apariția unei concluzii oficiale a autorităților competente."
-      ],
-      "sources": [
-        {
-          "name": "TVR Info — relatare 22.08.2026, informații atribuite ISU Vâlcea",
-          "url": "https://tvrinfo.ro/valcea-un-barbat-a-murit-si-doi-au-fost-raniti-dupa-ce-masina-lor-s-a-rasturnat-intr-o-prapastie-si-a-luat-foc/"
-        },
-        {
-          "name": "Digi24 — relatare 22.08.2026, cu declarația purtătorului de cuvânt ISU Vâlcea",
-          "url": "https://www.digi24.ro/stiri/actualitate/accident-grav-in-valcea-un-mort-si-doi-raniti-dupa-ce-au-cazut-cu-masina-300-de-metri-intr-o-prapastie-autoturismul-a-luat-foc-3916843"
-        }
-      ],
-      "published": "2026-08-22T23:47:53+03:00",
-      "image": "civora-cd218a48485a6476.jpg",
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/buila-vanturarita-accident-20260822/",
-      "archive_only": true,
-      "image_caption": "Foto de context din Parcul Național Buila–Vânturarița, 2003; imaginea nu surprinde accidentul din 22 august 2026.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buila%2001.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buila%2001.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Buila_01.jpg",
-      "image_credit": "Petr Vodička / Wikimedia Commons — CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_captured_at": "2003-08-05",
-      "image_story_id": "buila-vanturarita-accident-20260822",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_depicts_real_scene": null,
@@ -5600,7 +5227,6 @@
     "incendiu-autotren-gnl-dn7-bujoreni-2026",
     "cine-plateste-caldura-ramnicului-noiembrie-2026",
     "horezu-aida-frigura-lutul-din-dealul-ulmetului",
-    "valea-oltului-dn7-opriri-plase-versanti-16-noiembrie",
     "ramnicu-valcea-autorizatii-construire-noiembrie-2026",
     "ramnicu-consiliu-proiecte-jocuri-noroc-28-octombrie-2026",
     "ramnicu-piata-volanta-nord-program-noiembrie-2026",
@@ -5613,7 +5239,6 @@
     "valcea-intrerupere-curent-2026-10-15-ladesti",
     "valcea-intrerupere-curent-2026-10-14-ramnicu-valcea",
     "valcea-intrerupere-curent-2026-10-13-glavile",
-    "a1-cisnadie-boita-inchidere-dn7-20261005",
     "caineni-sef-serviciu-alimentare-apa-20261005",
     "weekend-clar-20261003",
     "scm-program-dbd2c22d1578de50198c",
@@ -5625,16 +5250,11 @@
     "bunesti-terapeut-ocupational-concurs-20260925",
     "caineni-cornetu-avrig-acord-mediu-20260921",
     "muereasca-statii-incarcare-finantare-cj-20260831",
-    "valcea-campanie-antirabica-toamna-20260925",
-    "baile-olanesti-incendiu-iezer-13ha-20260925",
-    "transalpina-program-0900-1800-20260926",
     "dragasani-ct-radiologie-program-clarificare-20260924",
     "horezu-drum-vf-roman-inchis-20260926",
     "brezoi-acces-ingrijire-domiciliu-selectie-20260923",
     "isu-valcea-interventii-zilnice",
-    "valcea-somaj-august-2026",
     "brezoi-ziua-recoltei-pregatiri-20260922",
-    "scm-valcea-fc-bihor-20260920",
     "ramnicu-valcea-floarea-darurilor-20260926",
     "calimanesti-concurs-contabil-sef-20260921",
     "fast-ipj-retinut-pentru-24-de-ore1789723053-280c27b878",
@@ -5665,7 +5285,6 @@
     "valcea-intrerupere-curent-2026-09-22-horezu",
     "valcea-intrerupere-curent-2026-09-21-budesti",
     "scm-program-b77962d4af149f60d7e6",
-    "ramnicu-parcare-nord-20260904",
     "bujoreni-11-zidari-4582-6000-20260818",
     "ramnicu-uap-atelier-35-artex-20260904",
     "apavil-joburi-septembrie-2026",
@@ -5677,10 +5296,7 @@
     "ramnicu-fissura-lucis-casa-simian-20260903",
     "valcea-apa-canal-contract-152m-20260902",
     "maciuca-ziua-regalitatii-2027-colocviu-bjai-20260827",
-    "dn7-valea-oltului-restrictii-august-20260824",
-    "ramnicu-valcea-remus-bellu-incendiu-autobuz-20260822",
     "cantecele-oltului-2026-parada-concurs-20260822",
-    "buila-vanturarita-accident-20260822",
     "supercupa-damila-pietrari-20260822",
     "cet-govora-cine-a-decis-oprirea-20260821",
     "arutela-restaurare-controversa-pnrr-20260820",
