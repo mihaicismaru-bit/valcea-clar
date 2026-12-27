@@ -8467,7 +8467,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T20:54:37+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "40cfffb1348f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la o casă din Călimănești, cunoscut doar din presă T2 (Se întâmplă în Vâlcea). Nu există comunicat ISU Vâlcea și nu sunt date despre victime; se așteaptă documentul oficial."
+  }
  },
  {
   "id": "100a12fbb552",
@@ -8479,7 +8489,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T20:54:37+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "100a12fbb552",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același incendiu din Călimănești ca 40cfffb1348f, doar din presă T2; se așteaptă comunicatul ISU Vâlcea."
+  }
  },
  {
   "id": "8b25a3e57e06",
@@ -8491,7 +8511,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T20:54:37+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8b25a3e57e06",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același incendiu din Călimănești ca 40cfffb1348f, anunțat vag de o gazetă T2 fără detalii verificabile; se așteaptă comunicatul ISU Vâlcea."
+  }
  },
  {
   "id": "f74a6f28a425",
@@ -8503,6 +8533,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-26T20:54:37+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f74a6f28a425",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același incendiu din Călimănești ca 40cfffb1348f, doar din presă T2; se așteaptă comunicatul ISU Vâlcea."
+  }
  }
 ]
