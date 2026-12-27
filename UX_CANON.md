@@ -21,14 +21,16 @@ VÂLCEA CLAR uses a **Washington Post–inspired editorial information architect
 
 ## Homepage order
 
-1. edition/update status
-2. short headline strip (“Pe scurt”), only when there are enough current stories to fill it without repeating the lead or rail
+1. one-line edition/update status
+2. shortcuts to the daily guides (menu, restaurants, ski, events, cinema, housing prices)
 3. lead story + latest rail
-4. continuous local stream (“În Vâlcea, acum”)
-5. editorial section blocks
-6. footer/legal
+4. ski conditions, in season
+5. continuous local stream (“În Vâlcea, acum”)
+6. upcoming events
+7. invitation to follow the Facebook page
+8. footer/legal
 
-Each current story appears in only one homepage block. Section blocks show only stories not already on the page, and placeholder tiles (empty menus, counters, past events) are not shown.
+Each current story appears in only one homepage block. Placeholder tiles (empty menus, counters, past events) are not shown.
 
 ## Article page order
 
@@ -38,10 +40,22 @@ Each current story appears in only one homepage block. Section blocks show only 
 4. dek
 5. newsroom + timestamp
 6. contextual media and caption when available (the photo is visible without scrolling on mobile)
-7. format signpost and share controls
+7. format signpost
 8. article body
-9. sources and documents
-10. return to news stream
+9. share buttons (after the text)
+10. sources and documents
+11. related stories: two from the same section, then the newest from the others
+12. one guide that fits the section; never under SIGURANȚĂ stories
+13. invitation to follow the Facebook page
+
+## Commercial rules
+
+- Most readers arrive on an article from Facebook, so every article must offer a next story and a way to come back.
+- Guides are the commercial core of the site; they stay one tap away from the first screen of the homepage.
+- Advertising is not published yet. When it is, it must be labelled and kept apart from news and guide rankings.
+- Do not publish prices or offers for businesses before they are decided.
+- No text under 12px; buttons and chips are at least 44px tall.
+- “Ultimele știri” is strictly chronological.
 
 ## Product-aware article UX
 
@@ -63,8 +77,8 @@ The public projection must prefer an explicit CIVORA product field. Fallback inf
 ## Header, navigation and footer (2027 refresh)
 
 - Compact sticky header: masthead, one-line descriptor, “Trimite o informație” tip link.
-- One visible navigation row: Ultimele, the 8 sections, Unde ieșim. No hamburger; on mobile it scrolls horizontally.
-- Editorial formats (Vâlcea azi, Pe scurt, Clarificăm...) are listed in the footer, with sections and legal pages.
+- One visible navigation row: Ultimele, Unde ieșim, Imobiliare, then the news sections. No hamburger; on mobile it scrolls horizontally.
+- Editorial formats that have articles are listed in the footer, with sections, social accounts and legal pages. The default format (Vâlcea azi) is not shown as a badge on stories.
 
 ## Visual language
 
