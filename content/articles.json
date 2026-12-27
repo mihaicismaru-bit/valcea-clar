@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-12-27T11:58:54+02:00",
+  "updated_local": "2026-12-27T15:58:33+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-actiune-alcool-droguri-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Vâlcea: cinci șoferi depistați pozitiv la etilotest, pe 26 și 27 decembrie, potrivit poliției",
+      "dek": "Polițiștii au desfășurat acțiunea „Alcool și droguri” în noaptea de 26 spre 27 decembrie și în dimineața zilei de 27 decembrie. Patru șoferi au avut peste 0,40 mg/l alcool pur în aerul expirat.",
+      "paragraphs": [
+        "În noaptea de 26 spre 27 decembrie, polițiștii IPJ Vâlcea au desfășurat acțiuni în baza planului „Alcool și droguri”, pentru siguranța rutieră și prevenirea accidentelor. Au depistat cinci conducători auto cu rezultate pozitive la etilotest, dintre care patru cu peste 0,40 mg/l alcool pur în aerul expirat, potrivit Poliției Vâlcea.",
+        "Poliția dă trei exemple, constatate în cursul nopții și în dimineața de 27 decembrie. La 23:50, pe strada Ostroveni din Râmnicu Vâlcea, a fost oprit un ATV, cu o concentrație de 0,55 mg/l. La 1:40, pe DN 64, în comuna Vlădești, un autoturism, cu 0,56 mg/l.",
+        "Al treilea caz a fost la 7:37, pe DN 7A, în orașul Brezoi, unde un șofer a avut 0,99 mg/l. Toți trei au fost duși la o unitate medicală pentru recoltarea de probe biologice, în vederea stabilirii alcoolemiei.",
+        "Polițiștii continuă cercetările în cele trei cauze, iar la final vor fi dispuse măsurile legale. Poliția recomandă șoferilor să nu conducă după ce au consumat alcool și anunță că va continua astfel de acțiuni."
+      ],
+      "sources": [
+        {
+          "name": "Poliția Vâlcea — comunicatul „Rezultatele acțiunii «Alcool și droguri»” din 27 decembrie",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/rezultatele-actiunii-alcool-si-droguri1798366933",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000134,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-actiune-alcool-droguri-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T15:58:33+02:00",
+      "image_cautat": "2026-12-27"
+    },
     {
       "id": "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -460,9 +489,9 @@
       "priority": 2000120,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T08:00:15+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -5171,6 +5200,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-actiune-alcool-droguri-decembrie-2026",
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
@@ -5181,10 +5211,10 @@
     "valcea-urare-craciun-fericit-decembrie-2026",
     "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
     "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
-    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
-    "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026"
+    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
     "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
     "valcea-brad-craciun-prevenire-incendii-decembrie-2026",
