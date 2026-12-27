@@ -17,6 +17,7 @@ Reguli:
   siguranță întâi) și apoi cele mai noi;
 - nu aceeași fotografie ca într-un Reel din ultimele ORE_FOTO_DIFERITA ore: pe 25 decembrie 2026,
   al doilea Reel cu aceeași poză, la 45 de minute, a rămas la 1–3 vizualizări pe Facebook (primul: 687);
+- o intrare cu `doar_reel` în editorial/social nu are articol și nici postare foto, doar Reel;
 - dacă există editorial/reels/<id>.mp4, se publică acel videoclip pregătit (ex. o urare), cu
   textul din câmpul `reel`, fără eticheta seriei de știri;
 - nimic noaptea (23–7), ca știrile vechi să nu consume locurile zilei la o oră fără public;

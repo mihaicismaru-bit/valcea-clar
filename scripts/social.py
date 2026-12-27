@@ -143,6 +143,8 @@ def de_postat(postate: dict, acum: datetime) -> list[dict]:
     cu_ig = instagram_foto()
     for f in sorted(SOCIAL.glob('*.json')):
         art = json.loads(f.read_text(encoding='utf-8'))
+        if art.get('doar_reel'):  # video fără articol: se publică doar ca Reel
+            continue
         evidenta = postate.get(art['id'], {})
         if evidenta.get('facebook') and (evidenta.get('instagram') or not cu_ig):
             continue
