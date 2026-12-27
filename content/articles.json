@@ -1,9 +1,123 @@
 {
-  "updated_local": "2026-12-27T16:03:08+02:00",
+  "updated_local": "2026-12-27T20:09:31+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-scm-handbal-european-league-program-2027",
+      "section": "SPORT",
+      "headline": "Handbal: SCM Râmnicu Vâlcea joacă acasă cu Thüringer și Benfica în ianuarie",
+      "dek": "Grupa D din EHF European League începe pe 10 ianuarie 2027, în Suedia. Primul meci de acasă este pe 17 ianuarie, de la 19:00.",
+      "paragraphs": [
+        "Echipa de handbal feminin SCM Râmnicu Vâlcea începe grupa D din EHF European League duminică, 10 ianuarie 2027, în deplasare. Meciul cu IK Sävehof se joacă la Partille, în Suedia, de la 15:00, ora României.",
+        "Urmează două meciuri la Râmnicu Vâlcea: duminică, 17 ianuarie, de la 19:00, cu Thüringer HC și duminică, 24 ianuarie, de la 17:00, cu Benfica.",
+        "Returul este în februarie. SCM joacă pe 6 februarie la Lisabona, cu Benfica, și pe 14 februarie acasă, cu Sävehof, de la 19:00. Ultimul meci din grupă este pe 21 februarie, în Germania, cu Thüringer HC.",
+        "Programul publicat de club are pe 24 ianuarie și pe 14 februarie și meciuri cu echipe românești, la Brașov și acasă cu Gloria Bistrița. Verificați data înainte să plecați spre sală.",
+        "Datele meciurilor europene sunt cele de pe site-ul Federației Europene de Handbal, trecute la ora României."
+      ],
+      "sources": [
+        {
+          "name": "Federația Europeană de Handbal (EHF) — pagina SCM Râmnicu Vâlcea, sezonul 2026/27",
+          "url": "https://ehfel.eurohandball.com/women/2026-27/clubs/details/I9k9YV-Ce7RS-yH0Q-WRng/SCMRamnicuValcea",
+          "tier": "T1"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea — programul competițional",
+          "url": "https://scmrmvalcea.ro/scm/program-competitional/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000139,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-scm-handbal-european-league-program-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T20:09:31+02:00",
+      "image_cautat": "2026-12-27"
+    },
+    {
+      "id": "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: impozitele pe locuințe, terenuri și mașini nu cresc în 2027",
+      "dek": "Primăria anunță că aceste impozite nu se majorează și nici nu se indexează cu rata inflației.",
+      "paragraphs": [
+        "Impozitele pe locuințe, terenuri și mașini din Râmnicu Vâlcea nu se majorează în 2027, a anunțat Primăria pe pagina ei oficială de Facebook.",
+        "Potrivit aceluiași anunț, impozitele nu se indexează nici cu rata inflației. Informația a fost dată la ultima conferință de presă a Primăriei din acest an."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Municipiului Râmnicu Vâlcea — anunțul de pe pagina oficială de Facebook",
+          "url": "https://www.facebook.com/reel/2676541369463735",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000138,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T20:09:31+02:00",
+      "image_caption": "Foto de context: Parcul Capela, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_fetch_url": "editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ocnele-mari-winter-run-buridava-februarie-2027",
+      "section": "SPORT",
+      "headline": "Ocnele Mari: alergare de iarnă de 6 și 21 km, pe 6 februarie 2027",
+      "dek": "Înscrierea la Winter Run Vâlcea – Buridava costă 100 de lei până la 25 ianuarie 2027 și 130 de lei după aceea.",
+      "paragraphs": [
+        "Concursul de alergare Winter Run Vâlcea – Buridava are loc sâmbătă, 6 februarie 2027, la Ocnele Mari. Sunt două trasee prin pădure: unul de 21 km, cu startul la 11:00, și unul de 6 km, cu startul la 11:15.",
+        "Traseul lung, „Evantai”, are o diferență de nivel de 845 de metri. Cel scurt, „Cetate”, are 270 de metri și traversează dealul pe care a fost cetatea Buridava.",
+        "La 21 km se pot înscrie alergători de la 18 ani în sus. La 6 km pot veni și tineri de la 15 ani, cu acordul părinților sau, dacă sunt legitimați la un club, al antrenorului.",
+        "Înscrierea se face doar online. Taxa este de 100 de lei până la 25 ianuarie 2027 și de 130 de lei după această dată. Organizatorii spun că locurile sunt limitate.",
+        "Duminică, 7 februarie, de la 10:30, este programat concursul de orientare. Cei înscriși la alergare pot participa gratuit. Evenimentul este organizat de Ecosport Râmnicu Vâlcea, Primăria Ocnele Mari și Federația Română de Turism Sportiv."
+      ],
+      "sources": [
+        {
+          "name": "Ecosport Râmnicu Vâlcea — pagina concursului și regulamentul oficial",
+          "url": "https://new.ecosport.ro/winter-run-valcea-buridava/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ocnele-mari-winter-run-buridava-februarie-2027.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000137,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ocnele-mari-winter-run-buridava-februarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T20:09:31+02:00",
+      "image_caption": "Foto de context: Ocnele Mari, 2023; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202064.JPG",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202064.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2064.JPG",
+      "image_credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ocnele-mari-winter-run-buridava-februarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -361,9 +475,9 @@
       "priority": 2000125,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/barbatesti-concurs-asistent-medical-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T15:58:54+02:00",
       "image_caption": "Foto de context: Bărbătești, 2019; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Barbatesti%202019%20%282%29.jpg",
@@ -407,9 +521,9 @@
       "priority": 2000124,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-urare-craciun-fericit-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T13:33:22+02:00",
       "image_caption": "Luminile de Crăciun din centrul municipiului Râmnicu Vâlcea, decembrie 2026.",
       "image_origin_url": "editorial/foto/targ-craciun-pasaj-centru-2026-12.jpg",
@@ -447,9 +561,9 @@
       "priority": 2000123,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T11:59:43+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -5279,6 +5393,9 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-scm-handbal-european-league-program-2027",
+    "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
+    "ocnele-mari-winter-run-buridava-februarie-2027",
     "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
@@ -5287,12 +5404,12 @@
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
-    "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
-    "barbatesti-concurs-asistent-medical-decembrie-2026",
-    "valcea-urare-craciun-fericit-decembrie-2026",
-    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026"
+    "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026"
   ],
   "archive_story_ids": [
+    "barbatesti-concurs-asistent-medical-decembrie-2026",
+    "valcea-urare-craciun-fericit-decembrie-2026",
+    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
     "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
     "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
