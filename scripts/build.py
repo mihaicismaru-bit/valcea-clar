@@ -150,6 +150,19 @@ def reading_time(article):
     return max(1, round(words / 220))
 
 
+# De la această dată știrile sunt scrise cu modelele din scripts/redactie.py; arhiva mai veche nu poartă nota.
+REDACTARE_AI_DIN = '2026-12-10'
+
+
+def nota_ai(article):
+    if str(article.get('published') or '')[:10] < REDACTARE_AI_DIN:
+        return ''
+    return (
+        '<p class="nota-ai">Text redactat cu inteligență artificială (Claude). '
+        f'<a href="{u("/despre/")}#inteligenta-artificiala">Cum lucrăm</a></p>'
+    )
+
+
 def story_meta(article, compact=False):
     published = pretty_date(article.get('published'))
     updated_raw = article.get('updated') or article.get('updated_at') or article.get('modified')
@@ -1163,7 +1176,7 @@ for article in articles:
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
         f'<a href="{h(mail)}">Email</a></div>'
         f'<div class="article-body">{paragraphs}</div>'
-        f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul></section>'
+        f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul>{nota_ai(article)}</section>'
         f'{related_block(article)}'
         f'<a class="back" href="{u("/stiri/")}">← Înapoi la flux</a>'
         '</article>'
@@ -1177,7 +1190,12 @@ about = (
     '<div class="legal article"><div class="kicker">Despre publicație</div><h1>VÂLCEA CLAR</h1>'
     '<p class="dek">VÂLCEA. CLAR. — Ce se întâmplă. Ce știm. Ce contează.</p>'
     '<section><h2>Principiul editorial</h2><p>Separăm faptele confirmate de interpretări, folosim documente și surse identificabile și marcăm explicit limitele informației disponibile.</p></section>'
-    '<section><h2>Publicare continuă</h2><p>Fluxul este actualizat pe măsură ce apar informații relevante. Automatizarea poate descoperi și pregăti materiale, însă controalele de risc rămân fail-closed.</p></section></div>'
+    '<section><h2>Publicare continuă</h2><p>Fluxul este actualizat pe măsură ce apar informații relevante.</p></section>'
+    '<section id="inteligenta-artificiala"><h2>Cum folosim inteligența artificială</h2>'
+    '<p>Știrile sunt redactate cu ajutorul inteligenței artificiale. Folosim modelele Claude, făcute de compania Anthropic: '
+    'Claude Haiku 5.5 caută și sortează informațiile, iar Claude Sonnet 5.5 scrie textul și îl compară apoi cu sursele.</p>'
+    '<p>Și inteligența artificială poate greși. De aceea sursele sunt la finalul fiecărei știri, iar greșelile le poți semnala la '
+    '<a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a>.</p></section></div>'
 )
 write_route('despre', shell('Despre — VÂLCEA CLAR', about, canonical_path='/despre/'))
 
