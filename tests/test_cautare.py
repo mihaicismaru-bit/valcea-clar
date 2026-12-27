@@ -99,13 +99,14 @@ class CautareTests(unittest.TestCase):
     def test_articolul_se_scrie_din_sursa_de_baza(self):
         of = 'https://www.cjvalcea.ro/c'
         text, e = self._text({'https://ziar.ro/x': 'pista ' * 60, of: 'comunicat ' * 60}, [of])
-        self.assertLess(text.index('SURSA DE BAZĂ'), text.index('PISTA DIN PRESĂ'))
+        self.assertIn('SURSA DE BAZĂ', text)
+        self.assertNotIn('pista pista', text)  # textul ziarului nu ajunge la redactor
         self.assertEqual(e['baza_citita'], [of])
 
     def test_ziar_blocat_dar_comunicat_citibil(self):
         of = 'https://www.cjvalcea.ro/c'
         text, _ = self._text({of: 'comunicat ' * 60}, [of])
-        self.assertNotIn('PISTA DIN PRESĂ', text)
+        self.assertIn('comunicat', text)
         with self.assertRaises(redactie.SursaBlocata):
             self._text({}, [of])
 
@@ -116,9 +117,9 @@ class CautareTests(unittest.TestCase):
         self.assertIn('HOTĂRÂREA', pagina.decode(redactie.charset_din_pagina(pagina)))
         self.assertEqual(redactie.charset_din_pagina(b'<p>x'), 'utf-8')
 
-    def test_fara_sursa_de_baza_ramane_textul_din_presa(self):
-        text, _ = self._text({'https://ziar.ro/x': 'pista ' * 60}, [])
-        self.assertTrue(text.startswith('pista'))
+    def test_fara_sursa_de_baza_nu_se_scrie(self):
+        with self.assertRaises(redactie.FaraSursaOficiala):
+            self._text({'https://ziar.ro/x': 'pista ' * 60}, [])
 
 
 class SurseTests(unittest.TestCase):
