@@ -206,19 +206,20 @@ class SiteUXContract(unittest.TestCase):
 
     def test_unde_iesim_is_event_discovery_product(self):
         page = self.read('unde-iesim/index.html')
-        self.assertIn('class="event-hub"', page)
+        self.assertIn('class="event-hub ghid"', page)
         self.assertIn('Agenda verificată', page)
-        self.assertIn('Verificat:', page)
+        self.assertRegex(page, r'[Vv]erificat')
         events = json.loads((ROOT / 'content' / 'events.json').read_text(encoding='utf-8')).get('events') or []
         today = datetime.now(LOCAL_TZ).date().isoformat()
         upcoming = [e for e in events if str(e.get('event_end') or e.get('event_start') or '')[:10] >= today
                     and str(e.get('status') or '') not in {'cancelled', 'past'}]
         past = [e for e in events if e not in upcoming]
-        self.assertEqual(page.count('class="event-card"'), len(upcoming))
-        self.assertEqual('class="event-date-chips"' in page, len(upcoming) >= 6)
+        # agenda adună știrile noastre și programul sălilor; fiecare card știe până când rămâne afișat
+        self.assertGreaterEqual(page.count('class="event-card"'), len(upcoming))
+        self.assertEqual(page.count('class="event-card"'), page.count('data-pana="'))
         self.assertIn('Trimite evenimentul', page)
         for event in upcoming:
-            self.assertIn(html.escape(str(event['title'])), page)
+            self.assertIn(f'href="/stiri/{event["story_id"]}/"' if event.get('story_id') else html.escape(str(event['title'])), page)
         for event in past:
             self.assertNotIn(html.escape(str(event['title'])), page, 'evenimentele trecute nu se afișează')
         self.assertNotIn('editorial_card', page)
@@ -250,6 +251,10 @@ class SiteUXContract(unittest.TestCase):
         routes = (
             'unde-iesim/sport/index.html',
             'unde-iesim/cinema/index.html',
+            'unde-iesim/teatru/index.html',
+            'unde-iesim/concerte/index.html',
+            'unde-iesim/loc/cinema-city/index.html',
+            'assets/cultura.js',
             'unde-iesim/restaurante/index.html',
             'unde-iesim/meniul-zilei/index.html',
             'unde-iesim/fitness/index.html',
@@ -257,7 +262,7 @@ class SiteUXContract(unittest.TestCase):
         for rel in routes:
             self.assertTrue((ROOT / '_site' / rel).is_file(), rel)
         self.assertIn('Următoarele meciuri importante', self.read('unde-iesim/sport/index.html'))
-        self.assertIn('Program verificat', self.read('unde-iesim/cinema/index.html'))
+        self.assertIn('Cinema City', self.read('unde-iesim/cinema/index.html'))
         self.assertIn('Unde mâncăm în Vâlcea', self.read('unde-iesim/restaurante/index.html'))
         self.assertIn('Au de obicei meniul zilei', self.read('unde-iesim/meniul-zilei/index.html'))
         self.assertIn('SĂLI DE FITNESS', self.read('unde-iesim/fitness/index.html'))
@@ -265,6 +270,9 @@ class SiteUXContract(unittest.TestCase):
         for path in (
             '/unde-iesim/sport/',
             '/unde-iesim/cinema/',
+            '/unde-iesim/teatru/',
+            '/unde-iesim/concerte/',
+            '/unde-iesim/loc/filarmonica/',
             '/unde-iesim/restaurante/',
             '/unde-iesim/meniul-zilei/',
             '/unde-iesim/fitness/',

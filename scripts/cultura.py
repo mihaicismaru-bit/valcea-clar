@@ -120,6 +120,20 @@ def lei(text):
     return int(valoare) if valoare == int(valoare) else round(valoare, 2)
 
 
+def nume_bilet(text):
+    """Categoria biletului, fără emoji și fără explicația lungă pe care unii organizatori o scriu după liniuță."""
+    text = ' '.join(re.sub(r'[^\w\s.,;:!?„”"\'()|/%&+-]', '', html.unescape(text)).split())
+    if len(text) > 45:
+        text = re.split(r' - |(?<=[.”"])\s', text)[0]
+    return text.strip(' -.|')
+
+
+def oameni_noi(nume, titlu):
+    """Numele de pe scenă care nu se citesc deja în titlu."""
+    nume = [n for n in nume if n and slug(n) not in ('tba', 'invitati')]
+    return [] if all(slug(n) in slug(titlu) for n in nume) else nume
+
+
 # --- Filmele ---
 
 def cinema(zile_json, zi_json):
@@ -137,7 +151,7 @@ def cinema(zile_json, zi_json):
                 'titlu': f['name'], 'durata': f.get('length') or None, 'link': f['link'],
                 'varsta': next((a.upper().replace('-', '') for a in atribute if re.fullmatch(r'ag|(?:ap|n|im)-?\d\d(?:-?xxx)?', a)), ''),
                 'genuri': [GENURI[a] for a in atribute if a in GENURI]}
-        seanse = sorted((ora_locala(e['eventDateTime']), e) for e in doc['events']) if zi < limita else []
+        seanse = sorted(((ora_locala(e['eventDateTime']), e) for e in doc['events']), key=lambda p: p[0])
         if zi >= limita:
             for f in doc['films']:
                 in_curand.setdefault(f['id'], zi)
@@ -165,7 +179,9 @@ def cinema(zile_json, zi_json):
 def nume_propriu(text):
     """„MAYA OPRIȚOIU – flaut” → „Maya Oprițoiu, flaut”."""
     text = re.sub(r'[A-ZĂÂÎȘȚŞŢÉ]{2,}', lambda m: m[0].capitalize(), text)
-    return re.sub(r'\s*[–-]\s*', ', ', re.sub(r'\bA Filarmonicii', 'a Filarmonicii', text)).strip(' ,')
+    text = re.sub(r'\s*–\s*Pregătirea corului\s*–\s*Dirijor:\s*', ', pregătit de ', text)
+    text = text.replace(' A Filarmonicii', ' a Filarmonicii').replace(' De Cameră', ' de Cameră')
+    return re.sub(r'\s*–\s*|\s+-\s+', ', ', text).strip(' ,')
 
 
 def filarmonica_detalii(pagina):
@@ -181,7 +197,7 @@ def filarmonica_detalii(pagina):
         'titlu': curat_titlu(ld['name']), 'start': ora_locala(ld['startDate']), 'sfarsit': ora_locala(ld.get('endDate')),
         'loc': (ld.get('location') or {}).get('name') or '', 'fel': 'concert', 'organizator': 'Filarmonica Ion Dumitrescu',
         'interpreti': [nume_propriu(r) for r in oameni],
-        'program': [r for r in randuri[:bilet] if r not in oameni and not r.isupper() and '–' in r][:8],
+        'program': [r for r in randuri[:bilet] if r not in oameni and not re.search(r'(?i)dirijor|solist|^(?:orchestra|corul)\b', r) and '–' in r][:8],
         'preturi': [['Întreg', preturi[0]]] + ([['Elevi, studenți, pensionari și șomeri', preturi[1]]] if len(preturi) == 2 else []) if preturi else [],
         'intrare': 'Intrare pe bază de invitație' if re.search(r'(?i)invita[țt]i', rand) else 'Intrare liberă' if re.search(r'(?i)liber|gratuit', rand) else '',
         'anulat': anulat(ld)}
@@ -218,7 +234,7 @@ def ariel_detalii(pagina, url):
         'loc': 'Cinema Geo Saizescu' if 'Geo Saizescu' in meta else (re.search(r'ora \d+[:.]\d\d, ([^.]+?), Râmnicu', meta) or ['', ''])[1],
         'fel': 'copii' if int(ora[1]) < 15 else 'teatru', 'organizator': 'Teatrul Municipal Ariel',
         'interpreti': [f'Regia: {regia[1].strip()}'] if regia else [],
-        'durata': durata[1].replace(' h', ' h') if durata else '', 'preturi': preturi[::-1],
+        'durata': re.sub(r'(\d+) minute', lambda m: m[0] if int(m[1]) < 20 else f'{m[1]} de minute', durata[1]) if durata else '', 'preturi': preturi[::-1],
         'bilete': [vanzare[1]] if vanzare else [],
         'intrare': 'Intrare pe bază de invitație' if re.search(r'(?i)invita[țt]i[ei]', meta) else ''}
 
@@ -241,7 +257,7 @@ def iabilet_detalii(pagina):
     pagini = [e['name'] for o in json_ld(pagina) if o.get('@type') == 'BreadcrumbList' for e in o['itemListElement']]
     tema = fara_diacritice(' '.join(pagini[2:3])).lower()
     # prețul de vânzare are inclus comisionul
-    preturi = [[' '.join(html.unescape(n).split()), lei(p)] for n, p in re.findall(r'data-tariff-name="([^"]*)"\s+data-tariff-sell-price="([\d.]+)"', pagina)]
+    preturi = [[nume_bilet(n), lei(p)] for n, p in re.findall(r'data-tariff-name="([^"]*)"\s+data-tariff-sell-price="([\d.]+)"', pagina)]
     acces = re.search(r'acces(?:ul)? (?:începe )?(?:de la|la) (?:ora )?(\d\d:\d\d)', text_simplu(pagina), re.I)
     loc = ld.get('location') or {}
     strada = (loc.get('address') or {}).get('streetAddress') or ''
@@ -273,7 +289,7 @@ def ticketstore_detalii(pagina):
         'titlu': curat_titlu(ld['name']), 'start': ora_locala(ld['startDate']), 'loc': loc.get('name') or '',
         'adresa': re.sub(r'\s*Nr\.\s*', ' ', (loc.get('address') or {}).get('streetAddress') or ''),
         'fel': 'comedie' if re.search(r'(?i)stand-?up|comed', f'{ld["name"]} {ld["@type"]}') else 'teatru' if ld['@type'] == 'TheaterEvent' else 'concert',
-        'preturi': [[o['name'], lei(o['price'])] for o in (oferte if isinstance(oferte, list) else [oferte]) if o.get('name') and o.get('price')],
+        'preturi': [[nume_bilet(o['name']), lei(o['price'])] for o in (oferte if isinstance(oferte, list) else [oferte]) if o.get('name') and o.get('price')],
         'anulat': anulat(ld)}
 
 
@@ -363,6 +379,7 @@ def uneste(rezultate, ghid, vechi, azi):
                 intreg.update({camp: v for camp, v in c.items() if camp != 'url'})
         bilete = [{'vanzator': SURSE[r['sursa']][0], 'url': r['url'], 'preturi': r['preturi'], 'epuizat': bool(r.get('epuizat')),
                    'comision': r['sursa'] != 'bilete'} for r in randuri if r['sursa'] in CASE_DE_BILETE]
+        intreg['interpreti'] = oameni_noi(intreg.get('interpreti') or [], intreg['titlu'])
         organizatori = [r for r in randuri if r['sursa'] not in CASE_DE_BILETE]
         for r in organizatori:
             if r['preturi']:

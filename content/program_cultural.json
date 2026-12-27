@@ -1,0 +1,1495 @@
+{
+ "evenimente": [
+  {
+   "titlu": "Crăciun fără semnal",
+   "fel": "film",
+   "start": "2026-12-27T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "durata": "1 h și 30 de minute",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/VMPP4OW7PB/craciun-fara-semnal-27-dec-2026",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/VMPP4OW7PB/craciun-fara-semnal-27-dec-2026"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "craciun-fara-semnal-2026-12-27",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Notte Italiana di Natale by Giorgio Ciabattoni & Band",
+   "fel": "concert",
+   "start": "2026-12-27T19:00",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultură a Sindicatelor Ramnicu Valcea",
+   "adresa": "strada Tudor Vladimirescu 125",
+   "interpreti": [
+    "Giorgio Ciabattoni"
+   ],
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-notte-italiana-di-natale-by-giorgio-ciabattoni-band-134588/",
+     "preturi": [
+      [
+       "Acces General - 20% Reducere",
+       77.23
+      ],
+      [
+       "Acces General - Last Minute⚡",
+       53.63
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-notte-italiana-di-natale-by-giorgio-ciabattoni-band-134588/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "notte-italiana-di-natale-by-giorgio-ciabattoni-band-2026-12-27",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Regal Vienez, concert extraordinar de Crăciun",
+   "fel": "concert",
+   "start": "2026-12-30T19:00",
+   "acces": "18:30",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultură a Sindicatelor Ramnicu Valcea",
+   "adresa": "strada Tudor Vladimirescu 125",
+   "interpreti": [
+    "Orchestra Operei Vox",
+    "Bogdan Costache",
+    "ANSAMBLUL DE BALET AL OPEREI VOX",
+    "Vlad Sebastian",
+    "CORULUI OPEREI VOX"
+   ],
+   "organizator": "Prestige Art Production",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-regal-vienez-concert-extraordinar-de-craciun-125864/",
+     "preturi": [
+      [
+       "Categoria I",
+       291.64
+      ],
+      [
+       "Categoria II",
+       238.61
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    },
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/11850/regal-vienez-concert-extraordinar-de-craciun-ramnicu-valcea",
+     "preturi": [
+      [
+       "Categoria 1",
+       288.75
+      ],
+      [
+       "Categoria 2",
+       236.25
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-regal-vienez-concert-extraordinar-de-craciun-125864/"
+   },
+   "surse": [
+    "iabilet",
+    "ticketstore"
+   ],
+   "id": "regal-vienez-concert-extraordinar-de-craciun-2026-12-30",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Retro Party, cu DJ Cătălinescu",
+   "fel": "petrecere",
+   "start": "2027-01-02T22:00",
+   "acces": "21:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Dj Catalinescu"
+   ],
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-retro-party-dj-catalinescu-ocKsbJo7-150304/",
+     "preturi": [
+      [
+       "Acces General",
+       27.42
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-retro-party-dj-catalinescu-ocKsbJo7-150304/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "retro-party-cu-dj-catalinescu-2027-01-02",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Concert de Anul Nou",
+   "fel": "concert",
+   "start": "2027-01-11T19:00",
+   "sfarsit": "2027-01-11T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Alexandru Ilie",
+    "Solist: Constantin Sandu, pian",
+    "Orchestra Simfonică a Filarmonicii"
+   ],
+   "program": [
+    "Guy Bacos – Variațiuni pe tema „Lie Ciocârlie”",
+    "Nicolae Kirculescu – Moment muzical"
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/concert-de-anul-nou/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "concert-de-anul-nou-2027-01-11",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Fiecare soț distruge puțin viața soției sale",
+   "fel": "teatru",
+   "start": "2027-01-13T19:00",
+   "acces": "18:30",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultură a Sindicatelor Ramnicu Valcea",
+   "adresa": "strada Tudor Vladimirescu 125",
+   "interpreti": [
+    "Octavian Strunilă",
+    "Andreea Mateiu",
+    "Laura Cret",
+    "Ana Radu",
+    "Mia Ionescu"
+   ],
+   "varsta": "peste 12 ani",
+   "descriere": "Comedie de Sam Bobrick și Ron Clark despre 40 de ani de căsnicie, montată la Teatrul Metronom din București.",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-fiecare-sot-distruge-putin-viata-sotiei-sale-premiera-134700/",
+     "preturi": [
+      [
+       "Categoria Rosie",
+       129
+      ],
+      [
+       "Categoria Albastra",
+       119
+      ],
+      [
+       "Categoria Verde",
+       105
+      ],
+      [
+       "Categoria Violet",
+       95
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-fiecare-sot-distruge-putin-viata-sotiei-sale-premiera-134700/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "fiecare-sot-distruge-putin-viata-sotiei-sale-2027-01-13",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Ziua Culturii Naționale",
+   "fel": "concert",
+   "start": "2027-01-15T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "organizator": "Teatrul Municipal Ariel",
+   "intrare": "Intrare pe bază de invitație",
+   "sfarsit": "2027-01-15T20:00",
+   "interpreti": [
+    "Corul Euphonia",
+    "Dirijor: Marian Stroe",
+    "Mihaela Mihai",
+    "Anca Olteanu",
+    "Cătălina Sima"
+   ],
+   "sursa": {
+    "nume": "Teatrul Ariel",
+    "url": "https://www.arieltheatre.ro/evenimente/ziua-culturii-nationale-15-ianuarie-2027"
+   },
+   "surse": [
+    "ariel",
+    "filarmonica"
+   ],
+   "id": "ziua-culturii-nationale-2027-01-15",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Stand-Up Comedy cu Ioana State și George Tănase",
+   "fel": "comedie",
+   "start": "2027-01-15T20:00",
+   "acces": "19:00",
+   "loc_nume": "Paradis Noblesse",
+   "adresa": "Strada Schitu Troianu",
+   "interpreti": [
+    "Ioana State",
+    "George Tănase"
+   ],
+   "varsta": "peste 16 ani",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-ioana-state-si-george-tanase-133908/",
+     "preturi": [
+      [
+       "Bilet Acces Earlybird",
+       68.54
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-ioana-state-si-george-tanase-133908/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "stand-up-comedy-cu-ioana-state-si-george-tanase-2027-01-15",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Motanul încălțat",
+   "fel": "copii",
+   "start": "2027-01-17T11:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "organizator": "Teatrul Municipal Ariel",
+   "interpreti": [
+    "Regia: Vlad Popescu"
+   ],
+   "durata": "1 h",
+   "preturi": [
+    [
+     "Întreg",
+     15
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/4NI64MKTIZ/motanul-incaltat-17-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Teatrul Ariel",
+    "url": "https://www.arieltheatre.ro/evenimente/motanul-incaltat-17-ianuarie-2027"
+   },
+   "surse": [
+    "ariel",
+    "bilete"
+   ],
+   "id": "motanul-incaltat-2027-01-17",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Fantezii de iarnă",
+   "fel": "concert",
+   "start": "2027-01-18T19:00",
+   "sfarsit": "2027-01-18T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Tiberiu Dragoș Oprea",
+    "Soliști: Maya Oprițoiu, flaut",
+    "Cătălin Oprițoiu, flaut",
+    "Orchestra Simfonică a Filarmonicii"
+   ],
+   "program": [
+    "Domenico Cimarosa – Concert pentru două flaute și orchestră – p. a.",
+    "Franz Doppler – Fantezia „Rigoletto” pentru două flaute și orchestră– p. a."
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/fantezii-de-iarna/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "fantezii-de-iarna-2027-01-18",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Take, Ianke și Cadîr",
+   "fel": "teatru",
+   "start": "2027-01-22T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "organizator": "Teatrul Municipal Ariel",
+   "interpreti": [
+    "Regia: Vlad Popescu"
+   ],
+   "durata": "2 h și 10 minute",
+   "preturi": [
+    [
+     "Întreg",
+     40
+    ],
+    [
+     "Elevi, studenți și pensionari",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/M4ZDGM5A7V/take-ianke-si-cadir-22-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Teatrul Ariel",
+    "url": "https://www.arieltheatre.ro/evenimente/take-ianke-si-cadir-22-ianuarie-2027"
+   },
+   "surse": [
+    "ariel",
+    "bilete"
+   ],
+   "id": "take-ianke-si-cadir-2027-01-22",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Concert Bucovina",
+   "fel": "concert",
+   "start": "2027-01-23T20:00",
+   "acces": "19:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Bucovina",
+    "Vicii"
+   ],
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-concert-bucovina-134113/",
+     "preturi": [
+      [
+       "Acces General Early Bird",
+       84.84
+      ],
+      [
+       "Acces General",
+       106.05
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-concert-bucovina-134113/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "concert-bucovina-2027-01-23",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Mizerabilii",
+   "fel": "teatru",
+   "start": "2027-01-25T19:00",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultura a Sindicatelor",
+   "adresa": "Bulevardul Tudor Vladimirescu 125",
+   "descriere": "Turneu național, după romanul lui Victor Hugo.",
+   "bilete": [
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/10846/mizerabilii-ramnicu-valcea",
+     "preturi": [
+      [
+       "Acces spectacol",
+       157.5
+      ],
+      [
+       "Preț redus",
+       78.75
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "Ticketstore",
+    "url": "https://ticketstore.ro/ro/bilete/10846/mizerabilii-ramnicu-valcea"
+   },
+   "surse": [
+    "ticketstore"
+   ],
+   "id": "mizerabilii-2027-01-25",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Ziua Unirii Principatelor Române",
+   "fel": "concert",
+   "start": "2027-01-25T19:00",
+   "sfarsit": "2027-01-25T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Andrei Stănculescu",
+    "Orchestra De Cameră a Filarmonicii",
+    "Corul Euphonia, Pregătirea corului, Dirijor: Marian Stroe"
+   ],
+   "program": [
+    "CORUL EUPHONIA – Pregătirea corului – Dirijor: MARIAN STROE"
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/ziua-unirii-principatelor-romane/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "ziua-unirii-principatelor-romane-2027-01-25",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Tartuffe",
+   "fel": "teatru",
+   "start": "2027-01-29T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "organizator": "Teatrul Municipal Ariel",
+   "interpreti": [
+    "Regia: Gelu Badea"
+   ],
+   "durata": "1 h și 45 minute",
+   "preturi": [
+    [
+     "Întreg",
+     40
+    ],
+    [
+     "Elevi, studenți și pensionari",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/5CN4ED6B4C/tartuffe-29-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Teatrul Ariel",
+    "url": "https://www.arieltheatre.ro/evenimente/tartuffe-29-ianuarie-2027"
+   },
+   "surse": [
+    "ariel",
+    "bilete"
+   ],
+   "id": "tartuffe-2027-01-29",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Jack și vrejul de fasole",
+   "fel": "copii",
+   "start": "2027-01-31T11:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "organizator": "Teatrul Municipal Ariel",
+   "interpreti": [
+    "Regia: Dan Mirea"
+   ],
+   "durata": "50 minute",
+   "preturi": [
+    [
+     "Întreg",
+     15
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/D6CBTKNO23/jack-si-vrejul-de-fasole-31-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Teatrul Ariel",
+    "url": "https://www.arieltheatre.ro/evenimente/jack-si-vrejul-de-fasole-31-ianuarie-2027"
+   },
+   "surse": [
+    "ariel",
+    "bilete"
+   ],
+   "id": "jack-si-vrejul-de-fasole-2027-01-31",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Univers mozartian",
+   "fel": "concert",
+   "start": "2027-02-01T19:00",
+   "sfarsit": "2027-02-01T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Daniel Manasi",
+    "Solist: Alexandru Ștefan Plăcintă, pian",
+    "Orchestra Simfonică a Filarmonicii"
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/univers-mozartian/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "univers-mozartian-2027-02-01",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Alexandra Căpitănescu, turneul „Here to Obey Me”",
+   "fel": "concert",
+   "start": "2027-02-06T21:00",
+   "acces": "20:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Alexandra Capitanescu"
+   ],
+   "varsta": "sub 16 ani, doar cu un adult",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-concert-alexandra-capitanescu-here-to-obey-me-tour-135458/",
+     "preturi": [
+      [
+       "VIP | \"Choke me with love\"",
+       576.62
+      ],
+      [
+       "Acces General",
+       141.53
+      ],
+      [
+       "Acces General | Elev",
+       104.84
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-concert-alexandra-capitanescu-here-to-obey-me-tour-135458/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "alexandra-capitanescu-turneul-here-to-obey-me-2027-02-06",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Carnaval latino-american",
+   "fel": "concert",
+   "start": "2027-02-08T19:00",
+   "sfarsit": "2027-02-08T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Ramiro Arista (Argentina)",
+    "Orchestra Simfonică a Filarmonicii"
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/carnaval-latino-americano/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "carnaval-latino-american-2027-02-08",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Metoda, de Jordi Galceran",
+   "fel": "teatru",
+   "start": "2027-02-09T19:00",
+   "loc": "teatrul-anton-pann",
+   "loc_nume": "Teatrul Anton Pann",
+   "adresa": "Bulevardul Tudor Vladimirescu 23",
+   "interpreti": [
+    "Leonid Doni",
+    "Cristi Iacob",
+    "Olimpia Melinte",
+    "Vlad Gălățianu"
+   ],
+   "organizator": "Teatrul ROD",
+   "descriere": "Patru candidați la același post și un interviu de angajare care devine experiment. Regia: Ștefan Ruxanda.",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-metoda-135786/",
+     "preturi": [
+      [
+       "Acces General",
+       127.26
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    },
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/13909/metoda-de-jordi-galceran-premiera-la-ramnicu-valcea",
+     "preturi": [
+      [
+       "Acces spectacol",
+       129.6
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-metoda-135786/"
+   },
+   "surse": [
+    "iabilet",
+    "ticketstore"
+   ],
+   "id": "metoda-de-jordi-galceran-2027-02-09",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Radu Isac: Se întorc valorile",
+   "fel": "comedie",
+   "start": "2027-02-11T20:00",
+   "acces": "19:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Radu Isac",
+    "Călin Gheorghiu"
+   ],
+   "varsta": "peste 16 ani",
+   "descriere": "Stand-up cu Radu Isac și Călin Gheorghiu. Alegi tu cât plătești, între 60 și 500 de lei, plus comisionul casei de bilete.",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-radu-isac-se-intorc-valorile-turneu-2027-136222/",
+     "preturi": [
+      [
+       "Aș da mai mult, boss, dar n-am.",
+       69.68
+      ],
+      [
+       "Nu sunt sărac, sunt cumpătat.",
+       79.68
+      ],
+      [
+       "Mi se pare un preț corect.",
+       89.68
+      ],
+      [
+       "Clasa de mijloc culturală",
+       99.68
+      ],
+      [
+       "Contribuție voluntară",
+       109.68
+      ],
+      [
+       "Mecena, dar la început de drum.",
+       119.68
+      ],
+      [
+       "Dacă nu eu, atunci cine?",
+       129.68
+      ],
+      [
+       "Am căutat butonul „Alte sume”.",
+       259.68
+      ],
+      [
+       "Vă rog să nu mă treceți pe afiș.",
+       509.68
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    },
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/14032/radu-isac-se-intorc-valorile-turneu-2027-ramnicu-valcea",
+     "preturi": [
+      [
+       " Aș da mai mult, boss, dar n-am. - Momentan societatea nu mă recompensează la adevărata mea valoare.",
+       72
+      ],
+      [
+       "Nu sunt sărac, sunt cumpătat. - Îmi place Radu Isac, dar nici situația mea financiară nu e lipsită de umor.",
+       84
+      ],
+      [
+       "Mi se pare un preț corect. - Nu știu exact pe ce îmi bazez această evaluare, dar sunt împăcat cu ea.",
+       92
+      ],
+      [
+       "Clasa de mijloc culturală. - Am pus principiile la treabă și au rezultat încă 10 lei pentru cultură.",
+       103.5
+      ],
+      [
+       " Contribuție voluntară. - Am dat 100, Radule. Dacă mai vii la anul, o să pretind că a fost datorită mie.",
+       115
+      ],
+      [
+       "Mecena, dar la început de drum. - Aș fi dat 100 de lei, dar nu vreau să fiu confundat cu restul elitelor.",
+       123.2
+      ],
+      [
+       "Dacă nu eu, atunci cine? - Înțeleg că spectacolele astea se fac pentru oameni ca mine și că, dacă nici eu nu dau bani, nu mai pot să mă plâng că nu vine nimeni în orașul meu.",
+       134.4
+      ],
+      [
+       "Am căutat butonul „Alte sume”.  Puteam să dau 120. După aia am văzut că se poate și invers: să dau mai mult fără să primesc nimic în plus.",
+       262.5
+      ],
+      [
+       "Vă rog să nu mă treceți pe afiș. - Am deschis o linie de finanțare pentru comedie. S-a închis după un singur beneficiar.",
+       515
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-radu-isac-se-intorc-valorile-turneu-2027-136222/"
+   },
+   "surse": [
+    "iabilet",
+    "ticketstore"
+   ],
+   "id": "radu-isac-se-intorc-valorile-2027-02-11",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Evocări sonore",
+   "fel": "concert",
+   "start": "2027-02-15T19:00",
+   "sfarsit": "2027-02-15T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Gianluigi Zampieri (Italia)",
+    "Soliști: Carlo Torlontano, alphorn (cornul Alpilor) (Italia)",
+    "Cristina Chițimia, soprană",
+    "Orchestra Simfonică a Filarmonicii"
+   ],
+   "program": [
+    "Giovanni D’Aquila – „The great Horn of Helm”",
+    "Michel Legrand – „Conseils de la Fée des Lilas” din filmul „Peau d’Âne” de Jacques Demy (1970)",
+    "Vladimir Cosma – L’Amour en héritage” (1984) din serialul TV „Fiica lui Mistral” de Kevin Connor și Douglas Hickox (1984)",
+    "Wojciech Kilar – „A certain Light” tema din filmul „Portretul unei Doamne” de Jane Campion (1996)",
+    "Wojciech Kilar – „Vocaliză” tema din filmul „A noua Poartă” de Roman Polanski (1999)",
+    "Vladimir Cosma – Fugarii” (1984) din filmul „Les Fugitifs” de Francis Veber (1986)",
+    "Eugen Doga – „Dulcea și tandra mea Fiară” din filmul „O Drama la Vănătoare” de Emil Loteanu (1978)",
+    "Alexandru Wilmany – „De-ar fi să vii” (tribut Mihaela Runceanu – 1986)"
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/evocari-sonore/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "evocari-sonore-2027-02-15",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Stand-up: Mirică, Ioana Luiza, Virgil Ciulin și Mitran",
+   "fel": "comedie",
+   "start": "2027-02-18T19:00",
+   "acces": "18:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Mirică",
+    "loana Luiza",
+    "Virgil Ciulin",
+    "Mitran"
+   ],
+   "varsta": "peste 16 ani",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-mirica-loana-luiza-virgil-ciulin-si-mitran-mai-glumim-si-noi-sdC9L5kI-150078/",
+     "preturi": [
+      [
+       "Bilet Regular - Flash Sale",
+       50.9
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-mirica-loana-luiza-virgil-ciulin-si-mitran-mai-glumim-si-noi-sdC9L5kI-150078/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "stand-up-mirica-ioana-luiza-virgil-ciulin-si-mitran-2027-02-18",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Stand-Up Comedy cu Drăcea, Cîrje și Moise",
+   "fel": "comedie",
+   "start": "2027-02-21T20:00",
+   "acces": "19:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Drăcea",
+    "Cîrje",
+    "Edi Moise"
+   ],
+   "varsta": "peste 16 ani",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-dracea-cirje-si-moise-xq9cXKS8-150320/",
+     "preturi": [
+      [
+       "Acces General - Super Early Bird",
+       68.54
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-dracea-cirje-si-moise-xq9cXKS8-150320/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "stand-up-comedy-cu-dracea-cirje-si-moise-2027-02-21",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Magic of Horn",
+   "fel": "concert",
+   "start": "2027-02-22T19:00",
+   "sfarsit": "2027-02-22T20:30",
+   "loc": "filarmonica",
+   "loc_nume": "Sala Lahovari",
+   "organizator": "Filarmonica Ion Dumitrescu",
+   "interpreti": [
+    "Dirijor: Walter Hilgers (Germania)",
+    "Solist: Ioan Gabriel Luca, corn",
+    "Orchestra Simfonică a Filarmonicii"
+   ],
+   "program": [
+    "W. A. Mozart – Uvertura operei „Directorul de scenă”, K. 486",
+    "W. A. Mozart – Concertul nr. 1 pentru corn și orchestră în Re major",
+    "W. A. Mozart – Rondo pentru Corn and Orchestră în Mi bemol major, K. 371",
+    "L. van Beethoven – Simfonia a II-a"
+   ],
+   "preturi": [
+    [
+     "Întreg",
+     35
+    ],
+    [
+     "Elevi, studenți, pensionari și șomeri",
+     20
+    ]
+   ],
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Filarmonica",
+    "url": "https://filarmonica-valcea.ro/eveniment/magic-of-horn/"
+   },
+   "surse": [
+    "filarmonica"
+   ],
+   "id": "magic-of-horn-2027-02-22",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Ce-o fi, o fi!, cu Doru Octavian Dumitru",
+   "fel": "comedie",
+   "start": "2027-02-23T19:00",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultura a Sindicatelor",
+   "adresa": "Bulevardul Tudor Vladimirescu 125",
+   "bilete": [
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/14083/ce-o-fi-o-fi-doru-octavian-dumitru-ramnicu-valcea",
+     "preturi": [
+      [
+       "Categoria 1",
+       109
+      ],
+      [
+       "Categoria 2",
+       76.3
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "Ticketstore",
+    "url": "https://ticketstore.ro/ro/bilete/14083/ce-o-fi-o-fi-doru-octavian-dumitru-ramnicu-valcea"
+   },
+   "surse": [
+    "ticketstore"
+   ],
+   "id": "ce-o-fi-o-fi-cu-doru-octavian-dumitru-2027-02-23",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Danielle Nicole Band",
+   "fel": "concert",
+   "start": "2027-02-24T20:00",
+   "acces": "19:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Danielle Nicole Band"
+   ],
+   "organizator": "Open Air Blues Festival Brezoi",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-danielle-nicole-band-live-135951/",
+     "preturi": [
+      [
+       "Acces General",
+       159.08
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-danielle-nicole-band-live-135951/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "danielle-nicole-band-2027-02-24",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Divertis: Viața bate câmpii!",
+   "fel": "comedie",
+   "start": "2027-03-11T19:00",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultura a Sindicatelor",
+   "adresa": "Bulevardul Tudor Vladimirescu 125",
+   "organizator": "Divertis",
+   "bilete": [
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/13738/divertis-viata-bate-campii-ramnicu-valcea",
+     "preturi": [
+      [
+       "Categoria 1",
+       249.61
+      ],
+      [
+       "Categoria 2",
+       206.01
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "Ticketstore",
+    "url": "https://ticketstore.ro/ro/bilete/13738/divertis-viata-bate-campii-ramnicu-valcea"
+   },
+   "surse": [
+    "ticketstore"
+   ],
+   "id": "divertis-viata-bate-campii-2027-03-11",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Balkaniada by Clejani",
+   "fel": "concert",
+   "start": "2027-03-20T20:00",
+   "acces": "19:30",
+   "loc": "casa-sindicatelor",
+   "loc_nume": "Casa de Cultură a Sindicatelor Ramnicu Valcea",
+   "adresa": "strada Tudor Vladimirescu 125",
+   "interpreti": [
+    "Viorica și Ioniță",
+    "Taraful Clejanilor"
+   ],
+   "gratuit_dizabilitati": true,
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-balkaniada-by-clejani-OlF6dLYO-150204/",
+     "preturi": [
+      [
+       "Presale - VIP",
+       212.1
+      ],
+      [
+       "Presale - Categoria I",
+       190.89
+      ],
+      [
+       "Presale - Categoria II",
+       169.68
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    },
+    {
+     "vanzator": "Ticketstore",
+     "url": "https://ticketstore.ro/ro/bilete/14110/balkaniada-by-clejani-ramnicu-valcea",
+     "preturi": [
+      [
+       "VIP",
+       222.71
+      ],
+      [
+       "Categoria 1",
+       200.43
+      ],
+      [
+       "Categoria 2",
+       178.16
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-balkaniada-by-clejani-OlF6dLYO-150204/"
+   },
+   "surse": [
+    "iabilet",
+    "ticketstore"
+   ],
+   "id": "balkaniada-by-clejani-2027-03-20",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Stand-up: Mincu, Frîncu și Mălăele, „Cetățeni de onoare”",
+   "fel": "comedie",
+   "start": "2027-03-28T20:00",
+   "acces": "19:30",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "interpreti": [
+    "Mincu",
+    "Frînculescu",
+    "Bogdan Malaele"
+   ],
+   "gratuit_dizabilitati": true,
+   "varsta": "nerecomandat minorilor",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-mincu-frincu-si-malaele-cetateni-de-onoare-135731/",
+     "preturi": [
+      [
+       "Acces General - Earlybird",
+       83.68
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-stand-up-comedy-cu-mincu-frincu-si-malaele-cetateni-de-onoare-135731/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "stand-up-mincu-frincu-si-malaele-cetateni-de-onoare-2027-03-28",
+   "verificat": "2026-12-27"
+  },
+  {
+   "titlu": "Deep Forest Fest, ediția a VIII-a",
+   "fel": "festival",
+   "start": "2027-07-30",
+   "sfarsit": "2027-07-31",
+   "loc_nume": "Platoul Feteni",
+   "adresa": "Feteni",
+   "interpreti": [
+    "TBA"
+   ],
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-deep-forest-fest-editia-viii-129910/",
+     "preturi": [
+      [
+       "Acces General - Super Early Bird",
+       106.05
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-deep-forest-fest-editia-viii-129910/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "deep-forest-fest-editia-a-viii-a-2027-07-30",
+   "verificat": "2026-12-27"
+  }
+ ],
+ "locuri": {
+  "cinema-city": "2026-12-27",
+  "cinema-geo-saizescu": "2026-12-27",
+  "teatrul-anton-pann": "2026-12-27",
+  "teatrul-ariel": "2026-12-27",
+  "filarmonica": "2026-12-27",
+  "casa-sindicatelor": "2026-12-27",
+  "aby-stage-bar": "2026-12-27"
+ },
+ "cinema": {
+  "la": "2026-12-27T20:05+02:00",
+  "zile": [
+   {
+    "zi": "2026-12-27",
+    "filme": [
+     {
+      "film": "8105s2r",
+      "seanse": [
+       {
+        "start": "2026-12-27T20:30",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798030?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-27T22:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798020?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "7879s2r",
+      "seanse": [
+       {
+        "start": "2026-12-27T21:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798017?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-27T22:15",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798015?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8346s2r",
+      "seanse": [
+       {
+        "start": "2026-12-27T21:40",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798021?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8535s2r",
+      "seanse": [
+       {
+        "start": "2026-12-27T22:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798025?lang=ro",
+        "epuizat": false
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "in_curand": [],
+  "filme": {
+   "7879s2r": {
+    "titlu": "Avengers: Doomsday",
+    "durata": 150,
+    "link": "https://www.cinemacity.ro/films/avengers-doomsday/7879s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "SF"
+    ]
+   },
+   "8346s2r": {
+    "titlu": "Crăciun de coșmar 2",
+    "durata": 110,
+    "link": "https://www.cinemacity.ro/films/craciun-de-cosmar-2/8346s2r",
+    "varsta": "N15",
+    "genuri": [
+     "acțiune",
+     "comedie"
+    ]
+   },
+   "8105s2r": {
+    "titlu": "Dune: Partea III",
+    "durata": 150,
+    "link": "https://www.cinemacity.ro/films/dune-partea-iii/8105s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "dramă",
+     "SF"
+    ]
+   },
+   "8535s2r": {
+    "titlu": "Zero A.D.: Nașterea lui Hristos",
+    "durata": 115,
+    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "dramă",
+     "thriller"
+    ]
+   }
+  }
+ }
+}

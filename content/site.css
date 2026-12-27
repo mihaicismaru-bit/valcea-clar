@@ -1157,3 +1157,42 @@ body.theme-editorial-2026{
   .theme-editorial-2026 .event-tip{align-items:flex-start}
   .theme-editorial-2026 .event-tip span{flex-basis:auto}
 }
+
+/* GHIDUL CULTURAL: agendă, teatru, concerte, cinema */
+.ghid [hidden]{display:none}
+.event-date small{display:block;margin-bottom:5px;color:var(--muted);font-size:13px}
+.event-cand{margin-right:8px;padding:2px 7px;border-radius:4px;background:var(--accent);color:#fff}
+.ghid-tip .event-cand{font-size:13px}
+.event-pret{margin:6px 0 0;font-size:15px;font-weight:700}
+.ghid .event-facts{font-size:15px}
+.ghid .event-cta{min-height:44px;font-size:14px;letter-spacing:0;text-transform:none;border-radius:var(--radius)}
+.ghid .event-agenda-title .ghid-numar,.ghid .event-agenda-title span{font-size:14px;letter-spacing:0;text-transform:none}
+.event-hub .ghid-filtre{margin-top:18px}
+.ghid-local .event-agenda{padding-top:26px}
+.event-descriere{margin:12px 0 0;font:400 20px/1.45 var(--display)}
+.event-trecut{margin:14px 0 0;padding:12px 14px;border-radius:var(--radius);background:var(--soft);font-size:16px}
+.ghid-actiuni>span{display:contents}
+.sala-bloc h3{margin:18px 0 0;font:700 16px/1.3 var(--ui)}
+.loc-lista{margin:44px 0 0}.loc-lista>h2{margin:0;padding-bottom:10px;border-bottom:4px solid var(--ink);font:700 30px/1.1 var(--display)}
+.loc-grila{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.loc-card{padding:18px 0;border-bottom:1px solid var(--line)}
+.loc-card h3{margin:0 0 4px;font:700 21px/1.2 var(--display)}.loc-card p{margin:0 0 4px;font-size:15px}
+.loc-card .ghid-suna{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;padding:8px 14px;border:1px solid var(--accent);border-radius:var(--radius);color:var(--accent);font:700 15px/1 var(--ui);text-decoration:none}
+.loc-card .ghid-suna:hover{background:var(--accent);color:#fff}
+.cinema>section{margin:26px 0 44px}.cinema .utility-section-head{margin-bottom:10px}
+.cinema .ghid-filtre{margin-top:16px}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 28px;padding:16px 0;border-bottom:1px solid var(--line)}
+.film h3{margin:0 0 3px;font:700 22px/1.15 var(--display)}.film h3 a{text-decoration:none}.film h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.film p{margin:0;color:var(--muted);font-size:14px}
+.film-ore{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.film-ore+.film-ore{margin-top:8px}
+.film-ore>span:first-child{flex:0 0 104px;color:var(--muted);font-size:14px}
+.film-ore a,.film-plin{display:inline-flex;align-items:center;justify-content:center;min-width:66px;min-height:44px;padding:6px 12px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--surface);font:700 16px/1 var(--ui);font-variant-numeric:tabular-nums;text-decoration:none}
+.film-ore a:hover{background:var(--ink);color:#fff}.film-plin{border-color:var(--line);color:var(--muted);font-weight:400}
+@media(max-width:760px){
+  .loc-grila,.film{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .event-card{gap:12px}.ghid .event-pret{font-size:15px}
+  .ghid .event-facts{display:flex}.ghid .event-facts span{display:inline;margin:0}.ghid .event-facts span:not(:last-child)::after{display:inline;margin-left:8px}.ghid .event-facts{gap:2px 8px}
+  .film-ore>span:first-child{flex-basis:100%}
+}
