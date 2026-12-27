@@ -42,6 +42,7 @@ SANS = ['/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
         '/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf']
 SANS_BOLD = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
              '/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf']
+CHEMARE = 'Urmărește Vâlcea Clar pentru știrile din județ'
 TAGLINE = 'Ce se întâmplă. Ce știm. Ce contează.'
 
 
@@ -383,11 +384,15 @@ def card_facebook(art: dict, foto: tuple[bytes, dict] | None):
         y += int(f_t.size * 1.12)
     f_dek = _font(SANS, 32)
     y += 18
-    for linie in _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, 2):
-        if y > H - 60:
-            break
+    h_dek = int(f_dek.size * 1.32)
+    # Cât încape deasupra subsolului: un termen sau o sumă tăiate cu „…” strică știrea.
+    incap = max(2, (H - 96 - y) // h_dek)
+    for linie in _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, incap):
         d.text((M, y), linie, font=f_dek, fill=GRI)
-        y += int(f_dek.size * 1.32)
+        y += h_dek
+    if y <= H - 84:  # chemarea se vede și când cardul e distribuit fără textul postării
+        d.rectangle((M, H - 78, W - M, H - 77), fill=LINIE)
+        d.text((M, H - 58), CHEMARE, font=_font(SANS_BOLD, 26), fill=ACCENT)
     return img
 
 

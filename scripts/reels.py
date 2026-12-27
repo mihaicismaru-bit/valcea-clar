@@ -70,7 +70,6 @@ EVENIMENT = re.compile(r'incendi|explozi|accident|agresiun|a murit|deced|arestat
 GENERIC = re.compile(r'misiuni în|de misiuni|recomandări|reamintește|bilanț|ședinț|ordine de zi', re.I)
 CHEMARE_IG = 'Urmărește @valceaclar pentru știrile din Vâlcea, pe scurt.'
 PREFIX_SERIE = 'Ce s-a întâmplat azi în Vâlcea · '
-CHEMARE_FB = 'Urmărește pagina Vâlcea Clar pentru știrile din Vâlcea, pe scurt.'
 
 
 def config() -> dict:
@@ -198,7 +197,8 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
 def legenda_facebook(art: dict, credit: str) -> str:
     if art.get('reel'):
         return art['reel'].strip() + (f'\n\n{credit}.' if credit else '')
-    return f'{PREFIX_SERIE}{art["facebook"].strip()}' + (f'\n\n{credit}.' if credit else '') + f'\n\n{CHEMARE_FB}'
+    # Fără PREFIX_SERIE: Facebook arată doar primele cuvinte, iar eticheta seriei e deja pe video.
+    return art['facebook'].strip() + (f'\n\n{credit}.' if credit else '') + f'\n\n{social.chemare_facebook(art)}'
 
 
 def legenda_instagram(art: dict, credit: str) -> str:
@@ -236,7 +236,7 @@ def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, l
     if not link:  # clipurile Vocile Vâlcii nu au articol
         return video_id
     try:
-        social.graph('POST', f'{video_id}/comments', token, message=f'Articolul complet: {link}' if '/stiri/' in link else f'Toate știrile: {link}')
+        social.graph('POST', f'{video_id}/comments', token, message=f'Articolul complet, cu sursele: {link}' if '/stiri/' in link else f'Toate știrile: {link}')
     except RuntimeError as err:
         print(f'Comentariul cu link la Reel nu a mers ({err}).')
     return video_id

@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -40,6 +41,17 @@ USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
 MAX_PE_RULARE = 3
 MAX_VECHIME_ORE = 72
 MAX_INCERCARI = 3
+CHEMARE_FB = 'Urmărește pagina Vâlcea Clar pentru știrile din Vâlcea, pe scurt.'
+CHEMARE_FB_SECTIUNE = {
+    'LOCURI DE MUNCĂ': 'Urmărește pagina Vâlcea Clar pentru anunțurile de angajare și știrile din județ.',
+}
+# Ghidul pus în primul comentariu, sub linkul articolului. Doar la secțiunile unde se
+# potrivește: sub un accident sau un anunț de la spital nu recomandăm ieșiri în oraș.
+GHID_IN_COMENTARIU = {
+    **dict.fromkeys(('SPORT', 'CULTURĂ', 'EVENIMENTE', 'WEEKEND CLAR'),
+                    'Unde mai ieșim în Vâlcea: https://valceaclar.ro/unde-iesim/'),
+    'ECONOMIE': 'Cât costă o locuință în Vâlcea: https://valceaclar.ro/imobiliare/',
+}
 
 
 def citeste_json(path: Path, implicit):
@@ -97,10 +109,33 @@ def _credit(art: dict) -> str:
     return f'\n\n{c}.' if c else ''
 
 
+def _cuvinte(text: str) -> set[str]:
+    return {c for c in re.findall(r'\w+', text.lower()) if len(c) > 3 or c.isdigit()}
+
+
+def _repeta(paragraf: str, intro: str) -> bool:
+    """Paragraful nu aduce nimic peste introducere: aceleași cifre și aproape aceleași cuvinte."""
+    p, i = _cuvinte(paragraf), _cuvinte(intro)
+    cifre = {c for c in p if any(x.isdigit() for x in c)}
+    return bool(p) and cifre <= i and len(p & i) / len(p) >= 0.9
+
+
+def chemare_facebook(art: dict) -> str:
+    return CHEMARE_FB_SECTIUNE.get(art.get('section'), CHEMARE_FB)
+
+
 def text_facebook(art: dict) -> str:
-    """Textul complet al postării: introducerea, apoi articolul; fără link în text."""
+    """Textul complet al postării: introducerea, articolul, creditul și chemarea; fără link în text."""
+    intro = art['facebook'].strip()
     corp = [p.strip() for p in art.get('paragraphs') or [] if p.strip()] or [art.get('dek', '')]
-    return '\n\n'.join([art['facebook'].strip(), *corp]).strip() + _credit(art)
+    if _repeta(corp[0], intro):
+        corp = corp[1:]
+    return '\n\n'.join([intro, *corp]).strip() + _credit(art) + f'\n\n{chemare_facebook(art)}'
+
+
+def comentariu_facebook(art: dict) -> str:
+    ghid = GHID_IN_COMENTARIU.get(art.get('section'))
+    return f'Articolul complet, cu sursele: {art["url"]}' + (f'\n\n{ghid}' if ghid else '')
 
 
 def posteaza_facebook(pagina_id: str, token: str, art: dict, imagine_url: str | None = None) -> str:
@@ -113,7 +148,7 @@ def posteaza_facebook(pagina_id: str, token: str, art: dict, imagine_url: str | 
     else:
         postare = graph('POST', f'{pagina_id}/feed', token, message=text_facebook(art))['id']
     try:
-        graph('POST', f'{postare}/comments', token, message=f'Articolul complet: {art["url"]}')
+        graph('POST', f'{postare}/comments', token, message=comentariu_facebook(art))
     except RuntimeError as err:
         print(f'Comentariul cu link nu a mers ({err}); postarea rămâne fără link.')
     return postare

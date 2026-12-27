@@ -97,7 +97,9 @@ Hotărârile și lucrările administrației se distribuie mult, deci contează c
 
 ## 7. Social media
 
-- Facebook: 1–3 propoziții, faptul principal, apoi linkul. Fără clickbait, fără „vezi aici”.
+- Facebook: 1–3 propoziții, apoi articolul; linkul stă în primul comentariu. Fără clickbait, fără „vezi aici”.
+- Pe Facebook se văd doar primele cuvinte până la „Vezi mai mult”: **prima propoziție spune ce se schimbă pentru cititor, cu locul și cifra sau termenul**, în cel mult 120 de caractere. Nu repetă primul paragraf și nu începe cu o etichetă.
+- La final punem doar invitația de a urmări pagina. Nu cerem like, comentarii, distribuiri sau etichetări: Facebook le arată mai puțin (regula „engagement bait”).
 - Instagram: cardul cu titlul pe fundal VÂLCEA CLAR și 2–4 propoziții în descriere, cu „Link în bio” sau link în story.
 - Maximum 3 hashtag-uri, locale: `#valcea`, `#ramnicuvalcea` și localitatea.
 - Aceleași reguli ca la articole: fără nume de persoane private, fără senzaționalism.
