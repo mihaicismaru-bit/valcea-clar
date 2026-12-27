@@ -122,7 +122,7 @@ def pagina_statiune(statiune, ghid, u, file_locale, stiri_html, date=DATE):
     corp = (
         '<section><h2>Azi pe pârtie</h2><div data-parte="partie"></div></section>'
         f'<section id="camere"><h2>Camere live</h2><div class="ghid-actiuni">{camere}</div><div class="schi-cadru"></div>{linkuri}<p class="schi-camere-stare"></p>'
-        f'<p class="ghid-mic">Imaginea se încarcă de la WebcamRomania sau YouTube abia după ce apeși. Mai multe camere sunt pe '
+        f'<p class="ghid-mic">Imaginea se încarcă de la WebcamRomania sau YouTube abia după ce apeși. Vezi și camerele de pe '
         f'<a href="{h(s["camere_sursa"]["url"])}" rel="nofollow noopener">{h(s["camere_sursa"]["nume"])}</a>.</p></section>'
         '<section><h2>Vremea</h2><div data-parte="vreme"></div></section>'
         '<section><h2>Zăpada</h2><div data-parte="zapada"></div></section>'

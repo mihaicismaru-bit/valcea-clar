@@ -92,7 +92,7 @@
     if (camere.length) {
       const oprite = camere.filter((c) => c.hidden).length;
       pagina.querySelector('.schi-camere-stare').textContent = oprite === camere.length ? 'Nicio cameră verificată nu transmite acum. Încearcă pe site-ul de mai jos.'
-        : oprite ? `${cate(oprite, 'cameră nu transmitea', 'camere nu transmiteau')} la ultima verificare, așa că nu apar aici.` : '';
+        : oprite === 1 ? 'Lipsește o cameră care nu transmitea la ultima verificare.' : oprite ? `Lipsesc ${oprite} camere care nu transmiteau la ultima verificare.` : '';
     }
 
     const operator = parte('transalpina', 36);
