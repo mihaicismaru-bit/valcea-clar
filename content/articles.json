@@ -284,21 +284,15 @@
       "headline": "Râmnicu Vâlcea: un garaj și o mașină au ars pe strada Nicu Filipescu",
       "dek": "Pompierii au stins, în noaptea de 23 spre 24 decembrie, un incendiu la un garaj cu mansardă. Locuința din apropiere a fost salvată, fără victime, potrivit ISU Vâlcea.",
       "paragraphs": [
-        "Un incendiu a izbucnit în noaptea de 23 spre 24 decembrie la o anexă gospodărească de pe strada Nicu Filipescu din Râmnicu Vâlcea. Pompierii militari au intervenit cu două autospeciale de stingere cu apă și spumă și o ambulanță SMURD, potrivit ISU Vâlcea.",
-        "La sosirea echipajelor, incendiul se manifesta generalizat la un garaj cu mansardă, cu pericol de propagare la construcțiile din apropiere. Focul a fost localizat în scurt timp și lichidat.",
-        "Au ars un garaj de aproximativ 55 de metri pătrați și un autoturism. Au fost salvate locuința învecinată, podul și acoperișul garajului.",
-        "Cauza probabilă a incendiului este jarul căzut din sistemul de încălzire, potrivit ISU Vâlcea. Nu au fost victime."
+        "Un garaj cu mansardă a ars în noaptea de 23 spre 24 decembrie pe strada Nicu Filipescu din Râmnicu Vâlcea, împreună cu o mașină. Garajul avea aproximativ 55 de metri pătrați, potrivit ISU Vâlcea.",
+        "Flăcările puteau ajunge la clădirile vecine. Pompierii au venit cu două autospeciale și o ambulanță SMURD și au salvat casa de alături, plus planșeul și acoperișul garajului.",
+        "Focul a pornit probabil de la jarul căzut din sistemul de încălzire. Nu au fost victime."
       ],
       "sources": [
         {
           "name": "ISU Vâlcea — știrea „Incendiu izbucnit la o gospodărie din municipiul Râmnicu Vâlcea”",
           "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-municipiul-ramnicu-valcea-910",
           "tier": "T1"
-        },
-        {
-          "name": "Se întâmplă în Vâlcea — Incendiu în Râmnicu Vâlcea, noaptea trecută (24 decembrie 2026)",
-          "url": "https://seintamplainvalcea.ro/2026/12/24/incendiu-in-ramnicu-valcea-noaptea-trecuta-un-garaj-si-un-autoturism-au-ars/",
-          "tier": "T2"
         }
       ],
       "image": "vc-ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026.png",
@@ -322,36 +316,6 @@
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
-    },
-    {
-      "id": "madulari-gradinita-iacovile-licitatie-consolidare-decembrie-2026",
-      "section": "BANI PUBLICI",
-      "headline": "Mădulari: grădinița din Iacovile intră în pregătirea licitației pentru consolidare",
-      "dek": "Primăria Mădulari a achiziționat consultanță pentru licitația de consolidare a grădiniței. Investiția are o valoare aprobată de 4.214.764,56 lei, potrivit Se întâmplă în Vâlcea.",
-      "paragraphs": [
-        "Consolidarea și modernizarea Grădiniței Iacovile din comuna Mădulari intră în etapa pregătirii licitației, potrivit Se întâmplă în Vâlcea. Proiectul are finanțare prin Programul Național de Consolidare a Clădirilor cu Risc Seismic Ridicat.",
-        "Pe 9 decembrie, Primăria Mădulari a achiziționat prin SEAP servicii de consultanță de 30.000 de lei de la MAV Projects SRL din Râmnicu Vâlcea. Firma va asista primăria în procedura de achiziție, de la documentație și anunțul de participare până la evaluarea ofertelor și comunicarea rezultatului.",
-        "Investiția are o valoare aprobată de 4.214.764,56 lei. Aproape patru milioane de lei vin de la bugetul de stat, iar puțin peste 310.000 de lei din bugetul local, scrie publicația.",
-        "Prin același program, potrivit Se întâmplă în Vâlcea, Școala Gimnazială Mădulari beneficiază de aproximativ 12,87 milioane de lei, iar Căminul Cultural de 6,7 milioane de lei. Cele trei proiecte însumează aproape 23,8 milioane de lei.",
-        "Următoarea etapă pentru grădiniță este pregătirea și lansarea licitației pentru atribuirea contractului. Deocamdată nu a fost anunțată o dată pentru începerea lucrărilor."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — Administrația Dimulescu pregătește o nouă etapă a investiției în grădinița din Mădulari",
-          "url": "https://seintamplainvalcea.ro/2026/12/23/administratia-dimulescu-pregateste-o-noua-etapa-a-investitiei-in-gradinita-din-madulari/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000126,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/madulari-gradinita-iacovile-licitatie-consolidare-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
-      "published": "2026-12-25T16:00:31+02:00",
-      "image_cautat": "2026-12-25"
     },
     {
       "id": "barbatesti-concurs-asistent-medical-decembrie-2026",
@@ -519,9 +483,9 @@
       "priority": 2000122,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
       "published": "2026-12-25T11:58:26+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -1114,61 +1078,20 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "daesti-cadastru-gratuit-contract-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Dăești: cadastru gratuit pentru locuitori, contract de 261.087,70 lei",
-      "dek": "Primăria Dăești a contractat lucrări de cadastru sistematic. Proprietarii nu vor plăti măsurătorile și înscrierea în Cartea Funciară, potrivit Se întâmplă în Vâlcea.",
-      "paragraphs": [
-        "Locuitorii comunei Dăești vor putea beneficia de servicii gratuite de cadastru și intabulare, scrie Se întâmplă în Vâlcea. Primăria a contractat lucrări de înregistrare sistematică a imobilelor, finanțate din fonduri comunitare.",
-        "Achiziția directă a fost atribuită pe 17 decembrie unui prestator de servicii de cadastru din Călimănești, potrivit datelor din Sistemul Electronic de Achiziții Publice (SEAP), citate de publicație. Suma este de 261.087,70 lei.",
-        "Echipele vor face măsurători în teren și vor colecta documentele necesare. Proprietarii trebuie să permită accesul pe terenuri și să pregătească actele de identitate și de proprietate, precum titluri, contracte de vânzare-cumpărare, certificate de moștenitor sau hotărâri judecătorești.",
-        "După întocmirea documentației, rezultatele vor fi afișate public timp de 60 de zile. Cetățenii pot verifica suprafețele și limitele proprietăților și pot depune cereri de rectificare. Apoi Oficiul de Cadastru și Publicitate Imobiliară Vâlcea va deschide din oficiu cărțile funciare, fără costuri pentru proprietari, potrivit aceleiași surse.",
-        "Zonele și data la care încep măsurătorile nu apar în informațiile din SEAP consultate de publicație. Detalii se pot cere la Primăria Dăești, la telefon 0350 425 873."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — Cadastru gratuit în comuna Dăești, 22 decembrie 2026",
-          "url": "https://seintamplainvalcea.ro/2026/12/22/cadastru-gratuit-in-comuna-daesti-primaria-a-contractat-lucrari-in-valoare-de-peste-261-000-de-lei/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-daesti-cadastru-gratuit-contract-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000106,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/daesti-cadastru-gratuit-contract-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-23T19:58:33+02:00",
-      "image_caption": "Foto de context: Dăești, 2017; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daesti%202017%20%285%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daesti%202017%20%285%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Daesti_2017_(5).jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "daesti-cadastru-gratuit-contract-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "cainenii-cutremur-slab-decembrie-2026",
       "section": "URGENȚE",
-      "headline": "Câineni: cutremur slab de magnitudine 3,1, la 4,6 km adâncime",
-      "dek": "Seismul s-a produs miercuri, 23 decembrie, la ora 12:30, în zona comunei Câineni din județul Vâlcea, potrivit INCDFP.",
+      "headline": "Cutremur slab în nordul județului Vâlcea: magnitudine 3,1, miercuri, 23 decembrie",
+      "dek": "Seismul s-a produs la 12:30, la 4,6 km adâncime, și a avut intensitatea I, adică nu se simte, potrivit INFP.",
       "paragraphs": [
-        "Un cutremur cu magnitudinea de 3,1 s-a produs miercuri, 23 decembrie, în județul Vâlcea, în zona comunei Câineni, potrivit datelor transmise de Institutul Național de Cercetare-Dezvoltare pentru Fizica Pământului (INCDFP), citate de Se întâmplă în Vâlcea.",
-        "Seismul a fost înregistrat la ora 12:30, în zona seismică Făgăraș–Câmpulung, la o adâncime de 4,6 kilometri. Este clasificat drept cutremur slab, cu intensitatea I.",
-        "Epicentrul a fost localizat la 38,7 kilometri nord de Râmnicu Vâlcea și la 41,2 kilometri sud de Sibiu, potrivit aceleiași surse."
+        "Un cutremur cu magnitudinea 3,1 s-a produs miercuri, 23 decembrie, la 12:30, în nordul județului Vâlcea, arată lista Institutului Național pentru Fizica Pământului (INFP).",
+        "Epicentrul a fost la 38,7 kilometri nord de Râmnicu Vâlcea, în zona seismică Făgăraș–Câmpulung. Adâncimea a fost de 4,6 kilometri.",
+        "INFP indică intensitatea I, treapta la care un cutremur nu este simțit."
       ],
       "sources": [
         {
-          "name": "Se întâmplă în Vâlcea — articolul despre cutremurul din nordul județului, din 23 decembrie 2026",
-          "url": "https://seintamplainvalcea.ro/2026/12/23/cutremur-in-nordul-judetului-valcea-seismul-s-a-produs-la-doar-46-kilometri-adancime/",
-          "tier": "T2"
+          "name": "INFP — lista cutremurelor recente, evenimentul din 23 decembrie, 12:30",
+          "url": "https://www.infp.ro/",
+          "tier": "T1"
         }
       ],
       "image": "vc-cainenii-cutremur-slab-decembrie-2026.jpg",
@@ -1192,36 +1115,6 @@
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
-    },
-    {
-      "id": "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Vâlcea: DSVSA a dat amenzi de 11.200 de lei după controale în 101 unități",
-      "dek": "Inspectorii au verificat între 14 și 18 decembrie restaurante, măcelării și magazine. Au aplicat șapte amenzi și 17 avertismente, scrie Se întâmplă în Vâlcea.",
-      "paragraphs": [
-        "Inspectorii DSVSA Vâlcea au aplicat șapte amenzi, în valoare totală de 11.200 de lei, după controale în 101 unități din județ. Verificările s-au desfășurat între 14 și 18 decembrie, potrivit Se întâmplă în Vâlcea.",
-        "Controalele au vizat restaurante, măcelării, carmangerii, magazine alimentare, supermarketuri și depozite alimentare. Problemele găsite au fost deficiențe de igienă, etichetare necorespunzătoare, depozitare în condiții neconforme și lipsa documentelor de trasabilitate.",
-        "Pe lângă amenzi, inspectorii au dat 17 avertismente. Au retras din circuitul alimentar, în total, două kilograme de produse neconforme (carne, preparate din carne și produse lactate), în valoare de 46 de lei. Produsele au fost trimise la neutralizare.",
-        "Au fost verificate 34 de unități de alimentație publică, 18 măcelării, trei carmangerii, 20 de magazine alimentare și 21 de supermarketuri. Controalele au inclus și trei depozite alimentare, un centru de ambalare a ouălor și o unitate de tranșare a cărnii.",
-        "DSVSA Vâlcea anunță că verificările vor continua și în perioada următoare."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — Amenzi de 11.200 de lei pentru nereguli găsite în magazine, măcelării și restaurante din Vâlcea",
-          "url": "https://seintamplainvalcea.ro/2026/12/22/amenzi-de-11-200-de-lei-pentru-nereguli-gasite-in-magazine-macelarii-si-restaurante-din-valcea-ce-au-descoperit-inspectorii/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000104,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-23T19:57:04+02:00",
-      "image_cautat": "2026-12-23"
     },
     {
       "id": "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
@@ -1374,46 +1267,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": true,
       "image_story_id": "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Orlești și Galicea: 152 de copii și vârstnici au primit daruri de Crăciun",
-      "dek": "Fundația Alex Tache a oferit alimente, dulciuri și jucării în comunele Orlești și Galicea, cu ajutorul voluntarilor, partenerilor și sponsorilor.",
-      "paragraphs": [
-        "Fundația Alex Tache a oferit daruri de Crăciun pentru 152 de copii și vârstnici din comunele Orlești și Galicea, potrivit Se întâmplă în Vâlcea. Copiii au primit alimente, dulciuri și jucării, în cadrul unei acțiuni la care au contribuit voluntari, parteneri și sponsori.",
-        "Un moment aparte a fost dedicat celor 27 de copii cu rezultate bune la învățătură. Reprezentanții fundației au aflat ce își dorește fiecare copil de Crăciun, iar dorințele lor au fost îndeplinite cu ajutorul celor care s-au alăturat inițiativei.",
-        "La acțiune au contribuit, între alții, Asociația pentru Promovarea Culturii și Educației Vâlcea și sportivele de la CS Vâlcea 1924 Volleyball. Fundația le-a mulțumit public pentru implicare.",
-        "„Uneori, cel mai frumos dar pe care îl putem oferi unui om este sentimentul că cineva s-a gândit la el”, au transmis reprezentanții Fundației Alex Tache."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre darurile Fundației Alex Tache",
-          "url": "https://seintamplainvalcea.ro/2026/12/22/foto-daruri-de-craciun-pentru-152-de-copii-si-varstnici-din-orlesti-si-galicea-din-partea-fundatiei-alex-tache/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000099,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-23T15:59:17+02:00",
-      "image_caption": "Foto de context: Galicea, 2019; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Galicea_2019.jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -1578,85 +1431,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "valcea-masa-calda-elevi-extindere-decembrie-2026",
-      "section": "EDUCAȚIE",
-      "headline": "„Masă Caldă” se extinde în județ, pentru peste 1.000 de copii, spune șeful CJ Vâlcea",
-      "dek": "Constantin Rădulescu spune că programul se apropie de 50 de localități. Lista lor va fi stabilită la sfârșitul lunii ianuarie 2027.",
-      "paragraphs": [
-        "Programul „Masă Caldă” pentru elevi se extinde în județul Vâlcea și va viza peste 1.000 de copii, a declarat președintele Consiliului Județean Vâlcea, Constantin Rădulescu, citat de Se întâmplă în Vâlcea. Selecția localităților va avea loc la sfârșitul lunii ianuarie 2027.",
-        "Rădulescu a declarat că legea nu permite Consiliului Județean să plătească masa caldă a copiilor. El spune că a făcut demersuri pe lângă Guvern pentru ca programul să fie extins și în județ.",
-        "„Ne apropiem de 50 de localități în care se va derula programul Masă Caldă”, a spus Rădulescu. Lista exactă a localităților și amploarea extinderii se vor ști după selecția din ianuarie.",
-        "Deocamdată nu a fost anunțat de când se vor servi mesele."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre extinderea programului „Masă Caldă”",
-          "url": "https://seintamplainvalcea.ro/2026/12/22/programul-masa-calda-pentru-elevi-se-extinde-in-judetul-valcea-aproape-50-de-localitati-urmeaza-sa-beneficieze-de-acesta/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-valcea-masa-calda-elevi-extindere-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000094,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/valcea-masa-calda-elevi-extindere-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-23T07:59:14+02:00",
-      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
-      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
-      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
-      "image_credit": "Vâlcea Clar",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "valcea-masa-calda-elevi-extindere-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "IPJ Vâlcea: doi noi agenți de poliție, repartizați la Milcoiu și Lăpușata",
-      "dek": "Doi absolvenți ai școlii de la Câmpina, promoția decembrie 2026, vor lucra la secțiile rurale din Milcoiu și Lăpușata.",
-      "paragraphs": [
-        "Doi absolvenți ai Școlii de Agenți de Poliție „Vasile Lascăr” din Câmpina, promoția decembrie 2026, se alătură Inspectoratului de Poliție Județean (IPJ) Vâlcea, potrivit unui comunicat al IPJ preluat de Se întâmplă în Vâlcea. Au terminat studiile cu mediile 9,77 și 9,60.",
-        "Unul va lucra la Secția de Poliție Rurală Milcoiu, iar celălalt la Secția de Poliție Rurală Lăpușata.",
-        "La început de carieră, tinerii polițiști vor fi sprijiniți de colegi cu experiență. IPJ Vâlcea le-a urat bun venit în echipă."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre noii agenți de la IPJ Vâlcea",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/foto-doi-noi-agenti-de-politie-la-ipj-valcea-repartizati-la-milcoiu-si-lapusata/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026.jpg",
-      "editorial_product": "PE SCURT",
-      "priority": 2000093,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-23T07:59:14+02:00",
-      "image_caption": "Foto de context: Milcoiu, 2018; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Milcou%20Romania.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Milcou%20Romania.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Milcou_Romania.jpg",
-      "image_credit": "Liilia Moroz / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
       "section": "SPORT",
       "headline": "Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian",
@@ -1770,46 +1544,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": true,
       "image_story_id": "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
-      "section": "ENERGIE",
-      "headline": "CET Govora cumpără gaz de pe piața liberă, la preț mai mare, spune șeful CJ Vâlcea",
-      "dek": "Constantin Rădulescu spune că CET Govora nu a primit încă gaz la preț reglementat, deși Guvernul ar fi alocat 30 din cele 40 de milioane de lei necesare.",
-      "paragraphs": [
-        "Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a criticat marți, 22 decembrie, întârzierea în acordarea unei cote de gaze la preț reglementat pentru CET Govora. Potrivit declarațiilor sale, citate de Se întâmplă în Vâlcea, societatea cumpără în continuare gaz de pe piața liberă.",
-        "Rădulescu a declarat că Guvernul a alocat 30 de milioane de lei din cele 40 de milioane necesare pentru achiziția gazelor. El spune că hotărârea de guvern care permite gazul la preț reglementat este în vigoare de la 1 decembrie, iar demersurile durează de trei săptămâni.",
-        "Potrivit lui Rădulescu, prețul reglementat este de 130 de lei/MWh, iar pe piața liberă este de 500 de lei/MWh. El a spus că CET are nevoie de 30.000 MWh pe lună. Pe baza acestor cifre, publicația Se întâmplă în Vâlcea a calculat că gazul ar costa 15 milioane de lei pe lună la prețul pieței libere, față de 3,9 milioane de lei la preț reglementat.",
-        "Președintele CJ a declarat că a primit asigurări de la Romgaz și de la Ministerul Energiei și că i s-a promis rezolvarea miercuri, 23 decembrie, în jurul orei 10:00. El a spus că în Râmnicu Vâlcea este căldură, dar există probleme punctuale, iar CET a fost îndrumat să țină legătura cu Primăria."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 22 decembrie despre CET Govora",
-          "url": "https://seintamplainvalcea.ro/2026/12/22/constantin-radulescu-revoltat-de-situatia-de-la-cet-govora-guvernul-ne-a-dat-banii-dar-acelasi-stat-nu-ne-aproba-gaz-la-pret-reglementat/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000089,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-22T16:46:44+02:00",
-      "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
-      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
-      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
-      "image_credit": "Vâlcea Clar",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -1974,165 +1708,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Cununiile civile în weekend costă 2.000 de lei la Râmnicu Vâlcea, spune primarul",
-      "dek": "Potrivit primarului Mircia Gutău, căsătoriile oficiate de luni până vineri, în program, sunt gratuite. Taxele se aplică în weekend și în afara programului.",
-      "paragraphs": [
-        "La Râmnicu Vâlcea, cununiile civile oficiate în weekend costă 2.000 de lei, iar cele din timpul săptămânii, în afara programului de lucru, 1.500 de lei, potrivit Se întâmplă în Vâlcea. Taxele au stârnit discuții în ultimele zile.",
-        "Primarul Mircia Gutău a explicat că oficierea căsătoriilor sâmbăta și duminica presupune mobilizarea personalului și cheltuieli suplimentare. „Eu plătesc angajații dublu, le dau liber, plătesc polițistul local care vine dublu”, a declarat el, referindu-se la cununiile de duminică.",
-        "Potrivit primarului, de luni până vineri, în programul obișnuit, cununia este gratuită. Cei care lucrează în timpul zilei o pot programa și după-amiaza, în programul de lucru, a arătat Gutău. Petrecerea de nuntă poate avea loc în weekend, fără legătură cu data cununiei civile."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre taxa pentru căsătoriile civile",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/primarul-gutau-despre-taxa-de-2-000-de-lei-pentru-casatoriile-civile-ii-descurajez-pe-cei-care-se-casatoresc-de-sapte-ori/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-taxa-casatorii-civile-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000084,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-taxa-casatorii-civile-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-22T07:58:25+02:00",
-      "image_caption": "Foto de context: Parcul Capela, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
-      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
-      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
-      "image_credit": "Vâlcea Clar",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "muereasca-impozite-neschimbate-2027-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Muereasca: impozitele pe locuințe, terenuri și mașini nu cresc în 2027, spune primarul",
-      "dek": "Primarul Ion Ungureanu a anunțat că impozitele pe locuințe, terenuri și autoturisme nu vor fi indexate cu rata inflației de 7,3%.",
-      "paragraphs": [
-        "Impozitele pe locuințe, terenuri și autoturisme din comuna Muereasca nu se majorează în 2027, a anunțat primarul Ion Ungureanu, potrivit Se întâmplă în Vâlcea. Ele nu vor fi indexate cu rata inflației de 7,3%.",
-        "Potrivit primarului, decizia a fost adoptată prin hotărâre de Consiliu Local, în concordanță cu prevederile legale. Ion Ungureanu a explicat că, după deciziile recente de la nivel național, administrațiile locale pot decide dacă aplică sau nu majorarea prin indexare.",
-        "Primarul a declarat că a ținut cont de situația economică a populației și de creșterea cheltuielilor gospodăriilor. „Rolul primăriei nu este să pună o presiune suplimentară pe bugetul cetățenilor”, a spus el.",
-        "Potrivit edilului, menținerea taxelor nu schimbă planurile de investiții. Primăria va continua să caute surse de finanțare pentru proiectele comunei."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre impozitele din comuna Muereasca",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/impozitele-pe-locuinte-terenuri-si-autoturisme-raman-neschimbate-in-comuna-muereasca-in-2027/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-muereasca-impozite-neschimbate-2027-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000083,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/muereasca-impozite-neschimbate-2027-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-22T07:58:25+02:00",
-      "image_caption": "Foto de context: Muereasca, 2019; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suta-Frasinei%202019%20%283%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suta-Frasinei%202019%20%283%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Suta-Frasinei_2019_(3).jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "muereasca-impozite-neschimbate-2027-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Râmnicu Vâlcea: program modificat la Direcția Economico-Financiară",
-      "dek": "Direcția Economico-Financiară din Primăria Râmnicului nu lucrează cu publicul pe 24 și 31 decembrie și are program modificat până pe 13 ianuarie 2027. Impozitele și taxele pe 2027 se încasează de la 14 ianuarie 2027.",
-      "paragraphs": [
-        "Direcția Economico-Financiară din cadrul Primăriei Râmnicului își modifică programul de lucru cu publicul și de încasări. Schimbarea vine din lucrările pentru închiderea și deschiderea anului fiscal și din sărbătorile de iarnă, potrivit Biroului de Presă al Primăriei, citat de Se întâmplă în Vâlcea.",
-        "Joi, 24 decembrie, și joi, 31 decembrie, nu se lucrează cu publicul. Miercuri, 30 decembrie, programul este între 8:00 și 15:30; în aceeași zi, până la ora 15:30, se pot face plăți și pe www.ghiseul.ro și pe se.primariavl.ro, unde pot fi rezolvate și demersurile depuse.",
-        "Pe 4 și 5 ianuarie 2027, programul este între 8:30 și 15:30, iar la ghișee se încasează doar amenzi și alte taxe fără debit. Pe 6, 7 și 8 ianuarie nu se lucrează cu publicul. Între 11 și 13 ianuarie se pot încasa doar restanțele din anii anteriori, amenzile și alte taxe fără debit.",
-        "Impozitele și taxele pentru 2027 pot fi plătite începând de joi, 14 ianuarie 2027. Primăria spune că programul din ianuarie ține cont și de ultimele dispoziții de la nivel guvernamental."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — program modificat de lucru cu publicul la Direcția Economico-Financiară (preia informația Biroului de Presă al Primăriei Râmnicului)",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/program-modificat-de-lucru-cu-publicul-in-preajma-craciunului-si-la-inceput-de-an-pentru-directiaeconomico-financiara-din-cadrul-primariei-ramnicului/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-program-directia-economico-financiara-decembrie-2026.jpg",
-      "editorial_product": "CE URMEAZĂ",
-      "priority": 2000082,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-program-directia-economico-financiara-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-21T19:57:26+02:00",
-      "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/primaria-rmv-2026-08.jpg",
-      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/primaria-rmv-2026-08.jpg",
-      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/primaria-rmv-2026-08.jpg",
-      "image_credit": "Vâlcea Clar",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Vaideeni: târg de Crăciun cu produse ale elevilor și 11 cupluri sărbătorite",
-      "dek": "Luni, 21 decembrie, la Centrul Civic din Vaideeni, elevii și-au prezentat produsele, iar 11 cupluri au sărbătorit 50 de ani de căsătorie.",
-      "paragraphs": [
-        "Centrul Civic al satului Vaideeni a găzduit luni, 21 decembrie, Târgul de Crăciun, potrivit Se întâmplă în Vâlcea. Evenimentul a fost organizat de Școala Gimnazială „Luca Solomon”. Partenerii au fost Primăria și Consiliul Local Vaideeni și Poliția Vaideeni.",
-        "Elevii au prezentat și au pus în vânzare produse realizate de ei. Copiii din clasa a VIII-a au susținut spectacolul „E vremea colindelor!”. Târgul s-a desfășurat între 9:00 și 13:00.",
-        "Administrația locală a sărbătorit 11 cupluri din comună care au împlinit 50 de ani de căsătorie. Acestea au primit diplome, flori, cadouri și un sprijin financiar din partea administrației locale.",
-        "Primarul comunei Vaideeni, Daniel Achim Băluță, a declarat că i-a bucurat emoția copiilor și implicarea părinților și a dascălilor. Despre cele 11 cupluri, el a spus că „ne oferă o adevărată lecție de iubire, răbdare și statornicie”."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre Târgul de Crăciun de la Vaideeni",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/foto-targ-de-craciun-la-vaideeni-cu-produse-realizate-de-elevi-colinde-si-premierea-cuplurilor-longevive/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000081,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-21T15:59:12+02:00",
-      "image_caption": "Foto de context: Vaideeni, 2019; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vaideeni_2019_(5).jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
       "section": "URGENȚE",
       "headline": "Vâlcea: pompierii au avut 128 de misiuni în ultimele 72 de ore",
@@ -2174,157 +1749,20 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Primarul Gutău: modernizarea Pieței Nord din Râmnicu Vâlcea începe pe 11 ianuarie",
-      "dek": "Primarul Mircia Gutău spune că suprafața pieței scade cu 70 de metri pătrați, iar autorizația ISU nu mai e necesară. Piața e închisă din 7 octombrie.",
-      "paragraphs": [
-        "Lucrările de modernizare la Piața Nord din Râmnicu Vâlcea vor începe pe 11 ianuarie 2027, a anunțat primarul Mircia Gutău la o conferință de presă, potrivit Se întâmplă în Vâlcea.",
-        "Piața a fost închisă pe 7 octombrie, printr-o decizie a conducerii societății Piețe Prest. De atunci, comercianții își vând marfa de trei ori pe săptămână într-o piață volantă.",
-        "Primarul spune că, de la o suprafață de 600 de metri pătrați în sus, e nevoie de autorizație ISU, iar planul primit de la ISU presupunea cheltuieli mari. Potrivit lui, prin eliminarea chioșcurilor din partea dreaptă, către blocuri, suprafața scade cu 70 de metri pătrați și autorizația nu mai e necesară.",
-        "Banii care ar fi mers pe autorizație vor fi folosiți la modernizare, inclusiv la grupurile sanitare, a declarat primarul. Nu a fost anunțat când vor fi terminate lucrările și când se redeschide piața."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre modernizarea Pieței Nord",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/piata-nord-intra-in-modernizare-pe-11-ianuarie-primarul-gutau-a-gasit-solutia-pentru-redeschiderea-pietei/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000079,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-21T15:58:05+02:00",
-      "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
-      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
-      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/winmarkt-craciun-2026-12.jpg",
-      "image_credit": "Vâlcea Clar",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
-      "section": "SĂNĂTATE",
-      "headline": "Vâlcea: mai mulți copii la Urgențe, timpii de așteptare pot fi mari",
-      "dek": "Potrivit Se întâmplă în Vâlcea, Spitalul Județean avertizează părinții că, în preajma sărbătorilor, așteptarea la UPU Pediatrie poate fi mai lungă.",
-      "paragraphs": [
-        "Unitatea de Primiri Urgențe – Pediatrie din cadrul Spitalului Județean de Urgență Vâlcea înregistrează un număr crescut de copii cu febră, tuse și alte simptome ale infecțiilor respiratorii, potrivit Se întâmplă în Vâlcea.",
-        "Reprezentanții spitalului transmit că, în contextul aglomerației dinaintea sărbătorilor, timpul de așteptare pentru consultații poate fi mai lung. Copiii sunt preluați în funcție de gravitatea simptomelor, nu de ordinea sosirii.",
-        "„Echipele noastre medicale depun toate eforturile pentru a acorda fiecărui copil îngrijirile de care are nevoie”, transmit reprezentanții SJU Vâlcea. Conducerea unității face apel la răbdare și respect reciproc și spune că personalul trece printr-o perioadă extrem de solicitantă."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 21 decembrie despre UPU Pediatrie",
-          "url": "https://seintamplainvalcea.ro/2026/12/21/tot-mai-multi-copii-ajung-la-urgente-in-valcea-spitalul-judetean-avertizeaza-ca-timpii-de-asteptare-pot-fi-mari/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000078,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-21T13:10:27+02:00",
-      "image_cautat": "2026-12-21"
-    },
-    {
-      "id": "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Cernișoara: polițiști și silvicultori au oferit daruri familiilor nevoiașe",
-      "dek": "Polițiștii Postului Cernișoara și reprezentanții Ocolului Silvic Horezu au oferit daruri copiilor, familiilor nevoiașe și vârstnicilor din comunitate.",
-      "paragraphs": [
-        "Polițiștii de la Postul de Poliție Cernișoara, împreună cu reprezentanți ai Ocolului Silvic Horezu, au făcut o acțiune umanitară în pragul sărbătorilor de iarnă, relatează Se întâmplă în Vâlcea. Ea s-a adresat persoanelor aflate în dificultate din comunitatea locală.",
-        "Copiii, familiile nevoiașe și persoanele vârstnice au primit daruri în apropierea Crăciunului.",
-        "Potrivit reprezentanților Inspectoratului de Poliție Județean Vâlcea, inițiativa reflectă implicarea polițiștilor în viața comunității, dincolo de atribuțiile profesionale, și solidaritatea față de persoanele vulnerabile."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul „Daruri de sărbători pentru familiile nevoiașe din Cernișoara, oferite de polițiști și silvicultori” din 20 decembrie",
-          "url": "https://seintamplainvalcea.ro/2026/12/20/foto-daruri-de-sarbatori-pentru-familiile-nevoiase-din-cernisoara-oferite-de-politisti-si-silvicultori/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026.jpg",
-      "editorial_product": "PE SCURT",
-      "priority": 2000077,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-20T15:57:53+02:00",
-      "image_caption": "Foto de context: Cernișoara, 2010; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Armasesti_2.jpg",
-      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "transalpina-permise-retinute-controale-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Transalpina: șapte permise reținute sâmbătă pentru restricții încălcate",
-      "dek": "Polițiștii vâlceni au verificat 15 autovehicule pe DN67C, între Obârșia Lotrului și Curpăt, și au reținut șapte permise. Controalele continuă duminică, 20 decembrie, și în zilele următoare.",
-      "paragraphs": [
-        "Șapte șoferi au rămas fără permis, sâmbătă, 19 decembrie, după ce nu au respectat restricțiile de circulație de pe Transalpina, între Obârșia Lotrului și Curpăt, în direcția Oașa, județul Alba, potrivit IPJ Vâlcea, citat de Se întâmplă în Vâlcea. Polițiștii Stațiunii Voineasa și ai Serviciului Rutier Vâlcea au intensificat controalele după ce în spațiul public au apărut informații despre nerespectarea restricțiilor.",
-        "Polițiștii au verificat 15 autovehicule, au legitimat 15 persoane și au făcut teste pentru depistarea consumului de alcool. Pe lângă cele șapte permise reținute, au aplicat nouă sancțiuni contravenționale, în valoare totală de peste 9.000 de lei, și au retras un certificat de înmatriculare.",
-        "Pe sectorul DN67C dintre Obârșia Lotrului (km 59+800) și Curpăt (km 79+200), în sezonul rece accesul este permis doar între 9:00 și 17:00. Vehiculele de peste 3,5 tone nu au voie să circule, iar viteza maximă este de 30 km/h. În funcție de vreme, autoritățile pot impune restricții suplimentare sau pot închide temporar sectorul.",
-        "Potrivit IPJ Vâlcea, nerespectarea interdicției se sancționează cu amendă între 1.297,50 și 1.730 de lei și cu suspendarea dreptului de a conduce pentru 60 de zile. Acțiunile vor continua duminică, 20 decembrie, și în perioada următoare, iar polițiștii recomandă șoferilor să se informeze înainte de plecare despre vreme și restricții."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — Șapte permise reținute într-o singură zi pe Transalpina (citează IPJ Vâlcea)",
-          "url": "https://seintamplainvalcea.ro/2026/12/20/sapte-permise-retinute-intr-o-singura-zi-pe-transalpina-politistii-valceni-continua-controalele/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000076,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/transalpina-permise-retinute-controale-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-20T15:57:05+02:00",
-      "image_cautat": "2026-12-20"
-    },
-    {
       "id": "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
       "section": "URGENȚE",
       "headline": "Râmnicu Vâlcea: incendiu într-un apartament de pe Aleea Panseluțelor",
-      "dek": "Pompierii au lichidat rapid focul izbucnit într-un bloc de pe Aleea Panseluțelor, potrivit presei locale. În apartament nu se aflau persoane.",
+      "dek": "Focul a fost stins imediat după sosirea pompierilor, pe 19 decembrie. În apartament nu era nimeni, potrivit ISU Vâlcea.",
       "paragraphs": [
-        "Pompierii militari au intervenit pentru stingerea unui incendiu izbucnit într-un apartament dintr-un bloc de pe Aleea Panseluțelor, din Râmnicu Vâlcea, potrivit Se întâmplă în Vâlcea.",
-        "Alarma a fost dată de o persoană care a observat fum ieșind pe sub ușa locuinței. La fața locului au fost mobilizate echipaje ale Detașamentului de Pompieri Râmnicu Vâlcea, cu două autospeciale de stingere cu apă și spumă, o autospecială de intervenție și salvare de la înălțime, una de descarcerare și o ambulanță SMURD.",
-        "Incendiul a fost localizat și lichidat imediat după sosirea echipajelor, scrie aceeași publicație. În momentul izbucnirii focului, în apartament nu se aflau persoane.",
-        "Cauza incendiului și amploarea pagubelor materiale nu au fost comunicate până acum."
+        "Un apartament dintr-un bloc de pe Aleea Panseluțelor, din Râmnicu Vâlcea, a luat foc pe 19 decembrie. ISU Vâlcea anunță că pompierii au stins incendiul imediat ce au ajuns.",
+        "Un apel a semnalat fum la ușa locuinței. Au plecat spre bloc patru autospeciale ale Detașamentului de Pompieri Râmnicu Vâlcea, între care una pentru salvări de la înălțime, și o ambulanță SMURD.",
+        "Nu era nimeni în apartament când a izbucnit focul."
       ],
       "sources": [
         {
-          "name": "Se întâmplă în Vâlcea — articolul din 20 decembrie despre incendiul de pe Aleea Panseluțelor",
-          "url": "https://seintamplainvalcea.ro/2026/12/20/foto-incendiu-intr-un-apartament-din-ramnicu-valcea-pe-aleea-panselutelor-mobilizare-de-forte-a-pompierilor/",
-          "tier": "T2"
+          "name": "ISU Vâlcea — știrea „Incendiu izbucnit într-un apartament din municipiul Râmnicu Vâlcea”, 19 decembrie",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-intr-un-apartament-din-municipiul-ramnicu-valcea-902",
+          "tier": "T1"
         }
       ],
       "image": "vc-ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026.jpg",
@@ -2352,19 +1790,19 @@
     {
       "id": "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
       "section": "URGENȚE",
-      "headline": "Nicolae Bălcescu: incendiu la o gospodărie, lichidat de pompieri",
-      "dek": "Pompierii au stins duminică dimineață un incendiu la o locuință și mai multe anexe din Nicolae Bălcescu, potrivit presei locale. Proprietarul a suferit arsuri ușoare.",
+      "headline": "Nicolae Bălcescu: incendiu la o gospodărie, pornit probabil de la coșul de fum",
+      "dek": "Au ars o bucătărie, patru anexe și o parte din acoperișul unei case. Proprietarul are arsuri de gradul I, potrivit ISU Vâlcea.",
       "paragraphs": [
-        "Pompierii militari vâlceni au intervenit duminică, 20 decembrie, dimineața, la un incendiu izbucnit la o gospodărie din localitatea Nicolae Bălcescu, potrivit Se întâmplă în Vâlcea.",
-        "La fața locului au fost trimise trei autospeciale de stingere cu apă și spumă și o ambulanță a Serviciului Județean de Ambulanță. A fost alertat și Serviciul Voluntar pentru Situații de Urgență din localitate. La sosirea echipajelor, incendiul se manifesta generalizat la o locuință și la mai multe anexe gospodărești.",
-        "Proprietarul prezintă arsuri de gradul I pe aproximativ 10% din suprafața corpului. El a fost evaluat și monitorizat de echipajul ambulanței.",
-        "Incendiul a fost lichidat. Au ars 10 mp din acoperișul unei case, o bucătărie și 4 anexe gospodărești. Cauza incendiului nu a fost comunicată."
+        "Un coș de fum deteriorat este cauza probabilă a incendiului de la o gospodărie din Nicolae Bălcescu, potrivit ISU Vâlcea. Comunicatul este din 19 decembrie.",
+        "Focul a distrus o bucătărie și patru anexe gospodărești. A ars și acoperișul unei case, pe aproximativ 10 metri pătrați.",
+        "Proprietarul a suferit arsuri de gradul I pe circa 10% din corp și a fost evaluat de echipajul de pe ambulanță.",
+        "Pompierii din Râmnicu Vâlcea au intervenit cu trei autospeciale. A fost anunțat și serviciul voluntar pentru situații de urgență din comună."
       ],
       "sources": [
         {
-          "name": "Se întâmplă în Vâlcea — ACUM – Incendiu puternic la Nicolae Bălcescu",
-          "url": "https://seintamplainvalcea.ro/2026/12/20/acum-incendiu-puternic-la-nicolae-balcescu-o-locuinta-si-mai-multe-anexe-cuprinse-de-flacari/",
-          "tier": "T2"
+          "name": "ISU Vâlcea — știrea „Incendiu izbucnit la o gospodărie din localitatea Nicolae Bălcescu”, 19 decembrie",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-gospodarie-din-localitatea-nicolae-balcescu-903",
+          "tier": "T1"
         }
       ],
       "image": null,
@@ -2379,50 +1817,20 @@
       "image_cautat": "2026-12-20"
     },
     {
-      "id": "budesti-cadouri-craciun-copii-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Budești: peste 350 de copii au primit cadouri de Crăciun de la primărie",
-      "dek": "Administrația locală a oferit pachete cu dulciuri și suc de mere unui număr de 354 de copii din comună, la o întâlnire în jurul bradului.",
-      "paragraphs": [
-        "Peste 350 de copii din comuna Budești au primit cadouri de Crăciun, la o întâlnire organizată în jurul bradului. Acțiunea a fost inițiată de primarul Ion Vlădulescu, cu sprijinul Consiliului Local, potrivit publicației Se întâmplă în Vâlcea.",
-        "Potrivit aceleiași publicații, cadourile au fost cumpărate după analizarea mai multor oferte. Pachetele cu dulciuri au fost furnizate de o societate din Râmnicu Vâlcea, la prețul de 277,36 lei plus TVA bucata. Valoarea totală a celor 354 de pachete a fost de 98.185,44 lei, fără TVA.",
-        "Fiecare copil a primit și câte trei litri de suc de mere natural. Sucul vine de la La Miron SRL, din comuna Nicolae Bălcescu, de unde primăria a cumpărat 1.062 de litri.",
-        "Primarul Ion Vlădulescu a declarat că prin această activitate administrația vrea „să păstrăm vie magia Crăciunului” și să încurajeze solidaritatea și generozitatea."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 19 decembrie despre cadourile de Crăciun de la Budești",
-          "url": "https://seintamplainvalcea.ro/2026/12/19/foto-craciun-la-budesti-peste-350-de-copii-au-primit-cadouri-din-partea-administratiei-locale/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000073,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/budesti-cadouri-craciun-copii-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-20T07:57:17+02:00",
-      "image_cautat": "2026-12-20"
-    },
-    {
       "id": "voicesti-incendiu-casa-decembrie-2026",
       "section": "URGENȚE",
-      "headline": "Voicești: o casă a fost cuprinsă de flăcări vineri seară",
-      "dek": "Incendiul a izbucnit vineri, 18 decembrie, la o locuință din Voicești. Pompierii, cu trei mașini trimise de la Drăgășani, au stins focul, iar o femeie a fost monitorizată de SMURD.",
+      "headline": "Voicești: o casă de aproximativ 80 de metri pătrați a ars în seara de 18 decembrie",
+      "dek": "Focul cuprinsese toată casa la sosirea pompierilor. O femeie a avut nevoie de supraveghere medicală, potrivit ISU Vâlcea.",
       "paragraphs": [
-        "Un incendiu a izbucnit vineri seară, 18 decembrie, la o locuință din Voicești, județul Vâlcea. Potrivit Se întâmplă în Vâlcea, focul se extinsese deja la întreaga casă când au ajuns pompierii.",
-        "Pentru stingerea incendiului au fost trimise trei mașini de intervenție de la Drăgășani. Pompierii au oprit extinderea flăcărilor și au stins focul.",
-        "La fața locului a intervenit și un echipaj SMURD, care a monitorizat o femeie ce prezenta simptomele unui atac de panică. Femeia a refuzat să meargă la spital.",
-        "Cauza incendiului nu a fost precizată în informarea transmisă de pompieri, potrivit publicației Se întâmplă în Vâlcea."
+        "O casă din Voicești a ars în seara de 18 decembrie, pe o suprafață de aproximativ 80 de metri pătrați, potrivit ISU Vâlcea.",
+        "Detașamentul de Pompieri Drăgășani a trimis trei autospeciale și o ambulanță SMURD. Toată locuința era în flăcări la sosirea echipajelor, care au stins apoi focul.",
+        "O femeie a avut simptome de atac de panică. Medicii au supravegheat-o la fața locului, iar ea nu a vrut să fie dusă la spital."
       ],
       "sources": [
         {
-          "name": "Se întâmplă în Vâlcea — articolul din 19 decembrie despre incendiul din Voicești",
-          "url": "https://seintamplainvalcea.ro/2026/12/19/foto-casa-din-voicesti-cuprinsa-de-flacari-noaptea-trecuta-o-femeie-a-suferit-un-atac-de-panica/",
-          "tier": "T2"
+          "name": "ISU Vâlcea — știrea „Incendiu izbucnit la o locuință din localitatea Voicești”, 18 decembrie",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-locuinta-din-localitatea-voicesti-901",
+          "tier": "T1"
         }
       ],
       "image": "vc-voicesti-incendiu-casa-decembrie-2026.jpg",
@@ -2443,85 +1851,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": true,
       "image_story_id": "voicesti-incendiu-casa-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "cernisoara-hora-de-sarbatori-decembrie-2026",
-      "section": "EVENIMENTE",
-      "headline": "Cernișoara: șase seri de „Hora de Sărbători”, între 25 decembrie și 7 ianuarie 2027",
-      "dek": "Primăria Cernișoara organizează șase seri de muzică și dans la căminele culturale din Mădulari și Cernișoara. Toate încep la ora 18:00.",
-      "paragraphs": [
-        "Primăria Comunei Cernișoara organizează „Hora de Sărbători”, un eveniment cu șase seri de muzică și dans. Seara începe la 18:00, iar evenimentele sunt găzduite alternativ de căminele culturale din Mădulari și Cernișoara.",
-        "Programul anunțat de primărie: 25 decembrie la Căminul Cultural Mădulari, 26 decembrie la Căminul Cultural Cernișoara, 1 ianuarie 2027 la Mădulari, 2 ianuarie 2027 la Cernișoara, 6 ianuarie 2027 la Mădulari și 7 ianuarie 2027 la Cernișoara.",
-        "Potrivit Se întâmplă în Vâlcea, care citează programul anunțat de Primăria Cernișoara, atmosfera va fi întreținută de formațiile Cristal 2000 și Meloritm."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre Hora de Sărbători de la Cernișoara",
-          "url": "https://seintamplainvalcea.ro/2026/12/18/primarul-dumitru-ciorica-invita-comunitatea-din-cernisoara-la-hora-de-sarbatori-sase-seri-de-muzica-joc-si-intalniri-intre-generatii/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-cernisoara-hora-de-sarbatori-decembrie-2026.jpg",
-      "editorial_product": "WEEKEND CLAR",
-      "priority": 2000071,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/cernisoara-hora-de-sarbatori-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-19T19:58:18+02:00",
-      "image_caption": "Foto de context: Cernișoara, 2010; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Armasesti_2.jpg",
-      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "cernisoara-hora-de-sarbatori-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "calimanesti-agresiune-jandarmi-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Călimănești: bărbat imobilizat de jandarmi după ce a lovit o femeie pe stradă",
-      "dek": "Un echipaj al Jandarmeriei Sibiu a intervenit joi, 17 decembrie, într-o agresiune pe stradă în Călimănești. Bărbatul a fost predat polițiștilor din Vâlcea.",
-      "paragraphs": [
-        "O femeie a fost lovită în plină stradă, joi, 17 decembrie, în Călimănești, iar agresiunea a fost oprită de un echipaj al Jandarmeriei Sibiu aflat în trecere prin zonă, potrivit Se întâmplă în Vâlcea, care citează Ora de Sibiu și Jandarmeria Sibiu.",
-        "Jandarmii se întorceau dintr-o misiune și mergeau spre Sibiu. Au observat un bărbat care lovea o femeie, au oprit autospeciala și au intervenit.",
-        "Bărbatul a fost imobilizat, iar jandarmii au cerut sprijinul polițiștilor din cadrul IPJ Vâlcea. „Bărbatul a fost imobilizat rapid, iar la fața locului a fost solicitat sprijinul polițiștilor din cadrul IPJ Vâlcea, care l-au preluat pentru continuarea cercetărilor și dispunerea măsurilor legale”, a transmis căpitan Floriana Picioiu, din cadrul Jandarmeriei Sibiu.",
-        "Potrivit aceleiași surse, femeia nu a avut nevoie de îngrijiri medicale. Polițiștii vâlceni au preluat cazul și urmează să stabilească împrejurările în care s-a produs agresiunea și măsurile legale care se impun."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre agresiunea de la Călimănești",
-          "url": "https://seintamplainvalcea.ro/2026/12/18/femeie-lovita-cu-pumnii-in-plina-strada-la-calimanesti-agresorul-imobilizat-de-jandarmi-aflati-in-trecere/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-calimanesti-agresiune-jandarmi-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000070,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/calimanesti-agresiune-jandarmi-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-19T19:58:18+02:00",
-      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "calimanesti-agresiune-jandarmi-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -2645,87 +1974,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
-      "section": "EDUCAȚIE",
-      "headline": "Râmnicu Vâlcea: directorii școlari câștigători au semnat contractele pe 4 ani",
-      "dek": "Mandatele directorilor și directorilor adjuncți încep la 1 ianuarie 2027. În județ, 38 de funcții rămân vacante și vor fi ocupate prin detașare.",
-      "paragraphs": [
-        "Directorii și directorii adjuncți care au câștigat concursul pentru funcțiile de conducere din școlile din Râmnicu Vâlcea au semnat joi, 17 decembrie, contractele de management. Documentele au fost semnate cu Inspectoratul Școlar Județean Vâlcea și cu administrația publică locală, potrivit Se întâmplă în Vâlcea.",
-        "Mandatele încep la 1 ianuarie 2027 și durează patru ani. Întâlnirea a avut loc în sala Consiliului Local din Primăria Râmnicu Vâlcea, municipiul având cel mai mare număr de directori din județ. Câștigătorii din celelalte localități vor semna cu primarii respectivi și cu ISJ Vâlcea.",
-        "În județ au fost scoase la concurs 152 de funcții de conducere. Dintre ele, 114 au fost ocupate prin examen: 84 de director și 30 de director adjunct.",
-        "Cele 38 de funcții rămase vacante, 30 de director și 8 de director adjunct, vor fi ocupate prin detașare în interesul învățământului. Inspectorii școlari de sector vor organiza întâlniri cu consiliile profesorale ale unităților în cauză.",
-        "Luni, 21 decembrie, la 14:00, toți directorii unităților de învățământ din județ sunt convocați la Colegiul Național de Informatică „Matei Basarab” din Râmnicu Vâlcea. Acolo vor primi documentele pentru ocuparea funcțiilor de conducere."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre contractele de management ale directorilor școlari",
-          "url": "https://seintamplainvalcea.ro/2026/12/18/directorii-scolari-care-au-castigat-concursul-in-ramnicu-valcea-au-semnat-contractele-de-management-pe-4-ani/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000066,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-19T07:59:06+02:00",
-      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
-      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "baile-olanesti-comasare-statiuni-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Băile Olănești: primarul se opune comasării stațiunii cu alte localități",
-      "dek": "Primarul Sorin Vasilache cere păstrarea formei actuale de organizare a orașului. Un memoriu al edililor din stațiunile balneare va fi trimis ministerului de resort, spune acesta.",
-      "paragraphs": [
-        "Primarul orașului Băile Olănești, Sorin Vasilache, se pronunță pentru păstrarea actualei forme de organizare administrativă a orașului. Poziția vine în contextul discuțiilor de la nivel național despre reorganizarea administrativ-teritorială și posibila comasare a unor localități, potrivit Se întâmplă în Vâlcea.",
-        "Edilul a participat, alături de alți primari din stațiunile balneare, la elaborarea unui memoriu care urmează să fie trimis ministerului de resort. „Ne exprimăm dorința ca stațiunile balneare să își păstreze identitatea, statutul de stațiune balneoclimatică de interes național”, a declarat Sorin Vasilache.",
-        "Printre argumentele primarului sunt specificul balnear, resursele naturale și istoria stațiunii. El a spus că orașul are peste 35 de surse de apă minerală și o recunoaștere la nivel național și internațional.",
-        "În 2027, Băile Olănești marchează 500 de ani de la prima atestare documentară. Nu s-a precizat când va fi trimis memoriul și nici dacă există un proiect concret de comasare care să vizeze orașul."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre poziția primarului din Băile Olănești",
-          "url": "https://seintamplainvalcea.ro/2026/12/17/baile-olanesti-respinge-ideea-comasarii-cu-alte-localitati-primarul-vasilache-cere-pastrarea-identitatii-administrative-a-statiunii/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-baile-olanesti-comasare-statiuni-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000065,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/baile-olanesti-comasare-statiuni-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-19T07:58:08+02:00",
-      "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
-      "image_credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "baile-olanesti-comasare-statiuni-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
       "section": "ADMINISTRAȚIE",
       "headline": "Consiliul Județean Vâlcea dă primăriilor sectoare de drum pentru lucrări de apă și canal",
@@ -2761,46 +2009,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": true,
       "image_story_id": "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "bujoreni-cuplari-gaze-naturale-decembrie-2026",
-      "section": "UTIL",
-      "headline": "Bujoreni: au început cuplările la extinderile rețelei de gaze naturale",
-      "dek": "Echipele Distrigaz cuplează extinderile rețelei de gaze din comuna Bujoreni, începând cu străzile Speranței și Cucului. Primarul speră la cât mai multe cuplări până de Crăciun.",
-      "paragraphs": [
-        "Echipele Distrigaz au început lucrările de cuplare a extinderilor rețelei de gaze naturale din comuna Bujoreni. Extinderile au fost realizate în cadrul proiectului derulat de administrația publică locală, potrivit Se întâmplă în Vâlcea.",
-        "Primele intervenții au loc pe străzile Speranței și Cucului, iar publicația descrie momentul ca pe o etapă mult așteptată de locuitorii care vor beneficia de gaze naturale.",
-        "Primarul comunei Bujoreni, Gheorghe Gîngu, a transmis că speră ca echipele să facă cât mai multe cuplări, astfel încât gazele să ajungă în cât mai multe case înainte de Crăciun. „Obiectivul nostru rămâne același: să aducem gazele naturale în fiecare gospodărie din comuna Bujoreni”, a declarat el.",
-        "Nu s-a anunțat deocamdată câte gospodării vor fi cuplate, pe ce alte străzi vor continua lucrările sau când vor fi încheiate."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre cuplările la rețeaua de gaze din Bujoreni",
-          "url": "https://seintamplainvalcea.ro/2026/12/18/foto-vesti-bune-la-bujoreni-in-prag-de-craciun-au-inceput-cuplarile-la-extinderile-retelei-de-gaze-naturale/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-bujoreni-cuplari-gaze-naturale-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000063,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/bujoreni-cuplari-gaze-naturale-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-18T22:01:23+02:00",
-      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
-      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "bujoreni-cuplari-gaze-naturale-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -2887,35 +2095,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "calimanesti-padure-parc-inaugurare-decembrie-2026",
-      "section": "EVENIMENTE",
-      "headline": "Călimănești: Pădurea-Parc, investiție de peste 23 de milioane de lei, se inaugurează luni",
-      "dek": "Deschiderea oficială va avea loc luni, 21 decembrie 2026, de la ora 12:00, în zona Parcului Central din Călimănești, potrivit presei locale. Proiectul are finanțare europeană.",
-      "paragraphs": [
-        "Noua Pădure-Parc din stațiunea Călimănești, amenajată în zona Hotelului Central, va fi inaugurată luni, 21 decembrie 2026, începând cu ora 12:00. Evenimentul are loc în zona Parcului Central, în prezența reprezentanților administrației publice locale, potrivit Se întâmplă în Vâlcea.",
-        "Proiectul este derulat de Primăria Orașului Călimănești, condusă de primarul Florinel Constantinescu. Potrivit sursei, valoarea totală este de aproximativ 23,44 milioane de lei, cu finanțare europeană prin Programul Regional Sud-Vest Oltenia 2021–2027.",
-        "Zona de agrement se întinde pe peste 20 de hectare. Include căsuțe tematice, foișoare și personaje din basme și desene animate, trasee de plimbare, locuri de joacă, aparate de fitness, mobilier urban, cișmele cu apă potabilă și iluminat ambiental. Potrivit documentației prezentate de administrația locală, peste 97% din suprafața pădurii-parc a fost păstrată intactă.",
-        "La eveniment vor fi prezentate beneficiile investiției pentru comunitate și pentru turismul stațiunii, urmate de declarații de presă și de un tur al noii zone de agrement."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 18 decembrie despre inaugurarea Pădurii-Parc din Călimănești",
-          "url": "https://seintamplainvalcea.ro/2026/12/18/calimanestiul-inaugureaza-padurea-parc-o-investitie-de-peste-23-de-milioane-de-lei-importanta-pentru-turismul-valcean/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000060,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/calimanesti-padure-parc-inaugurare-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-18T15:58:19+02:00",
-      "image_cautat": "2026-12-24"
-    },
-    {
       "id": "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
       "section": "SIGURANȚĂ",
       "headline": "Vâlcea: ISU recomandă măsuri împotriva incendiilor la locuințe în sezonul rece",
@@ -2955,34 +2134,6 @@
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
-    },
-    {
-      "id": "horezu-incendiu-autoturism-decembrie-2026",
-      "section": "URGENȚE",
-      "headline": "Horezu: un autoturism a luat foc în zona motorului, fără victime",
-      "dek": "Incendiul a izbucnit în seara de 17 decembrie și a fost stins de pompieri, potrivit Se întâmplă în Vâlcea. Cauza nu a fost comunicată.",
-      "paragraphs": [
-        "Un incendiu a izbucnit în seara zilei de 17 decembrie la un autoturism, în localitatea Horezu, potrivit Se întâmplă în Vâlcea. Pompierii militari vâlceni au intervenit cu o autospecială de stingere cu apă și spumă.",
-        "Flăcările s-au manifestat la nivelul compartimentului motor. Incendiul a fost lichidat în scurt timp de echipajul de intervenție.",
-        "Nu au fost înregistrate victime. Cauza izbucnirii incendiului nu a fost comunicată."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul „FOTO – Autoturism cuprins de flăcări la Horezu. Pompierii au intervenit rapid”",
-          "url": "https://seintamplainvalcea.ro/2026/12/17/foto-autoturism-cuprins-de-flacari-la-horezu-pompierii-au-intervenit-rapid/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "PE SCURT",
-      "priority": 2000058,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/horezu-incendiu-autoturism-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-18T07:59:33+02:00",
-      "image_cautat": "2026-12-18"
     },
     {
       "id": "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
@@ -3065,74 +2216,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "horezu-accident-motocultoare-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Horezu: o mașină a intrat în două motocultoare și într-un stâlp, o persoană rănită",
-      "dek": "Accidentul s-a produs joi după-amiază, 17 decembrie, potrivit Se întâmplă în Vâlcea. Pompierii și ambulanța au intervenit.",
-      "paragraphs": [
-        "Un accident rutier s-a produs în după-amiaza zilei de joi, 17 decembrie, în orașul Horezu. Potrivit primelor informații, citate de Se întâmplă în Vâlcea, un bărbat aflat la volanul unui autoturism a pierdut controlul direcției de mers.",
-        "Potrivit aceleiași surse, mașina a intrat în două motocultoare expuse în fața unui magazin de utilaje agricole, apoi s-a oprit într-un stâlp de electricitate. O persoană a fost rănită.",
-        "La fața locului au intervenit pompierii și un echipaj al Serviciului de Ambulanță. Gravitatea rănilor nu a fost comunicată."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre accidentul de la Horezu",
-          "url": "https://seintamplainvalcea.ro/2026/12/17/foto-accident-rutier-la-horezu-un-barbat-a-pierdut-controlul-volanului-si-a-lovit-doua-motocultoare/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "PE SCURT",
-      "priority": 2000055,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/horezu-accident-motocultoare-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-18T07:58:56+02:00",
-      "image_cautat": "2026-12-18"
-    },
-    {
-      "id": "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Râmnicu Vâlcea: trei percheziții într-un dosar de șantaj și mărturie mincinoasă",
-      "dek": "Polițiștii au executat pe 17 decembrie 2026 trei mandate de percheziție în municipiu. Doi suspecți au fost reținuți pentru 24 de ore, potrivit poliției.",
-      "paragraphs": [
-        "Polițiștii Serviciului de Investigații Criminale din cadrul Inspectoratului de Poliție Județean Vâlcea au pus în executare pe 17 decembrie 2026, trei mandate de percheziție în Râmnicu Vâlcea. Acțiunea face parte dintr-un dosar penal privind mai multe infracțiuni, printre care șantaj și mărturie mincinoasă, potrivit informațiilor Poliției Vâlcea preluate de Se întâmplă în Vâlcea.",
-        "Cercetările se desfășoară sub coordonarea procurorilor. Perchezițiile au fost făcute pentru administrarea probatoriului.",
-        "Doi suspecți sunt vizați de măsuri preventive și au fost reținuți pentru 24 de ore.",
-        "Cercetările continuă, pentru stabilirea întregii situații de fapt și a eventualelor responsabilități penale. Persoanele cercetate beneficiază de prezumția de nevinovăție."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre percheziții la Râmnicu Vâlcea",
-          "url": "https://seintamplainvalcea.ro/2026/12/17/perchezitii-la-ramnicu-valcea-intr-un-dosar-de-santaj-si-marturie-mincinoasa-patronul-unei-sali-de-evenimente-printre-suspecti/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000054,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-17T19:56:48+02:00",
-      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
-      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
       "section": "CULTURĂ",
       "headline": "Râmnicu Vâlcea: concert de colinde la Biblioteca Județeană, joi, de la 18:00",
@@ -3201,45 +2284,6 @@
       "image_cautat": "2026-12-17"
     },
     {
-      "id": "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
-      "section": "URGENȚE",
-      "headline": "DN 7, Cotmeana: autocisternă cu etanol răsturnată spre Pitești",
-      "dek": "Accidentul a avut loc pe DN 7, în județul Argeș, între Râmnicu Vâlcea și Pitești. Potrivit Se întâmplă în Vâlcea, nu au fost identificate victime.",
-      "paragraphs": [
-        "O autocisternă încărcată cu etanol s-a răsturnat pe 17 decembrie pe DN 7, pe raza comunei Cotmeana din județul Argeș, pe tronsonul dintre Râmnicu Vâlcea și Pitești, potrivit publicației locale Se întâmplă în Vâlcea, care citează primele informații.",
-        "Potrivit aceleiași surse, la fața locului intervin pompierii cu două autospeciale de stingere, un echipaj specializat în intervenții la incidente chimice, biologice, radiologice și nucleare (CBRN), o autospecială de descarcerare și o ambulanță SMURD de prim ajutor calificat.",
-        "Conform primelor informații, nu au fost identificate victime. Sursa nu precizează dacă circulația pe DN 7 este restricționată, cauza accidentului și nici dacă etanolul s-a scurs."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 17 decembrie despre autocisterna răsturnată pe DN 7",
-          "url": "https://seintamplainvalcea.ro/2026/12/17/foto-video-autocisterna-incarcata-cu-etanol-rasturnata-pe-dn-7-intre-ramnicu-valcea-si-pitesti/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-dn7-cotmeana-autocisterna-etanol-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000051,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/dn7-cotmeana-autocisterna-etanol-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-17T11:58:19+02:00",
-      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
-      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
       "section": "ADMINISTRAȚIE",
       "headline": "Călimănești: două proiecte de hotărâre, adăugate pe ordinea de zi a ședinței din 22 decembrie",
@@ -3275,117 +2319,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": true,
       "image_story_id": "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Păușești-Măglași: cadouri pentru 270 de copii și proiecte pentru 2027",
-      "dek": "Primăria a alocat 35.000 de lei pentru cadourile de Crăciun. Primarul a prezentat și investițiile din 2026 și planurile pentru anul viitor.",
-      "paragraphs": [
-        "Primăria comunei Păușești-Măglași a alocat 35.000 de lei din bugetul local pentru cadourile de Crăciun ale celor 270 de copii din localitate. Produsele au fost cumpărate, iar angajatele primăriei pregătesc pachetele pentru serbare. Pentru a reduce costurile, produsele au fost luate vrac și sunt ambalate la sediul instituției, potrivit Se întâmplă în Vâlcea.",
-        "Potrivit primarului, anul acesta s-a construit integral din bugetul local un pod de 18 metri peste Pârâul Gheorghe, între strada Lungă și strada Cheia. Tot din fonduri proprii a fost extinsă rețeaua de apă în punctul La Sică, din satul Coastă, unde aproximativ șase gospodării nu aveau acest serviciu. În perioada următoare va fi recepționată extinderea rețelelor de apă și canalizare la baza sportivă, de care vor beneficia și trei gospodării din apropiere.",
-        "Proiectele de extindere a rețelei de gaze și de modernizare a drumurilor, finanțate prin programul „Anghel Saligny”, sunt suspendate din cauza sezonului rece și a întârzierilor la plată. Primarul Marcel Ion Radi speră ca finanțările să se deblocheze, iar lucrările pe cele 16 străzi să fie reluate în primăvara lui 2027.",
-        "Primăria a depus la AFIR un proiect pentru un parc fotovoltaic de 400 kW, care ar urma să fie amplasat în punctul Valea Cheii, pe 5.000 de metri pătrați din islazul comunal. Pentru 2027, primarul are în plan extinderea rețelei de apă pe circa 700 de metri în punctul Lacul Copii, din bugetul local, și reabilitarea a 7,8 kilometri de drumuri. Primăria pregătește, de asemenea, extinderea sediului administrativ, cu magazii și garaje."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre Păușești-Măglași",
-          "url": "https://seintamplainvalcea.ro/2026/12/16/pausesti-maglasi-cadouri-pentru-270-de-copii-investitii-din-bugetul-local-si-noi-proiecte-pentru-2027/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-pausesti-maglasi-cadouri-copii-investitii-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000049,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/pausesti-maglasi-cadouri-copii-investitii-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-17T10:09:55+02:00",
-      "image_caption": "Foto de context: Păușești, 2010; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CerneleleVL.JPG",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CerneleleVL.JPG",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:CerneleleVL.JPG",
-      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
-      "section": "ENERGIE",
-      "headline": "CCR validează legea decarbonizării; CET Govora nu poate reporni automat",
-      "dek": "Curtea Constituțională a respins miercuri sesizarea privind legea decarbonizării. Legea permite autorizarea unor capacități pe cărbune, dar, potrivit Se întâmplă în Vâlcea, nu reactivează licențele CET Govora.",
-      "paragraphs": [
-        "Curtea Constituțională a României a respins miercuri, 16 decembrie, sesizarea președintelui Nicușor Dan asupra legii care modifică legislația privind decarbonizarea sectorului energetic. Potrivit Se întâmplă în Vâlcea, decizia readuce în discuție situația CET Govora.",
-        "Legea permite, în anumite condiții, autorizarea unor capacități pe lignit și huilă pentru securitate națională, situații de urgență și rezerve strategice. Autorizarea cere avizul conform al CSAT, emis în maximum 30 de zile calendaristice de la solicitare.",
-        "Legea prevede ca retragerea din exploatare a centralelor pe cărbune să fie condiționată de punerea efectivă în funcțiune a unor capacități de înlocuire. Pentru centralele care furnizează căldură populației sau abur industriei, trebuie asigurată și continuitatea acestor servicii.",
-        "Potrivit Se întâmplă în Vâlcea, decizia nu înseamnă că CET Govora poate reporni imediat instalațiile. Publicația arată că noua lege nu reactivează automat licențele retrase, iar OUG nr. 20/2026 interzice emiterea, reînnoirea și prelungirea licențelor pentru asemenea capacități, așa că ar putea fi necesare modificări legislative.",
-        "Potrivit aceleiași publicații, nu este clar dacă autoritățile județene mai iau în calcul varianta cărbunelui. Președintele CJ Vâlcea, Constantin Rădulescu, a declarat de mai multe ori că ar dori să mențină vechiul CET ca variantă de backup.",
-        "Publicația notează că autoritățile ar avea de lămurit starea instalațiilor, costul repornirii și dacă vor cere includerea centralei într-un program național de rezervă."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre decizia CCR și CET Govora",
-          "url": "https://seintamplainvalcea.ro/2026/12/16/ccr-deschide-calea-revenirii-la-carbune-din-ratiuni-de-securitate-nationala-la-valcea-mai-are-cet-govora-o-sansa/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000048,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-17T10:09:29+02:00",
-      "image_cautat": "2026-12-17"
-    },
-    {
-      "id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Călimănești: lucrări la rețele de apă, trotuare și o creșă cu șapte grupe",
-      "dek": "Primarul Florinel Constantinescu a prezentat trei investiții în derulare în stațiune: utilități, trotuare în Seaca și o creșă pe strada Serei.",
-      "paragraphs": [
-        "Primarul orașului Călimănești, Florinel Constantinescu, a prezentat, potrivit Se întâmplă în Vâlcea, situația a trei investiții aflate în derulare: rețelele de apă și canalizare, trotuarele din Seaca și o creșă pe strada Serei.",
-        "La rețelele de apă și canalizare, lucrările au ajuns la limita de sud a stațiunii, la granița cu comuna Bujoreni. Potrivit primarului, proiectul vizează extinderea și reabilitarea rețelelor în toate localitățile componente ale orașului.",
-        "Trotuarele sunt extinse și modernizate pe toată lungimea localității Seaca. Obiectivul proiectului este îmbunătățirea condițiilor de circulație pentru pietoni.",
-        "Pe strada Serei se construiește o creșă cu o suprafață construită de 1.765,82 metri pătrați, pentru șapte grupe de copii. Clădirea va avea camere de joacă, dormitoare, spălătorie, bucătărie, sală multifuncțională, cabinet medical și spații administrative."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 16 decembrie despre investițiile din Călimănești",
-          "url": "https://seintamplainvalcea.ro/2026/12/16/foto-trei-investitii-in-derulare-la-calimanesti-retele-de-apa-si-canalizare-trotuare-si-o-cresa-cu-sapte-grupe/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000047,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-16T16:31:16+02:00",
-      "image_caption": "Foto de context: Călimănești, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -3459,75 +2392,6 @@
       "image_cautat": "2026-12-16"
     },
     {
-      "id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Slătioara: program de sărbători cu premieri și baluri, 17 decembrie – 1 ianuarie",
-      "dek": "Primăria Slătioara a anunțat evenimentele de iarnă: vizita lui Moș Crăciun, premierea elevilor, tinerilor și familiilor și trei baluri.",
-      "paragraphs": [
-        "Primăria comunei Slătioara a pregătit un program de evenimente dedicate sărbătorilor de iarnă, potrivit Se întâmplă în Vâlcea. Primele au loc pe 17 decembrie, de la 9:00, când Moș Crăciun îi vizitează pe copiii Grădiniței Slătioara.",
-        "Pe 18 decembrie, la Casa de Cultură, elevii claselor I-VIII susțin un program artistic și primesc cadouri. Tot atunci sunt premiați tinerii care au împlinit 18 ani în acest an, elevii cu primele trei medii la Evaluarea Națională 2026 și un elev cu rezultate deosebite la concursurile județene.",
-        "Pe 21 decembrie, de la 9:00, la sediul primăriei sunt premiate cuplurile căsătorite în 2026 și familiile cu copii născuți în acest an. De la 10:00 sunt sărbătorite cuplurile care au împlinit 50 de ani de căsătorie.",
-        "Primăria a programat și trei baluri, toate de la 19:00: pe 25 decembrie la Căminul Cultural Mogești, pe 26 decembrie la Căminul Cultural Rugetu și pe 1 ianuarie 2027, tot la Mogești."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 15 decembrie despre programul sărbătorilor de iarnă la Slătioara",
-          "url": "https://seintamplainvalcea.ro/2026/12/15/primaria-slatioara-a-pregatit-programul-sarbatorilor-de-iarna-copiii-tinerii-si-familiile-din-comuna-vor-fi-premiati/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-slatioara-programul-sarbatorilor-de-iarna-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000044,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/slatioara-programul-sarbatorilor-de-iarna-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-16T07:58:07+02:00",
-      "image_caption": "Foto de context: Slătioara, 2010; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Gorunesti_large_church_1.jpg",
-      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Oteșani: o mașină s-a răsturnat într-un accident în zona primăriei",
-      "dek": "Două autoturisme au fost implicate într-un accident în zona primăriei din comuna Oteșani. Potrivit primelor informații, nu au fost sesizate victime.",
-      "paragraphs": [
-        "Un accident rutier s-a produs pe 15 decembrie în comuna Oteșani, în zona primăriei. Două autoturisme au fost implicate, iar unul s-a răsturnat în urma impactului, potrivit Se întâmplă în Vâlcea.",
-        "Din primele informații, nu au fost sesizate victime. O persoană a avut nevoie de îngrijiri medicale la fața locului și a refuzat ulterior transportul la spital.",
-        "La fața locului a intervenit un echipaj al Secției 7 Poliție Rurală Măldărești, care a făcut verificările și a asigurat fluidizarea traficului.",
-        "Polițiștii au început cercetări pentru a stabili circumstanțele accidentului. Potrivit aceleiași surse, conducătorii auto implicați vor fi testați pentru consum de alcool sau substanțe interzise, conform procedurii. Cauza accidentului nu a fost precizată."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul despre accidentul din Otesani",
-          "url": "https://seintamplainvalcea.ro/2026/12/15/accident-rutier-in-zona-primariei-din-otesani-o-masina-s-a-rasturnat/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000043,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/otesani-accident-rutier-masina-rasturnata-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-16T07:58:07+02:00",
-      "image_cautat": "2026-12-16"
-    },
-    {
       "id": "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
       "section": "MOBILITATE",
       "headline": "Transalpina: Vâlcea și Alba au verificat împreună drumul Obârșia Lotrului – Curpăt",
@@ -3556,35 +2420,6 @@
       "archive_status": "archived",
       "published": "2026-12-16T07:57:23+02:00",
       "image_cautat": "2026-12-16"
-    },
-    {
-      "id": "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Vâlcea: amenzi de 62.200 de lei după controalele DSVSA din 7–11 decembrie",
-      "dek": "Inspectorii DSVSA au verificat 102 operatori economici și acțiuni de control înaintea sărbătorilor. Au aplicat 11 amenzi și au reținut 38,5 kg de carne și lactate.",
-      "paragraphs": [
-        "Inspectorii Direcției Sanitare Veterinare și pentru Siguranța Alimentelor (DSVSA) Vâlcea au aplicat 11 amenzi, în valoare totală de 62.200 de lei, și nouă avertismente, în urma controalelor din 7–11 decembrie, potrivit datelor DSVSA preluate de Se întâmplă în Vâlcea.",
-        "Au fost reținute 38,5 kilograme de carne, preparate din carne și produse lactate, în valoare de 670 de lei. Produsele au fost trimise către unități de neutralizare. Printre nereguli se numără alimente depozitate necorespunzător, deficiențe de igienă, etichete care nu respectă normele și spații întreținute necorespunzător.",
-        "Verificările au vizat 102 operatori economici și acțiuni de control. Printre unitățile inspectate se numără 33 de restaurante și alte unități de alimentație publică, 29 de supermarketuri, 27 de magazine alimentare, șase măcelării, două carmangerii și o pescărie. Inspectorii au ajuns și în unități de procesare a cărnii și laptelui.",
-        "În aceeași perioadă, împreună cu polițiștii, reprezentanții DSVSA au verificat nouă mijloace de transport, inclusiv respectarea restricțiilor din zonele cu focare de pestă porcină africană. Într-un abator de carne roșie au fost făcute 1.668 de examene pentru Trichinella, iar 51 de probe de la bovine au fost trimise la laborator pentru encefalopatia spongiformă bovină."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — Carne și lactate retrase de la comercializare în Vâlcea. Amenzi de 62.200 de lei înaintea sărbătorilor",
-          "url": "https://seintamplainvalcea.ro/2026/12/15/carne-si-lactate-retrase-de-la-comercializare-in-valcea-amenzi-de-62-200-de-lei-inaintea-sarbatorilor/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000041,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/valcea-dsvsa-controale-amenzi-alimente-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-15T19:58:06+02:00",
-      "image_cautat": "2026-12-15"
     },
     {
       "id": "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
@@ -3696,45 +2531,6 @@
       "image_cautat": "2026-12-15"
     },
     {
-      "id": "sirineasa-taxe-impozite-2027-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Șirineasa: primarul propune ca taxele locale să rămână în 2027 la nivelul din 2026",
-      "dek": "Primarul comunei Șirineasa spune că taxele și impozitele nu vor crește în 2027, dacă Guvernul nu impune majorări. Propunerea ajunge la vot în Consiliul Local în decembrie.",
-      "paragraphs": [
-        "Locuitorii comunei Șirineasa nu vor plăti taxe și impozite locale mai mari în 2027, spune primarul Ion Bebe Streinu, potrivit Se întâmplă în Vâlcea. El a decis să propună păstrarea obligațiilor fiscale la nivelul din 2026.",
-        "Primarul va supune propunerea aprobării Consiliului Local în ședința din această lună. Până la vot, anunțul exprimă poziția administrației locale.",
-        "Ion Bebe Streinu a precizat că o eventuală ordonanță a Guvernului care ar impune majorări ar schimba situația, pentru că administrația trebuie să respecte legea. El a spus că nu crede într-o astfel de ordonanță."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre taxele și impozitele din Șirineasa",
-          "url": "https://seintamplainvalcea.ro/2026/12/14/primarul-din-sirineasa-anunta-ca-taxele-si-impozitele-locale-nu-vor-creste-in-2027/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-sirineasa-taxe-impozite-2027-decembrie-2026.jpg",
-      "editorial_product": "PE SCURT",
-      "priority": 2000037,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/sirineasa-taxe-impozite-2027-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-15T15:46:34+02:00",
-      "image_caption": "Foto de context: Șirineasa, 2009; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halta%20Sirineasa.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halta%20Sirineasa.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Halta_Sirineasa.jpg",
-      "image_credit": "Myself / Wikimedia Commons, CC0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "sirineasa-taxe-impozite-2027-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
       "section": "BANI PUBLICI",
       "headline": "Râmnicu Vâlcea primește alte 10 milioane de lei pentru termoficare",
@@ -3773,36 +2569,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
-      "section": "SĂNĂTATE",
-      "headline": "SJU Vâlcea: secțiile de Obstetrică-Ginecologie au primit un turn laparoscopic 3D – 4K",
-      "dek": "Potrivit spitalului și Consiliului Județean, echipamentul permite operații minim invazive cu imagine 4K și vedere tridimensională. A fost cumpărat printr-un program al Ministerului Sănătății.",
-      "paragraphs": [
-        "Secțiile de Obstetrică-Ginecologie ale Spitalului Județean de Urgență Vâlcea au fost dotate cu un turn laparoscopic 3D – 4K, potrivit Se întâmplă în Vâlcea. Echipamentul permite intervenții chirurgicale minim invazive, cu vizibilitate mai bună asupra structurilor anatomice.",
-        "Aparatura a fost achiziționată printr-un program derulat de Ministerul Sănătății, cu sprijinul Consiliului Județean Vâlcea. Sistemul oferă imagini 4K și vedere tridimensională, ceea ce, potrivit sursei, poate reduce timpul operator și poate ajuta la o recuperare mai ușoară a pacientelor.",
-        "Dr. Mihaela Rădulescu, medic șef al Secției Obstetrică-Ginecologie II, a spus că echipamentul va fi folosit în probleme de sterilitate, pentru verificarea permeabilității trompelor și a eventualelor malformații uterine. Va fi folosit și în cazuri complexe, precum fibroame uterine sau chisturi ovariene.",
-        "Dr. Ovidiu Cărbunaru, medic șef de secție la OG I, a declarat că tehnologia ajută la scurtarea timpilor operatori și la creșterea siguranței pacientului. Președintele Consiliului Județean Vâlcea, Constantin Rădulescu, a spus că investițiile în sănătate sunt o prioritate pentru instituție.",
-        "Sursa nu precizează valoarea echipamentului. Președintele Consiliului Județean spune că secțiile l-au primit de curând."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie despre turnul laparoscopic de la SJU Vâlcea",
-          "url": "https://seintamplainvalcea.ro/2026/12/14/video-aparatura-medicala-de-ultima-generatie-la-sju-valcea-sectiile-de-obstetrica-ginecologie-au-primit-un-turn-laparoscopic-3d-4k/",
-          "tier": "T2"
-        }
-      ],
-      "image": null,
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000035,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-15T15:46:34+02:00",
-      "image_cautat": "2026-12-15"
-    },
-    {
       "id": "stanesti-incendiu-casa-decembrie-2026",
       "section": "URGENȚE",
       "headline": "Stănești: o casă și o anexă au ars într-un incendiu de noapte",
@@ -3837,45 +2603,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": false,
       "image_story_id": "stanesti-incendiu-casa-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "dragasani-viceprimar-ales-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Drăgășani: Lucian Borța a fost ales viceprimar de Consiliul Local",
-      "dek": "Consiliul Local Drăgășani l-a ales pe Lucian Borța în funcția de viceprimar, cu 14 voturi favorabile din 17 consilieri.",
-      "paragraphs": [
-        "Lucian Borța, liderul PSD Drăgășani, a fost ales luni, 14 decembrie, viceprimar al municipiului Drăgășani. Consiliul Local a votat pentru el cu 14 voturi favorabile din totalul de 17 consilieri locali, potrivit Se întâmplă în Vâlcea.",
-        "Borța preia funcția după demisia fostului viceprimar, Ștefan Nedelcu, reprezentant al AUR, care a renunțat recent la această poziție.",
-        "Potrivit sursei, noul viceprimar a susținut atragerea de investitori. Una dintre inițiativele recente a fost vizita unei delegații de oameni de afaceri din China, cu care au fost purtate discuții despre posibile investiții în municipiu. Eventualele investiții depind de negocierile și deciziile care urmează."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 14 decembrie 2026",
-          "url": "https://seintamplainvalcea.ro/2026/12/14/lucian-borta-este-noul-viceprimar-al-municipiului-dragasani/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-dragasani-viceprimar-ales-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000033,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/dragasani-viceprimar-ales-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-15T15:45:52+02:00",
-      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
-      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "dragasani-viceprimar-ales-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -3943,125 +2670,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": false,
       "image_story_id": "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "galicea-impozite-locale-2027-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Galicea: primarul spune că impozitele locale nu cresc în 2027",
-      "dek": "Primarul comunei Galicea a transmis că impozitele locale nu vor crește anul viitor și le-a cerut celor care răspândesc „minciuni” să se abțină.",
-      "paragraphs": [
-        "Primarul Alexandru Florin Mărăcine a transmis că impozitele locale din comuna Galicea nu vor crește în 2027, potrivit Se întâmplă în Vâlcea. El spune că a vrut să clarifice subiectul după ce în comună ar fi început să circule zvonuri.",
-        "„Impozitele în com. Galicea, NU vor crește, anul viitor! Rog «binevoitorii», care lansează tot felul de minciuni (...) prin baruri și pe la orice colț de stradă, să se abțină măcar în perioada postului Crăciunului!”, a transmis primarul, citat de publicație.",
-        "Publicația amintește că Guvernul a adoptat o ordonanță de urgență care prevede indexarea unor taxe și impozite locale cu rata inflației, de 7,3%, începând din 2027. Nivelul impozitelor din Galicea pentru 2027 se stabilește prin hotărâre a consiliului local, care nu apare încă în sursă."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre declarația primarului din Galicea",
-          "url": "https://seintamplainvalcea.ro/2026/12/13/primarul-din-galicea-impozitele-nu-vor-creste-anul-viitor-apel-catre-cei-care-raspandesc-zvonuri-in-comuna-inainte-de-sarbatori/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-galicea-impozite-locale-2027-decembrie-2026.jpg",
-      "editorial_product": "PE SCURT",
-      "priority": 2000030,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/galicea-impozite-locale-2027-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-14T14:37:28+02:00",
-      "image_caption": "Foto de context: Galicea, 2019; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Galicea_2019.jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "galicea-impozite-locale-2027-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "pietrari-explozie-incendiu-rulota-decembrie-2026",
-      "section": "URGENȚE",
-      "headline": "Pietrari: explozie și incendiu la o rulotă, un bărbat a ajuns la spital",
-      "dek": "Un bărbat a suferit arsuri la mâini și picioare după ce o rulotă a luat foc noaptea trecută, la Pietrari. Pompierii indică drept cauză probabilă explozia unei butelii.",
-      "paragraphs": [
-        "O rulotă a ars în cursul nopții în localitatea Pietrari, potrivit Se întâmplă în Vâlcea. Un bărbat a suferit arsuri la membrele superioare și inferioare și a fost transportat la spital.",
-        "Alarma s-a dat în jurul orei 4:06. Au intervenit pompierii militari de la Punctul de Lucru Bunești, cu o autospecială de stingere cu apă și spumă și o ambulanță SMURD.",
-        "La sosirea salvatorilor, rulota ardea generalizat. Un bărbat se autoevacuase, a primit îngrijiri medicale și a fost dus cu ambulanța SMURD la Unitatea de Primiri Urgențe Vâlcea.",
-        "Pompierii au localizat rapid incendiul și l-au lichidat în limitele găsite. Flăcările au distrus rulota, de aproximativ 12 metri pătrați, precum și unelte de mână, electrocasnice și mobilier.",
-        "Pompierii spun că, cel mai probabil, incendiul a pornit de la explozia unei butelii aflate în interiorul rulotei."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 13 decembrie despre explozia și incendiul de la o rulotă din Pietrari",
-          "url": "https://seintamplainvalcea.ro/2026/12/13/foto-video-explozie-urmata-de-incendiu-la-o-rulota-din-pietrari-un-barbat-a-suferit-arsuri-la-maini-si-picioare/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-pietrari-explozie-incendiu-rulota-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000029,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/pietrari-explozie-incendiu-rulota-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-14T14:35:53+02:00",
-      "image_caption": "Foto de context: Pietrari, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Conac_boieresc_-_Pietrari,_V%C3%A2lcea.jpg",
-      "image_credit": "Crina-Steliana / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "pietrari-explozie-incendiu-rulota-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "vladesti-incendiu-locuinta-decembrie-2026",
-      "section": "URGENȚE",
-      "headline": "Vlădești: incendiu la o locuință, fără victime, noaptea trecută",
-      "dek": "Pompierii au intervenit în jurul orei 23:57 la o casă de 70 de metri pătrați, cuprinsă de flăcări. Nu au fost înregistrate victime.",
-      "paragraphs": [
-        "Un incendiu a izbucnit noaptea trecută la o locuință din Vlădești. Pompierii militari au fost alertați în jurul orei 23:57 și au intervenit pentru stingerea flăcărilor, potrivit Se întâmplă în Vâlcea.",
-        "La fața locului au ajuns echipaje ale Detașamentului de Pompieri Râmnicu Vâlcea, cu trei autospeciale de stingere cu apă și spumă. La sosire, incendiul se manifesta generalizat la întreaga locuință, de aproximativ 70 de metri pătrați.",
-        "Pompierii au localizat incendiul într-un timp scurt și apoi l-au lichidat. Nu au fost înregistrate victime. Potrivit primelor cercetări, citate de sursă, cauza probabilă ar fi un coș de fum deteriorat."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 12 decembrie despre incendiul de la Vlădești",
-          "url": "https://seintamplainvalcea.ro/2026/12/12/video-incendiu-puternic-la-o-locuinta-din-vladesti-casa-a-fost-cuprinsa-de-flacari-in-totalitate/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-vladesti-incendiu-locuinta-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000028,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/vladesti-incendiu-locuinta-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-13T10:07:48+02:00",
-      "image_caption": "Foto de context: Lădești, 2010; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20Cerna%20river%20view.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20Cerna%20river%20view.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_Cerna_river_view.jpg",
-      "image_credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "vladesti-incendiu-locuinta-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -4149,46 +2757,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
-      "section": "EVENIMENTE",
-      "headline": "Râmnicu Vâlcea: Cupa „I.G. Duca” la tenis de masă, pe 27 decembrie",
-      "dek": "Competiția are loc duminică, 27 decembrie, de la 9:00, la sala de sport din Ostroveni. Sunt categorii pentru adulți și pentru copii între 9 și 15 ani.",
-      "paragraphs": [
-        "Filiala PNL Vâlcea organizează a XVI-a ediție a Cupei „I.G. Duca” la tenis de masă. Competiția are loc duminică, 27 decembrie, de la 9:00, la sala de sport a Primăriei din cartierul Ostroveni, Râmnicu Vâlcea. Sala este fostul punct termic de pe Aleea Panseluțelor, în spatele blocurilor S, potrivit sursei.",
-        "La categoria adulți se pot înscrie persoane între 16 și 80 de ani, iar întrecerile încep la 9:00. Cei care au depășit această vârstă pot participa doar cu aviz medical. Copiii între 9 și 15 ani au categoria lor, iar meciurile încep la 11:00.",
-        "Organizatorii spun că au pregătit pentru câștigători premii în bani, medalii, diplome și cărți.",
-        "Înscrierile se fac telefonic, la numerele 0772 252 673 și 0746 018 990. Participanții trebuie să transmită numele și prenumele, categoria de concurs, vârsta și numărul de telefon."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre Cupa „I.G. Duca” la tenis de masă",
-          "url": "https://seintamplainvalcea.ro/2026/12/11/pnl-valcea-organizeaza-cea-de-a-xvi-a-editie-a-cupei-i-g-duca-la-tenis-de-masa-competitia-va-avea-loc-pe-27-decembrie/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026.jpg",
-      "editorial_product": "WEEKEND CLAR",
-      "priority": 2000025,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-13T10:07:48+02:00",
-      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
-      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026",
       "section": "UTIL",
       "headline": "Perișani și Mlăceni: Apavil depune documentația pentru autorizarea rețelei de apă",
@@ -4254,46 +2822,6 @@
       "archive_status": "archived",
       "published": "2026-12-13T10:07:48+02:00",
       "image_cautat": "2026-12-13"
-    },
-    {
-      "id": "dragasani-viceprimar-demisie-decembrie-2026",
-      "section": "ADMINISTRAȚIE",
-      "headline": "Drăgășani: viceprimarul Ștefan Nedelcu a demisionat din funcție",
-      "dek": "Funcția de viceprimar ar urma să treacă la PSD, potrivit înțelegerii cu AUR. Consiliul Local Drăgășani are ședință pe 14 decembrie.",
-      "paragraphs": [
-        "Viceprimarul municipiului Drăgășani, Ștefan Nedelcu (AUR), și-a dat demisia din funcție zilele trecute, potrivit Se întâmplă în Vâlcea. Demisia vine după încheierea perioadei de doi ani stabilite printr-o înțelegere între PSD și AUR.",
-        "Acordul a fost încheiat în martie 2025, după patru ședințe ale Consiliului Local în care aleșii nu au reușit să desemneze un viceprimar. PSD și AUR au convenit să împartă funcția, câte doi ani fiecare. Primii doi ani au revenit AUR.",
-        "Potrivit sursei, funcția urmează să fie preluată de PSD, cel mai probabil prin Lucian Borța. Schimbarea nu este automată: noul viceprimar trebuie ales prin votul consilierilor locali.",
-        "Următoarea ședință a Consiliului Local Drăgășani a fost convocată pentru 14 decembrie. Atunci se va vedea dacă înțelegerea va fi respectată și cine va fi propunerea PSD."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — „Viceprimarul municipiului Drăgășani a demisionat. Cine-i va lua locul lui Ștefan Nedelcu?”, 11 decembrie",
-          "url": "https://seintamplainvalcea.ro/2026/12/11/viceprimarul-municipiului-dragasani-a-demisionat-cine-i-va-lua-locul-lui-stefan-nedelcu/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-dragasani-viceprimar-demisie-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000022,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/dragasani-viceprimar-demisie-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-13T10:07:48+02:00",
-      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
-      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "dragasani-viceprimar-demisie-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
     },
     {
       "id": "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
@@ -4365,166 +2893,6 @@
       "image_asset_role": "site_visual"
     },
     {
-      "id": "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Râmnicu Vâlcea: pompierii caută persoane fără adăpost pe timp de ger",
-      "dek": "ISU Vâlcea a făcut nouă misiuni de recunoaștere în cinci localități și nu a găsit pe nimeni. Un ziar local arată o locuință improvizată în zona Pieței Nord.",
-      "paragraphs": [
-        "Echipajele ISU Vâlcea caută și identifică persoane fără adăpost de când a început frigul, pentru a preveni situațiile în care acestea ar ajunge în pericol din cauza temperaturilor scăzute. Potrivit Se întâmplă în Vâlcea, pompierii au făcut în ultimele zile nouă misiuni de recunoaștere în Râmnicu Vâlcea, Drăgășani, Mihăești, Bunești și Brezoi.",
-        "Potrivit informațiilor citate de publicație, în urma acestor acțiuni nu a fost identificată nicio persoană fără adăpost.",
-        "Publicația spune că, în dimineața de 11 decembrie, a fotografiat în zona Pieței Nord din Râmnicu Vâlcea un loc de dormit amenajat lângă o ghenă de gunoi, din cartoane, pături și materiale textile. Autorul textului scrie că a văzut acolo, în fiecare dimineață, oameni care ies din culcușuri improvizate, și se întreabă unde și cum sunt făcute căutările.",
-        "Articolul nu precizează ce zone au verificat pompierii și nu include un răspuns al ISU Vâlcea sau al altei autorități. Informațiile despre misiuni nu provin dintr-un comunicat oficial pe care să îl fi consultat redacția, așa că provin doar din relatarea publicației."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre persoanele fără adăpost",
-          "url": "https://seintamplainvalcea.ro/2026/12/11/foto-oamenii-strazii-invizibili-pentru-autoritati-in-ramnicu-valcea-noptile-geroase-ii-gasesc-tot-pe-strada/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000019,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-12T11:58:13+02:00",
-      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
-      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-      "section": "COMUNITATE",
-      "headline": "Râmnicu Vâlcea: Caravana Colindelor ajunge marți la Catedrala Ostroveni",
-      "dek": "Marți, 15 decembrie, de la 16:00, în parcarea Catedralei din Ostroveni are loc un spectacol de colinde. Se strâng daruri pentru familii defavorizate.",
-      "paragraphs": [
-        "Caravana Colindelor „România Dăruiește” ajunge marți, 15 decembrie, la Râmnicu Vâlcea. Este o campanie caritabilă națională, dedicată sprijinirii familiilor aflate în nevoie prin donații, potrivit Se întâmplă în Vâlcea.",
-        "De la 16:00, în parcarea de la Catedrala din Ostroveni, are loc un spectacol de colinde tradiționale românești. Râmnicu Vâlcea este una dintre cele 12 opriri ale traseului, alături de Timișoara, Arad, Oradea, Cluj-Napoca, Pitești și București.",
-        "Între 16:00 și 21:00, cei care vor să doneze pot aduce haine și jucării, în stare cât mai bună, și alimente neperisabile. Darurile se ambalează, iar prin colaborare cu organizații neguvernamentale din oraș vor ajunge la familii defavorizate din Vâlcea.",
-        "Campania își propune să ajute peste 10.000 de români de sărbători. Mai multe detalii sunt pe site-ul romaniaestitu.ro, potrivit sursei."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre Caravana Colindelor „România Dăruiește”",
-          "url": "https://seintamplainvalcea.ro/2026/12/11/ramnicu-valcea-se-alatura-campaniei-nationale-romania-daruieste-caravana-colindelor-vine-in-parcarea-de-langa-catedrala-ostroveni/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026.jpg",
-      "editorial_product": "CE URMEAZĂ",
-      "priority": 2000018,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-12T11:58:13+02:00",
-      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
-      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Drăgășani și Horezu: 7 amenzi de 19.000 de lei la controale în comerț",
-      "dek": "Polițiștii au verificat 12 operatori economici din Drăgășani și Horezu, pe 10 decembrie. Abaterile au vizat mai ales aparatele de marcat fiscale.",
-      "paragraphs": [
-        "Polițiștii Serviciului de Investigare a Criminalității Economice Vâlcea au verificat 12 operatori economici din Drăgășani și Horezu. Acțiunea a avut loc pe 10 decembrie, între 11:00 și 15:00, pentru prevenirea și combaterea evaziunii fiscale.",
-        "La controale a participat un reprezentant al Direcției Sanitare Veterinare și pentru Siguranța Alimentelor Vâlcea. Verificările au vizat comercianții de produse alimentare, cu accent pe obligațiile fiscale și pe normele sanitar-veterinare privind vânzarea cărnii și a produselor din carne.",
-        "Au fost aplicate șapte amenzi, în valoare totală de 19.000 de lei. Abaterile au vizat, în principal, nerespectarea obligației de a folosi aparate de marcat electronice fiscale.",
-        "IPJ Vâlcea transmite că polițiștii vor continua verificările și în perioada următoare. Informațiile sunt preluate din relatarea publicației Se întâmplă în Vâlcea, care citează comunicatul IPJ Vâlcea."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre controalele la comercianții din Drăgășani și Horezu",
-          "url": "https://seintamplainvalcea.ro/2026/12/11/controale-la-comerciantii-de-produse-alimentare-din-dragasani-si-horezu-amenzi-de-19-000-de-lei/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-dragasani-horezu-controale-comercianti-alimentare-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000017,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/dragasani-horezu-controale-comercianti-alimentare-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-12T11:58:13+02:00",
-      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
-      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "bujoreni-focuri-avertisment-dn7-decembrie-2026",
-      "section": "SIGURANȚĂ",
-      "headline": "Bujoreni: polițiștii au tras focuri de avertisment după o urmărire pe DN 7",
-      "dek": "IPJ Vâlcea spune că intervenția a pornit de la sesizarea unui furt de autoturism din Golești. Doi bărbați din Sălaj au fost imobilizați.",
-      "paragraphs": [
-        "Polițiștii au tras trei focuri de avertisment în plan vertical în timpul unei intervenții pe DN 7, la Bujoreni, potrivit IPJ Vâlcea, citat de Se întâmplă în Vâlcea.",
-        "Incidentul a început după o sesizare prin 112 despre un autoturism sustras din Golești, care se îndrepta spre Râmnicu Vâlcea. Șoferul nu a oprit la semnalul polițiștilor și a fost urmărit. În zona de nord a municipiului, mașina a intrat în coliziune cu un autocamion.",
-        "Cele două persoane din autoturism au încercat să fugă. Au fost imobilizate și identificate: doi bărbați de 28 și 30 de ani, ambii din județul Sălaj.",
-        "Potrivit IPJ Vâlcea, polițiștii continuă cercetările pentru stabilirea tuturor împrejurărilor și dispunerea măsurilor legale. Relatările inițiale ale unor martori vorbeau despre suspiciunea de deținere de droguri, dar nu există informații oficiale care să o confirme."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — articolul despre focurile de armă de pe DN 7, la Bujoreni (citează comunicatul IPJ Vâlcea)",
-          "url": "https://seintamplainvalcea.ro/2026/12/10/foto-video-focuri-de-arma-pe-dn-7-la-bujoreni-un-barbat-ar-fi-fost-prins-in-trafic-si-incatusat/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-bujoreni-focuri-avertisment-dn7-decembrie-2026.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000016,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/bujoreni-focuri-avertisment-dn7-decembrie-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-12T11:58:13+02:00",
-      "image_caption": "Foto de context: Bujoreni, 2026; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
-      "image_credit": "Roeland P. / Wikimedia Commons, CC0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "bujoreni-focuri-avertisment-dn7-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
       "id": "bujoreni-incendiu-autotren-dn7-decembrie-2026",
       "section": "URGENȚE",
       "headline": "ISU Vâlcea: 56 de misiuni în 48 de ore, între ele un incendiu pe DN7",
@@ -4568,19 +2936,19 @@
     {
       "id": "transalpina-voineasa-circulatie-iarna-decembrie-2026",
       "section": "MOBILITATE",
-      "headline": "Transalpina rămâne deschisă iarna între Obârșia Lotrului și Curpăt",
-      "dek": "Pe sectorul DN 67C dintre Obârșia Lotrului și Curpăt se poate circula iarna între 9:00 și 17:00, cu restricții de masă și viteză.",
+      "headline": "Transalpina: între Obârșia Lotrului și Curpăt se circulă iarna de la 9:00 la 17:00",
+      "dek": "Prefecții din Vâlcea și Alba au verificat drumul pe 15 decembrie și anunță mai multe echipaje de sărbători.",
       "paragraphs": [
-        "Un sector de aproape 20 de kilometri din Transalpina nu se mai închide complet iarna, potrivit Se întâmplă în Vâlcea. Este vorba despre DN 67C, între kilometrii 59+800 și 79+200, între Obârșia Lotrului și Curpăt. Drumul păstrează legătura rutieră dintre județele Vâlcea și Alba.",
-        "Circulația este permisă doar între 9:00 și 17:00. Între 17:00 și 9:00 accesul este interzis. Pot circula vehicule cu masa totală maximă autorizată de până la 3,5 tone, cu cel mult 30 km/h.",
-        "Măsura a fost convenită printr-un protocol între DRDP Craiova și DRDP Cluj, după discuțiile autorităților din Vâlcea cu Ministerul Transporturilor și CNAIR. Prefectul Mihai Oprea a declarat că menținerea tronsonului deschis, în condiții stricte de siguranță, este „un câștig real” pentru comunitățile locale și pentru turismul montan din județ.",
-        "Când sunt în vigoare avertizări meteo cod galben, portocaliu sau roșu de viscol și ninsori abundente, drumarii nu vor interveni pentru deszăpezire. Șoferii care vor să folosească traseul trebuie să verifice starea drumului înainte de plecare."
+        "Pe Transalpina se circulă iarna între 9:00 și 17:00, pe porțiunea dintre Obârșia Lotrului și Curpăt, anunță Prefectura Vâlcea. Este vorba despre DN 67C, de la kilometrul 59+800 la 79+200. Pe acest sector sunt limite de viteză și de tonaj.",
+        "Prefecții județelor Vâlcea și Alba au verificat drumul pe 15 decembrie, împreună cu poliția rutieră, drumarii, jandarmii și pompierii.",
+        "Cele două județe își vor coordona echipajele de poliție și jandarmerie, mai ales în weekenduri. De Crăciun și de Revelion vor fi mai multe echipaje, iar utilajele de deszăpezire rămân pregătite permanent.",
+        "Drumarii folosesc material antiderapant împotriva poleiului și supraveghează permanent sectorul, potrivit comunicatului."
       ],
       "sources": [
         {
-          "name": "Se întâmplă în Vâlcea — articolul din 11 decembrie despre circulația iarna pe Transalpina",
-          "url": "https://seintamplainvalcea.ro/2026/12/11/transalpina-nu-se-mai-inchide-complet-pe-timpul-iernii-ce-restrictii-vor-avea-soferii-pe-drumul-dintre-valcea-si-alba/",
-          "tier": "T2"
+          "name": "Prefectura Vâlcea — comunicatul din 15 decembrie, publicat de AGERPRES",
+          "url": "https://agerpres.ro/comunicate/2026/12/15/comunicat-de-presa---institutia-prefectului---judetul-valcea--1622765",
+          "tier": "T1"
         }
       ],
       "image": null,
@@ -4630,84 +2998,6 @@
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": false,
       "image_story_id": "parcul-capela-contract-executie-semnat-decembrie-2026",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "danicei-impozite-locale-neschimbate-2027",
-      "section": "BANI PUBLICI",
-      "headline": "Dănicei nu mărește impozitele locale în 2027",
-      "dek": "Consiliul Local a votat în unanimitate să păstreze nivelurile din 2026, fără indexare cu inflația.",
-      "paragraphs": [
-        "Consiliul Local Dănicei a aprobat joi, 10 decembrie, în unanimitate, proiectul primarului Dumitru Pirneci prin care impozitele și taxele locale rămân în 2027 la nivelul din 2026. Comuna renunță astfel la indexarea cu rata inflației.",
-        "Primăria spune că decizia vine din grija pentru situația economică a familiilor, într-o perioadă în care costurile cresc. Anunțul nu dă cifre despre impozitele actuale și nici cât ar fi pierdut bugetul local din indexare.",
-        "Primăria mai speră ca până la final de an să nu apară o lege care să oblige consiliile locale să crească taxele."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — 10 decembrie 2026 (comunicat al Primăriei Dănicei)",
-          "url": "https://seintamplainvalcea.ro/2026/12/10/primaria-danicei-pune-cetatenii-pe-primul-loc-impozitele-locale-raman-la-acelasi-nivel-si-in-2027/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-danicei-impozite-locale-neschimbate-2027.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000012,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/danicei-impozite-locale-neschimbate-2027/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-11T11:03:16+02:00",
-      "image_caption": "Foto de context: Dănicei, 2019; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Danicei-Valea_Scheiului_2019.jpg",
-      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "danicei-impozite-locale-neschimbate-2027",
-      "image_site_eligible": true,
-      "image_synthetic": false,
-      "image_asset_role": "site_visual"
-    },
-    {
-      "id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
-      "section": "UTIL",
-      "headline": "Consultații gratuite la ochi la Primăria Băile Olănești, luni și marți",
-      "dek": "Pe 14 și 15 decembrie, între 9 și 17, în sala de ședințe. Programările se fac la telefon.",
-      "paragraphs": [
-        "Primăria Băile Olănești găzduiește luni și marți, 14 și 15 decembrie, consultații oftalmologice gratuite, în campania națională „Ai grijă de ochii tăi”. Consultațiile au loc în sala de ședințe a primăriei, între orele 9 și 17.",
-        "Pot veni locuitorii orașului și oricine e interesat. Se oferă și peste 100 de rame de ochelari gratuite. La lentilele bifocale și progresive, o lentilă se plătește, iar a doua e gratuită; prețul nu a fost anunțat.",
-        "Informații și programări: 0747 342 205 sau 0743 576 893."
-      ],
-      "sources": [
-        {
-          "name": "Se întâmplă în Vâlcea — 10 decembrie 2026",
-          "url": "https://seintamplainvalcea.ro/2026/12/10/consultatii-oftalmologice-gratuite-la-primaria-baile-olanesti-in-14-si-15-decembrie/",
-          "tier": "T2"
-        }
-      ],
-      "image": "vc-baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie.jpg",
-      "editorial_product": "VÂLCEA AZI",
-      "priority": 2000011,
-      "canonical_source": "VÂLCEA CLAR",
-      "canonical_path": "/stiri/baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "archived",
-      "published": "2026-12-11T11:03:16+02:00",
-      "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
-      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
-      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
-      "image_credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
-      "image_rights_basis": "creative_commons",
-      "image_provenance_status": "VERIFIED",
-      "image_contextual_archive": true,
-      "image_story_id": "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
       "image_site_eligible": true,
       "image_synthetic": false,
       "image_asset_role": "site_visual"
@@ -5839,15 +4129,12 @@
       "source_priority": 94,
       "canonical_rank": 24,
       "headline": "Drăgășani: CT și radiologia sunt disponibile, dar programele publicate nu coincid",
-      "dek": "Trei informații publice despre programul imagisticii de la Spitalul Municipal „Costache Nicolescu” indică intervale diferite. Disponibilitatea CT și radiologiei este confirmată; înainte de deplasare, programul trebuie verificat direct la spital.",
+      "dek": "Două pagini ale Spitalului Municipal „Costache Nicolescu” dau ore diferite pentru radiologie. Înainte de drum, programul trebuie verificat direct la spital.",
       "paragraphs": [
-        "Site-ul oficial al Spitalului Municipal „Costache Nicolescu” Drăgășani confirmă servicii de radiologie și computer tomograf.",
-        "Înainte de deplasare, pacienții ar trebui să confirme direct la spital programul și numărul potrivit pentru serviciul de imagistică de care au nevoie.",
-        "Se întâmplă în Vâlcea relatează la 23 septembrie, atribuind informațiile reprezentanților spitalului, că un aparat RX și un computer tomograf au fost puse în funcțiune și indică radiologie 08:00–11:00 și CT 11:00–14:00.",
-        "Paginile publice consultate confirmă disponibilitatea imagisticii, dar afișează intervale orare și contacte de radiologie care nu coincid; cauza diferențelor nu poate fi stabilită din informațiile publice disponibile.",
-        "O clarificare sau modificare oficială a programului de radiologie ori CT este o actualizare materială și trebuie propagată pe aceeași poveste, fără duplicare.",
-        "Pagina oficială principală listează radiologia luni-vineri între 09:30–12:30 la 0371 470 483 și computerul tomograf între 11:00–17:00 la 0372 893 168.",
-        "Pagina oficială a Laboratorului de Radiologie afișează program ambulatoriu radiologie 09:30–17:00 și publică pentru programări 0371 470 409 la radiografie și 0372 893 168 la computer tomograf."
+        "Spitalul Municipal „Costache Nicolescu” din Drăgășani are radiologie și computer tomograf, arată site-ul oficial, dar două pagini ale lui dau ore și telefoane diferite.",
+        "Pagina principală listează radiologia de luni până vineri, între 9:30 și 12:30, la 0371 470 483, și computerul tomograf între 11:00 și 17:00, la 0372 893 168.",
+        "Pagina Laboratorului de Radiologie afișează pentru radiologie programul 9:30–17:00. Pentru programări indică 0371 470 409 la radiografie și 0372 893 168 la computer tomograf.",
+        "Înainte de deplasare, pacienții ar trebui să confirme la spital ora și numărul de telefon."
       ],
       "sources": [
         {
@@ -5857,10 +4144,6 @@
         {
           "name": "Spitalul Municipal Costache Nicolescu Drăgășani — Laborator Radiologie",
           "url": "https://www.smcnd.ro/laborator-radiologie/"
-        },
-        {
-          "name": "Se întâmplă în Vâlcea — 23.09.2026, informații atribuite reprezentanților spitalului",
-          "url": "https://seintamplainvalcea.ro/2026/09/23/foto-investitii-in-imagistica-medicala-la-spitalul-municipal-din-dragasani-rx-si-ct-disponibile-pentru-pacientii-din-zona/"
         }
       ],
       "published": "2026-09-24T18:19:29+03:00",
@@ -5959,34 +4242,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "calimanesti-restrictii-trotuare-20260922",
-      "section": "UTILITAR",
-      "priority": 999981,
-      "source_priority": 98,
-      "canonical_rank": 28,
-      "headline": "Restricții de circulație anunțate la Călimănești, pentru lucrări la trotuare",
-      "dek": "AS TRANS anunță restricții temporare de la 22 septembrie, pe un sector de 400 de metri. Informarea nu precizează durata lucrărilor sau o închidere integrală.",
-      "paragraphs": [
-        "AS TRANS anunță restricții temporare începând de marți, 22 septembrie, pe sectorul cuprins între kilometrii 190+650 și 191+050, în cadrul proiectului de modernizare și extindere a trotuarelor din Călimănești.",
-        "Anunțul, publicat luni în Ziarul de Vâlcea, indică avize ale DRDP Craiova și ale Poliției Rutiere Vâlcea. Sectorul menționat are o lungime de 400 de metri.",
-        "Informarea consultată nu precizează ora începerii, data încheierii sau modul concret în care va fi dirijată circulația. Nu anunță închiderea integrală a drumului. Pentru deplasările prin zonă, luați în calcul posibilitatea unor întârzieri și urmăriți semnalizarea temporară.",
-        "Informația disponibilă este anunțul constructorului. Situația efectivă din trafic nu a fost verificată la fața locului."
-      ],
-      "sources": [
-        {
-          "name": "anunțul AS TRANS publicat de Ziarul de Vâlcea, 21 septembrie",
-          "url": "https://ziaruldevalcea.ro/2026/09/anunt-public-restrictii-de-circulatie-in-orasul-calimanesti/"
-        }
-      ],
-      "published": "2026-09-22T17:50:46+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/calimanesti-restrictii-trotuare-20260922/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "valcea-somaj-august-2026",
       "section": "ECONOMIE",
       "priority": 999980,
@@ -6009,37 +4264,6 @@
       "image": null,
       "canonical_source": "CIVORA",
       "canonical_path": "/stiri/valcea-somaj-august-2026/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "tetoiu-otesani-incendii-20260921",
-      "section": "ACTUALITATE",
-      "priority": 999979,
-      "source_priority": 91,
-      "canonical_rank": 30,
-      "headline": "Două incendii de vegetație, zeci de hectare afectate",
-      "dek": "Relatările din 21 septembrie indică aproximativ 35–40 de hectare afectate la Tetoiu și circa 10 la Oteșani. Informațiile descriu situația raportată luni.",
-      "paragraphs": [
-        "La Tetoiu, incendiul de vegetație relatat luni, 21 septembrie, a afectat aproximativ 35–40 de hectare, potrivit actualizării publicate de Se întâmplă în Vâlcea. Sursa anunța că focul era localizat și că se lucra la lichidare.",
-        "În aceeași zi, publicația a relatat un alt incendiu, la Oteșani, cu aproximativ 10 hectare afectate. În ambele informări se preciza că nu erau victime sau gospodării afectate.",
-        "Acestea sunt informațiile publicate la 21 septembrie 2026. Sursele consultate nu confirmă încheierea ambelor intervenții. Relatările nu stabilesc existența unei alerte active la 22 septembrie 2026."
-      ],
-      "sources": [
-        {
-          "name": "Tetoiu",
-          "url": "https://seintamplainvalcea.ro/2026/09/21/foto-inca-un-incendiu-de-vegetatie-in-valcea-30-de-hectare-afectate-pana-acum/"
-        },
-        {
-          "name": "Oteșani",
-          "url": "https://seintamplainvalcea.ro/2026/09/21/interventie-a-pompierilor-intr-o-comuna-din-valcea-ard-peste-10-hectare/"
-        }
-      ],
-      "published": "2026-09-22T17:50:46+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/tetoiu-otesani-incendii-20260921/",
       "archive_only": true,
       "active_now": false,
       "archive_status": "published_archive"
@@ -7538,23 +5762,16 @@
       "priority": 999932,
       "source_priority": 100,
       "canonical_rank": 78,
-      "headline": "Cântecele Oltului 2026: jurizarea, premierea și gala închid festivalul pe 23 august la Călimănești",
-      "dek": "Ultima zi a ediției a 58-a a Festivalului Național de Folclor «Cântecele Oltului» include reunirea juriului, festivitatea de premiere, spectacolul de gală și recitalul Aurora și Săndel Mihai.",
+      "headline": "Cântecele Oltului 2026: cine organizează la Călimănești ediția a 58-a a festivalului",
+      "dek": "Consiliul Local Călimănești a aprobat pe 31 iulie protocolul de cooperare pentru Festivalul Național de Folclor „Cântecele Oltului”.",
       "paragraphs": [
-        "PROGRAMUL DIN 23 AUGUST. Festivalul Național de Folclor «Cântecele Oltului» ajunge la ultima zi a ediției a 58-a. Programul public anunță reunirea juriului, animație stradală, festivitatea de premiere și spectacolul de gală al ansamblurilor participante, iar finalul ediției include un recital folcloric susținut de Aurora și Săndel Mihai.",
-        "CE S-A ÎNTÂMPLAT ÎNAINTEA FINALEI. Pe 22 august, programul central a inclus parada portului popular, festivitatea de deschidere și spectacolul-concurs al ansamblurilor participante. Ziua de 23 august mută accentul pe jurizare, premiere și gala de închidere.",
-        "CINE PARTICIPĂ. În program sunt anunțate ansambluri din județe traversate sau legate cultural de bazinul Oltului, între care Harghita, Covasna, Brașov, Sibiu, Olt, Teleorman și Vâlcea. Formula festivalului pune în aceeași competiție costume, repertorii, dansuri și tradiții regionale diferite.",
-        "ORGANIZAREA ESTE OFICIALĂ. Consiliul Local Călimănești a adoptat HCL nr. 70 din 31 iulie 2026 pentru încheierea protocoalelor de cooperare necesare organizării ediției a 58-a. Documentația municipală indică participarea Orașului Călimănești, a Județului Vâlcea și a Centrului Județean pentru Conservarea și Promovarea Culturii Tradiționale Vâlcea în structura de organizare.",
-        "PENTRU PUBLIC. Reperul zilei de 23 august este programul de final al festivalului — jurizare, premiere, gală și recital. VÂLCEA CLAR va actualiza materialul dacă organizatorii comunică modificări de program și nu va publica numele laureaților înaintea unei confirmări verificabile."
+        "Consiliul Local Călimănești a adoptat, pe 31 iulie 2026, HCL nr. 70 pentru încheierea protocolului de cooperare necesar organizării ediției a 58-a a Festivalului Național de Folclor „Cântecele Oltului”.",
+        "Documentația municipală indică participarea Orașului Călimănești, a Județului Vâlcea și a Centrului Județean pentru Conservarea și Promovarea Culturii Tradiționale Vâlcea la organizare."
       ],
       "sources": [
         {
           "name": "Primăria Călimănești — HCL nr. 70/31.07.2026 privind organizarea Festivalului «Cântecele Oltului», ediția a 58-a",
           "url": "https://primaria-calimanesti.ro/consiliul-local/hotarari-adoptate/22106-hcl-nr-70-31-07-2026-privind-incheierea-unui-protocol-de-cooperare-in-vederea-organizarii-festivalului-national-de-folclor-cantecele-oltului-editia-a-58-a.html"
-        },
-        {
-          "name": "Se întâmplă în Vâlcea — programul ediției 58 «Cântecele Oltului»",
-          "url": "https://seintamplainvalcea.ro/2026/08/11/cantecele-oltului-revine-la-calimanesti-trei-zile-de-folclor-tarafuri-si-spectacole-pe-scena-festivalului/"
         }
       ],
       "published": "2026-08-22T23:47:53+03:00",
@@ -7776,53 +5993,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "gutau-mocanu-stefania-uta-cetatean-onoare-20260820",
-      "section": "ADMINISTRAȚIE",
-      "priority": 999927,
-      "source_priority": 96,
-      "canonical_rank": 82,
-      "headline": "Gutău și Mocanu se contrează după aurul mondial al Ștefaniei Uță. Miza: titlul de Cetățean de Onoare",
-      "dek": "Propunerea consilierului local Vicențiu Mocanu ca Ștefania Uță să primească titlul de Cetățean de Onoare al Râmnicului a declanșat un schimb de replici cu primarul Mircia Gutău. Regulamentul local arată că un consilier poate formula individual o asemenea propunere.",
-      "paragraphs": [
-        "DE LA AUR MONDIAL LA DISPUTĂ POLITICĂ. Alexandra Ștefania Uță a câștigat la 9 august 2026 finala de 400 metri garduri la Campionatele Mondiale U20 de la Eugene, Oregon, cu 55,33 secunde, record personal. La câteva zile după performanță, consilierul local AUR Vicențiu Mocanu a propus public ca sportiva să primească titlul de Cetățean de Onoare al municipiului Râmnicu Vâlcea.",
-        "CE A SPUS GUTĂU. Criterii.ro a reprodus reacția primarului Mircia Gutău, care l-a acuzat pe Mocanu că se lipește politic de succesul sportivei și a invocat competiția internă din partidul acestuia. În aceeași poziție, Gutău a susținut că inițiativa ar trebui lăsată clubului sportiv din care face parte atleta și, eventual, formulată după acumularea mai multor rezultate de excepție.",
-        "REPLICA LUI MOCANU. Tot Criterii.ro a publicat răspunsul consilierului, care i-a reproșat primarului un dublu standard: în formularea lui Mocanu, recunoașterea unei valori este tratată ca legitimă atunci când inițiativa aparține administrației și ca electorală atunci când vine din partea unui adversar politic. Schimbul de replici a mutat rapid discuția de la performanța sportivă la rivalitatea politică locală.",
-        "CE SPUNE REGULAMENTUL. Regulamentul privind conferirea titlului de Cetățean de Onoare al municipiului Râmnicu Vâlcea, republicat prin HCL 148/2010, spune explicit la art. 3 că propunerea poate fi făcută de primar, de consilierii municipali în grup sau individual, de instituții ori organizații neguvernamentale cu activitate în municipiu sau de persoane fizice. Procedural, așadar, un consilier local are dreptul să formuleze o asemenea propunere.",
-        "CE NU ESTE ÎNCĂ DECIS. Existența unei propuneri publice nu înseamnă acordarea titlului. Pentru promovarea formală sunt necesare propunerea, expunerea de motive a primarului, raportul compartimentului de specialitate și un proiect de hotărâre, iar titlul se conferă prin hotărâre a Consiliului Local. VÂLCEA CLAR nu a identificat până la această publicare un proiect de hotărâre adoptat pentru Ștefania Uță.",
-        "PERFORMANȚA CARE A GENERAT DISCUȚIA. World Athletics o consemnează pe Alexandra Ștefania Uță drept campioană mondială U20 la 400 m garduri, cu 55,33 secunde în finala din 9 august 2026. Profilul oficial al sportivei indică și titlul european U20, ceea ce confirmă că disputa pornește de la o performanță sportivă de prim rang, nu de la o distincție simbolică inventată de actorii politici locali.",
-        "UN LUCRU TREBUIE SEPARAT. Gutău poate critica momentul sau motivația politică a inițiativei, iar Mocanu poate contesta această interpretare. Faptul verificabil este însă că regulamentul nu rezervă inițiativa primarului sau clubului sportiv. Următorul prag concret este apariția unui proiect oficial și votul din Consiliul Local; până atunci, avem o campioană mondială și un schimb public de replici între doi actori politici locali."
-      ],
-      "sources": [
-        {
-          "name": "World Athletics — finala 400 m garduri feminin, Campionatele Mondiale U20 2026",
-          "url": "https://worldathletics.org/en/competitions/world-athletics-u20-championships/oregon26/results/women/400-metres-hurdles/final/result"
-        },
-        {
-          "name": "World Athletics — profil Alexandra Ștefania Uță",
-          "url": "https://worldathletics.org/athletes/romania/alexandra-stefania-uta-14969059"
-        },
-        {
-          "name": "HCL Râmnicu Vâlcea nr. 148/2010 — regulament Cetățean de Onoare",
-          "url": "https://hcl.usr.ro/ramnicu_valcea/2010/h148"
-        },
-        {
-          "name": "Criterii.ro — schimbul de replici Gutău–Mocanu",
-          "url": "https://criterii.ro/national/desi-nu-poarta-barba-gutau-nu-e-imberb-iar-viky-mocanu-desi-are-barba-e-imberb/"
-        },
-        {
-          "name": "Ziarul de Vâlcea — reacție editorială la disputa Gutău–Mocanu",
-          "url": "https://ziaruldevalcea.ro/2026/08/mircia-gutau-vrea-monopol-si-pe-recunostinta-orasului-vicentiu-mocanu-are-dreptate-stefania-uta-merita-acum-titlul-de-cetatean-de-onoare/"
-        }
-      ],
-      "published": "2026-08-20T22:20:18+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/gutau-mocanu-stefania-uta-cetatean-onoare-20260820/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "open-air-blues-brezoi-2026-review-bani-publici-20260818",
       "section": "EVENIMENTE",
       "priority": 999926,
@@ -7840,11 +6010,10 @@
         "VOCILE ȘI INFLUENCERII DIN JURUL FESTIVALULUI. Marius Matache, cantautor și blogger, a publicat înaintea ediției o selecție personală de artiști de urmărit, recomandând-o în mod special pe Ally Venable și indicând interesul publicului pentru Eric Gales, Kenny Wayne Shepherd și Danielle Nicole. Denis Carpentier a transmis pentru The Blues Magazine din festival. În jurul evenimentului funcționează și comunitatea #BrezoiulLumii, plus grupurile publice de Facebook indicate chiar în FAQ-ul festivalului. Aceste roluri sunt diferite: comentator independent, presă de specialitate și comunitate de fani.",
         "CINE ORGANIZEAZĂ. Site-ul festivalului identifică ABY STAGE EVENTS SRL, CIF 37702624, și ASOCIAȚIA MENTOR ROCK, CIF 17527502, ca entități care operează infrastructura digitală și captarea foto-video autorizată a festivalului. În arhiva oficială, ediția 3.5 din 2021 este prezentată ca organizată de Asociația Mentor Rock și Aby Stage Events în parteneriat cu Primăria Brezoi. Registrul hotărârilor locale din 2026 arată aprobarea unui acord de parteneriat pentru Live Music Summer Camp Brezoi 2026, cadrul în care este organizat și festivalul de blues.",
         "CINE A PORNIT POVESTEA. Interviurile și arhivele despre festival îl plasează pe Mihai Răzvan Mugescu în centrul proiectului și leagă nașterea festivalului de colaborarea cu primarul Robert Schell. Prima ediție a avut loc în 2017. Arhiva oficială păstrează edițiile 2017, 2018, 2019 și cele ulterioare, iar ediția 2021 a fost denumită 3.5 RO Edition, cu artiști români, după amânarea ediției internaționale complete.",
-        "BANI PUBLICI: PRIMELE REPERE. În 2018, presa locală a documentat o alocare de 30.000 lei din partea Consiliului Județean Vâlcea pentru ediția a II-a, în contextul unei solicitări a Orașului Brezoi. În 2019, alocarea județeană pentru Primăria Brezoi a fost de 60.000 lei. Aceste sume sunt repere istorice documentate; ele nu trebuie proiectate automat asupra ediției 2026.",
         "BANI PUBLICI ÎN 2026. Registrul oficial al Primăriei Brezoi arată că în 11 iunie 2026 Consiliul Local a aprobat acordul de parteneriat pentru Live Music Summer Camp Brezoi 2026. Documentele indexate ale acordului leagă Primăria Brezoi, Asociația Mentor Rock și Aby Stage Events și prevăd sprijin logistic local pentru desfășurarea calendarului de evenimente. VÂLCEA CLAR nu publică o sumă județeană 2026 ca fiind „cheltuită” până când execuția bugetară sau documentele justificative nu o confirmă.",
         "UNDE SE DUC RESURSELE PUBLICE. Modelul de parteneriat descris în documentele locale include, pe lângă eventualele resurse financiare, facilități și logistică publică pentru zona de evenimente și camping, utilități, salubrizare, toalete și promovare sau acces administrativ. Pentru o imagine contabilă completă trebuie separate trei coloane: bani transferați, cheltuieli plătite direct de instituții și facilități oferite în natură. Orice total care le amestecă poate induce în eroare.",
         "SPONSORI ȘI PARTENERI. Pagina oficială îl prezintă pe OSCAR Downstream ca sponsor principal al Open Air Blues Festival Brezoi începând din 2025. În ecosistemul cultural 2026 din jurul festivalului, proiectul Colors of the Blues publică o listă de parteneri care include UniCredit Bank, PPC Blue, Bergenbier, Pepsi, Nurvil, Crama Trei Coaste, Digi, Diana, Prysmian, Aqua Carpatica, Every Day, Consiliul Județean Vâlcea și Rock TV. Lista aparține proiectului cultural asociat și nu este reetichetată de VÂLCEA CLAR drept lista completă a sponsorilor festivalului.",
-        "ARHIVA ȘI SCHIMBAREA DE SCARĂ. În 2017 festivalul a început cu trei zile de blues, funk, rock-blues și fusion. Edițiile 2018 și 2019 au extins programul și publicul, iar o cronică din 2019 nota deja dublarea sprijinului județean față de 2018. Perioada pandemiei a rupt ritmul edițiilor: organizatorii au mutat ediția internațională și au ținut în 2021 formula 3.5 RO. Reluarea de după pandemie a dus festivalul spre formatul de șase zile și trei scene documentat în 2026.",
+        "ARHIVA ȘI SCHIMBAREA DE SCARĂ. În 2017 festivalul a început cu trei zile de blues, funk, rock-blues și fusion. Edițiile 2018 și 2019 au extins programul și publicul. Perioada pandemiei a rupt ritmul edițiilor: organizatorii au mutat ediția internațională și au ținut în 2021 formula 3.5 RO. Reluarea de după pandemie a dus festivalul spre formatul de șase zile și trei scene documentat în 2026.",
         "VERDICT DOCUMENTAR. Brezoi 2026 are un avantaj rar pentru o recenzie retrospectivă: există program oficial detaliat, presă de blues prezentă la fața locului, comunitate online matură și chiar setlisturi verificabile pentru unii headlineri. Punctul mai puțin transparent rămâne contabilitatea completă a sprijinului public pentru ediția 2026. VÂLCEA CLAR păstrează deschis dosarul până la reconcilierea hotărârilor cu plățile și documentele justificative."
       ],
       "sources": [
@@ -7891,14 +6060,6 @@
         {
           "name": "Open Air Blues Festival Brezoi 3.5 RO Edition",
           "url": "https://www.brezoiblues.ro/ro/noutati/open-air-blues-festival-brezoi-35-ro-edition"
-        },
-        {
-          "name": "Eveniment Vâlcean — sprijin CJ pentru ediția 2019",
-          "url": "https://evenimentvalcean.ro/consiliul-judetean-valcea-sustine-financiar-organizarea-open-air-blues-festival-brezoi-2019/"
-        },
-        {
-          "name": "Ziarul de Vâlcea — sprijin CJ pentru ediția 2018",
-          "url": "https://ziaruldevalcea.ro/2018/06/cj-valcea-a-alocat-30-000-lei-pentru-festivalul-international-de-muzica-blues-din-brezoi/"
         },
         {
           "name": "Zile și Nopți — Lecția Brezoi, 2019",
@@ -8225,54 +6386,6 @@
       "archive_status": "published_archive"
     },
     {
-      "id": "fii-cool-la-cule-2026-review-bani-publici-20260818",
-      "section": "EVENIMENTE",
-      "priority": 999920,
-      "source_priority": 97,
-      "canonical_rank": 88,
-      "headline": "Fii COOL la CULE 2026: artiștii, istoria festivalului și nota de plată publică încă incompletă",
-      "dek": "Festivalul gratuit de la Măldărești este organizat de instituții ale Consiliului Județean Vâlcea; VÂLCEA CLAR reconstruiește programul și separă costul public dovedit de sumele care încă lipsesc din documentele indexate.",
-      "paragraphs": [
-        "EDIȚIA 2026. Festivalul «Fii COOL la CULE» s-a desfășurat la Complexul Muzeal Măldărești în perioada 31 iulie - 2 august 2026, cu acces gratuit. Sursele publice identifică ediția drept a V-a și plasează evenimentul lângă Culele Duca și Greceanu, într-un format care combină folclor, pop, muzică urbană și programe de DJ.",
-        "PROGRAMUL. În 31 iulie au fost programați Orchestra «Rapsodia Vâlceană», Ionuț Fulea și Georgiana Lobonț. În 1 august au urcat în program Iuliana Beregoi, Connect-R și Anna Lesko. În 2 august programul i-a inclus pe Azur & Nelu Vlad, Johny Romano și Vali Vijelie. Ferestrele 19:00-24:00 au inclus și DJ & MC.",
-        "CINE ORGANIZEAZĂ. Comunicatele despre ediția 2026 indică drept organizator Consiliul Județean Vâlcea, prin Centrul Județean pentru Conservarea și Promovarea Culturii Tradiționale Vâlcea. Festivalul folosește patrimoniul administrat în jurul Complexului Muzeal Măldărești ca parte centrală a experienței și a promovării turistice.",
-        "ISTORIC. Festivalul a ajuns la ediția a IV-a în 2025 și la ediția a V-a în 2026. Programul din 2025 i-a inclus, între alții, pe Doinița și Ionuț Dolănescu, Taraful Constantin Lătărețu, Lidia Buble, Gipsy Casual, Amna, Viorica și Ioniță de la Clejani și Nicu Paleru. Sursele locale descriu evenimentul drept o producție recurentă a Consiliului Județean, nu o franciză privată găzduită ocazional.",
-        "CE SPUNE PUBLICUL. Pentru edițiile precedente există relatări locale despre public numeros, inclusiv mii de participanți la ediția din 2024, însă pentru ediția 2026 sursele indexate consultate nu oferă un eșantion independent și măsurabil de opinii ale participanților. VÂLCEA CLAR nu transformă comunicarea organizatorilor sau fotografiile cu mulțime într-un scor de satisfacție.",
-        "BANII PUBLICI. Caracterul public al organizării este clar: Consiliul Județean și o instituție culturală județeană sunt organizatorii, iar accesul este gratuit. În sursele indexate consultate la 18 august 2026 nu a fost identificată o hotărâre sau o anexă care să izoleze într-o singură sumă costul total al ediției 2026, onorariile artiștilor, scena, sonorizarea, securitatea, logistica și celelalte servicii.",
-        "CE TREBUIE URMĂRIT. Pentru calculul costului real trebuie reconciliate bugetul Centrului Județean pentru Conservarea și Promovarea Culturii Tradiționale, achizițiile publice, eventualele contracte de servicii și prestații artistice și execuția bugetară a Consiliului Județean. Dosarul VÂLCEA CLAR tratează lipsa unei sume publicate ușor de identificat ca informație incompletă, nu ca dovadă că festivalul nu a costat bani publici.",
-        "SPONSORI ȘI PROMOVARE. Sursele consultate prezintă instituțiile județene în rol central și nu oferă o listă completă, textuală și verificabilă a sponsorilor comerciali ai ediției 2026. Orice sponsor va fi adăugat numai după identificarea unei surse oficiale, a unui contract sau a unei comunicări explicite, nu din interpretarea unor logo-uri neclare din afișe."
-      ],
-      "sources": [
-        {
-          "name": "Vâlcea Turistică — Fii COOL la CULE 2026",
-          "url": "https://valceaturistica.ro/evenimente/festivalul-fii-cool-la-cule-maldaresti/"
-        },
-        {
-          "name": "Jurnal Vâlcean — deschiderea ediției 2026",
-          "url": "https://jurnalvalcean.ro/festivalul-fii-cool-la-cule-debuteaza-astazi-la-maldaresti-cu-un-spectacol-de-exceptie-sustinut-de-georgiana-lobont-si-ionut-fulea/"
-        },
-        {
-          "name": "Opinia de Vâlcea — program 2026",
-          "url": "https://www.opiniavl.ro/2026/07/24/festivalul-fi-cool-la-cule-maldaresti-2026/"
-        },
-        {
-          "name": "Se întâmplă în Vâlcea — organizatorii ediției 2025",
-          "url": "https://seintamplainvalcea.ro/2025/07/09/muzica-voie-buna-si-artisti-de-top-la-maldaresti-valcea-da-startul-festivalului-fii-cool-la-cule/"
-        },
-        {
-          "name": "Tribuna Vâlceană — participarea la ediția 2024",
-          "url": "https://www.tribunavalceana.ro/in-week-end-mii-de-valceni-au-fost-prezenti-la-maldaresti-la-editia-din-acest-an-a-festivalului-fii-cool-la-cule/"
-        }
-      ],
-      "published": "2026-08-18T23:43:05+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/fii-cool-la-cule-2026-review-bani-publici-20260818/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
       "id": "teatrele-valcii-ariel-anton-pann-2026-dosar-20260818",
       "section": "CULTURĂ",
       "priority": 999919,
@@ -8337,55 +6450,6 @@
       "image": null,
       "canonical_source": "CIVORA",
       "canonical_path": "/stiri/teatrele-valcii-ariel-anton-pann-2026-dosar-20260818/",
-      "archive_only": true,
-      "active_now": false,
-      "archive_status": "published_archive"
-    },
-    {
-      "id": "invartita-dorului-2026-dosar-20260818",
-      "section": "EVENIMENTE",
-      "priority": 999918,
-      "source_priority": 96,
-      "canonical_rank": 91,
-      "headline": "Învârtita Dorului 2026: ediția 58, programul de la Vaideeni și costul public încă de reconciliat",
-      "dek": "Festivalul păstoresc organizat de Primăria și Consiliul Local Vaideeni aduce zeci de artiști și ansambluri; VÂLCEA CLAR separă tradiția de întrebarea contabilă privind costul complet al ediției.",
-      "paragraphs": [
-        "EDIȚIA 2026. Festivalul de Folclor Păstoresc «Învârtita Dorului» s-a desfășurat la Vaideeni în 27 și 28 iunie 2026 și a fost prezentat drept ediția a 58-a. Programul a combinat evenimente culturale la Școala Veche, spectacole pe platoul festivalului, hora de mână și parada portului popular.",
-        "PROGRAMUL DIN 27 IUNIE. Ziua a inclus expoziția de instrumente tradiționale «Fluierele Lumii» și concertul Imago Mundi. În spectacolul de seară au fost anunțați Codruța Rodean și Formația Dan Limbășan, Bogdan Cioranu, Marius Țugulescu, Anamaria Iorga, Cătălin Iancu, David Crișan, Dumitru Teleagă, Emilia Dorobanțu, Rodica Popa Comăniciu, Cristina Haneș, Ștefan Săvoiu, Mihail Tițoiu, Mihăiță Bărbuș, Filofteia Badea, Marian Bădulescu și Medeea Vinereanu.",
-        "PROGRAMUL DIN 28 IUNIE. După deschiderea oficială, hora de mână și parada portului popular, au fost programate ansambluri din zece județe. Reprezentarea vâlceană a inclus Vaideeni, Horezu, Băbeni și Zestrea, alături de formații și ansambluri din Alba, Argeș, Bihor, Bistrița-Năsăud, Brașov, Gorj, Hunedoara și Sibiu.",
-        "CINE ORGANIZEAZĂ. Agenda culturală județeană și relatările ediției identifică Primăria Comunei Vaideeni și Consiliul Local Vaideeni drept organizatori. Festivalul este legat direct de identitatea păstorească și de patrimoniul cultural al comunei, nu de un promoter privat care închiriază doar o locație.",
-        "BANII PUBLICI. Organizarea publică este documentată, însă în sursele indexate consultate nu apare o sumă unică, verificabilă, pentru costul integral al ediției 2026. VÂLCEA CLAR nu va echivala bugetul general al comunei, investițiile istorice în amplasament sau eventuale alocări mai vechi cu costul ediției din 2026.",
-        "CE TREBUIE RECONCILIAT. Dosarul financiar urmărește bugetul local și rectificările, achizițiile de servicii pentru scenă și program artistic, plățile către furnizori sau artiști, eventualele contribuții ale instituțiilor culturale partenere și serviciile ori logistica asigurate direct de administrație.",
-        "PUBLIC ȘI REACȚII. Relatările post-eveniment au descris prezența a mii de oameni și au evidențiat participarea ansamblurilor din numeroase zone ale țării. Această relatare este un indicator de amploare, nu o măsurătoare auditată a publicului și nici un sondaj de satisfacție; opiniile participanților vor fi adăugate separat când pot fi atribuite și verificate.",
-        "ARHIVA. Numărul 58 arată continuitatea de peste o jumătate de secol a manifestării. Pagina oficială a Primăriei Vaideeni păstrează programe și artiști din ediții precedente, ceea ce permite construirea unei arhive comparative a repertoriilor, ansamblurilor invitate și modului în care festivalul s-a schimbat.",
-        "URMĂRIRE. Pagina oficială a festivalului și sursele administrative au intrat în monitorul permanent VÂLCEA CLAR. Modificările de program, documentele de buget și informațiile despre edițiile următoare sunt tratate ca semnale de reverificare, nu publicate automat ca fapte fără controlul de proveniență."
-      ],
-      "sources": [
-        {
-          "name": "Primăria Vaideeni — Învârtita Dorului",
-          "url": "https://primaria-vaideeni.ro/VAIDEENI/comuna/manifestari-locale/invartita-dorului/"
-        },
-        {
-          "name": "Agenda culturală Vâlcea — iunie 2026",
-          "url": "https://curierulderamnic.ro/2026/05/29/agenda-culturala-valceana-iunie-2026/"
-        },
-        {
-          "name": "Se întâmplă în Vâlcea — ediția 58",
-          "url": "https://seintamplainvalcea.ro/2026/06/17/vaideeni-pregateste-editia-cu-numarul-58-a-invartitei-dorului-folclor-hora-si-artisti-indragiti-pe-scena-festivalului/"
-        },
-        {
-          "name": "Tribuna Vâlceană — program ediția 58",
-          "url": "https://www.tribunavalceana.ro/in-week-end-la-vaideeni-va-avea-loc-editia-a-58-a-a-festivalului-invartita-dorului-vezi-programul-manifestarii/"
-        },
-        {
-          "name": "Curierul de Râmnic — bilanț ediția 58",
-          "url": "https://curierulderamnic.ro/2026/06/28/58-de-invartite/"
-        }
-      ],
-      "published": "2026-08-18T23:43:05+03:00",
-      "image": null,
-      "canonical_source": "CIVORA",
-      "canonical_path": "/stiri/invartita-dorului-2026-dosar-20260818/",
       "archive_only": true,
       "active_now": false,
       "archive_status": "published_archive"
@@ -8676,13 +6740,12 @@
     "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
     "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
-    "madulari-gradinita-iacovile-licitatie-consolidare-decembrie-2026",
     "barbatesti-concurs-asistent-medical-decembrie-2026",
     "valcea-urare-craciun-fericit-decembrie-2026",
-    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026"
+    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
+    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026"
   ],
   "archive_story_ids": [
-    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
     "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
@@ -8698,102 +6761,57 @@
     "rosiile-zgubea-stocare-energie-decizie-incadrare-decembrie-2026",
     "ramnicu-valcea-winmarkt-program-sarbatori-decembrie-2026",
     "dragasani-impozite-taxe-2027-nicio-majorare-decembrie-2026",
-    "daesti-cadastru-gratuit-contract-decembrie-2026",
     "cainenii-cutremur-slab-decembrie-2026",
-    "valcea-dsvsa-amenzi-controale-alimentare-decembrie-2026",
     "scm-ramnicu-valcea-fotbal-pregatire-iarna-amicale-ianuarie-2027",
     "scm-ramnicu-valcea-zoe-sprengers-operata-ligament-decembrie-2026",
     "voineasa-valea-lotrului-turisti-sarbatori-decembrie-2026",
     "voineasa-sofer-alcool-fals-identitate-decembrie-2026",
-    "orlesti-galicea-daruri-craciun-fundatia-alex-tache-decembrie-2026",
     "valcea-buget-2027-consiliul-judetean-radulescu-decembrie-2026",
     "valcea-ceata-drumuri-nationale-decembrie-2026",
     "baile-govora-plata-impozite-taxe-sfarsit-de-an-decembrie-2026",
     "valea-oltului-restrictii-camioane-craciun-decembrie-2026",
-    "valcea-masa-calda-elevi-extindere-decembrie-2026",
-    "valcea-doi-agenti-politie-milcoiu-lapusata-decembrie-2026",
     "ramnicu-valcea-cs-valcea-rapid-cupa-romaniei-decembrie-2026",
     "judecatoria-balcesti-sesizeaza-ccr-amanarea-pedepsei-infractiuni-rutiere-2026",
     "ramnicu-valcea-ziua-culturii-nationale-concert-ianuarie-2027-2026",
-    "ramnicu-valcea-cet-govora-gaz-pret-reglementat-decembrie-2026",
     "ramnicu-valcea-apa-canalizare-finantare-decembrie-2026",
     "voineasa-hotel-wellness-eficienta-energetica-decembrie-2026",
     "ramnicu-valcea-impozite-locale-2027-decembrie-2026",
     "ramnicu-valcea-craciunul-magic-al-animalelor-film-decembrie-2026",
-    "ramnicu-valcea-taxa-casatorii-civile-decembrie-2026",
-    "muereasca-impozite-neschimbate-2027-decembrie-2026",
-    "ramnicu-valcea-program-directia-economico-financiara-decembrie-2026",
-    "vaideeni-targ-craciun-cupluri-nunta-de-aur-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-decembrie-2026",
-    "ramnicu-valcea-piata-nord-modernizare-ianuarie-2027-2026",
-    "valcea-urgente-pediatrie-timpi-asteptare-decembrie-2026",
-    "cernisoara-daruri-sarbatori-politisti-silvicultori-decembrie-2026",
-    "transalpina-permise-retinute-controale-decembrie-2026",
     "ramnicu-valcea-incendiu-apartament-aleea-panselutelor-decembrie-2026",
     "nicolae-balcescu-incendiu-gospodarie-decembrie-2026",
-    "budesti-cadouri-craciun-copii-decembrie-2026",
     "voicesti-incendiu-casa-decembrie-2026",
-    "cernisoara-hora-de-sarbatori-decembrie-2026",
-    "calimanesti-agresiune-jandarmi-decembrie-2026",
     "ramnicu-valcea-targ-caritabil-carte-decembrie-2026",
     "ramnicu-valcea-concert-bibi-patinoar-decembrie-2026",
     "ramnicu-valcea-nunta-de-aur-54-cupluri-decembrie-2026",
-    "ramnicu-valcea-directori-scolari-contracte-management-decembrie-2026",
-    "baile-olanesti-comasare-statiuni-decembrie-2026",
     "valcea-drumuri-judetene-apa-canalizare-decembrie-2026",
-    "bujoreni-cuplari-gaze-naturale-decembrie-2026",
     "ramnicu-valcea-sedinta-consiliul-local-22-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-calea-lui-traian-decembrie-2026",
-    "calimanesti-padure-parc-inaugurare-decembrie-2026",
     "valcea-isu-recomandari-incendii-locuinte-decembrie-2026",
-    "horezu-incendiu-autoturism-decembrie-2026",
     "ramnicu-valcea-nonagenari-premiati-decembrie-2026",
     "ramnicu-valcea-centrul-social-ioana-persoane-fara-adapost-decembrie-2026",
-    "horezu-accident-motocultoare-decembrie-2026",
-    "ramnicu-valcea-perchezitii-santaj-marturie-mincinoasa-decembrie-2026",
     "ramnicu-valcea-concert-binecuvantarea-colindelor-decembrie-2026",
     "valcea-apavil-dezmintire-conducta-hobas-decembrie-2026",
-    "dn7-cotmeana-autocisterna-etanol-decembrie-2026",
     "calimanesti-completare-ordine-de-zi-consiliul-local-decembrie-2026",
-    "pausesti-maglasi-cadouri-copii-investitii-decembrie-2026",
-    "ramnicu-valcea-cet-govora-carbune-ccr-decembrie-2026",
-    "calimanesti-investitii-apa-canalizare-trotuare-cresa-decembrie-2026",
     "bujoreni-cadastru-finalizat-decembrie-2026",
     "budesti-centru-varstnici-ruda-decembrie-2026",
-    "slatioara-programul-sarbatorilor-de-iarna-decembrie-2026",
-    "otesani-accident-rutier-masina-rasturnata-decembrie-2026",
     "transalpina-obarsia-lotrului-curpat-masuri-iarna-decembrie-2026",
-    "valcea-dsvsa-controale-amenzi-alimente-decembrie-2026",
     "brezoi-scoala-eficientizare-energetica-proiect-finalizat-decembrie-2026",
     "dragasani-organizatie-promovare-turistica-respinsa-decembrie-2026",
     "valcea-prefectura-sedinte-seniori-patrulare-colindat-decembrie-2026",
-    "sirineasa-taxe-impozite-2027-decembrie-2026",
     "ramnicu-valcea-termoficare-10-milioane-decembrie-2026",
-    "ramnicu-valcea-sju-turn-laparoscopic-decembrie-2026",
     "stanesti-incendiu-casa-decembrie-2026",
-    "dragasani-viceprimar-ales-decembrie-2026",
     "brezoi-colectare-deseuri-sarbatori-decembrie-2026",
     "dragasani-casa-de-cultura-tavan-prabusit-decembrie-2026",
-    "galicea-impozite-locale-2027-decembrie-2026",
-    "pietrari-explozie-incendiu-rulota-decembrie-2026",
-    "vladesti-incendiu-locuinta-decembrie-2026",
     "valcea-misiuni-pompieri-72-de-ore-incendiu-ionesti-decembrie-2026",
     "valcea-isu-misiuni-48-ore-incendiu-susani-decembrie-2026",
-    "ramnicu-valcea-cupa-ig-duca-tenis-de-masa-decembrie-2026",
     "perisani-mlaceni-autorizare-alimentare-apa-decembrie-2026",
     "lungesti-autorizare-alimentare-apa-apavil-decembrie-2026",
-    "dragasani-viceprimar-demisie-decembrie-2026",
     "valcea-reforma-administrativ-teritoriala-intalnire-decembrie-2026",
     "valcea-profesori-naveta-restante-balcesti-horezu-decembrie-2026",
-    "ramnicu-valcea-persoane-fara-adapost-isu-misiuni-decembrie-2026",
-    "ramnicu-valcea-caravana-colindelor-romania-daruieste-decembrie-2026",
-    "dragasani-horezu-controale-comercianti-alimentare-decembrie-2026",
-    "bujoreni-focuri-avertisment-dn7-decembrie-2026",
     "bujoreni-incendiu-autotren-dn7-decembrie-2026",
     "transalpina-voineasa-circulatie-iarna-decembrie-2026",
     "parcul-capela-contract-executie-semnat-decembrie-2026",
-    "danicei-impozite-locale-neschimbate-2027",
-    "baile-olanesti-consultatii-oftalmologice-gratuite-14-15-decembrie",
     "ionesti-incendiu-soba-butelie-sfaturi-pompieri-2026",
     "fantezie-de-craciun-filarmonica-valcea-21-decembrie-2026",
     "best-of-vienna-filarmonica-valcea-14-decembrie-2026",
@@ -8833,9 +6851,7 @@
     "horezu-drum-vf-roman-inchis-20260926",
     "brezoi-acces-ingrijire-domiciliu-selectie-20260923",
     "isu-valcea-interventii-zilnice",
-    "calimanesti-restrictii-trotuare-20260922",
     "valcea-somaj-august-2026",
-    "tetoiu-otesani-incendii-20260921",
     "brezoi-ziua-recoltei-pregatiri-20260922",
     "scm-valcea-fc-bihor-20260920",
     "ramnicu-valcea-floarea-darurilor-20260926",
@@ -8887,16 +6903,13 @@
     "supercupa-damila-pietrari-20260822",
     "cet-govora-cine-a-decis-oprirea-20260821",
     "arutela-restaurare-controversa-pnrr-20260820",
-    "gutau-mocanu-stefania-uta-cetatean-onoare-20260820",
     "open-air-blues-brezoi-2026-review-bani-publici-20260818",
     "musiclover-festival-2026-dosar-complet-20260818",
     "jazz-cave-festival-2026-review-bani-publici-20260818",
     "deep-forest-fest-2026-review-bani-publici-20260818",
     "bikers-for-humanity-rock-fest-2026-review-20260818",
     "filarmonica-valcea-septembrie-2026-program-20260818",
-    "fii-cool-la-cule-2026-review-bani-publici-20260818",
     "teatrele-valcii-ariel-anton-pann-2026-dosar-20260818",
-    "invartita-dorului-2026-dosar-20260818",
     "cocosul-de-hurez-2026-dosar-20260818",
     "scm-program-fdbf66a4a5bb7ef4f69b",
     "alert-1cd2159b942ec2b672f7",
