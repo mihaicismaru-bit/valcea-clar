@@ -22,7 +22,7 @@ VÂLCEA CLAR uses a **Washington Post–inspired editorial information architect
 ## Homepage order
 
 1. one-line edition/update status
-2. shortcuts to the daily guides (menu, restaurants, ski, events, cinema, housing prices)
+2. shortcuts to the daily guides (menu, restaurants, events, cinema, theatre, ski, gyms, housing prices)
 3. lead story + latest rail
 4. ski conditions, in season
 5. continuous local stream (“În Vâlcea, acum”)

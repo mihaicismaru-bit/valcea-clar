@@ -10,6 +10,7 @@ import shutil
 from tempfile import TemporaryDirectory
 import unicodedata
 
+import ghid_cultura
 import ghid_fitness
 import ghid_restaurante
 import ghid_schi
@@ -362,7 +363,6 @@ events = events_payload.get('events') or []
 article_ids = {str(article.get('id') or '') for article in articles}
 local_life = load('local_life.json') if (C / 'local_life.json').exists() else {}
 sports = local_life.get('sports') or []
-cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
 ghid = load('restaurante.json')
 schi = load('schi.json')
 # ce nu a mai fost regăsit la sursă în termen nu ajunge pe site
@@ -371,6 +371,14 @@ restaurants = ghid['localuri']
 RECENZII_API = os.getenv('VALCEA_CLAR_RECENZII_API') or (load('site.json').get('recenzii') or {}).get('api') or ''
 sali = [ghid_fitness.curat(row, datetime.now(ZoneInfo('Europe/Bucharest')).date()) for row in load('sali.json')['sali']]
 LOCAL_TZ = ZoneInfo('Europe/Bucharest')
+AZI = datetime.now(LOCAL_TZ).date()
+cultura = load('cultura.json')
+program_cultural = load('program_cultural.json')
+agenda = ghid_cultura.agenda(program_cultural, cultura, [
+    row for row in events if str(row.get('status') or '').lower() not in {'cancelled', 'past'}], AZI)
+# o știre retrasă nu mai are pagină, deci evenimentul rămâne fără trimiterea spre ea
+agenda = [{**row, 'stire': row.get('stire') if row.get('stire') in article_ids else None} for row in agenda]
+locuri_culturale = ghid_cultura.locuri_la_zi(cultura, program_cultural, AZI)
 css = (C / 'site.css').read_text(encoding='utf-8')
 sections = []
 for article in articles:
@@ -574,53 +582,6 @@ def local_today():
     return datetime.now(LOCAL_TZ).date().isoformat()
 
 
-def event_last_day(event):
-    """Ultima zi a evenimentului (event_end, altfel ziua de start), ca text AAAA-LL-ZZ."""
-    for key in ('event_end', 'event_start'):
-        value = str(event.get(key) or '')[:10]
-        if len(value) == 10:
-            return value
-    start = parse_dt(event.get('start'))
-    return start.astimezone(LOCAL_TZ).date().isoformat() if start else ''
-
-
-def upcoming_events():
-    """Evenimentele care n-au trecut încă: azi sau mai târziu, ordonate după start."""
-    today = local_today()
-    rows = [
-        event for event in events
-        if str(event.get('status') or '').lower() not in {'cancelled', 'past'}
-        and parse_dt(event.get('start'))
-        and event_last_day(event) >= today
-    ]
-    rows.sort(key=lambda event: parse_dt(event.get('start')))
-    return rows
-
-
-MONTHS_SHORT = ['IAN', 'FEB', 'MAR', 'APR', 'MAI', 'IUN', 'IUL', 'AUG', 'SEP', 'OCT', 'NOI', 'DEC']
-WEEKDAYS = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică']
-
-
-def event_day_label(event):
-    start = parse_dt(event.get('start'))
-    if not start:
-        return ''
-    start = start.astimezone(LOCAL_TZ)
-    # fără „azi”/„mâine”: pagina e statică și ar rămâne greșită până la următorul build
-    label = f'{WEEKDAYS[start.weekday()]}, {start.day} {MONTHS_SHORT[start.month - 1].lower()}'
-    if event.get('start_time') or start.hour or start.minute:
-        label += start.strftime(' · %H:%M')
-    return label
-
-
-def event_href(event):
-    story_id = str(event.get('story_id') or '')
-    if story_id and story_id in article_ids:
-        return '/stiri/' + story_id + '/'
-    source = str(event.get('source_url') or '')
-    return source if source.startswith('https://') else '/unde-iesim/'
-
-
 def next_sport():
     rows = [
         item for item in sports
@@ -637,7 +598,9 @@ def local_life_sections():
     return [
         ('events', '/unde-iesim/', 'Evenimente', True),
         ('sport', '/unde-iesim/sport/', 'Sport', bool(sports)),
-        ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings') or cinema.get('venues'))),
+        ('cinema', ghid_cultura.RUTA_CINEMA, 'Cinema', True),
+        ('teatru', ghid_cultura.RUTA_TEATRU, 'Teatru', True),
+        ('concerte', ghid_cultura.RUTA_CONCERTE, 'Concerte', True),
         ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
         ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(restaurants)),
         ('ski', ghid_schi.RUTA, 'Schi', ghid_schi.in_sezon(date.fromisoformat(local_today()))),
@@ -647,7 +610,7 @@ def local_life_sections():
 
 def acces_rapid():
     """Pe prima pagină, scurtături spre ghidurile folosite zilnic, cele mai căutate întâi."""
-    ordine = ['daily-menu', 'restaurants', 'ski', 'fitness', 'events', 'cinema', 'sport']
+    ordine = ['daily-menu', 'restaurants', 'events', 'cinema', 'teatru', 'ski', 'fitness', 'sport']
     ghiduri = {key: (path, label) for key, path, label, shown in local_life_sections() if shown}
     return (
         '<nav class="local-life-tabs acces-rapid" aria-label="Ghiduri utile">'
@@ -669,21 +632,16 @@ def local_life_tabs(active='events'):
 
 
 def home_local_life():
-    today = local_today()
     sport = next_sport()
-    today_screenings = [row for row in cinema.get('screenings', []) if str(row.get('date')) == today]
-
     tiles = []
 
-    for event in upcoming_events()[:4]:
-        start = parse_dt(event.get('start'))
+    for event in agenda[:4 if sport else 5]:
+        # fără „azi”/„mâine”: pagina e statică și ar rămâne greșită până la următorul build
         detail = ' · '.join(part for part in [
-            event_day_label(event),
-            str(event.get('venue') or ''),
-            str(event.get('locality') or ''),
+            ghid_cultura.ziua_lunga(event['start']) + (f', {ghid_cultura.ora(event)}' if ghid_cultura.ora(event) else ''),
+            ghid_cultura.nume_loc(event, locuri_culturale),
         ] if part)
-        label = str(event.get('category') or 'Eveniment').upper()
-        tiles.append((label, str(event.get('title') or 'Agenda locală'), detail, event_href(event)))
+        tiles.append((ghid_cultura.FELURI[event.get('fel', 'altele')].upper(), event['titlu'], detail, ghid_cultura.legatura(event, lambda path: path)))
 
     if sport:
         start = parse_dt(sport.get('start'))
@@ -695,12 +653,12 @@ def home_local_life():
         ] if part)
         tiles.append(('SPORT', title, detail, '/unde-iesim/sport/'))
 
-    if today_screenings:
-        first = today_screenings[0]
-        more = len(today_screenings) - 1
-        title = str(first.get('film') or 'Program cinema')
-        detail = f'{", ".join(first.get("times") or [])}' + (f' · +{more} filme' if more > 0 else '')
-        tiles.append(('CINEMA AZI', title, detail, '/unde-iesim/cinema/'))
+    filme = (program_cultural.get('cinema') or {}).get('filme') or {}
+    pe_ecrane = {rand['film'] for zi in (program_cultural.get('cinema') or {}).get('zile') or []
+                 if zi['zi'] >= AZI.isoformat() for rand in zi['filme']}
+    if pe_ecrane:
+        titluri = [filme[film]['titlu'] for film in filme if film in pe_ecrane]
+        tiles.append(('CINEMA', ', '.join(titluri[:2]), f'{ghid_cultura.numar(len(titluri), "film", "filme")}, cu ore și bilete', ghid_cultura.RUTA_CINEMA))
 
     if not tiles:
         # fără nimic programat, secțiunea nu se mai arată goală pe prima pagină
@@ -809,94 +767,8 @@ def archive_page(title, description, page_articles, eyebrow='VÂLCEA CLAR'):
     return body
 
 
-def event_dt(event, key='start'):
-    return parse_dt(event.get(key))
-
-
-def event_category_slug(event):
-    return slugify(event.get('category') or 'eveniment')
-
-
-def event_card(event):
-    start = event_dt(event)
-    day = str(start.day) if start else '—'
-    month = MONTHS_SHORT[start.month - 1] if start else ''
-    time = start.strftime('%H:%M') if start and (start.hour or start.minute) else 'ora neanunțată'
-    venue = str(event.get('venue') or 'Loc de verificat')
-    locality = str(event.get('locality') or 'Vâlcea')
-    category = str(event.get('category') or 'Eveniment')
-    target = event_href(event)
-    href = h(target) if target.startswith('http') else u(target)
-    ticket_url = str(event.get('ticket_url') or '').strip()
-    cta = (
-        f'<a class="event-cta event-cta--ticket" href="{h(ticket_url)}" rel="nofollow noopener">Bilete</a>'
-        if ticket_url else
-        f'<a class="event-cta" href="{href}">Detalii</a>'
-    )
-    price_status = str(event.get('price_status') or 'unknown')
-    price = str(event.get('price') or '').strip() or (
-        'Intrare liberă' if price_status == 'free' else 'Preț neanunțat')
-    return (
-        '<article class="event-card">'
-        f'<div class="event-date"><strong>{h(day)}</strong><span>{h(month)}</span></div>'
-        '<div class="event-copy">'
-        f'<div class="event-category">{h(category)}</div>'
-        f'<h2><a href="{href}">{h(event.get("title") or "Eveniment")}</a></h2>'
-        f'<div class="event-facts"><span>{h(time)}</span><span>{h(venue)}</span><span>{h(locality)}</span><span>{h(price)}</span></div>'
-        f'<div class="event-freshness">Verificat: {h(pretty_date(event.get("checked_at")))}</div>'
-        '</div>'
-        f'<div class="event-action">{cta}</div>'
-        '</article>'
-    )
-
-
 def event_discovery_page():
-    upcoming = upcoming_events()
-    month_names = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie']
-    months = []
-    for event in upcoming:
-        start = event_dt(event).astimezone(LOCAL_TZ)
-        if (start.year, start.month) not in months:
-            months.append((start.year, start.month))
-
-    def month_anchor(year, month):
-        return f'{month_names[month - 1]}-{year}'
-
-    # la câteva evenimente, lista se vede oricum întreagă
-    date_chips = '' if len(upcoming) < 6 else (
-        '<div class="event-date-chips" aria-label="Perioadă">'
-        '<a href="#agenda">Următoarele</a>'
-        + ''.join(f'<a href="#{month_anchor(y, m)}">{h(month_names[m - 1].title())}</a>' for y, m in months)
-        + '</div>'
-    )
-    groups = []
-    for year, month in months:
-        rows = [event for event in upcoming
-                if (event_dt(event).astimezone(LOCAL_TZ).year, event_dt(event).astimezone(LOCAL_TZ).month) == (year, month)]
-        groups.append(
-            f'<section class="event-month" id="{month_anchor(year, month)}">'
-            f'<div class="event-month-head"><h2>{h(month_names[month-1].title())}</h2><span>{len(rows)} {"eveniment" if len(rows) == 1 else "evenimente"}</span></div>'
-            + ''.join(event_card(event) for event in rows)
-            + '</section>'
-        )
-
-    return (
-        '<div class="event-hub">'
-        '<div class="event-hero"><div class="eyebrow">Ghid local · VÂLCEA CLAR</div>'
-        '<h1>UNDE IEȘIM</h1>'
-        '<p>Concerte, spectacole, festivaluri și lucruri de făcut în Vâlcea — ordonate după dată și verificate editorial.</p></div>'
-        + local_life_tabs('events') + date_chips +
-        '<section class="event-agenda" id="agenda"><div class="event-agenda-title"><h2>Agenda verificată</h2>'
-        f'<span>{len(upcoming)} {"eveniment programat" if len(upcoming) == 1 else "evenimente programate"}</span></div>'
-        + ''.join(groups) +
-        '</section>'
-        '<aside class="event-tip"><strong>Știi un eveniment care lipsește?</strong>'
-        '<span>Apariția în agendă e gratuită. Ne trebuie data, locul și un link public.</span>'
-        f'<a class="buton" href="{EVENT_HREF}">Trimite evenimentul</a></aside>'
-        + urmareste() +
-        '</div>'
-    )
-
+    return ghid_cultura.pagina_agenda(agenda, program_cultural, locuri_culturale, u, local_life_tabs('events'), EVENT_HREF, urmareste())
 
 
 def sports_page():
@@ -926,52 +798,19 @@ def sports_page():
 
 
 def cinema_page():
-    venues = {str(v.get('id')): v for v in cinema.get('venues', [])}
-    screenings = list(cinema.get('screenings', []))
-    screenings.sort(key=lambda row: (str(row.get('date') or ''), str(row.get('film') or '')))
-    dates = []
-    for row in screenings:
-        d = str(row.get('date') or '')
-        if d and d not in dates:
-            dates.append(d)
-    groups = []
-    venue_cards = ''.join(
-        '<article class="place-card">'
-        f'<div class="utility-eyebrow">{h(v.get("locality") or "Râmnicu Vâlcea")}</div>'
-        f'<h2>{h(v.get("name") or "Cinema")}</h2>'
-        f'<p>{h(v.get("address") or v.get("note") or "")}</p>'
-        + (f'<a class="event-cta" href="{h(v["program_url"])}" rel="noopener">{h(v.get("program_label") or "Programul de azi")} →</a>'
-           if str(v.get('program_url') or '').startswith('https://') else '')
-        + '</article>'
-        for v in cinema.get('venues', [])
-    )
-    if venue_cards:
-        groups.append(f'<section class="cinema-day"><h2>Cinematografe</h2><div class="place-grid">{venue_cards}</div></section>')
-    film_events = [e for e in upcoming_events() if str(e.get('category') or '').lower() == 'film']
-    if film_events:
-        groups.append('<section class="cinema-day"><h2>Proiecții speciale</h2>'
-                      + ''.join(event_card(e) for e in film_events) + '</section>')
-    for date_value in dates:
-        day_rows = [row for row in screenings if str(row.get('date')) == date_value]
-        parsed = datetime.fromisoformat(date_value)
-        title = parsed.strftime('%d.%m.%Y')
-        items = []
-        for row in day_rows:
-            venue = venues.get(str(row.get('venue_id'))) or {}
-            items.append(
-                '<article class="cinema-row">'
-                '<div><div class="utility-eyebrow">FILM</div>'
-                f'<h3>{h(row.get("film") or "Film")}</h3>'
-                f'<p>{h(venue.get("name") or "")} · {h(row.get("format") or "")} {h(row.get("language") or "")}</p></div>'
-                f'<div class="showtimes">{"".join(f"<span>{h(t)}</span>" for t in (row.get("times") or []))}</div>'
-                '</article>'
-            )
-        groups.append(f'<section class="cinema-day"><h2>{h(title)}</h2>{"".join(items)}</section>')
-    return (
-        '<div class="utility-page"><div class="event-hero"><div class="eyebrow">Program verificat</div><h1>CINEMA</h1>'
-        '<p>Cinematografele din Râmnicu Vâlcea, cu programul lor, și proiecțiile speciale din agendă.</p></div>'
-        + local_life_tabs('cinema') + ''.join(groups) + '</div>'
-    )
+    return ghid_cultura.pagina_cinema(program_cultural, agenda, locuri_culturale, u, local_life_tabs('cinema'), AZI)
+
+
+def teatru_page():
+    return ghid_cultura.pagina_fel(
+        'TEATRU ȘI COMEDIE', 'Spectacole, stand-up și teatru pentru copii în Râmnicu Vâlcea.', ('teatru', 'comedie', 'copii'), 'teatru',
+        agenda, locuri_culturale, u, local_life_tabs('teatru'), EVENT_HREF, urmareste())
+
+
+def concerte_page():
+    return ghid_cultura.pagina_fel(
+        'CONCERTE', 'De la Filarmonică la rock și folk, tot ce se cântă live în Râmnicu Vâlcea.', ('concert', 'festival', 'petrecere'), 'concert',
+        agenda, locuri_culturale, u, local_life_tabs('concerte'), EVENT_HREF, urmareste())
 
 
 def restaurants_page():
@@ -1001,7 +840,7 @@ for product in product_nav_order + ['WEEKEND CLAR', 'PAMFLET/SATIRĂ']:
     )
     product_routes.append((path, product_articles))
 
-if events and not any(path == '/unde-iesim/' for path, _ in product_routes):
+if not any(path == '/unde-iesim/' for path, _ in product_routes):
     event_path = '/unde-iesim/'
     write_route(
         event_path,
@@ -1011,7 +850,12 @@ if events and not any(path == '/unde-iesim/' for path, _ in product_routes):
 
 local_life_routes = [
     ('/unde-iesim/sport/', 'SPORT — VÂLCEA CLAR', sports_page(), 'Programul meciurilor importante pentru publicul din Vâlcea.'),
-    ('/unde-iesim/cinema/', 'CINEMA — VÂLCEA CLAR', cinema_page(), 'Program cinema verificat pentru Râmnicu Vâlcea.'),
+    (ghid_cultura.RUTA_CINEMA, 'Program cinema Râmnicu Vâlcea: filme, ore, bilete — VÂLCEA CLAR', cinema_page(),
+     'Filmele de azi și din zilele următoare la Cinema City Râmnicu Vâlcea, cu ore și bilete, și prețurile de la Cinema Geo Saizescu.'),
+    (ghid_cultura.RUTA_TEATRU, 'Teatru în Râmnicu Vâlcea: program, prețuri, bilete — VÂLCEA CLAR', teatru_page(),
+     'Spectacolele de teatru, stand-up și pentru copii din Râmnicu Vâlcea: Anton Pann, Ariel, Casa de Cultură a Sindicatelor.'),
+    (ghid_cultura.RUTA_CONCERTE, 'Concerte în Râmnicu Vâlcea: program, prețuri, bilete — VÂLCEA CLAR', concerte_page(),
+     'Concertele din Râmnicu Vâlcea: Filarmonica Ion Dumitrescu, Aby Stage Bar, Casa de Cultură a Sindicatelor.'),
     ('/unde-iesim/restaurante/', 'Restaurante din Vâlcea: adrese și telefoane — VÂLCEA CLAR', restaurants_page(),
      f'Unde mâncăm în Vâlcea: {len(restaurants)} de restaurante, pizzerii și puburi, cu adresă, telefon și hartă.'),
     ('/unde-iesim/meniul-zilei/', 'Meniul zilei în Râmnicu Vâlcea — VÂLCEA CLAR', daily_menu_page(),
@@ -1049,6 +893,29 @@ for loc, n in ghid_restaurante.localitati_principale(restaurants, ghid_restauran
         f'Unde mâncăm în {loc}: {ghid_restaurante.numar_localuri(n)}, cu adresă, telefon și hartă.',
         route, 'local-life-page'))
     restaurant_routes.append(route)
+
+# --- agenda culturală: pagina fiecărui eveniment și a fiecărei săli ---
+(OUT / 'assets/cultura.js').write_text((C / 'cultura.js').read_text(encoding='utf-8'), encoding='utf-8')
+cultura_routes = []
+for row in agenda:
+    if not row.get('id'):
+        continue  # anunțat doar într-o știre: pagina lui e știrea
+    route = f'{ghid_cultura.RUTA_EVENIMENT}{row["id"]}/'
+    unde = ghid_cultura.nume_loc(row, locuri_culturale)
+    write_route(route, shell(
+        f'{row["titlu"]}, {ghid_cultura.ziua_lunga(row["start"])} — VÂLCEA CLAR',
+        ghid_cultura.pagina_eveniment(row, agenda, locuri_culturale, u, route_url(route)),
+        f'{row["titlu"]}: {ghid_cultura.ziua_lunga(row["start"])}{", ora " + ghid_cultura.ora(row) if ghid_cultura.ora(row) else ""}, {unde}. {ghid_cultura.pret_scurt(row)}.',
+        route, 'local-life-page'))
+    loc = next((item for item in locuri_culturale if item['id'] == row.get('loc')), None)
+    (OUT / route.strip('/') / 'calendar.ics').write_text(ghid_cultura.calendar(row, loc, route_url(route)), encoding='utf-8', newline='')
+    cultura_routes.append(route)
+for loc in locuri_culturale:
+    route = f'{ghid_cultura.RUTA_LOC}{loc["id"]}/'
+    write_route(route, shell(
+        f'{loc["nume"]}: program, bilete, telefon — VÂLCEA CLAR', ghid_cultura.pagina_loc(loc, agenda, locuri_culturale, u, route_url(route)),
+        f'{loc["nume"]}, {loc["adresa"]}: ce urmează, prețuri, casa de bilete și telefon.', route, 'local-life-page'))
+    cultura_routes.append(route)
 
 # --- săli de fitness ---
 (OUT / 'assets/sali.js').write_text((C / 'sali.js').read_text(encoding='utf-8'), encoding='utf-8')
@@ -1112,7 +979,7 @@ for old_section, new_section in SECTION_ALIASES.items():
 # Ghidul propus sub articol. Secțiunea SIGURANȚĂ lipsește intenționat: sub un accident nu recomandăm restaurante.
 GHID_PE_SECTIUNE = {
     'SPORT': (ghid_fitness.RUTA, 'Săli de fitness în Vâlcea', f'{ghid_fitness.numar_sali(len(sali))}, cu prețuri, program și telefon'),
-    **dict.fromkeys(('CULTURĂ', 'EVENIMENTE'), ('/unde-iesim/', 'Ce mai e în Vâlcea', 'Agenda cu evenimente, locuri și ore')),
+    **dict.fromkeys(('CULTURĂ', 'EVENIMENTE'), ('/unde-iesim/', 'Ce mai e în Vâlcea', f'{ghid_cultura.numar(len(agenda), "eveniment", "evenimente")}, cu ore, prețuri și bilete')),
     **dict.fromkeys(('ADMINISTRAȚIE', 'ECONOMIE'), (imobiliare.RUTA, 'Cât costă o locuință în Vâlcea', 'Vânzări și prețuri cerute, cu surse')),
     **dict.fromkeys(('UTIL', 'EDUCAȚIE', 'ACTUALITATE'), (
         ghid_restaurante.RUTA, 'Unde mâncăm în Vâlcea', f'{ghid_restaurante.numar_localuri(len(restaurants))}, cu telefon și hartă')),
@@ -1244,7 +1111,7 @@ for path, page_articles in product_routes + section_routes:
 for route, _, _, _ in local_life_routes:
     sitemap_entries.append((route, latest_value))
 sitemap_entries.append((imobiliare.RUTA, ''))
-sitemap_entries.extend((route, '') for route in restaurant_routes + [row[0] for row in sali_routes + schi_routes])
+sitemap_entries.extend((route, '') for route in restaurant_routes + cultura_routes + [row[0] for row in sali_routes + schi_routes])
 for article in articles:
     sitemap_entries.append((f'/stiri/{article["id"]}/', sitemap_lastmod(article.get('published'))))
 
