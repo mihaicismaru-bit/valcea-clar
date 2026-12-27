@@ -130,7 +130,8 @@ def image_html(article, hero=False):
     attribution = ''
     if provenance and article.get('image_credit'):
         credit = h(article['image_credit'])
-        if article.get('image_source_url'):
+        # fotografiile proprii stau în depozitul site-ului; cititorului îi e de ajuns creditul
+        if article.get('image_source_url') and 'raw.githubusercontent.com' not in article['image_source_url']:
             credit = f'<a href="{h(article["image_source_url"])}" rel="nofollow noopener">{credit}</a>'
         attribution = f' · Foto: {credit}'
         if article.get('image_license_url'):
