@@ -103,6 +103,21 @@ class TestSocial(unittest.TestCase):
         self.assertEqual(cale, 'P_F1/comments')
         self.assertIn('https://valceaclar.ro/stiri/a1/', p['message'])
 
+    def test_facebook_chemare_si_fara_repetitie(self):
+        art = dict(articol('a1'), facebook='Drumul din Brezoi se închide luni, 5 ianuarie.',
+                   paragraphs=['Drumul din Brezoi se închide luni, 5 ianuarie.', 'Se redeschide pe 9 ianuarie.'])
+        text = social.text_facebook(art)
+        self.assertEqual(text.count('Drumul din Brezoi'), 1)
+        self.assertIn('Se redeschide', text)
+        self.assertTrue(text.endswith(social.CHEMARE_FB))
+        art['paragraphs'][0] = 'Drumul din Brezoi se închide luni, 5 ianuarie, la ora 10.'  # o cifră în plus: rămâne
+        self.assertIn('la ora 10', social.text_facebook(art))
+
+    def test_ghid_in_comentariu_doar_unde_se_potriveste(self):
+        self.assertIn('/unde-iesim/', social.comentariu_facebook(dict(articol('a1'), section='SPORT')))
+        for sectiune in ('SIGURANȚĂ', 'URGENȚE', 'SĂNĂTATE'):
+            self.assertNotIn('/unde-iesim/', social.comentariu_facebook(dict(articol('a1'), section=sectiune)))
+
     def test_de_postat_filtreaza(self):
         self.scrie(articol('nou'))
         self.scrie(articol('vechi', ore_in_urma=100))
