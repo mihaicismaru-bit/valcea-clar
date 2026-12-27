@@ -1,0 +1,116 @@
+{
+ "nota": "Sălile și completările scrise de redacție pentru ghidul cultural. Programul îl adună zilnic scripts/cultura.py în content/program_cultural.json.",
+ "locuri": [
+  {
+   "id": "cinema-city", "nume": "Cinema City", "fel": "Cinema", "se_vede": "cinema", "recunoaste": "cinema city",
+   "adresa": "Strada Ferdinand 38, CityMall", "localitate": "Râmnicu Vâlcea",
+   "ce": "Multiplexul orașului: premierele, în mai multe săli, zilnic.",
+   "site": "https://www.cinemacity.ro/cinemas/ramnicu-valcea",
+   "nota_pret": "Marți, în rețea, biletul 2D costă 21,90 lei și cel 3D 23,90 lei, fără ochelari; avanpremierele nu intră. Prețul din celelalte zile îl vezi când alegi locul.",
+   "sursa": {"nume": "pagina ofertei CineMarți", "url": "https://www.cinemacity.ro/static/ro/ro/cinemarti", "texte": ["21,9|21.9", "23,9|23.9"]},
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "cinema-geo-saizescu", "nume": "Cinema Geo Saizescu", "fel": "Cinema și sală de spectacole", "se_vede": "cinema teatru", "recunoaste": "geo s[aă]izescu",
+   "adresa": "Bulevardul Tineretului 2A", "localitate": "Râmnicu Vâlcea",
+   "ce": "Cinematograful orașului, cu bilete mai ieftine. Tot aici joacă Teatrul Ariel.",
+   "telefoane": [{"numar": "0350427500", "pentru": "informații și rezervări"}],
+   "casa": "luni–vineri 12:00–19:00, sâmbătă–duminică 11:00–19:00",
+   "preturi": [["Film 2D", "15 lei"], ["Film 2D, elevi, studenți și pensionari", "10 lei"], ["Film 3D", "20 de lei"], ["Film 3D, elevi, studenți și pensionari", "15 lei"], ["Ochelari 3D", "2 lei"]],
+   "nota_pret": "Reducerea se dă cu document. Persoanele cu dizabilități intră gratuit, în limita locurilor.",
+   "site": "https://www.cinemageosaizescu.ro/",
+   "sursa": {"nume": "site-ul cinematografului", "url": "https://www.cinemageosaizescu.ro/preturi", "texte": ["10 lei", "15 lei", "20 lei"]},
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "teatrul-anton-pann", "nume": "Teatrul Anton Pann", "fel": "Teatru", "se_vede": "teatru", "recunoaste": "teatrul.{0,12}anton pann",
+   "adresa": "Bulevardul Tudor Vladimirescu 23", "localitate": "Râmnicu Vâlcea",
+   "ce": "Teatrul județean, cu spectacole proprii și trupe invitate.",
+   "telefoane": [{"numar": "0773324352", "pentru": "rezervări"}],
+   "casa": "luni–vineri 10:00–16:00",
+   "nota_pret": "Teatrul își publică prețurile și programul lunii doar ca imagine, pe site.",
+   "site": "https://teatrulantonpann.ro/program/",
+   "sursa": {"nume": "site-ul teatrului", "url": "https://teatrulantonpann.ro/"},
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "teatrul-ariel", "nume": "Teatrul Municipal Ariel", "fel": "Teatru", "se_vede": "teatru", "recunoaste": "teatrul (municipal )?.?ariel",
+   "adresa": "Bulevardul Tineretului 2A, la Cinema Geo Saizescu", "localitate": "Râmnicu Vâlcea", "joaca_la": "cinema-geo-saizescu",
+   "ce": "Spectacole pentru copii duminica dimineața și teatru pentru adulți seara.",
+   "telefoane": [{"numar": "0350427500", "pentru": "informații și rezervări"}, {"numar": "0747227771", "pentru": "rezervări"}],
+   "casa": "luni–vineri 12:00–19:00, sâmbătă–duminică 11:00–19:00",
+   "nota_pret": "Rezervările se țin până cu 15 minute înainte de spectacol.",
+   "site": "https://www.arieltheatre.ro/",
+   "sursa": {"nume": "site-ul teatrului", "url": "https://www.arieltheatre.ro/", "texte": ["12:00–19:00"]},
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "filarmonica", "nume": "Filarmonica Ion Dumitrescu, Sala Lahovari", "scurt": "Sala Lahovari", "fel": "Concerte simfonice și corale", "se_vede": "concert", "recunoaste": "lahovari|filarmonica",
+   "adresa": "Calea lui Traian 138B", "localitate": "Râmnicu Vâlcea",
+   "ce": "Concerte simfonice, de obicei luni seara, de la 19:00.",
+   "telefoane": [{"numar": "0350800949", "pentru": "bilete"}],
+   "preturi": [["Concert", "35 de lei"], ["Concert, elevi, studenți, pensionari și șomeri", "20 de lei"], ["Recital", "30 de lei"], ["Recital, redus", "15 lei"]],
+   "nota_pret": "Concertele extraordinare au preț separat, fără reduceri.",
+   "site": "https://filarmonica-valcea.ro/evenimente/",
+   "sursa": {"nume": "site-ul Filarmonicii", "url": "https://filarmonica-valcea.ro/bilete-abonamente/", "texte": ["35 lei", "20 lei", "30 lei", "15 lei"]},
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "casa-sindicatelor", "nume": "Casa de Cultură a Sindicatelor", "fel": "Sală de spectacole", "se_vede": "teatru concert", "recunoaste": "casa de cultur[aă] a sindicatelor",
+   "adresa": "Strada Tudor Vladimirescu", "localitate": "Râmnicu Vâlcea",
+   "ce": "Turnee de teatru, comedie și concerte, într-o sală cu 520 de locuri.",
+   "telefoane": [{"numar": "0729600263", "pentru": "informații"}],
+   "nota_pret": "Biletele se vând online, pe site-ul fiecărui spectacol. Prețul diferă de la un turneu la altul.",
+   "site": "https://casasindicatelorvalcea.ro/",
+   "sursa": {"nume": "site-ul casei de cultură", "url": "https://casasindicatelorvalcea.ro/"},
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "aby-stage-bar", "nume": "Aby Stage Bar", "fel": "Club cu scenă", "se_vede": "concert", "recunoaste": "aby stage",
+   "adresa": "Calea lui Traian 158A", "localitate": "Râmnicu Vâlcea",
+   "ce": "Concerte rock, folk și blues, stand-up și petreceri.",
+   "telefoane": [{"numar": "0761312655", "pentru": "rezervări de mese"}],
+   "nota_pret": "Biletul nu garantează o masă. Mesele se rezervă separat, la telefon.",
+   "sursa": {"nume": "iaBilet", "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-danielle-nicole-band-live-135951/"},
+   "verificat": "2026-12-27"
+  }
+ ],
+ "evenimente": [
+  {
+   "titlu": "Vivaldi x Bach x Piazzolla", "fel": "concert", "start": "2027-01-31T17:00", "sfarsit": "2027-01-31T18:30", "acces": "16:00",
+   "loc": "teatrul-anton-pann", "organizator": "Musicâme France",
+   "descriere": "Ansamblul francez Musicâme France aduce Vivaldi, Bach și tangourile lui Piazzolla: flaut, acordeon și cvartet de coarde.",
+   "interpreti": ["Issam Garfi, flaut", "Sébastien Mazoyer, acordeon", "Valentin Seignez-Bacquet, vioară", "Stéphane Martin, vioară", "Carol Michael Măi Antal, violă", "Lionel Allemand, violoncel"],
+   "bilete": [{"vanzator": "Eventbrite", "url": "https://www.eventbrite.fr/e/concert-la-ramnicu-valcea-vivaldi-x-bach-x-piazzolla-tickets-2006054599308"}],
+   "sursa": {"nume": "Eventbrite, pagina organizatorului", "url": "https://www.eventbrite.fr/e/concert-la-ramnicu-valcea-vivaldi-x-bach-x-piazzolla-tickets-2006054599308"},
+   "verificat": "2026-12-27"
+  }
+ ],
+ "completari": [
+  {"url": "134700", "titlu": "Fiecare soț distruge puțin viața soției sale", "varsta": "peste 12 ani", "descriere": "Comedie de Sam Bobrick și Ron Clark despre 40 de ani de căsnicie, montată la Teatrul Metronom din București."},
+  {"url": "mizerabilii-ramnicu-valcea", "titlu": "Mizerabilii", "fel": "teatru", "descriere": "Turneu național, după romanul lui Victor Hugo."},
+  {"url": "metoda-de-jordi-galceran", "titlu": "Metoda, de Jordi Galceran", "fel": "teatru", "organizator": "Teatrul ROD", "interpreti": ["Leonid Doni", "Cristi Iacob", "Olimpia Melinte", "Vlad Gălățianu"], "descriere": "Patru candidați la același post și un interviu de angajare care devine experiment. Regia: Ștefan Ruxanda."},
+  {"url": "regal-vienez", "titlu": "Regal Vienez, concert extraordinar de Crăciun", "fel": "concert", "organizator": "Prestige Art Production"},
+  {"url": "ce-o-fi-o-fi", "titlu": "Ce-o fi, o fi!, cu Doru Octavian Dumitru", "fel": "comedie"},
+  {"url": "divertis", "titlu": "Divertis: Viața bate câmpii!", "fel": "comedie", "organizator": "Divertis"},
+  {"url": "balkaniada", "titlu": "Balkaniada by Clejani", "fel": "concert", "interpreti": ["Viorica și Ioniță", "Taraful Clejanilor"]},
+  {"url": "retro-party", "titlu": "Retro Party, cu DJ Cătălinescu", "fel": "petrecere"},
+  {"url": "radu-isac", "titlu": "Radu Isac: Se întorc valorile", "fel": "comedie", "varsta": "peste 16 ani", "descriere": "Stand-up cu Radu Isac și Călin Gheorghiu. Alegi tu cât plătești, între 60 și 500 de lei, plus comisionul casei de bilete."},
+  {"url": "ioana-state", "varsta": "peste 16 ani"},
+  {"url": "dracea-cirje", "varsta": "peste 16 ani"},
+  {"url": "mai-glumim-si-noi", "titlu": "Stand-up: Mirică, Ioana Luiza, Virgil Ciulin și Mitran", "varsta": "peste 16 ani"},
+  {"url": "cetateni-de-onoare", "titlu": "Stand-up: Mincu, Frîncu și Mălăele, „Cetățeni de onoare”", "fel": "comedie", "varsta": "nerecomandat minorilor"},
+  {"url": "capitanescu", "titlu": "Alexandra Căpitănescu, turneul „Here to Obey Me”", "varsta": "sub 16 ani, doar cu un adult"},
+  {"url": "danielle-nicole", "titlu": "Danielle Nicole Band", "organizator": "Open Air Blues Festival Brezoi"},
+  {"url": "deep-forest-fest", "titlu": "Deep Forest Fest, ediția a VIII-a"},
+  {"url": "concert-de-anul-nou", "titlu": "Concert de Anul Nou"},
+  {"url": "ziua-culturii-nationale", "titlu": "Ziua Culturii Naționale", "fel": "concert"},
+  {"url": "fantezii-de-iarna", "titlu": "Fantezii de iarnă"},
+  {"url": "ziua-unirii-principatelor", "titlu": "Ziua Unirii Principatelor Române"},
+  {"url": "univers-mozartian", "titlu": "Univers mozartian"},
+  {"url": "carnaval-latino", "titlu": "Carnaval latino-american"},
+  {"url": "evocari-sonore", "titlu": "Evocări sonore"},
+  {"url": "magic-of-horn", "titlu": "Magic of Horn"},
+  {"url": "craciun-fara-semnal", "titlu": "Crăciun fără semnal", "durata": "1 h și 30 de minute"}
+ ]
+}
