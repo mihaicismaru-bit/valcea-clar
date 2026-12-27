@@ -1,105 +1,5 @@
 [
  {
-  "id": "66d746d158c5",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/investitie-de-aproximativ-100-de-milioane-de-lei-in-reteaua-de-gaze-din-severin/",
-  "text": "Investiție de aproximativ 100 de milioane de lei în rețeaua de gaze din Severin",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "66d746d158c5",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Investiție în rețeaua de gaze din Severin, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "957cc49e2d17",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/alaiul-obiceiurilor-de-iarna-continua-in-piata-prefecturii-din-targu-jiu/",
-  "text": "Alaiul obiceiurilor de iarnă continuă în Piața Prefecturii din Târgu Jiu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "957cc49e2d17",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment din Târgu Jiu, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "6bdf69b01de9",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/program-special-pentru-plata-impozitelor-locale-la-targu-jiu/",
-  "text": "Program special pentru plata impozitelor locale la Târgu Jiu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "6bdf69b01de9",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Program de plată a impozitelor la Târgu Jiu, nu privește Vâlcea."
-  }
- },
- {
-  "id": "8f62f2935a6a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/bienala-de-arte-grafice-incheie-anul-brancusi-la-targu-jiu/",
-  "text": "Bienala de arte grafice încheie Anul Brâncuși la Târgu Jiu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8f62f2935a6a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Eveniment cultural la Târgu Jiu, în afara județului Vâlcea."
-  }
- },
- {
-  "id": "fa30f5041704",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/angajatii-minprest-cer-aprobarea-bugetului-inainte-de-sarbatori/",
-  "text": "Angajații Minprest cer aprobarea bugetului înainte de sărbători",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "fa30f5041704",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Problemă sindicală a Minprest, fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "7ca0eee817ec",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8573,5 +8473,65 @@
    "prioritate": "3",
    "motiv": "Postare de urare și reflecție religioasă pe Instagram, fără fapt nou util pentru județ."
   }
+ },
+ {
+  "id": "f5d0a06c1613",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/rezultatele-actiunii-alcool-si-droguri1798366933",
+  "text": "REZULTATELE ACȚIUNII „ALCOOL ȘI DROGURI”",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T11:10:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "5a353dd73f3c",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/actiune-pentru-combaterea-vitezei-excesive-pe-dn-671798366902",
+  "text": "ACȚIUNE PENTRU COMBATEREA VITEZEI EXCESIVE PE DN 67",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T11:10:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "367871f067fe",
+  "sursa": "casa-sindicatelor",
+  "sursa_nume": "Casa de Cultură a Sindicatelor Râmnicu Vâlcea — program",
+  "url": "https://zilesinopti.ro/evenimente/mizerabilii-ramnicu-valcea/",
+  "text": "MIZERABILII – Ramnicu Valcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-27T11:10:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9ecfe5fa8fa5",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/27/foto-tanar-din-horezu-prins-cu-130-km-h-pe-dn-67-la-bunesti-a-primit-o-amenda-usturatoare/",
+  "text": "FOTO – Tânăr din Horezu, prins cu 130 km/h pe DN 67, la Bunești. A primit o amendă usturătoare…",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T11:10:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f6bf2b5e61c9",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/amir-un-ingeras-de-numai-un-an-a-plecat-la-cer-doi-parinti-din-fauresti-au-nevoie-de-ajutor-dupa-ce-si-au-pierdut-copilul/",
+  "text": "Amir, un îngeraș de numai un an, a plecat la cer! Doi părinți din Făurești au nevoie de ajutor după ce și-au pierdut copilul",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T11:10:27+00:00",
+  "stare": "nou"
  }
 ]
