@@ -1,9 +1,37 @@
 {
-  "updated_local": "2026-12-27T15:58:33+02:00",
+  "updated_local": "2026-12-27T15:59:48+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
+      "section": "SPORT",
+      "headline": "CS Vâlcea 1924 joacă ultimul meci al anului luni, la Sala Traian",
+      "dek": "Partida, anunțată de club ca un derby, începe la ora 20:00, pe 28 decembrie. Biletele se găsesc pe blt.ro sau la casierie, în ziua meciului.",
+      "paragraphs": [
+        "CS Vâlcea 1924 joacă luni, 28 decembrie, de la 20:00, la Sala Traian din Râmnicu Vâlcea. Clubul a scris pe Instagram că este ultimul meci al anului și un derby.",
+        "Obiectivul, potrivit clubului, este ca echipa să încheie 2026 pe primul loc. Clubul îi invită pe susținători în sală.",
+        "Biletele sunt disponibile pe blt.ro sau la casieria Sălii Traian, în ziua meciului."
+      ],
+      "sources": [
+        {
+          "name": "CS Vâlcea 1924 — postarea de pe Instagram din 27 decembrie",
+          "url": "https://www.instagram.com/reel/DhcPYvEtxFX/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000135,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T15:59:48+02:00",
+      "image_cautat": "2026-12-27"
+    },
     {
       "id": "valcea-actiune-alcool-droguri-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -449,9 +477,9 @@
       "priority": 2000121,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T08:00:15+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -5200,6 +5228,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
@@ -5210,10 +5239,10 @@
     "barbatesti-concurs-asistent-medical-decembrie-2026",
     "valcea-urare-craciun-fericit-decembrie-2026",
     "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
-    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
-    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026"
+    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
     "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
