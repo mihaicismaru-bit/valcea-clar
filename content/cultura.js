@@ -40,6 +40,12 @@
       if (!card.hidden) vizibile += 1;
     }
     for (const luna of ghid.querySelectorAll('.event-month')) luna.hidden = !luna.querySelector('.event-card:not([hidden])');
+    // un fel de evenimente fără nimic în față nu mai are buton
+    for (const buton of formular?.querySelectorAll('[data-filtru=fel]') ?? []) {
+      const { valoare } = buton.dataset;
+      buton.hidden = Boolean(valoare) && valoare !== ales.fel
+        && ![...ghid.querySelectorAll('.event-card')].some((card) => card.dataset.fel === valoare && card.dataset.pana >= moment);
+    }
     const total = ghid.querySelector('.ghid-numar');
     if (total) total.textContent = numar(vizibile);
     const gol = ghid.querySelector('.ghid-gol');
@@ -47,6 +53,7 @@
   }
 
   function cinema(moment) {
+    for (const card of ghid.querySelectorAll('.event-card')) card.hidden = card.dataset.pana < moment;
     for (const ora of ghid.querySelectorAll('.film-ore [data-pana]')) ora.hidden = ora.dataset.pana < moment;
     for (const rand of ghid.querySelectorAll('.film-ore')) rand.hidden = !rand.querySelector('[data-pana]:not([hidden])');
     const zile = [...ghid.querySelectorAll('.cinema-day')];

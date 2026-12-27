@@ -93,7 +93,8 @@ def agenda(program, ghid, stiri, azi):
     for rand in stiri:
         e = din_stiri(rand, ghid['locuri'])
         if e['loc'] and cheie(e) in toate:
-            toate[cheie(e)] = {**toate[cheie(e)], 'stire': e['stire']}
+            comun = toate[cheie(e)]
+            toate[cheie(e)] = {**comun, 'stire': e['stire'], 'intrare': comun.get('intrare') or e['intrare']}
         else:
             toate[f'{cheie(e)}|{e["stire"]}'] = e
     return sorted(toate.values(), key=lambda e: (e['start'], e['titlu']))
@@ -298,8 +299,9 @@ def pagina_cinema(program, evenimente, locuri, u, file_locale, azi):
         f'<p class="ghid-adresa">{h(mall["adresa"])}. {h(mall.get("nota_pret") or "")}</p>' + program_mall + '</section>'
         + (f'<section class="ghid-vecini"><h2>În curând, cu bilete în vânzare</h2><ul>{curand}</ul></section>' if curand else '')
         + f'<section class="cinema-geo"><div class="utility-section-head"><h2>{h(geo["nume"])}</h2></div><p class="ghid-adresa">{h(geo["adresa"])}. {h(geo["ce"])}</p>'
-        + (''.join(card(e, u, locuri) for e in speciale) if speciale else
-           '<p>Cinematograful nu are acum filme anunțate online.' + (' Pentru programul zilei, sună la casă.' if telefon else '') + '</p>')
+        + ''.join(card(e, u, locuri) for e in speciale)
+        + ('<p' + (f' data-dupa="{max(pana(e) for e in speciale)}" hidden' if speciale else '') + '>Cinematograful nu are acum filme anunțate online.'
+           + (' Pentru programul zilei, sună la casă.' if telefon else '') + '</p>')
         + (f'<div class="ghid-actiuni"><a class="ghid-suna" href="tel:+4{telefon["numar"]}">Sună {telefon_citibil(telefon["numar"])}</a>'
            f'<a href="{u(RUTA_LOC + geo["id"] + "/")}">Spectacole și detalii</a></div>' if telefon else '')
         + (f'<p>Casa de bilete: {h(geo["casa"])}.</p>' if geo.get('casa') else '')

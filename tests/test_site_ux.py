@@ -219,7 +219,10 @@ class SiteUXContract(unittest.TestCase):
         self.assertEqual(page.count('class="event-card"'), page.count('data-pana="'))
         self.assertIn('Trimite evenimentul', page)
         for event in upcoming:
-            self.assertIn(f'href="/stiri/{event["story_id"]}/"' if event.get('story_id') else html.escape(str(event['title'])), page)
+            # știrea e legată din agendă sau din pagina evenimentului, dacă spectacolul e și în programul sălii
+            legatura = f'href="/stiri/{event["story_id"]}/"' if event.get('story_id') else html.escape(str(event['title']))
+            pagini = [page] + [p.read_text(encoding='utf-8') for p in (ROOT / '_site' / 'unde-iesim' / 'eveniment').glob('*/index.html')]
+            self.assertTrue(any(legatura in p for p in pagini), event['title'])
         for event in past:
             self.assertNotIn(html.escape(str(event['title'])), page, 'evenimentele trecute nu se afișează')
         self.assertNotIn('editorial_card', page)

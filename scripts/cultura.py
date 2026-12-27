@@ -123,6 +123,7 @@ def lei(text):
 def nume_bilet(text):
     """Categoria biletului, fără emoji și fără explicația lungă pe care unii organizatori o scriu după liniuță."""
     text = ' '.join(re.sub(r'[^\w\s.,;:!?„”"\'()|/%&+-]', '', html.unescape(text)).split())
+    text = re.sub(r'\bRosie\b', 'Roșie', re.sub(r'\bAlbastra\b', 'Albastră', text))
     if len(text) > 45:
         text = re.split(r' - |(?<=[.”"])\s', text)[0]
     return text.strip(' -.|')
@@ -136,6 +137,11 @@ def oameni_noi(nume, titlu):
 
 # --- Filmele ---
 
+def titlu_film(nume):
+    """Cinema City lipește „dub” de titlu, uneori tăiat la „d”; limba o știm deja din seanță."""
+    return re.sub(r'\s+d(?:ub?|ublat)?$', '', ' '.join(nume.split()))
+
+
 def cinema(zile_json, zi_json):
     """`zi_json(zi)` întoarce programul unei zile. Zilele apropiate au toate orele; din rest rămân doar filmele puse în vânzare."""
     zile = [z for z in zile_json['body']['dates'] if re.fullmatch(r'\d{4}-\d\d-\d\d', z)]
@@ -148,7 +154,7 @@ def cinema(zile_json, zi_json):
         for f in doc['films']:
             atribute = f.get('attributeIds') or []
             filme[f['id']] = {
-                'titlu': f['name'], 'durata': f.get('length') or None, 'link': f['link'],
+                'titlu': titlu_film(f['name']), 'durata': f.get('length') or None, 'link': f['link'],
                 'varsta': next((a.upper().replace('-', '') for a in atribute if re.fullmatch(r'ag|(?:ap|n|im)-?\d\d(?:-?xxx)?', a)), ''),
                 'genuri': [GENURI[a] for a in atribute if a in GENURI]}
         seanse = sorted(((ora_locala(e['eventDateTime']), e) for e in doc['events']), key=lambda p: p[0])
@@ -179,9 +185,9 @@ def cinema(zile_json, zi_json):
 def nume_propriu(text):
     """„MAYA OPRIȚOIU – flaut” → „Maya Oprițoiu, flaut”."""
     text = re.sub(r'[A-ZĂÂÎȘȚŞŢÉ]{2,}', lambda m: m[0].capitalize(), text)
-    text = re.sub(r'\s*–\s*Pregătirea corului\s*–\s*Dirijor:\s*', ', pregătit de ', text)
     text = text.replace(' A Filarmonicii', ' a Filarmonicii').replace(' De Cameră', ' de Cameră')
-    return re.sub(r'\s*–\s*|\s+-\s+', ', ', text).strip(' ,')
+    text = re.sub(r'\s*–\s*|\s+-\s+', ', ', text).strip(' ,')
+    return re.sub(r',\s*Pregătirea corului\W+Dirijor:\s*', ', pregătit de ', text)
 
 
 def filarmonica_detalii(pagina):
@@ -197,7 +203,7 @@ def filarmonica_detalii(pagina):
         'titlu': curat_titlu(ld['name']), 'start': ora_locala(ld['startDate']), 'sfarsit': ora_locala(ld.get('endDate')),
         'loc': (ld.get('location') or {}).get('name') or '', 'fel': 'concert', 'organizator': 'Filarmonica Ion Dumitrescu',
         'interpreti': [nume_propriu(r) for r in oameni],
-        'program': [r for r in randuri[:bilet] if r not in oameni and not re.search(r'(?i)dirijor|solist|^(?:orchestra|corul)\b', r) and '–' in r][:8],
+        'program': [re.sub(r'\s*–\s*p\.\s*a\.$', ' (primă audiție)', r) for r in randuri[:bilet] if r not in oameni and not re.search(r'(?i)dirijor|solist|^(?:orchestra|corul)\b', r) and '–' in r][:8],
         'preturi': [['Întreg', preturi[0]]] + ([['Elevi, studenți, pensionari și șomeri', preturi[1]]] if len(preturi) == 2 else []) if preturi else [],
         'intrare': 'Intrare pe bază de invitație' if re.search(r'(?i)invita[țt]i', rand) else 'Intrare liberă' if re.search(r'(?i)liber|gratuit', rand) else '',
         'anulat': anulat(ld)}

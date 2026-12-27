@@ -60,6 +60,10 @@ class Citire(unittest.TestCase):
         self.assertEqual(e['program'], ['Franz Doppler – Fantezia'])
         self.assertEqual([p for _, p in e['preturi']], [35, 20])
 
+    def test_titlul_filmului_fara_dub(self):
+        self.assertEqual([cultura.titlu_film(t) for t in ('Cotoi cu pălărioi dub', 'Misiunea lui Yoyo d', 'Dune:  Partea III')],
+                         ['Cotoi cu pălărioi', 'Misiunea lui Yoyo', 'Dune: Partea III'])
+
     def test_cinema(self):
         film = {'id': 'a', 'name': 'Dune', 'length': 150, 'link': 'https://www.cinemacity.ro/films/a', 'attributeIds': ['2d', 'ap-12', 'sci-fi']}
         seansa = {'filmId': 'a', 'eventDateTime': '2026-12-27T20:30:00', 'attributeIds': ['3d', 'dubbed'], 'bookingLink': 'https://tickets.cinemacity.ro/1', 'soldOut': False}
