@@ -8355,7 +8355,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "822e62cb5286",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicat oficial T1 al Poliției Vâlcea despre acțiune pentru combaterea vitezei excesive; util pentru șoferi, nu e deja publicat."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/308"
  },
  {
   "id": "383f31df0365",
@@ -8367,7 +8378,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "383f31df0365",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deces al unui copil dintr-o familie privată, aflat doar din presă T2 și cu apel la solidaritate; nu se scrie din presă și nu e informație utilă de serviciu."
+  }
  },
  {
   "id": "50df95bd767a",
@@ -8379,7 +8400,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "50df95bd767a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Aglomerație la Urgențe în Vâlcea, util pentru cititori; sursă T2, de trecut pe comunicatul spitalului sau al DSP înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "Sursa este doar presă locală (T2), fără document oficial de bază. Singura informație despre Vâlcea e o propoziție vagă despre aglomerația din UPU a Spitalului Județean, fără cifre sau declarații citabile, iar nota din text arată că nu a fost verificată pe comunicatul spitalului. Restul articolului privește Timișoara și date naționale, iar subiectul ține de sănătate și trece obligatoriu pe la redactor. Se așteaptă comunicatul Spitalului Județean de Urgență Vâlcea sau datele INSP."
  },
  {
   "id": "89a00b23f9c1",
@@ -8391,7 +8425,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "89a00b23f9c1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același meci ca ig-970f14293d, care e sursa principală a clubului; nu se publică două articole despre același eveniment."
+  }
  },
  {
   "id": "e975b15f9357",
@@ -8403,7 +8447,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e975b15f9357",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei"
+  }
  },
  {
   "id": "6d262532f643",
@@ -8415,7 +8469,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "6d262532f643",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Ordinea de zi a Consiliului Local Vaideeni cu impozitele și taxele pentru 2027, cu ședință pe 29 decembrie; hotărâre locală utilă, sursă T2 de verificat pe documentul consiliului."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/309"
  },
  {
   "id": "c7cb7663cd03",
@@ -8427,7 +8494,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c7cb7663cd03",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același meci ca ig-970f14293d, care e sursa principală a clubului; deja acoperit."
+  }
  },
  {
   "id": "abf32526c130",
@@ -8439,7 +8516,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T09:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "abf32526c130",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Text despre tradiții și hramul Sfântul Ștefan, material de arhivă fără fapt nou sau util pentru cititori."
+  }
  },
  {
   "id": "ig-970f14293d",
@@ -8452,7 +8539,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-27T09:53:48+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ig-970f14293d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț al clubului CS Vâlcea 1924 cu data, ora și locul meciului de luni 28 decembrie, sursa principală pentru sport."
+  }
  },
  {
   "id": "ig-b3a15efa2d",
@@ -8465,6 +8562,16 @@
   "whitelist": false,
   "zona": "județul Vâlcea",
   "gasit": "2026-12-27T09:53:48+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-b3a15efa2d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare de urare și reflecție religioasă pe Instagram, fără fapt nou util pentru județ."
+  }
  }
 ]

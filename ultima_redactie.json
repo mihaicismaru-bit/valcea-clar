@@ -1,8 +1,11 @@
 {
- "cand": "2026-12-27T05:55:03+00:00",
- "cost_rulare_usd": 0.0352,
- "cost_luna_usd": 11.2171,
+ "cand": "2026-12-27T09:54:41+00:00",
+ "cost_rulare_usd": 0.2211,
+ "cost_luna_usd": 11.4382,
  "jurnal": [
-  "căutare: 0 piste noi"
+  "căutare: 0 piste noi",
+  "propus: Râmnicu Vâlcea: 15 permise reținute pentru viteză pe DN 64 într-o singură acțiune → https://github.com/mihaicismaru-bit/valcea-clar/pull/308",
+  "respins la scriere: https://seintamplainvalcea.ro/2026/12/27/valul-de-gripa-pune-presiune-pe-spitale-aglomeratie-la-urgente-si-in-valcea-medici-epuizati-in-toata-tara/ — Sursa este doar presă locală (T2), fără document oficial de bază. Singura informație despre Vâlcea e o propoziție vagă despre aglomerația din UPU a Spitalului Județean, fără cifre sau declarații citabile, iar nota din text arată că nu a fost verificată pe comunicatul spitalului. Restul articolului privește Timișoara și date naționale, iar subiectul ține de sănătate și trece obligatoriu pe la redactor. Se așteaptă comunicatul Spitalului Județean de Urgență Vâlcea sau datele INSP.",
+  "propus: Vaideeni: impozitele și taxele pentru 2027, pe ordinea de zi a ședinței din 29 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/309"
  ]
 }
