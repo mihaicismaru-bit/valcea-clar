@@ -1098,3 +1098,4 @@ body.theme-editorial-2026{
   .schi-acasa dl{grid-template-columns:1fr 1fr;gap:16px 18px;min-height:190px}
   .schi-acasa dd{font-size:20px}
 }
+.schi section[id]{scroll-margin-top:110px}
