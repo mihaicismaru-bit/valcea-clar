@@ -260,7 +260,7 @@ class SiteUXContract(unittest.TestCase):
         self.assertIn('Program verificat', self.read('unde-iesim/cinema/index.html'))
         self.assertIn('Unde mâncăm în Vâlcea', self.read('unde-iesim/restaurante/index.html'))
         self.assertIn('Au de obicei meniul zilei', self.read('unde-iesim/meniul-zilei/index.html'))
-        self.assertIn('Mișcare în Vâlcea', self.read('unde-iesim/fitness/index.html'))
+        self.assertIn('SĂLI DE FITNESS', self.read('unde-iesim/fitness/index.html'))
         sitemap = self.read('sitemap.xml')
         for path in (
             '/unde-iesim/sport/',
@@ -268,6 +268,8 @@ class SiteUXContract(unittest.TestCase):
             '/unde-iesim/restaurante/',
             '/unde-iesim/meniul-zilei/',
             '/unde-iesim/fitness/',
+            '/unde-iesim/fitness/preturi/',
+            '/unde-iesim/fitness/apex-centrum/',
         ):
             self.assertIn('https://valceaclar.ro' + path, sitemap)
         css = self.read('assets/site.css')

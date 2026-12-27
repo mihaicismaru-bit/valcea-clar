@@ -1,0 +1,1393 @@
+{
+ "sali": [
+  {
+   "id": "stay-fit-gym-valcea-central",
+   "nume": "Stay Fit Gym Vâlcea Central",
+   "tipuri": [
+    "sala",
+    "clase",
+    "pilates"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 127, Winmarkt",
+   "lat": 45.106,
+   "lon": 24.3636,
+   "pozitie_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0770716938",
+     "sursa": "site-ul sălii",
+     "url": "https://stayfit.ro/valcea/central/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 07:00-23:00; Sa,Su 09:00-19:00",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://stayfit.ro/valcea/central/",
+     "texte": [
+      "Luni - Vineri: 07:00 - 23:00",
+      "Duminică: 09:00 - 19:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-24": "07:00-15:00",
+     "2026-12-25": "off",
+     "2026-12-26": "10:00-18:00",
+     "2026-12-31": "07:00-15:00",
+     "2027-01-01": "off",
+     "2027-01-02": "10:00-18:00"
+    },
+    "sursa": {
+     "nume": "site-ul rețelei Stay Fit",
+     "url": "https://stayfit.ro/program-special/",
+     "texte": [
+      "Vâlcea Central"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 216,
+    "elev": 175,
+    "elev_cine": "tineri între 16 și 24 de ani",
+    "randuri": [
+     [
+      "O lună, fără contract pe un an (HeroFitness Plus)",
+      "216 lei"
+     ],
+     [
+      "La fel, cu cycling inclus (SuperHero Plus)",
+      "236 de lei"
+     ],
+     [
+      "O lună, tineri între 16 și 24 de ani (Young Plus)",
+      "175 de lei"
+     ],
+     [
+      "4 săptămâni, cu contract pe 52 de săptămâni (Active Fitness)",
+      "159 de lei"
+     ],
+     [
+      "La fel, cu cycling inclus (Super Active)",
+      "189 de lei"
+     ]
+    ],
+    "nota": "La abonamentele cu contract, renunțarea înainte de termen costă 300 de lei.",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://stayfit.ro/valcea/central/",
+     "texte": [
+      "HeroFitness Plus 216 ron",
+      "SuperHero Plus 236 ron",
+      "Super Active 189 ron",
+      "159 ron",
+      "Young Plus 175 ron",
+      "reziliere de 300 lei"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "clase": {
+    "lista": [
+     "zumba",
+     "pump",
+     "cycling",
+     "pilates",
+     "yoga"
+    ],
+    "nota": "Pilates Reformer se plătește separat.",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://stayfit.ro/valcea/central/",
+     "texte": [
+      "Pilates Reformer"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://stayfit.ro/valcea/central/",
+   "instagram": "stayfitgym_ro",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "sportify",
+   "nume": "Sportify",
+   "tipuri": [
+    "sala",
+    "clase"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 68",
+   "lat": 45.0920897,
+   "lon": 24.3618689,
+   "osm": "node/13647312702",
+   "telefoane": [
+    {
+     "numar": "0756143158",
+     "sursa": "site-ul sălii",
+     "url": "https://sportifygym.ro/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 07:00-22:00; Sa,Su 08:00-14:00",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://sportifygym.ro/",
+     "texte": [
+      "Monday – Friday: 07:00 – 22:00",
+      "Saturday – Sunday: 08:00 – 14:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-24": "07:00-14:00",
+     "2026-12-25": "off",
+     "2026-12-26": "off",
+     "2026-12-31": "07:00-14:00",
+     "2027-01-01": "off",
+     "2027-01-02": "off"
+    },
+    "sursa": {
+     "nume": "Instagram, @sportify.gym",
+     "url": "https://www.instagram.com/p/DhXh1NQINkv/",
+     "texte": [
+      "31 decembrie: 07:00 – 14:00",
+      "1–2 ianuarie: ÎNCHIS"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 210,
+    "sedinta": 35,
+    "elev": 160,
+    "elev_cine": "elevi și studenți",
+    "an": 1512,
+    "randuri": [
+     [
+      "O lună, nelimitat",
+      "210 lei"
+     ],
+     [
+      "O lună, doar dimineața",
+      "160 de lei"
+     ],
+     [
+      "O lună, elevi și studenți",
+      "160 de lei"
+     ],
+     [
+      "8 ședințe",
+      "160 de lei"
+     ],
+     [
+      "O ședință",
+      "35 de lei"
+     ],
+     [
+      "Familie de 2 persoane",
+      "185 de lei de persoană pe lună"
+     ],
+     [
+      "Familie de 3 persoane",
+      "170 de lei de persoană pe lună"
+     ],
+     [
+      "6 luni",
+      "1.008 lei"
+     ],
+     [
+      "12 luni",
+      "1.512 lei"
+     ]
+    ],
+    "nota": "Tabelul de pe site e din iunie 2024. Confirmă prețul la telefon.",
+    "sursa": {
+     "nume": "tabelul de pe site-ul sălii",
+     "url": "https://sportifygym.ro/tarife-si-abonamente/",
+     "texte": [
+      "2024/06/ABONAMENTE.png"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "dotari": {
+    "lista": [
+     "dușuri",
+     "vestiare",
+     "parcare",
+     "Wi-Fi"
+    ],
+    "sursa": {
+     "nume": "Wellhub",
+     "url": "https://wellhub.com/ro-ro/search/partners/y-d__WjDS1UZR-3Y9i02sCy-FPsfjgcJ7xUjkfGcjRK0Ja9exefY8QnX5ApdWiEH",
+     "texte": [
+      "Sportify",
+      "arcare",
+      "estiar"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "clase": {
+    "lista": [
+     "clase de grup",
+     "antrenament personal"
+    ],
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://sportifygym.ro/",
+     "texte": [
+      "grup-fitness, forta si antrenamente personale"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://sportifygym.ro/",
+   "instagram": "sportify.gym",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "oxygen-arena",
+   "nume": "Oxygen Arena",
+   "tipuri": [
+    "sala",
+    "clase"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Barajului 12",
+   "lat": 45.120389,
+   "lon": 24.372802,
+   "pozitie_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0735758085",
+     "sursa": "site-ul sălii",
+     "url": "https://oxygenarena.ro/tarife/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 07:00-22:00; Sa 09:00-20:00; Su 09:00-15:00",
+    "nota": "Cu abonament VIP intri la orice oră, zi și noapte.",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://oxygenarena.ro/tarife/",
+     "texte": [
+      "Vineri: 07 – 22",
+      "Sambata: 09 – 20",
+      "Duminica: 09 – 15"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-31": "07:00-22:00",
+     "2027-01-01": "07:00-22:00",
+     "2027-01-02": "07:00-22:00"
+    },
+    "nota": "VIP non-stop",
+    "sursa": {
+     "nume": "Instagram, @oxygen.arena24h",
+     "url": "https://www.instagram.com/p/DhHpFLEtLe-/",
+     "texte": [
+      "Deschis de sarbatori 07:00-22:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 210,
+    "sedinta": 40,
+    "an": 2000,
+    "randuri": [
+     [
+      "30 de zile, nelimitat",
+      "210 lei"
+     ],
+     [
+      "30 de zile, doar între 12 și 15",
+      "140 de lei"
+     ],
+     [
+      "15 zile",
+      "140 de lei"
+     ],
+     [
+      "O ședință",
+      "40 de lei"
+     ],
+     [
+      "30 de zile VIP, non-stop",
+      "350 de lei"
+     ],
+     [
+      "3 luni",
+      "550 de lei (VIP 900 de lei)"
+     ],
+     [
+      "6 luni",
+      "950 de lei (VIP 1.800 de lei)"
+     ],
+     [
+      "Un an",
+      "2.000 de lei (VIP 3.400 de lei)"
+     ]
+    ],
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://oxygenarena.ro/tarife/",
+     "texte": [
+      "210 LEI",
+      "40 LEI",
+      "VIP 30 ZILE 350 LEI",
+      "STANDARD 3 LUNI 550",
+      "STANDARD 6 LUNI 950",
+      "2000 LEI",
+      "3400 LEI"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "dotari": {
+    "lista": [
+     "saună",
+     "zonă de crossfit",
+     "terasă pentru antrenament"
+    ],
+    "nota": "Sauna se plătește separat: 50 de lei de persoană, minimum două, sau 80 de lei singur, luni–sâmbătă între 18 și 21.",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://oxygenarena.ro/tarife/",
+     "texte": [
+      "Acces sauna",
+      "crossfit",
+      "terasa"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "clase": {
+    "lista": [
+     "cycling",
+     "aerobic"
+    ],
+    "nota": "Incluse în abonament, cu programare.",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://oxygenarena.ro/tarife/",
+     "texte": [
+      "cycling, aerobic"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://oxygenarena.ro/",
+   "instagram": "oxygen.arena24h",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "apt-gym",
+   "nume": "APT GYM",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada General Magheru 4",
+   "lat": 45.1012211,
+   "lon": 24.364013,
+   "osm": "node/14264518800",
+   "telefoane": [
+    {
+     "numar": "0756397528",
+     "sursa": "site-ul sălii",
+     "url": "https://aptgym.ro/contact.html",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 07:00-22:00",
+    "nota": "Pentru sâmbătă și duminică sursele nu se potrivesc: site-ul sălii spune 09–20, iar OpenStreetMap 08:30–15 și 09–14. Sună înainte.",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://aptgym.ro/contact.html",
+     "texte": [
+      "Vineri: 07:00 – 22:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 200,
+    "elev": 150,
+    "elev_cine": "elevi și studenți",
+    "an": 2000,
+    "randuri": [
+     [
+      "O lună, nelimitat",
+      "200 de lei"
+     ],
+     [
+      "O lună, elevi și studenți",
+      "150 de lei"
+     ],
+     [
+      "Un an",
+      "2.000 de lei"
+     ]
+    ],
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://aptgym.ro/servicii.html",
+     "texte": [
+      "Nelimitat Lunar 200 lei",
+      "Student 150 lei",
+      "Anual 2.000 lei"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-25": "off",
+     "2026-12-26": "off",
+     "2026-12-31": "09:00-16:00",
+     "2027-01-01": "off",
+     "2027-01-02": "off",
+     "2027-01-03": "09:30-12:30"
+    },
+    "sursa": {
+     "nume": "Instagram, @club_sportiv_apt",
+     "url": "https://www.instagram.com/p/DhCzPmjRfvK/",
+     "imagine": true
+    },
+    "verificat": "2026-12-27"
+   },
+   "dotari": {
+    "lista": [
+     "greutăți libere",
+     "aparate",
+     "zonă cardio",
+     "6 antrenori",
+     "ședință de evaluare gratuită"
+    ],
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://aptgym.ro/servicii.html",
+     "texte": [
+      "reutăți"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://aptgym.ro/",
+   "instagram": "club_sportiv_apt",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "apex-centrum",
+   "nume": "Apex Centrum",
+   "tipuri": [
+    "sala",
+    "recuperare"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tineretului 1C, Family Center",
+   "lat": 45.0992519,
+   "lon": 24.3750584,
+   "osm": "node/13609226505",
+   "telefoane": [
+    {
+     "numar": "0748401832",
+     "sursa": "Stai Drept, centrul partener",
+     "url": "https://staidrept.com/contact/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 06:00-22:00; Sa,Su 09:00-14:00",
+    "sursa": {
+     "nume": "Instagram, @apex.centrum",
+     "url": "https://www.instagram.com/apex.centrum/",
+     "texte": [
+      "L-V: 6-22",
+      "S-D: 9-14"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 200,
+    "elev": 160,
+    "elev_cine": "elevi de gimnaziu și liceu",
+    "randuri": [
+     [
+      "O lună, nelimitat",
+      "200 de lei"
+     ],
+     [
+      "O lună, elevi de gimnaziu și liceu",
+      "160 de lei"
+     ],
+     [
+      "Părinte și copil",
+      "160 de lei de persoană pe lună"
+     ]
+    ],
+    "sursa": {
+     "nume": "Instagram, @apex.centrum",
+     "url": "https://www.instagram.com/p/Df4KX7WNZHW/",
+     "texte": [
+      "De la 200 lei la doar 160 lei/lună"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "dotari": {
+    "lista": [
+     "saună",
+     "dușuri",
+     "vestiare",
+     "parcare la intrare",
+     "kinetoterapie",
+     "fizioterapie"
+    ],
+    "sursa": {
+     "nume": "site-ul Stai Drept, centrul partener",
+     "url": "https://staidrept.com/centru/",
+     "texte": [
+      "saună",
+      "Parcare la intrare",
+      "vestiare cu dușuri",
+      "kinetoterapie"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "instagram": "apex.centrum",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "fitness-cool",
+   "nume": "Fitness Cool",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 53–55, bloc X3, parter",
+   "telefoane": [
+    {
+     "numar": "0755570027",
+     "sursa": "cylex.ro",
+     "url": "https://ramnicu-valcea.cylex.ro/firma/fitness+cool-1443697.html",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 08:00-22:00; Sa 08:00-16:00",
+    "sursa": {
+     "nume": "Instagram, @fitnesscoolvl",
+     "url": "https://www.instagram.com/fitnesscoolvl/",
+     "texte": [
+      "L V : 8:00-22:00",
+      "S : 08:00 - 16:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 210,
+    "sedinta": 30,
+    "elev": 160,
+    "elev_cine": "elevi, studenți și pensionari",
+    "randuri": [
+     [
+      "O lună, nelimitat",
+      "210 lei"
+     ],
+     [
+      "O lună, elevi, studenți și pensionari",
+      "160 de lei"
+     ],
+     [
+      "O ședință",
+      "30 de lei"
+     ],
+     [
+      "3 luni",
+      "550 de lei"
+     ],
+     [
+      "6 luni",
+      "1.000 de lei"
+     ]
+    ],
+    "sursa": {
+     "nume": "Instagram, @fitnesscoolvl",
+     "url": "https://www.instagram.com/fitnesscoolvl/",
+     "texte": [
+      "1 ședință - 30 RON",
+      "ABN - 210 RON",
+      "160 RON"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-25": "off",
+     "2026-12-26": "off",
+     "2026-12-31": "08:00-14:00",
+     "2027-01-01": "off",
+     "2027-01-02": "off",
+     "2026-12-27": "off",
+     "2027-01-03": "off"
+    },
+    "sursa": {
+     "nume": "Instagram, @fitnesscoolvl",
+     "url": "https://www.instagram.com/p/DhHzngYham1/",
+     "imagine": true
+    },
+    "verificat": "2026-12-27"
+   },
+   "instagram": "fitnesscoolvl",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "gym-star",
+   "nume": "Gym Star",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Ionel Geantă",
+   "lat": 45.1130418,
+   "lon": 24.3682294,
+   "osm": "node/13133850618",
+   "telefoane": [
+    {
+     "numar": "0350421996",
+     "sursa": "Wellhub",
+     "url": "https://wellhub.com/ro-ro/search/partners/gym-star/",
+     "verificat": "2026-12-27"
+    },
+    {
+     "numar": "0772223796",
+     "sursa": "fitnet.ro",
+     "url": "https://fitnet.ro/club-fitness-gym-star",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "dotari": {
+    "lista": [
+     "saună",
+     "vestiar",
+     "parcare"
+    ],
+    "sursa": {
+     "nume": "fitnet.ro",
+     "url": "https://fitnet.ro/club-fitness-gym-star",
+     "texte": [
+      "arcare",
+      "aun"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-25": "off",
+     "2026-12-26": "off",
+     "2026-12-31": "off",
+     "2027-01-01": "off",
+     "2027-01-02": "off"
+    },
+    "sursa": {
+     "nume": "Instagram, @gymstarvalcea",
+     "url": "https://www.instagram.com/p/DhR8sUPudt2/",
+     "imagine": true
+    },
+    "verificat": "2026-12-27"
+   },
+   "clase": {
+    "lista": [
+     "sală de box, gratuită pentru abonați"
+    ],
+    "sursa": {
+     "nume": "Instagram, @gymstarvalcea",
+     "url": "https://www.instagram.com/p/Dg9rW4nIoQV/",
+     "imagine": true
+    },
+    "verificat": "2026-12-27"
+   },
+   "instagram": "gymstarvalcea",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "gym-bulevard",
+   "nume": "Gym Bulevard",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 17A",
+   "lat": 45.0884476,
+   "lon": 24.3700629,
+   "osm": "node/9713981910",
+   "telefoane": [
+    {
+     "numar": "0740314064",
+     "sursa": "fitnet.ro",
+     "url": "https://fitnet.ro/club-fitness-gym-bulevard-ramnicu-valcea",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "sarbatori": {
+    "zile": {
+     "2026-12-25": "off",
+     "2026-12-26": "off",
+     "2026-12-31": "08:00-14:00",
+     "2027-01-01": "off",
+     "2027-01-02": "off",
+     "2026-12-27": "off",
+     "2027-01-03": "off"
+    },
+    "sursa": {
+     "nume": "Instagram, @gymbulevard",
+     "url": "https://www.instagram.com/p/DhR51OWIL-g/",
+     "imagine": true
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 170,
+    "randuri": [
+     [
+      "O lună, din ianuarie 2027",
+      "170 de lei"
+     ]
+    ],
+    "nota": "Până la 31 decembrie 2026, luna costă 150 de lei, iar 3 luni, 400 de lei.",
+    "nota_pana": "2026-12-31",
+    "sursa": {
+     "nume": "Instagram, @gymbulevard",
+     "url": "https://www.instagram.com/p/DdRRMW1oqXW/",
+     "imagine": true
+    },
+    "verificat": "2026-12-27"
+   },
+   "instagram": "gymbulevard",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "spartan-gym",
+   "nume": "Spartan Gym",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Dacia 20A, demisol",
+   "lat": 45.099574,
+   "lon": 24.363412,
+   "pozitie_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0749965503",
+     "sursa": "cylex.ro",
+     "url": "https://ramnicu-valcea.cylex.ro/firma/spartan+gym-1347002.html",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "phoenix-gym",
+   "nume": "Phoenix Gym",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 295",
+   "lat": 45.1369266,
+   "lon": 24.3654048,
+   "osm": "way/410346687",
+   "telefoane": [
+    {
+     "numar": "0755198363",
+     "sursa": "cylex.ro",
+     "url": "https://ramnicu-valcea.cylex.ro/firma/phoenix+gym-1350938.html",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "enigma-gym",
+   "nume": "Enigma Gym",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Tineretului 1B",
+   "lat": 45.096321,
+   "lon": 24.375806,
+   "sursa": {
+    "nume": "Șoimii Sportului",
+    "url": "https://www.soimiisportului.ro/county-22-valcea"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "w-gym",
+   "nume": "W-Gym",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Marin Preda 4, Complex W",
+   "lat": 45.09382,
+   "lon": 24.376733,
+   "pozitie_aproximativa": true,
+   "facebook": "Fitness.W.Gym",
+   "sursa": {
+    "nume": "Șoimii Sportului",
+    "url": "https://www.soimiisportului.ro/county-22-valcea"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "apt-gym-pro",
+   "nume": "APT GYM Pro",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian",
+   "sursa": {
+    "nume": "fișa Google Maps"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "kj-universe",
+   "nume": "K.J. Universe",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Știrbei Vodă 87",
+   "lat": 45.105194,
+   "lon": 24.348926,
+   "telefoane": [
+    {
+     "numar": "0758406435",
+     "sursa": "cylex.ro",
+     "url": "https://ramnicu-valcea.cylex.ro/firma/k.j.universe-1234946.html",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "align-pilates-reformer",
+   "nume": "Align Pilates Reformer",
+   "tipuri": [
+    "pilates"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Eroilor 38, bloc PER 2, parter",
+   "lat": 45.101747,
+   "lon": 24.374377,
+   "pozitie_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0771713376",
+     "sursa": "site-ul studioului",
+     "url": "https://alignpilatesstudio.ro/preturi-clase/",
+     "verificat": "2026-12-27"
+    },
+    {
+     "numar": "0775380135",
+     "sursa": "site-ul studioului",
+     "url": "https://alignpilatesstudio.ro/preturi-clase/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "Mo-Fr 08:00-22:00; Sa,Su 10:00-18:00",
+    "nota": "Se intră cu programare, la oră.",
+    "sursa": {
+     "nume": "site-ul studioului",
+     "url": "https://alignpilatesstudio.ro/preturi-clase/",
+     "texte": [
+      "Vineri: 08:00 - 22:00",
+      "Duminică: 10:00 - 18:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "sedinta": 45,
+    "randuri": [
+     [
+      "O clasă",
+      "45 de lei"
+     ],
+     [
+      "4 clase",
+      "140 de lei"
+     ],
+     [
+      "8 clase",
+      "280 de lei"
+     ]
+    ],
+    "sursa": {
+     "nume": "site-ul studioului",
+     "url": "https://alignpilatesstudio.ro/preturi-clase/",
+     "texte": [
+      "1 clasa lei 45",
+      "4 intrari lei 140",
+      "8 intrari lei 280"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "clase": {
+    "lista": [
+     "pilates reformer"
+    ],
+    "sursa": {
+     "nume": "site-ul studioului",
+     "url": "https://alignpilatesstudio.ro/preturi-clase/",
+     "texte": [
+      "eformer"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://alignpilatesstudio.ro/",
+   "instagram": "align_reformer_studio",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "anka-pilates-reformer",
+   "nume": "Anka Pilates Reformer",
+   "tipuri": [
+    "pilates"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Aleea Muzicii, bloc Ro5",
+   "sursa": {
+    "nume": "StilHub",
+    "url": "https://stilhub.ro/valcea/ramnicu-valcea/fitness-cool"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "ahamta-yoga",
+   "nume": "Ahamta Yoga",
+   "tipuri": [
+    "pilates"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Calea lui Traian 145, bloc D4",
+   "lat": 45.1068413,
+   "lon": 24.363265,
+   "osm": "node/13149483551",
+   "telefoane": [
+    {
+     "numar": "0721556696",
+     "sursa": "pagina de rezervări a studioului",
+     "url": "https://ahamtayoga.setmore.com",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "preturi": {
+    "sedinta": 45,
+    "randuri": [
+     [
+      "O ședință de o oră",
+      "45 de lei"
+     ]
+    ],
+    "sursa": {
+     "nume": "pagina de rezervări a studioului",
+     "url": "https://ahamtayoga.setmore.com",
+     "texte": [
+      "Preț : 45 lei"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "rezervari": "https://ahamtayoga.setmore.com",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "fit-academy",
+   "nume": "Fit Academy",
+   "tipuri": [
+    "clase",
+    "pilates",
+    "femei"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Mărășești 5",
+   "lat": 45.1103817,
+   "lon": 24.3666465,
+   "osm": "node/13138234152",
+   "telefoane": [
+    {
+     "numar": "0754422942",
+     "sursa": "Instagram, @fitacademyvalcea",
+     "url": "https://www.instagram.com/fitacademyvalcea/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "clase": {
+    "lista": [
+     "cardio",
+     "zumba",
+     "pilates",
+     "yoga"
+    ],
+    "sursa": {
+     "nume": "Instagram, @fitacademyvalcea",
+     "url": "https://www.instagram.com/fitacademyvalcea/",
+     "texte": [
+      "Cardio & Zumba",
+      "Pilates & Yoga"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "instagram": "fitacademyvalcea",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "respect-gym",
+   "nume": "Respect Gym",
+   "tipuri": [
+    "lupte"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Bulevardul Dem Rădulescu 17A",
+   "lat": 45.0884476,
+   "lon": 24.3700629,
+   "telefoane": [
+    {
+     "numar": "0757136552",
+     "sursa": "site-ul clubului",
+     "url": "https://respectgymvalcea.ro/contact-us/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "nota": "Antrenamente luni–vineri, de la ora 17.",
+    "sursa": {
+     "nume": "Instagram, @respectgymvalcea",
+     "url": "https://www.instagram.com/respectgymvalcea/",
+     "texte": [
+      "L-V de la ora 17:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "clase": {
+    "lista": [
+     "box",
+     "kickboxing K1"
+    ],
+    "sursa": {
+     "nume": "Instagram, @respectgymvalcea",
+     "url": "https://www.instagram.com/respectgymvalcea/",
+     "texte": [
+      "KICKBOXING K1"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://respectgymvalcea.ro/",
+   "instagram": "respectgymvalcea",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "the-beast-team-mma",
+   "nume": "The Beast Team MMA",
+   "tipuri": [
+    "lupte"
+   ],
+   "localitate": "Râmnicu Vâlcea",
+   "adresa": "Strada Marin Preda 4",
+   "lat": 45.09382,
+   "lon": 24.376733,
+   "pozitie_aproximativa": true,
+   "sursa": {
+    "nume": "Șoimii Sportului",
+    "url": "https://www.soimiisportului.ro/county-22-valcea"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "saiyan-gym-dragasani",
+   "nume": "Saiyan Gym",
+   "tipuri": [
+    "sala",
+    "recuperare"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Regele Carol 51",
+   "lat": 44.662938,
+   "lon": 24.262779,
+   "telefoane": [
+    {
+     "numar": "0732805987",
+     "sursa": "site-ul sălii",
+     "url": "https://saiyangym.ro/contact",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "08:00-22:00",
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://saiyangym.ro/contact",
+     "texte": [
+      "8:00 - 22:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "sarbatori": {
+    "zile": {
+     "2026-12-31": "08:00-19:00",
+     "2027-01-01": "off",
+     "2027-01-02": "08:00-22:00"
+    },
+    "sursa": {
+     "nume": "Instagram, @saiyangym",
+     "url": "https://www.instagram.com/p/DhbZcarJuOE/",
+     "texte": [
+      "DESCHIS până la **19:00**",
+      "ÎNCHIS"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "preturi": {
+    "luna": 170,
+    "sedinta": 25,
+    "an": 1680,
+    "randuri": [
+     [
+      "O lună, nelimitat",
+      "170 de lei"
+     ],
+     [
+      "O ședință",
+      "25 de lei"
+     ],
+     [
+      "O săptămână",
+      "70 de lei"
+     ],
+     [
+      "Două săptămâni",
+      "120 de lei"
+     ],
+     [
+      "2 luni",
+      "320 de lei"
+     ],
+     [
+      "6 luni",
+      "900 de lei"
+     ],
+     [
+      "12 luni",
+      "1.680 de lei"
+     ]
+    ],
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://saiyangym.ro/pricing",
+     "texte": [
+      "price:`170`",
+      "price:`1680`",
+      "price:`25`"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "dotari": {
+    "lista": [
+     "aparate de forță",
+     "greutăți libere",
+     "zonă cardio",
+     "vestiar",
+     "dușuri",
+     "kinetoterapie"
+    ],
+    "sursa": {
+     "nume": "site-ul sălii",
+     "url": "https://saiyangym.ro/",
+     "texte": [
+      "greutăți libere",
+      "Vestiar și dușuri incluse",
+      "inetoterapie"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "site": "https://saiyangym.ro/",
+   "instagram": "saiyangym",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "sim-gym-dragasani",
+   "nume": "Sim Gym by Alin Simoiu",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Drăgășani",
+   "adresa": "Strada Decebal 1",
+   "lat": 44.658042,
+   "lon": 24.265745,
+   "pozitie_aproximativa": true,
+   "sursa": {
+    "nume": "fișa Google Maps"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "apex-gym-berbesti",
+   "nume": "Apex Gym Berbești",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Berbești",
+   "adresa": "Strada Principală",
+   "lat": 44.988101,
+   "lon": 23.86854,
+   "pozitie_aproximativa": true,
+   "telefoane": [
+    {
+     "numar": "0754763654",
+     "sursa": "Instagram, @apex.gym.berbesti",
+     "url": "https://www.instagram.com/apex.gym.berbesti/",
+     "verificat": "2026-12-27"
+    },
+    {
+     "numar": "0757604981",
+     "sursa": "Instagram, @apex.gym.berbesti",
+     "url": "https://www.instagram.com/apex.gym.berbesti/",
+     "verificat": "2026-12-27"
+    }
+   ],
+   "program": {
+    "ore": "08:00-23:00",
+    "sursa": {
+     "nume": "Instagram, @apex.gym.berbesti",
+     "url": "https://www.instagram.com/apex.gym.berbesti/",
+     "texte": [
+      "L-D: 08:00-23:00"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "dotari": {
+    "lista": [
+     "zonă cardio",
+     "zonă de forță"
+    ],
+    "nota": "Sală deschisă la 1 iulie 2026.",
+    "sursa": {
+     "nume": "Instagram, @apex.gym.berbesti",
+     "url": "https://www.instagram.com/apex.gym.berbesti/",
+     "texte": [
+      "Cardio • Strength"
+     ]
+    },
+    "verificat": "2026-12-27"
+   },
+   "instagram": "apex.gym.berbesti",
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "bij-fitness-center-horezu",
+   "nume": "BIJ Fitness Center",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Horezu",
+   "adresa": "Strada Constantin Brâncoveanu 40",
+   "lat": 45.1485642,
+   "lon": 23.9974998,
+   "osm": "node/12099093647",
+   "verificat": "2026-12-27",
+   "sursa": {
+    "nume": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/12099093647"
+   }
+  },
+  {
+   "id": "brothers-fit-gym-babeni",
+   "nume": "Brothers Fit Gym",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Băbeni",
+   "adresa": "Strada Dragoș Vrânceanu 150, bloc A5",
+   "lat": 44.966901,
+   "lon": 24.2357,
+   "pozitie_aproximativa": true,
+   "sursa": {
+    "nume": "fișa Google Maps"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "gym-house-balcesti",
+   "nume": "Gym House",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Bălcești",
+   "adresa": "Calea Craiovei 7",
+   "lat": 44.614444,
+   "lon": 23.935674,
+   "pozitie_aproximativa": true,
+   "facebook": "housegym2022",
+   "sursa": {
+    "nume": "Șoimii Sportului",
+    "url": "https://www.soimiisportului.ro/county-22-valcea"
+   },
+   "verificat": "2026-12-27"
+  },
+  {
+   "id": "the-parkclub-gym-brezoi",
+   "nume": "The ParkClub Gym",
+   "tipuri": [
+    "sala"
+   ],
+   "localitate": "Brezoi",
+   "adresa": "Strada Unirii, bloc M6, parter",
+   "lat": 45.343822,
+   "lon": 24.245589,
+   "pozitie_aproximativa": true,
+   "sursa": {
+    "nume": "fișa Google Maps"
+   },
+   "verificat": "2026-12-27"
+  }
+ ]
+}

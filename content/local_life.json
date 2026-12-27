@@ -29,54 +29,9 @@
   },
   "restaurants": [],
   "daily_menus": [],
-  "fitness": [
-    {
-      "id": "stay-fit-gym-valcea-central",
-      "name": "Stay Fit Gym Vâlcea Central",
-      "locality": "Râmnicu Vâlcea",
-      "address": "Calea lui Traian 127, Winmarkt",
-      "activities": [
-        "fitness",
-        "aerobic",
-        "functional training",
-        "cycling",
-        "cardio"
-      ],
-      "hours": null,
-      "source_url": "https://stayfit.ro/valcea/",
-      "checked_at": "2026-09-24T15:06:00+03:00"
-    },
-    {
-      "id": "sportify",
-      "name": "Sportify",
-      "locality": "Râmnicu Vâlcea",
-      "address": "Calea lui Traian 68",
-      "activities": [
-        "group fitness",
-        "forță",
-        "antrenamente personale"
-      ],
-      "hours": null,
-      "source_url": "https://sportifygym.ro/",
-      "checked_at": "2026-09-24T15:06:00+03:00"
-    },
-    {
-      "id": "fitness-cool",
-      "name": "Fitness Cool",
-      "locality": "Râmnicu Vâlcea",
-      "address": "Bulevardul Dem Rădulescu 53–55, Bloc X3, parter",
-      "activities": [
-        "fitness"
-      ],
-      "hours": null,
-      "source_url": "https://stilhub.ro/valcea/ramnicu-valcea/fitness-cool",
-      "checked_at": "2026-09-24T15:06:00+03:00"
-    }
-  ],
   "policy": {
     "dynamic_surfaces_replace_from_civora": true,
     "cinema_expired_showtimes_removed_at_sync": true,
-    "daily_menu_same_day_only": true,
-    "fitness_current_address_from_canonical_surface": true
+    "daily_menu_same_day_only": true
   }
 }
