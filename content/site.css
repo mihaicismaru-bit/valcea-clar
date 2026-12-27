@@ -1050,3 +1050,36 @@ body.theme-editorial-2026{
   .ghid-card .ghid-suna span{display:none}
   .ghid-formular{padding:18px 14px}
 }
+.schi section{margin:34px 0}.schi section>h2{margin:0 0 10px;padding-top:14px;border-top:2px solid var(--ink);font:700 28px/1.1 var(--display)}
+.schi p,.schi li{max-width:44em;font-size:16px}.schi .ghid-mic{font-size:13px}
+.schi section>ul{margin:0 0 12px;padding-left:20px}.schi li{margin:5px 0}
+.schi-file{display:flex;gap:22px;border-bottom:1px solid var(--line)}
+.schi-file a{padding:12px 0 10px;font:700 16px/1.2 var(--ui);text-decoration:none;border-bottom:3px solid transparent}
+.schi-file .is-active{border-color:var(--accent)}
+.schi-citire{color:var(--muted)}
+.schi-alerta{margin:0 0 12px;padding:14px 16px;border-radius:var(--radius);background:#fff3c4}
+.schi-alerta[data-culoare=portocaliu]{background:#ffdcb0}.schi-alerta[data-culoare="roșu"]{background:#ffd0cc}
+.schi-alerta p{margin:4px 0 0}
+.schi-atentie{padding:12px 14px;border-radius:var(--radius);background:var(--soft)}
+.schi-tabel{overflow-x:auto;margin:0 0 14px}
+.schi table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.schi th,.schi td{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.schi thead th{color:var(--muted);font-size:13px;font-weight:400}.schi tbody th{font-weight:400}
+.schi small{display:block;color:var(--muted);font-size:13px;font-weight:400}
+.schi-da{font-weight:700;color:#17663a}.schi-nu{color:var(--muted)}
+.schi-inchis strong{color:var(--accent)}
+.schi-comparatie{table-layout:fixed}.schi-comparatie thead td{width:26%;border-bottom:1px solid var(--line)}
+.schi .schi-comparatie thead th{color:var(--ink);font:700 26px/1.1 var(--display)}
+.schi-comparatie tbody th{color:var(--muted)}.schi-comparatie tbody td{font-size:17px;overflow-wrap:anywhere}
+.schi-total td{font-weight:700}
+.schi-cadru iframe{display:block;width:100%;aspect-ratio:16/9;margin-top:14px;border:0;border-radius:var(--radius);background:#000}
+.schi-firme{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.schi-firma{padding:14px 0;border-bottom:1px solid var(--line)}.schi-firma h3{margin:0;font:700 20px/1.2 var(--display)}
+.schi-firma p{margin:3px 0 10px;color:var(--muted);font-size:15px}
+.schi-stiri{font:700 18px/1.3 var(--display)}
+@media(max-width:620px){
+  .schi-firme{grid-template-columns:1fr}
+  .schi th,.schi td{padding-right:10px}
+  .schi-comparatie thead td{width:27%}.schi .schi-comparatie thead th{font-size:20px}.schi-comparatie tbody td{font-size:15px}
+}
+.schi [hidden]{display:none}

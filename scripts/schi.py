@@ -13,6 +13,7 @@ import argparse
 import html
 import io
 import json
+import math
 import re
 import sys
 import urllib.request
@@ -73,6 +74,26 @@ def lei(valoare):
 
 # --- Transalpina: datele publicate de operator ---
 
+def restaurante(doc: dict) -> list[dict]:
+    """Localurile din lista domeniului schiabil, de la cel mai apropiat de telegondolă."""
+    baza = doc['coordinates']['base']
+    randuri = []
+    for p in doc.get('partners') or []:
+        if not any('restaurant' in t.lower() for t in p.get('tags') or []):
+            continue
+        text = str(p.get('description') or '')
+        unde = re.search(r'Obârșia[ -]Lotrului|Voineasa|Mălaia', text)
+        km = re.search(r'(\d+(?:,\d)?) km de', text)
+        punct = re.search(r'query=([\d.]+),([\d.]+)$', str(p.get('mapsUrl') or ''))
+        departe = math.hypot(float(punct[1]) - baza['lat'], (float(punct[2]) - baza['lng']) * 0.7) if punct else 9
+        randuri.append((departe, {
+            'nume': p['name'], 'telefon': telefon(p.get('phone')),
+            'unde': ', '.join(filter(None, [unde[0] if unde else '', f'la {km[1]} km de pârtie' if km else ''])),
+            'harta': p['mapsUrl'] if punct and p['mapsUrl'].startswith('https://www.google.com/maps/') else '',
+            'site': p['website'] if re.match(r'https?://', str(p.get('website') or '')) else ''}))
+    return [r for _, r in sorted(randuri, key=lambda r: r[0])]
+
+
 def transalpina(doc: dict) -> dict:
     """Starea pârtiilor, programul și tarifele din fișierul din care își face operatorul pagina."""
     stari = {'open': True, 'closed': False}
@@ -98,12 +119,7 @@ def transalpina(doc: dict) -> dict:
         'puncte': [{'nume': p['label'], 'adult': lei(p['price'])} for p in tarife.get('pointPasses') or []],
         'plimbare': {'adult': lei(plimbare.get('adult')), 'copil': lei(plimbare.get('child3_12'))},
         'parcare': lei(tarife.get('parkingPerDay')),
-        'restaurante': [
-            {'nume': p['name'], 'telefon': telefon(p.get('phone')),
-             'harta': p['mapsUrl'] if str(p.get('mapsUrl') or '').startswith('https://www.google.com/maps/') else '',
-             'site': p['website'] if re.match(r'https?://', str(p.get('website') or '')) else ''}
-            for p in doc.get('partners') or [] if any('restaurant' in t.lower() for t in p.get('tags') or [])],
-        'schi_la_cazare': [p['name'] for p in doc.get('partners') or [] if 'Ski Rent' in (p.get('tags') or [])],
+        'restaurante': restaurante(doc),
     }
 
 
@@ -145,11 +161,12 @@ def ranca_echipament(pagina: str) -> dict:
 
 
 def robert_rent(pagina: str) -> dict:
+    """Pagina vine în română sau în engleză, după vizitator."""
     return {'modificat': modificat(pagina), 'preturi': preturi(text_simplu(pagina), {
-        'Schiuri, clăpari și bețe': r'\(Skis \+ Boots \+ Poles\)',
+        'Schiuri, clăpari și bețe': r'\((?:Skis \+ Boots \+ Poles|Ski \+ Cl[ăa]pari \+ Be[țt]e) ?\)',
         'Snowboard și boots': r'\(SnowBoard \+ Boots\)',
-        'Cască': r'Helmet',
-        'Ochelari': r'Glasses',
+        'Cască': r'(?:Helmet|Casc[ăa])',
+        'Ochelari': r'(?:Glasses|Ochelari)',
         'Sanie': r'Sanie',
     })}
 

@@ -35,12 +35,6 @@ jobs:
       - name: Probă (nu scrie nimic)
         if: github.event_name == 'pull_request'
         run: python3 scripts/schi.py
-      - name: TEMP probe
-        if: github.event_name == 'pull_request'
-        run: |
-          cd scripts
-          python3 -c "import schi; t=schi.text_simplu(schi.citeste_text(schi.ROBERT_RENT)); i=t.find('lei'); print(i, t[max(0,i-300):i+700])" || true
-
       - name: Citește și salvează
         if: github.event_name != 'pull_request'
         run: |

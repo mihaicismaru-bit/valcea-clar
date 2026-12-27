@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from pathlib import Path
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from urllib.parse import quote
 import html
@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 import unicodedata
 
 import ghid_restaurante
+import ghid_schi
 import prospetime
 from media_assets import materialize_media
 
@@ -348,6 +349,7 @@ local_life = load('local_life.json') if (C / 'local_life.json').exists() else {}
 sports = local_life.get('sports') or []
 cinema = local_life.get('cinema') or {'venues': [], 'screenings': []}
 ghid = load('restaurante.json')
+schi = load('schi.json')
 # ce nu a mai fost regăsit la sursă în termen nu ajunge pe site
 ghid['localuri'] = [prospetime.curat(row, datetime.now(ZoneInfo('Europe/Bucharest')).date()) for row in ghid['localuri']]
 restaurants = ghid['localuri']
@@ -623,6 +625,7 @@ def local_life_tabs(active='events'):
         ('cinema', '/unde-iesim/cinema/', 'Cinema', bool(cinema.get('screenings') or cinema.get('venues'))),
         ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
         ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(restaurants)),
+        ('ski', ghid_schi.RUTA, 'Schi', ghid_schi.in_sezon(date.fromisoformat(local_today()))),
         ('fitness', '/unde-iesim/fitness/', 'Fitness', bool(fitness)),
     ]
     tabs = [(key, path, label) for key, path, label, shown in tabs if shown or key == active]
@@ -669,6 +672,9 @@ def home_local_life():
         title = str(first.get('film') or 'Program cinema')
         detail = f'{", ".join(first.get("times") or [])}' + (f' · +{more} filme' if more > 0 else '')
         tiles.append(('CINEMA AZI', title, detail, '/unde-iesim/cinema/'))
+
+    if ghid_schi.in_sezon(date.fromisoformat(today)):
+        tiles.append(('SCHI', 'Transalpina și Rânca, azi', 'Pârtii, vreme, drumuri și prețuri', ghid_schi.RUTA))
 
     if not tiles:
         # fără nimic programat, secțiunea nu se mai arată goală pe prima pagină
@@ -1070,6 +1076,22 @@ for loc, n in ghid_restaurante.localitati_principale(restaurants, ghid_restauran
         route, 'local-life-page'))
     restaurant_routes.append(route)
 
+# --- schi: datele de zi cu zi le citește browserul din schi.json ---
+(OUT / 'assets/schi.js').write_text((C / 'schi.js').read_text(encoding='utf-8'), encoding='utf-8')
+schi_date = os.environ.get('VALCEA_CLAR_SCHI', ghid_schi.DATE)
+schi_stiri = {row['id']: ghid_schi.stiri(row, articles, date.fromisoformat(local_today()), parse_dt, story_href) for row in schi['statiuni']}
+schi_routes = [(
+    ghid_schi.RUTA, 'Schi la Transalpina și Rânca azi: pârtii, zăpadă, prețuri — VÂLCEA CLAR',
+    ghid_schi.pagina_comparatie(schi, u, local_life_tabs('ski'), schi_stiri['transalpina'], schi_date),
+    'Transalpina sau Rânca? Pârtii deschise, vremea, drumurile, skipass și închirieri, comparate azi.')]
+schi_routes += [(
+    ghid_schi.ruta(row), f'Schi la {row["nume"]}: pârtii, webcam, vreme și prețuri azi — VÂLCEA CLAR',
+    ghid_schi.pagina_statiune(row, schi, u, local_life_tabs('ski'), schi_stiri[row['id']], schi_date),
+    f'{row["nume"]} azi: starea pârtiilor, camere live, prognoza, drumul, prețuri la skipass și echipament, unde mâncăm.')
+    for row in schi['statiuni']]
+for route, title, body, desc in schi_routes:
+    write_route(route, shell(title, body, desc, route, 'local-life-page'))
+
 section_routes = []
 for section in sections:
     section_articles = [article for article in articles if article.get('section') == section]
@@ -1182,7 +1204,7 @@ for path, page_articles in product_routes + section_routes:
     sitemap_entries.append((path, page_lastmod))
 for route, _, _, _ in local_life_routes:
     sitemap_entries.append((route, latest_value))
-sitemap_entries.extend((route, '') for route in restaurant_routes)
+sitemap_entries.extend((route, '') for route in restaurant_routes + [row[0] for row in schi_routes])
 for article in articles:
     sitemap_entries.append((f'/stiri/{article["id"]}/', sitemap_lastmod(article.get('published'))))
 
