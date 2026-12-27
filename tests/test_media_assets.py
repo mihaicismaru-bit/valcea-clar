@@ -48,6 +48,17 @@ class VerifiedBuildReuseTests(unittest.TestCase):
                 self.assertTrue(download.called)
                 self.assertTrue(json.loads((target / 'provenance.json').read_text())['mirror_failures'])
 
+    def test_own_photo_is_read_from_the_repo_without_network(self):
+        foto = self.root / 'editorial' / 'foto'
+        foto.mkdir(parents=True)
+        (foto / 'x.jpg').write_bytes(self.data)
+        (self.root / 'secret.jpg').write_bytes(self.data)
+        own = {**self.article, 'image_fetch_url': 'editorial/foto/x.jpg', 'image_origin_url': 'editorial/foto/x.jpg'}
+        with patch.object(media, 'ROOT', self.root), patch.object(media, 'urlopen', side_effect=AssertionError('network')):
+            self.assertEqual(media.materialize_media(self.root / 'own', [own]), {'verified.jpg'})
+            with self.assertRaises(ValueError):
+                media._download_image('editorial/foto/../../secret.jpg')
+
     def test_corrupt_bytes_are_rejected_and_fetched_again(self):
         (self.previous / 'verified.jpg').write_bytes(b'\xff\xd8\xffcorrupt')
         with patch.object(media, '_download_image', return_value=(self.data, self.article['image_fetch_url'])) as download:

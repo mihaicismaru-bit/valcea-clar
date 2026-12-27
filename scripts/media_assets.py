@@ -15,6 +15,7 @@ CONTENT = ROOT / 'content'
 MAX_REMOTE_BYTES = 12 * 1024 * 1024
 UA = 'VÂLCEA-CLAR-Public-Media-Mirror/1.0 (+https://valceaclar.ro/)'
 LIVE_MEDIA_ROOT = 'https://valceaclar.ro/media/'
+FOTO_PROPRII = 'editorial/foto/'  # fotografiile din depozit au ca adresă calea lor, nu un URL
 
 
 def _local_manifest() -> dict:
@@ -53,7 +54,19 @@ def _looks_like_image(data: bytes) -> bool:
     )
 
 
+def _foto_proprie(cale: str) -> bytes:
+    fisier = (ROOT / cale).resolve()
+    if not fisier.is_relative_to((ROOT / FOTO_PROPRII).resolve()):
+        raise ValueError('unsafe own photo path: ' + cale)
+    data = fisier.read_bytes()
+    if len(data) > MAX_REMOTE_BYTES or not _looks_like_image(data):
+        raise ValueError('own photo is not a usable image: ' + cale)
+    return data
+
+
 def _download_image(url: str) -> tuple[bytes, str]:
+    if url.startswith(FOTO_PROPRII):
+        return _foto_proprie(url), url
     _safe_remote_url(url)
     req = Request(
         url,
@@ -196,7 +209,7 @@ def materialize_media(target: Path, articles: list[dict] | None = None, *, previ
         (target / name).write_bytes(data)
         available.add(name)
         mirrored += 1
-        delivery = (
+        delivery = 'own_photo' if final_url.startswith(FOTO_PROPRII) else (
             'civora_verified_build_mirror'
             if final_url.startswith(spec['fetch_url'])
             else 'verified_public_copy_recovery'

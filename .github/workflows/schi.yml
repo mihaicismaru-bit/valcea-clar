@@ -21,6 +21,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   schi:
@@ -46,3 +47,6 @@ jobs:
           git worktree add -B redactie-stare stare FETCH_HEAD
           python3 scripts/schi.py --stare stare
           bash scripts/salveaza_stare.sh stare "schi"
+          gh workflow run civora-sync.yml --ref main -f forteaza=true
+        env:
+          GH_TOKEN: ${{ github.token }}

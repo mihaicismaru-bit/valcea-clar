@@ -292,7 +292,7 @@ def main(argv=None) -> int:
         return verifica(token)
     if args.etapa == 'inlocuieste':
         return inlocuieste(args.stare, token, args.id or '')
-    return posteaza(args.stare, token, os.environ.get('GITHUB_REPOSITORY', 'mihaicismaru-bit/valcea-clar'))
+    return posteaza(args.stare, token, os.environ['GITHUB_REPOSITORY'])
 
 
 if __name__ == '__main__':
