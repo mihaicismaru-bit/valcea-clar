@@ -17,11 +17,15 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cautare  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 ARTICOLE = ROOT / 'content' / 'articles.json'
 PROPUNERI = ROOT / 'editorial' / 'propuneri'
 SOCIAL = ROOT / 'editorial' / 'social'
 POLITICIENI = ROOT / 'editorial' / 'politicieni.json'
+SURSE = ROOT / 'editorial' / 'surse.json'
 EVENIMENTE = ROOT / 'content' / 'events.json'
 SITE = 'https://valceaclar.ro'
 MAX_CURENTE = 12
@@ -51,6 +55,10 @@ def valideaza(propunere: dict, nume: str, existente: set[str]) -> list[str]:
     for s in art.get('sources') or []:
         if not str(s.get('url', '')).startswith(('http://', 'https://')):
             erori.append(f'{nume}: sursă fără link valid')
+    presa = cautare.gazde_surse(json.loads(SURSE.read_text(encoding='utf-8'))['sources'])[1]
+    adrese = [str(s.get('url', '')) for s in art.get('sources') or []]
+    if adrese and all(cautare.e_presa(u, presa) for u in adrese):
+        erori.append(f'{nume}: doar surse din presă; articolul are nevoie de o sursă oficială (stil.md, secțiunea 6)')
     foto = art.get('foto')
     if foto:
         if not foto.get('fisier') or not (ROOT / foto['fisier']).is_file():

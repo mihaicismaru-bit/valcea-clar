@@ -20,13 +20,13 @@ Motto: **Ce se întâmplă. Ce știm. Ce contează.**
 - **Titlu:** 50–90 de caractere, afirmativ, cu locul și faptul principal. Exemple bune: „Pe Valea Oltului, șoferii scapă de opririle pentru montarea plaselor”, „Râmnicu Vâlcea: 11 autorizații de construire la început de noiembrie”.
 - **Dek (șapou):** 1–2 propoziții, sub 220 de caractere, cu ce schimbă știrea pentru cititor: când, unde, cine e afectat.
 - **Corp:** 3–5 paragrafe scurte, de 1–3 propoziții. Primul răspunde la ce, unde, când. Al doilea dă contextul din sursă. Ultimul spune ce urmează sau ce se mai poate verifica, dacă sursa o spune.
-- **Surse:** numele instituției și al documentului (de exemplu „ISU Vâlcea — comunicatul din 9 decembrie”), cu linkul direct. Nivelul: `T1` pentru documente și comunicate oficiale, `T2` pentru presă.
+- **Surse:** numele instituției și al documentului (de exemplu „ISU Vâlcea — comunicatul din 9 decembrie”), cu linkul direct. Nivelul: `T1` pentru documente și comunicate oficiale. Presa (`T2`) nu e sursă de articol.
 
 ## 2b. Ce corectează redactorul cel mai des
 
 Verifică lista asta înainte de a preda articolul:
 
-1. **Cine spune.** Cauzele, estimările, promisiunile, sumele cerute și acuzațiile au autor în aceeași propoziție: „spune primarul”, „potrivit ISU Vâlcea”. Dacă știm un lucru doar din presă, numim publicația.
+1. **Cine spune.** Cauzele, estimările, promisiunile, sumele cerute și acuzațiile au autor în aceeași propoziție: „spune primarul”, „potrivit ISU Vâlcea”. Ce știm doar din presă nu scriem.
 2. **Titlul nu promite mai mult decât sursa.** O declarație rămâne declarație și în titlu („…, spune șeful CJ Vâlcea”). O finanțare cerută nu e una primită. „Aproximativ” și „circa” rămân.
 3. **Fără note de redacție în text.** Nu scriem „Sursa nu precizează…”, „Articolul se bazează pe…”, „Postarea nu spune…”.
 4. **Anul.** Datele din anul următor au anul: „15 ianuarie 2027”. Datele din anul curent nu îl au.
@@ -61,15 +61,15 @@ Fluxul automat nu publică singur, ci deschide un pull request, când articolul:
 - numește o persoană acuzată, cercetată, reținută, condamnată sau implicată într-un accident;
 - privește minori, victime, sănătatea unei persoane sau decese;
 - privește politică, partide, campanii electorale sau aleși (cu excepția hotărârilor oficiale descrise neutru);
-- vine dintr-o sursă care nu e pe lista albă (inclusiv presa locală);
+- vine dintr-o sursă oficială care nu e pe lista albă;
 - are la verificare orice nepotrivire față de sursă;
 - e în format CLARIFICĂM, VERIFICAT, DOSAR sau ANCHETĂ.
 
 ## 6. Presa locală ca semnal
 
-Site-urile de presă (`tier: T2`), din listă sau găsite la căutare, sunt doar semnale. De la ele mergem pe fir până la sursa de bază: comunicatul, hotărârea, anunțul sau documentul instituției, companiei ori clubului. Știrea se scrie din documentul oficial, care e și prima sursă citată. Faptele, cifrele și declarațiile se verifică acolo; formulările ziarului nu se preiau. Dacă singura sursă e un alt ziar, articolul îl citează explicit („potrivit Curierului de Râmnic”) și trece pe la redactor.
+Site-urile de presă (`tier: T2`), din listă sau găsite la căutare, sunt doar semnale. De la ele mergem pe fir până la sursa de bază: comunicatul, hotărârea, anunțul sau documentul instituției, companiei ori clubului. Știrea se scrie numai din documentul oficial, care e și sursa citată.
 
-Accidentele cu răniți, infracțiunile, reținerile și decesele aflate doar din presă nu se scriu. Așteaptă comunicatul ISU, al Poliției sau al Parchetului, iar articolul se scrie din el. Excepție: ce afectează mulți oameni chiar azi, cum e un drum blocat, trece pe la redactor.
+**Fără sursă oficială, știrea nu se scrie**, nici cu atribuire („potrivit ziarului X”). Așteptăm comunicatul. Nu preluăm din presă formulări, ordinea informațiilor, declarații culese de ziar sau fotografii. Postarea publică a instituției, a clubului ori a organizatorului e sursă oficială.
 
 ## 6a. Fără promovare pentru politicieni
 
@@ -77,7 +77,7 @@ Accidentele cu răniți, infracțiunile, reținerile și decesele aflate doar di
 
 Când un politician anunță un fapt util, scriem despre fapt: „Taxa pentru căsătorii ajunge la 2.000 de lei”, nu „Primarul X, despre taxa pentru căsătorii”. Numele lui apare o dată, la atribuire, fără citate de efect și fără merit personal. Politicianul nu stă în titlu nici ca atribuire („…, spune șeful CJ”). Nu punem portretul lui dacă există o poză cu locul sau lucrarea.
 
-Dacă singura bază e ce spune un politician despre proiectele lui, preluat din presă, așteptăm documentul oficial sau faptul împlinit. Excepție: ceva ce oamenii trebuie să știe sau să facă acum.
+Dacă singura bază e ce spune un politician despre proiectele lui, așteptăm documentul oficial sau faptul împlinit. Excepție: ceva ce oamenii trebuie să știe sau să facă acum.
 
 ## 6a-bis. Echidistanți, dar cu știri care merg mai departe
 

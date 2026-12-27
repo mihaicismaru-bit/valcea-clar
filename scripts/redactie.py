@@ -7,7 +7,8 @@ Pentru fiecare rulare:
   2. scriere (Claude Sonnet 5.5): citește pagina sau PDF-ul sursă și scrie articolul
      după editorial/stil.md;
      O pistă din presă (T2) e urmărită întâi până la sursa de bază: pagina oficială din care
-     a pornit știrea. Articolul se scrie din ea, iar presa rămâne pistă;
+     a pornit știrea. Articolul se scrie numai din ea; textul ziarului nu ajunge la redactor.
+     Fără pagină oficială, știrea nu se scrie;
      Accidentele și faptele penale aflate doar din presă nu se scriu: așteaptă comunicatul
      oficial, care intră în coadă pe cont propriu (vezi asteapta_oficial);
   3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa. Dacă găsește
@@ -293,6 +294,10 @@ class SursaBlocata(RuntimeError):
     """Site-ul a răspuns cu o verificare anti-robot. Nu o ocolim; încercăm la rularea următoare."""
 
 
+class FaraSursaOficiala(RuntimeError):
+    """Știrea e doar în presă. Nu o scriem; comunicatul oficial intră în coadă pe cont propriu."""
+
+
 class SursaInterzisa(RuntimeError):
     """robots.txt nu permite citirea paginii. Nu mai încercăm."""
 
@@ -432,10 +437,9 @@ ROL_SCRIERE = (
     'Nu adăuga nimic ce nu e în sursă. Dacă sursa nu conține o știre pentru cititorii din Vâlcea, '
     'sau textul e prea sărac ori ilizibil, pune publica=false și explică în motiv_nepublicare. '
     'slug: din cuvinte-cheie, fără diacritice, cu localitatea și luna (ex. horezu-intrerupere-apa-decembrie-2026). '
-    'Dacă textul are o parte marcată SURSA DE BAZĂ, articolul se scrie din ea: faptele, cifrele și declarațiile vin de acolo, '
-    'iar la sources ea e prima, cu T1. PISTA DIN PRESĂ servește doar ca reper; ce apare numai în ea se atribuie explicit '
-    'publicației („potrivit …”) și atunci publicația intră la sources, cu T2. Dacă cele două vorbesc despre fapte diferite, '
-    'ignoră sursa de bază nepotrivită și scrie din pistă, atribuit. '
+    'Dacă textul are o parte marcată SURSA DE BAZĂ, articolul se scrie numai din ea, iar la sources intră doar ea, cu T1. '
+    'SUBIECTUL CĂUTAT e titlul unei știri din presă: arată ce căutăm, nu e sursă, deci nu prelua din el fapte sau formulări. '
+    'Dacă sursa de bază nu vorbește despre subiectul căutat, pune publica=false. '
     'sources: cel puțin sursa primită, cu numele instituției și al documentului și adresa exactă. '
     'facebook: 1–3 propoziții și nimic altceva (linkul se adaugă automat). '
     'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale. '
@@ -833,6 +837,7 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
                   documente: list[dict] = ()) -> str:
     """Textul din care se scrie articolul. La o pistă din presă, întâi pagina oficială de la care a pornit.
 
+    Textul ziarului ajută doar la găsirea ei și nu ajunge la redactor. Fără pagină oficială, FaraSursaOficiala.
     Dacă ziarul e blocat temporar, dar sursa de bază se poate citi, scriem direct din ea.
     """
     blocat, text = None, e.get('text_sursa') or ''
@@ -864,9 +869,11 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
                 citite.append(url)
         e['baza_citita'] = citite
         if parti:
-            if text:
-                parti.append(f'[PISTA DIN PRESĂ — {e["sursa_nume"]}, {e["url"]}]\n{text}')
+            parti.insert(0, f'[SUBIECTUL CĂUTAT]\n{e["text"]}')
             return '\n\n'.join(parti)[:MAX_TEXT_SURSA]
+        if blocat:
+            raise blocat
+        raise FaraSursaOficiala('doar în presă, fără pagină oficială')
     if blocat:
         raise blocat
     return text
@@ -984,6 +991,10 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
             e['stare'] = 'propus'
             scrise += 1
             jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')
+        except FaraSursaOficiala as err:
+            e['stare'] = 'asteapta_oficial'
+            e['motiv'] = str(err)
+            jurnal.append(f'nu o scriem ({err}): {e["text"][:120]} — {e["url"]}')
         except ScanatAmanat as err:
             jurnal.append(f'amânat ({err}): {e["url"]}')
         except SursaBlocata as err:

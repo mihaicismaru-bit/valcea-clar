@@ -261,6 +261,33 @@ class RedactieTests(unittest.TestCase):
         stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
         self.assertEqual(stari, {'a1': 'asteapta_oficial', 'b2': 'de_scris', 'c3': 'de_scris', 'd4': 'asteapta_oficial'})
 
+    def _ruleaza_pista_din_presa(self, surse_de_baza):
+        coada = json.loads((self.stare / 'coada.json').read_text())
+        e = dict(coada[0], tier='T2', url='https://ziar.ro/1', sursa_nume='Ziar', stare='de_scris',
+                 surse_de_baza=surse_de_baza,
+                 triere={'prioritate': '1', 'risc': 'serviciu', 'fapt_divers': False, 'imagine_politica': False})
+        (self.stare / 'coada.json').write_text(json.dumps([e]))
+        texte = {'https://ziar.ro/1': 'Formularea ziarului. ' * 20, 'https://apavil.ro/?p=1': 'Anunțul Apavil. ' * 20}
+        client = ClientFals(lambda kw: {'elemente': []}, ARTICOL, VERIFICARE)
+        with patch.object(redactie, 'descarca_sursa', side_effect=lambda url, *a, **k: texte[url]):
+            redactie.ruleaza(self.stare, True, client)
+        return json.loads((self.stare / 'coada.json').read_text())[0], client
+
+    def test_stirea_doar_din_presa_nu_se_scrie(self):
+        e, client = self._ruleaza_pista_din_presa([])
+        self.assertEqual(e['stare'], 'asteapta_oficial')
+        self.assertFalse(self.propuneri.exists() and list(self.propuneri.iterdir()))
+
+    def test_textul_ziarului_nu_ajunge_la_redactor(self):
+        e, client = self._ruleaza_pista_din_presa(['https://apavil.ro/?p=1'])
+        self.assertEqual(e['stare'], 'propus')
+        scrieri = [json.dumps(kw['messages'], ensure_ascii=False) for kw in client.apeluri if 'system' in kw
+                   and kw['system'][-1]['text'].startswith('Ești redactor')]
+        self.assertTrue(scrieri)
+        for mesaj in scrieri:
+            self.assertIn('Anunțul Apavil', mesaj)
+            self.assertNotIn('Formularea ziarului', mesaj)
+
     def test_html_in_text_ignora_meniul_si_scripturile(self):
         text = redactie.html_in_text('<nav>Meniu</nav><script>x=1</script><h1>Titlu</h1><p>Corp  text</p>')
         self.assertEqual(text, 'Titlu\nCorp text')
@@ -293,6 +320,12 @@ class IntegreazaTests(unittest.TestCase):
             dict(ARTICOL, slug=art_id), VERIFICARE, datetime(2026, 12, 10, tzinfo=timezone.utc))
         (self.propuneri / f'{p["articol"]["id"]}.json').write_text(json.dumps(p), encoding='utf-8')
         return p['articol']['id']
+
+    def test_propunerea_cu_surse_doar_din_presa_e_refuzata(self):
+        p = {'articol': dict(ARTICOL, id='x', sources=[{'name': 'Z', 'url': 'https://seintamplainvalcea.ro/a/', 'tier': 'T2'}])}
+        self.assertTrue(any('doar surse din presă' in e for e in integreaza.valideaza(p, 'x', set())))
+        p['articol']['sources'].append({'name': 'ISU', 'url': 'https://isuvl.igsu.ro/a', 'tier': 'T1'})
+        self.assertFalse(any('doar surse din presă' in e for e in integreaza.valideaza(p, 'x', set())))
 
     def test_propunerea_devine_primul_articol_si_cel_mai_vechi_trece_in_arhiva(self):
         art_id = self._propunere('apa horezu')
