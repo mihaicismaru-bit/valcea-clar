@@ -1,0 +1,53 @@
+{
+ "articol": {
+  "id": "vaideeni-consiliul-local-sedinta-impozite-taxe-2027-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Vaideeni: impozitele și taxele pentru 2027, pe ordinea de zi a ședinței din 29 decembrie",
+  "dek": "Consilierii locali din Vaideeni sunt convocați marți, 29 decembrie, de la 10:00, să voteze proiectul privind impozitele și taxele locale pentru 2027, potrivit Eveniment Vâlcean.",
+  "paragraphs": [
+   "Consilierii locali din Vaideeni sunt convocați în ședință ordinară marți, 29 decembrie, de la 10:00, la sediul Primăriei. Printre puncte se află proiectul de hotărâre privind impozitele și taxele locale pentru 2027, care urmează să fie supus votului, potrivit Eveniment Vâlcean.",
+   "Pe ordinea de zi mai sunt forma inițială a Programului anual al achizițiilor publice pentru 2027 și Strategia de contractare. Consilierii discută și un mandat special pentru reprezentantul comunei în Adunarea Generală a ADI „APA Vâlcea”, legat de modificarea strategiei de tarifare pentru apă și canalizare și a contractului de delegare.",
+   "Consilierii vor analiza și actualizarea devizului general și a indicatorilor tehnico-economici pentru o clădire cu parter și etaj. La parter va fi o creșă, iar la etaj o grădiniță cu program prelungit.",
+   "Un alt proiect vizează modificarea organigramei și a statului de funcții ale aparatului de specialitate al primarului, conform Legii nr. 165/2026. Ședința convocată prin Dispoziția primarului nr. 587 din 23 decembrie 2026 include și procesul-verbal din 27 noiembrie, plus punctul „Diverse”."
+  ],
+  "sources": [
+   {
+    "name": "Eveniment Vâlcean — Consiliul Local Vaideeni se întrunește pe 29 decembrie",
+    "url": "https://evenimentvalcean.ro/consiliul-local-vaideeni-se-intruneste-pe-29-decembrie-impozitele-si-taxele-pentru-2027-pe-ordinea-de-zi/",
+    "tier": "T2"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Consiliul Local Vaideeni se întrunește marți, 29 decembrie, de la 10:00. Pe ordinea de zi sunt impozitele și taxele locale pentru 2027, potrivit Eveniment Vâlcean.",
+  "instagram": "Consiliul Local Vaideeni are ședință marți, 29 decembrie, de la 10:00. Consilierii sunt convocați să voteze proiectul privind impozitele și taxele pentru 2027 și discută despre o creșă și o grădiniță noi, potrivit Eveniment Vâlcean. Link în bio. #valcea #vaideeni"
+ },
+ "redactie": {
+  "element_id": "6d262532f643",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/consiliul-local-vaideeni-se-intruneste-pe-29-decembrie-impozitele-si-taxele-pentru-2027-pe-ordinea-de-zi/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "politica",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "redactor",
+   "motiv": "Faptele (data, ora, dispoziția nr. 587, punctele de pe ordinea de zi, Legea 165/2026) reies din sursă și sunt corecte, iar 29 decembrie 2026 e într-adevăr marți. Sursa e doar presă locală (T2) și citează un articol, nu documentul oficial, deci articolul trebuie să treacă pe la redactor conform ghidului. Nu s-au găsit greșeli de fapt sau de atribuire care să ceară schimbări în text."
+  },
+  "probleme_prima_ciorna": 1,
+  "scris": "2026-12-27T09:54:41+00:00",
+  "model": "claude-sonnet-5-5",
+  "persoane_publice": [
+   {
+    "nume": "Băluță Achim Daniel",
+    "functie": "primarul comunei Vaideeni",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
