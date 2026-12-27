@@ -356,6 +356,9 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
                 else:
                     linkuri += extrage_linkuri(html, v['url'], v.get('include'), v.get('exclude'))
             linie['linkuri'] = len(linkuri)
+            if proba and sursa['id'] in {'politia-valcea-stiri','scm-handbal','frh','infp','infotrafic','itm-valcea','comuna-rosiile','comuna-vaideeni','comuna-pausesti-maglasi','comuna-galicea','comuna-budesti','comuna-nicolae-balcescu','comuna-valea-mare-rm','cj-valcea-minute','cj-valcea-sedinte','cj-valcea-video','comuna-muereasca'}:
+                for l in [x for x in linkuri if len(x['text'])>24][:14]:
+                    print('LINK', sursa['id'], '|', l['text'][:100], '|', l['url'][:110])
             exemple += [(sursa['id'], l['text']) for l in linkuri if l.get('din_rand')][:3]
             # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
             if not linkuri and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
