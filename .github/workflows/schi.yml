@@ -39,9 +39,8 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           cd scripts
-          python3 -c "import schi; print(schi.text_pdf(schi.citeste(schi.BULETIN)))" || true
-          for u in https://s5.webcamromania.ro/transalpina/embed.html https://w1.webcamromania.ro/partiatransalpina/embed.html 'https://camere-live.ro/embed/?cam=ranca-m1'; do echo "== $u"; curl -sS -D - -o /dev/null -m 20 "$u" | grep -iE 'HTTP/|frame|security' || true; done
-          python3 -c "import schi,json; print(json.dumps(schi.citeste_json(schi.ANM+'avertizari-generale'))[:3000])" || true
+          python3 -c "import schi; t=schi.text_simplu(schi.citeste_text(schi.ROBERT_RENT)); i=t.find('lei'); print(i, t[max(0,i-300):i+700])" || true
+
       - name: Citește și salvează
         if: github.event_name != 'pull_request'
         run: |

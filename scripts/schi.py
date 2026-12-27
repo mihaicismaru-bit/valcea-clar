@@ -252,6 +252,20 @@ def text_pdf(continut: bytes) -> str:
     return '\n'.join(pagina.extract_text() or '' for pagina in PdfReader(io.BytesIO(continut)).pages)
 
 
+def avalanse(text: str) -> dict:
+    """Riscul pentru masivul Parâng din buletinul nivometeorologic ANM."""
+    valabil = re.search(r'(\d\d)\.(\d\d)\.(\d{4}) (\d\d):(\d\d)\s*[—–-]\s*(\d\d)\.(\d\d)\.(\d{4}) (\d\d):(\d\d)', text)
+    for raport in text.split('RAPORT REGIONAL #')[1:]:
+        if not re.search(r'Par[âa]ng', raport.split('RISC DE AVALAN')[0]):
+            continue
+        riscuri = re.findall(r'Risc (REDUS|MODERAT|[ÎI]NSEMNAT|MARE|FOARTE MARE) - (peste|sub) (\d+)\s*m', raport)
+        if valabil and riscuri:
+            zi, luna, an, ora, minut = map(int, valabil.groups()[5:])
+            return {'riscuri': [{'risc': r.lower(), 'unde': f'{u} {m} m'} for r, u, m in riscuri],
+                    'pana': datetime(an, luna, zi, ora, minut, tzinfo=ORA_ROMANIEI).isoformat()}
+    raise ValueError('buletinul nu are riscul pentru Parâng')
+
+
 # --- Drumurile, din dispeceratul CNAIR ---
 
 class _Randuri(HTMLParser):
@@ -307,7 +321,7 @@ def drumuri(pagina: str) -> list[dict]:
         rezultat.append({
             'drum': drum, 'stare': SECTIUNI.get(r.get('NR. CRT.', '').split('.')[0], 'eveniment'),
             'de_la': r['DE LA KM'], 'pana_la': r.get('PÂNĂ LA KM') or r.get('PANA LA KM') or '',
-            'intre': intre, 'cauza': r.get('CAUZA', '')[:400],
+            'intre': intre.strip(' -'), 'cauza': r.get('CAUZA', '')[:400],
             'pana': (r.get('PÂNĂ LA DATA') or r.get('PANA LA DATA') or '')[:16]})
     return rezultat
 
@@ -323,6 +337,7 @@ def surse(ghid: dict) -> dict:
         'transalpina_echipament': lambda: robert_rent(citeste_text(ROBERT_RENT)),
         'statii': lambda: statii(citeste_json(ANM + 'starea-vremii'), {'PARANG', *(s['statie'] for s in ghid['statiuni'])}),
         'avertizari': lambda: avertizari(citeste_json(ANM + 'avertizari-generale'), citeste_json(ANM + 'avertizari-nowcasting')),
+        'avalanse': lambda: avalanse(text_pdf(citeste(BULETIN))),
         'drumuri': lambda: drumuri(citeste_text(CNAIR)),
     }
     for s in ghid['statiuni']:
