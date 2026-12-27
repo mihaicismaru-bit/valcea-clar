@@ -1,25 +1,5 @@
 [
  {
-  "id": "97f120630011",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-sanatatii-anunta-programe-nationale-gratuite-de-screening-oncologic/",
-  "text": "Ministerul Sănătății anunță programe naționale gratuite de screening oncologic",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "97f120630011",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Program național de screening, fără legătură specifică cu Vâlcea; poate fi reluat dacă apare o implementare locală."
-  }
- },
- {
   "id": "9391156a4449",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8662,5 +8642,17 @@
    "prioritate": "3",
    "motiv": "deja acoperit: CS Vâlcea 1924 joacă ultimul meci al anului luni, la Sala Traian. Postare de încurajare, fără informație nouă."
   }
+ },
+ {
+  "id": "ab8bfbab2575",
+  "sursa": "agerpres-comunicate",
+  "sursa_nume": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
+  "url": "https://agerpres.ro/social/2026/12/27/sibiu-patru-persoane-ranite-intr-un-accident-produs-pe-dn-7-in-zona-localitatii-lazaret--1625701",
+  "text": "Sibiu: Patru persoane rănite într-un accident produs pe DN 7, în zona localității Lazaret",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T22:17:26+00:00",
+  "stare": "nou"
  }
 ]
