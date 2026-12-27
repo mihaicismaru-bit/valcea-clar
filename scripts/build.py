@@ -10,6 +10,7 @@ import shutil
 from tempfile import TemporaryDirectory
 import unicodedata
 
+import ghid_fitness
 import ghid_restaurante
 import ghid_schi
 import imobiliare
@@ -368,7 +369,7 @@ schi = load('schi.json')
 ghid['localuri'] = [prospetime.curat(row, datetime.now(ZoneInfo('Europe/Bucharest')).date()) for row in ghid['localuri']]
 restaurants = ghid['localuri']
 RECENZII_API = os.getenv('VALCEA_CLAR_RECENZII_API') or (load('site.json').get('recenzii') or {}).get('api') or ''
-fitness = local_life.get('fitness') or []
+sali = [ghid_fitness.curat(row, datetime.now(ZoneInfo('Europe/Bucharest')).date()) for row in load('sali.json')['sali']]
 LOCAL_TZ = ZoneInfo('Europe/Bucharest')
 css = (C / 'site.css').read_text(encoding='utf-8')
 sections = []
@@ -640,13 +641,13 @@ def local_life_sections():
         ('restaurants', '/unde-iesim/restaurante/', 'Restaurante', bool(restaurants)),
         ('daily-menu', '/unde-iesim/meniul-zilei/', 'Meniul zilei', bool(restaurants)),
         ('ski', ghid_schi.RUTA, 'Schi', ghid_schi.in_sezon(date.fromisoformat(local_today()))),
-        ('fitness', '/unde-iesim/fitness/', 'Fitness', bool(fitness)),
+        ('fitness', ghid_fitness.RUTA, 'Fitness', bool(sali)),
     ]
 
 
 def acces_rapid():
     """Pe prima pagină, scurtături spre ghidurile folosite zilnic, cele mai căutate întâi."""
-    ordine = ['daily-menu', 'restaurants', 'ski', 'events', 'cinema', 'sport', 'fitness']
+    ordine = ['daily-menu', 'restaurants', 'ski', 'fitness', 'events', 'cinema', 'sport']
     ghiduri = {key: (path, label) for key, path, label, shown in local_life_sections() if shown}
     return (
         '<nav class="local-life-tabs acces-rapid" aria-label="Ghiduri utile">'
@@ -983,23 +984,7 @@ def daily_menu_page():
 
 
 def fitness_page():
-    cards = ''.join(
-        '<article class="place-card">'
-        f'<div class="utility-eyebrow">{h(row.get("locality") or "Vâlcea")}</div>'
-        f'<h2>{h(row.get("name") or "Sală")}</h2>'
-        f'<p>{h(row.get("address") or "")}</p>'
-        f'<div class="place-tags">{"".join(f"<span>{h(tag)}</span>" for tag in (row.get("activities") or []))}</div>'
-        + (f'<p class="hours">{h(row.get("hours"))}</p>' if row.get('hours') else '')
-        + f'<small>Verificat: {h(pretty_date(row.get("checked_at")))}</small>'
-        + f'<a href="{h(row.get("source_url") or "#")}" rel="nofollow noopener">Detalii →</a>'
-        + '</article>'
-        for row in fitness
-    )
-    return (
-        '<div class="utility-page"><div class="event-hero"><div class="eyebrow">Mișcare în Vâlcea</div><h1>FITNESS</h1>'
-        '<p>Săli, program și tipuri de activități. Clasele dinamice apar numai când există sursă actualizabilă.</p></div>'
-        + local_life_tabs('fitness') + '<div class="place-grid">' + cards + '</div></div>'
-    )
+    return ghid_fitness.pagina_lista(sali, u, local_life_tabs('fitness'))
 
 
 product_routes = []
@@ -1031,7 +1016,8 @@ local_life_routes = [
      f'Unde mâncăm în Vâlcea: {len(restaurants)} de restaurante, pizzerii și puburi, cu adresă, telefon și hartă.'),
     ('/unde-iesim/meniul-zilei/', 'Meniul zilei în Râmnicu Vâlcea — VÂLCEA CLAR', daily_menu_page(),
      'Meniul zilei la restaurantele din Râmnicu Vâlcea: ce au publicat azi, prețuri și telefoane.'),
-    ('/unde-iesim/fitness/', 'FITNESS — VÂLCEA CLAR', fitness_page(), 'Săli și activități fitness din Vâlcea.'),
+    (ghid_fitness.RUTA, 'Săli de fitness în Râmnicu Vâlcea și în județ: prețuri și program — VÂLCEA CLAR', fitness_page(),
+     f'{ghid_fitness.numar_sali(len(sali))} din județul Vâlcea: fitness, pilates, yoga și kickboxing, cu preț, program, telefon și hartă.'),
 ]
 for route, title, body, desc in local_life_routes:
     write_route(route, shell(title, body, desc, route, 'local-life-page'))
@@ -1063,6 +1049,19 @@ for loc, n in ghid_restaurante.localitati_principale(restaurants, ghid_restauran
         f'Unde mâncăm în {loc}: {ghid_restaurante.numar_localuri(n)}, cu adresă, telefon și hartă.',
         route, 'local-life-page'))
     restaurant_routes.append(route)
+
+# --- săli de fitness ---
+(OUT / 'assets/sali.js').write_text((C / 'sali.js').read_text(encoding='utf-8'), encoding='utf-8')
+sali_routes = [(f'{ghid_fitness.RUTA}{row["id"]}/', f'{row["nume"]}, {row["localitate"]}: preț, program și telefon — VÂLCEA CLAR',
+                ghid_fitness.pagina_sala(row, u, route_url(f'{ghid_fitness.RUTA}{row["id"]}/'), sali),
+                f'{row["nume"]}: {ghid_fitness.adresa(row)}. Program, prețuri, dotări și telefon, cu sursa fiecăreia.') for row in sali]
+# fără cel puțin două prețuri proaspete nu e nimic de comparat
+if sum(bool((row.get('preturi') or {}).get('luna')) for row in sali) > 1:
+    sali_routes.append((ghid_fitness.RUTA_PRETURI, 'Cât costă sala de fitness în Vâlcea: prețuri comparate — VÂLCEA CLAR',
+                        ghid_fitness.pagina_preturi(sali, u),
+                        'Abonamente la sălile din Râmnicu Vâlcea și din județ, comparate: o lună, un an, o ședință, elevi și studenți.'))
+for route, title, body, desc in sali_routes:
+    write_route(route, shell(title, body, desc, route, 'local-life-page'))
 
 # --- schi: datele de zi cu zi le citește browserul din schi.json ---
 (OUT / 'assets/schi.js').write_text((C / 'schi.js').read_text(encoding='utf-8'), encoding='utf-8')
@@ -1112,7 +1111,8 @@ for old_section, new_section in SECTION_ALIASES.items():
 
 # Ghidul propus sub articol. Secțiunea SIGURANȚĂ lipsește intenționat: sub un accident nu recomandăm restaurante.
 GHID_PE_SECTIUNE = {
-    **dict.fromkeys(('SPORT', 'CULTURĂ', 'EVENIMENTE'), ('/unde-iesim/', 'Ce mai e în Vâlcea', 'Agenda cu evenimente, locuri și ore')),
+    'SPORT': (ghid_fitness.RUTA, 'Săli de fitness în Vâlcea', f'{ghid_fitness.numar_sali(len(sali))}, cu prețuri, program și telefon'),
+    **dict.fromkeys(('CULTURĂ', 'EVENIMENTE'), ('/unde-iesim/', 'Ce mai e în Vâlcea', 'Agenda cu evenimente, locuri și ore')),
     **dict.fromkeys(('ADMINISTRAȚIE', 'ECONOMIE'), (imobiliare.RUTA, 'Cât costă o locuință în Vâlcea', 'Vânzări și prețuri cerute, cu surse')),
     **dict.fromkeys(('UTIL', 'EDUCAȚIE', 'ACTUALITATE'), (
         ghid_restaurante.RUTA, 'Unde mâncăm în Vâlcea', f'{ghid_restaurante.numar_localuri(len(restaurants))}, cu telefon și hartă')),
@@ -1189,6 +1189,10 @@ firme = (
     f'<p>Caută-ți localul în <a href="{u(ghid_restaurante.RUTA)}">ghidul de restaurante</a>. Dacă lipsește ori telefonul, adresa sau programul sunt greșite, scrie-ne și corectăm. '
     f'Dacă publici zilnic meniul pe Instagram, îl putem prelua în pagina <a href="{u(ghid_restaurante.RUTA_MENIU)}">Meniul zilei</a>. Locul în listă nu se cumpără.</p>'
     f'<p><a class="buton" href="mailto:redactie@valceaclar.ro?subject={quote("Localul meu în ghid")}">Scrie-ne despre local</a></p></section>'
+    '<section><h2>Ai o sală de fitness sau un studio</h2>'
+    f'<p>Caută-ți sala în <a href="{u(ghid_fitness.RUTA)}">ghidul sălilor</a>. Cei mai mulți caută prețul și programul: trimite-ni-le împreună cu linkul unde le-ai publicat. '
+    'Dacă le schimbi pe site sau pe Instagram, le actualizăm și noi.</p>'
+    f'<p><a class="buton" href="mailto:redactie@valceaclar.ro?subject={quote("Sala mea în ghid")}">Scrie-ne despre sală</a></p></section>'
     '<section><h2>Organizezi un eveniment</h2>'
     f'<p>Trimite-ne data, locul și un link public, iar noi îl verificăm înainte să apară în <a href="{u("/unde-iesim/")}">agendă</a>.</p>'
     f'<p><a class="buton" href="{EVENT_HREF}">Trimite evenimentul</a></p></section>'
@@ -1240,7 +1244,7 @@ for path, page_articles in product_routes + section_routes:
 for route, _, _, _ in local_life_routes:
     sitemap_entries.append((route, latest_value))
 sitemap_entries.append((imobiliare.RUTA, ''))
-sitemap_entries.extend((route, '') for route in restaurant_routes + [row[0] for row in schi_routes])
+sitemap_entries.extend((route, '') for route in restaurant_routes + [row[0] for row in sali_routes + schi_routes])
 for article in articles:
     sitemap_entries.append((f'/stiri/{article["id"]}/', sitemap_lastmod(article.get('published'))))
 

@@ -1,4 +1,4 @@
-// Ghidul de restaurante: filtrele din listă, notele și comentariile cititorilor.
+// Ghidurile „Unde ieșim” (restaurante, săli de fitness): filtrele din listă, notele și comentariile cititorilor.
 (() => {
   const ghid = document.querySelector('[data-ghid]');
   if (!ghid) return;
@@ -34,6 +34,8 @@
     const mesaj = ghid.querySelector('.ghid-mesaj');
     const aproape = ghid.querySelector('.ghid-aproape');
     const comuta = ghid.querySelector('.ghid-comuta');
+    const deschis = ghid.querySelector('.ghid-deschis'); // doar la săli, unde știm programul
+    const { unu = 'local', multe = 'localuri' } = ghid.dataset;
     const locHarta = ghid.querySelector('.ghid-harta');
     const texte = new Map(carduri.map((c) => [c, fara(c.textContent)]));
     const ales = { loc: '', tip: '' };
@@ -43,7 +45,7 @@
     let note = {};
     let harta;
 
-    const numar = (n) => (n === 1 ? '1 local' : `${n} ${n === 0 || (n % 100 >= 1 && n % 100 <= 19) ? '' : 'de '}localuri`);
+    const numar = (n) => (n === 1 ? `1 ${unu}` : `${n} ${n === 0 || (n % 100 >= 1 && n % 100 <= 19) ? '' : 'de '}${multe}`);
 
     // filtrele stau în adresă, ca lista să poată fi trimisă și regăsită cu butonul Înapoi
     function tineMinte() {
@@ -59,6 +61,7 @@
         const { localitate, tipuri } = card.dataset;
         return (!ales.loc || localitate === ales.loc || (ales.loc === '*' && !cunoscute.has(localitate)))
           && (!ales.tip || tipuri.split(' ').includes(ales.tip))
+          && (deschis?.getAttribute('aria-pressed') !== 'true' || 'deschis' in card.dataset)
           && cuvinte.every((c) => texte.get(card).includes(c));
       });
       const vizibile = new Set(gasite.slice(0, limita));
@@ -85,6 +88,8 @@
       const nota = (c) => note[c.dataset.id] ?? { medie: 0, numar: 0 };
       const scurt = (c) => c.dataset.nume.replace(/^restaurant(ul)? /i, '');
       const randuri = [...carduri];
+      const pret = (c) => Number(c.dataset.pret) || Infinity;
+      if (dupa === 'pret') randuri.sort((a, b) => (pret(a) === pret(b) ? 0 : pret(a) - pret(b)));
       if (dupa === 'nume') randuri.sort((a, b) => scurt(a).localeCompare(scurt(b), 'ro'));
       if (dupa === 'numar') randuri.sort((a, b) => nota(b).numar - nota(a).numar);
       if (dupa === 'nota') {
@@ -189,6 +194,7 @@
     });
 
     formular.hidden = false;
+    if (ordine.querySelector('[value=pret]')) ordine.hidden = false;
     ghid.querySelector('.ghid-unelte').hidden = false;
     formular.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -201,7 +207,12 @@
       ales[buton.dataset.filtru] = buton.dataset.valoare;
       schimba();
     });
+    deschis?.addEventListener('click', () => {
+      deschis.setAttribute('aria-pressed', String(deschis.getAttribute('aria-pressed') !== 'true'));
+      schimba();
+    });
     ghid.querySelector('.ghid-sterge').addEventListener('click', () => {
+      deschis?.setAttribute('aria-pressed', 'false');
       Object.assign(ales, { loc: '', tip: '' });
       formular.q.value = '';
       schimba();

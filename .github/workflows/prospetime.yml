@@ -1,6 +1,6 @@
 name: Unde ieșim — reverificarea telefoanelor și a programului
 
-# În fiecare luni caută din nou telefoanele și programul restaurantelor la sursă și
+# În fiecare luni caută din nou telefoanele, programul și prețurile (restaurante, săli de fitness) la sursă și
 # republică ghidul. Ce nu se mai regăsește 45 de zile dispare de pe site (scripts/prospetime.py).
 
 on:
@@ -10,6 +10,8 @@ on:
   pull_request:
     paths:
       - 'scripts/prospetime.py'
+      - 'scripts/prospetime_sali.py'
+      - 'content/sali.json'
       - '.github/workflows/prospetime.yml'
 
 permissions:
@@ -31,7 +33,9 @@ jobs:
       - run: pip install --quiet 'pillow>=11'
       - name: Probă (nu scrie nimic)
         if: github.event_name == 'pull_request'
-        run: python3 scripts/prospetime.py
+        run: |
+          python3 scripts/prospetime.py
+          python3 scripts/prospetime_sali.py
       - name: Reverifică și republică
         if: github.event_name != 'pull_request'
         env:
@@ -40,12 +44,13 @@ jobs:
           set -euo pipefail
           if [ -f sync/pauza ]; then echo 'Pauză.'; exit 0; fi
           python3 scripts/prospetime.py --actualizeaza
-          python3 -m unittest tests.test_meniuri tests.test_ghid_restaurante tests.test_prospetime
+          python3 scripts/prospetime_sali.py --actualizeaza
+          python3 -m unittest tests.test_meniuri tests.test_ghid_restaurante tests.test_prospetime tests.test_ghid_fitness
           git config user.name 'valcea-clar-bot'
           git config user.email 'valcea-clar-bot@users.noreply.github.com'
-          git add content/restaurante.json
+          git add content/restaurante.json content/sali.json
           if ! git diff --cached --quiet; then
-            git commit -q -m "Ghid: telefoane și program reverificate"
+            git commit -q -m "Ghiduri: telefoane, program și prețuri reverificate"
             for i in 1 2 3; do
               if git push origin HEAD:main; then break; fi
               if [ "$i" = 3 ]; then exit 1; fi
