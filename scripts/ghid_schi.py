@@ -10,7 +10,7 @@ from datetime import timedelta
 from urllib.parse import quote
 
 RUTA = '/unde-iesim/schi/'
-DATE = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/redactie-stare/schi.json'
+DATE = '/date/schi.json'
 CORECTURI = 'redactie@valceaclar.ro'
 LUNI = (11, 12, 1, 2, 3, 4)
 

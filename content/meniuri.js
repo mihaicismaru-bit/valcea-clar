@@ -75,7 +75,7 @@
   pagina.querySelector('.meniu-sarbatoare').hidden = !sarbatoare(azi);
 
   const stare = pagina.querySelector('.meniu-stare');
-  fetch(pagina.dataset.meniuri).then((r) => {
+  fetch(pagina.dataset.meniuri, { cache: 'no-cache' }).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }).then(({ actualizat, postari, confirmari, publicari = {} }) => {

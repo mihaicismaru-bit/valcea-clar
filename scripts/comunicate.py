@@ -137,7 +137,7 @@ def main(argv=None) -> int:
         return 0
     utilizator, domeniu = adresa.split('@', 1)
     destinatar = os.environ.get('GMAIL_DESTINATAR', '').strip() or f'{utilizator}+comunicate@{domeniu}'
-    repo = os.environ.get('GITHUB_REPOSITORY', 'mihaicismaru-bit/valcea-clar')
+    repo = os.environ['GITHUB_REPOSITORY']
     mesaje = citeste_casuta(adresa, parola, destinatar)
     noi = adauga_in_coada(args.stare, mesaje, repo)
     print(f'Comunicate: {len(mesaje)} mesaje în ultimele {ZILE_IN_URMA} zile, {noi} noi în coadă.')

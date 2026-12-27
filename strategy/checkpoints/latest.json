@@ -2,7 +2,7 @@
   "checkpoint_id": "VC-AUTO-002",
   "checked_local": "2026-08-25T20:37:00+03:00",
   "canonical_state": {
-    "repository": "mihaicismaru-bit/valcea-clar",
+    "repository": "valcea-clar",
     "core_publication_mode": "candidate_only",
     "live_promoter": "owner_authorized_T1_structured_only",
     "auto_publish_allowed_sources": ["cj_valcea_sedinte_publice", "isu_valcea_comunicate"],

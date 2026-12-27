@@ -102,7 +102,7 @@ def foto_site(art_id: str, descarca=social_vizual._descarca) -> tuple[bytes, dic
             if not url:
                 continue
             try:
-                continut = descarca(url)
+                continut = (social_vizual.ROOT / url).read_bytes() if url.startswith('editorial/foto/') else descarca(url)
             except Exception:
                 continue
             if social_vizual._imagine_buna(continut):

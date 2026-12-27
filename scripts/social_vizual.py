@@ -111,9 +111,6 @@ def foto_oficiala(art: dict, descarca=_descarca) -> tuple[bytes, dict] | None:
     return None
 
 
-RAW = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/'
-
-
 def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
     """Poza pusă la dispoziție de sursă și salvată în repo (articol['foto']).
 
@@ -130,7 +127,7 @@ def foto_atasata(art: dict) -> tuple[bytes, dict] | None:
     if not _imagine_buna(date):
         return None
     return date, {'tip': 'oficiala', 'credit': f'Foto: {f["credit"]}', 'sursa': f.get('sursa', ''),
-                  'url_imagine': RAW + f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
+                  'url_imagine': f['fisier'], 'legenda': f.get('legenda', ''), 'atasata': True}
 
 
 def _potriveste_luna(f: dict, luna: int) -> bool:
@@ -188,9 +185,9 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
         except Exception:
             continue
         if _imagine_buna(date):
-            # Pozele proprii (fisier) se servesc din repo, ca site-ul să le poată descărca.
-            url = RAW + f['fisier'] if f.get('fisier') else f.get('url', '')
-            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or url, 'url_imagine': url,
+            # Pozele proprii (fisier) se citesc din depozit la build, deci nu au un URL de sursă.
+            url = f.get('fisier') or f.get('url', '')
+            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or f.get('url', ''), 'url_imagine': url,
                           'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
     return None
 

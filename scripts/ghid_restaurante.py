@@ -19,7 +19,7 @@ ZILE = {'Mo': 'luni', 'Tu': 'marți', 'We': 'miercuri', 'Th': 'joi', 'Fr': 'vine
 CORECTURI = 'redactie@valceaclar.ro'
 OSM = 'https://www.openstreetmap.org/copyright'
 # scris de scripts/meniuri.py; citit de browser, ca un meniu nou să apară fără republicarea site-ului
-MENIURI = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/redactie-stare/meniuri.json'
+MENIURI = '/date/meniuri.json'
 
 
 def h(value):

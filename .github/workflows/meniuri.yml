@@ -22,6 +22,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   meniuri:
@@ -48,10 +49,16 @@ jobs:
           git fetch --depth=1 origin redactie-stare
           git worktree add -B redactie-stare stare FETCH_HEAD
           sfarsit=$(( $(date +%s) + 330 * 60 ))
+          continut() { jq -cS 'del(.actualizat)' stare/meniuri.json 2>/dev/null || true; }
           while true; do
+            inainte=$(continut)
             # o citire căzută nu le oprește pe următoarele
             if python3 scripts/meniuri.py --stare stare; then
               bash scripts/salveaza_stare.sh stare "meniuri" || echo '::warning::Nu am putut salva.'
+              # Site-ul se republică doar când apare ceva nou, nu la fiecare citire.
+              if [ "$(continut)" != "$inainte" ]; then
+                gh workflow run civora-sync.yml --ref main -f forteaza=true || echo '::warning::Nu am putut porni publicarea.'
+              fi
             else
               echo '::warning::Nicio sursă nu a răspuns.'
             fi
@@ -60,4 +67,5 @@ jobs:
             sleep 1200
           done
         env:
+          GH_TOKEN: ${{ github.token }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
