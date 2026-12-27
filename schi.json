@@ -1,42 +1,42 @@
 {
  "telefoane": {
-  "0740040481": "2026-12-27T08:45:27+00:00",
-  "0744700180": "2026-12-27T08:45:27+00:00",
-  "0753335577": "2026-12-27T08:45:27+00:00",
-  "0720133333": "2026-12-27T08:45:27+00:00",
-  "0743475398": "2026-12-27T08:45:27+00:00",
-  "0745632032": "2026-12-27T08:45:27+00:00",
-  "0728588439": "2026-12-27T08:45:27+00:00"
+  "0740040481": "2026-12-27T09:16:19+00:00",
+  "0744700180": "2026-12-27T09:16:19+00:00",
+  "0753335577": "2026-12-27T09:16:19+00:00",
+  "0720133333": "2026-12-27T09:16:19+00:00",
+  "0743475398": "2026-12-27T09:16:19+00:00",
+  "0745632032": "2026-12-27T09:16:19+00:00",
+  "0728588439": "2026-12-27T09:16:19+00:00"
  },
  "statii": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": {
    "PARANG": {
-    "la": "2026-12-27T10:00:00+02:00",
-    "temperatura": -1.5,
-    "vant": 0,
+    "la": "2026-12-27T11:00:00+02:00",
+    "temperatura": -1.3,
+    "vant": 1,
     "zapada": "discontinuu"
    },
    "VOINEASA": {
-    "la": "2026-12-27T10:00:00+02:00",
-    "temperatura": -1.0,
-    "vant": 2,
+    "la": "2026-12-27T11:00:00+02:00",
+    "temperatura": 0.1,
+    "vant": 1,
     "zapada": ""
    },
    "RANCA": {
-    "la": "2026-12-27T10:00:00+02:00",
-    "temperatura": -0.5,
-    "vant": 3,
+    "la": "2026-12-27T11:00:00+02:00",
+    "temperatura": -0.9,
+    "vant": 10,
     "zapada": ""
    }
   }
  },
  "avertizari": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": []
  },
  "avalanse": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": {
    "riscuri": [
     {
@@ -52,7 +52,7 @@
   }
  },
  "drumuri": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": [
    {
     "drum": "DN67C",
@@ -84,7 +84,7 @@
   ]
  },
  "prognoza_transalpina_sus": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -138,7 +138,7 @@
   ]
  },
  "prognoza_transalpina_jos": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -192,7 +192,7 @@
   ]
  },
  "prognoza_ranca_sus": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -246,7 +246,7 @@
   ]
  },
  "prognoza_ranca_jos": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -299,9 +299,9 @@
    }
   ]
  },
- "actualizat": "2026-12-27T08:45:27+00:00",
+ "actualizat": "2026-12-27T09:16:19+00:00",
  "transalpina": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": {
    "actualizat": "2026-12-19",
    "sezon": "Sezon 2026–2027",
@@ -503,7 +503,7 @@
   }
  },
  "ranca_tarife": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": {
    "modificat": "2026-03-24",
    "abonamente": [
@@ -541,7 +541,7 @@
   }
  },
  "ranca_echipament": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": {
    "modificat": "2026-03-24",
    "preturi": [
@@ -565,7 +565,7 @@
   }
  },
  "transalpina_echipament": {
-  "la": "2026-12-27T08:45:27+00:00",
+  "la": "2026-12-27T09:16:19+00:00",
   "date": {
    "modificat": "",
    "preturi": [
@@ -590,6 +590,28 @@
      "adult": 50
     }
    ]
+  }
+ },
+ "camere": {
+  "la": "2026-12-27T09:16:19+00:00",
+  "date": {
+   "https://webcamromania.ro/embed/webcam-partia-transalpina/": true,
+   "https://webcamromania.ro/embed/webcam-ski-resort-transalpina/": true,
+   "https://webcamromania.ro/embed/webcam-domeniul-transalpina/": true,
+   "https://webcamromania.ro/embed/webcam-ranca/": true
+  }
+ },
+ "camere_linkuri": {
+  "la": "2026-12-27T09:16:19+00:00",
+  "date": {
+   "https://camere-live.ro/webcam-ranca-m1/": true,
+   "https://camere-live.ro/camera-live-ranca-telescaun-m3/": true,
+   "https://camere-live.ro/camera-live-ranca-partie-m3/": true,
+   "https://camere-live.ro/webcam-live-ranca-telescaun-baza/": true,
+   "https://camere-live.ro/ranca-partie-saniute/": true,
+   "https://camere-live.ro/webcam-ranca-papusa/": true,
+   "https://camere-live.ro/webcam-statiunea-ranca-camera-1/": true,
+   "https://camere-live.ro/ranca-panorama/": true
   }
  }
 }
