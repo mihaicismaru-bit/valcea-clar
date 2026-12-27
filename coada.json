@@ -1,205 +1,5 @@
 [
  {
-  "id": "460ab1edfb79",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/opt-tineri-fermieri-devin-consilieri-onorifici-ai-ministrului-agriculturii/",
-  "text": "Opt tineri fermieri devin consilieri onorifici ai ministrului Agriculturii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "460ab1edfb79",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Decizie la nivel de minister, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "3cde17211352",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/unele-adaposturi-suspenda-adoptiile-de-animale-de-companie-in-perioada-sarbatorilor/",
-  "text": "Unele adăposturi suspendă adopțiile de animale de companie în perioada sărbătorilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3cde17211352",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect național, fără legătură specifică cu județul Vâlcea."
-  }
- },
- {
-  "id": "dc1891814b9a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/garda-de-mediu-pregateste-un-nou-control-la-primaria-capitalei/",
-  "text": "Garda de Mediu pregătește un nou control la Primăria Capitalei",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "dc1891814b9a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Control la Primăria Capitalei, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "97fe91f8c3e7",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-justitiei-vrea-sa-creasca-numarul-detinutilor-care-muncesc/",
-  "text": "Ministerul Justiției vrea să crească numărul deținuților care muncesc",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "97fe91f8c3e7",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect național despre Ministerul Justiției, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "e5842bd8a85c",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministrul-energiei-spune-ca-nu-exista-indicii-privind-riscul-unei-pene-generalizate-de-curent/",
-  "text": "Ministrul Energiei spune că nu există indicii privind riscul unei pene generalizate de curent",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "e5842bd8a85c",
-   "e_stire": true,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Informare națională despre riscul de pană de curent, utilă și pentru cititorii din Vâlcea, dar nu privește direct județul."
-  }
- },
- {
-  "id": "3c86c26d21d9",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/timisoara-a-marcat-37-de-ani-de-cand-a-devenit-primul-oras-liber-de-comunism/",
-  "text": "Timișoara a marcat 37 de ani de când a devenit primul oraș liber de comunism",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3c86c26d21d9",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Aniversare la Timișoara, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "7d22342b6fc0",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministrul-de-externe-s-a-intalnit-cu-reprezentantii-comunitatii-romanesti-din-ungaria/",
-  "text": "Ministrul de Externe s-a întâlnit cu reprezentanții comunității românești din Ungaria",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7d22342b6fc0",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Întâlnire a ministrului de Externe în Ungaria, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "c1ed3d39e09e",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-justitiei-pregateste-raspunsul-catre-comisia-europeana/",
-  "text": "Ministerul Justiției pregătește răspunsul către Comisia Europeană",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c1ed3d39e09e",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Subiect național despre răspunsul Ministerului Justiției către Comisia Europeană."
-  }
- },
- {
-  "id": "de039700bb09",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/cinci-titluri-nationale-pentru-un-crescator-de-iepuri-din-mehedinti/",
-  "text": "Cinci titluri naționale pentru un crescător de iepuri din Mehedinți",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "de039700bb09",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Poveste din Mehedinți, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "cbc9fd0800cd",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/demersuri-pentru-studiul-de-fezabilitate-al-drumului-expres-severin-calafat/",
-  "text": "Demersuri pentru studiul de fezabilitate al drumului expres Severin–Calafat",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T09:53:01+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "cbc9fd0800cd",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Drum expres Severin–Calafat, în afara județului Vâlcea."
-  }
- },
- {
   "id": "66d746d158c5",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8544,5 +8344,127 @@
    "prioritate": "3",
    "motiv": "Același incendiu din Călimănești ca 40cfffb1348f, doar din presă T2; se așteaptă comunicatul ISU Vâlcea."
   }
+ },
+ {
+  "id": "822e62cb5286",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/actiune-punctuala-pentru-combaterea-vitezei-excesive",
+  "text": "ACȚIUNE PUNCTUALĂ PENTRU COMBATEREA VITEZEI EXCESIVE",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "383f31df0365",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/27/durere-fara-margini-intr-o-familie-din-valcea-amir-un-baietel-de-doar-un-an-a-plecat-la-cer-apel-la-solidaritate-pentru-doi-parinti-greu-incercati-de-soarta/",
+  "text": "Durere fără margini într-o familie din Vâlcea! Amir, un băiețel de doar un an, a plecat la cer. Apel la solidaritate pentru doi părinți greu încercați de soartă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "50df95bd767a",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/27/valul-de-gripa-pune-presiune-pe-spitale-aglomeratie-la-urgente-si-in-valcea-medici-epuizati-in-toata-tara/",
+  "text": "Valul de gripă pune presiune pe spitale. Aglomerație la Urgențe și în Vâlcea, medici epuizați în toată țara",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "89a00b23f9c1",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/27/derby-ul-finalului-de-an-la-ramnicu-valcea-cs-valcea-1924-intalneste-cso-voluntari-in-duelul-primelor-doua-clasate/",
+  "text": "Derby-ul finalului de an la Râmnicu Vâlcea! CS Vâlcea 1924 întâlnește CSO Voluntari în duelul primelor două clasate",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e975b15f9357",
+  "sursa": "jurnalul-olteniei",
+  "sursa_nume": "Jurnalul Olteniei — știri din Vâlcea",
+  "url": "https://jurnalulolteniei.ro/valcea-32-de-milioane-cerute-pentru-barajul-bradisor/",
+  "text": "Vâlcea: 32 de milioane cerute pentru barajul Brădișor!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6d262532f643",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/consiliul-local-vaideeni-se-intruneste-pe-29-decembrie-impozitele-si-taxele-pentru-2027-pe-ordinea-de-zi/",
+  "text": "Consiliul Local Vaideeni se întrunește pe 29 decembrie. Impozitele și taxele pentru 2027, pe ordinea de zi",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c7cb7663cd03",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/ultimul-meci-al-anului-derby-de-foc-in-sala-traian-cs-valcea-1924-poate-incheia-2026-pe-primul-loc-si-poate-scrie-istorie/",
+  "text": "Ultimul meci al anului, derby de foc în Sala Traian! CS Vâlcea 1924 poate încheia 2026 pe primul loc și poate scrie istorie!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "abf32526c130",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/sfantul-stefan-sarbatorit-pe-27-decembrie-traditii-semnificatii-si-monumente-istorice-din-valcea-cu-acest-hram/",
+  "text": "Sfântul Ștefan, sărbătorit pe 27 decembrie. Tradiții, semnificații și monumente istorice din Vâlcea cu acest hram",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-27T09:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-970f14293d",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/reel/DhcPYvEtxFX/",
+  "text": "Ultimul meci al anului. Un derby. Un singur obiectiv: să încheiem 2026 pe primul loc! Luni, 28 decembrie, ora 20:00, ne vedem la Sala Traian! Avem nevoie de voi! 🐺 🎟️ Bilete disponibile pe blt.ro sau la casieria Sălii Traian, în ziua meciului. #CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-27\n\nUltimul meci al anului. Un derby. Un singur obiectiv: să încheiem 2026 pe primul loc!\n\nLuni, 28 decembrie, ora 20:00, ne vedem la Sala Traian!\n\nAvem nevoie de voi! 🐺\n\n🎟️ Bilete disponibile pe blt.ro sau la casieria Sălii Traian, în ziua meciului.\n\n#CSValcea1924 #LupiiNegri #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-27T09:53:48+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-b3a15efa2d",
+  "sursa": "instagram",
+  "sursa_nume": "Constantin Rădulescu (Instagram)",
+  "url": "https://www.instagram.com/reel/DhcawThgIM8/",
+  "text": "„Iată văd cerurile deschise și pe Fiul Omului stând de-a dreapta Lui Dumnezeu”. În a treia zi de Crăciun, îl sărbătorim pe Sfântul Întâi Mucenic și Arhidiacon Ștefan. Înzestrat de Dumnezeu cu darul facerii de minuni, Sfântul Ștefan a fost primul martir al creștinătății, fiind ucis cu pietre pentru c",
+  "text_sursa": "Postare publică pe Instagram a contului @radulescu_constantin\nTitular: Constantin Rădulescu, președintele Consiliului Județean Vâlcea\nData postării: 2026-12-27\n\n„Iată văd cerurile deschise și pe Fiul Omului stând de-a dreapta Lui Dumnezeu”.\n\nÎn a treia zi de Crăciun, îl sărbătorim pe Sfântul Întâi Mucenic și Arhidiacon Ștefan.\n\nÎnzestrat de Dumnezeu cu darul facerii de minuni, Sfântul Ștefan a fost primul martir al creștinătății, fiind ucis cu pietre pentru credința sa în Mântuitorul Iisus Hristos.\n\nO veche tradiție spune că, în această zi, este bine să dăruim celor dragi o icoană a Sfântului Ștefan sau o candelă, pentru sănătatea familiei și sporul casei.\n\nLA MULȚI ANI tuturor celor care astăzi își sărbătoresc ziua numelui!\n\nSă fiți sănătoși și să aveți spor în tot ceea ce faceți!\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județul Vâlcea",
+  "gasit": "2026-12-27T09:53:48+00:00",
+  "stare": "nou"
  }
 ]
