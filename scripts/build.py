@@ -12,6 +12,7 @@ import unicodedata
 
 import ghid_restaurante
 import ghid_schi
+import imobiliare
 import prospetime
 from media_assets import materialize_media
 
@@ -432,6 +433,7 @@ nav = (
     '<nav class="nav nav-primary" aria-label="Navigație principală">'
     f'<a class="nav-latest" href="{u("/stiri/")}">Ultimele</a>'
     f'{topic_links}'
+    f'<a href="{u(imobiliare.RUTA)}">Imobiliare</a>'
     f'{event_nav_link}'
     '</nav>'
     '</div>'
@@ -463,7 +465,8 @@ footer_html = (
     + '</nav>'
     '<nav aria-label="Formate"><h2>Formate</h2>'
     + ''.join(f'<a href="{u(path)}">{h(label)}</a>' for path, label in FOOTER_FORMATS)
-    + f'<a href="{u("/unde-iesim/")}">Unde ieșim</a></nav>'
+    + f'<a href="{u("/unde-iesim/")}">Unde ieșim</a>'
+    f'<a href="{u(imobiliare.RUTA)}">Imobiliare</a></nav>'
     '<nav aria-label="Despre"><h2>Redacția</h2>'
     f'<a href="{u("/despre/")}">Despre</a>'
     f'<a href="{u("/termeni/")}">Termeni</a>'
@@ -1057,6 +1060,12 @@ local_life_routes = [
 for route, title, body, desc in local_life_routes:
     write_route(route, shell(title, body, desc, route, 'local-life-page'))
 
+write_route(imobiliare.RUTA, shell(
+    'Imobiliare în Vâlcea: vânzări și prețuri cerute — VÂLCEA CLAR',
+    imobiliare.pagina(load('imobiliare.json'), articles, u, datetime.now(LOCAL_TZ).date()),
+    'Câte case, apartamente și terenuri se vând în județul Vâlcea și ce prețuri se cer, lună de lună, cu surse.',
+    imobiliare.RUTA, 'local-life-page'))
+
 (OUT / 'assets/meniuri.js').write_text((C / 'meniuri.js').read_text(encoding='utf-8'), encoding='utf-8')
 shutil.copytree(C / 'vendor/leaflet', OUT / 'assets/leaflet', dirs_exist_ok=True)
 (OUT / 'assets/restaurante.js').write_text((C / 'restaurante.js').read_text(encoding='utf-8'), encoding='utf-8')
@@ -1207,6 +1216,7 @@ for path, page_articles in product_routes + section_routes:
     sitemap_entries.append((path, page_lastmod))
 for route, _, _, _ in local_life_routes:
     sitemap_entries.append((route, latest_value))
+sitemap_entries.append((imobiliare.RUTA, ''))
 sitemap_entries.extend((route, '') for route in restaurant_routes + [row[0] for row in schi_routes])
 for article in articles:
     sitemap_entries.append((f'/stiri/{article["id"]}/', sitemap_lastmod(article.get('published'))))
