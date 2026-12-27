@@ -9,7 +9,7 @@
  ],
  "control": {
   "subtitrari": true,
-  "voce": false,
+  "voce": true,
   "numere": true,
   "miscare": true
  }
