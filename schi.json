@@ -1,12 +1,15 @@
 {
  "telefoane": {
-  "0740040481": "2026-12-27T08:43:48+00:00",
-  "0744700180": "2026-12-27T08:43:48+00:00",
-  "0753335577": "2026-12-27T08:43:48+00:00",
-  "0720133333": "2026-12-27T08:43:48+00:00"
+  "0740040481": "2026-12-27T08:45:27+00:00",
+  "0744700180": "2026-12-27T08:45:27+00:00",
+  "0753335577": "2026-12-27T08:45:27+00:00",
+  "0720133333": "2026-12-27T08:45:27+00:00",
+  "0743475398": "2026-12-27T08:45:27+00:00",
+  "0745632032": "2026-12-27T08:45:27+00:00",
+  "0728588439": "2026-12-27T08:45:27+00:00"
  },
  "statii": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": {
    "PARANG": {
     "la": "2026-12-27T10:00:00+02:00",
@@ -29,11 +32,11 @@
   }
  },
  "avertizari": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": []
  },
  "avalanse": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": {
    "riscuri": [
     {
@@ -49,7 +52,7 @@
   }
  },
  "drumuri": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": [
    {
     "drum": "DN67C",
@@ -81,7 +84,7 @@
   ]
  },
  "prognoza_transalpina_sus": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -135,7 +138,7 @@
   ]
  },
  "prognoza_transalpina_jos": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -189,7 +192,7 @@
   ]
  },
  "prognoza_ranca_sus": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -243,7 +246,7 @@
   ]
  },
  "prognoza_ranca_jos": {
-  "la": "2026-12-27T08:43:48+00:00",
+  "la": "2026-12-27T08:45:27+00:00",
   "date": [
    {
     "zi": "2026-12-27",
@@ -296,5 +299,297 @@
    }
   ]
  },
- "actualizat": "2026-12-27T08:43:48+00:00"
+ "actualizat": "2026-12-27T08:45:27+00:00",
+ "transalpina": {
+  "la": "2026-12-27T08:45:27+00:00",
+  "date": {
+   "actualizat": "2026-12-19",
+   "sezon": "Sezon 2026–2027",
+   "partii": [
+    {
+     "nume": "Pârtia 1 (Mioarele)",
+     "deschisa": true,
+     "lungime": 2257,
+     "dificultate": "Mediu (Roșu)"
+    },
+    {
+     "nume": "Pârtia 2 (Alpină)",
+     "deschisa": true,
+     "lungime": 730,
+     "dificultate": "Ușor (Albastru)"
+    },
+    {
+     "nume": "Pârtia 3",
+     "deschisa": false,
+     "lungime": 350,
+     "dificultate": "Ușor (Albastru)"
+    },
+    {
+     "nume": "Pârtia 4 (Legătură Creastă)",
+     "deschisa": true,
+     "lungime": 730,
+     "dificultate": "Foarte Ușor (Verde)"
+    },
+    {
+     "nume": "Pârtia 5",
+     "deschisa": false,
+     "lungime": 675,
+     "dificultate": "Ușor (Albastru)"
+    },
+    {
+     "nume": "Pârtia 6 (Racord)",
+     "deschisa": false,
+     "lungime": 120,
+     "dificultate": "Foarte Ușor (Verde)"
+    },
+    {
+     "nume": "Pârtia 7 (Telescaun)",
+     "deschisa": false,
+     "lungime": 1230,
+     "dificultate": "Ușor (Albastru)"
+    }
+   ],
+   "instalatii": [
+    {
+     "nume": "Telegondola, Tronson 1",
+     "deschisa": true
+    },
+    {
+     "nume": "Telegondola, Tronson 2",
+     "deschisa": true
+    },
+    {
+     "nume": "Telescaun (Pârtia 7)",
+     "deschisa": false
+    },
+    {
+     "nume": "Teleschi 1",
+     "deschisa": true
+    },
+    {
+     "nume": "Teleschi 2 (Vârf 1974m)",
+     "deschisa": false
+    }
+   ],
+   "program": {
+    "instalatii": "09:00 – 16:30",
+    "casa": "08:30 – 16:00"
+   },
+   "abonamente": [
+    {
+     "nume": "1 zi",
+     "adult": 210,
+     "elev": 190,
+     "copil": 140
+    },
+    {
+     "nume": "Până la ora 14:00",
+     "adult": 170,
+     "elev": 150,
+     "copil": 120
+    },
+    {
+     "nume": "De la ora 13:00",
+     "adult": 150,
+     "elev": 140,
+     "copil": 110
+    },
+    {
+     "nume": "2 zile",
+     "adult": 380,
+     "elev": null,
+     "copil": 260
+    },
+    {
+     "nume": "3 zile",
+     "adult": 540,
+     "elev": null,
+     "copil": 360
+    },
+    {
+     "nume": "7 zile",
+     "adult": 1120,
+     "elev": null,
+     "copil": 770
+    }
+   ],
+   "puncte": [
+    {
+     "nume": "30 puncte",
+     "adult": 140
+    },
+    {
+     "nume": "60 puncte",
+     "adult": 240
+    }
+   ],
+   "plimbare": {
+    "adult": 70,
+    "copil": 45
+   },
+   "parcare": 25,
+   "restaurante": [
+    {
+     "nume": "Pensiunea Sidharta",
+     "telefon": "0748231847",
+     "unde": "Obârșia Lotrului, la 4 km de pârtie",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.431231,23.663864",
+     "site": ""
+    },
+    {
+     "nume": "Hotel Alpin",
+     "telefon": "",
+     "unde": "la 4 km de pârtie",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.434807,23.636144",
+     "site": "http://www.alpin-lotru.ro/"
+    },
+    {
+     "nume": "Hanul Haiducilor",
+     "telefon": "",
+     "unde": "Obârșia Lotrului, la 7 km de pârtie",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.435417,23.635926",
+     "site": "https://www.hanulhaiducilor-obarsia.ro/"
+    },
+    {
+     "nume": "Cabana Obârșia Lotrului",
+     "telefon": "",
+     "unde": "Obârșia Lotrului, la 7 km de pârtie",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.4348,23.631412",
+     "site": "http://www.cabanaobarsialotrului.ro/"
+    },
+    {
+     "nume": "Maison Platanus",
+     "telefon": "0746012982",
+     "unde": "Voineasa",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.415466,23.96534",
+     "site": ""
+    },
+    {
+     "nume": "Pensiunea Edelweiss",
+     "telefon": "0740125036",
+     "unde": "Voineasa, la 30 km de pârtie",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.417765,23.966668",
+     "site": ""
+    },
+    {
+     "nume": "Pensiunea Bella Venere",
+     "telefon": "0744759216",
+     "unde": "",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.423722,23.971595",
+     "site": ""
+    },
+    {
+     "nume": "Casa Bucureasa",
+     "telefon": "0740161157",
+     "unde": "Mălaia",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.357122,24.016621",
+     "site": ""
+    },
+    {
+     "nume": "Căsuța din Pădure",
+     "telefon": "0745129570",
+     "unde": "Mălaia",
+     "harta": "https://www.google.com/maps/search/?api=1&query=45.345122,24.0167",
+     "site": "http://www.casuta-din-padure.ro/"
+    },
+    {
+     "nume": "Bistro Terasa cu Bunătăți",
+     "telefon": "0745129570",
+     "unde": "",
+     "harta": "",
+     "site": "http://www.casuta-din-padure.ro/"
+    }
+   ]
+  }
+ },
+ "ranca_tarife": {
+  "la": "2026-12-27T08:45:27+00:00",
+  "date": {
+   "modificat": "2026-03-24",
+   "abonamente": [
+    {
+     "nume": "1 zi",
+     "adult": 160
+    },
+    {
+     "nume": "2 zile",
+     "adult": 290
+    },
+    {
+     "nume": "3 zile",
+     "adult": 420
+    },
+    {
+     "nume": "4 zile",
+     "adult": 540
+    }
+   ],
+   "puncte": [
+    {
+     "nume": "2 puncte",
+     "adult": 30
+    },
+    {
+     "nume": "10 puncte",
+     "adult": 90
+    },
+    {
+     "nume": "20 puncte",
+     "adult": 150
+    }
+   ]
+  }
+ },
+ "ranca_echipament": {
+  "la": "2026-12-27T08:45:27+00:00",
+  "date": {
+   "modificat": "2026-03-24",
+   "preturi": [
+    {
+     "nume": "Schiuri, clăpari, bețe și cască",
+     "adult": 80
+    },
+    {
+     "nume": "Schiuri, clăpari și bețe",
+     "adult": 50
+    },
+    {
+     "nume": "Snowboard, boots și cască",
+     "adult": 60
+    },
+    {
+     "nume": "Săniuță",
+     "adult": 30
+    }
+   ]
+  }
+ },
+ "transalpina_echipament": {
+  "la": "2026-12-27T08:45:27+00:00",
+  "date": {
+   "modificat": "",
+   "preturi": [
+    {
+     "nume": "Schiuri, clăpari și bețe",
+     "adult": 80
+    },
+    {
+     "nume": "Snowboard și boots",
+     "adult": 80
+    },
+    {
+     "nume": "Cască",
+     "adult": 20
+    },
+    {
+     "nume": "Ochelari",
+     "adult": 20
+    },
+    {
+     "nume": "Sanie",
+     "adult": 50
+    }
+   ]
+  }
+ }
 }
