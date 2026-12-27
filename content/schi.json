@@ -1,0 +1,133 @@
+{
+ "statiuni": [
+  {
+   "id": "transalpina",
+   "nume": "Transalpina",
+   "loc": "Vidra, comuna Voineasa, județul Vâlcea",
+   "site": "https://transalpinaski.ro/",
+   "sus": {
+    "altitudine": 1974,
+    "lat": 45.4005,
+    "lon": 23.6965
+   },
+   "jos": {
+    "altitudine": 1320,
+    "lat": 45.4171,
+    "lon": 23.7029
+   },
+   "statie": "VOINEASA",
+   "camere": [
+    {
+     "nume": "Pârtia și baza",
+     "url": "https://webcamromania.ro/embed/webcam-partia-transalpina/"
+    },
+    {
+     "nume": "Cota 2000",
+     "url": "https://www.youtube-nocookie.com/embed/mKr1AWBOY3U"
+    }
+   ],
+   "camere_sursa": {
+    "nume": "transalpinaski.ro",
+    "url": "https://transalpinaski.ro/#live"
+   },
+   "acces": [
+    "Urci pe DN7 până la Brezoi, apoi pe DN7A prin Voineasa până la Lacul Vidra.",
+    "Parcarea e la baza telegondolei."
+   ],
+   "inchirieri": [
+    {
+     "nume": "Robert Rent",
+     "unde": "Obârșia Lotrului, DN7A",
+     "telefon": "0743475398",
+     "url": "https://inchirieri-ski-transalpina.ro/contact",
+     "site": "https://inchirieri-ski-transalpina.ro/preturi"
+    },
+    {
+     "nume": "Open Ski, școală de schi",
+     "unde": "la cota 1.850, pe domeniul schiabil",
+     "telefon": "0740040481",
+     "url": "https://www.openski.ro/",
+     "site": "https://www.openski.ro/#tarife"
+    }
+   ],
+   "mancare": [
+    {
+     "nume": "Cabana Obârșia Lotrului",
+     "unde": "Obârșia Lotrului",
+     "telefon": "0744700180",
+     "url": "https://cabanaobarsialotrului.ro/",
+     "site": "https://cabanaobarsialotrului.ro/"
+    }
+   ],
+   "stiri": "transalpin|obârșia lotrului|pârti"
+  },
+  {
+   "id": "ranca",
+   "nume": "Rânca",
+   "loc": "orașul Novaci, județul Gorj",
+   "site": "https://skiranca.ro/",
+   "sus": {
+    "altitudine": 1900,
+    "lat": 45.302,
+    "lon": 23.678
+   },
+   "jos": {
+    "altitudine": 1600,
+    "lat": 45.291,
+    "lon": 23.692
+   },
+   "statie": "RANCA",
+   "camere": [
+    {
+     "nume": "Pârtia principală",
+     "url": "https://webcamromania.ro/embed/webcam-ranca/"
+    },
+    {
+     "nume": "Baza pârtiei",
+     "url": "https://webcamromania.ro/embed/webcam-partie-ranca/"
+    }
+   ],
+   "camere_sursa": {
+    "nume": "skiranca.ro",
+    "url": "https://skiranca.ro/live-webcam/"
+   },
+   "acces": [
+    "Mergi pe DN67 prin Horezu până la Novaci, apoi urci pe DN67C.",
+    "Când ninge mult, poliția lasă să urce din Novaci doar mașinile 4x4 sau cu lanțuri."
+   ],
+   "inchirieri": [
+    {
+     "nume": "Ski Rânca",
+     "unde": "Rânca, la pârtie",
+     "telefon": "0745632032",
+     "url": "https://skiranca.ro/inchiriere-echipamente/",
+     "site": "https://skiranca.ro/inchiriere-echipamente/"
+    },
+    {
+     "nume": "Centru Ski Novaci",
+     "unde": "Novaci, înainte de urcare",
+     "telefon": "0728588439",
+     "url": "https://centruskinovaci.ro/",
+     "site": "https://centruskinovaci.ro/"
+    }
+   ],
+   "mancare": [
+    {
+     "nume": "Pensiunea Rânca Ski",
+     "unde": "Strada Corneșul 7, la baza pârtiei M1",
+     "telefon": "0753335577",
+     "url": "https://rancaski.ro/ro/",
+     "site": "https://rancaski.ro/ro/"
+    },
+    {
+     "nume": "Taverna Olteanului",
+     "unde": "Strada Gheorghe Tătărăscu 31",
+     "telefon": "0720133333",
+     "url": "https://tavernaolteanului.ro/",
+     "site": "https://tavernaolteanului.ro/"
+    }
+   ],
+   "stiri": "rânca|transalpin"
+  }
+ ]
+}
