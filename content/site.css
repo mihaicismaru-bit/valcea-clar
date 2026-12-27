@@ -1035,7 +1035,7 @@ body.theme-editorial-2026{
 .sala-tabel th,.sala-tabel td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400}
 .sala-tabel thead th{color:var(--muted);font-size:13px}.sala-tabel small{display:block;color:var(--muted);font-size:13px}
 .sala-bloc{margin:32px 0}.sala-bloc h2,.sala-preturi h2{margin:0 0 6px;font:700 28px/1.1 var(--display)}
-.sala-bloc td{text-align:right;font-weight:700;padding-right:0}.sala-bloc .ghid-mic small{font-size:inherit}
+.sala-bloc td{text-align:right;text-wrap:balance;min-width:92px;font-weight:700;padding-right:0}.sala-bloc .ghid-mic small{font-size:inherit}
 .sala-preturi{max-width:720px}.sala-preturi .top-back{margin:0 0 20px}
 .sala-preturi h1{margin:0 0 10px;font:700 clamp(32px,6vw,50px)/1.06 var(--display);letter-spacing:-.03em}
 .sala-preturi section{margin:34px 0;padding-top:14px;border-top:2px solid var(--ink)}.sala-preturi section p,.sala-preturi li{font-size:16px}

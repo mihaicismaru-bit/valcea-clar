@@ -109,7 +109,9 @@ def card(sala, u):
 def tabel_sarbatori(sali, u):
     """Programul de sărbători al tuturor sălilor care l-au publicat; zilele trecute au fost scoase de `curat`."""
     cu_program = [s for s in sali if s.get('sarbatori')]
-    zile = sorted({z for s in cu_program for z in s['sarbatori']['zile']})
+    # o zi anunțată de o singură sală (de exemplu o duminică) e un program obișnuit la celelalte: rămâne pe pagina ei
+    zile = sorted(z for z in {z for s in cu_program for z in s['sarbatori']['zile']}
+                  if sum(z in s['sarbatori']['zile'] for s in cu_program) * 2 > len(cu_program))
     if not zile:
         return ''
     randuri = ''.join(

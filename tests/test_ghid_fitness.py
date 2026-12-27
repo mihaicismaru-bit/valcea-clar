@@ -62,6 +62,13 @@ class GhidFitness(unittest.TestCase):
         self.assertEqual(list(ghid.curat(sala(), date(2027, 1, 1))['sarbatori']['zile']), ['2027-01-01'])
         self.assertNotIn('sarbatori', ghid.curat(sala(), date(2027, 1, 2)))
 
+    def test_tabelul_de_sarbatori_are_doar_zilele_comune(self):
+        a = sala(id='a')
+        a['sarbatori'] = {**a['sarbatori'], 'zile': {**a['sarbatori']['zile'], '2027-01-03': 'off'}}
+        tabel = ghid.tabel_sarbatori([a, sala()], u)
+        self.assertIn('31 decembrie', tabel)
+        self.assertNotIn('3 ianuarie', tabel)
+
     def test_nota_cu_termen_dispare(self):
         s = sala()
         s['preturi'].update(nota='Ofertă', nota_pana='2026-12-31')
