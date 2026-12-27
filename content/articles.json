@@ -1,9 +1,89 @@
 {
-  "updated_local": "2026-12-26T19:56:51+02:00",
+  "updated_local": "2026-12-27T11:58:54+02:00",
   "canonical_source": "mihaicismaru-bit/valcea-clar/content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "vaideeni-consiliul-local-sedinta-impozite-taxe-2027-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Vaideeni: impozitele și taxele pentru 2027, pe ordinea de zi a ședinței din 29 decembrie",
+      "dek": "Consilierii locali din Vaideeni sunt convocați marți, 29 decembrie, de la 10:00, să voteze proiectul privind impozitele și taxele locale pentru 2027, potrivit Eveniment Vâlcean.",
+      "paragraphs": [
+        "Consilierii locali din Vaideeni sunt convocați în ședință ordinară marți, 29 decembrie, de la 10:00, la sediul Primăriei. Printre puncte se află proiectul de hotărâre privind impozitele și taxele locale pentru 2027, care urmează să fie supus votului, potrivit Eveniment Vâlcean.",
+        "Pe ordinea de zi mai sunt forma inițială a Programului anual al achizițiilor publice pentru 2027 și Strategia de contractare. Consilierii discută și un mandat special pentru reprezentantul comunei în Adunarea Generală a ADI „APA Vâlcea”, legat de modificarea strategiei de tarifare pentru apă și canalizare și a contractului de delegare.",
+        "Consilierii vor analiza și actualizarea devizului general și a indicatorilor tehnico-economici pentru o clădire cu parter și etaj. La parter va fi o creșă, iar la etaj o grădiniță cu program prelungit.",
+        "Un alt proiect vizează modificarea organigramei și a statului de funcții ale aparatului de specialitate al primarului, conform Legii nr. 165/2026. Ședința convocată prin Dispoziția primarului nr. 587 din 23 decembrie 2026 include și procesul-verbal din 27 noiembrie, plus punctul „Diverse”."
+      ],
+      "sources": [
+        {
+          "name": "Eveniment Vâlcean — Consiliul Local Vaideeni se întrunește pe 29 decembrie",
+          "url": "https://evenimentvalcean.ro/consiliul-local-vaideeni-se-intruneste-pe-29-decembrie-impozitele-si-taxele-pentru-2027-pe-ordinea-de-zi/",
+          "tier": "T2"
+        }
+      ],
+      "image": "vc-vaideeni-consiliul-local-sedinta-impozite-taxe-2027-decembrie-2026.jpg",
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000134,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/vaideeni-consiliul-local-sedinta-impozite-taxe-2027-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T11:58:54+02:00",
+      "image_caption": "Foto de context: Vaideeni, 2019; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vaideeni_2019_(5).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "vaideeni-consiliul-local-sedinta-impozite-taxe-2027-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Râmnicu Vâlcea: 15 permise reținute pentru viteză pe DN 64 într-o singură acțiune",
+      "dek": "Polițiștii rutieri au dat 15 sancțiuni pentru viteză pe DN 64, în Râmnicu Vâlcea, pe 26 decembrie, între 11:00 și 13:30. Amenzile însumează aproximativ 29.000 de lei.",
+      "paragraphs": [
+        "Pe 26 decembrie, între 11:00 și 13:30, polițiștii Serviciului Rutier din cadrul IPJ Vâlcea au făcut o acțiune pe DN 64, pe raza municipiului Râmnicu Vâlcea. Obiectivul a fost prevenirea accidentelor generate de nerespectarea regimului legal de viteză.",
+        "Potrivit Poliției Vâlcea, au fost aplicate 15 sancțiuni contravenționale, toate pentru viteză, în valoare totală de aproximativ 29.000 de lei. Au fost reținute 15 permise de conducere, în vederea suspendării dreptului de a conduce.",
+        "Polițiștii au efectuat și 15 testări cu aparatul etilotest, pentru depistarea șoferilor aflați sub influența alcoolului.",
+        "Poliția Vâlcea amintește că viteza excesivă este una dintre principalele cauze ale accidentelor rutiere grave și anunță că va continua astfel de acțiuni."
+      ],
+      "sources": [
+        {
+          "name": "Poliția Vâlcea — comunicatul din 26 decembrie 2026: Acțiune punctuală pentru combaterea vitezei excesive",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/actiune-punctuala-pentru-combaterea-vitezei-excesive",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000133,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-27T11:57:33+02:00",
+      "image_caption": "Foto de context: Calea lui Traian, zona Cozia, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+      "image_fetch_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+      "image_source_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "bujoreni-caini-fara-stapan-adapost-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -439,9 +519,9 @@
       "priority": 2000122,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T11:58:26+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -480,9 +560,9 @@
       "priority": 2000121,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T08:00:15+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -8588,6 +8668,8 @@
     }
   ],
   "current_story_ids": [
+    "vaideeni-consiliul-local-sedinta-impozite-taxe-2027-decembrie-2026",
+    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
     "bujoreni-caini-fara-stapan-adapost-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
@@ -8597,11 +8679,11 @@
     "madulari-gradinita-iacovile-licitatie-consolidare-decembrie-2026",
     "barbatesti-concurs-asistent-medical-decembrie-2026",
     "valcea-urare-craciun-fericit-decembrie-2026",
-    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",
-    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
-    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026"
+    "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-retea-scolara-invatamant-special-licurici-decembrie-2026",
+    "valcea-proiect-regional-apa-apa-uzata-indicatori-decembrie-2026",
     "valcea-buget-judet-rectificare-teatru-anton-pann-decembrie-2026",
     "brezoi-malaia-sursa-alternativa-apa-bradisor-decembrie-2026",
     "ramnicu-valcea-ambulatoriu-spital-proiect-tehnic-decembrie-2026",
