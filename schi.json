@@ -1,42 +1,42 @@
 {
  "telefoane": {
-  "0740040481": "2026-12-27T11:11:28+00:00",
-  "0744700180": "2026-12-27T11:11:28+00:00",
-  "0753335577": "2026-12-27T11:11:28+00:00",
-  "0720133333": "2026-12-27T11:11:28+00:00",
+  "0740040481": "2026-12-27T13:54:51+00:00",
+  "0744700180": "2026-12-27T13:54:51+00:00",
+  "0753335577": "2026-12-27T13:54:51+00:00",
+  "0720133333": "2026-12-27T13:54:51+00:00",
   "0743475398": "2026-12-27T11:11:28+00:00",
   "0745632032": "2026-12-27T11:11:28+00:00",
   "0728588439": "2026-12-27T11:11:28+00:00"
  },
  "statii": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": {
    "PARANG": {
-    "la": "2026-12-27T13:00:00+02:00",
-    "temperatura": -0.2,
-    "vant": 4,
+    "la": "2026-12-27T15:00:00+02:00",
+    "temperatura": -1.0,
+    "vant": 3,
     "zapada": "discontinuu"
    },
    "VOINEASA": {
-    "la": "2026-12-27T13:00:00+02:00",
-    "temperatura": 2.7,
-    "vant": 1,
+    "la": "2026-12-27T15:00:00+02:00",
+    "temperatura": 5.1,
+    "vant": 5,
     "zapada": ""
    },
    "RANCA": {
-    "la": "2026-12-27T13:00:00+02:00",
-    "temperatura": 0.6,
-    "vant": 5,
+    "la": "2026-12-27T15:00:00+02:00",
+    "temperatura": 0.9,
+    "vant": 7,
     "zapada": ""
    }
   }
  },
  "avertizari": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": []
  },
  "avalanse": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": {
    "riscuri": [
     {
@@ -52,7 +52,7 @@
   }
  },
  "drumuri": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": [
    {
     "drum": "DN67C",
@@ -84,34 +84,34 @@
   ]
  },
  "prognoza_transalpina_sus": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": [
    {
     "zi": "2026-12-27",
     "min": -7,
-    "max": 0,
-    "vant": 8,
+    "max": -1,
+    "vant": 7,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    },
    {
     "zi": "2026-12-28",
     "min": -9,
     "max": -4,
     "vant": 15,
-    "mm": 0.6,
+    "mm": 0.5,
     "cad": [
      "ninsoare"
     ],
-    "cer": "lightsnow"
+    "cer": "cloudy"
    },
    {
     "zi": "2026-12-29",
     "min": -7,
     "max": -6,
-    "vant": 17,
-    "mm": 1.8,
+    "vant": 20,
+    "mm": 1.7,
     "cad": [
      "ninsoare"
     ],
@@ -119,53 +119,53 @@
    },
    {
     "zi": "2026-12-30",
-    "min": -7,
-    "max": 0,
-    "vant": 16,
+    "min": -8,
+    "max": -1,
+    "vant": 14,
     "mm": 0.0,
     "cad": [],
     "cer": "cloudy"
    },
    {
     "zi": "2026-12-31",
-    "min": -7,
-    "max": 0,
-    "vant": 8,
+    "min": -6,
+    "max": -1,
+    "vant": 12,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    }
   ]
  },
  "prognoza_transalpina_jos": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": [
    {
     "zi": "2026-12-27",
     "min": -3,
-    "max": 4,
-    "vant": 8,
+    "max": 3,
+    "vant": 7,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    },
    {
     "zi": "2026-12-28",
     "min": -5,
     "max": 0,
     "vant": 15,
-    "mm": 0.6,
+    "mm": 0.5,
     "cad": [
      "ninsoare"
     ],
-    "cer": "lightsnow"
+    "cer": "cloudy"
    },
    {
     "zi": "2026-12-29",
     "min": -3,
     "max": -2,
-    "vant": 17,
-    "mm": 1.8,
+    "vant": 20,
+    "mm": 1.7,
     "cad": [
      "ninsoare"
     ],
@@ -173,31 +173,31 @@
    },
    {
     "zi": "2026-12-30",
-    "min": -3,
-    "max": 4,
-    "vant": 16,
+    "min": -4,
+    "max": 3,
+    "vant": 14,
     "mm": 0.0,
     "cad": [],
     "cer": "cloudy"
    },
    {
     "zi": "2026-12-31",
-    "min": -3,
-    "max": 4,
-    "vant": 8,
+    "min": -2,
+    "max": 3,
+    "vant": 12,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    }
   ]
  },
  "prognoza_ranca_sus": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": [
    {
     "zi": "2026-12-27",
     "min": -6,
-    "max": -1,
+    "max": -2,
     "vant": 7,
     "mm": 0.0,
     "cad": [],
@@ -206,20 +206,18 @@
    {
     "zi": "2026-12-28",
     "min": -7,
-    "max": -3,
+    "max": -2,
     "vant": 15,
-    "mm": 0.1,
-    "cad": [
-     "ninsoare"
-    ],
+    "mm": 0.0,
+    "cad": [],
     "cer": "cloudy"
    },
    {
     "zi": "2026-12-29",
     "min": -6,
     "max": -5,
-    "vant": 17,
-    "mm": 1.0,
+    "vant": 20,
+    "mm": 0.7,
     "cad": [
      "ninsoare"
     ],
@@ -229,29 +227,31 @@
     "zi": "2026-12-30",
     "min": -7,
     "max": -1,
-    "vant": 16,
-    "mm": 0.0,
-    "cad": [],
-    "cer": "cloudy"
-   },
-   {
-    "zi": "2026-12-31",
-    "min": -5,
-    "max": -1,
-    "vant": 8,
+    "vant": 14,
     "mm": 0.0,
     "cad": [],
     "cer": "partlycloudy"
+   },
+   {
+    "zi": "2026-12-31",
+    "min": -4,
+    "max": -2,
+    "vant": 7,
+    "mm": 0.1,
+    "cad": [
+     "ploaie"
+    ],
+    "cer": "cloudy"
    }
   ]
  },
  "prognoza_ranca_jos": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": [
    {
     "zi": "2026-12-27",
     "min": -4,
-    "max": 1,
+    "max": 0,
     "vant": 7,
     "mm": 0.0,
     "cad": [],
@@ -260,20 +260,18 @@
    {
     "zi": "2026-12-28",
     "min": -5,
-    "max": -1,
+    "max": 0,
     "vant": 15,
-    "mm": 0.1,
-    "cad": [
-     "ninsoare"
-    ],
+    "mm": 0.0,
+    "cad": [],
     "cer": "cloudy"
    },
    {
     "zi": "2026-12-29",
-    "min": -5,
+    "min": -4,
     "max": -3,
-    "vant": 17,
-    "mm": 1.0,
+    "vant": 20,
+    "mm": 0.7,
     "cad": [
      "ninsoare"
     ],
@@ -281,25 +279,27 @@
    },
    {
     "zi": "2026-12-30",
-    "min": -5,
-    "max": 1,
-    "vant": 16,
+    "min": -6,
+    "max": 0,
+    "vant": 14,
     "mm": 0.0,
     "cad": [],
-    "cer": "cloudy"
+    "cer": "partlycloudy"
    },
    {
     "zi": "2026-12-31",
     "min": -3,
-    "max": 1,
-    "vant": 8,
-    "mm": 0.0,
-    "cad": [],
-    "cer": "partlycloudy"
+    "max": 0,
+    "vant": 7,
+    "mm": 0.1,
+    "cad": [
+     "ploaie"
+    ],
+    "cer": "cloudy"
    }
   ]
  },
- "actualizat": "2026-12-27T11:11:28+00:00",
+ "actualizat": "2026-12-27T13:54:51+00:00",
  "transalpina": {
   "la": "2026-12-27T11:11:28+00:00",
   "date": {
@@ -593,7 +593,7 @@
   }
  },
  "camere": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": {
    "https://webcamromania.ro/embed/webcam-partia-transalpina/": true,
    "https://webcamromania.ro/embed/webcam-ski-resort-transalpina/": true,
@@ -602,7 +602,7 @@
   }
  },
  "camere_linkuri": {
-  "la": "2026-12-27T11:11:28+00:00",
+  "la": "2026-12-27T13:54:51+00:00",
   "date": {
    "https://camere-live.ro/webcam-ranca-m1/": true,
    "https://camere-live.ro/camera-live-ranca-telescaun-m3/": true,
