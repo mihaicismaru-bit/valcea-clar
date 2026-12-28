@@ -1,0 +1,35 @@
+name: Redacție — corectează textul postărilor
+
+# Implicit doar arată textul de acum și pe cel corectat; cu „aplica” îl schimbă pe Facebook.
+on:
+  workflow_dispatch:
+    inputs:
+      corecturi:
+        description: 'JSON: {"<id>": [["text vechi", "text nou"]]}'
+        required: true
+      aplica:
+        description: 'Schimbă textul pe Facebook'
+        type: boolean
+        default: false
+
+concurrency:
+  group: valcea-clar-redactie-social
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  corecteaza:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pillow>=11'
+      - env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          CORECTURI: ${{ inputs.corecturi }}
+          APLICA: ${{ inputs.aplica && '--aplica' || '' }}
+        run: python3 scripts/corecteaza_postari.py $APLICA
