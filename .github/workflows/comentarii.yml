@@ -1,0 +1,54 @@
+name: Comentarii Facebook și Instagram
+
+# Citește comentariile fără răspuns sau trimite răspunsurile aprobate (scripts/comentarii.py), doar prin API.
+# Jurnalul e public: comentariile citite se tipăresc criptat, cu aceeași cheie ca raportul.
+
+on:
+  workflow_dispatch:
+    inputs:
+      raspunsuri:
+        description: 'Gol = doar citește. Altfel, lista JSON aprobată: [{"retea","id","text"}]'
+        default: ''
+      zile:
+        description: 'Citește postările din ultimele atâtea zile'
+        default: '7'
+  pull_request:  # doar citire
+    paths:
+      - 'scripts/comentarii.py'
+      - '.github/workflows/comentarii.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comentarii-meta
+  cancel-in-progress: false
+
+jobs:
+  comentarii:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pillow>=11'
+      - name: Trimite răspunsurile aprobate
+        if: github.event_name == 'workflow_dispatch' && inputs.raspunsuri != ''
+        env:
+          RASPUNSURI: ${{ inputs.raspunsuri }}
+        run: python3 scripts/comentarii.py raspunde
+      - name: Citește comentariile
+        if: github.event_name != 'workflow_dispatch' || inputs.raspunsuri == ''
+        env:
+          ZILE: ${{ inputs.zile || '7' }}
+        run: python3 scripts/comentarii.py citeste comentarii --zile "$ZILE"
+      - name: Comentariile criptate
+        if: always() && hashFiles('comentarii/comentarii.json') != ''
+        run: |
+          set -euo pipefail
+          tar -cz -C comentarii . | openssl cms -encrypt -binary -aes256 -outform DER editorial/raport-cheie-publica.pem \
+            | base64 -w 120 | sed 's/^/COMENTARII:/'
