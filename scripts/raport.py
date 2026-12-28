@@ -162,6 +162,13 @@ def _toate(graph, cale: str, token: str, dinainte_de: datetime, **parametri) -> 
     return rez
 
 
+def valabilitate(graph, token: str) -> dict:
+    """Până când merge tokenul Meta; None înseamnă că Meta nu dă o dată de expirare."""
+    d = graph('GET', 'debug_token', token, input_token=token)['data']
+    zi = lambda t: datetime.fromtimestamp(t, timezone.utc).isoformat() if t else None
+    return {'expira': zi(d.get('expires_at')), 'acces_date': zi(d.get('data_access_expires_at'))}
+
+
 def facebook(graph, pagina: str, token: str, fs: list) -> dict:
     rez = {'urmaritori': graph('GET', pagina, token, fields='followers_count').get('followers_count')}
     interval = (fs[1][0], fs[0][1])
@@ -333,7 +340,11 @@ def markdown(d: dict, fs: list) -> str:
         rand('Cu sursă oficială', _procent(a['cu_sursa_oficiala'], a['articole']), _procent(b['cu_sursa_oficiala'], b['articole']))
     if c := bloc('cost', 'Cost'):
         rand('Cost API', f'{_nr(c["acum"]["saptamana"], 2)} $', f'{_nr(c["inainte"]["saptamana"], 2)} $')
-    return '\n'.join(L + detalii + ['', '## Ce nu s-a putut citi', ''] + lipsa) + '\n'
+    v = d.get('token_meta') or {}
+    termene = [moment(t) for t in (v.get('expira'), v.get('acces_date')) if t]
+    if termene:
+        lipsa.append(f'- **Tokenul Meta** trebuie reînnoit până pe {min(termene).astimezone(ORA_LOCALA):%d.%m.%Y, ora %H:%M}')
+    return '\n'.join(L + detalii + ['', '## Ce nu s-a putut citi și ce urmează', ''] + lipsa) + '\n'
 
 
 def aduna(acum: datetime, la_zi: bool = False) -> tuple[dict, list]:
@@ -368,6 +379,7 @@ def aduna(acum: datetime, la_zi: bool = False) -> tuple[dict, list]:
     except Exception as err:
         d['instagram'] = d['facebook'] = {'eroare': str(err)[:200]}
         return d, fs
+    incearca('token_meta', lambda: valabilitate(social.graph, os.environ['META_PAGE_TOKEN']))
     incearca('instagram', lambda: instagram(social.graph, pagina['instagram_business_account']['id'], token, fs))
     incearca('facebook', lambda: facebook(social.graph, pagina['id'], token, fs))
     return d, fs

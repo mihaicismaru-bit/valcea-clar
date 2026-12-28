@@ -65,6 +65,12 @@ class RaportTests(unittest.TestCase):
         self.assertNotIn('vizionări pe poze |', md)
         self.assertIn('read_insights', md)
 
+    def test_spune_cand_expira_tokenul_meta(self):
+        v = raport.valabilitate(lambda *_a, **_p: {'data': {'expires_at': 0, 'data_access_expires_at': 1806307200}}, 't')
+        self.assertIsNone(v['expira'])
+        gol = dict.fromkeys(('site', 'instagram', 'facebook', 'tiktok', 'redactie', 'cost'), {'eroare': '-'})
+        self.assertIn('**Tokenul Meta** trebuie reînnoit până pe 29.03.2027', raport.markdown({**gol, 'token_meta': v}, raport.ferestre(LUNI)))
+
     def test_tiktok_din_buffer(self):
         clip = {'text': 'Lili și varza', 'cand': '2027-01-05T14:00:00.000Z', 'link': 'https://tt/1', 'citit': None,
                 'views': 978, 'averageTimeWatched': 3.8}
