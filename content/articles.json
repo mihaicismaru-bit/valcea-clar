@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-28T11:59:07+02:00",
+  "updated_local": "2026-12-28T15:59:09+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Râmnicu Vâlcea: incendiu la un autoturism pe strada Frunzișului, fără victime",
+      "dek": "Pompierii au stins luni, 28 decembrie, un incendiu la compartimentul motor al unui autoturism. Potrivit ISU Vâlcea, nu au fost victime.",
+      "paragraphs": [
+        "Pompierii militari au fost solicitați luni, 28 decembrie, pentru un incendiu izbucnit la un autoturism în Râmnicu Vâlcea, pe strada Frunzișului.",
+        "Potrivit ISU Vâlcea, la fața locului au intervenit forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu o autospecială de stingere cu apă și spumă. Echipajele au constatat că focul se manifesta la compartimentul motor al mașinii.",
+        "Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite. Nu au fost victime, potrivit ISU Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-913",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000142,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T15:59:09+02:00",
+      "image_caption": "Foto de context: Căsuțele de Crăciun și Winmarkt, centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/piata-casute-craciun-winmarkt-2026-12.jpg",
+      "image_fetch_url": "editorial/foto/piata-casute-craciun-winmarkt-2026-12.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
       "section": "EVENIMENTE",
@@ -495,9 +534,9 @@
       "priority": 2000129,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/vrancea-11-cutremure-craciun-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-26T10:27:47+02:00"
     },
     {
@@ -5521,6 +5560,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
@@ -5531,10 +5571,10 @@
     "valcea-actiune-alcool-droguri-decembrie-2026",
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
-    "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
-    "vrancea-11-cutremure-craciun-decembrie-2026"
+    "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026"
   ],
   "archive_story_ids": [
+    "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
     "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
     "barbatesti-concurs-asistent-medical-decembrie-2026",
