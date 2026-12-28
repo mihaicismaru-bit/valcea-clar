@@ -1,9 +1,125 @@
 {
-  "updated_local": "2026-12-28T16:00:16+02:00",
+  "updated_local": "2026-12-28T16:17:23+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-autorizatii-construire-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "imobiliare": true,
+      "headline": "Râmnicu Vâlcea: canalizare de 23,9 milioane de lei și un bloc nou pe Ferdinand, autorizate",
+      "dek": "Primăria a emis 163 de autorizații de construire între 4 noiembrie și 23 decembrie. Vezi lucrările mari, ce firme le-au obținut și cât valorează.",
+      "paragraphs": [
+        "Cea mai mare lucrare autorizată la Râmnicu Vâlcea în ultimele șapte săptămâni este extinderea canalizării menajere în Dealul Malului, Goranu, Copăcelu, Căzănești și Râureni-Stolniceni. Autorizația a fost emisă pe 23 noiembrie pentru Municipiul Râmnicu Vâlcea. Lucrările sunt evaluate la 23.930.129 de lei și au o durată de execuție de 36 de luni.",
+        "Pe strada Ferdinand nr. 19, firma Electrovâlcea SRL a primit pe 23 decembrie autorizație pentru un bloc cu trei până la cinci etaje și penthouse. Valoarea înscrisă este de 7.513.270 de lei, iar durata, de 36 de luni. Planul urbanistic zonal a fost aprobat de Consiliul Local pe 27 martie, prin hotărârea nr. 76.",
+        "Termorep SRL poate construi o hală pentru confecții metalice, cu birouri, pe strada Nistor Dumitrescu nr. 11–15. Lucrarea este evaluată la 6.895.822 de lei și are termen de 24 de luni. Alte hale au fost autorizate pentru AS Trans SRL, pe strada Posada nr. 31 (664.720 de lei), și pentru Marna SA, pe strada Râureni nr. 87 (280.000 de lei).",
+        "Pe strada Ostroveni nr. 96, Erioncym SRL a primit autorizație pentru modificări la două blocuri aflate în execuție, în valoare de 1.494.510 lei. Pe Calea lui Traian nr. 121, Texinova Consulting SRL poate amenaja terenuri de padel și o terasă, construcții provizorii. Retail Select SRL a primit autorizație pentru modificări la modernizarea unei clădiri de pe bulevardul Dem Rădulescu nr. 2–14.",
+        "Apavil extinde canalizarea pe strada Gheorghe Olănescu, o lucrare de 855.000 de lei. Pe strada Cetății va fi reabilitată rețeaua de gaze. Pe strada Depozitelor nr. 6 sunt autorizate stații de încărcare pentru mașini electrice, pentru PPC Blue Romania.",
+        "Autorizațiile emise pe 3 noiembrie, prezentate într-un articol anterior, aveau și ele beneficiari firme. Blocul și locuințele cuplate de pe Intrarea Busuiocului nr. 4A sunt autorizate pentru Iancris Imobiliare SRL, la 20.716.410 lei. Cele opt locuințe cuplate de pe strada Căminului nr. 25 sunt autorizate pentru Emar Grup SRL, la 7.599.438 de lei.",
+        "Din cele 163 de autorizații, 73 privesc construcții și modificări la clădiri, iar 76, rețele și branșamente. Alte nouă sunt pentru avarii la gaze și cinci pentru firme luminoase și panouri. Nouă autorizații sunt pentru case noi, iar în 22 de cazuri registrul menționează intrarea în legalitate a unor lucrări.",
+        "Numele firmelor și sumele sunt cele scrise în autorizații. Persoanele care își construiesc o casă nu sunt numite. Emiterea autorizației nu înseamnă că lucrarea a început."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Râmnicu Vâlcea — registrul autorizațiilor de construire, anul 2026 (verificat la 28 decembrie)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 891 (canalizare)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/836614E9E743FAA8C2258EB40032A2B4?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 985 (strada Ferdinand nr. 19)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/3D5DA6841E0F603BC2258ECA004089D5?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 897 (hală, strada Nistor Dumitrescu)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/42A8ED97F3947A1FC2258EB20037F4E3?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 949 (hală, strada Posada)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/48C8FAA1B1369759C2258EBB003D5960?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 898 (hală, strada Râureni)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/6237A9F41706A254C2258EAE002B7A26?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 840 (strada Ostroveni nr. 96)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/4B4F8F95C2DCBD39C2258E9C003D9C45?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 865 (terenuri de padel)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/20EAC64923C27C65C2258EAA0030D38C?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 916 (bulevardul Dem Rădulescu)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/70FB4299DD1EF07DC2258EBB002B7499?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 956 (canalizare, strada Gheorghe Olănescu)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/12CA2C3C4E6B8B3CC2258EB900282070?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 881 (gaze, strada Cetății)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/211C15247D0F6474C2258EAE002F48F9?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 920 (stații de încărcare)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/3A4DB0B31839FED1C2258EB900293DBD?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 824 (Intrarea Busuiocului)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/0F076A1399AA581CC2258EA30049E17D?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 815 (strada Căminului)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/EDD2EE1F89CE9885C2258E9900330B1B?OpenDocument",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-autorizatii-construire-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "foto": {
+        "fisier": "editorial/foto/primaria-rmv-2026-08.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "",
+        "legenda": "Primăria Râmnicu Vâlcea, care a emis autorizațiile. Imagine din august 2026"
+      },
+      "priority": 2000144,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-autorizatii-construire-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T16:17:23+02:00",
+      "image_caption": "Primăria Râmnicu Vâlcea, care a emis autorizațiile. Imagine din august 2026",
+      "image_origin_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_fetch_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_source_url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "ramnicu-valcea-autorizatii-construire-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "calimanesti-incendiu-casa-decembrie-2026",
       "section": "URGENȚE",
@@ -499,9 +615,9 @@
       "priority": 2000131,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-26T15:58:11+02:00",
       "image_cautat": "2026-12-26"
     },
@@ -5599,6 +5715,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-autorizatii-construire-decembrie-2026",
     "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
@@ -5609,10 +5726,10 @@
     "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
-    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
-    "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026"
+    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
