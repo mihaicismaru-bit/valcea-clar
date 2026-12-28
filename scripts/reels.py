@@ -226,13 +226,15 @@ def reel_facebook(pagina_id: str, token: str, video: bytes, art: dict, credit: s
     return publica_facebook(pagina_id, token, video, legenda_facebook(art, credit), art['url'], dormi)
 
 
-def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, link: str, dormi=time.sleep) -> str:
+def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, link: str, dormi=time.sleep,
+                     ai: bool = False) -> str:
+    """`ai` pune eticheta oficială Meta; fără ea, un clip AI realist nu mai e recomandat."""
     start = social.graph('POST', f'{pagina_id}/video_reels', token, upload_phase='start')
     video_id = start['video_id']
     _rupload(start.get('upload_url') or f'{RUPLOAD}/video-upload/{social.GRAPH.rsplit("/", 1)[1]}/{video_id}',
              token, video)
     social.graph('POST', f'{pagina_id}/video_reels', token, upload_phase='finish', video_id=video_id,
-                 video_state='PUBLISHED', description=descriere)
+                 video_state='PUBLISHED', description=descriere, **({'is_ai_generated': 'true'} if ai else {}))
     for _ in range(30):  # așteaptă procesarea, ca să poată primi comentariul cu linkul
         try:
             stare = social.graph('GET', video_id, token, fields='status').get('status') or {}
@@ -261,9 +263,11 @@ def reel_instagram(ig_id: str, token: str, video: bytes, art: dict, credit: str,
 
 
 def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=time.sleep,
-                      coautori: list[str] | None = None) -> str:
+                      coautori: list[str] | None = None, ai: bool = False) -> str:
     """`coautori`: conturi invitate la postarea comună (Collab); apare la ele după ce acceptă invitația."""
     extra = {'collaborators': json.dumps(coautori)} if coautori else {}
+    if ai:  # eticheta AI se pune doar acum: după publicare, API-ul Instagram nu o mai schimbă
+        extra['is_ai_generated'] = 'true'
     container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', upload_type='resumable',
                              caption=legenda, share_to_feed='true', **extra)
     _rupload(container['uri'], token, video)

@@ -77,11 +77,11 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
     cod = 0
     try:
         if not e.get('facebook'):
-            e['facebook'] = reels.publica_facebook(pagina['id'], token, video, clip['facebook'], '')
+            e['facebook'] = reels.publica_facebook(pagina['id'], token, video, clip['facebook'], '', ai=True)
             print(f'Reel Facebook: {clip_id} ({e["facebook"]})')
         if ig_id and not e.get('instagram'):
             e['instagram'] = reels.publica_instagram(ig_id, token, video, clip['instagram'],
-                                                      coautori=clip.get('instagram_coautori'))
+                                                      coautori=clip.get('instagram_coautori'), ai=True)
             print(f'Reel Instagram: {clip_id} ({e["instagram"]})')
         e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
         e.pop('eroare', None)
