@@ -1,67 +1,6 @@
 {
  "evenimente": [
   {
-   "titlu": "Crăciun fără semnal",
-   "fel": "film",
-   "start": "2026-12-27T17:00",
-   "loc": "cinema-geo-saizescu",
-   "loc_nume": "Cinema Geo Saizescu",
-   "durata": "1 h și 30 de minute",
-   "bilete": [
-    {
-     "vanzator": "Bilete.ro",
-     "url": "https://www.bilete.ro/bilete/VMPP4OW7PB/craciun-fara-semnal-27-dec-2026",
-     "preturi": [],
-     "epuizat": false,
-     "comision": false
-    }
-   ],
-   "sursa": {
-    "nume": "Bilete.ro",
-    "url": "https://www.bilete.ro/bilete/VMPP4OW7PB/craciun-fara-semnal-27-dec-2026"
-   },
-   "surse": [
-    "bilete"
-   ],
-   "id": "craciun-fara-semnal-2026-12-27",
-   "verificat": "2026-12-27"
-  },
-  {
-   "titlu": "Notte Italiana di Natale by Giorgio Ciabattoni & Band",
-   "fel": "concert",
-   "start": "2026-12-27T19:00",
-   "loc": "casa-sindicatelor",
-   "loc_nume": "Casa de Cultură a Sindicatelor Ramnicu Valcea",
-   "adresa": "strada Tudor Vladimirescu 125",
-   "bilete": [
-    {
-     "vanzator": "iaBilet",
-     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-notte-italiana-di-natale-by-giorgio-ciabattoni-band-134588/",
-     "preturi": [
-      [
-       "Acces General - 20% Reducere",
-       77.23
-      ],
-      [
-       "Acces General - Last Minute",
-       53.63
-      ]
-     ],
-     "epuizat": false,
-     "comision": true
-    }
-   ],
-   "sursa": {
-    "nume": "iaBilet",
-    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-notte-italiana-di-natale-by-giorgio-ciabattoni-band-134588/"
-   },
-   "surse": [
-    "iabilet"
-   ],
-   "id": "notte-italiana-di-natale-by-giorgio-ciabattoni-band-2026-12-27",
-   "verificat": "2026-12-27"
-  },
-  {
    "titlu": "Regal Vienez, concert extraordinar de Crăciun",
    "fel": "concert",
    "start": "2026-12-30T19:00",
@@ -118,7 +57,7 @@
     "ticketstore"
    ],
    "id": "regal-vienez-concert-extraordinar-de-craciun-2026-12-30",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Retro Party, cu DJ Cătălinescu",
@@ -150,7 +89,7 @@
     "iabilet"
    ],
    "id": "retro-party-cu-dj-catalinescu-2027-01-02",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Concert de Anul Nou",
@@ -196,7 +135,7 @@
     "filarmonica"
    ],
    "id": "concert-de-anul-nou-2027-01-11",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Fiecare soț distruge puțin viața soției sale",
@@ -249,7 +188,7 @@
     "iabilet"
    ],
    "id": "fiecare-sot-distruge-putin-viata-sotiei-sale-2027-01-13",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Ziua Culturii Naționale",
@@ -276,7 +215,7 @@
     "filarmonica"
    ],
    "id": "ziua-culturii-nationale-2027-01-15",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Stand-Up Comedy cu Ioana State și George Tănase",
@@ -308,7 +247,7 @@
     "iabilet"
    ],
    "id": "stand-up-comedy-cu-ioana-state-si-george-tanase-2027-01-15",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Motanul încălțat",
@@ -345,7 +284,7 @@
     "bilete"
    ],
    "id": "motanul-incaltat-2027-01-17",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Fantezii de iarnă",
@@ -392,7 +331,7 @@
     "filarmonica"
    ],
    "id": "fantezii-de-iarna-2027-01-18",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Take, Ianke și Cadîr",
@@ -433,7 +372,7 @@
     "bilete"
    ],
    "id": "take-ianke-si-cadir-2027-01-22",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Concert Bucovina",
@@ -473,7 +412,7 @@
     "iabilet"
    ],
    "id": "concert-bucovina-2027-01-23",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Mizerabilii",
@@ -509,7 +448,7 @@
     "ticketstore"
    ],
    "id": "mizerabilii-2027-01-25",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Ziua Unirii Principatelor Române",
@@ -551,7 +490,7 @@
     "filarmonica"
    ],
    "id": "ziua-unirii-principatelor-romane-2027-01-25",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Tartuffe",
@@ -592,7 +531,7 @@
     "bilete"
    ],
    "id": "tartuffe-2027-01-29",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Jack și vrejul de fasole",
@@ -629,7 +568,7 @@
     "bilete"
    ],
    "id": "jack-si-vrejul-de-fasole-2027-01-31",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Univers mozartian",
@@ -671,7 +610,7 @@
     "filarmonica"
    ],
    "id": "univers-mozartian-2027-02-01",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Alexandra Căpitănescu, turneul „Here to Obey Me”",
@@ -712,7 +651,7 @@
     "iabilet"
    ],
    "id": "alexandra-capitanescu-turneul-here-to-obey-me-2027-02-06",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Carnaval latino-american",
@@ -753,7 +692,7 @@
     "filarmonica"
    ],
    "id": "carnaval-latino-american-2027-02-08",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Metoda, de Jordi Galceran",
@@ -805,7 +744,7 @@
     "ticketstore"
    ],
    "id": "metoda-de-jordi-galceran-2027-02-09",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Radu Isac: Se întorc valorile",
@@ -920,7 +859,7 @@
     "ticketstore"
    ],
    "id": "radu-isac-se-intorc-valorile-2027-02-11",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Evocări sonore",
@@ -973,7 +912,7 @@
     "filarmonica"
    ],
    "id": "evocari-sonore-2027-02-15",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Stand-up: Mirică, Ioana Luiza, Virgil Ciulin și Mitran",
@@ -1006,7 +945,7 @@
     "iabilet"
    ],
    "id": "stand-up-mirica-ioana-luiza-virgil-ciulin-si-mitran-2027-02-18",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Stand-Up Comedy cu Drăcea, Cîrje și Moise",
@@ -1044,7 +983,7 @@
     "iabilet"
    ],
    "id": "stand-up-comedy-cu-dracea-cirje-si-moise-2027-02-21",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Magic of Horn",
@@ -1092,7 +1031,7 @@
     "filarmonica"
    ],
    "id": "magic-of-horn-2027-02-22",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Ce-o fi, o fi!, cu Doru Octavian Dumitru",
@@ -1127,7 +1066,7 @@
     "ticketstore"
    ],
    "id": "ce-o-fi-o-fi-cu-doru-octavian-dumitru-2027-02-23",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Danielle Nicole Band",
@@ -1160,7 +1099,7 @@
     "iabilet"
    ],
    "id": "danielle-nicole-band-2027-02-24",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Divertis: Viața bate câmpii!",
@@ -1196,7 +1135,7 @@
     "ticketstore"
    ],
    "id": "divertis-viata-bate-campii-2027-03-11",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Balkaniada by Clejani",
@@ -1262,7 +1201,7 @@
     "ticketstore"
    ],
    "id": "balkaniada-by-clejani-2027-03-20",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Stand-up: Mincu, Frîncu și Mălăele, „Cetățeni de onoare”",
@@ -1296,7 +1235,7 @@
     "iabilet"
    ],
    "id": "stand-up-mincu-frincu-si-malaele-cetateni-de-onoare-2027-03-28",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   },
   {
    "titlu": "Deep Forest Fest, ediția a VIII-a",
@@ -1327,88 +1266,21 @@
     "iabilet"
    ],
    "id": "deep-forest-fest-editia-a-viii-a-2027-07-30",
-   "verificat": "2026-12-27"
+   "verificat": "2026-12-28"
   }
  ],
  "locuri": {
-  "cinema-city": "2026-12-27",
-  "cinema-geo-saizescu": "2026-12-27",
-  "teatrul-anton-pann": "2026-12-27",
-  "teatrul-ariel": "2026-12-27",
-  "filarmonica": "2026-12-27",
-  "casa-sindicatelor": "2026-12-27",
-  "aby-stage-bar": "2026-12-27"
+  "cinema-city": "2026-12-28",
+  "cinema-geo-saizescu": "2026-12-28",
+  "teatrul-anton-pann": "2026-12-28",
+  "teatrul-ariel": "2026-12-28",
+  "filarmonica": "2026-12-28",
+  "casa-sindicatelor": "2026-12-28",
+  "aby-stage-bar": "2026-12-28"
  },
  "cinema": {
-  "la": "2026-12-27T20:17+02:00",
+  "la": "2026-12-28T07:54+02:00",
   "zile": [
-   {
-    "zi": "2026-12-27",
-    "filme": [
-     {
-      "film": "8105s2r",
-      "seanse": [
-       {
-        "start": "2026-12-27T20:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798030?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-27T22:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798020?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7879s2r",
-      "seanse": [
-       {
-        "start": "2026-12-27T21:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798017?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-27T22:15",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798015?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8346s2r",
-      "seanse": [
-       {
-        "start": "2026-12-27T21:40",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798021?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8535s2r",
-      "seanse": [
-       {
-        "start": "2026-12-27T22:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798025?lang=ro",
-        "epuizat": false
-       }
-      ]
-     }
-    ]
-   },
    {
     "zi": "2026-12-28",
     "filme": [
@@ -3050,6 +2922,256 @@
       ]
      }
     ]
+   },
+   {
+    "zi": "2027-01-04",
+    "filme": [
+     {
+      "film": "8394s2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T11:00",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801037?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T11:45",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801361?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T13:40",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801041?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T14:30",
+        "format": "3D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801203?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T16:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772506?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T19:00",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772508?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T21:40",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772509?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "7797d2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T11:10",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801626?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T13:20",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801627?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T15:30",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801463?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8766d2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T11:20",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/802089?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T12:00",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801912?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T14:00",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801918?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T16:10",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801782?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T17:15",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801209?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "7879s2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T12:50",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801711?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T16:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801691?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T18:15",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801788?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T19:10",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801679?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T21:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801794?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T22:15",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801685?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8105s2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T13:40",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/802019?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T16:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/802025?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T19:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/802031?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T22:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/802037?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8535s2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T17:30",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801469?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T20:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801475?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T22:30",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801481?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8414s2r",
+      "seanse": [
+       {
+        "start": "2027-01-04T19:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801215?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-04T22:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801221?lang=ro",
+        "epuizat": false
+       }
+      ]
+     }
+    ]
    }
   ],
   "in_curand": [
@@ -3074,38 +3196,6 @@
      "SF"
     ]
    },
-   "8346s2r": {
-    "titlu": "Crăciun de coșmar 2",
-    "durata": 110,
-    "link": "https://www.cinemacity.ro/films/craciun-de-cosmar-2/8346s2r",
-    "varsta": "N15",
-    "genuri": [
-     "acțiune",
-     "comedie"
-    ]
-   },
-   "8105s2r": {
-    "titlu": "Dune: Partea III",
-    "durata": 150,
-    "link": "https://www.cinemacity.ro/films/dune-partea-iii/8105s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "acțiune",
-     "aventură",
-     "dramă",
-     "SF"
-    ]
-   },
-   "8535s2r": {
-    "titlu": "Zero A.D.: Nașterea lui Hristos",
-    "durata": 115,
-    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "dramă",
-     "thriller"
-    ]
-   },
    "7482s2r": {
     "titlu": "Cotoi cu pălărioi",
     "durata": 107,
@@ -3118,6 +3208,16 @@
      "fantezie"
     ]
    },
+   "8346s2r": {
+    "titlu": "Crăciun de coșmar 2",
+    "durata": 110,
+    "link": "https://www.cinemacity.ro/films/craciun-de-cosmar-2/8346s2r",
+    "varsta": "N15",
+    "genuri": [
+     "acțiune",
+     "comedie"
+    ]
+   },
    "7797d2r": {
     "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
     "durata": 91,
@@ -3127,6 +3227,18 @@
      "aventură",
      "animație",
      "familie"
+    ]
+   },
+   "8105s2r": {
+    "titlu": "Dune: Partea III",
+    "durata": 150,
+    "link": "https://www.cinemacity.ro/films/dune-partea-iii/8105s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "dramă",
+     "SF"
     ]
    },
    "8297d2r": {
@@ -3173,6 +3285,16 @@
      "acțiune",
      "aventură",
      "comedie"
+    ]
+   },
+   "8535s2r": {
+    "titlu": "Zero A.D.: Nașterea lui Hristos",
+    "durata": 115,
+    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "dramă",
+     "thriller"
     ]
    },
    "8638o2r": {
