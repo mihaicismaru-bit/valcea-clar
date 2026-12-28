@@ -93,39 +93,16 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
     return cod
 
 
-def publica_tiktok(clip_id: str, stare: Path, cheie: str, acum: datetime | None = None, b=buffer) -> int:
+def publica_tiktok(clip_id: str, stare: Path, cheie: str, acum: datetime | None = None) -> int:
     clip, _ = citeste_clip(clip_id)
     if 'tiktok' not in clip:
         return 0
     cale_ev = stare / 'vocile.json'
     evidenta = social.citeste_json(cale_ev, {})
     e = evidenta.setdefault(clip_id, {})
-    if e.get('tiktok'):
-        print(f'{clip_id}: trimis deja la TikTok sau neclar ({e["tiktok"]}).')
-        return 0
-    if not cheie:
-        print('Secretul BUFFER_API_KEY lipsește; clipul nu ajunge pe TikTok.')
-        return 1
-    acum = acum or datetime.now(timezone.utc)
     la = datetime.fromisoformat(clip['tiktok_la']) if clip.get('tiktok_la') else None
     salveaza = lambda: cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    cod = 0
-    try:
-        org, canal = b.canal(cheie)
-        date = b.postare(canal, clip['tiktok'], b.incarca(cheie, org, VOCILE / clip['video']), la, acum)
-        e['tiktok'] = 'neclar: verifică în Buffer'  # dacă rularea moare aici, clipul nu pleacă de două ori
-        salveaza()
-        e['tiktok'] = b.creeaza(cheie, date)
-        e.pop('eroare_tiktok', None)
-        print(f'TikTok, prin Buffer: {clip_id} ({clip.get("tiktok_la") or "acum"})')
-    except (buffer.Refuzat, buffer.Neclar) as err:
-        if isinstance(err, buffer.Refuzat):
-            e.pop('tiktok', None)
-        e['eroare_tiktok'] = str(err)[:200]
-        print(f'Eroare TikTok la {clip_id}: {e["eroare_tiktok"]}')
-        cod = 1
-    salveaza()
-    return cod
+    return 0 if buffer.publica(cheie, VOCILE / clip['video'], clip['tiktok'], e, salveaza, la, acum=acum) else 1
 
 
 def main(argv=None) -> int:

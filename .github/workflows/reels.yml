@@ -79,6 +79,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && !inputs.doar_proba && !inputs.rezumat
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ART_ID: ${{ inputs.id }}
         run: python3 scripts/reels.py posteaza --stare stare --iesire reels --id "$ART_ID"
       - name: Salvează evidența

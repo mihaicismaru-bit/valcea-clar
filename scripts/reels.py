@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reels VÂLCEA CLAR: un videoclip vertical pentru cele mai importante știri ale zilei,
-publicat ca Reel pe pagina de Facebook și pe Instagram.
+publicat ca Reel pe pagina de Facebook și pe Instagram și, cu "tiktok": true în
+editorial/reels.json, pe TikTok (prin Buffer).
 
     python3 scripts/reels.py proba --id <articol> --iesire reels/   # doar videoclipul
     python3 scripts/reels.py posteaza --stare stare --iesire reels/ # alege, face, publică
@@ -42,6 +43,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import buffer  # noqa: E402
 import social  # noqa: E402
 import social_vizual  # noqa: E402
 
@@ -208,6 +210,18 @@ def legenda_instagram(art: dict, credit: str) -> str:
             + f'\n\nArticolul complet pe valceaclar.ro (link în bio). {CHEMARE_IG}')
 
 
+def legenda_tiktok(art: dict, credit: str) -> str:
+    """Textul de Instagram, dar cu adresa scrisă: în profilul TikTok linkul nu se poate apăsa."""
+    text = art['instagram'].replace('valceaclar.ro (link în bio)', 'valceaclar.ro')
+    text = re.sub(r'(?:^|(?<=[.!?]) )Link în bio\.?', '', text)
+    text = re.sub(r'\(?link în bio\)?', 'valceaclar.ro', text)
+    etichete = re.findall(r'#\w+', text)
+    text = re.sub(r'\s*#\w+', '', text).strip()
+    if 'valceaclar.ro' not in text:
+        text += '\n\nArticolul complet: valceaclar.ro'
+    return '\n\n'.join(p for p in (text, f'{credit}.' if credit else '', ' '.join(etichete[:5])) if p)
+
+
 def reel_facebook(pagina_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
     return publica_facebook(pagina_id, token, video, legenda_facebook(art, credit), art['url'], dormi)
 
@@ -366,6 +380,10 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         except Exception as err:
             e['eroare'] = str(err)[:200]
             print(f'Eroare la {art["id"]}: {e["eroare"]}')
+        if cfg.get('tiktok'):  # separat de Meta: o eroare dintr-o parte nu o oprește pe cealaltă
+            text = legenda_tiktok(art, credit)
+            buffer.publica(os.environ.get('BUFFER_API_KEY', ''), facut[0], text, e, lambda: cale_ev.write_text(
+                json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'), ai=bool(re.search(r'\bAI\b', text)))
         break  # un singur Reel pe rulare
     cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return 0
