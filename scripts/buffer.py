@@ -5,7 +5,8 @@ TikTok nu aprobă aplicații făcute doar pentru conturile proprii, iar una neap
 numai privat; Buffer e o aplicație aprobată. Cheia (BUFFER_API_KEY) poate deschide și alte
 conturi ale proprietarului, deci contul se alege după rețea și nume exact, altfel ne oprim.
 
-    python3 scripts/buffer.py    # arată dacă se vede contul TikTok; nu publică nimic
+    python3 scripts/buffer.py                # arată dacă se vede contul TikTok; nu publică nimic
+    python3 scripts/buffer.py proba x.mp4    # urcă un clip ca ciornă în Buffer și o șterge; nu publică nimic
 """
 from __future__ import annotations
 
@@ -67,6 +68,14 @@ def canal(cheie: str, cere=cere) -> tuple[str, str]:
     return org, c['id']
 
 
+def conturi(cheie: str, cere=cere) -> list[dict]:
+    """Conturile conectate, pentru diagnostic. Nu se tipăresc: jurnalul rulărilor e public."""
+    orgs = cere(cheie, 'query { account { organizations { id } } }')['account']['organizations']
+    return [c for org in orgs for c in cere(
+        cheie, 'query { channels(input: {organizationId: %s}) { name displayName service isDisconnected externalLink } }'
+        % json.dumps(org['id']))['channels']]
+
+
 def incarca(cheie: str, org: str, video: Path, trimite=trimite, cere=cere, dormi=None) -> str:
     import base64
     import time
@@ -109,6 +118,16 @@ def creeaza(cheie: str, date: dict, cere=cere) -> str:
     return r['post']['id']
 
 
+def proba(cheie: str, video: Path) -> str:
+    """Tot drumul unei publicări, dar ca ciornă, pe care o ștergem la sfârșit."""
+    org, canal_id = canal(cheie)
+    date = postare(canal_id, 'Probă tehnică. Personaj AI.', incarca(cheie, org, video), None, datetime.now(timezone.utc))
+    ciorna = creeaza(cheie, date | {'mode': 'addToQueue', 'saveToDraft': True})
+    stare = cere(cheie, 'query { post(input: {id: %s}) { status } }' % json.dumps(ciorna))['post']['status']
+    r = cere(cheie, 'mutation { deletePost(input: {id: %s}) { __typename } }' % json.dumps(ciorna))['deletePost']
+    return f'ciorna a fost creată (stare: {stare}); ștergere: {r["__typename"]}'
+
+
 def cifre(cheie: str, cere=cere) -> list[dict]:
     """Clipurile de pe TikTok cu cifrele lor. Buffer le aduce o dată pe zi, deci pot fi vechi de 24 h."""
     org, canal_id = canal(cheie, cere)
@@ -125,6 +144,9 @@ def main() -> int:
         print('Secretul BUFFER_API_KEY lipsește.')
         return 1
     try:
+        if sys.argv[1:2] == ['proba']:
+            print(proba(cheie, Path(sys.argv[2])))
+            return 0
         canal(cheie)
     except (Refuzat, Neclar) as err:
         print(f'Oprit: {err}')
