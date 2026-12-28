@@ -84,6 +84,9 @@ def instagram(graph, ig: str, cont: str, token: str, de_la: datetime) -> list[di
                        'autor': x.get('username'), 'al_nostru': x.get('username') == cont, 'fir': c['id'],
                        'link': m.get('permalink'), 'postare': (m.get('caption') or '')[:120]}
                       for x in [c, *((c.get('replies') or {}).get('data') or [])]]
+        if not lista:  # fără instagram_manage_comments, Graph întoarce o listă goală, nu o eroare
+            raise RuntimeError(f'{m["comments_count"]} comentarii numărate, dar niciunul citit; '
+                               'probabil lipsește dreptul instagram_manage_comments')
         rez += fara_raspuns(lista)
     return rez
 

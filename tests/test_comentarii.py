@@ -27,6 +27,13 @@ class Comentarii(unittest.TestCase):
             with self.assertRaises(SystemExit, msg=rau):
                 comentarii.valideaza(rau)
 
+    def test_instagram_necitit_nu_trece_drept_zero(self):
+        def graph(metoda, cale, token, **p):
+            return {'data': [{'id': '5', 'timestamp': '2026-12-28T10:00:00+0000', 'comments_count': 2}]
+                    if cale == '2/media' else []}
+        with self.assertRaises(RuntimeError):
+            comentarii.instagram(graph, '2', 'valceaclar', 'T', comentarii.moment('2026-12-27T00:00:00+0000'))
+
     def ruleaza(self, graph):
         lista = [{'retea': 'facebook', 'id': '10', 'text': 'A'}, {'retea': 'instagram', 'id': '20', 'text': 'B'}]
         with mock.patch.object(comentarii.social, 'deschide_pagina', return_value=PAGINA), mock.patch('builtins.print'):
