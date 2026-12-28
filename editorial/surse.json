@@ -26,10 +26,14 @@
     {
       "id": "primaria-rmv-autorizatii",
       "name": "Primăria Râmnicu Vâlcea — autorizații de construire",
-      "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory={an}",
+      "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?ReadViewEntries&OutputFormat=JSON&Count=300&restricttocategory={an}",
       "tier": "T1",
       "whitelist": true,
-      "area": "Râmnicu Vâlcea"
+      "area": "Râmnicu Vâlcea",
+      "canal": "autorizatii",
+      "pagina_publica": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory={an}",
+      "de_la": "2026-12-24",
+      "nota": "Lista lunii trecute intră în coadă în primele 10 zile ale lunii; o lucrare de peste 5 milioane de lei, imediat. Autorizațiile până la 23 decembrie 2026 sunt deja într-un articol (de_la). Numele persoanelor fizice se scot în scripts/autorizatii.py."
     },
     {
       "id": "cj-valcea",

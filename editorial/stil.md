@@ -61,6 +61,21 @@ Verifică lista asta înainte de a preda articolul:
 | DOSAR / ANCHETĂ | material lung, multe documente | doar redactorul |
 | PAMFLET / SATIRĂ | — | nu se folosește în fluxul automat |
 
+## 4b. Știrile imobiliare
+
+Știrile despre clădiri, terenuri, prețuri, vânzări și autorizații de construire apar pe pagina „Imobiliare”. În fluxul principal (prima pagină, Facebook, Instagram, TikTok) intră numai dacă trec clar unul dintre aceste criterii:
+
+| Criteriu | Când e îndeplinit |
+| --- | --- |
+| `multi_oameni` | schimbă ceva pentru un cartier sau pentru sute de oameni: rețele de apă sau canalizare, o stradă, o școală, un spital, un magazin mare |
+| `lucrare_mare` | o investiție de cel puțin 5 milioane de lei sau cel puțin 20 de locuințe într-un singur proiect |
+| `bani_publici` | plătește o instituție publică, iar suma e de cel puțin 1 milion de lei |
+| `termen_sau_cost` | cititorii au un termen de respectat ori plătesc altfel de acum înainte: o taxă, o regulă, un act |
+
+Restul rămâne doar la Imobiliare: case individuale, branșamente, modificări la apartamente, statistici lunare fără o schimbare mare. La îndoială, doar la Imobiliare.
+
+La autorizații numim firmele și instituțiile care le-au primit. Persoanele private care își construiesc o casă nu se numesc. Autorizația nu înseamnă că lucrarea a început, iar solicitantul unui branșament e firma care face lucrarea, nu proprietarul.
+
 ## 5. Ce trece obligatoriu pe la redactor
 
 Fluxul automat nu publică singur, ci deschide un pull request, când articolul:

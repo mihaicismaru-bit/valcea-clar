@@ -31,6 +31,7 @@ from urllib.parse import quote, urldefrag, urljoin, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import alerte  # noqa: E402
+import autorizatii  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
@@ -228,6 +229,11 @@ def descarca(url: str) -> tuple[int, str]:
         return resp.status, brut.decode(charset, 'replace')
 
 
+def descarca_cu_pauza(url: str) -> str:
+    time.sleep(1)
+    return descarca(url)[1]
+
+
 def descarca_toate(surse: list[dict]) -> dict[str, tuple[int, str] | Exception]:
     """Paginile surselor, pe „pagina” sau id. Site-uri diferite merg în paralel; același site, pe rând, cu pauză."""
     pe_site: dict[str, list[dict]] = {}
@@ -271,6 +277,11 @@ def _citeste_json(path: Path, implicit):
 
 
 def element(sursa: dict, link: dict, acum: str) -> dict:
+    if link.get('periodic'):  # din registrul autorizațiilor (scripts/autorizatii.py): textul e deja aici și nu se mai triază
+        return {**element(sursa, {'url': link['url'], 'text': link['text']}, acum),
+                'text_sursa': link.get('text_sursa', ''), 'periodic': True, 'stare': 'de_scris',
+                'triere': {'e_stire': True, 'din_valcea': True, 'risc': 'serviciu', 'fapt_divers': False,
+                           'imagine_politica': False, 'prioritate': '2', 'motiv': 'registrul autorizațiilor'}}
     if link.get('text_sursa'):  # alertă citită chiar din pagină (scripts/alerte.py): e deja filtrată, nu se mai triază
         return {**element(sursa, {'url': link['url'], 'text': link['text']}, acum),
                 'url': urldefrag(link['url'])[0], 'text_sursa': link['text_sursa'], 'alerta': True, 'stare': 'de_scris',
@@ -311,7 +322,7 @@ def amorseaza(sursa: dict, linkuri: list[dict], ids_coada: set, acum: str, cate:
     return alese
 
 
-def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str) -> list[dict]:
+def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str, descarca_fisa=None) -> list[dict]:
     """Actualizează `vazute` și întoarce elementele noi pentru coadă."""
     sid = sursa['id']
     prima_data = sid not in vazute
@@ -321,9 +332,14 @@ def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str) 
     for link in linkuri:
         if link['url'] in set_cunoscute:
             continue
+        if link.get('periodic') and descarca_fisa:  # fișele se deschid o singură dată, la elementele noi
+            try:
+                link = {**link, **(autorizatii.completeaza(link, descarca_fisa) or {'sarit': True})}
+            except autorizatii.FisaNecitita:
+                continue
         cunoscute.append(link['url'])
         set_cunoscute.add(link['url'])
-        if prima_data and not link.get('text_sursa'):
+        if link.get('sarit') or prima_data and not (link.get('text_sursa') or link.get('periodic')):
             continue
         noi.append(element(sursa, link, acum))
     if len(cunoscute) > MAX_VAZUTE_PE_SURSA:
@@ -365,6 +381,8 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
                 html = taie_pagina(brut, v.get('pana_la'))
                 if v.get('canal') == 'domino':
                     linkuri += linkuri_domino(html, v['url'])
+                elif v.get('canal') == 'autorizatii':
+                    linkuri += autorizatii.elemente(html, v, azi)
                 elif v.get('canal') in alerte.CANALE:
                     linkuri += alerte.CANALE[v['canal']](html, v, azi)
                 else:
@@ -373,9 +391,9 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             exemple += [(sursa['id'], l['text']) for l in linkuri if l.get('din_rand')][:3]
             # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
             # La fel paginile de alerte: de obicei nu e niciuna în vigoare.
-            if not linkuri and sursa.get('canal') not in alerte.CANALE and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
+            if not linkuri and sursa.get('canal') not in {*alerte.CANALE, 'autorizatii'} and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
                 raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')
-            noi = proceseaza_sursa(sursa, linkuri, vazute, acum)
+            noi = proceseaza_sursa(sursa, linkuri, vazute, acum, None if proba else descarca_cu_pauza)
             noi = [e for e in noi if e['id'] not in ids_coada]
             ids_coada.update(e['id'] for e in noi)
             if amorsare:
