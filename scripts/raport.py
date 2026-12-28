@@ -289,6 +289,20 @@ def markdown(d: dict, fs: list) -> str:
     return '\n'.join(L + detalii + ['', '## Ce nu s-a putut citi', ''] + lipsa) + '\n'
 
 
+def proba(graph, pagina, token):
+    u, r = os.environ['META_PAGE_TOKEN'], {}
+    def c(k, *a, **p):
+        try: r[k] = graph('GET', *a, **p)
+        except Exception as e: r[k] = str(e)
+    c('drepturi', 'me/permissions', u)
+    c('conturi', 'me/accounts', u, fields='id,name,instagram_business_account{id,username}')
+    for m in ('post_media_view', 'post_total_media_view_unique', 'post_clicks'):
+        c('p_' + m, f'{pagina["id"]}/posts', token, limit=12, fields=f'id,permalink_url,status_type,created_time,insights.metric({m})')
+    for m in ('page_media_view', 'page_total_media_view_unique', 'page_daily_follows_unique', 'page_views_total'):
+        c(m, f'{pagina["id"]}/insights', token, metric=m, period='day')
+    return r
+
+
 def aduna(acum: datetime) -> tuple[dict, list]:
     fs = ferestre(acum)
     repo = os.environ.get('GITHUB_REPOSITORY', '')
@@ -317,6 +331,7 @@ def aduna(acum: datetime) -> tuple[dict, list]:
     except Exception as err:
         d['instagram'] = d['facebook'] = {'eroare': str(err)[:200]}
         return d, fs
+    d['proba'] = proba(social.graph, pagina, token)
     incearca('instagram', lambda: instagram(social.graph, pagina['instagram_business_account']['id'], token, fs))
     incearca('facebook', lambda: facebook(social.graph, pagina['id'], token, fs))
     return d, fs
