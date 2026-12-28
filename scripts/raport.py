@@ -371,6 +371,9 @@ def aduna(acum: datetime, la_zi: bool = False) -> tuple[dict, list]:
         d['site'] = {'eroare': 'lipsește tokenul Cloudflare'}
     if cheie := os.environ.get('BUFFER_API_KEY'):
         incearca('tiktok', lambda: tiktok(cheie))
+        if 'eroare' in d['tiktok']:  # doar în raport.json, criptat: pot fi și alte conturi ale proprietarului
+            import buffer
+            incearca('buffer_conturi', lambda: buffer.conturi(cheie))
     else:
         d['tiktok'] = {'eroare': 'lipsește cheia Buffer'}
     try:

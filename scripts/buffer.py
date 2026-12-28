@@ -67,6 +67,14 @@ def canal(cheie: str, cere=cere) -> tuple[str, str]:
     return org, c['id']
 
 
+def conturi(cheie: str, cere=cere) -> list[dict]:
+    """Conturile conectate, pentru diagnostic. Nu se tipăresc: jurnalul rulărilor e public."""
+    orgs = cere(cheie, 'query { account { organizations { id } } }')['account']['organizations']
+    return [c for org in orgs for c in cere(
+        cheie, 'query { channels(input: {organizationId: %s}) { name displayName service isDisconnected externalLink } }'
+        % json.dumps(org['id']))['channels']]
+
+
 def incarca(cheie: str, org: str, video: Path, trimite=trimite, cere=cere, dormi=None) -> str:
     import base64
     import time
