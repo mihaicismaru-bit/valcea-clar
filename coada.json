@@ -8165,7 +8165,7 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "0ac4c089f584",
    "e_stire": true,
@@ -8176,7 +8176,8 @@
    "prioritate": "3",
    "motiv": "Anunț de concurs pentru un post de consilier la Primăria Călimănești, util pentru cei interesați; sursă T1 oficială."
   },
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "Sursa conține doar titlul anunțului de concurs și atașamente PDF ilizibile. Lipsesc data concursului, termenul de depunere a dosarelor și condițiile. Singurul detaliu util, telefonul secretariatului pentru înscrieri, nu ajunge pentru o știre."
  },
  {
   "id": "46c143469880",
@@ -8232,7 +8233,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "0089f0443038",
    "e_stire": true,
@@ -8242,7 +8243,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Incendiu de mașină pe strada Frunzișului, fără victime menționate; sursă T2, de confirmat la ISU Vâlcea înainte de publicare."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "b74cdc14f073",
@@ -8254,7 +8258,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "b74cdc14f073",
    "e_stire": true,
@@ -8264,7 +8268,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Plan nou de amenajare a 44 de hectare de pădure la Călimănești; sursă T2, de verificat în documentul oficial al primăriei."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "f7ae10d89cdd",
@@ -8276,7 +8283,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "f7ae10d89cdd",
    "e_stire": true,
@@ -8286,7 +8293,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Eveniment local din prima zi a anului 2027 la Vaideeni; sursă T2, de confirmat la organizator sau la primărie."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "11897f192410",
@@ -8389,7 +8399,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "cf0ee87444b8",
    "e_stire": true,
@@ -8402,7 +8412,8 @@
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "9acd8c731691",
@@ -8590,7 +8601,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "1adb63164d3a",
    "e_stire": true,
@@ -8600,7 +8611,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Anunț de angajare la APAVIL (mecanic utilaj). Util pentru cititori; de preluat din anunțul oficial al APAVIL."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "4412b641636e",
@@ -8612,7 +8626,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "4412b641636e",
    "e_stire": true,
@@ -8622,7 +8636,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Anunț de angajare la APAVIL (încasator-cititor). Util pentru cititori; de preluat din anunțul oficial al APAVIL."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "3bef082a2471",
@@ -8746,7 +8763,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "01fe6e846a70",
    "e_stire": true,
@@ -8756,7 +8773,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Înot gratuit pentru copii la bazinul din Goranu. Formularea „ar urma” e nesigură; de confirmat la Primăria Râmnicu Vâlcea înainte de scriere."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "fdb30b7342a5",
