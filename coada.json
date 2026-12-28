@@ -1,85 +1,5 @@
 [
  {
-  "id": "9391156a4449",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/guvernul-a-aprobat-indicatorii-pentru-primul-centru-de-protonoterapie-din-romania/",
-  "text": "Guvernul a aprobat indicatorii pentru primul centru de protonoterapie din România",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9391156a4449",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Centru național de protonoterapie, decizie guvernamentală fără legătură directă cu județul Vâlcea."
-  }
- },
- {
-  "id": "2a8101e2e92b",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ministerul-sanatatii-pregateste-programul-de-functionare-a-spitalelor-in-perioada-sarbatorilor/",
-  "text": "Ministerul Sănătății pregătește programul de funcționare a spitalelor în perioada sărbătorilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-21T11:50:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2a8101e2e92b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "sanatate",
-   "prioritate": "2",
-   "motiv": "Program național al spitalelor în sărbători, nu precizează spitalele din Vâlcea; de urmărit dacă apare programul Spitalului Județean Vâlcea."
-  }
- },
- {
-  "id": "20139ca7b71b",
-  "sursa": "cj-valcea-hotarari",
-  "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
-  "url": "https://cjvalcea.ro/storage/formidable/127/hot236_2026.pdf",
-  "text": "Vizualizare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "20139ca7b71b",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
-  }
- },
- {
-  "id": "8afa310fa257",
-  "sursa": "cj-valcea-hotarari",
-  "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
-  "url": "https://cjvalcea.ro/storage/formidable/127/hot235_2026.pdf",
-  "text": "Vizualizare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8afa310fa257",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
-  }
- },
- {
   "id": "347ca975a8c0",
   "sursa": "cj-valcea-hotarari",
   "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
@@ -8653,6 +8573,54 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T22:17:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "cad83c77cc00",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/27/acum-accident-pe-valea-oltului-trafic-ingreunat-pe-dn-7/",
+  "text": "FOTO/UPDATE – ACCIDENT pe VALEA OLTULUI. Vâlcean implicat! Trafic îngreunat pe DN 7",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T05:53:30+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2bcf6fb2e28d",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-cupa-i-g-duca-la-tenis-de-masa-editia-a-xvi-a-competitia-a-reunit-participanti-de-toate-varstele-la-ramnicu-valcea/",
+  "text": "FOTO: Cupa „I.G. Duca” la tenis de masă, ediția a XVI-a. Competiția a reunit participanți de toate vârstele, la Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T05:53:30+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7b4180b854fe",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/tot-la-bunesti-tot-pe-dn-67-tineri-teribilisti-cu-masini-puternice-isi-risca-vietile-politia-mai-prinde-cate-unul/",
+  "text": "Tot la Bunești, tot pe DN 67… tineri teribiliști cu mașini puternice își riscă viețile. POLIȚIA mai prinde câte unul",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T05:53:30+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b2dac00ef9bc",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/un-nou-accident-pe-dn-7-valea-oltului-circulatie-rutiera-ingreunata-atentie-cum-conduceti/",
+  "text": "Un nou accident pe DN 7 – Valea Oltului. Circulație rutieră îngreunată. ATENȚIE cum conduceți!",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T05:53:30+00:00",
   "stare": "nou"
  }
 ]
