@@ -1,25 +1,5 @@
 [
  {
-  "id": "a21e37b38afa",
-  "sursa": "cj-valcea-hotarari",
-  "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
-  "url": "https://cjvalcea.ro/storage/formidable/127/hot233_2026.pdf",
-  "text": "Vizualizare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a21e37b38afa",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
-  }
- },
- {
   "id": "a763b6b5d1cd",
   "sursa": "cj-valcea-hotarari",
   "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
@@ -8673,6 +8653,28 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Text general de promovare despre viitoare investiții, fără document oficial, termene sau sume verificabile; sursă doar de presă."
+  }
+ },
+ {
+  "id": "26f3ffdd15ee",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/actiunile-politistilor-rutieri-in-perioada-sarbatorilor-de-craciun",
+  "text": "ACȚIUNILE POLIȚIȘTILOR RUTIERI ÎN PERIOADA SĂRBĂTORILOR DE CRĂCIUN",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T09:22:56+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "26f3ffdd15ee",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: REZULTATELE ACȚIUNII „ALCOOL ȘI DROGURI” (bilanțul acțiunilor rutiere de Crăciun, cu etilotestele și vitezele deja publicate)"
   }
  }
 ]

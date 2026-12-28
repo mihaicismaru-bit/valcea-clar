@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-28T08:23:06+00:00",
+ "cand": "2026-12-28T09:22:56+00:00",
  "raport": [
   {
    "sursa": "isu-valcea-stiri",
@@ -19,7 +19,7 @@
    "sursa": "politia-valcea",
    "http": 200,
    "linkuri": 10,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
