@@ -258,14 +258,14 @@ class RedactieTests(unittest.TestCase):
                     'Horezu rămâne fără apă luni?', ''):
             articol = dict(ARTICOL)
             client = self._secvential(self._triere, [], {'ok': False, 'problema': 'p', 'titlu': nou})
-            r = redactie.Redactie(client, redactie.Cost(self.stare)).verifica_titlul(articol)
+            r = redactie.Redactie(client, redactie.Cost(None)).verifica_titlul(articol)
             self.assertEqual((articol['headline'], r['schimbat']), (ARTICOL['headline'], False), nou)
 
     def test_titlul_bun_ramane_si_eroarea_nu_opreste_articolul(self):
         client = self._secvential(self._triere, [ARTICOL, VERIFICARE])
         redactie.ruleaza(self.stare, fara_pr=True, client=client)
         self.assertIsNone(self._propunere()['redactie']['titlu'])
-        r = redactie.Redactie(client, redactie.Cost(self.stare))
+        r = redactie.Redactie(client, redactie.Cost(None))
         with patch.object(r, '_sonnet', side_effect=RuntimeError('refuz')):
             self.assertIsNone(r.verifica_titlul(dict(ARTICOL)))
 
