@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă. {an} în url devine anul curent. pana_la taie pagina la primul titlu cu acest text.",
+  "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă. {an} în url devine anul curent. pana_la taie pagina la primul titlu cu acest text. alerta=true: sursa e citită și de alerte.yml, din oră în oră. canal anm/infp: alerta e chiar în pagină (scripts/alerte.py), iar pagina_publica e adresa citată în articol.",
   "sources": [
     {
       "id": "primaria-rmv",
@@ -53,7 +53,8 @@
       "url": "https://isuvl.igsu.ro/stiri-locale",
       "tier": "T1",
       "whitelist": true,
-      "area": "județ"
+      "area": "județ",
+      "alerta": true
     },
     {
       "id": "isu-valcea-comunicate",
@@ -61,7 +62,8 @@
       "url": "https://isuvl.igsu.ro/comunicate-de-presa",
       "tier": "T1",
       "whitelist": true,
-      "area": "județ"
+      "area": "județ",
+      "alerta": true
     },
     {
       "id": "politia-valcea",
@@ -71,7 +73,8 @@
       "whitelist": false,
       "area": "județ",
       "include": "/stiri-si-media/comunicate/.",
-      "nota": "Serverul nu trimite certificatul intermediar; îl avem în editorial/certificate/."
+      "nota": "Serverul nu trimite certificatul intermediar; îl avem în editorial/certificate/.",
+      "alerta": true
     },
     {
       "id": "distributie-oltenia",
@@ -90,15 +93,41 @@
       "url": "https://apavil.ro/",
       "tier": "T1",
       "whitelist": true,
-      "area": "județ"
+      "area": "județ",
+      "alerta": true
     },
     {
       "id": "anm-avertizari",
-      "name": "ANM — avertizări meteo",
-      "url": "https://www.meteoromania.ro/avertizari/",
+      "name": "ANM — avertizări meteo pentru județ",
+      "url": "https://www.meteoromania.ro/avertizari-xml.php",
       "tier": "T1",
       "whitelist": true,
-      "area": "județ"
+      "area": "județ",
+      "canal": "anm",
+      "pagina_publica": "https://www.meteoromania.ro/avertizari/",
+      "alerta": true
+    },
+    {
+      "id": "anm-nowcasting",
+      "name": "ANM — avertizări imediate (portocaliu și roșu)",
+      "url": "https://www.meteoromania.ro/avertizari-nowcasting-xml.php",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "canal": "anm",
+      "pagina_publica": "https://www.meteoromania.ro/avertizari/",
+      "alerta": true
+    },
+    {
+      "id": "infp-cutremure",
+      "name": "INFP — cutremure recente",
+      "url": "https://www.infp.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "canal": "infp",
+      "alerta": true,
+      "nota": "Din județ de la 3,0 în sus, din restul țării de la 4,0."
     },
     {
       "id": "horezu",
@@ -295,7 +324,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Județ",
-      "nota": "Adăugată 14.12.2026; verificată de proba din PR."
+      "nota": "Adăugată 14.12.2026; verificată de proba din PR.",
+      "alerta": true
     },
     {
       "id": "primaria-dragasani",
@@ -902,7 +932,8 @@
       "area": "Național",
       "activ": true,
       "include": "(?i)v[aâ]lcea|valea oltului|\\bDN ?(7A?|64A?|65C|67B?)\\b",
-      "nota": "Doar alertele de pe drumurile din județ."
+      "nota": "Doar alertele de pe drumurile din județ.",
+      "alerta": true
     },
     {
       "id": "comuna-rosiile",
