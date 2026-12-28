@@ -1,65 +1,5 @@
 [
  {
-  "id": "b3ee9b3c43aa",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/romania-a-inregistrat-cel-mai-mare-recul-al-constructiilor-din-ue-in-octombrie/",
-  "text": "România a înregistrat cel mai mare recul al construcțiilor din UE în octombrie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b3ee9b3c43aa",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Date economice la nivel european și național, fără referire la Vâlcea."
-  }
- },
- {
-  "id": "d0834619c442",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/subventiile-pentru-transportul-feroviar-ar-putea-creste-cu-18/",
-  "text": "Subvențiile pentru transportul feroviar ar putea crește cu 18%",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d0834619c442",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Subvenții feroviare la nivel național, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "4471a29815b3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/o-singura-oferta-pentru-preluarea-combinatului-siderurgic-liberty-galati/",
-  "text": "O singură ofertă pentru preluarea combinatului siderurgic Liberty Galați",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4471a29815b3",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Privatizare la Galați, fără legătură cu județul Vâlcea."
-  }
- },
- {
   "id": "890d2104c497",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8821,5 +8761,41 @@
    "prioritate": "3",
    "motiv": "Același incendiu auto din Râmnicu Vâlcea ca linkul ISU id 3bef082a2471, preluat de la sursa T2; sursa oficială e deja în lista de triaj."
   }
+ },
+ {
+  "id": "2cb32c7dbcbc",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-incendiu-la-un-autoturism-pe-strada-frunzisului-din-ramnicu-valcea/",
+  "text": "FOTO: Incendiu la un autoturism, pe strada Frunzișului din Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T17:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7e72cfd23d58",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/foto-pompierii-au-stins-rapid-incendiul-la-motorul-unei-masini-astazi-pe-o-strada-din-ramnicu-valcea/",
+  "text": "FOTO. Pompierii au stins rapid incendiul la motorul unei mașini, astăzi, pe o stradă din Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T17:53:15+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a21e1683f538",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/social/ce-poate-descoperi-o-radiografie-dentara-si-nu-poate-observa-medicul-cu-ochiul-liber/",
+  "text": "Ce poate descoperi o radiografie dentară și nu poate observa medicul cu ochiul liber",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T17:53:15+00:00",
+  "stare": "nou"
  }
 ]
