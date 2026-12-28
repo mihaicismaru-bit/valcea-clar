@@ -8772,7 +8772,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T17:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2cb32c7dbcbc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: incendiu la un autoturism pe strada Frunzișului, fără victime"
+  }
  },
  {
   "id": "7e72cfd23d58",
@@ -8784,7 +8794,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T17:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7e72cfd23d58",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: incendiu la un autoturism pe strada Frunzișului, fără victime"
+  }
  },
  {
   "id": "a21e1683f538",
@@ -8796,6 +8816,60 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T17:53:15+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a21e1683f538",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Articol de tip explicativ generic despre radiografii dentare, fără legătură cu județul Vâlcea și fără document oficial; nu e știre utilă."
+  }
+ },
+ {
+  "id": "e5214534b6b5",
+  "sursa": "cautare",
+  "sursa_nume": "amosnews.ro",
+  "url": "https://www.amosnews.ro/traditia-continua-la-ramnicu-valcea-revelion-in-centrul-orasului-si-foc-de-artificii-la-miezul-noptii-dintre-ani/",
+  "text": "Tradiția continuă la Râmnicu Vâlcea: Revelion în centrul orașului și foc de artificii la miezul nopții dintre ani! -",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T17:55:07+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "e5214534b6b5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie"
+  }
+ },
+ {
+  "id": "e652ec2eb743",
+  "sursa": "cautare",
+  "sursa_nume": "indiscret.ro",
+  "url": "https://www.indiscret.ro/2026/12/28/ramnicu-valcea-primaria-organizeaza-revelion-in-centrul-orasului-cu-foc-de-artificii-la-miezul-noptii/",
+  "text": "Râmnicu Vâlcea: Primăria organizează Revelion în centrul orașului cu foc de artificii la miezul nopții. - Indiscret.ro",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T17:55:07+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "e652ec2eb743",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie"
+  }
  }
 ]
