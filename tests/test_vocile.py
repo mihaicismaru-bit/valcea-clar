@@ -99,11 +99,27 @@ class TestVocile(unittest.TestCase):
                 mock.patch.object(reels, 'publica_instagram', return_value='ig1') as ig:
             self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
             self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
-        fb.assert_called_once_with('P', 't', b'video', 'Text. Personaj AI.', '')
+        fb.assert_called_once_with('P', 't', b'video', 'Text. Personaj AI.', '', ai=True)
         ig.assert_called_once()
+        self.assertTrue(ig.call_args.kwargs['ai'])
         ev = json.loads((self.stare / 'vocile.json').read_text(encoding='utf-8'))
         self.assertEqual(ev['x']['facebook'], 'fb1')
         self.assertEqual(ev['x']['instagram'], 'ig1')
+
+    def test_eticheta_ai_oficiala_doar_la_cerere(self):
+        def trimise(ai):
+            apeluri = []
+
+            def graph(metoda, cale, token, **kw):
+                apeluri.append((cale, kw))
+                return {'video_id': 'v', 'upload_url': 'u', 'id': 'c', 'uri': 'u', 'status_code': 'FINISHED',
+                        'status': {'video_status': 'ready'}}
+            with mock.patch.object(social, 'graph', side_effect=graph), mock.patch.object(reels, '_rupload'):
+                reels.publica_facebook('P', 't', b'v', 'd', '', dormi=lambda s: None, ai=ai)
+                reels.publica_instagram('IG', 't', b'v', 'd', dormi=lambda s: None, ai=ai)
+            return [c for c, kw in apeluri if kw.get('is_ai_generated') == 'true']
+        self.assertEqual(trimise(True), ['P/video_reels', 'IG/media'])
+        self.assertEqual(trimise(False), [])
 
     def test_fara_link_fara_comentariu(self):
         apeluri = []

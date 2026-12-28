@@ -1,0 +1,34 @@
+name: Vocile Vâlcii — eticheta AI
+
+# Arată care clipuri publicate au eticheta AI oficială a Meta; cu „aplica” o pune pe Facebook.
+on:
+  workflow_dispatch:
+    inputs:
+      aplica:
+        description: 'Pune eticheta pe Reelurile de pe Facebook care nu o au'
+        type: boolean
+        default: false
+  pull_request:  # doar citire
+    paths:
+      - 'scripts/eticheta_ai.py'
+      - '.github/workflows/eticheta-ai.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  eticheta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git fetch --depth=1 origin redactie-stare
+          git worktree add --detach stare FETCH_HEAD
+      - env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          APLICA: ${{ inputs.aplica && '--aplica' || '' }}
+        run: python3 scripts/eticheta_ai.py --stare stare $APLICA
