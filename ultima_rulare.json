@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-28T09:53:10+00:00",
+ "cand": "2026-12-28T13:08:23+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -96,7 +96,7 @@
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 122,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -110,7 +110,7 @@
    "sursa": "teatrul-anton-pann",
    "http": 200,
    "linkuri": 86,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -124,7 +124,7 @@
    "sursa": "zilesinopti-valcea",
    "http": 200,
    "linkuri": 17,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -151,7 +151,7 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 55,
+   "linkuri": 56,
    "noi": 3,
    "eroare": ""
   },
@@ -159,7 +159,7 @@
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -201,7 +201,7 @@
    "sursa": "isj-valcea",
    "http": 200,
    "linkuri": 100,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -270,28 +270,28 @@
   {
    "sursa": "agerpres-comunicate",
    "http": 200,
-   "linkuri": 2,
-   "noi": 2,
+   "linkuri": 0,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-social",
-   "http": 200,
-   "linkuri": 4,
-   "noi": 1,
-   "eroare": ""
-  },
-  {
-   "sursa": "agerpres-administratie",
    "http": 200,
    "linkuri": 2,
    "noi": 0,
    "eroare": ""
   },
   {
+   "sursa": "agerpres-administratie",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
    "sursa": "agerpres-economic",
    "http": 200,
-   "linkuri": 2,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
@@ -299,7 +299,7 @@
    "sursa": "adevarul-valcea",
    "http": 200,
    "linkuri": 34,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -334,7 +334,7 @@
    "sursa": "curierul-de-valcea",
    "http": 200,
    "linkuri": 318,
-   "noi": 5,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -348,35 +348,35 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 1,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "jurnalul-olteniei",
    "http": 200,
    "linkuri": 6,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 2,
+   "noi": 4,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
-   "linkuri": 61,
-   "noi": 2,
+   "linkuri": 62,
+   "noi": 3,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 109,
-   "noi": 1,
+   "noi": 6,
    "eroare": ""
   },
   {
@@ -516,7 +516,7 @@
    "sursa": "politia-valcea-stiri",
    "http": 200,
    "linkuri": 72,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
