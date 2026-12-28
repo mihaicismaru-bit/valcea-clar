@@ -17,7 +17,7 @@ class TestEtichetaAi(unittest.TestCase):
             if metoda == 'POST':
                 scrise.append(cale)
                 etichete[cale] = p['is_ai_generated'] == 'true'
-                return {}
+                return {'success': True}
             return {'post_id': cale[1:]} if p['fields'] == 'post_id' else {'is_ai_generated': etichete[cale]}
 
         with tempfile.TemporaryDirectory() as d, mock.patch.dict('os.environ', {'META_PAGE_TOKEN': 't'}), \

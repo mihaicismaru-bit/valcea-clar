@@ -39,9 +39,10 @@ def main(argv=None) -> int:
                 postare = f'{pagina["id"]}_{social.graph("GET", e["facebook"], token, fields="post_id")["post_id"]}'
                 stare = citeste(postare, token)
                 if args.aplica and stare != 'da':
-                    social.graph('POST', postare, token, is_ai_generated='true')
-                    stare = f'{stare} -> {citeste(postare, token)}'
-                    esuate += not stare.endswith('da')
+                    # Facebook nu lasă eticheta să fie citită înapoi: contează răspunsul la scriere.
+                    pusa = social.graph('POST', postare, token, is_ai_generated='true').get('success') is True
+                    stare = 'pusă acum' if pusa else 'EȘUAT (fără confirmare)'
+                    esuate += not pusa
             except (RuntimeError, OSError, KeyError) as err:
                 esuate += 1
                 stare = f'EȘUAT ({err})'
