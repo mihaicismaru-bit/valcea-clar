@@ -8165,7 +8165,18 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0ac4c089f584",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de concurs pentru un post de consilier la Primăria Călimănești, util pentru cei interesați; sursă T1 oficială."
+  },
+  "incercari_blocate": 1
  },
  {
   "id": "46c143469880",
@@ -8177,7 +8188,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "46c143469880",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rezultatul intern al unui concurs de post la Teatrul Anton Pann are puțin interes pentru cititori și poate conține nume de persoane private."
+  }
  },
  {
   "id": "741fc516351d",
@@ -8189,7 +8210,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "741fc516351d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă a unei date din site, fără conținut de știre."
+  }
  },
  {
   "id": "0089f0443038",
@@ -8201,7 +8232,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "0089f0443038",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu de mașină pe strada Frunzișului, fără victime menționate; sursă T2, de confirmat la ISU Vâlcea înainte de publicare."
+  }
  },
  {
   "id": "b74cdc14f073",
@@ -8213,7 +8254,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b74cdc14f073",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Plan nou de amenajare a 44 de hectare de pădure la Călimănești; sursă T2, de verificat în documentul oficial al primăriei."
+  }
  },
  {
   "id": "f7ae10d89cdd",
@@ -8225,7 +8276,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "f7ae10d89cdd",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Eveniment local din prima zi a anului 2027 la Vaideeni; sursă T2, de confirmat la organizator sau la primărie."
+  }
  },
  {
   "id": "11897f192410",
@@ -8237,7 +8298,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "11897f192410",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Informație utilă despre farmacia de gardă din 28 decembrie; sursă T2, de verificat cu lista oficială a farmaciilor de gardă."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "7213b5621844",
@@ -8249,7 +8323,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "7213b5621844",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Bilanț al infracțiunilor rutiere legate de alcool de Crăciun, cu un accident cu un rănit la Mădulari; sursă T2, de confirmat la Poliția Vâlcea; se înrudește cu bilanțul de la Poliție."
+  }
  },
  {
   "id": "5c94adf9c2ef",
@@ -8261,7 +8345,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5c94adf9c2ef",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Material de prezentare a unei cărți locale, fără fapt util pentru cititori; sursă T2."
+  }
  },
  {
   "id": "14d0a22706c9",
@@ -8273,7 +8367,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "14d0a22706c9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Text laudativ despre un sportiv, fără fapt nou util; sursă T2."
+  }
  },
  {
   "id": "cf0ee87444b8",
@@ -8285,7 +8389,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "cf0ee87444b8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Accident grav cu victime pe DJ 676 în Slătioara, cu șofer băut care a fugit; sursă T2, de confirmat la IPJ Vâlcea; prezumția de nevinovăție se aplică."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "9acd8c731691",
@@ -8297,7 +8414,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "9acd8c731691",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Bilanțul polițiștilor rutieri după Crăciun: 69 de permise reținute și 13 infracțiuni; sursă T2, de verificat la Poliția Vâlcea."
+  }
  },
  {
   "id": "fa4b43bcf7d3",
@@ -8309,7 +8436,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fa4b43bcf7d3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Deja acoperit: același accident din Slătioara ca linkul cf0ee87444b8."
+  }
  },
  {
   "id": "0e40c8310c41",
@@ -8321,7 +8458,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "0e40c8310c41",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Deces într-un accident de ATV și dosar penal pentru ucidere din culpă; sursă T2, de confirmat la Poliția Vâlcea; victima nu se numește."
+  }
  },
  {
   "id": "103dddb03ced",
@@ -8333,7 +8480,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "103dddb03ced",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Deja acoperit: programul Revelionului din Râmnicu Vâlcea este în titlul publicat despre Scuarul Mircea cel Bătrân."
+  }
  },
  {
   "id": "d9829deeec0a",
@@ -8345,7 +8502,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "d9829deeec0a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident cu o femeie rănită și șofer prins cu alcool, fugit pe câmp. Sursă T2 (Vocea Vâlcii), de verificat la Poliția Vâlcea sau ISU Vâlcea înainte de scriere."
+  }
  },
  {
   "id": "6544602afb33",
@@ -8357,7 +8524,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "6544602afb33",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Bilanț al polițiștilor vâlceni după Crăciun: permise reținute, infracțiuni și amenzi. Util, dar sursă T2; de verificat în comunicatul Poliției Vâlcea. Nu e același eveniment cu titlurile publicate."
+  }
  },
  {
   "id": "9bf10596e8e1",
@@ -8369,7 +8546,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "9bf10596e8e1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident cu șofer băut la Mădulari, fără victime precizate. Fapt divers local; sursă T2, de confirmat la Poliția Vâlcea."
+  }
  },
  {
   "id": "d6d1102649d3",
@@ -8381,7 +8568,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d6d1102649d3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie"
+  }
  },
  {
   "id": "1adb63164d3a",
@@ -8393,7 +8590,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "1adb63164d3a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la APAVIL (mecanic utilaj). Util pentru cititori; de preluat din anunțul oficial al APAVIL."
+  }
  },
  {
   "id": "4412b641636e",
@@ -8405,7 +8612,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "4412b641636e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la APAVIL (încasator-cititor). Util pentru cititori; de preluat din anunțul oficial al APAVIL."
+  }
  },
  {
   "id": "3bef082a2471",
@@ -8417,7 +8634,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "3bef082a2471",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la un autoturism în Râmnicu Vâlcea, comunicat T1 ISU Vâlcea, fără victime menționate. Nu e clar că este același eveniment cu incendiul de pe strada Nicu Filipescu."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/337"
  },
  {
   "id": "086cb270ea60",
@@ -8429,7 +8657,18 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "086cb270ea60",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la o casă din Călimănești, comunicat T1 ISU Vâlcea. Localitate diferită de incendiile deja publicate."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/338"
  },
  {
   "id": "5299f00e4342",
@@ -8441,7 +8680,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5299f00e4342",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: pompierii au avut 128 de misiuni în ultimele 72 de ore"
+  }
  },
  {
   "id": "dc30b5684c38",
@@ -8453,7 +8702,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "dc30b5684c38",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: FOTO/VIDEO. Accident pe DN 7 – Valea Oltului, în această dimineață. Circulație blocată! (aceeași situație: o victimă și trafic blocat)"
+  }
  },
  {
   "id": "f1b452b20b47",
@@ -8465,7 +8724,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f1b452b20b47",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie"
+  }
  },
  {
   "id": "01fe6e846a70",
@@ -8477,7 +8746,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "01fe6e846a70",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Înot gratuit pentru copii la bazinul din Goranu. Formularea „ar urma” e nesigură; de confirmat la Primăria Râmnicu Vâlcea înainte de scriere."
+  }
  },
  {
   "id": "fdb30b7342a5",
@@ -8489,7 +8768,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fdb30b7342a5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Sursa alternativă de apă de la Brădișor: investiția, actualizată la 31,4 milioane de lei (același proiect, cu altă sumă solicitată)"
+  }
  },
  {
   "id": "e861dd06d452",
@@ -8501,6 +8790,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:53:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e861dd06d452",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același incendiu auto din Râmnicu Vâlcea ca linkul ISU id 3bef082a2471, preluat de la sursa T2; sursa oficială e deja în lista de triaj."
+  }
  }
 ]

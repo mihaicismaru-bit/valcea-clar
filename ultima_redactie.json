@@ -1,13 +1,19 @@
 {
- "cand": "2026-12-28T09:55:01+00:00",
- "cost_rulare_usd": 0.3172,
- "cost_luna_usd": 12.3083,
+ "cand": "2026-12-28T13:55:23+00:00",
+ "cost_rulare_usd": 0.197,
+ "cost_luna_usd": 12.5053,
  "jurnal": [
   "căutare: 0 piste noi",
-  "așteaptă comunicatul oficial: ACUM – Accident rutier cu două victime pe DJ 676, la Slătioara — https://seintamplainvalcea.ro/2026/12/28/acum-accident-rutier-cu-doua-victime-pe-dj-676-la-slatioara/",
-  "așteaptă comunicatul oficial: Un tânăr în vârstă de 27 de ani, din localitatea Muereasca, județul Vâlcea, a murit duminică seară, 27 decembrie, după c — https://adevarul.ro/stiri-locale/ramnicu-valcea/tragedie-in-valcea-un-tanar-de-27-de-ani-a-murit-2582150.html",
-  "propus: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/333",
-  "respins ca dublură: Râmnicu Vâlcea: Revelion gratuit pe 31 decembrie, cu concerte și artificii în Scuar",
-  "respins ca dublură: Râmnicu Vâlcea: Revelion 2027 cu concert Lora și artificii, în Scuarul Mircea cel Bătrân"
+  "așteaptă comunicatul oficial: Opt infracțiuni rutiere privind alcoolul constatate în Vâlcea de Crăciun; accident cu un rănit la Mădulari 28 decembrie  — https://valcea24.ro/post/valcea-craciun-2026-opt-dosare-alcool-trafic/",
+  "așteaptă comunicatul oficial: FOTO: Bilanț alarmant al polițiștilor rutieri din Vâlcea, după Crăciun: 69 de permise reținute și 13 infracțiuni constat — https://evenimentvalcean.ro/foto-bilant-alarmant-al-politistilor-rutieri-din-valcea-dupa-craciun-69-de-permise-retinute-si-13-infractiuni-constatate-soferi-prinsi-bauti-la-volan-cu-alcoolemii-ridicate/",
+  "așteaptă comunicatul oficial: El este tânărul care a murit în accidentul de ATV. POLIȚIA a deschis dosar penal pentru ucidere din culpă. DETALII — https://www.gazeta-valceana.ro/anchetedezvaluri/el-este-tanarul-care-a-murit-in-accidentul-de-atv-politia-a-deschis-dosar-penal-pentru-ucidere-din-culpa-detalii/",
+  "așteaptă comunicatul oficial: A provocat un accident, a rănit o femeie și a fugit pe câmp! Șoferul, prins cu 1,53 mg/l alcool — https://vocea-valcii.ro/fapt-divers/a-provocat-un-accident-a-ranit-o-femeie-si-a-fugit-pe-camp-soferul-prins-cu-153-mg-l-alcool/",
+  "așteaptă comunicatul oficial: Bilanțul polițiștilor vâlceni după Crăciun: 69 de permise reținute, 13 infracțiuni și amenzi de 130.000 de lei — https://vocea-valcii.ro/fapt-divers/bilantul-politistilor-valceni-dupa-craciun-69-de-permise-retinute-13-infractiuni-si-amenzi-de-130-000-de-lei/",
+  "așteaptă comunicatul oficial: Accident provocat de un șofer băut, la Mădulari! A intrat cu mașina în copaci și gardul unei gospodării — https://vocea-valcii.ro/fapt-divers/accident-provocat-de-un-sofer-baut-la-madulari-a-intrat-cu-masina-in-copaci-si-gardul-unei-gospodarii/",
+  "amânat (verificare anti-robot, încercarea 1): https://evenimentvalcean.ro/foto-accident-grav-pe-dj-676-in-slatioara-un-sofer-baut-a-provocat-o-coliziune-apoi-a-fugit-de-la-locul-accidentului/",
+  "nu o scriem (doar în presă, fără pagină oficială): Unde găsești o farmacie non-stop în Râmnicu Vâlcea: Bd. Tineretului nr. 3, Bl. AII 28 decembrie 2026 — https://valcea24.ro/post/farmacii-non-stop-ramnicu-valcea/",
+  "amânat (verificare anti-robot, încercarea 1): https://primaria-calimanesti.ro/anunturi/posturi-vacante/22583-anunt-organizare-concurs-de-recrutare-pentru-ocuparea-functiei-publice-de-executie-vacante-de-consilier-clasa-i-grad-profesional-superior-serviciul-arhitect-sef-unitatea-locala-de-monitorizare-a-serviciilor-publice.html",
+  "propus: Râmnicu Vâlcea: incendiu la un autoturism pe strada Frunzișului, fără victime → https://github.com/mihaicismaru-bit/valcea-clar/pull/337",
+  "propus: Călimănești: incendiu la o casă de locuit de aproximativ 50 mp, fără victime → https://github.com/mihaicismaru-bit/valcea-clar/pull/338"
  ]
 }
