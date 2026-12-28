@@ -12,26 +12,19 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           cat > /tmp/p.py <<'P'
-          import sys, re
+          import sys, re, urllib.request
           sys.path.insert(0, 'scripts')
           import colectare as c
-          for u in ['https://www.meteoromania.ro/avertizari-nowcasting-xml.php', 'https://www.meteoromania.ro/avertizari-xml.php',
-                    'https://politiaromana.ro/ro/info-trafic', 'https://www.infp.ro/', 'https://www.infp.ro/index.php?i=ultimele-cutremure',
-                    'https://isuvl.igsu.ro/stiri-locale']:
-              print('=====', u)
-              try:
-                  if not c._robots_permite(u, {}):
-                      print('ROBOTS NU'); continue
-                  s, t = c.descarca(u)
-                  print(s, len(t))
-                  if 'xml' in u:
-                      print(t[:5000])
-                  else:
-                      t = re.sub(r'(?is)<(script|style|svg)\b.*?</\1>|<!--.*?-->', '', t)
-                      t = re.sub(r'\s+', ' ', t)
-                      for m in list(re.finditer(r'(?i)magnitudine|infotrafic|DN ?\d|Centrul|/stiri-locale/', t))[:12:3]:
-                          print('...', t[max(0, m.start()-500):m.start()+900], '\n')
-              except Exception as e:
-                  print('EROARE', type(e).__name__, e)
+          try:
+              r = urllib.request.Request('https://politiaromana.ro/robots.txt', headers={'User-Agent': c.USER_AGENT})
+              with urllib.request.urlopen(r, timeout=25, context=c.TLS) as x:
+                  print('ROBOTS', x.status, x.read()[:800])
+          except Exception as e:
+              print('ROBOTS', type(e).__name__, e)
+          s, t = c.descarca('https://www.infp.ro/')
+          rows = re.findall(r'(?is)<tr\b.*?</tr>', t)
+          for r in rows[1:4]:
+              print('RAND', r[:2500], '\n')
+          print('LOCURI', sorted(set(re.findall(r's-a produs &#238;n <b>(.*?)</b>', t)))[:60], len(rows))
           P
           python3 /tmp/p.py
