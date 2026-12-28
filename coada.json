@@ -8120,7 +8120,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8b73109fed31",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Agendă de evenimente de pe un site T2, fără comunicat oficial al organizatorului; nu se scrie din presă."
+  }
  },
  {
   "id": "19c2ca9c80c6",
@@ -8132,7 +8142,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "19c2ca9c80c6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de eveniment din agenda T2, fără sursă oficială; posibil reclamă de eveniment."
+  }
  },
  {
   "id": "272835b76205",
@@ -8144,7 +8164,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "272835b76205",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident rutier cu două victime pe DJ 676, fapt divers; sursă T2, de confirmat cu ISU sau Poliția Vâlcea înainte de publicare."
+  }
  },
  {
   "id": "b9b2524c1083",
@@ -8156,7 +8186,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b9b2524c1083",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca ATV-ul căzut în albia unui râu, deja tratat prin linkul d19b8744deb5; nu se publică separat."
+  }
  },
  {
   "id": "b45908a37674",
@@ -8168,7 +8208,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b45908a37674",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Eveniment public de Revelion în centrul Râmnicului, cu program util pentru cititori; sursă T2, de confirmat la organizator."
+  },
+  "surse_de_baza": [
+   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---primaria-municipiului-ramnicu-valcea--1625767"
+  ],
+  "baza_citita": [
+   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---primaria-municipiului-ramnicu-valcea--1625767"
+  ],
+  "motiv": "dublură: ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026 există deja"
  },
  {
   "id": "3a1be7d80566",
@@ -8180,7 +8237,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3a1be7d80566",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: același eveniment de Revelion ca linkul b45908a37674."
+  }
  },
  {
   "id": "aa8444e93973",
@@ -8192,7 +8259,17 @@
   "whitelist": true,
   "zona": "Județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "aa8444e93973",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de meniu a ISJ Vâlcea, nu o știre."
+  }
  },
  {
   "id": "74f37cfb3130",
@@ -8204,7 +8281,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "74f37cfb3130",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Comunicat oficial T1 al Primăriei Râmnicu Vâlcea, dar linkul nu arată conținutul; de verificat înainte de a decide subiectul."
+  },
+  "motiv": "dublură: ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026 există deja"
  },
  {
   "id": "e4292ddb00a2",
@@ -8216,7 +8304,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e4292ddb00a2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicat IPJ Vâlcea, conținut nedetaliat în link; probabil același cu rezultatele acțiunii alcool și droguri deja publicate."
+  }
  },
  {
   "id": "7b645800d001",
@@ -8228,7 +8326,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7b645800d001",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca tragedia de pe ATV, tratat prin linkul d19b8744deb5; nu se publică separat."
+  }
  },
  {
   "id": "d19b8744deb5",
@@ -8240,7 +8348,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "d19b8744deb5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Decesul unui tânăr după ce ATV-ul a căzut într-un râu; fapt divers, sursă T2, de confirmat la Poliție sau ISU, fără detalii care identifică persoana."
+  }
  },
  {
   "id": "96127c6d2d28",
@@ -8252,7 +8370,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "96127c6d2d28",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de partajare pe Facebook, fără conținut de știre."
+  }
  },
  {
   "id": "32178537ebfd",
@@ -8264,7 +8392,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "32178537ebfd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de partajare pe X, fără conținut de știre."
+  }
  },
  {
   "id": "6bbbaa63528c",
@@ -8276,7 +8414,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6bbbaa63528c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de imprimare, fără conținut de știre."
+  }
  },
  {
   "id": "a270440806fa",
@@ -8288,7 +8436,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a270440806fa",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de continuare către același articol ATV, deja acoperit prin d19b8744deb5."
+  }
  },
  {
   "id": "1be25c27f67c",
@@ -8300,7 +8458,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1be25c27f67c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă după dată, fără conținut de știre."
+  }
  },
  {
   "id": "4fee434e8cb3",
@@ -8312,7 +8480,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4fee434e8cb3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca Revelionul din postarea oficială a Primăriei, pe care o reținem; sursă T2, nu se scrie din presă."
+  }
  },
  {
   "id": "10c3fed7d4fe",
@@ -8324,7 +8502,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "10c3fed7d4fe",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident cu ATV, deces; doar sursă T2 de presă, fără document oficial (ISU, IPJ). De așteptat sursa oficială."
+  }
  },
  {
   "id": "0c75bbb18263",
@@ -8336,7 +8524,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0c75bbb18263",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: Vâlcea: acord pentru screening pulmonar gratuit la persoane vulnerabile."
+  }
  },
  {
   "id": "902919d612a9",
@@ -8348,7 +8546,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "902919d612a9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același eveniment ca Revelionul din postarea oficială a Primăriei; sursă T2."
+  }
  },
  {
   "id": "bcfe74c03aff",
@@ -8360,7 +8568,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bcfe74c03aff",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același eveniment ca Revelionul din postarea oficială a Primăriei; sursă T2."
+  }
  },
  {
   "id": "46a3f4cf1811",
@@ -8372,7 +8590,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "46a3f4cf1811",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același accident cu ATV ca în alte surse; doar presă T2, fără sursă oficială."
+  }
  },
  {
   "id": "fb36adebc862",
@@ -8384,7 +8612,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fb36adebc862",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Titlu senzațional, fără informație verificabilă; doar presă T2."
+  }
  },
  {
   "id": "f79c3c9036ce",
@@ -8396,7 +8634,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f79c3c9036ce",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Senzațional și indică localitatea victimei, o persoană privată; nu se publică."
+  }
  },
  {
   "id": "0308a6827e64",
@@ -8408,7 +8656,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0308a6827e64",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același accident cu ATV ca în alte surse; doar presă T2, fără sursă oficială."
+  }
  },
  {
   "id": "e9cbe789464e",
@@ -8420,7 +8678,17 @@
   "whitelist": true,
   "zona": "Județ",
   "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e9cbe789464e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Titlu generic, fără conținut verificabil în link; de deschis și verificat înainte de decizie."
+  }
  },
  {
   "id": "ig-2b5522334e",
@@ -8433,7 +8701,18 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T09:53:45+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "ig-2b5522334e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Anunț oficial al Primăriei Râmnicu Vâlcea despre Revelion și foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie; util pentru cititori."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/333"
  },
  {
   "id": "ig-af9e3b2948",
@@ -8446,12 +8725,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T09:53:45+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-af9e3b2948.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/Dhe_S7zKhc0/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-af9e3b2948",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: CS Vâlcea 1924 joacă ultimul meci al anului luni, la Sala Traian."
   }
  }
 ]

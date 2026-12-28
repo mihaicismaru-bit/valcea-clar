@@ -1,6 +1,13 @@
 {
- "cand": "2026-12-28T09:23:07+00:00",
- "cost_rulare_usd": 0.0013,
- "cost_luna_usd": 11.9911,
- "jurnal": []
+ "cand": "2026-12-28T09:55:01+00:00",
+ "cost_rulare_usd": 0.3172,
+ "cost_luna_usd": 12.3083,
+ "jurnal": [
+  "căutare: 0 piste noi",
+  "așteaptă comunicatul oficial: ACUM – Accident rutier cu două victime pe DJ 676, la Slătioara — https://seintamplainvalcea.ro/2026/12/28/acum-accident-rutier-cu-doua-victime-pe-dj-676-la-slatioara/",
+  "așteaptă comunicatul oficial: Un tânăr în vârstă de 27 de ani, din localitatea Muereasca, județul Vâlcea, a murit duminică seară, 27 decembrie, după c — https://adevarul.ro/stiri-locale/ramnicu-valcea/tragedie-in-valcea-un-tanar-de-27-de-ani-a-murit-2582150.html",
+  "propus: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie → https://github.com/mihaicismaru-bit/valcea-clar/pull/333",
+  "respins ca dublură: Râmnicu Vâlcea: Revelion gratuit pe 31 decembrie, cu concerte și artificii în Scuar",
+  "respins ca dublură: Râmnicu Vâlcea: Revelion 2027 cu concert Lora și artificii, în Scuarul Mircea cel Bătrân"
+ ]
 }
