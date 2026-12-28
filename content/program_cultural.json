@@ -1279,111 +1279,14 @@
   "aby-stage-bar": "2026-12-28"
  },
  "cinema": {
-  "la": "2026-12-28T15:09+02:00",
+  "la": "2026-12-28T19:54+02:00",
   "zile": [
    {
     "zi": "2026-12-28",
     "filme": [
      {
-      "film": "8392s2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T15:40",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798037?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7879s2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T16:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798045?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T18:15",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798061?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T19:10",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798038?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T21:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798062?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T22:15",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798039?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7797d2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T16:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798060?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T17:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798052?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8394s2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T16:20",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798035?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T19:00",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772479?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "8105s2r",
       "seanse": [
-       {
-        "start": "2026-12-28T16:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798056?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2026-12-28T19:50",
         "format": "2D",
@@ -1408,27 +1311,20 @@
       ]
      },
      {
-      "film": "8535s2r",
+      "film": "7879s2r",
       "seanse": [
        {
-        "start": "2026-12-28T17:50",
+        "start": "2026-12-28T21:20",
         "format": "2D",
         "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798048?lang=ro",
+        "link": "https://tickets.cinemacity.ro/api/order/798062?lang=ro",
         "epuizat": false
        },
        {
-        "start": "2026-12-28T19:30",
-        "format": "2D",
+        "start": "2026-12-28T22:15",
+        "format": "3D",
         "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798053?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T22:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798054?lang=ro",
+        "link": "https://tickets.cinemacity.ro/api/order/798039?lang=ro",
         "epuizat": false
        }
       ]
@@ -1441,6 +1337,18 @@
         "format": "2D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/798058?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8535s2r",
+      "seanse": [
+       {
+        "start": "2026-12-28T22:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798054?lang=ro",
         "epuizat": false
        }
       ]
@@ -3114,17 +3022,6 @@
      "comedie"
     ]
    },
-   "7797d2r": {
-    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
-    "durata": 91,
-    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
-    "varsta": "AG",
-    "genuri": [
-     "aventură",
-     "animație",
-     "familie"
-    ]
-   },
    "8105s2r": {
     "titlu": "Dune: Partea III",
     "durata": 150,
@@ -3135,29 +3032,6 @@
      "aventură",
      "dramă",
      "SF"
-    ]
-   },
-   "8394s2r": {
-    "titlu": "Jumanji: Marea evadare",
-    "durata": 126,
-    "link": "https://www.cinemacity.ro/films/jumanji-marea-evadare/8394s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "acțiune",
-     "aventură",
-     "comedie",
-     "fantezie"
-    ]
-   },
-   "8392s2r": {
-    "titlu": "The Angry Birds filmul 3",
-    "durata": 97,
-    "link": "https://www.cinemacity.ro/films/the-angry-birds-filmul-3/8392s2r",
-    "varsta": "AG",
-    "genuri": [
-     "acțiune",
-     "aventură",
-     "comedie"
     ]
    },
    "8535s2r": {
@@ -3192,6 +3066,17 @@
      "fantezie"
     ]
    },
+   "7797d2r": {
+    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
+    "durata": 91,
+    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
+    "varsta": "AG",
+    "genuri": [
+     "aventură",
+     "animație",
+     "familie"
+    ]
+   },
    "8297d2r": {
     "titlu": "Hexe: Regatul magiei",
     "durata": 112,
@@ -3204,6 +3089,18 @@
      "familie"
     ]
    },
+   "8394s2r": {
+    "titlu": "Jumanji: Marea evadare",
+    "durata": 126,
+    "link": "https://www.cinemacity.ro/films/jumanji-marea-evadare/8394s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "comedie",
+     "fantezie"
+    ]
+   },
    "8766d2r": {
     "titlu": "Prințesele vikinge",
     "durata": 90,
@@ -3213,6 +3110,17 @@
      "aventură",
      "animație",
      "familie"
+    ]
+   },
+   "8392s2r": {
+    "titlu": "The Angry Birds filmul 3",
+    "durata": 97,
+    "link": "https://www.cinemacity.ro/films/the-angry-birds-filmul-3/8392s2r",
+    "varsta": "AG",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "comedie"
     ]
    },
    "8414s2r": {
