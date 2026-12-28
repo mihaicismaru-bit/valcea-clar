@@ -452,6 +452,8 @@ ROL_SCRIERE = (
     'Dacă nu ai o SURSĂ DE BAZĂ și tot articolul s-ar sprijini pe ce spune un politician despre proiectele sau meritele lui, '
     'pune publica=false; excepție: un lucru pe care cititorii trebuie să îl știe sau să îl facă acum. '
     'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte. '
+    'O sursă care începe cu ALERTĂ OFICIALĂ (avertizare meteo pentru județ, cutremur din România) e știre și se scrie scurt: '
+    'ce, unde, de când până când, cine anunță. Nu adăuga sfaturi, pagube sau cauze care nu sunt în ea. '
     'Dacă sursa e o postare de pe Instagram, tot ce spune ea e afirmația titularului și se atribuie („a scris pe Instagram”). '
     'O postare de imagine (urări, felicitări, poze de la eveniment fără informație nouă) nu e știre: publica=false. '
     'eveniment: pentru agenda „Unde ieșim”. exista=true doar dacă articolul anunță un eveniment public viitor '
@@ -880,7 +882,12 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
     return text
 
 
-def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
+def e_urgent(e: dict, surse_alerta: set[str]) -> bool:
+    """Pentru rularea din oră în oră: alertele citite din pagină și știrile de prioritate 1 din sursele de urgență."""
+    return bool(e.get('alerta')) or (e.get('sursa') in surse_alerta and (e.get('triere') or {}).get('prioritate') == '1')
+
+
+def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) -> int:
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
         return 0
@@ -890,29 +897,41 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     if cost.ramas() <= 0:
         print(f'Plafonul lunar de {LIMITA_LUNARA_USD} $ e atins ({cost.luna_curenta:.2f} $). Nu apelez modelele.')
         return 0
+    cand = acum_utc()
+    jurnal = []
+    surse = citeste_json(SURSE, {}).get('sources', [])
+    surse_alerta = {s['id'] for s in surse if s.get('alerta')}
+
+    # o avertizare care a trecut sau un cutremur de ieri nu mai e alertă
+    for e in coada:
+        if e.get('stare') in ('nou', 'de_scris') and e.get('expira') and datetime.fromisoformat(e['expira']) <= cand:
+            e['stare'] = 'expirat'
+
+    if doar_alerte and not any(e.get('stare') == 'nou' and e.get('sursa') in surse_alerta
+                               or e.get('stare') == 'de_scris' and e_urgent(e, surse_alerta) for e in coada):
+        print('Nicio alertă nouă. Nu apelez modelele.')
+        scrie_json(coada_path, coada)
+        return 0
     if client is None:
         import anthropic
         client = anthropic.Anthropic()
     redactie = Redactie(client, cost)
-    cand = acum_utc()
-    jurnal = []
-
-    surse = citeste_json(SURSE, {}).get('sources', [])
     publicate = urluri_publicate()
 
     # 0. știri proaspete găsite la căutare, din orice site, nu doar din surse.json
-    try:
-        cunoscute = {_norm_url(e.get('url')) for e in coada} | publicate
-        cunoscute.update(_norm_url(u) for lista in citeste_json(stare / 'vazute.json', {}).values() for u in lista)
-        gasite = cautare.descopera(client, cost, surse, cunoscute, cand, _norm_url)
-        coada.extend(gasite)
-        jurnal.append(f'căutare: {len(gasite)} piste noi')
-    except Exception as err:  # fără căutare, redacția merge pe ce a adus colectorul
-        jurnal.append(f'căutarea de piste a eșuat: {type(err).__name__}: {err}'[:200])
+    if not doar_alerte:
+        try:
+            cunoscute = {_norm_url(e.get('url')) for e in coada} | publicate
+            cunoscute.update(_norm_url(u) for lista in citeste_json(stare / 'vazute.json', {}).values() for u in lista)
+            gasite = cautare.descopera(client, cost, surse, cunoscute, cand, _norm_url)
+            coada.extend(gasite)
+            jurnal.append(f'căutare: {len(gasite)} piste noi')
+        except Exception as err:  # fără căutare, redacția merge pe ce a adus colectorul
+            jurnal.append(f'căutarea de piste a eșuat: {type(err).__name__}: {err}'[:200])
 
     # ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
     for e in coada:
-        if e.get('stare') in ('nou', 'de_scris') and _norm_url(e.get('url')) in publicate:
+        if e.get('stare') in ('nou', 'de_scris') and not e.get('alerta') and _norm_url(e.get('url')) in publicate:
             e['stare'] = 'deja_publicat'
 
     # subiectele propuse în ultimele 3 zile contează ca acoperite, chiar dacă PR-ul nu are încă merge
@@ -936,7 +955,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
             e.update(stare='de_scris', reluat_scanat=True)
 
     # 1. triere
-    noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
+    noi = [e for e in coada if e.get('stare') == 'nou'
+           and (not doar_alerte or e.get('sursa') in surse_alerta)][:MAX_TRIERE_PE_RULARE]
     if noi:
         decizii = redactie.trieaza(noi)
         for e in noi:
@@ -954,7 +974,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     print(f'Triere: {len(noi)} elemente noi, {sum(e.get("stare") == "de_scris" for e in noi)} de scris.')
 
     # 2-4. scriere, verificare, propunere
-    de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'),
+    de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'
+                       and (not doar_alerte or e_urgent(e, surse_alerta))),
                       key=lambda e: (e['triere']['prioritate'], e['tier'], e['gasit']))
     scrise = 0
     for e in de_scris:
@@ -963,7 +984,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
         try:
             text = text_de_lucru(redactie, surse, e, data_de_azi(cand),
                                  cautare.documente_oficiale(coada))
-            if len(text) < 200:
+            if len(text) < 200 and not e.get('alerta'):
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
             articol, verificare, probleme_ciorna = redactie.scrie_verificat(e, text, data_de_azi(cand))
             if not articol['publica']:
@@ -1023,8 +1044,9 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--stare', type=Path, required=True)
     ap.add_argument('--fara-pr', action='store_true', help='scrie propunerile local, fără git și pull request')
+    ap.add_argument('--alerte', action='store_true', help='doar alertele și știrile urgente din sursele de urgență')
     args = ap.parse_args(argv)
-    return ruleaza(args.stare, args.fara_pr)
+    return ruleaza(args.stare, args.fara_pr, doar_alerte=args.alerte)
 
 
 if __name__ == '__main__':
