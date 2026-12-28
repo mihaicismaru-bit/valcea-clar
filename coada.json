@@ -8573,7 +8573,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-27T22:17:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab8bfbab2575",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident în județul Sibiu (DN 7, lângă Lazaret), nu în Vâlcea."
+  }
  },
  {
   "id": "cad83c77cc00",
@@ -8585,7 +8595,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cad83c77cc00",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: FOTO/VIDEO. Accident pe DN 7 – Valea Oltului, în această dimineață. Circulație blocată!"
+  }
  },
  {
   "id": "2bcf6fb2e28d",
@@ -8597,7 +8617,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2bcf6fb2e28d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Reportaj foto despre un turneu de tenis de masă deja încheiat, fără informație utilă pentru cititori; sursă doar de presă."
+  }
  },
  {
   "id": "7b4180b854fe",
@@ -8609,7 +8639,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7b4180b854fe",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Semnal de presă despre tineri care conduc periculos pe DN 67 la Bunești; fără comunicat oficial al Poliției, deci de urmărit la sursă."
+  }
  },
  {
   "id": "b2dac00ef9bc",
@@ -8621,6 +8661,38 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b2dac00ef9bc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: accidentul de pe DN 7 – Valea Oltului din aceeași dimineață, deja publicat."
+  }
+ },
+ {
+  "id": "4992789e5dfd",
+  "sursa": "cautare",
+  "sursa_nume": "ramnicuvalceaweek.ro",
+  "url": "https://www.ramnicuvalceaweek.ro/valcea-2027-autostrada-un-nou-cet-legatura-ramnicului-cu-a1-si-investitii-de-sute-de-milioane-de-euro-mii-de-locuri-de-munca-si-perspectiva-unui-salt-economic/",
+  "text": "Vâlcea 2027: autostradă, un nou CET, legătura Râmnicului cu A1 și investiții de sute de milioane de euro. Mii de locuri de muncă și perspectiva unui salt economic - Ramnicu Valcea Week",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T05:55:26+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "4992789e5dfd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Text general de promovare despre viitoare investiții, fără document oficial, termene sau sume verificabile; sursă doar de presă."
+  }
  }
 ]
