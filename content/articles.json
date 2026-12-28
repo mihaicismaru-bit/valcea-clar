@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-28T15:59:09+02:00",
+  "updated_local": "2026-12-28T16:00:16+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "calimanesti-incendiu-casa-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Călimănești: o casă de aproximativ 50 de metri pătrați a ars, fără victime",
+      "dek": "Pompierii militari au stins incendiul, anunțat de ISU Vâlcea sâmbătă, 26 decembrie. Casa ardea generalizat la sosirea echipajelor. Nu au fost victime.",
+      "paragraphs": [
+        "Pompierii militari vâlceni au intervenit pentru stingerea unui incendiu izbucnit la o casă din localitatea Călimănești, a anunțat ISU Vâlcea sâmbătă, 26 decembrie.",
+        "La locul evenimentului au ajuns forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu două autospeciale de stingere cu apă și spumă. A fost anunțat și Serviciul Voluntar pentru Situații de Urgență din localitate.",
+        "Echipajele au constatat că arde generalizat o casă de locuit, cu suprafața de aproximativ 50 de metri pătrați. Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite. Nu au fost victime."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știri locale: „Incendiu izbucnit la o casă din localitatea Călimănești”",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-casa-din-localitatea-calimanesti-912",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-calimanesti-incendiu-casa-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000143,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-incendiu-casa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T16:00:16+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/506c7282-3e77-43ec-8603-6d1a32efa2ef.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/506c7282-3e77-43ec-8603-6d1a32efa2ef.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-casa-din-localitatea-calimanesti-912",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "calimanesti-incendiu-casa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
       "section": "URGENȚE",
@@ -487,9 +526,9 @@
       "priority": 2000130,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-26T10:33:22+02:00",
       "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
@@ -5560,6 +5599,7 @@
     }
   ],
   "current_story_ids": [
+    "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
@@ -5570,10 +5610,10 @@
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
-    "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
-    "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026"
+    "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026"
   ],
   "archive_story_ids": [
+    "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
     "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
