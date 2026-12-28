@@ -74,7 +74,7 @@
      "numar": "0784866119",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13105969621",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "program": "07:00-00:00",
@@ -144,7 +144,7 @@
      "numar": "0725205132",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/413331-2/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "confirmat": true,
@@ -272,13 +272,13 @@
      "numar": "0747875045",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0350418155",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/restaurant-casa-veche-ramnicu-valcea/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "lat": 45.10574,
@@ -318,7 +318,7 @@
      "numar": "0735125544",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/10725136397",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://clubwinners.ro",
@@ -374,7 +374,7 @@
      "numar": "0350420777",
      "sursa": "site-ul localului",
      "url": "https://www.damici.ro/ristorante-damici/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0726416679",
@@ -386,7 +386,7 @@
      "numar": "0771130955",
      "sursa": "site-ul localului",
      "url": "https://www.damici.ro/ristorante-damici/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.damici.ro/ristorante-damici/",
@@ -616,13 +616,13 @@
      "numar": "0350419719",
      "sursa": "site-ul localului",
      "url": "https://gallo-nero.ro",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0770419419",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/4718544795",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://gallo-nero.ro",
@@ -638,7 +638,7 @@
     "api": "https://gallo-nero.ro/wp-json/wc/store/v1/products?search=meniul+zilei",
     "papadream": "Gallo Nero"
    },
-   "program_verificat": "2026-12-23",
+   "program_verificat": "2026-12-28",
    "program_sursa": {
     "url": "https://www.gallo-nero.ro/llms.txt",
     "text": "- Luni–sâmbătă: 09:00–22:30\n- Duminică: 10:00–22:30"
@@ -684,13 +684,13 @@
      "numar": "0741242347",
      "sursa": "site-ul localului",
      "url": "https://www.hanulhaiducilor-munteni.ro",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0250717956",
      "sursa": "site-ul localului",
      "url": "https://www.hanulhaiducilor-munteni.ro",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.hanulhaiducilor-munteni.ro",
@@ -782,7 +782,7 @@
      "numar": "0250861040",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/way/120059926",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "lat": 45.14506,
@@ -851,7 +851,7 @@
      "numar": "0742236867",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/8727841106",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0749099043",
@@ -906,13 +906,13 @@
      "numar": "0350808780",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/lartista-pub/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0749058659",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13206732324",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.facebook.com/PubArtista/",
@@ -1041,7 +1041,7 @@
      "numar": "0757188188",
      "sursa": "Vâlcea Turistică",
      "url": "https://valceaturistica.ro/ramnicu-valcea/restaurant-la-trattoria/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "lat": 45.08444,
@@ -1120,7 +1120,7 @@
      "numar": "0766358338",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/12100218546",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "program": "10:00-18:00",
@@ -1220,7 +1220,7 @@
      "numar": "0748291111",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/ok-street-pub/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0250735050",
@@ -1250,7 +1250,7 @@
      "numar": "0790650900",
      "sursa": "site-ul localului",
      "url": "https://www.oldcitygarden.ro/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.oldcitygarden.ro/",
@@ -1407,7 +1407,7 @@
      "numar": "0374304040",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13202418033",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://pizzamaestro.ro",
@@ -1475,13 +1475,13 @@
      "numar": "0757084825",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13238514205",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0250732051",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13238514205",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "program": "Mo-Sa 11:00-22:00; Su off",
@@ -1506,7 +1506,7 @@
      "numar": "0770696266",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/10861034365",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "program": "07:00-23:00",
@@ -1607,7 +1607,7 @@
      "numar": "0746150551",
      "sursa": "site-ul localului",
      "url": "https://properpizza.ro/dragasani/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://properpizza.ro/dragasani/",
@@ -1648,13 +1648,13 @@
      "numar": "0350420045",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13252449685",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0350420046",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/13252449685",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://properpizza.ro",
@@ -1687,7 +1687,7 @@
      "numar": "0746129712",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/4407651609",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "lat": 45.13918,
@@ -1710,7 +1710,7 @@
      "numar": "0250866501",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/2330482809",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "program": "07:00-22:00",
@@ -1784,7 +1784,7 @@
      "numar": "0741021020",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/restaurant-hotel-bulevard-valcea/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "lat": 45.08776,
@@ -1811,13 +1811,13 @@
      "numar": "0745260501",
      "sursa": "site-ul localului",
      "url": "https://www.castelrestaurant.ro/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0250735050",
      "sursa": "site-ul localului",
      "url": "https://www.castelrestaurant.ro/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.castelrestaurant.ro/",
@@ -1884,13 +1884,13 @@
      "numar": "0371367378",
      "sursa": "site-ul localului",
      "url": "https://www.forestspa.ro/restaurant-forest-spa/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0721511960",
      "sursa": "site-ul localului",
      "url": "https://www.forestspa.ro/restaurant-forest-spa/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.forestspa.ro/restaurant-forest-spa/",
@@ -1931,7 +1931,7 @@
      "numar": "0350412217",
      "sursa": "Vâlcea Turistică",
      "url": "https://valceaturistica.ro/calimanesti-caciulata/restaurant-izvoare/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "confirmat": true,
@@ -1972,7 +1972,7 @@
      "numar": "0770623256",
      "sursa": "Instagramul localului",
      "url": "https://www.instagram.com/restaurant_mezza_luna/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "instagram": "restaurant_mezza_luna",
@@ -2118,7 +2118,7 @@
      "numar": "0743503169",
      "sursa": "site-ul localului",
      "url": "https://restaurantqueen.ro",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://restaurantqueen.ro",
@@ -2171,7 +2171,7 @@
      "numar": "0737577606",
      "sursa": "Zile și Nopți",
      "url": "https://zilesinopti.ro/locuri/simfonia-restaurant/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "confirmat": true,
@@ -2193,7 +2193,7 @@
      "numar": "0759010663",
      "sursa": "site-ul localului",
      "url": "https://www.hotelstogu.ro/contact.php",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.hotelstogu.ro/contact.php",
@@ -2234,13 +2234,13 @@
      "numar": "0740010567",
      "sursa": "site-ul localului",
      "url": "https://www.zanhotel.ro/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     },
     {
      "numar": "0250754301",
      "sursa": "site-ul localului",
      "url": "https://www.zanhotel.ro/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://www.zanhotel.ro/",
@@ -2281,7 +2281,7 @@
      "numar": "0753842416",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/14162022221",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "lat": 45.14389,
@@ -2395,7 +2395,7 @@
      "numar": "0771017860",
      "sursa": "OpenStreetMap, 2026",
      "url": "https://www.openstreetmap.org/node/12098234544",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "program": "08:00-22:00",
@@ -2521,7 +2521,7 @@
      "numar": "0765373747",
      "sursa": "site-ul localului",
      "url": "https://zadis.ro/",
-     "verificat": "2026-12-23"
+     "verificat": "2026-12-28"
     }
    ],
    "site": "https://zadis.ro/",
