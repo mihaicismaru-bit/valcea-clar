@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-28T17:23:41+00:00",
+ "cand": "2026-12-28T18:23:14+00:00",
  "raport": [
   {
    "sursa": "isu-valcea-stiri",
@@ -17,10 +17,10 @@
   },
   {
    "sursa": "politia-valcea",
-   "http": 200,
-   "linkuri": 10,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "apavil",

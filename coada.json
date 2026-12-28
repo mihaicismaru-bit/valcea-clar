@@ -1,45 +1,5 @@
 [
  {
-  "id": "890d2104c497",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/flanco-anunta-un-incident-de-securitate-informatica/",
-  "text": "Flanco anunță un incident de securitate informatică",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "890d2104c497",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Incident de securitate la o companie națională, fără legătură cu Vâlcea."
-  }
- },
- {
-  "id": "c27f2ddd34fd",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/inspectia-muncii-a-aplicat-amenzi-de-peste-5-7-milioane-de-lei/",
-  "text": "Inspecția Muncii a aplicat amenzi de peste 5,7 milioane de lei",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c27f2ddd34fd",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Bilanț național al Inspecției Muncii, fără date specifice pentru Vâlcea."
-  }
- },
- {
   "id": "10b235623674",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
