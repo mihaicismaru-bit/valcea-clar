@@ -9,7 +9,7 @@
       "section": "ADMINISTRAȚIE",
       "imobiliare": true,
       "headline": "Râmnicu Vâlcea: canalizare de 23,9 milioane de lei și un bloc nou pe Ferdinand, autorizate",
-      "dek": "Primăria a emis 163 de autorizații de construire între 4 noiembrie și 23 decembrie. Vezi lucrările mari, ce firme le-au obținut și cât valorează.",
+      "dek": "Primăria a emis 163 de autorizații de construire între 4 noiembrie și 23 decembrie. Vezi lucrările mari, cât valorează, ce firme le-au obținut și cine le deține.",
       "paragraphs": [
         "Cea mai mare lucrare autorizată la Râmnicu Vâlcea în ultimele șapte săptămâni este extinderea canalizării menajere în Dealul Malului, Goranu, Copăcelu, Căzănești și Râureni-Stolniceni. Autorizația a fost emisă pe 23 noiembrie pentru Municipiul Râmnicu Vâlcea. Lucrările sunt evaluate la 23.930.129 de lei și au o durată de execuție de 36 de luni.",
         "Pe strada Ferdinand nr. 19, firma Electrovâlcea SRL a primit pe 23 decembrie autorizație pentru un bloc cu trei până la cinci etaje și penthouse. Valoarea înscrisă este de 7.513.270 de lei, iar durata, de 36 de luni. Planul urbanistic zonal a fost aprobat de Consiliul Local pe 27 martie, prin hotărârea nr. 76.",
@@ -17,6 +17,8 @@
         "Pe strada Ostroveni nr. 96, Erioncym SRL a primit autorizație pentru modificări la două blocuri aflate în execuție, în valoare de 1.494.510 lei. Pe Calea lui Traian nr. 121, Texinova Consulting SRL poate amenaja terenuri de padel și o terasă, construcții provizorii. Retail Select SRL a primit autorizație pentru modificări la modernizarea unei clădiri de pe bulevardul Dem Rădulescu nr. 2–14.",
         "Apavil extinde canalizarea pe strada Gheorghe Olănescu, o lucrare de 855.000 de lei. Pe strada Cetății va fi reabilitată rețeaua de gaze. Pe strada Depozitelor nr. 6 sunt autorizate stații de încărcare pentru mașini electrice, pentru PPC Blue Romania.",
         "Autorizațiile emise pe 3 noiembrie, prezentate într-un articol anterior, aveau și ele beneficiari firme. Blocul și locuințele cuplate de pe Intrarea Busuiocului nr. 4A sunt autorizate pentru Iancris Imobiliare SRL, la 20.716.410 lei. Cele opt locuințe cuplate de pe strada Căminului nr. 25 sunt autorizate pentru Emar Grup SRL, la 7.599.438 de lei.",
+        "Certificatele eliberate de Registrul Comerțului pe 28 decembrie arată cine deține firmele. La Electrovâlcea SRL, Mariana Ciogescu are 82%, iar Cicerone Dascălu și Gheorghe Matei, câte 9%. Iancris Imobiliare SRL îi aparține în întregime lui Gheorghe Iancu. La Emar Grup SRL, Gheorghe-Cristian Vasile are 95%, iar Emil Turcu, 5%. La Termorep SRL, Cristian Ion Duță, Ruiblas Gogu și Tiberiu Popescu au fiecare aproximativ o treime.",
+        "Erioncym SRL este deținută în părți egale de Constantin-Alexandru Bușcă și Oana-Mihaela Bușcă. La Marna SA, Nicolae Bogoslov are 60% și Maria Bogoslov, 40%. AS Trans SRL îi aparține lui Mihai Șoavă, iar Texinova Consulting SRL, din Sibiu, lui Cezar Florin Bulacu. Retail Select SRL, înființată în decembrie 2025, are ca asociat unic o altă firmă din Râmnicu Vâlcea, DMD Capital Partners Holding SRL.",
         "Din cele 163 de autorizații, 73 privesc construcții și modificări la clădiri, iar 76, rețele și branșamente. Alte nouă sunt pentru avarii la gaze și cinci pentru firme luminoase și panouri. Nouă autorizații sunt pentru case noi, iar în 22 de cazuri registrul menționează intrarea în legalitate a unor lucrări.",
         "Numele firmelor și sumele sunt cele scrise în autorizații. Persoanele care își construiesc o casă nu sunt numite. Emiterea autorizației nu înseamnă că lucrarea a început."
       ],
@@ -89,6 +91,11 @@
         {
           "name": "Primăria Râmnicu Vâlcea — autorizația 815 (strada Căminului)",
           "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/EDD2EE1F89CE9885C2258E9900330B1B?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Oficiul Național al Registrului Comerțului — certificate constatatoare pentru cele nouă firme (28 decembrie 2026)",
+          "url": "https://www.onrc.ro/",
           "tier": "T1"
         }
       ],
