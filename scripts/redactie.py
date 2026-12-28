@@ -13,6 +13,7 @@ Pentru fiecare rulare:
      oficial, care intră în coadă pe cont propriu (vezi asteapta_oficial);
   3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa. Dacă găsește
      probleme, redactorul automat le corectează o dată și articolul e verificat din nou;
+     titlul e apoi verificat separat, față de textul articolului, și rescris dacă promite altceva;
   4. propunere: editorial/propuneri/<id>.json, pe o ramură proprie, cu un pull request.
      Merge = publicat (scripts/integreaza.py îl mută în content/articles.json).
 
@@ -194,6 +195,18 @@ SCHEMA_VERIFICARE = {
     'required': ['ok', 'probleme', 'recomandare', 'motiv'],
     'additionalProperties': False,
 }
+
+SCHEMA_TITLU = {
+    'type': 'object',
+    'properties': {
+        'ok': {'type': 'boolean'},
+        'problema': {'type': 'string'},
+        'titlu': {'type': 'string'},
+    },
+    'required': ['ok', 'problema', 'titlu'],
+    'additionalProperties': False,
+}
+MAX_TITLU = 90
 
 
 # ---------------------------------------------------------------- utilitare
@@ -477,6 +490,25 @@ ROL_VERIFICARE = (
     'redactor (probleme mici sau subiect sensibil), respinge (greșeli de fond sau nu e știre).'
 )
 
+ROL_TITLU = (
+    'Ești editorul de titluri al VÂLCEA CLAR. Primești un articol deja verificat și judeci numai titlul lui, față de '
+    'text. Aplici regulile de titlu din ghid și lista „Ce corectează redactorul la titluri”. '
+    'ok=true dacă titlul e corect și clar, chiar dacă ai fi scris altfel: nu schimba de dragul stilului; '
+    'atunci problema și titlu rămân "". '
+    'ok=false doar pentru o greșeală pe care o poți numi: spune mai mult sau altceva decât textul, ascunde o limită '
+    'din text (doar unele, propus, cerut), nu se înțelege singur, pune un politician în titlu, depășește '
+    f'{MAX_TITLU} de caractere. Atunci problema spune greșeala într-o propoziție, iar titlu e varianta corectată: '
+    f'cel mult {MAX_TITLU} de caractere, cu locul și faptul principal, numai cu informații și cifre din text, '
+    'schimbând cât mai puțin din titlul inițial.'
+)
+
+
+def titlu_acceptabil(titlu: str, articol: dict) -> bool:
+    """Un titlu rescris intră numai dacă respectă lungimea și nu aduce cifre care nu sunt în articol."""
+    cifre = lambda text: set(re.findall(r'\d+(?:[.,:]\d+)*', text))
+    text = ' '.join([articol['headline'], articol['dek'], *articol['paragraphs']])
+    return 20 <= len(titlu) <= MAX_TITLU and not re.search(r'[!?]', titlu) and cifre(titlu) <= cifre(text)
+
 
 def _greutate(verificare: dict) -> tuple[int, int]:
     """Întâi problemele de fapt și de atribuire, apoi totalul."""
@@ -615,11 +647,30 @@ class Redactie:
         rezultat['probleme'] = [p for p in rezultat['probleme'] if p.get('cere_schimbare', True)]
         return rezultat
 
+    def verifica_titlul(self, articol: dict) -> dict | None:
+        """Corectează titlul în articol, dacă e cazul. Întoarce ce s-a găsit sau None dacă titlul e bun."""
+        if self.cost.ramas() <= 0:
+            return None
+        art = {k: articol[k] for k in ('headline', 'dek', 'paragraphs')}
+        try:
+            rezultat = self._sonnet(ROL_TITLU, f'<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>',
+                                    SCHEMA_TITLU)
+        except Exception as err:  # verificarea e un ajutor: fără ea, titlul merge la redactor ca înainte
+            print(f'verificarea titlului a eșuat: {type(err).__name__}: {err}'[:200])
+            return None
+        if rezultat['ok']:
+            return None
+        initial, nou = articol['headline'], rezultat['titlu'].strip()
+        schimbat = nou != initial and titlu_acceptabil(nou, articol)
+        if schimbat:
+            articol['headline'] = nou
+        return {'initial': initial, 'problema': rezultat['problema'], 'schimbat': schimbat}
+
 
 # ---------------------------------------------------------------- propuneri
 
 def construieste_propunere(element: dict, articol: dict, verificare: dict, cand: datetime,
-                           probleme_ciorna: int = 0) -> dict:
+                           probleme_ciorna: int = 0, titlu: dict | None = None) -> dict:
     luna = cand.strftime('%Y-%m')
     slug = slugifica(articol['slug'])
     if luna[:4] not in slug:
@@ -645,6 +696,7 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'risc': articol['risc'],
             'verificare': verificare,
             'probleme_prima_ciorna': probleme_ciorna,
+            'titlu': titlu,
             'scris': cand.isoformat(),
             'model': MODEL_SCRIERE,
             'persoane_publice': articol.get('persoane_publice') or [],
@@ -701,6 +753,10 @@ def corp_pr(p: dict) -> str:
     corp = '\n\n'.join(a['paragraphs'])
     baza = ', '.join(r.get('surse_de_baza') or []) or (
         'nu am găsit pagina oficială; de întrebat instituția sau de publicat atribuit' if r['tier'] == 'T2' else r['sursa_url'])
+    titlu = ''
+    if t := r.get('titlu'):
+        titlu = (f"\n\n**Titlu {'corectat automat' if t['schimbat'] else 'de revăzut'}:** {t['problema']}"
+                 + (f" Inițial: „{t['initial']}”." if t['schimbat'] else ''))
     ev = p.get('eveniment')
     agenda = ''
     if ev:
@@ -728,7 +784,7 @@ _{a['dek']}_
 {v['motiv']}
 
 Probleme găsite (prima ciornă avea {r.get('probleme_prima_ciorna', 0)}):
-{probleme}
+{probleme}{titlu}
 
 **Sursa de bază:** {baza}
 
@@ -997,7 +1053,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
                 e['motiv'] = verificare['motiv']
                 jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
                 continue
-            propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna)
+            titlu = redactie.verifica_titlul(articol)
+            propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna, titlu)
             if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
                 e['stare'] = 'respins'
                 e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'

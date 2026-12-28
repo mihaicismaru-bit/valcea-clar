@@ -27,11 +27,18 @@ Motto: **Ce se întâmplă. Ce știm. Ce contează.**
 Verifică lista asta înainte de a preda articolul:
 
 1. **Cine spune.** Cauzele, estimările, promisiunile, sumele cerute și acuzațiile au autor în aceeași propoziție: „spune primarul”, „potrivit ISU Vâlcea”. Ce știm doar din presă nu scriem.
-2. **Titlul nu promite mai mult decât sursa.** O declarație rămâne declarație și în titlu („…, spune șeful CJ Vâlcea”). O finanțare cerută nu e una primită. „Aproximativ” și „circa” rămân.
+2. **Titlul nu promite mai mult decât sursa.** O declarație rămâne declarație și în titlu, atribuită instituției („…, potrivit ISU Vâlcea”), nu politicianului (vezi 6a). O finanțare cerută nu e una primită. „Aproximativ” și „circa” rămân.
 3. **Fără note de redacție în text.** Nu scriem „Sursa nu precizează…”, „Articolul se bazează pe…”, „Postarea nu spune…”.
 4. **Anul.** Datele din anul următor au anul: „15 ianuarie 2027”. Datele din anul curent nu îl au.
 5. **Fără detalii care identifică o persoană privată:** vârsta, localitatea sau județul celui cercetat ori rănit. Nu numim voluntari, sponsori sau participanți fără funcție publică.
 6. **Fidelitate la nuanțe.** „Câțiva ani” nu devine „mulți ani”, „ne apropiem de 50” nu devine „aproape 50 vor intra”.
+
+### Ce corectează redactorul la titluri
+
+- **Întinderea:** „unele taxe pentru construcții cresc”, nu „taxele pentru construcții cresc”, dacă textul arată că nu cresc toate.
+- **Fapta exactă:** dacă poliția le-a amintit comercianților o regulă, titlul nu spune că „verifică vânzarea”.
+- **Se înțelege singur:** cine și când, concret. „Pe 26 și 27 decembrie”, nu „în noapte și dimineață”; „CS Vâlcea 1924 joacă…”, nu „derby la Sala Traian”.
+- **Un singur fapt,** cel mai util, în cel mult 90 de caractere.
 
 ## 3. Limbă
 

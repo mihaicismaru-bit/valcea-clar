@@ -198,13 +198,15 @@ class RedactieTests(unittest.TestCase):
         self.assertIn('dublură', coada['a1']['motiv'])
         self.assertFalse(self.propuneri.exists())
 
-    def _secvential(self, triere, raspunsuri):
-        """Client care dă răspunsurile Sonnet în ordine."""
+    def _secvential(self, triere, raspunsuri, titlu=None):
+        """Client care dă răspunsurile Sonnet în ordine; titlu = răspunsul la verificarea titlului."""
         client = ClientFals(triere, None, None)
         coada = iter(raspunsuri)
 
         def create(**kw):
             client.apeluri.append(kw)
+            if kw['system'][1]['text'] == redactie.ROL_TITLU:
+                return _raspuns(titlu or {'ok': True, 'problema': '', 'titlu': ''})
             return _raspuns(next(coada))
         client.beta.messages.create = create
         return client
@@ -237,6 +239,35 @@ class RedactieTests(unittest.TestCase):
         client = self._secvential(self._triere, [ARTICOL, prima, dict(ARTICOL, headline='Altceva'), a_doua])
         redactie.ruleaza(self.stare, fara_pr=True, client=client)
         self.assertEqual(self._propunere()['articol']['headline'], ARTICOL['headline'])
+
+    def test_titlul_gresit_e_corectat_separat(self):
+        nou = 'Horezu: apa se oprește luni, între 9:00 și 14:00, pe unele străzi'
+        client = self._secvential(self._triere, [ARTICOL, VERIFICARE],
+                                  {'ok': False, 'problema': 'nu e tot orașul', 'titlu': nou})
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        p = self._propunere()
+        self.assertEqual(p['articol']['headline'], nou)
+        self.assertEqual(p['redactie']['titlu'],
+                         {'initial': ARTICOL['headline'], 'problema': 'nu e tot orașul', 'schimbat': True})
+        corp = redactie.corp_pr(p)
+        self.assertIn('Titlu corectat automat', corp)
+        self.assertIn(ARTICOL['headline'], corp)
+
+    def test_titlul_cu_cifre_straine_sau_prea_lung_nu_intra(self):
+        for nou in ('Horezu: apa se oprește luni între 9:00 și 18:00', 'Horezu: apa se oprește luni ' + 'x' * 80,
+                    'Horezu rămâne fără apă luni?', ''):
+            articol = dict(ARTICOL)
+            client = self._secvential(self._triere, [], {'ok': False, 'problema': 'p', 'titlu': nou})
+            r = redactie.Redactie(client, redactie.Cost(self.stare)).verifica_titlul(articol)
+            self.assertEqual((articol['headline'], r['schimbat']), (ARTICOL['headline'], False), nou)
+
+    def test_titlul_bun_ramane_si_eroarea_nu_opreste_articolul(self):
+        client = self._secvential(self._triere, [ARTICOL, VERIFICARE])
+        redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        self.assertIsNone(self._propunere()['redactie']['titlu'])
+        r = redactie.Redactie(client, redactie.Cost(self.stare))
+        with patch.object(r, '_sonnet', side_effect=RuntimeError('refuz')):
+            self.assertIsNone(r.verifica_titlul(dict(ARTICOL)))
 
     def test_imaginea_politica_nu_se_scrie(self):
         d = {'e_stire': True, 'din_valcea': True, 'risc': 'politica', 'fapt_divers': False, 'motiv': '', 'prioritate': '2'}
