@@ -1,9 +1,331 @@
 {
-  "updated_local": "2026-12-27T20:09:31+02:00",
+  "updated_local": "2026-12-28T16:17:23+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-autorizatii-construire-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "imobiliare": true,
+      "headline": "Râmnicu Vâlcea: canalizare de 23,9 milioane de lei și un bloc nou pe Ferdinand, autorizate",
+      "dek": "Primăria a emis 163 de autorizații de construire între 4 noiembrie și 23 decembrie. Vezi lucrările mari, ce firme le-au obținut și cât valorează.",
+      "paragraphs": [
+        "Cea mai mare lucrare autorizată la Râmnicu Vâlcea în ultimele șapte săptămâni este extinderea canalizării menajere în Dealul Malului, Goranu, Copăcelu, Căzănești și Râureni-Stolniceni. Autorizația a fost emisă pe 23 noiembrie pentru Municipiul Râmnicu Vâlcea. Lucrările sunt evaluate la 23.930.129 de lei și au o durată de execuție de 36 de luni.",
+        "Pe strada Ferdinand nr. 19, firma Electrovâlcea SRL a primit pe 23 decembrie autorizație pentru un bloc cu trei până la cinci etaje și penthouse. Valoarea înscrisă este de 7.513.270 de lei, iar durata, de 36 de luni. Planul urbanistic zonal a fost aprobat de Consiliul Local pe 27 martie, prin hotărârea nr. 76.",
+        "Termorep SRL poate construi o hală pentru confecții metalice, cu birouri, pe strada Nistor Dumitrescu nr. 11–15. Lucrarea este evaluată la 6.895.822 de lei și are termen de 24 de luni. Alte hale au fost autorizate pentru AS Trans SRL, pe strada Posada nr. 31 (664.720 de lei), și pentru Marna SA, pe strada Râureni nr. 87 (280.000 de lei).",
+        "Pe strada Ostroveni nr. 96, Erioncym SRL a primit autorizație pentru modificări la două blocuri aflate în execuție, în valoare de 1.494.510 lei. Pe Calea lui Traian nr. 121, Texinova Consulting SRL poate amenaja terenuri de padel și o terasă, construcții provizorii. Retail Select SRL a primit autorizație pentru modificări la modernizarea unei clădiri de pe bulevardul Dem Rădulescu nr. 2–14.",
+        "Apavil extinde canalizarea pe strada Gheorghe Olănescu, o lucrare de 855.000 de lei. Pe strada Cetății va fi reabilitată rețeaua de gaze. Pe strada Depozitelor nr. 6 sunt autorizate stații de încărcare pentru mașini electrice, pentru PPC Blue Romania.",
+        "Autorizațiile emise pe 3 noiembrie, prezentate într-un articol anterior, aveau și ele beneficiari firme. Blocul și locuințele cuplate de pe Intrarea Busuiocului nr. 4A sunt autorizate pentru Iancris Imobiliare SRL, la 20.716.410 lei. Cele opt locuințe cuplate de pe strada Căminului nr. 25 sunt autorizate pentru Emar Grup SRL, la 7.599.438 de lei.",
+        "Din cele 163 de autorizații, 73 privesc construcții și modificări la clădiri, iar 76, rețele și branșamente. Alte nouă sunt pentru avarii la gaze și cinci pentru firme luminoase și panouri. Nouă autorizații sunt pentru case noi, iar în 22 de cazuri registrul menționează intrarea în legalitate a unor lucrări.",
+        "Numele firmelor și sumele sunt cele scrise în autorizații. Persoanele care își construiesc o casă nu sunt numite. Emiterea autorizației nu înseamnă că lucrarea a început."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Râmnicu Vâlcea — registrul autorizațiilor de construire, anul 2026 (verificat la 28 decembrie)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 891 (canalizare)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/836614E9E743FAA8C2258EB40032A2B4?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 985 (strada Ferdinand nr. 19)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/3D5DA6841E0F603BC2258ECA004089D5?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 897 (hală, strada Nistor Dumitrescu)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/42A8ED97F3947A1FC2258EB20037F4E3?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 949 (hală, strada Posada)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/48C8FAA1B1369759C2258EBB003D5960?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 898 (hală, strada Râureni)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/6237A9F41706A254C2258EAE002B7A26?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 840 (strada Ostroveni nr. 96)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/4B4F8F95C2DCBD39C2258E9C003D9C45?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 865 (terenuri de padel)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/20EAC64923C27C65C2258EAA0030D38C?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 916 (bulevardul Dem Rădulescu)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/70FB4299DD1EF07DC2258EBB002B7499?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 956 (canalizare, strada Gheorghe Olănescu)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/12CA2C3C4E6B8B3CC2258EB900282070?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 881 (gaze, strada Cetății)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/211C15247D0F6474C2258EAE002F48F9?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 920 (stații de încărcare)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/3A4DB0B31839FED1C2258EB900293DBD?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 824 (Intrarea Busuiocului)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/0F076A1399AA581CC2258EA30049E17D?OpenDocument",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Râmnicu Vâlcea — autorizația 815 (strada Căminului)",
+          "url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal/EDD2EE1F89CE9885C2258E9900330B1B?OpenDocument",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-autorizatii-construire-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "foto": {
+        "fisier": "editorial/foto/primaria-rmv-2026-08.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "",
+        "legenda": "Primăria Râmnicu Vâlcea, care a emis autorizațiile. Imagine din august 2026"
+      },
+      "priority": 2000144,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-autorizatii-construire-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T16:17:23+02:00",
+      "image_caption": "Primăria Râmnicu Vâlcea, care a emis autorizațiile. Imagine din august 2026",
+      "image_origin_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_fetch_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_source_url": "https://dm.primariavl.ro/dm/urbanism.nsf/autorizatieconstructieportal?OpenView&Count=50&restricttocategory=2026",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "ramnicu-valcea-autorizatii-construire-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "calimanesti-incendiu-casa-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Călimănești: o casă de aproximativ 50 de metri pătrați a ars, fără victime",
+      "dek": "Pompierii militari au stins incendiul, anunțat de ISU Vâlcea sâmbătă, 26 decembrie. Casa ardea generalizat la sosirea echipajelor. Nu au fost victime.",
+      "paragraphs": [
+        "Pompierii militari vâlceni au intervenit pentru stingerea unui incendiu izbucnit la o casă din localitatea Călimănești, a anunțat ISU Vâlcea sâmbătă, 26 decembrie.",
+        "La locul evenimentului au ajuns forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu două autospeciale de stingere cu apă și spumă. A fost anunțat și Serviciul Voluntar pentru Situații de Urgență din localitate.",
+        "Echipajele au constatat că arde generalizat o casă de locuit, cu suprafața de aproximativ 50 de metri pătrați. Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite. Nu au fost victime."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — știri locale: „Incendiu izbucnit la o casă din localitatea Călimănești”",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-casa-din-localitatea-calimanesti-912",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-calimanesti-incendiu-casa-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000143,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/calimanesti-incendiu-casa-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T16:00:16+02:00",
+      "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
+      "image_origin_url": "https://isuvl.igsu.ro/./resources/506c7282-3e77-43ec-8603-6d1a32efa2ef.jpeg",
+      "image_fetch_url": "https://isuvl.igsu.ro/./resources/506c7282-3e77-43ec-8603-6d1a32efa2ef.jpeg",
+      "image_source_url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-casa-din-localitatea-calimanesti-912",
+      "image_credit": "ISU Vâlcea",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "calimanesti-incendiu-casa-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Râmnicu Vâlcea: incendiu la un autoturism pe strada Frunzișului, fără victime",
+      "dek": "Pompierii au stins luni, 28 decembrie, un incendiu la compartimentul motor al unui autoturism. Potrivit ISU Vâlcea, nu au fost victime.",
+      "paragraphs": [
+        "Pompierii militari au fost solicitați luni, 28 decembrie, pentru un incendiu izbucnit la un autoturism în Râmnicu Vâlcea, pe strada Frunzișului.",
+        "Potrivit ISU Vâlcea, la fața locului au intervenit forțe ale Detașamentului de Pompieri Râmnicu Vâlcea, cu o autospecială de stingere cu apă și spumă. Echipajele au constatat că focul se manifesta la compartimentul motor al mașinii.",
+        "Incendiul a fost localizat în scurt timp de la sosirea pompierilor și lichidat, în limitele găsite. Nu au fost victime, potrivit ISU Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "ISU Vâlcea — Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea",
+          "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-913",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000142,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T15:59:09+02:00",
+      "image_caption": "Foto de context: Căsuțele de Crăciun și Winmarkt, centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/piata-casute-craciun-winmarkt-2026-12.jpg",
+      "image_fetch_url": "editorial/foto/piata-casute-craciun-winmarkt-2026-12.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie",
+      "dek": "Spectacolul de Revelion 2027 începe joi, 31 decembrie, la 21:30, cu intrare liberă. Focul de artificii e la miezul nopții, anunță Primăria Râmnicu Vâlcea.",
+      "paragraphs": [
+        "Primăria Râmnicu Vâlcea anunță un spectacol de Revelion în Scuarul Mircea cel Bătrân, joi, 31 decembrie, de la 21:30. Accesul la toate evenimentele din cadrul spectacolului Revelion 2027 este gratuit.",
+        "Programul începe cu DJ Tudor, la 21:30. De la 22:30 urmează un recital Cristina Ene, iar de la 23:30 un concert Lora.",
+        "Lora rămâne pe scenă la miezul nopții dintre ani, când va fi un foc de artificii, potrivit tradiției locale. Ea va cânta și în prima jumătate de oră din noul an, apoi continuă DJ Tudor.",
+        "Patinoarul din Târgul „Decembrie Magic” are program normal de funcționare vineri, 1 ianuarie 2027, și în tot primul weekend al anului, între 10:00 și 22:00, potrivit Primăriei Râmnicu Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Municipiului Râmnicu Vâlcea — postarea de pe Instagram din 28 decembrie",
+          "url": "https://www.instagram.com/p/Dhe_bykqHJn/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026.jpg",
+      "editorial_product": "WEEKEND CLAR",
+      "priority": 2000141,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T11:59:07+02:00",
+      "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_fetch_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
+      "section": "LOCURI DE MUNCĂ",
+      "headline": "15 locuri de muncă la stat, în Vâlcea: la trei dintre ele ajunge școala generală",
+      "dek": "Spitalul Județean are nouă posturi permanente cu dosare deschise, iar Drăgășani, Bărbătești, Pesceana și Popești încă șase. Primul termen este 11 ianuarie 2027.",
+      "paragraphs": [
+        "Cincisprezece posturi permanente din instituții publice din Vâlcea primesc dosare în ianuarie 2027, potrivit anunțurilor de pe posturi.gov.ro consultate pe 28 decembrie 2026. Lista de mai jos este o selecție; pe portal sunt și alte anunțuri din județ.",
+        "Spitalul Județean de Urgență Vâlcea caută doi îngrijitori de curățenie și un muncitor necalificat. Condiția de studii este școala generală. Dosarele se depun până pe 15 ianuarie pentru îngrijitori și până pe 12 ianuarie pentru muncitor.",
+        "Tot la Spitalul Județean sunt libere trei posturi de fochist, unul de electrician, unul de tâmplar și unul de bucătar, la Călimănești. Se cere certificat de calificare, iar la fochiști și autorizație ISCIR valabilă. Termenul este 12 ianuarie.",
+        "Dosarele pentru spital se depun la serviciul RUJC, de luni până vineri, între 10:00 și 14:00. Telefon: 0350 405 951, interior 4038.",
+        "Spitalul Municipal „Costache Nicolescu” din Drăgășani are trei posturi de asistent medical de radiologie, dintre care două pentru debutanți. Dosarele se primesc până pe 13 ianuarie, în zilele lucrătoare, între 9:00 și 15:00. Telefon: 0372 893 135.",
+        "Primăria Pesceana caută un educator, fără vechime, cu dosare până pe 11 ianuarie. Primăria Popești are un post de bibliotecar cu studii superioare, până pe 12 ianuarie, ora 16:00. La Bărbătești, postul de asistent medical debutant are termen 14 ianuarie, ora 12:00.",
+        "Actele cerute și datele probelor sunt în fiecare anunț. Verificați anunțul înainte să depuneți dosarul, pentru că termenele se pot modifica."
+      ],
+      "sources": [
+        {
+          "name": "Spitalul Județean de Urgență Vâlcea — 2 posturi de îngrijitor curățenie (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/2-posturi-ingrijitor-curatenie/",
+          "tier": "T1"
+        },
+        {
+          "name": "Spitalul Județean — muncitor necalificat (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/un-post-muncitor-necalificat/",
+          "tier": "T1"
+        },
+        {
+          "name": "Spitalul Județean — 3 posturi de fochist (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/3-posturi-fochist/",
+          "tier": "T1"
+        },
+        {
+          "name": "Spitalul Județean — electrician (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/electrician-27/",
+          "tier": "T1"
+        },
+        {
+          "name": "Spitalul Județean — tâmplar (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/un-post-tamplar/",
+          "tier": "T1"
+        },
+        {
+          "name": "Spitalul Județean — bucătar (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/un-post-bucatar/",
+          "tier": "T1"
+        },
+        {
+          "name": "Spitalul Municipal Drăgășani — asistenți medicali radiologie (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/asistent-medical-radiologie-6/",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Bărbătești — asistent medical generalist (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/asistent-medical-generalist-114/",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Pesceana — educator (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/educator-22/",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Popești — bibliotecar (posturi.gov.ro)",
+          "url": "https://posturi.gov.ro/joburi/bibliotecar-studii-superioare-personal-contractual-gradul-profesional-debutant/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-locuri-de-munca-stat-dosare-ianuarie-2027.jpg",
+      "editorial_product": "CE URMEAZĂ",
+      "priority": 2000140,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-locuri-de-munca-stat-dosare-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T09:24:46+02:00",
+      "image_caption": "Foto de context: Bărbătești, 2019; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Barbatesti%202019%20%282%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Barbatesti%202019%20%282%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Barbatesti_2019_(2).jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-scm-handbal-european-league-program-2027",
       "section": "SPORT",
@@ -293,9 +615,9 @@
       "priority": 2000131,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-26T15:58:11+02:00",
       "image_cautat": "2026-12-26"
     },
@@ -320,9 +642,9 @@
       "priority": 2000130,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-26T10:33:22+02:00",
       "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
@@ -367,9 +689,9 @@
       "priority": 2000129,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/vrancea-11-cutremure-craciun-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-26T10:27:47+02:00"
     },
     {
@@ -395,9 +717,9 @@
       "priority": 2000128,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-pompieri-misiune-serbia-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T16:00:31+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/c8d6f62e-8050-4265-acdc-bb12642cb58e.jpeg",
@@ -434,9 +756,9 @@
       "priority": 2000127,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T16:00:31+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/6b02bca6-c93f-45d1-9659-2c0645bf7cef.png",
@@ -5393,20 +5715,25 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-autorizatii-construire-decembrie-2026",
+    "calimanesti-incendiu-casa-decembrie-2026",
+    "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
+    "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+    "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
     "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
     "ocnele-mari-winter-run-buridava-februarie-2027",
     "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
-    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
+    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026"
+  ],
+  "archive_story_ids": [
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
     "valcea-pompieri-misiune-serbia-decembrie-2026",
-    "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026"
-  ],
-  "archive_story_ids": [
+    "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
     "barbatesti-concurs-asistent-medical-decembrie-2026",
     "valcea-urare-craciun-fericit-decembrie-2026",
     "valcea-retea-scolara-invatamant-special-2027-2028-decembrie-2026",

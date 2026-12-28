@@ -3,10 +3,12 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import buffer  # noqa: E402
 import reels  # noqa: E402
 import social  # noqa: E402
 import vocile  # noqa: E402
@@ -46,6 +48,48 @@ class TestVocile(unittest.TestCase):
             cale.write_text(json.dumps({**clip, 'control': control}), encoding='utf-8')
             with self.assertRaisesRegex(SystemExit, 'subtitrari'):
                 vocile.citeste_clip('x')
+
+    def tiktok(self, creeaza, **campuri):
+        self.clip()
+        cale = self.dir / 'x.json'
+        clip = json.loads(cale.read_text(encoding='utf-8'))
+        cale.write_text(json.dumps({**clip, 'tiktok': 'Text. Personaj AI', **campuri}), encoding='utf-8')
+        with mock.patch.multiple(buffer, canal=mock.Mock(return_value=('O', 'C')), incarca=mock.Mock(return_value='V'),
+                                 creeaza=creeaza):
+            cod = vocile.publica_tiktok('x', self.stare, 'k', datetime(2027, 1, 5, 10, tzinfo=timezone.utc))
+        return cod, json.loads((self.stare / 'vocile.json').read_text(encoding='utf-8'))['x']
+
+    def test_tiktok_programat_cu_eticheta_ai_si_o_singura_data(self):
+        creeaza = mock.Mock(return_value='b1')
+        for _ in range(2):
+            cod, ev = self.tiktok(creeaza, tiktok_la='2027-01-05T19:00:00+02:00')
+            self.assertEqual((cod, ev['tiktok']), (0, 'b1'))
+        creeaza.assert_called_once()
+        date = creeaza.call_args.args[1]
+        self.assertEqual((date['mode'], date['dueAt']), ('customScheduled', '2027-01-05T17:00:00.000Z'))
+        self.assertTrue(date['metadata']['tiktok']['isAiGenerated'])
+
+    def test_tiktok_refuzat_se_reia_neclar_nu(self):
+        cod, ev = self.tiktok(mock.Mock(side_effect=buffer.Refuzat('coadă plină')))
+        self.assertEqual((cod, ev.get('tiktok')), (1, None))
+        self.tiktok(mock.Mock(side_effect=buffer.Neclar('fără răspuns')))
+        din_nou = mock.Mock()
+        cod, ev = self.tiktok(din_nou)
+        din_nou.assert_not_called()
+        self.assertIn('neclar', ev['tiktok'])
+
+    def test_tiktok_doar_contul_nostru(self):
+        canale = [{'id': '1', 'name': 'altcont', 'service': 'tiktok', 'isDisconnected': False},
+                  {'id': '2', 'name': 'valceaclar', 'service': 'facebook', 'isDisconnected': False}]
+        cere = lambda _k, q, _v=None: ({'account': {'organizations': [{'id': 'O'}]}} if 'account' in q else {'channels': canale})
+        with self.assertRaises(buffer.Refuzat):
+            buffer.canal('k', cere)
+        canale.append({'id': '3', 'name': '@valceaclar', 'service': 'tiktok', 'isDisconnected': False})
+        self.assertEqual(buffer.canal('k', cere), ('O', '3'))
+
+    def test_fara_text_tiktok_nu_cere_cheia(self):
+        self.clip()
+        self.assertEqual(vocile.publica_tiktok('x', self.stare, ''), 0)
 
     def test_publica_o_singura_data(self):
         self.clip()

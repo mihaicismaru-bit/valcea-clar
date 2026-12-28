@@ -13,6 +13,7 @@ Pentru fiecare rulare:
      oficial, care intră în coadă pe cont propriu (vezi asteapta_oficial);
   3. verificare (Claude Sonnet 5.5, alt prompt): compară articolul cu sursa. Dacă găsește
      probleme, redactorul automat le corectează o dată și articolul e verificat din nou;
+     titlul e apoi verificat separat, față de textul articolului, și rescris dacă promite altceva;
   4. propunere: editorial/propuneri/<id>.json, pe o ramură proprie, cu un pull request.
      Merge = publicat (scripts/integreaza.py îl mută în content/articles.json).
 
@@ -72,6 +73,9 @@ SECTIUNI = ['UTIL', 'ADMINISTRAȚIE', 'URGENȚE', 'SIGURANȚĂ', 'MOBILITATE', '
             'SPORT', 'LOCURI DE MUNCĂ', 'ECONOMIE', 'MEDIU', 'SĂNĂTATE', 'BANI PUBLICI', 'COMUNITATE',
             'ENERGIE', 'EDUCAȚIE']
 PRODUSE = ['PE SCURT', 'VÂLCEA AZI', 'CE URMEAZĂ', 'WEEKEND CLAR']
+# Știrile imobiliare stau pe pagina „Imobiliare”. În fluxul principal intră doar cu unul din motivele de mai jos.
+SECTIUNE_IMOBILIARE = 'IMOBILIARE'
+RELEVANTE = ['niciuna', 'multi_oameni', 'lucrare_mare', 'bani_publici', 'termen_sau_cost']
 RISCURI = ['serviciu', 'persoane', 'politica', 'sanatate', 'altul']
 
 
@@ -151,6 +155,8 @@ SCHEMA_ARTICOL = {
             },
         },
         'risc': {'type': 'string', 'enum': RISCURI},
+        'imobiliare': {'type': 'boolean'},
+        'relevanta': {'type': 'string', 'enum': RELEVANTE},
         'facebook': {'type': 'string'},
         'instagram': {'type': 'string'},
         'eveniment': SCHEMA_EVENIMENT,
@@ -169,7 +175,7 @@ SCHEMA_ARTICOL = {
         },
     },
     'required': ['publica', 'motiv_nepublicare', 'slug', 'section', 'editorial_product', 'headline', 'dek',
-                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram', 'eveniment', 'persoane_publice'],
+                 'paragraphs', 'sources', 'risc', 'imobiliare', 'relevanta', 'facebook', 'instagram', 'eveniment', 'persoane_publice'],
     'additionalProperties': False,
 }
 
@@ -194,6 +200,18 @@ SCHEMA_VERIFICARE = {
     'required': ['ok', 'probleme', 'recomandare', 'motiv'],
     'additionalProperties': False,
 }
+
+SCHEMA_TITLU = {
+    'type': 'object',
+    'properties': {
+        'ok': {'type': 'boolean'},
+        'problema': {'type': 'string'},
+        'titlu': {'type': 'string'},
+    },
+    'required': ['ok', 'problema', 'titlu'],
+    'additionalProperties': False,
+}
+MAX_TITLU = 90
 
 
 # ---------------------------------------------------------------- utilitare
@@ -444,6 +462,9 @@ ROL_SCRIERE = (
     'facebook: 1–3 propoziții și nimic altceva (linkul se adaugă automat). Prima propoziție spune în cel mult 120 de '
     'caractere ce se schimbă pentru cititor, cu locul și cifra sau termenul din sursă; nu copia primul paragraf. '
     'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale. '
+    'imobiliare: true dacă subiectul e o clădire, un teren, o locuință, prețuri sau vânzări de proprietăți ori autorizații de '
+    'construire; false pentru rest, inclusiv impozite și incendii. relevanta: contează doar la imobiliare; testul din secțiunea 4b '
+    'a ghidului. Dacă nu trece clar niciun criteriu, pune niciuna. Dacă imobiliare=false, pune niciuna. '
     'persoane_publice: oamenii cu funcție publică din Vâlcea numiți în sursă (aleși, prefect, subprefect, '
     'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
     'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
@@ -452,6 +473,8 @@ ROL_SCRIERE = (
     'Dacă nu ai o SURSĂ DE BAZĂ și tot articolul s-ar sprijini pe ce spune un politician despre proiectele sau meritele lui, '
     'pune publica=false; excepție: un lucru pe care cititorii trebuie să îl știe sau să îl facă acum. '
     'Declarațiile politicienilor se scriu atribuit („X a declarat”, „X a scris pe Facebook”), nu ca fapte. '
+    'O sursă care începe cu ALERTĂ OFICIALĂ (avertizare meteo pentru județ, cutremur din România) e știre și se scrie scurt: '
+    'ce, unde, de când până când, cine anunță. Nu adăuga sfaturi, pagube sau cauze care nu sunt în ea. '
     'Dacă sursa e o postare de pe Instagram, tot ce spune ea e afirmația titularului și se atribuie („a scris pe Instagram”). '
     'O postare de imagine (urări, felicitări, poze de la eveniment fără informație nouă) nu e știre: publica=false. '
     'eveniment: pentru agenda „Unde ieșim”. exista=true doar dacă articolul anunță un eveniment public viitor '
@@ -474,6 +497,29 @@ ROL_VERIFICARE = (
     'ok=true doar dacă nu există nicio problemă. recomandare: publica (fără probleme și risc de tip serviciu), '
     'redactor (probleme mici sau subiect sensibil), respinge (greșeli de fond sau nu e știre).'
 )
+
+ROL_TITLU = (
+    'Ești editorul de titluri al VÂLCEA CLAR. Primești un articol deja verificat și judeci numai titlul lui, față de '
+    'text. Cele mai multe titluri sunt bune: ok=true și problema, titlu "". ok=false doar pentru una dintre greșelile astea: '
+    '1. spune ceva ce textul nu spune sau contrazice (altă faptă, altă cifră, o promisiune dată ca fapt); '
+    '2. ascunde o limită care îi schimbă înțelesul: doar unele, doar propus, doar cerut; '
+    '3. un cititor nu înțelege din titlu despre cine sau despre ce e vorba, ori când, dacă momentul e scris vag („în noapte”); '
+    '4. are în titlu un politician sau citează presa; '
+    f'5. depășește {MAX_TITLU} de caractere. '
+    'Nu sunt greșeli: lipsa sumei, a zilei, a instituției care a decis sau a altui detaliu aflat în text; faptul că pornește '
+    'de la un act administrativ; o formulare mai puțin atrăgătoare; un fapt necontestat fără atribuire. '
+    'Dacă ok=false, problema spune greșeala într-o propoziție, iar titlu e varianta corectată: '
+    'scurtă, de 50–80 de caractere, cu locul și faptul principal, schimbând numai ce cere greșeala. '
+    'Folosește doar informații și cifre scrise ca atare în text, fără calcule. Păstrează stadiul: ce e aprobat sau propus '
+    'nu devine lucru făcut ori sigur.'
+)
+
+
+def titlu_acceptabil(titlu: str, articol: dict) -> bool:
+    """Un titlu rescris intră numai dacă respectă lungimea și nu aduce cifre care nu sunt în articol."""
+    cifre = lambda text: set(re.findall(r'\d+(?:[.,:]\d+)*', text))
+    text = ' '.join([articol['headline'], articol['dek'], *articol['paragraphs']])
+    return 20 <= len(titlu) <= MAX_TITLU and not re.search(r'[!?]', titlu) and cifre(titlu) <= cifre(text)
 
 
 def _greutate(verificare: dict) -> tuple[int, int]:
@@ -613,11 +659,35 @@ class Redactie:
         rezultat['probleme'] = [p for p in rezultat['probleme'] if p.get('cere_schimbare', True)]
         return rezultat
 
+    def verifica_titlul(self, articol: dict) -> dict | None:
+        """Corectează titlul în articol, dacă e cazul. Întoarce ce s-a găsit sau None dacă titlul e bun."""
+        if self.cost.ramas() <= 0:
+            return None
+        art = {k: articol[k] for k in ('headline', 'dek', 'paragraphs')}
+        continut = (f'<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>\n\n'
+                    f'Titlul (headline) are {len(articol["headline"].strip())} de caractere.')
+        try:
+            rezultat = self._sonnet(ROL_TITLU, continut, SCHEMA_TITLU)
+        except Exception as err:  # verificarea e un ajutor: fără ea, titlul merge la redactor ca înainte
+            print(f'verificarea titlului a eșuat: {type(err).__name__}: {err}'[:200])
+            return None
+        if rezultat['ok']:
+            return None
+        initial, nou = articol['headline'], rezultat['titlu'].strip()
+        schimbat = nou != initial and titlu_acceptabil(nou, articol)
+        if schimbat:
+            articol['headline'] = nou
+        return {'initial': initial, 'propus': nou, 'problema': rezultat['problema'], 'schimbat': schimbat}
+
 
 # ---------------------------------------------------------------- propuneri
 
+def doar_la_imobiliare(articol: dict) -> bool:
+    return bool(articol.get('imobiliare')) and articol.get('relevanta', 'niciuna') == 'niciuna'
+
+
 def construieste_propunere(element: dict, articol: dict, verificare: dict, cand: datetime,
-                           probleme_ciorna: int = 0) -> dict:
+                           probleme_ciorna: int = 0, titlu: dict | None = None) -> dict:
     luna = cand.strftime('%Y-%m')
     slug = slugifica(articol['slug'])
     if luna[:4] not in slug:
@@ -625,7 +695,8 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
     return {
         'articol': {
             'id': slug,
-            'section': articol['section'],
+            'section': SECTIUNE_IMOBILIARE if doar_la_imobiliare(articol) else articol['section'],
+            **({'imobiliare': True} if articol.get('imobiliare') else {}),
             'headline': articol['headline'].strip(),
             'dek': articol['dek'].strip(),
             'paragraphs': [p.strip() for p in articol['paragraphs'] if p.strip()],
@@ -643,8 +714,10 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'risc': articol['risc'],
             'verificare': verificare,
             'probleme_prima_ciorna': probleme_ciorna,
+            'titlu': titlu,
             'scris': cand.isoformat(),
             'model': MODEL_SCRIERE,
+            'relevanta': articol.get('relevanta', '') if articol.get('imobiliare') else '',
             'persoane_publice': articol.get('persoane_publice') or [],
             'surse_de_baza': element.get('baza_citita') or [],
         },
@@ -699,12 +772,20 @@ def corp_pr(p: dict) -> str:
     corp = '\n\n'.join(a['paragraphs'])
     baza = ', '.join(r.get('surse_de_baza') or []) or (
         'nu am găsit pagina oficială; de întrebat instituția sau de publicat atribuit' if r['tier'] == 'T2' else r['sursa_url'])
+    titlu = ''
+    if t := r.get('titlu'):
+        titlu = (f"\n\n**Titlu {'corectat automat' if t['schimbat'] else 'de revăzut'}:** {t['problema']}"
+                 + (f" Inițial: „{t['initial']}”." if t['schimbat'] else f" Variantă neaplicată: „{t['propus']}”."))
     ev = p.get('eveniment')
     agenda = ''
     if ev:
         detalii = ' · '.join(x for x in [ev.get('data'), ev.get('ora'), ev.get('loc'), ev.get('localitate'),
                                          ev.get('pret')] if x)
         agenda = f"\n\n**Intră în „Unde ieșim”:** {ev.get('categorie')} — {ev.get('titlu')} ({detalii})"
+    if a.get('imobiliare'):
+        agenda += ('\n\n**Apare doar la Imobiliare**, nu pe prima pagină și nici pe rețele: nu trece testul de relevanță.'
+                   if a['section'] == SECTIUNE_IMOBILIARE else
+                   f"\n\n**Imobiliare, intră și în fluxul principal:** {r.get('relevanta')}")
     foto = a.get('foto')
     poza = (f"\n\n**Foto:** `{foto['fisier']}`, credit {foto['credit']}. De verificat înainte de merge: fără copii "
             'recognoscibili, fără afiș electoral sau poză de promovare a titularului. Dacă e afiș sau grafică, nu '
@@ -726,7 +807,7 @@ _{a['dek']}_
 {v['motiv']}
 
 Probleme găsite (prima ciornă avea {r.get('probleme_prima_ciorna', 0)}):
-{probleme}
+{probleme}{titlu}
 
 **Sursa de bază:** {baza}
 
@@ -880,7 +961,12 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
     return text
 
 
-def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
+def e_urgent(e: dict, surse_alerta: set[str]) -> bool:
+    """Pentru rularea din oră în oră: alertele citite din pagină și știrile de prioritate 1 din sursele de urgență."""
+    return bool(e.get('alerta')) or (e.get('sursa') in surse_alerta and (e.get('triere') or {}).get('prioritate') == '1')
+
+
+def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) -> int:
     if PAUZA.exists():
         print('Fluxul e pe pauză (sync/pauza există). Nu fac nimic.')
         return 0
@@ -890,29 +976,41 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     if cost.ramas() <= 0:
         print(f'Plafonul lunar de {LIMITA_LUNARA_USD} $ e atins ({cost.luna_curenta:.2f} $). Nu apelez modelele.')
         return 0
+    cand = acum_utc()
+    jurnal = []
+    surse = citeste_json(SURSE, {}).get('sources', [])
+    surse_alerta = {s['id'] for s in surse if s.get('alerta')}
+
+    # o avertizare care a trecut sau un cutremur de ieri nu mai e alertă
+    for e in coada:
+        if e.get('stare') in ('nou', 'de_scris') and e.get('expira') and datetime.fromisoformat(e['expira']) <= cand:
+            e['stare'] = 'expirat'
+
+    if doar_alerte and not any(e.get('stare') == 'nou' and e.get('sursa') in surse_alerta
+                               or e.get('stare') == 'de_scris' and e_urgent(e, surse_alerta) for e in coada):
+        print('Nicio alertă nouă. Nu apelez modelele.')
+        scrie_json(coada_path, coada)
+        return 0
     if client is None:
         import anthropic
         client = anthropic.Anthropic()
     redactie = Redactie(client, cost)
-    cand = acum_utc()
-    jurnal = []
-
-    surse = citeste_json(SURSE, {}).get('sources', [])
     publicate = urluri_publicate()
 
     # 0. știri proaspete găsite la căutare, din orice site, nu doar din surse.json
-    try:
-        cunoscute = {_norm_url(e.get('url')) for e in coada} | publicate
-        cunoscute.update(_norm_url(u) for lista in citeste_json(stare / 'vazute.json', {}).values() for u in lista)
-        gasite = cautare.descopera(client, cost, surse, cunoscute, cand, _norm_url)
-        coada.extend(gasite)
-        jurnal.append(f'căutare: {len(gasite)} piste noi')
-    except Exception as err:  # fără căutare, redacția merge pe ce a adus colectorul
-        jurnal.append(f'căutarea de piste a eșuat: {type(err).__name__}: {err}'[:200])
+    if not doar_alerte:
+        try:
+            cunoscute = {_norm_url(e.get('url')) for e in coada} | publicate
+            cunoscute.update(_norm_url(u) for lista in citeste_json(stare / 'vazute.json', {}).values() for u in lista)
+            gasite = cautare.descopera(client, cost, surse, cunoscute, cand, _norm_url)
+            coada.extend(gasite)
+            jurnal.append(f'căutare: {len(gasite)} piste noi')
+        except Exception as err:  # fără căutare, redacția merge pe ce a adus colectorul
+            jurnal.append(f'căutarea de piste a eșuat: {type(err).__name__}: {err}'[:200])
 
     # ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
     for e in coada:
-        if e.get('stare') in ('nou', 'de_scris') and _norm_url(e.get('url')) in publicate:
+        if e.get('stare') in ('nou', 'de_scris') and not (e.get('alerta') or e.get('periodic')) and _norm_url(e.get('url')) in publicate:
             e['stare'] = 'deja_publicat'
 
     # subiectele propuse în ultimele 3 zile contează ca acoperite, chiar dacă PR-ul nu are încă merge
@@ -936,7 +1034,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
             e.update(stare='de_scris', reluat_scanat=True)
 
     # 1. triere
-    noi = [e for e in coada if e.get('stare') == 'nou'][:MAX_TRIERE_PE_RULARE]
+    noi = [e for e in coada if e.get('stare') == 'nou'
+           and (not doar_alerte or e.get('sursa') in surse_alerta)][:MAX_TRIERE_PE_RULARE]
     if noi:
         decizii = redactie.trieaza(noi)
         for e in noi:
@@ -954,7 +1053,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
     print(f'Triere: {len(noi)} elemente noi, {sum(e.get("stare") == "de_scris" for e in noi)} de scris.')
 
     # 2-4. scriere, verificare, propunere
-    de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'),
+    de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'
+                       and (not doar_alerte or e_urgent(e, surse_alerta))),
                       key=lambda e: (e['triere']['prioritate'], e['tier'], e['gasit']))
     scrise = 0
     for e in de_scris:
@@ -963,7 +1063,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
         try:
             text = text_de_lucru(redactie, surse, e, data_de_azi(cand),
                                  cautare.documente_oficiale(coada))
-            if len(text) < 200:
+            if len(text) < 200 and not e.get('alerta'):
                 raise RuntimeError(f'sursa are prea puțin text ({len(text)} caractere)')
             articol, verificare, probleme_ciorna = redactie.scrie_verificat(e, text, data_de_azi(cand))
             if not articol['publica']:
@@ -976,7 +1076,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None) -> int:
                 e['motiv'] = verificare['motiv']
                 jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
                 continue
-            propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna)
+            titlu = redactie.verifica_titlul(articol)
+            propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna, titlu)
             if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
                 e['stare'] = 'respins'
                 e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'
@@ -1023,8 +1124,9 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--stare', type=Path, required=True)
     ap.add_argument('--fara-pr', action='store_true', help='scrie propunerile local, fără git și pull request')
+    ap.add_argument('--alerte', action='store_true', help='doar alertele și știrile urgente din sursele de urgență')
     args = ap.parse_args(argv)
-    return ruleaza(args.stare, args.fara_pr)
+    return ruleaza(args.stare, args.fara_pr, doar_alerte=args.alerte)
 
 
 if __name__ == '__main__':

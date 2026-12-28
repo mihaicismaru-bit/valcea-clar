@@ -8,6 +8,9 @@ control: lista CONTROL de mai jos, bifată cu true după vizionarea clipului fin
 singură dată: evidența e în stare/vocile.json pe ramura redactie-stare. Fără
 comentariu cu link (clipul nu are articol). Respectă sync/pauza.
 
+Opțional, "tiktok" (textul) trimite clipul și pe TikTok, prin Buffer, imediat sau la ora din
+"tiktok_la" (ISO, cu fus orar). Un clip programat deja de mână în TikTok nu primește câmpul.
+
 Opțional, "instagram_coautori": ["raeilinca"] face o singură postare comună cu contul
 personajului. Clipul nu se mai urcă separat acolo: Instagram recomandă doar unul din
 două clipuri identice. Invitația se acceptă din contul personajului.
@@ -17,11 +20,13 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import buffer  # noqa: E402
 import reels  # noqa: E402
 import social  # noqa: E402
 
@@ -41,9 +46,13 @@ def citeste_clip(clip_id: str) -> tuple[dict, bytes]:
     if not cale.exists():
         raise SystemExit(f'Nu există editorial/vocile/{clip_id}.json')
     clip = json.loads(cale.read_text(encoding='utf-8'))
-    for camp in ('facebook', 'instagram'):
+    for camp in ('facebook', 'instagram') + (('tiktok',) if 'tiktok' in clip else ()):
         if ETICHETA_AI not in clip.get(camp, '').lower():
             raise SystemExit(f'Textul {camp} trebuie să spună că e un personaj AI.')
+    if len(re.findall(r'#\w+', clip.get('tiktok', ''))) > 5 or len(clip.get('tiktok', '')) > 2200:
+        raise SystemExit('TikTok primește cel mult 5 hashtaguri și 2200 de caractere.')
+    if clip.get('tiktok_la') and datetime.fromisoformat(clip['tiktok_la']).tzinfo is None:
+        raise SystemExit('tiktok_la are nevoie de fus orar, de exemplu 2027-01-05T19:00:00+02:00.')
     control = clip.get('control') or {}
     if control != 'dinainte de listă':
         lipsa = [f'{k} ({v})' for k, v in CONTROL.items() if control.get(k) is not True]
@@ -84,6 +93,18 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
     return cod
 
 
+def publica_tiktok(clip_id: str, stare: Path, cheie: str, acum: datetime | None = None) -> int:
+    clip, _ = citeste_clip(clip_id)
+    if 'tiktok' not in clip:
+        return 0
+    cale_ev = stare / 'vocile.json'
+    evidenta = social.citeste_json(cale_ev, {})
+    e = evidenta.setdefault(clip_id, {})
+    la = datetime.fromisoformat(clip['tiktok_la']) if clip.get('tiktok_la') else None
+    salveaza = lambda: cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    return 0 if buffer.publica(cheie, VOCILE / clip['video'], clip['tiktok'], e, salveaza, la, acum=acum) else 1
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--id', required=True)
@@ -96,7 +117,9 @@ def main(argv=None) -> int:
     if not token:
         print('Secretul META_PAGE_TOKEN lipsește; nu postez nimic.')
         return 1
-    return publica(args.id, args.stare, token)
+    # TikTok merge separat: o eroare la Meta nu îl oprește și invers
+    return max(publica(args.id, args.stare, token),
+               publica_tiktok(args.id, args.stare, os.environ.get('BUFFER_API_KEY', '')))
 
 
 if __name__ == '__main__':

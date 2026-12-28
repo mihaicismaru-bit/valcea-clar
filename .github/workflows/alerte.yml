@@ -1,0 +1,68 @@
+name: Redacție — alerte din oră în oră
+
+# Citește doar sursele de urgență (alerta: true în editorial/surse.json): ISU, Poliția,
+# Infotrafic, Apavil, Prefectura, avertizările ANM și cutremurele INFP. Dacă a apărut ceva
+# urgent, scrie articolul și deschide un pull request, ca redactie.yml. Dacă nu, nu cheamă
+# niciun model și nu costă nimic. O pornește sarcina programată a redactorului.
+# Oprire: fișierul sync/pauza pe main.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'editorial/surse.json'
+      - 'scripts/alerte.py'
+      - '.github/workflows/alerte.yml'
+
+concurrency:
+  # comun cu colectare.yml și redactie.yml: toate scriu coada.json
+  group: ${{ github.event_name == 'pull_request' && format('alerte-proba-{0}', github.ref) || 'valcea-clar-redactie-coada' }}
+  cancel-in-progress: false
+
+jobs:
+  proba:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probă pe sursele de urgență (nu scrie nimic)
+        run: python3 scripts/colectare.py --proba --alerte
+
+  alerte:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      REDACTIE_LIMITA_USD: '45'
+      REDACTIE_MAX_ARTICOLE: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Deschide ramura de stare
+        run: |
+          set -euo pipefail
+          git config --global user.name 'valcea-clar-bot'
+          git config --global user.email 'valcea-clar-bot@users.noreply.github.com'
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+      - name: Citește sursele de urgență
+        run: python3 scripts/colectare.py --stare stare --alerte
+      - name: Scrie alertele noi
+        run: |
+          python3 -m pip install --quiet 'anthropic>=2.19,<3' 'pypdf>=6'
+          python3 scripts/redactie.py --stare stare --alerte
+      - name: Salvează starea
+        if: always()
+        run: bash scripts/salveaza_stare.sh stare "alerte"

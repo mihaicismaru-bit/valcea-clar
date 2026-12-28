@@ -2,7 +2,8 @@
 """Șterge de pe Facebook și Instagram postările și Reels ale știrilor scoase de pe site.
 
 O știre e scoasă dacă are postări în evidență (ramura redactie-stare), dar nu mai e nici în
-content/articles.json, nici în editorial/social. Rezumatele zilei nu se ating.
+content/articles.json, nici în editorial/social. Rezumatele zilei nu se ating decât cu
+--rezumate, care le alege pe cele de pe Facebook în care apare măcar o știre scoasă.
 Implicit doar arată ce ar șterge; ștergerea cere --sterge și numărul exact de postări.
 """
 from __future__ import annotations
@@ -27,6 +28,12 @@ def de_sters(evidenta: dict, pastrate: set[str]) -> list[tuple[str, str, str]]:
             for retea in RETELE if rand.get(retea)]
 
 
+def rezumate_de_sters(evidenta: dict, pastrate: set[str]) -> list[tuple[str, str, str]]:
+    return [(id_, 'facebook', rand['facebook']) for id_, rand in evidenta.items()
+            if id_.startswith('rezumat-') and rand.get('facebook')
+            and any(stire not in pastrate for stire in rand.get('stiri', []))]
+
+
 def pastrate() -> set[str]:
     articole = {a['id'] for a in json.loads((ROOT / 'content' / 'articles.json').read_text(encoding='utf-8'))['articles']}
     if not articole:
@@ -38,11 +45,13 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--stare', type=Path, required=True)
     ap.add_argument('--sterge', type=int, default=0, help='numărul de postări confirmat la probă')
+    ap.add_argument('--rezumate', action='store_true', help='doar rezumatele de pe Facebook cu știri scoase')
     args = ap.parse_args(argv)
     ramase = pastrate()
     fisiere = {n: social.citeste_json(args.stare / n, {}) for n in ('postate.json', 'reels.json')}
-    lista = [(n, *rand) for n, ev in fisiere.items() for rand in de_sters(ev, ramase)]
-    print(f'{len(lista)} postări ale știrilor scoase.')
+    alege = rezumate_de_sters if args.rezumate else de_sters
+    lista = [(n, *rand) for n, ev in fisiere.items() for rand in alege(ev, ramase)]
+    print(f'{len(lista)} {"rezumate cu știri scoase" if args.rezumate else "postări ale știrilor scoase"}.')
     if args.sterge and args.sterge != len(lista):
         print(f'Am primit confirmare pentru {args.sterge}; mă opresc.')
         return 1

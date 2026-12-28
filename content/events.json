@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-27T20:09:31+02:00",
+  "updated_at": "2026-12-28T16:17:23+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
     {
@@ -21,6 +21,27 @@
       "organiser": "CS Vâlcea 1924",
       "source_url": "https://www.instagram.com/reel/DhcPYvEtxFX/",
       "checked_at": "2026-12-27T15:59:48+02:00",
+      "status": "scheduled",
+      "canonical_source": "VÂLCEA CLAR"
+    },
+    {
+      "id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "event_id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "story_id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "title": "Revelion 2027 în Scuarul Mircea cel Bătrân",
+      "category": "Concert",
+      "start": "2026-12-31T21:30:00+02:00",
+      "event_start": "2026-12-31",
+      "event_end": "2026-12-31",
+      "start_time": "21:30",
+      "venue": "Scuarul Mircea cel Bătrân",
+      "locality": "Râmnicu Vâlcea",
+      "price_status": "free",
+      "price": "intrare liberă",
+      "ticket_url": null,
+      "organiser": "Primăria Municipiului Râmnicu Vâlcea",
+      "source_url": "https://www.instagram.com/p/Dhe_bykqHJn/",
+      "checked_at": "2026-12-28T11:59:07+02:00",
       "status": "scheduled",
       "canonical_source": "VÂLCEA CLAR"
     },

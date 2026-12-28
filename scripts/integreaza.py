@@ -192,9 +192,14 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
             'published': cand.isoformat(),
         })
         articole.insert(0, art)
-        curente.insert(0, art['id'])
         titluri.append(art['headline'])
         social = p.get('social') or {}
+        if art['section'] == 'IMOBILIARE':  # nu a trecut testul de relevanță: doar pagina „Imobiliare”, fără prima pagină și rețele
+            art.update({'archive_only': True, 'active_now': False, 'archive_status': 'archived'})
+            arhiva.insert(0, art['id'])
+            social = {}
+        else:
+            curente.insert(0, art['id'])
         if social.get('facebook') or social.get('instagram'):
             SOCIAL.mkdir(parents=True, exist_ok=True)
             (SOCIAL / f'{art["id"]}.json').write_text(json.dumps({
@@ -202,6 +207,7 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'url': f'{SITE}/stiri/{art["id"]}/', 'published': art['published'],
                 'facebook': social.get('facebook', ''), 'instagram': social.get('instagram', ''),
                 **({'reel': social['reel']} if social.get('reel') else {}),
+                **({'reel_credit': social['reel_credit']} if 'reel_credit' in social else {}),
                 'paragraphs': art.get('paragraphs') or [],
                 'surse': art.get('sources') or [],
                 'sursa_url': (p.get('redactie') or {}).get('sursa_url', ''),

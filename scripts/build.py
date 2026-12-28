@@ -383,14 +383,14 @@ css = (C / 'site.css').read_text(encoding='utf-8')
 sections = []
 for article in articles:
     section = article.get('section', 'ȘTIRI')
-    if section not in sections:
+    if section not in sections and section != imobiliare.SECTIUNE:
         sections.append(section)
 
 
 def related_articles(article, limit=4):
     """Cele mai noi știri: întâi din aceeași secțiune, apoi din restul site-ului."""
     section = article.get('section')
-    candidates = [row for row in articles if row['id'] != article['id']]
+    candidates = [row for row in articles if row['id'] != article['id'] and row.get('section') != imobiliare.SECTIUNE]
     candidates.sort(key=lambda row: str(row.get('published') or ''), reverse=True)
     # cel mult două din aceeași secțiune, ca cititorul venit de pe Facebook să vadă și restul site-ului
     # și numai din ultima lună: altfel sub un concurs apar concursuri cu termenul trecut
@@ -828,7 +828,7 @@ def fitness_page():
 
 product_routes = []
 for product in product_nav_order + ['WEEKEND CLAR', 'PAMFLET/SATIRĂ']:
-    product_articles = [article for article in articles if article_product(article) == product]
+    product_articles = [article for article in articles if article_product(article) == product and article.get('section') != imobiliare.SECTIUNE]
     if not product_articles:
         continue
     path = product_path(product)
@@ -1139,7 +1139,7 @@ sitemap_xml.append('</urlset>')
 news_cutoff = latest_published - timedelta(days=2) if latest_published else None
 news_articles = [
     article for article in articles
-    if parse_dt(article.get('published'))
+    if parse_dt(article.get('published')) and article.get('section') != imobiliare.SECTIUNE
     and (news_cutoff is None or parse_dt(article.get('published')) >= news_cutoff)
 ]
 news_xml = [
