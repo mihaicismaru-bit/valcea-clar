@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-28T09:24:46+02:00",
+  "updated_local": "2026-12-28T11:59:07+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie",
+      "dek": "Spectacolul de Revelion 2027 începe joi, 31 decembrie, la 21:30, cu intrare liberă. Focul de artificii e la miezul nopții, anunță Primăria Râmnicu Vâlcea.",
+      "paragraphs": [
+        "Primăria Râmnicu Vâlcea anunță un spectacol de Revelion în Scuarul Mircea cel Bătrân, joi, 31 decembrie, de la 21:30. Accesul la toate evenimentele din cadrul spectacolului Revelion 2027 este gratuit.",
+        "Programul începe cu DJ Tudor, la 21:30. De la 22:30 urmează un recital Cristina Ene, iar de la 23:30 un concert Lora.",
+        "Lora rămâne pe scenă la miezul nopții dintre ani, când va fi un foc de artificii, potrivit tradiției locale. Ea va cânta și în prima jumătate de oră din noul an, apoi continuă DJ Tudor.",
+        "Patinoarul din Târgul „Decembrie Magic” are program normal de funcționare vineri, 1 ianuarie 2027, și în tot primul weekend al anului, între 10:00 și 22:00, potrivit Primăriei Râmnicu Vâlcea."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Municipiului Râmnicu Vâlcea — postarea de pe Instagram din 28 decembrie",
+          "url": "https://www.instagram.com/p/Dhe_bykqHJn/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026.jpg",
+      "editorial_product": "WEEKEND CLAR",
+      "priority": 2000141,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-28T11:59:07+02:00",
+      "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_fetch_url": "editorial/foto/primaria-rmv-2026-08.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
       "section": "LOCURI DE MUNCĂ",
@@ -483,9 +523,9 @@
       "priority": 2000128,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-pompieri-misiune-serbia-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-25T16:00:31+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/c8d6f62e-8050-4265-acdc-bb12642cb58e.jpeg",
@@ -5481,6 +5521,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
     "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
@@ -5491,10 +5532,10 @@
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
-    "vrancea-11-cutremure-craciun-decembrie-2026",
-    "valcea-pompieri-misiune-serbia-decembrie-2026"
+    "vrancea-11-cutremure-craciun-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-pompieri-misiune-serbia-decembrie-2026",
     "ramnicu-valcea-incendiu-garaj-nicu-filipescu-decembrie-2026",
     "barbatesti-concurs-asistent-medical-decembrie-2026",
     "valcea-urare-craciun-fericit-decembrie-2026",
