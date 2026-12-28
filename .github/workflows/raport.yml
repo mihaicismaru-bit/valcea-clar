@@ -1,14 +1,21 @@
 name: Raport săptămânal
 
 # Cifrele săptămânii (scripts/raport.py). Pornit luni dimineața de o sarcină programată a lui Claude,
-# care adaugă TikTok și concluziile. Depozitul și jurnalul sunt publice, deci raportul se tipărește criptat
+# care adaugă concluziile; cu `acum`, dă cifrele la zi, oricând. Depozitul și jurnalul sunt publice,
+# deci raportul se tipărește criptat
 # (editorial/raport-cheie-publica.pem); cheia privată e doar în fișierele proiectului.
 
 on:
   workflow_dispatch:
+    inputs:
+      acum:
+        description: 'Cifrele de acum (ultimele 7 zile, până în acest moment), nu săptămâna încheiată'
+        type: boolean
+        default: false
   pull_request:
     paths:
       - 'scripts/raport.py'
+      - 'scripts/buffer.py'
       - 'editorial/raport-cheie-publica.pem'
       - '.github/workflows/raport.yml'
 
@@ -31,7 +38,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: python3 scripts/raport.py raport
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ACUM: ${{ inputs.acum && '--acum' || '' }}
+        run: python3 scripts/raport.py raport $ACUM
       - name: Raportul criptat
         run: |
           set -euo pipefail
