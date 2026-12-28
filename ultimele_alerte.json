@@ -1,0 +1,68 @@
+{
+ "cand": "2026-12-28T07:13:18+00:00",
+ "raport": [
+  {
+   "sursa": "isu-valcea-stiri",
+   "http": 200,
+   "linkuri": 18,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "isu-valcea-comunicate",
+   "http": 200,
+   "linkuri": 18,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "politia-valcea",
+   "http": 200,
+   "linkuri": 10,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "apavil",
+   "http": 200,
+   "linkuri": 72,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "anm-avertizari",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "anm-nowcasting",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "infp-cutremure",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "prefectura-valcea",
+   "http": 200,
+   "linkuri": 99,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "infotrafic",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  }
+ ]
+}

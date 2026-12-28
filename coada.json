@@ -1,25 +1,5 @@
 [
  {
-  "id": "347ca975a8c0",
-  "sursa": "cj-valcea-hotarari",
-  "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
-  "url": "https://cjvalcea.ro/storage/formidable/127/hot234_2026.pdf",
-  "text": "Vizualizare",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-21T13:53:14+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "347ca975a8c0",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Document de hotărâre fără text de știre în link; nu poate fi scris din el. Se verifică la ședința deja acoperită, cu sursa oficială."
-  }
- },
- {
   "id": "a21e37b38afa",
   "sursa": "cj-valcea-hotarari",
   "sursa_nume": "Consiliul Județean Vâlcea — hotărâri 2026",
