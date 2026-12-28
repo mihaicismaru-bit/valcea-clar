@@ -16,7 +16,8 @@ class TestStergePostari(unittest.TestCase):
             (stare / 'postate.json').write_text(json.dumps({
                 'scoasa': {'facebook': 'f1', 'instagram': 'i1'}, 'pastrata': {'facebook': 'f2'}}), encoding='utf-8')
             (stare / 'reels.json').write_text(json.dumps({
-                'scoasa': {'facebook': 'v1'}, 'rezumat-2026-12-11': {'facebook': 'v2'}}), encoding='utf-8')
+                'scoasa': {'facebook': 'v1'}, 'rezumat-2026-12-11': {'facebook': 'v2', 'instagram': 'i2', 'stiri': ['scoasa', 'pastrata']},
+                'rezumat-2026-12-12': {'facebook': 'v3', 'stiri': ['pastrata']}}), encoding='utf-8')
             with mock.patch.object(sp, 'pastrate', return_value={'pastrata'}), \
                     mock.patch.dict('os.environ', {'META_PAGE_TOKEN': 't'}), \
                     mock.patch.object(sp.social, 'deschide_pagina', return_value=({}, 'p')), \
@@ -36,6 +37,10 @@ class TestStergePostari(unittest.TestCase):
         self.assertEqual(apeluri, [('DELETE', 'f1'), ('DELETE', 'i1'), ('DELETE', 'v1')])
         self.assertNotIn('facebook', postate['scoasa'])
         self.assertEqual(postate['pastrata'], {'facebook': 'f2'})
+
+    def test_rezumate_doar_facebook_cu_stiri_scoase(self):
+        cod, apeluri, _ = self.ruleaza('--rezumate', '--sterge', '1')
+        self.assertEqual((cod, apeluri), (0, [('DELETE', 'v2')]))
 
 
 if __name__ == '__main__':

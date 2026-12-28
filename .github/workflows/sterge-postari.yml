@@ -7,6 +7,10 @@ on:
       sterge:
         description: 'Numărul de postări de șters, exact cel de la probă (0 = doar probă)'
         default: '0'
+      rezumate:
+        description: 'Doar rezumatele zilei de pe Facebook în care apar știri scoase'
+        type: boolean
+        default: false
 
 concurrency:
   group: valcea-clar-redactie-social
@@ -31,7 +35,8 @@ jobs:
       - env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           NUMAR: ${{ inputs.sterge }}
-        run: python3 scripts/sterge_postari.py --stare stare --sterge "$NUMAR"
+          REZUMATE: ${{ inputs.rezumate && '--rezumate' || '' }}
+        run: python3 scripts/sterge_postari.py --stare stare --sterge "$NUMAR" $REZUMATE
       - if: always() && inputs.sterge != '0'
         run: |
           bash scripts/salveaza_stare.sh stare "social: postări șterse"
