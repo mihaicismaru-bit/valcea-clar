@@ -501,7 +501,7 @@ ROL_TITLU = (
     'Nu sunt greșeli: lipsa sumei, a zilei, a instituției care a decis sau a altui detaliu aflat în text; faptul că pornește '
     'de la un act administrativ; o formulare mai puțin atrăgătoare; un fapt necontestat fără atribuire. '
     'Dacă ok=false, problema spune greșeala într-o propoziție, iar titlu e varianta corectată: '
-    f'cel mult {MAX_TITLU} de caractere (numără-le), cu locul și faptul principal, schimbând numai ce cere greșeala. '
+    'scurtă, de 50–80 de caractere, cu locul și faptul principal, schimbând numai ce cere greșeala. '
     'Folosește doar informații și cifre scrise ca atare în text, fără calcule. Păstrează stadiul: ce e aprobat sau propus '
     'nu devine lucru făcut ori sigur.'
 )
@@ -656,9 +656,10 @@ class Redactie:
         if self.cost.ramas() <= 0:
             return None
         art = {k: articol[k] for k in ('headline', 'dek', 'paragraphs')}
+        continut = (f'<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>\n\n'
+                    f'Titlul (headline) are {len(articol["headline"].strip())} de caractere.')
         try:
-            rezultat = self._sonnet(ROL_TITLU, f'<articol>\n{json.dumps(art, ensure_ascii=False, indent=1)}\n</articol>',
-                                    SCHEMA_TITLU)
+            rezultat = self._sonnet(ROL_TITLU, continut, SCHEMA_TITLU)
         except Exception as err:  # verificarea e un ajutor: fără ea, titlul merge la redactor ca înainte
             print(f'verificarea titlului a eșuat: {type(err).__name__}: {err}'[:200])
             return None
