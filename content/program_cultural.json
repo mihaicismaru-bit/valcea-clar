@@ -1279,73 +1279,14 @@
   "aby-stage-bar": "2026-12-28"
  },
  "cinema": {
-  "la": "2026-12-28T07:54+02:00",
+  "la": "2026-12-28T15:09+02:00",
   "zile": [
    {
     "zi": "2026-12-28",
     "filme": [
      {
-      "film": "7482s2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T11:20",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798043?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T13:50",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798040?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7797d2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T11:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798046?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T13:30",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798047?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T16:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798060?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T17:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798052?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "8392s2r",
       "seanse": [
-       {
-        "start": "2026-12-28T11:30",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798036?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2026-12-28T15:40",
         "format": "3D",
@@ -1356,46 +1297,8 @@
       ]
      },
      {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T11:50",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798042?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T14:00",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798041?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8297d2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T12:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798050?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "7879s2r",
       "seanse": [
-       {
-        "start": "2026-12-28T12:50",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798044?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2026-12-28T16:00",
         "format": "2D",
@@ -1434,15 +1337,46 @@
       ]
      },
      {
-      "film": "8105s2r",
+      "film": "7797d2r",
       "seanse": [
        {
-        "start": "2026-12-28T13:45",
+        "start": "2026-12-28T16:10",
         "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798055?lang=ro",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798060?lang=ro",
         "epuizat": false
        },
+       {
+        "start": "2026-12-28T17:20",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798052?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8394s2r",
+      "seanse": [
+       {
+        "start": "2026-12-28T16:20",
+        "format": "3D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798035?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-28T19:00",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772479?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8105s2r",
+      "seanse": [
        {
         "start": "2026-12-28T16:50",
         "format": "2D",
@@ -1477,13 +1411,6 @@
       "film": "8535s2r",
       "seanse": [
        {
-        "start": "2026-12-28T14:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798051?lang=ro",
-        "epuizat": false
-       },
-       {
         "start": "2026-12-28T17:50",
         "format": "2D",
         "limba": "subtitrat",
@@ -1502,25 +1429,6 @@
         "format": "2D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/798054?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8394s2r",
-      "seanse": [
-       {
-        "start": "2026-12-28T16:20",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798035?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-28T19:00",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772479?lang=ro",
         "epuizat": false
        }
       ]
@@ -3196,18 +3104,6 @@
      "SF"
     ]
    },
-   "7482s2r": {
-    "titlu": "Cotoi cu pălărioi",
-    "durata": 107,
-    "link": "https://www.cinemacity.ro/films/cotoi-cu-palarioi-dub/7482s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "aventură",
-     "animație",
-     "comedie",
-     "fantezie"
-    ]
-   },
    "8346s2r": {
     "titlu": "Crăciun de coșmar 2",
     "durata": 110,
@@ -3241,18 +3137,6 @@
      "SF"
     ]
    },
-   "8297d2r": {
-    "titlu": "Hexe: Regatul magiei",
-    "durata": 112,
-    "link": "https://www.cinemacity.ro/films/hexe-regatul-magiei-dub/8297d2r",
-    "varsta": "AP12",
-    "genuri": [
-     "aventură",
-     "animație",
-     "comedie",
-     "familie"
-    ]
-   },
    "8394s2r": {
     "titlu": "Jumanji: Marea evadare",
     "durata": 126,
@@ -3263,17 +3147,6 @@
      "aventură",
      "comedie",
      "fantezie"
-    ]
-   },
-   "8766d2r": {
-    "titlu": "Prințesele vikinge",
-    "durata": 90,
-    "link": "https://www.cinemacity.ro/films/printesele-vikinge/8766d2r",
-    "varsta": "AG",
-    "genuri": [
-     "aventură",
-     "animație",
-     "familie"
     ]
    },
    "8392s2r": {
@@ -3305,6 +3178,41 @@
     "genuri": [
      "documentar",
      "muzical"
+    ]
+   },
+   "7482s2r": {
+    "titlu": "Cotoi cu pălărioi",
+    "durata": 107,
+    "link": "https://www.cinemacity.ro/films/cotoi-cu-palarioi-dub/7482s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "aventură",
+     "animație",
+     "comedie",
+     "fantezie"
+    ]
+   },
+   "8297d2r": {
+    "titlu": "Hexe: Regatul magiei",
+    "durata": 112,
+    "link": "https://www.cinemacity.ro/films/hexe-regatul-magiei-dub/8297d2r",
+    "varsta": "AP12",
+    "genuri": [
+     "aventură",
+     "animație",
+     "comedie",
+     "familie"
+    ]
+   },
+   "8766d2r": {
+    "titlu": "Prințesele vikinge",
+    "durata": 90,
+    "link": "https://www.cinemacity.ro/films/printesele-vikinge/8766d2r",
+    "varsta": "AG",
+    "genuri": [
+     "aventură",
+     "animație",
+     "familie"
     ]
    },
    "8414s2r": {
