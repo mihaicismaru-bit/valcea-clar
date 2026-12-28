@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-28T17:53:15+00:00",
+ "cand": "2026-12-28T23:23:26+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -81,7 +81,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 70,
+   "linkuri": 71,
    "noi": 0,
    "eroare": ""
   },
@@ -144,22 +144,22 @@
   {
    "sursa": "curierul-de-ramnic",
    "http": 200,
-   "linkuri": 78,
-   "noi": 0,
+   "linkuri": 81,
+   "noi": 16,
    "eroare": ""
   },
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 56,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 0,
+   "noi": 21,
    "eroare": ""
   },
   {
@@ -270,8 +270,8 @@
   {
    "sursa": "agerpres-comunicate",
    "http": 200,
-   "linkuri": 0,
-   "noi": 0,
+   "linkuri": 1,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -284,14 +284,14 @@
   {
    "sursa": "agerpres-administratie",
    "http": 200,
-   "linkuri": 0,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-economic",
    "http": 200,
-   "linkuri": 0,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
@@ -353,30 +353,30 @@
   },
   {
    "sursa": "jurnalul-olteniei",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 6,
    "noi": 0,
-   "eroare": "TimeoutError: The read operation timed out"
+   "eroare": ""
   },
   {
    "sursa": "eveniment-valcean",
    "http": 200,
-   "linkuri": 51,
-   "noi": 1,
+   "linkuri": 52,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
-   "linkuri": 62,
-   "noi": 1,
+   "linkuri": 63,
+   "noi": 3,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 110,
-   "noi": 1,
+   "noi": 2,
    "eroare": ""
   },
   {
