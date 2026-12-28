@@ -35,6 +35,44 @@ class RaportTests(unittest.TestCase):
         self.assertIn('**Site:** lipsește tokenul Cloudflare', md)
         self.assertNotIn('| Site', md)
 
+    def test_la_zi_se_termina_acum(self):
+        acum, inainte = raport.ferestre(LUNI, True)
+        self.assertTrue(raport.in_fereastra('2027-01-11T06:00:00+0000', acum))
+        self.assertEqual((acum[1], inainte[1]), (LUNI, acum[0]))
+
+    def test_facebook_aduna_pozele_si_cere_paginile_urmatoare(self):
+        views = lambda n: {'data': [{'name': 'post_media_view', 'values': [{'value': n}]}]}
+        poza = {'id': 'a', 'message': 'Poză', 'created_time': '2027-01-05T10:00:00+0000', 'permalink_url': 'https://fb/posts/a'}
+        reel = {**poza, 'id': 'b', 'permalink_url': 'https://fb/reel/b/'}
+        cu_drept = True
+
+        def graph(_m, cale, _t, **p):
+            if cale.endswith('/video_reels'):
+                return {'data': [{'id': 'b', 'created_time': reel['created_time'], 'permalink_url': '/reel/b/', 'views': 50}]}
+            if cale.endswith('/posts'):
+                lot = [reel] if p.get('after') else [poza]
+                return {'data': [{**x, 'insights': views(700)} if cu_drept else x for x in lot],
+                        'paging': {} if p.get('after') else {'cursors': {'after': 'c'}}}
+            return {'followers_count': 9}
+        gol = {'eroare': '-'}
+        rest = dict.fromkeys(('site', 'instagram', 'tiktok', 'redactie', 'cost'), gol)
+        fs = raport.ferestre(LUNI)
+        md = raport.markdown({**rest, 'facebook': raport.facebook(graph, 'P', 't', fs)}, fs)
+        self.assertIn('| Facebook: vizionări pe Reels | 50 |', md)
+        self.assertIn('| Facebook: vizionări pe poze | 700 |', md)
+        cu_drept = False
+        md = raport.markdown({**rest, 'facebook': raport.facebook(graph, 'P', 't', fs)}, fs)
+        self.assertNotIn('vizionări pe poze |', md)
+        self.assertIn('read_insights', md)
+
+    def test_tiktok_din_buffer(self):
+        clip = {'text': 'Lili și varza', 'cand': '2027-01-05T14:00:00.000Z', 'link': 'https://tt/1', 'citit': None,
+                'views': 978, 'averageTimeWatched': 3.8}
+        gol = dict.fromkeys(('site', 'instagram', 'facebook', 'redactie', 'cost'), {'eroare': '-'})
+        md = raport.markdown({**gol, 'tiktok': raport.tiktok('k', lambda _: [clip])}, raport.ferestre(LUNI))
+        self.assertIn('| TikTok: vizionări, total | 978 | – |', md)
+        self.assertIn('[Lili și varza](https://tt/1)', md)
+
     def test_titlul_sare_peste_eticheta_seriei(self):
         self.assertEqual(raport._titlu('CE S-A ÎNTÂMPLAT AZI ÎN VÂLCEA\n\nTitlul știrii\nrest'), 'Titlul știrii')
 

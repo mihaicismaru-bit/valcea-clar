@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Raportul săptămânal: redacție, cost, Instagram, Facebook și site.
 
-    python3 scripts/raport.py <director>
+    python3 scripts/raport.py <director> [--acum]
 
 Acoperă ultimele 7 zile încheiate (pornit luni, înseamnă luni–duminică) și săptămâna de dinainte.
+Cu --acum, ultimele 7 zile se termină în clipa rulării: cifrele la zi.
 Scrie raport.json și raport.md în director. Ce nu se poate citi apare cu motivul, nu ca zero.
 Jurnalul rulării e public, deci cifrele nu se tipăresc.
 
 Meta: puține cereri, fiindcă limita e comună cu postările. Site: cere CLOUDFLARE_API_TOKEN cu
-dreptul Account Analytics: Read. TikTok nu are aici o cale de citire; se completează din browser.
+dreptul Account Analytics: Read. TikTok se citește prin Buffer (BUFFER_API_KEY), cu cifre vechi de
+cel mult o zi; urmăritorii TikTok nu vin pe calea asta. Vizionările pozelor de pe Facebook cer dreptul
+read_insights pe META_PAGE_TOKEN; fără el se numără doar Reels și raportul o spune.
 """
 from __future__ import annotations
 
@@ -34,9 +37,11 @@ IG_CAMPURI = 'id,caption,media_product_type,timestamp,permalink,like_count,comme
 SITE = 'valceaclar.ro'
 
 
-def ferestre(acum: datetime) -> list[tuple[datetime, datetime]]:
-    """[săptămâna raportată, cea dinainte], pe zile întregi după ora României."""
-    pana = acum.astimezone(ORA_LOCALA).replace(hour=0, minute=0, second=0, microsecond=0)
+def ferestre(acum: datetime, la_zi: bool = False) -> list[tuple[datetime, datetime]]:
+    """[săptămâna raportată, cea dinainte]: pe zile întregi după ora României sau, la zi, până acum."""
+    pana = acum.astimezone(ORA_LOCALA).replace(microsecond=0)
+    if not la_zi:
+        pana = pana.replace(hour=0, minute=0, second=0)
     return [(pana - timedelta(days=7), pana), (pana - timedelta(days=14), pana - timedelta(days=7))]
 
 
@@ -143,29 +148,58 @@ def instagram(graph, ig: str, token: str, fs: list) -> dict:
     return rez
 
 
+def _toate(graph, cale: str, token: str, dinainte_de: datetime, **parametri) -> list[dict]:
+    """Paginile succesive ale unei liste, până la primul element mai vechi decât intervalul."""
+    rez, dupa = [], {}
+    for _ in range(6):
+        d = graph('GET', cale, token, limit=60, **parametri, **dupa)
+        lot = d.get('data') or []
+        rez += lot
+        cursor = ((d.get('paging') or {}).get('cursors') or {}).get('after')
+        if not lot or not cursor or moment(lot[-1]['created_time']) < dinainte_de:
+            break
+        dupa = {'after': cursor}
+    return rez
+
+
 def facebook(graph, pagina: str, token: str, fs: list) -> dict:
     rez = {'urmaritori': graph('GET', pagina, token, fields='followers_count').get('followers_count')}
     interval = (fs[1][0], fs[0][1])
     try:
-        d = graph('GET', f'{pagina}/video_reels', token, limit=60,
-                  fields='id,description,created_time,permalink_url,views')
+        reels = _toate(graph, f'{pagina}/video_reels', token, interval[0],
+                       fields='id,description,created_time,permalink_url,views')
     except RuntimeError as err:
         rez['reels_eroare'] = str(err)
-        d = {}
+        reels = []
     rez['reels'] = [{'titlu': _titlu(r.get('description')), 'cand': r['created_time'], 'views': r.get('views'),
                      'link': 'https://www.facebook.com' + r.get('permalink_url', '')}
-                    for r in d.get('data') or [] if in_fereastra(r['created_time'], interval)]
+                    for r in reels if in_fereastra(r['created_time'], interval)]
     try:
-        d = graph('GET', f'{pagina}/posts', token, limit=60, since=int(interval[0].timestamp()),
-                  fields='id,message,created_time,shares,reactions.limit(0).summary(true),comments.limit(0).summary(true)')
-        rez['postari'] = [{'titlu': _titlu(p.get('message')), 'cand': p['created_time'],
+        postari = _toate(graph, f'{pagina}/posts', token, interval[0], since=int(interval[0].timestamp()),
+                         fields='id,message,created_time,permalink_url,shares,reactions.limit(0).summary(true),'
+                                'comments.limit(0).summary(true),insights.metric(post_media_view)')
+        # fără read_insights, Graph nu dă eroare: câmpul insights lipsește pur și simplu
+        rez['postari'] = [{'titlu': _titlu(p.get('message')), 'cand': p['created_time'], 'link': p.get('permalink_url'),
+                           'fel': 'reel' if '/reel/' in (p.get('permalink_url') or '') else 'poza',
+                           'views': _insights(p).get('post_media_view'),
                            'reactii': p.get('reactions', {}).get('summary', {}).get('total_count'),
                            'comentarii': p.get('comments', {}).get('summary', {}).get('total_count'),
                            'distribuiri': (p.get('shares') or {}).get('count', 0)}
-                          for p in d.get('data') or [] if in_fereastra(p['created_time'], interval)]
+                          for p in postari if in_fereastra(p['created_time'], interval)]
     except RuntimeError as err:
         rez['postari_eroare'] = str(err)
     return rez
+
+
+# ---------------------------------------------------------------- TikTok
+
+def tiktok(cheie: str, cifre=None) -> dict:
+    import buffer
+    clipuri = (cifre or buffer.cifre)(cheie)
+    return {'clipuri': [{'titlu': _titlu(c['text']), 'cand': c['cand'], 'link': c['link'], 'citit': c['citit'],
+                         'views': c.get('views'), 'secunde_medii': c.get('averageTimeWatched'),
+                         'reactii': c.get('reactions'), 'comentarii': c.get('comments'), 'distribuiri': c.get('shares')}
+                        for c in clipuri]}
 
 
 # ---------------------------------------------------------------- site
@@ -227,7 +261,7 @@ def _clasament(postari: list[dict]) -> list[str]:
 def markdown(d: dict, fs: list) -> str:
     acum, inainte = fs
     zi = lambda t: f'{t:%d.%m.%Y}'
-    L = [f'# Raport {zi(acum[0])}–{zi(acum[1] - timedelta(days=1))}', '',
+    L = [f'# Raport {zi(acum[0])}–{zi(acum[1] - timedelta(seconds=1))}', '',
          '| Indicator | Săptămâna aceasta | Săptămâna trecută |', '| --- | ---: | ---: |']
     rand = lambda nume, a, b: L.append(f'| {nume} | {a} | {b} |')
     lipsa = []
@@ -267,7 +301,12 @@ def markdown(d: dict, fs: list) -> str:
         a, b = map(_sumar, pe)
         rand('Facebook: urmăritori (acum)', _nr(fb['urmaritori']), '')
         rand('Facebook: Reels publicate', a['nr'], b['nr'])
-        rand('Facebook: vizionări, total', _nr(a['total']), _nr(b['total']))
+        poze = [_sumar([p for p in fb.get('postari') or [] if p['fel'] == 'poza' and in_fereastra(p['cand'], f)]) for f in fs]
+        rand('Facebook: vizionări pe Reels', _nr(a['total']), _nr(b['total']))
+        if poze[0]['total'] is not None:
+            rand('Facebook: vizionări pe poze', _nr(poze[0]['total']), _nr(poze[1]['total']))
+        elif poze[0]['nr']:
+            lipsa.append('- **Facebook, vizionările pozelor:** tokenul Meta nu are dreptul read_insights')
         if 'postari' in fb:
             suma = lambda f: sum((p['reactii'] or 0) + (p['comentarii'] or 0) + p['distribuiri']
                                  for p in fb['postari'] if in_fereastra(p['cand'], f))
@@ -275,7 +314,16 @@ def markdown(d: dict, fs: list) -> str:
         for cheie in ('reels_eroare', 'postari_eroare'):
             if cheie in fb:
                 lipsa.append(f'- **Facebook, {cheie.split("_")[0]}:** {fb[cheie]}')
-        detalii += ['', '## Facebook, cele mai văzute'] + [''] + _clasament(pe[0])
+        vazute = pe[0] + [p for p in fb.get('postari') or [] if p['fel'] == 'poza' and in_fereastra(p['cand'], acum)]
+        detalii += ['', '## Facebook, cele mai văzute'] + [''] + _clasament(vazute)
+    if tt := bloc('tiktok', 'TikTok'):
+        pe = [[c for c in tt['clipuri'] if in_fereastra(c['cand'], f)] for f in fs]
+        a, b = map(_sumar, pe)
+        rand('TikTok: clipuri publicate', a['nr'], b['nr'])
+        rand('TikTok: vizionări, total', _nr(a['total']), _nr(b['total']))
+        rand('TikTok: secunde privite, medie', _nr(a['secunde'], 1), _nr(b['secunde'], 1))
+        detalii += ['', '## TikTok, cele mai văzute (cifre vechi de cel mult o zi)', ''] + _clasament(tt['clipuri'])
+        lipsa.append('- **TikTok, urmăritori:** nu vin prin Buffer')
     if r := bloc('redactie', 'Redacție'):
         a, b = r['acum'], r['inainte']
         rand('Articole publicate', a['articole'], b['articole'])
@@ -285,26 +333,11 @@ def markdown(d: dict, fs: list) -> str:
         rand('Cu sursă oficială', _procent(a['cu_sursa_oficiala'], a['articole']), _procent(b['cu_sursa_oficiala'], b['articole']))
     if c := bloc('cost', 'Cost'):
         rand('Cost API', f'{_nr(c["acum"]["saptamana"], 2)} $', f'{_nr(c["inainte"]["saptamana"], 2)} $')
-    lipsa.append('- **TikTok:** se citește din browser')
     return '\n'.join(L + detalii + ['', '## Ce nu s-a putut citi', ''] + lipsa) + '\n'
 
 
-def proba(graph, pagina, token):
-    u, r = os.environ['META_PAGE_TOKEN'], {}
-    def c(k, *a, **p):
-        try: r[k] = graph('GET', *a, **p)
-        except Exception as e: r[k] = str(e)
-    c('drepturi', 'me/permissions', u)
-    c('conturi', 'me/accounts', u, fields='id,name,instagram_business_account{id,username}')
-    for m in ('post_media_view', 'post_total_media_view_unique', 'post_clicks'):
-        c('p_' + m, f'{pagina["id"]}/posts', token, limit=12, fields=f'id,permalink_url,status_type,created_time,insights.metric({m})')
-    for m in ('page_media_view', 'page_total_media_view_unique', 'page_daily_follows_unique', 'page_views_total'):
-        c(m, f'{pagina["id"]}/insights', token, metric=m, period='day')
-    return r
-
-
-def aduna(acum: datetime) -> tuple[dict, list]:
-    fs = ferestre(acum)
+def aduna(acum: datetime, la_zi: bool = False) -> tuple[dict, list]:
+    fs = ferestre(acum, la_zi)
     repo = os.environ.get('GITHUB_REPOSITORY', '')
     d: dict = {'generat': acum.isoformat(), 'interval': [t.isoformat() for t in fs[0]]}
 
@@ -325,28 +358,32 @@ def aduna(acum: datetime) -> tuple[dict, list]:
         incearca('site', lambda: cloudflare(token, fs))
     else:
         d['site'] = {'eroare': 'lipsește tokenul Cloudflare'}
+    if cheie := os.environ.get('BUFFER_API_KEY'):
+        incearca('tiktok', lambda: tiktok(cheie))
+    else:
+        d['tiktok'] = {'eroare': 'lipsește cheia Buffer'}
     try:
         import social
         pagina, token = social.deschide_pagina(os.environ['META_PAGE_TOKEN'])
     except Exception as err:
         d['instagram'] = d['facebook'] = {'eroare': str(err)[:200]}
         return d, fs
-    d['proba'] = proba(social.graph, pagina, token)
     incearca('instagram', lambda: instagram(social.graph, pagina['instagram_business_account']['id'], token, fs))
     incearca('facebook', lambda: facebook(social.graph, pagina['id'], token, fs))
     return d, fs
 
 
 def main() -> int:
-    if len(sys.argv) != 2:
+    argumente = [a for a in sys.argv[1:] if a != '--acum']
+    if len(argumente) != 1:
         print(__doc__)
         return 2
-    iesire = Path(sys.argv[1])
+    iesire = Path(argumente[0])
     iesire.mkdir(parents=True, exist_ok=True)
-    d, fs = aduna(datetime.now(timezone.utc))
+    d, fs = aduna(datetime.now(timezone.utc), '--acum' in sys.argv)
     (iesire / 'raport.json').write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding='utf-8')
     (iesire / 'raport.md').write_text(markdown(d, fs), encoding='utf-8')
-    for cheie in ('site', 'instagram', 'facebook', 'redactie', 'cost'):
+    for cheie in ('site', 'instagram', 'facebook', 'tiktok', 'redactie', 'cost'):
         print(f'{cheie}: {d[cheie].get("eroare", "citit")}')
     return 0
 

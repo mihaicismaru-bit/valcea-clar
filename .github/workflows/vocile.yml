@@ -1,7 +1,8 @@
 name: Vocile Vâlcii — Reel
 
 # Publică la cerere un clip pregătit din editorial/vocile/<id>.json ca Reel pe
-# Facebook și Instagram Vâlcea Clar. Un clip se publică o singură dată
+# Facebook și Instagram Vâlcea Clar și, dacă are textul "tiktok", pe TikTok prin
+# Buffer. Un clip se publică o singură dată
 # (evidența: vocile.json pe redactie-stare).
 
 on:
@@ -36,6 +37,7 @@ jobs:
       - name: Publică Reel-ul
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           CLIP_ID: ${{ inputs.id }}
         run: python3 scripts/vocile.py --id "$CLIP_ID" --stare stare
       - name: Salvează evidența
