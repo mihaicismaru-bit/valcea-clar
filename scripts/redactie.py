@@ -73,6 +73,9 @@ SECTIUNI = ['UTIL', 'ADMINISTRAȚIE', 'URGENȚE', 'SIGURANȚĂ', 'MOBILITATE', '
             'SPORT', 'LOCURI DE MUNCĂ', 'ECONOMIE', 'MEDIU', 'SĂNĂTATE', 'BANI PUBLICI', 'COMUNITATE',
             'ENERGIE', 'EDUCAȚIE']
 PRODUSE = ['PE SCURT', 'VÂLCEA AZI', 'CE URMEAZĂ', 'WEEKEND CLAR']
+# Știrile imobiliare stau pe pagina „Imobiliare”. În fluxul principal intră doar cu unul din motivele de mai jos.
+SECTIUNE_IMOBILIARE = 'IMOBILIARE'
+RELEVANTE = ['niciuna', 'multi_oameni', 'lucrare_mare', 'bani_publici', 'termen_sau_cost']
 RISCURI = ['serviciu', 'persoane', 'politica', 'sanatate', 'altul']
 
 
@@ -152,6 +155,8 @@ SCHEMA_ARTICOL = {
             },
         },
         'risc': {'type': 'string', 'enum': RISCURI},
+        'imobiliare': {'type': 'boolean'},
+        'relevanta': {'type': 'string', 'enum': RELEVANTE},
         'facebook': {'type': 'string'},
         'instagram': {'type': 'string'},
         'eveniment': SCHEMA_EVENIMENT,
@@ -170,7 +175,7 @@ SCHEMA_ARTICOL = {
         },
     },
     'required': ['publica', 'motiv_nepublicare', 'slug', 'section', 'editorial_product', 'headline', 'dek',
-                 'paragraphs', 'sources', 'risc', 'facebook', 'instagram', 'eveniment', 'persoane_publice'],
+                 'paragraphs', 'sources', 'risc', 'imobiliare', 'relevanta', 'facebook', 'instagram', 'eveniment', 'persoane_publice'],
     'additionalProperties': False,
 }
 
@@ -457,6 +462,9 @@ ROL_SCRIERE = (
     'facebook: 1–3 propoziții și nimic altceva (linkul se adaugă automat). Prima propoziție spune în cel mult 120 de '
     'caractere ce se schimbă pentru cititor, cu locul și cifra sau termenul din sursă; nu copia primul paragraf. '
     'instagram: 2–4 propoziții, apoi cel mult 3 hashtag-uri locale. '
+    'imobiliare: true dacă subiectul e o clădire, un teren, o locuință, prețuri sau vânzări de proprietăți ori autorizații de '
+    'construire; false pentru rest, inclusiv impozite și incendii. relevanta: contează doar la imobiliare; testul din secțiunea 4b '
+    'a ghidului. Dacă nu trece clar niciun criteriu, pune niciuna. Dacă imobiliare=false, pune niciuna. '
     'persoane_publice: oamenii cu funcție publică din Vâlcea numiți în sursă (aleși, prefect, subprefect, '
     'lideri de partid, consilieri, purtători de cuvânt, directori de instituții), cu funcția exactă din sursă și '
     'partidul doar dacă sursa îl spune (altfel ""). Fără persoane private. '
@@ -674,6 +682,10 @@ class Redactie:
 
 # ---------------------------------------------------------------- propuneri
 
+def doar_la_imobiliare(articol: dict) -> bool:
+    return bool(articol.get('imobiliare')) and articol.get('relevanta', 'niciuna') == 'niciuna'
+
+
 def construieste_propunere(element: dict, articol: dict, verificare: dict, cand: datetime,
                            probleme_ciorna: int = 0, titlu: dict | None = None) -> dict:
     luna = cand.strftime('%Y-%m')
@@ -683,7 +695,8 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
     return {
         'articol': {
             'id': slug,
-            'section': articol['section'],
+            'section': SECTIUNE_IMOBILIARE if doar_la_imobiliare(articol) else articol['section'],
+            **({'imobiliare': True} if articol.get('imobiliare') else {}),
             'headline': articol['headline'].strip(),
             'dek': articol['dek'].strip(),
             'paragraphs': [p.strip() for p in articol['paragraphs'] if p.strip()],
@@ -704,6 +717,7 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'titlu': titlu,
             'scris': cand.isoformat(),
             'model': MODEL_SCRIERE,
+            'relevanta': articol.get('relevanta', '') if articol.get('imobiliare') else '',
             'persoane_publice': articol.get('persoane_publice') or [],
             'surse_de_baza': element.get('baza_citita') or [],
         },
@@ -768,6 +782,10 @@ def corp_pr(p: dict) -> str:
         detalii = ' · '.join(x for x in [ev.get('data'), ev.get('ora'), ev.get('loc'), ev.get('localitate'),
                                          ev.get('pret')] if x)
         agenda = f"\n\n**Intră în „Unde ieșim”:** {ev.get('categorie')} — {ev.get('titlu')} ({detalii})"
+    if a.get('imobiliare'):
+        agenda += ('\n\n**Apare doar la Imobiliare**, nu pe prima pagină și nici pe rețele: nu trece testul de relevanță.'
+                   if a['section'] == SECTIUNE_IMOBILIARE else
+                   f"\n\n**Imobiliare, intră și în fluxul principal:** {r.get('relevanta')}")
     foto = a.get('foto')
     poza = (f"\n\n**Foto:** `{foto['fisier']}`, credit {foto['credit']}. De verificat înainte de merge: fără copii "
             'recognoscibili, fără afiș electoral sau poză de promovare a titularului. Dacă e afiș sau grafică, nu '
@@ -992,7 +1010,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
 
     # ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
     for e in coada:
-        if e.get('stare') in ('nou', 'de_scris') and not e.get('alerta') and _norm_url(e.get('url')) in publicate:
+        if e.get('stare') in ('nou', 'de_scris') and not (e.get('alerta') or e.get('periodic')) and _norm_url(e.get('url')) in publicate:
             e['stare'] = 'deja_publicat'
 
     # subiectele propuse în ultimele 3 zile contează ca acoperite, chiar dacă PR-ul nu are încă merge

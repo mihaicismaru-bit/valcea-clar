@@ -8,6 +8,7 @@ import html
 from datetime import date
 
 RUTA = '/imobiliare/'
+SECTIUNE = 'IMOBILIARE'  # știrile care apar doar aici, nu și în fluxul principal
 TERMEN_LUNAR = 75  # zile de la publicarea unei statistici lunare; după două luni ratate dispare
 TERMEN_GHID = 120  # zile de la ultima verificare a pașilor pentru extrasul de carte funciară
 CUVINTE = ('cadastru', 'imobiliar', 'autorizatii-construire', 'impozite-locale', 'carte-funciara')
@@ -116,8 +117,8 @@ def bloc_extras(e):
     )
 
 
-def articole_legate(articole, limita=6):
-    return [a for a in articole if any(cuvant in a['id'] for cuvant in CUVINTE)][:limita]
+def articole_legate(articole, limita=12):
+    return [a for a in articole if a.get('imobiliare') or a.get('section') == SECTIUNE or any(cuvant in a['id'] for cuvant in CUVINTE)][:limita]
 
 
 def pagina(date_, articole, u, azi):

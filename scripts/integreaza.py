@@ -192,9 +192,14 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
             'published': cand.isoformat(),
         })
         articole.insert(0, art)
-        curente.insert(0, art['id'])
         titluri.append(art['headline'])
         social = p.get('social') or {}
+        if art['section'] == 'IMOBILIARE':  # nu a trecut testul de relevanță: doar pagina „Imobiliare”, fără prima pagină și rețele
+            art.update({'archive_only': True, 'active_now': False, 'archive_status': 'archived'})
+            arhiva.insert(0, art['id'])
+            social = {}
+        else:
+            curente.insert(0, art['id'])
         if social.get('facebook') or social.get('instagram'):
             SOCIAL.mkdir(parents=True, exist_ok=True)
             (SOCIAL / f'{art["id"]}.json').write_text(json.dumps({
