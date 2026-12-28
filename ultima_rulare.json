@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-28T13:08:23+00:00",
+ "cand": "2026-12-28T13:53:13+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -33,14 +33,14 @@
    "sursa": "isu-valcea-stiri",
    "http": 200,
    "linkuri": 18,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "isu-valcea-comunicate",
    "http": 200,
    "linkuri": 18,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -96,7 +96,7 @@
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 122,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -110,7 +110,7 @@
    "sursa": "teatrul-anton-pann",
    "http": 200,
    "linkuri": 86,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -152,7 +152,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 56,
-   "noi": 3,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -165,8 +165,8 @@
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 0,
-   "noi": 0,
+   "linkuri": 3,
+   "noi": 3,
    "eroare": ""
   },
   {
@@ -348,7 +348,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -362,21 +362,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 4,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 62,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 109,
-   "noi": 6,
+   "noi": 1,
    "eroare": ""
   },
   {

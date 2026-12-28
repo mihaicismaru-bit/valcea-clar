@@ -1,165 +1,5 @@
 [
  {
-  "id": "39bd811b78d3",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ue-si-regatul-unit-prelungesc-regimul-vamal-preferential-pentru-vehiculele-electrice/",
-  "text": "UE și Regatul Unit prelungesc regimul vamal preferențial pentru vehiculele electrice",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "39bd811b78d3",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect european (regim vamal UE-Regatul Unit), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "b9bac284635a",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/comerciantii-americani-de-brazi-anticipeaza-un-sezon-mai-slab/",
-  "text": "Comercianții americani de brazi anticipează un sezon mai slab",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b9bac284635a",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect din SUA (comercianți de brazi), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "9220249f76ff",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/vanzari-record-pentru-marile-case-de-licitatii-in-2026/",
-  "text": "Vânzări record pentru marile case de licitații în 2026",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9220249f76ff",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect internațional (case de licitații), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "8438f3b48031",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/congresul-american-a-aprobat-restrictiile-privind-exportul-de-cipuri/",
-  "text": "Congresul american a aprobat restricțiile privind exportul de cipuri",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8438f3b48031",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect american (restricții export cipuri), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "8aec19598b8b",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/slovenia-pregateste-monitorizarea-vitezei-medii-pe-autostrazi/",
-  "text": "Slovenia pregătește monitorizarea vitezei medii pe autostrăzi",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8aec19598b8b",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect din Slovenia (monitorizare viteză), fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "2adcf2dcb6a5",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/ppc-isi-extinde-capacitatile-de-stocare-a-energiei-in-bulgaria/",
-  "text": "PPC își extinde capacitățile de stocare a energiei în Bulgaria",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2adcf2dcb6a5",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Știre economică despre o companie din Bulgaria, fără legătură cu județul Vâlcea."
-  }
- },
- {
-  "id": "c9d76ac9a4b4",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/program-special-al-supermarketurilor-de-craciun/",
-  "text": "Program special al supermarketurilor de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c9d76ac9a4b4",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Program național al supermarketurilor, nu este specific pentru județul Vâlcea."
-  }
- },
- {
-  "id": "2035ad525f64",
-  "sursa": "radio-oltenia",
-  "sursa_nume": "Radio Oltenia Craiova",
-  "url": "https://www.radiooltenia.ro/supravegherea-digitala-abuziva-ar-putea-fi-sanctionata-explicit-in-codul-penal/",
-  "text": "Supravegherea digitală abuzivă ar putea fi sancționată explicit în Codul penal",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "regiune",
-  "gasit": "2026-12-22T09:52:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2035ad525f64",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Modificare legislativă la nivel național, fără legătură directă cu Vâlcea."
-  }
- },
- {
   "id": "b3ee9b3c43aa",
   "sursa": "radio-oltenia",
   "sursa_nume": "Radio Oltenia Craiova",
@@ -8565,6 +8405,102 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T13:08:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "3bef082a2471",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-un-autoturism-in-municipiul-ramnicu-valcea-913",
+  "text": "Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "086cb270ea60",
+  "sursa": "isu-valcea-stiri",
+  "sursa_nume": "ISU Vâlcea — știri locale",
+  "url": "https://isuvl.igsu.ro/stiri-locale/incendiu-izbucnit-la-o-casa-din-localitatea-calimanesti-912",
+  "text": "Incendiu izbucnit la o casă din localitatea Călimănești",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "5299f00e4342",
+  "sursa": "isu-valcea-comunicate",
+  "sursa_nume": "ISU Vâlcea — comunicate de presă",
+  "url": "https://isuvl.igsu.ro/comunicate-de-presa/misiunile-pompierilor-valceni-in-ultimele-72-de-ore-911",
+  "text": "Misiunile pompierilor vâlceni în ultimele 72 de ore",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "dc30b5684c38",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/28/acum-accident-pe-valea-oltului-la-caineni-patru-autoturisme-implicate-o-victima-si-trafic-blocat/",
+  "text": "ACUM – ACCIDENT pe VALEA OLTULUI, la Câineni! Patru autoturisme implicate, o victimă și trafic blocat",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f1b452b20b47",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/lora-canta-de-revelion-in-centrul-municipiului-ramnicu-valcea/",
+  "text": "Lora cântă de Revelion în centrul municipiului Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "01fe6e846a70",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/copiii-din-ramnicu-valcea-ar-urma-sa-invete-gratuit-sa-inoate-la-noul-bazin-din-goranu/",
+  "text": "Copiii din Râmnicu Vâlcea ar urma să învețe gratuit să înoate la noul bazin din Goranu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "fdb30b7342a5",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cj-valcea-solicita-32-de-milioane-de-lei-pentru-o-sursa-alternativa-de-apa/",
+  "text": "CJ Vâlcea solicită 32 de milioane de lei pentru o sursă alternativă de apă",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-28T13:53:13+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e861dd06d452",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/actualitate/incendiu-la-o-masina-pe-o-strada-din-ramnicu-valcea-pompierii-au-intervenit-de-urgenta/",
+  "text": "Incendiu la o mașină, pe o stradă din Râmnicu Vâlcea! Pompierii au intervenit de urgență",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-28T13:53:13+00:00",
   "stare": "nou"
  }
 ]
