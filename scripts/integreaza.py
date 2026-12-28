@@ -202,6 +202,7 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'url': f'{SITE}/stiri/{art["id"]}/', 'published': art['published'],
                 'facebook': social.get('facebook', ''), 'instagram': social.get('instagram', ''),
                 **({'reel': social['reel']} if social.get('reel') else {}),
+                **({'reel_credit': social['reel_credit']} if 'reel_credit' in social else {}),
                 'paragraphs': art.get('paragraphs') or [],
                 'surse': art.get('sources') or [],
                 'sursa_url': (p.get('redactie') or {}).get('sursa_url', ''),
