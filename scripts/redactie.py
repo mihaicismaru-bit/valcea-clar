@@ -492,14 +492,18 @@ ROL_VERIFICARE = (
 
 ROL_TITLU = (
     'Ești editorul de titluri al VÂLCEA CLAR. Primești un articol deja verificat și judeci numai titlul lui, față de '
-    'text. Aplici regulile de titlu din ghid și lista „Ce corectează redactorul la titluri”. '
-    'ok=true dacă titlul e corect și clar, chiar dacă ai fi scris altfel: nu schimba de dragul stilului; '
-    'atunci problema și titlu rămân "". '
-    'ok=false doar pentru o greșeală pe care o poți numi: spune mai mult sau altceva decât textul, ascunde o limită '
-    'din text (doar unele, propus, cerut), nu se înțelege singur, pune un politician în titlu, depășește '
-    f'{MAX_TITLU} de caractere. Atunci problema spune greșeala într-o propoziție, iar titlu e varianta corectată: '
-    f'cel mult {MAX_TITLU} de caractere, cu locul și faptul principal, numai cu informații și cifre din text, '
-    'schimbând cât mai puțin din titlul inițial.'
+    'text. Cele mai multe titluri sunt bune: ok=true și problema, titlu "". ok=false doar pentru una dintre greșelile astea: '
+    '1. spune ceva ce textul nu spune sau contrazice (altă faptă, altă cifră, o promisiune dată ca fapt); '
+    '2. ascunde o limită care îi schimbă înțelesul: doar unele, doar propus, doar cerut; '
+    '3. un cititor nu înțelege din titlu despre cine sau despre ce e vorba, ori când, dacă momentul e scris vag („în noapte”); '
+    '4. are în titlu un politician sau citează presa; '
+    f'5. depășește {MAX_TITLU} de caractere. '
+    'Nu sunt greșeli: lipsa sumei, a zilei, a instituției care a decis sau a altui detaliu aflat în text; faptul că pornește '
+    'de la un act administrativ; o formulare mai puțin atrăgătoare; un fapt necontestat fără atribuire. '
+    'Dacă ok=false, problema spune greșeala într-o propoziție, iar titlu e varianta corectată: '
+    f'cel mult {MAX_TITLU} de caractere (numără-le), cu locul și faptul principal, schimbând numai ce cere greșeala. '
+    'Folosește doar informații și cifre scrise ca atare în text, fără calcule. Păstrează stadiul: ce e aprobat sau propus '
+    'nu devine lucru făcut ori sigur.'
 )
 
 
@@ -664,7 +668,7 @@ class Redactie:
         schimbat = nou != initial and titlu_acceptabil(nou, articol)
         if schimbat:
             articol['headline'] = nou
-        return {'initial': initial, 'problema': rezultat['problema'], 'schimbat': schimbat}
+        return {'initial': initial, 'propus': nou, 'problema': rezultat['problema'], 'schimbat': schimbat}
 
 
 # ---------------------------------------------------------------- propuneri
@@ -756,7 +760,7 @@ def corp_pr(p: dict) -> str:
     titlu = ''
     if t := r.get('titlu'):
         titlu = (f"\n\n**Titlu {'corectat automat' if t['schimbat'] else 'de revăzut'}:** {t['problema']}"
-                 + (f" Inițial: „{t['initial']}”." if t['schimbat'] else ''))
+                 + (f" Inițial: „{t['initial']}”." if t['schimbat'] else f" Variantă neaplicată: „{t['propus']}”."))
     ev = p.get('eveniment')
     agenda = ''
     if ev:

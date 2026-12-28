@@ -248,7 +248,7 @@ class RedactieTests(unittest.TestCase):
         p = self._propunere()
         self.assertEqual(p['articol']['headline'], nou)
         self.assertEqual(p['redactie']['titlu'],
-                         {'initial': ARTICOL['headline'], 'problema': 'nu e tot orașul', 'schimbat': True})
+                         {'initial': ARTICOL['headline'], 'propus': nou, 'problema': 'nu e tot orașul', 'schimbat': True})
         corp = redactie.corp_pr(p)
         self.assertIn('Titlu corectat automat', corp)
         self.assertIn(ARTICOL['headline'], corp)
