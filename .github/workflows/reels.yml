@@ -48,6 +48,24 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-inter >/dev/null
           pip install --quiet 'pillow>=11' 'numpy>=2' anthropic
+      - name: PROBĂ temporară TikTok
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import sys, os, json
+          sys.path.insert(0, 'scripts')
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import buffer, reels
+          i, k = 'valcea-locuri-de-munca-stat-dosare-ianuarie-2027', os.environ['BUFFER_API_KEY']
+          org, c = buffer.canal(k)
+          text = reels.legenda_tiktok(json.load(open(f'editorial/social/{i}.json')), '')
+          d = buffer.postare(c, text, buffer.incarca(k, org, Path(f'editorial/reels/{i}.mp4')), None, datetime.now(timezone.utc), False)
+          p = buffer.creeaza(k, d | {'mode': 'addToQueue', 'saveToDraft': True})
+          print('CIORNĂ', buffer.cere(k, 'query { post(input: {id: "%s"}) { status text } }' % p))
+          print(buffer.cere(k, 'mutation { deletePost(input: {id: "%s"}) { __typename } }' % p))
+          PY
       - name: Videoclip de probă
         if: github.event_name == 'workflow_dispatch' && inputs.doar_proba
         env:
@@ -79,6 +97,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && !inputs.doar_proba && !inputs.rezumat
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ART_ID: ${{ inputs.id }}
         run: python3 scripts/reels.py posteaza --stare stare --iesire reels --id "$ART_ID"
       - name: Salvează evidența

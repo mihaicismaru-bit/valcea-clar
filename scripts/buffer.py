@@ -99,11 +99,11 @@ def incarca(cheie: str, org: str, video: Path, trimite=trimite, cere=cere, dormi
     return fisier['id']
 
 
-def postare(canal_id: str, text: str, fisier: str, la: datetime | None, acum: datetime) -> dict:
-    """Clipurile cu personaje poartă întotdeauna eticheta TikTok de conținut AI."""
+def postare(canal_id: str, text: str, fisier: str, la: datetime | None, acum: datetime, ai: bool = True) -> dict:
+    """`ai` pune eticheta TikTok de conținut AI; clipurile cu personaje o poartă întotdeauna."""
     d = {'channelId': canal_id, 'text': text, 'assets': [{'video': {'id': fisier}}], 'schedulingType': 'automatic',
          'needsApproval': False, 'mode': 'shareNow',
-         'metadata': {'tiktok': {'isAiGenerated': True, 'isBrandOrganic': False, 'isBrandedContent': False}}}
+         'metadata': {'tiktok': {'isAiGenerated': ai, 'isBrandOrganic': False, 'isBrandedContent': False}}}
     if la and la > acum + timedelta(minutes=2):
         d |= {'mode': 'customScheduled', 'dueAt': la.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}
     return d
@@ -116,6 +116,31 @@ def creeaza(cheie: str, date: dict, cere=cere) -> str:
     if not r.get('post'):
         raise Refuzat(str(r.get('message', 'refuzat fără motiv'))[:250])
     return r['post']['id']
+
+
+def publica(cheie: str, video: Path, text: str, e: dict, salveaza, la: datetime | None = None, ai: bool = True,
+            acum: datetime | None = None) -> bool:
+    """Trimite un clip pe TikTok și ține evidența în `e`, ca să nu plece de două ori."""
+    if e.get('tiktok'):
+        print(f'TikTok: trimis deja sau neclar ({e["tiktok"]}).')
+        return True
+    try:
+        if not cheie:
+            raise Refuzat('secretul BUFFER_API_KEY lipsește')
+        org, canal_id = canal(cheie)
+        date = postare(canal_id, text, incarca(cheie, org, video), la, acum or datetime.now(timezone.utc), ai)
+        e['tiktok'] = 'neclar: verifică în Buffer'  # rămâne așa dacă rularea moare înainte de răspuns
+        salveaza()
+        e['tiktok'] = creeaza(cheie, date)
+        e.pop('eroare_tiktok', None)
+        print(f'TikTok, prin Buffer: {video.stem}')
+    except (Refuzat, Neclar) as err:
+        if isinstance(err, Refuzat):
+            e.pop('tiktok', None)
+        e['eroare_tiktok'] = str(err)[:200]
+        print(f'Eroare TikTok la {video.stem}: {e["eroare_tiktok"]}')
+    salveaza()
+    return 'eroare_tiktok' not in e
 
 
 def proba(cheie: str, video: Path) -> str:

@@ -153,6 +153,34 @@ class TestReels(unittest.TestCase):
         pagina.assert_not_called()
         self.assertTrue(json.loads((self.stare / 'reels.json').read_text())['a']['fara_foto'])
 
+    def test_tiktok_doar_cand_e_pornit_si_desparte_erorile(self):
+        self.scrie(articol('a'))
+        video = self.stare / 'a.mp4'
+        video.write_bytes(b'mp4')
+        for pornit in (False, True):
+            self.cfg.write_text(json.dumps({'activ': True, 'tiktok': pornit}), encoding='utf-8')
+            (self.stare / 'reels.json').unlink(missing_ok=True)
+            with mock.patch.object(social, 'pagina_live', return_value=True), \
+                    mock.patch.object(reels, 'fa_video', return_value=(video, {'credit': 'Foto: X'})), \
+                    mock.patch.object(social, 'deschide_pagina', return_value=({'id': 'P'}, 't')), \
+                    mock.patch.object(reels, 'reel_facebook', side_effect=RuntimeError('Graph 500')), \
+                    mock.patch.dict('os.environ', BUFFER_API_KEY='k'), \
+                    mock.patch.multiple(reels.buffer, canal=mock.Mock(return_value=('O', 'C')),
+                                        incarca=mock.Mock(return_value='V'), creeaza=mock.Mock(return_value='b1')):
+                reels.posteaza(self.stare, 'tok', self.stare / 'v', fortat='a')
+                chemat = reels.buffer.creeaza
+                self.assertEqual(chemat.called, pornit)
+            e = json.loads((self.stare / 'reels.json').read_text(encoding='utf-8'))['a']
+            self.assertEqual((e['eroare'], e.get('tiktok')), ('Graph 500', 'b1' if pornit else None))
+        self.assertFalse(chemat.call_args.args[1]['metadata']['tiktok']['isAiGenerated'])
+
+    def test_legenda_tiktok(self):
+        art = {**articol('a'), 'instagram': 'Text. Lista completă: link în bio. #a #b #c #d #e #f'}
+        self.assertEqual(reels.legenda_tiktok(art, 'Foto: X'), 'Text. Lista completă: valceaclar.ro.\n\nFoto: X.\n\n#a #b #c #d #e')
+        for text in ('Text. #a', 'Text. Link în bio. #a'):
+            art['instagram'] = text
+            self.assertEqual(reels.legenda_tiktok(art, ''), 'Text.\n\nArticolul complet: valceaclar.ro\n\n#a')
+
     def test_publica_pe_ambele_retele(self):
         self.cfg.write_text('{"activ": true}', encoding='utf-8')
         self.scrie(articol('a'))
