@@ -1,9 +1,136 @@
 {
-  "updated_local": "2026-12-28T16:17:23+02:00",
+  "updated_local": "2026-12-29T09:10:17+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Râmnicu Vâlcea primește alte 10 milioane de lei pentru căldură. Total: 40 de milioane",
+      "dek": "Guvernul a aprobat banii luni, 28 decembrie, din Fondul de rezervă. Împreună cu sumele din noiembrie și de la mijlocul lunii decembrie, orașul ajunge la 40 de milioane de lei.",
+      "paragraphs": [
+        "Guvernul a alocat luni, 28 decembrie, încă 10 milioane de lei municipiului Râmnicu Vâlcea, din Fondul de rezervă bugetară. Hotărârea a fost pe ordinea de zi a ședinței extraordinare de luni seară.",
+        "Banii sunt pentru „asigurarea continuității serviciului public de alimentare cu energie termică în sistem centralizat”, potrivit comunicatului Guvernului, citat de AGERPRES.",
+        "Este a doua alocare din această lună. Guvernul a mai aprobat 20 de milioane de lei pe 12 noiembrie și 10 milioane pe 14 decembrie. Adunate, cele trei sume ajung la 40 de milioane de lei."
+      ],
+      "sources": [
+        {
+          "name": "Guvernul României — comunicatul despre ședința extraordinară din 28 decembrie, publicat de AGERPRES",
+          "url": "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---guvern--1625965",
+          "tier": "T1"
+        },
+        {
+          "name": "AGERPRES — sumele alocate din Fondul de rezervă, conform comunicatului Guvernului",
+          "url": "https://agerpres.ro/politic/2026/12/28/guvernul-a-alocat-sume-suplimentare-pentru-mai-multe-unitati-administrativ-teritoriale-din-fondul-de--1625992",
+          "tier": "T2"
+        },
+        {
+          "name": "Guvernul României — comunicatul din 14 decembrie, publicat de AGERPRES",
+          "url": "https://agerpres.ro/comunicate/2026/12/14/comunicat-de-presa---guvern--1622369",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000147,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T09:10:17+02:00",
+      "image_caption": "Foto de context: Winmarkt, lângă pasajul din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_fetch_url": "editorial/foto/winmarkt-craciun-2026-12.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
+      "section": "SPORT",
+      "headline": "Baschet: CS Vâlcea 1924 a pierdut la un punct, 102–103, meciul cu CSO Voluntari",
+      "dek": "Partida de luni seară, de la Sala Traian, s-a decis în prelungiri. A fost ultimul meci al anului pentru echipa din Râmnicu Vâlcea.",
+      "paragraphs": [
+        "CS Vâlcea 1924 a pierdut luni, 28 decembrie, cu 102–103 în fața echipei CSO Voluntari, în Liga Națională de Baschet. Meciul s-a jucat la Sala Traian din Râmnicu Vâlcea și s-a decis după prelungiri.",
+        "La pauză, gazdele conduceau cu 48–34. „O înfrângere dureroasă, decisă la limită”, a scris clubul după meci.",
+        "A fost ultima partidă din 2026 pentru CS Vâlcea 1924. Clubul le-a mulțumit suporterilor din sală și le-a transmis că echipa revine în 2027."
+      ],
+      "sources": [
+        {
+          "name": "CS Vâlcea 1924 — postarea cu scorul final, 28 decembrie",
+          "url": "https://www.instagram.com/p/DhgVQY1NWyk/",
+          "tier": "T1"
+        },
+        {
+          "name": "CS Vâlcea 1924 — mesajul de după meci, 28 decembrie",
+          "url": "https://www.instagram.com/p/DhgWKActbfT/",
+          "tier": "T1"
+        },
+        {
+          "name": "CS Vâlcea 1924 — scorul la pauză",
+          "url": "https://www.instagram.com/p/DhgL_qWRvxA/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000146,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/cs-valcea-1924-cso-voluntari-102-103-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T09:10:17+02:00",
+      "image_cautat": "2026-12-29"
+    },
+    {
+      "id": "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Băile Olănești: un bărbat a murit după ce a căzut cu ATV-ul în albia unui râu",
+      "dek": "Accidentul a avut loc duminică seară, 27 decembrie, pe un drum forestier. Poliția cercetează împrejurările, într-un dosar penal pentru ucidere din culpă.",
+      "paragraphs": [
+        "Un bărbat a murit duminică, 27 decembrie, după ce a căzut cu ATV-ul în albia unui râu, în zona Băile Olănești. Polițiștii din oraș au fost anunțați în jurul orei 20:30, potrivit Poliției Vâlcea.",
+        "La fața locului au ajuns polițiști, pompieri și un echipaj de ambulanță. Bărbatul a fost găsit inconștient lângă ATV, iar medicii au constatat decesul.",
+        "Din primele cercetări ale poliției, el mergea pe drumul forestier Bacea, dinspre zona Folea spre Băile Olănești. Într-o curbă la dreapta ar fi pierdut controlul, iar ATV-ul a căzut circa 10 metri și s-a lovit de o stâncă.",
+        "Cercetările continuă, într-un dosar penal pentru ucidere din culpă, pentru stabilirea tuturor împrejurărilor."
+      ],
+      "sources": [
+        {
+          "name": "Poliția Vâlcea — comunicatul din 28 decembrie, publicat de AGERPRES",
+          "url": "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---inspectoratul-de-politie-judetean-valcea--1625755",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-baile-olanesti-accident-atv-drum-forestier-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000145,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/baile-olanesti-accident-atv-drum-forestier-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T09:10:17+02:00",
+      "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
+      "image_credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-autorizatii-construire-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -520,9 +647,9 @@
       "priority": 2000135,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-27T15:59:48+02:00",
       "image_cautat": "2026-12-27"
     },
@@ -549,9 +676,9 @@
       "priority": 2000134,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-actiune-alcool-droguri-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-27T15:58:33+02:00",
       "image_cautat": "2026-12-27"
     },
@@ -578,9 +705,9 @@
       "priority": 2000133,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-27T11:57:33+02:00",
       "image_caption": "Foto de context: Calea lui Traian, zona Cozia, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/calea-lui-traian-craciun-2026-12.jpg",
@@ -5722,6 +5849,9 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
+    "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
+    "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
     "ramnicu-valcea-autorizatii-construire-decembrie-2026",
     "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
@@ -5730,12 +5860,12 @@
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
     "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
     "ocnele-mari-winter-run-buridava-februarie-2027",
-    "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
-    "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
-    "valcea-actiune-alcool-droguri-decembrie-2026",
-    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026"
+    "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
+    "valcea-actiune-alcool-droguri-decembrie-2026",
+    "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
     "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
     "brezoi-dn7-ansamblu-rutier-derapat-trafic-26-decembrie-2026",
     "vrancea-11-cutremure-craciun-decembrie-2026",
