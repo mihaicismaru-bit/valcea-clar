@@ -1,9 +1,78 @@
 {
-  "updated_local": "2026-12-29T09:10:17+02:00",
+  "updated_local": "2026-12-29T09:18:45+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Vâlcea: un minor a murit după un accident rutier produs luni, 28 decembrie",
+      "dek": "Un autoturism ar fi lovit un triciclu în care se aflau doi minori. Polițiștii continuă cercetările, potrivit IPJ Vâlcea.",
+      "paragraphs": [
+        "Un minor a murit după un accident rutier produs luni, 28 decembrie, în jurul orei 12:00, în județul Vâlcea, potrivit IPJ Vâlcea.",
+        "Din verificările polițiștilor, conducătorul unui autoturism ar fi intrat în coliziune cu un triciclu în care se aflau doi minori. Cei doi minori au fost răniți și transportați la spital.",
+        "În cursul serii, potrivit IPJ Vâlcea, a survenit decesul unuia dintre minori. Conducătorul auto a fost testat cu aparatul etilotest, iar rezultatul a fost negativ.",
+        "Polițiștii continuă cercetările pentru stabilirea cauzelor și a împrejurărilor în care s-a produs accidentul."
+      ],
+      "sources": [
+        {
+          "name": "IPJ Vâlcea — știre de presă din 28 decembrie 2026",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525604",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000149,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-accident-rutier-minor-decedat-28-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T09:18:45+02:00",
+      "image_cautat": "2026-12-29"
+    },
+    {
+      "id": "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "DN 7, la Lotrișor: trafic alternativ marți dimineață, după derapajul unui camion",
+      "dek": "Semiremorca blochează sensul Sibiu – Râmnicu Vâlcea, a anunțat Poliția Vâlcea marți dimineață, 29 decembrie. Circulația este dirijată până la eliberarea drumului.",
+      "paragraphs": [
+        "Circulația pe DN 7, în zona Lotrișor, se desfășoară alternativ, pe un singur sens, a anunțat Poliția Vâlcea marți dimineață, 29 decembrie. Evenimentul rutier s-a soldat doar cu pagube materiale.",
+        "Un autocamion ar fi derapat și ar fi ajuns în șanțul de pe marginea drumului. Semiremorca blochează sensul de mers Sibiu – Râmnicu Vâlcea. Nu au fost înregistrate victime.",
+        "Polițiștii rutieri se află la fața locului și dirijează circulația alternativ, pe un singur sens, până la eliberarea părții carosabile.",
+        "Polițiștii recomandă șoferilor să fie prudenți, să adapteze viteza la condițiile de drum, să păstreze distanța de siguranță și să respecte indicațiile polițiștilor rutieri."
+      ],
+      "sources": [
+        {
+          "name": "IPJ Vâlcea — știrea de presă din 29 decembrie",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525848",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000148,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T09:18:45+02:00",
+      "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
+      "image_credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
       "section": "BANI PUBLICI",
@@ -557,9 +626,9 @@
       "priority": 2000137,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ocnele-mari-winter-run-buridava-februarie-2027/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-27T20:09:31+02:00",
       "image_caption": "Foto de context: Ocnele Mari, 2023; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202064.JPG",
@@ -608,9 +677,9 @@
       "priority": 2000136,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-27T16:03:08+02:00",
       "image_caption": "Foto de context: Palatul Administrativ: Consiliul Județean și Prefectura Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/consiliul-judetean-prefectura-valcea-2026-08.jpg",
@@ -5849,6 +5918,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
+    "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
     "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
     "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
@@ -5858,11 +5929,11 @@
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
-    "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
-    "ocnele-mari-winter-run-buridava-februarie-2027",
-    "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026"
+    "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ocnele-mari-winter-run-buridava-februarie-2027",
+    "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
     "valcea-actiune-alcool-droguri-decembrie-2026",
     "ramnicu-valcea-dn64-viteza-sanctiuni-decembrie-2026",
