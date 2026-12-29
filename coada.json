@@ -8852,7 +8852,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9cecf3f63ebf",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicat T1 al Poliției Vâlcea despre o persoană reținută pentru 24 de ore, nu e acoperit de titlurile publicate. Doar titlul e disponibil, fără corpul comunicatului. Trece pe la redactor: persoană reținută, prezumția de nevinovăție."
+  }
  },
  {
   "id": "ceb8161446c5",
