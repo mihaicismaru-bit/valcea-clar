@@ -691,8 +691,8 @@
   "foto": "dd43a32f5fa10973f06bd067f4bf54d3e722d784"
  },
  "proba-instagram-parcare-revelion-decembrie-2026": {
-  "incercari": 1,
-  "eroare": "Încărcarea video a eșuat: HTTP 400",
+  "incercari": 2,
+  "eroare": "Încărcarea video a eșuat: HTTP 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "tiktok": "6b3411338c7ad6599fecc3a9"
  }
 }
