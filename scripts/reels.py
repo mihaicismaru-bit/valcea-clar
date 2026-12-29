@@ -371,7 +371,7 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         e['incercari'] = e.get('incercari', 0) + 1
         credit = meta.get('credit', '')
         try:
-            if not e.get('facebook'):
+            if not e.get('facebook') and 'facebook' in art.get('retele', ['facebook']):
                 e['facebook'] = reel_facebook(pagina['id'], token, video, art, credit)
                 print(f'Reel Facebook: {art["headline"]}')
             if ig_id and not e.get('instagram'):
