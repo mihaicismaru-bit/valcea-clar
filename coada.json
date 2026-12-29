@@ -8946,6 +8946,38 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-29T05:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "50af7e034d70",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de categorie națională a Arhiepiscopiei, nu o știre concretă. Nu privește județul Vâlcea și nu conține un fapt util."
+  }
+ },
+ {
+  "id": "636ff9683441",
+  "sursa": "cautare",
+  "sursa_nume": "indiscret.ro",
+  "url": "https://www.indiscret.ro/2026/12/28/valcea-peste-350-de-copii-din-budesti-au-primit-cadouri-de-craciun-din-partea-administratiei-locale/",
+  "text": "Vâlcea: Peste 350 de copii din Budești au primit cadouri de Crăciun din partea administrației locale.   - Indiscret.ro",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T05:55:05+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "636ff9683441",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Miezul este distribuirea de cadouri de Crăciun de administrația locală din Budești, deci imagine pentru aleși, fără un fapt util pentru cititori. Sursa este presa (T2), fără document oficial."
+  }
  }
 ]
