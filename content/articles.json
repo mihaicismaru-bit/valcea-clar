@@ -1,9 +1,56 @@
 {
-  "updated_local": "2026-12-29T09:18:45+02:00",
+  "updated_local": "2026-12-29T11:21:56+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
+      "section": "EVENIMENTE",
+      "headline": "Horezu: I.Gh. Duca, comemorat marți, la 93 de ani de la asasinare",
+      "dek": "Sunt programate depuneri de coroane la Râmnicu Vâlcea și Horezu și un parastas la Urșani. La Horezu au venit Ilie Bolojan și Ludovic Orban. Știre în desfășurare.",
+      "paragraphs": [
+        "Fostul prim-ministru liberal I.Gh. Duca este comemorat marți, 29 decembrie, la Râmnicu Vâlcea și Horezu. Se împlinesc 93 de ani de la asasinarea lui.",
+        "Programul primit de la PNL cuprinde depuneri de coroane de flori la Râmnicu Vâlcea și la Horezu, apoi un parastas la bisericuța din Urșani, localitate care ține de orașul Horezu.",
+        "Președintele PNL, Ilie Bolojan, și președintele Forței Dreptei, Ludovic Orban, sunt la Horezu pentru comemorare, potrivit informațiilor redacției.",
+        "I.Gh. Duca a fost ucis de legionari pe 29 decembrie 1933, pe peronul gării din Sinaia, când era prim-ministru. Este înmormântat la Urșani.",
+        "Știre în desfășurare. O completăm pe măsură ce apar informații noi."
+      ],
+      "sources": [
+        {
+          "name": "PNL — programul comemorării din 29 decembrie 2026, document primit de redacție",
+          "url": "https://pnl.ro/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "foto": {
+        "fisier": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
+        "credit": "gov.ro / Guvernul României, prin Wikimedia Commons",
+        "sursa": "https://commons.wikimedia.org/wiki/File:Ilie_Bolojan_(16_April_2026).jpg",
+        "legenda": "Ilie Bolojan, președintele PNL. Imagine de arhivă de la o ședință de guvern din 16 aprilie 2026, nu de la Horezu"
+      },
+      "priority": 2000150,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T11:21:56+02:00",
+      "image_caption": "Ilie Bolojan, președintele PNL. Imagine de arhivă de la o ședință de guvern din 16 aprilie 2026, nu de la Horezu",
+      "image_origin_url": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
+      "image_fetch_url": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ilie_Bolojan_(16_April_2026).jpg",
+      "image_credit": "gov.ro / Guvernul României, prin Wikimedia Commons",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
       "section": "URGENȚE",
@@ -585,9 +632,9 @@
       "priority": 2000138,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-27T20:09:31+02:00",
       "image_caption": "Foto de context: Parcul Capela, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
@@ -5918,6 +5965,7 @@
     }
   ],
   "current_story_ids": [
+    "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
     "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
     "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
@@ -5928,10 +5976,10 @@
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
-    "ramnicu-valcea-scm-handbal-european-league-program-2027",
-    "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026"
+    "ramnicu-valcea-scm-handbal-european-league-program-2027"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
     "ocnele-mari-winter-run-buridava-februarie-2027",
     "valcea-avarie-apa-goranu-raport-apavil-consiliul-judetean-decembrie-2026",
     "ramnicu-valcea-cs-valcea-1924-derby-sala-traian-decembrie-2026",
