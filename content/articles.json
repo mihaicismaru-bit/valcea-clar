@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-29T11:59:50+02:00",
+  "updated_local": "2026-12-29T17:48:18+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Râmnicu Vâlcea: un polițist a refuzat 2.000 de lei de la un șofer, potrivit DGA",
+      "dek": "Oferta ar fi fost făcută pe 27 decembrie, la un control în trafic. Polițistul a sesizat Direcția Generală Anticorupție, iar parchetul a fost informat.",
+      "paragraphs": [
+        "Un polițist din cadrul IPJ Vâlcea a refuzat 2.000 de lei pe care un șofer i-ar fi oferit la un control, a anunțat marți Serviciul Județean Anticorupție Vâlcea. Fapta sesizată ar fi avut loc duminică, 27 decembrie, în Râmnicu Vâlcea.",
+        "Potrivit comunicatului, polițistul a oprit un autovehicul neînmatriculat, iar șoferul mirosea a alcool. Acesta ar fi oferit banii ca să scape de măsurile legale.",
+        "Polițistul a anunțat Call-center-ul anticorupție. Sesizarea privește o posibilă faptă de dare de mită. Parchetul competent a fost informat și urmează să dispună măsurile legale."
+      ],
+      "sources": [
+        {
+          "name": "DGA, Serviciul Județean Anticorupție Vâlcea — comunicatul din 29 decembrie, publicat de AGERPRES",
+          "url": "https://agerpres.ro/comunicate/2026/12/29/comunicat-de-presa---directia-generala-anticoruptie---serviciul-judetean-anticoruptie-valcea--1626124",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000152,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T17:48:18+02:00",
+      "image_caption": "Foto de context: Mașină a Poliției Române, 2018; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2002.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2002.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Police_car_of_Romaina_02.jpg",
+      "image_credit": "Dickelbers / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
       "section": "LOCURI DE MUNCĂ",
@@ -599,9 +638,9 @@
       "priority": 2000140,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-locuri-de-munca-stat-dosare-ianuarie-2027/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-28T09:24:46+02:00",
       "image_caption": "Foto de context: Bărbătești, văzut din dronă, 2023; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Imagine%20din%20drona%20a%20satului%20Barbatesti.jpg?width=1920",
@@ -6005,6 +6044,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
     "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
     "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
     "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
@@ -6015,10 +6055,10 @@
     "ramnicu-valcea-autorizatii-construire-decembrie-2026",
     "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
-    "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
-    "valcea-locuri-de-munca-stat-dosare-ianuarie-2027"
+    "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
     "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
     "ocnele-mari-winter-run-buridava-februarie-2027",
