@@ -1,0 +1,58 @@
+{
+ "articol": {
+  "id": "apavil-dezmintire-avarie-conducta-hobas-dn-600-decembrie-2026",
+  "section": "UTIL",
+  "headline": "Apavil: apa nu este oprită pentru intervenția la conducta Hobas Dn 600",
+  "dek": "Apavil dezminte informațiile apărute pe Facebook despre o nouă avarie majoră pe conducta Hobas Dn 600. Potrivit companiei, furnizarea apei potabile nu este afectată.",
+  "paragraphs": [
+   "Apavil S.A. spune că alimentarea cu apă nu este afectată și că toți locuitorii au în continuare apă potabilă la parametri normali. Compania dezminte informațiile distribuite pe Facebook despre o nouă avarie majoră în același punct de pe conducta principală de transport Hobas Dn 600.",
+   "Potrivit Apavil, intervenția necesară în teren este punctuală și tehnică. Ea nu afectează continuitatea serviciului și nu presupune oprirea apei potabile.",
+   "Echipele de intervenție ale companiei sunt mobilizate și vor remedia situația tehnică semnalată în cel mai scurt timp posibil, spune Apavil, fără disconfort pentru abonați.",
+   "Compania îi roagă pe cetățeni să se informeze din surse oficiale: site-ul www.apavil.ro sau Dispeceratul, la telefoanele 0350 802 160 și 0350 801 901."
+  ],
+  "sources": [
+   {
+    "name": "Apavil S.A. — comunicat de presă: Dezmințire privind informațiile false referitoare la conducta Hobas Dn 600",
+    "url": "https://apavil.ro/?p=8775",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Apa nu este oprită pentru intervenția la conducta Hobas Dn 600, spune Apavil. Compania dezminte informațiile despre o nouă avarie majoră. Urmăriți pagina VÂLCEA CLAR pentru informații verificate.",
+  "instagram": "Apavil spune că alimentarea cu apă nu este afectată și că intervenția la conducta Hobas Dn 600 este punctuală. Compania dezminte informațiile despre o nouă avarie majoră, apărute pe Facebook. Dispecerat: 0350 802 160 și 0350 801 901. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "5ac99c134291",
+  "sursa": "curierul-de-ramnic",
+  "sursa_url": "https://curierulderamnic.ro/2026/12/21/dezmintire-privind-informatiile-false-aparute-in-mediul-online-referitoare-la-conducta-principala-de-transport-hobas-dn-600/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Echipele de intervenție ale companiei sunt mobilizate și vor remedia situația tehnică semnalată în cel mai scurt timp posibil, spune Apavil, fără disconfort pentru abonați.",
+     "problema": "„Fără disconfort pentru abonați” e promisiune a Apavil; atribuirea „spune Apavil” e plasată înaintea ei, dar promisiunea e atașată ambiguu. Mai clar: „spune Apavil” să acopere explicit și promisiunea fără disconfort.",
+     "fel": "atribuire",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul e în general fidel comunicatului Apavil, cu cifre și telefoane corecte. Singura problemă care cere schimbare e atribuirea promisiunii „fără disconfort pentru abonați”, mai clar în text. Titlul prezintă o declarație a companiei ca fapt, ceea ce merită o privire a redactorului."
+  },
+  "probleme_prima_ciorna": 1,
+  "titlu": null,
+  "scris": "2026-12-29T01:14:44+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": [
+   "https://apavil.ro/?p=8775"
+  ]
+ },
+ "eveniment": null
+}
