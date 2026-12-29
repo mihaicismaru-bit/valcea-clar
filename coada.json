@@ -1,313 +1,5 @@
 [
  {
-  "id": "0d0867d075cb",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/22/14-nonagenari-au-fost-felicitati-si-premiati-de-primaria-municipiului-la-intrarea-in-clubul-longevivilor/",
-  "text": "14 nonagenari au fost felicitați și premiați de Primăria Municipiului la intrarea în „Clubul Longevivilor”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0d0867d075cb",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Râmnicu Vâlcea: 14 nonagenari, premiați de Primărie în „Clubul Longevivilor”"
-  }
- },
- {
-  "id": "ad9ebdcb489a",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/22/54-de-cupluri-de-ramniceni-au-fost-premiate-de-primarie-in-prag-de-craciun-la-implinirea-a-50-de-ani-de-casnicie/",
-  "text": "54 de cupluri de râmniceni au fost premiate de Primărie în prag de Crăciun, la împlinirea a 50 de ani de căsnicie",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ad9ebdcb489a",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Râmnicu Vâlcea: 54 de cupluri, premiate la „Nunta de Aur” de Primărie"
-  }
- },
- {
-  "id": "0e0e6be9a8c6",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/22/astazi-37-de-ani-de-la-victoria-libertatii-si-nazuinta-pentru-democratie/",
-  "text": "Astăzi… 37 de ani de la victoria libertății și năzuința pentru democrație!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0e0e6be9a8c6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Mesaj de comemorare a unei aniversări, fără fapt nou sau informație utilă pentru cititori."
-  }
- },
- {
-  "id": "baa63a4ef600",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/22/dispozitia-nr-2244-privind-convocarea-consiliului-local-in-sedinta-ordinara/",
-  "text": "DISPOZIŢIA NR. 2244 privind convocarea Consiliului Local în şedinţă ordinară",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "baa63a4ef600",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Râmnicu Vâlcea: Consiliul Local se întrunește pe 22 decembrie"
-  }
- },
- {
-  "id": "0dcf110ef737",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/22/foto-cate-infractiuni-rutiere-ar-fi-comis-un-valcean-cu-coaja-din-imagine/",
-  "text": "FOTO – Câte infracțiuni rutiere ar fi comis un vâlcean cu „coaja” din imagine",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "0dcf110ef737",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Rubrică distractivă cu o fotografie, fără fapt de știre sau informație utilă."
-  }
- },
- {
-  "id": "b9449b4a61b7",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/22/video-soferita-din-bulgaria-retinuta-la-valcea-a-lovit-un-pieton-pe-valea-oltului-si-a-fugit-de-la-locul-accidentului/",
-  "text": "VIDEO | Șoferiță din Bulgaria, reținută la Vâlcea. A lovit un pieton pe Valea Oltului și a fugit de la locul accidentului",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "b9449b4a61b7",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "2",
-   "motiv": "Accident pe Valea Oltului în care un pieton a fost lovit și șoferița a fugit; relatare din Vâlcea, dar sursă T2 și persoane implicate, deci trece pe la redactor."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/225"
- },
- {
-  "id": "62dac0f0a1c1",
-  "sursa": "opinia-valcea",
-  "sursa_nume": "Opinia Vâlcea",
-  "url": "https://www.opiniavl.ro/2026/12/22/jertfa-eroilor-revolutiei-din-decembrie-1989-comemorata-si-la-ramnicu-valcea-2/",
-  "text": "Read More Read more about Jertfa Eroilor Revoluției din Decembrie 1989 comemorată și la Râmnicu Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "62dac0f0a1c1",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Text stub fără conținut util; este un omagiu comemorativ, aceeași temă ca postarea primarului, fără informație nouă."
-  }
- },
- {
-  "id": "4fe1c4e92deb",
-  "sursa": "opinia-valcea",
-  "sursa_nume": "Opinia Vâlcea",
-  "url": "https://www.opiniavl.ro/2026/12/22/recunostinta-vesnica-eroilor-martiri-ai-revolutiei-romane/",
-  "text": "Read More Read more about Recunoștință veșnică eroilor-martiri ai Revoluției Române!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "4fe1c4e92deb",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Text stub fără conținut util; mesaj comemorativ, fără informație nouă, subiect deja tratat prin postarea primarului."
-  }
- },
- {
-  "id": "1279f5367a9f",
-  "sursa": "opinia-valcea",
-  "sursa_nume": "Opinia Vâlcea",
-  "url": "https://www.opiniavl.ro/2026/12/22/apavil-sa-angajeaza-biolog-pe-perioada-determinata-pana-la-data-de-23-09-2028-inclusiv-in-cadrul-laboratorului-de-apa-statie-tratare-rm-valcea/",
-  "text": "Read More Read more about APAVIL SA – angajează biolog, pe perioada determinată, până la data de 23.09.2028, inclusiv, în cadrul Laboratorului de Apă – Stație Tratare Rm. Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "1279f5367a9f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț de angajare la Apavil; nu este știre și nu informează cititorii despre un fapt public util."
-  }
- },
- {
-  "id": "ig-90fe6555e6",
-  "sursa": "instagram",
-  "sursa_nume": "Mircia Gutău (Instagram)",
-  "url": "https://www.instagram.com/reel/DhQk2yitYfx/",
-  "text": "🇷🇴 Recunoștință veșnică eroilor-martiri ai Revoluției Române! Astăzi, 22 decembrie, la 37 de ani de la Revoluția Română din Decembrie 1989, am adus un omagiu, la Monumentul Revoluției Române din centrul municipiului Râmnicu Vâlcea, celor care și-au sacrificat viața pentru libertate, democrație și de",
-  "text_sursa": "Postare publică pe Instagram a contului @mircia.gutau\nTitular: Mircia Gutău, primarul municipiului Râmnicu Vâlcea\nData postării: 2026-12-22\n\n🇷🇴 Recunoștință veșnică eroilor-martiri ai Revoluției Române!\n\nAstăzi, 22 decembrie, la 37 de ani de la Revoluția Română din Decembrie 1989, am adus un omagiu, la Monumentul Revoluției Române din centrul municipiului Râmnicu Vâlcea, celor care și-au sacrificat viața pentru libertate, democrație și demnitate.\n\nAvem datoria morală de a le păstra vie memoria și de a prețui libertatea câștigată prin sacrificiul lor.\n\nGlorie eternă eroilor Revoluției Române! 🇷🇴\n\n#ramnicuvalcea \n#mirciagutau \n#eroiirevoluției \n#glorieeternă \n#vâlcea\n",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-22T17:54:49+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ig-90fe6555e6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "3",
-   "motiv": "Postare Instagram a primarului cu omagiu și urări; nu aduce informație nouă și utilă, deci nu se publică."
-  }
- },
- {
-  "id": "659a9e9006dc",
-  "sursa": "cautare",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/administratie/sorin-romcescu-si-echipa-din-primarie-l-au-adus-pe-mos-craciun-in-mijlocul-copiilor-din-slatioara/",
-  "text": "Sorin Romcescu și echipa din Primărie l-au adus pe Moș Crăciun în mijlocul copiilor din Slătioara - Gazeta Vâlceană",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "659a9e9006dc",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Eveniment festiv din Slătioara, cu un primar numit; seamănă cu seriile de cadouri de Crăciun deja publicate (Budești, Cernișoara), fără informație utilă nouă."
-  }
- },
- {
-  "id": "d17713ae56f1",
-  "sursa": "cautare",
-  "sursa_nume": "alba24.ro",
-  "url": "https://alba24.ro/restrictii-de-circulatie-pe-valea-oltului-pentru-camioane-in-perioada-24-26-decembrie-de-craciun-2026-ce-trebuie-sa-stie-soferii-1173993.html",
-  "text": "Restricții de circulație pe Valea Oltului pentru camioane în perioada 24–26 decembrie, de Crăciun 2026. Ce trebuie să știe șoferii - Alba24",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "d17713ae56f1",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "1",
-   "motiv": "Restricții de circulație pentru camioane pe Valea Oltului, 24–26 decembrie. Afectează șoferii imediat și nu apare în titlurile publicate."
-  },
-  "surse_de_baza": [
-   "https://www.cnadnr.ro/ro/comunicare/comunicate-de-presa/interes-general/restric%C5%A3ii-de-circula%C5%A3ie-%C3%AEn-perioada-24-26-decembrie"
-  ],
-  "baza_citita": [],
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/230"
- },
- {
-  "id": "7c364a9007f6",
-  "sursa": "cautare",
-  "sursa_nume": "stiri.tractionisti.ro",
-  "url": "https://stiri.tractionisti.ro/2026/12/21/restrictii-camioane-dn7-craciun-2026-valea-oltului/",
-  "text": "Restricții camioane pe DN7 de Crăciun 2026: orele exacte",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7c364a9007f6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "1",
-   "motiv": "Același subiect ca id d17713ae56f1 (restricțiile camioanelor pe DN7 de Crăciun); se păstrează doar un articol."
-  }
- },
- {
-  "id": "dd6b10e79ccf",
-  "sursa": "cautare",
-  "sursa_nume": "oficiuldestiri.ro",
-  "url": "https://oficiuldestiri.ro/restrictii-valea-oltului-de-craciun-2026-programul-pe-dn7-in-24-25-si-26-decembrie-ce-masini-pot-circula",
-  "text": "Restricții Valea Oltului de Crăciun 2026. Programul pe DN7 în 24, 25 și 26 decembrie. Ce mașini pot circula",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "dd6b10e79ccf",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "1",
-   "motiv": "Același subiect ca id d17713ae56f1 (restricțiile camioanelor pe DN7 de Crăciun); se păstrează doar un articol."
-  }
- },
- {
-  "id": "a67af5c79b48",
-  "sursa": "cautare",
-  "sursa_nume": "epitesti.ro",
-  "url": "https://epitesti.ro/evenimente-trafic-2/trafic-complet-blocat-pe-dn7-pitesti-rm-valcea",
-  "text": "Trafic complet blocat pe DN7, Pitești-Rm. Vâlcea!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a67af5c79b48",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "1",
-   "motiv": "Trafic blocat pe DN7 între Pitești și Râmnicu Vâlcea, informație de circulație care afectează șoferii azi. Nu apare în titlurile publicate."
-  },
-  "motiv": "respins la scriere (stare refăcută 23.12 după push eșuat)"
- },
- {
   "id": "8e38aac96c0d",
   "sursa": "cautare",
   "sursa_nume": "ramnicuvalceaweek.ro",
@@ -8959,5 +8651,185 @@
    "prioritate": "3",
    "motiv": "Miezul este distribuirea de cadouri de Crăciun de administrația locală din Budești, deci imagine pentru aleși, fără un fapt util pentru cititori. Sursa este presa (T2), fără document oficial."
   }
+ },
+ {
+  "id": "d8539a28a685",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/29/doua-cutremure-in-romania-in-interval-de-aproximativ-zece-ore-unde-au-fost-inregistrate-seismele/",
+  "text": "Două cutremure în România, în interval de aproximativ zece ore. Unde au fost înregistrate seismele",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "22b7c4b7a18f",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/29/foto-trafic-ingreunat-pe-valea-oltului-in-zona-lotrisor-un-autocamion-a-ajuns-in-sant/",
+  "text": "FOTO – Trafic îngreunat pe Valea Oltului, în zona Lotrișor. Un autocamion a ajuns în șanț",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "8662c04b0aa5",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/rm-valcea-revelion-in-centrul-orasului-si-foc-de-artificii-la-miezul-noptii-dintre-ani/?share=facebook",
+  "text": "Partajează pe Facebook(Se deschide într-o fereastră nouă) Facebook",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "de2add1b5489",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/rm-valcea-revelion-in-centrul-orasului-si-foc-de-artificii-la-miezul-noptii-dintre-ani/?share=twitter",
+  "text": "Partajează pe X(Se deschide într-o fereastră nouă) X",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d9cf17237b12",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/rm-valcea-revelion-in-centrul-orasului-si-foc-de-artificii-la-miezul-noptii-dintre-ani/?share=print",
+  "text": "Imprimare(Se deschide într-o fereastră nouă) Imprimare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "960c86c62d80",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/rm-valcea-revelion-in-centrul-orasului-si-foc-de-artificii-la-miezul-noptii-dintre-ani/",
+  "text": "Continuare about Rm. Vâlcea – Revelion în centrul orașului și foc de artificii la miezul nopții dintre ani",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f25353e4cbb3",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/2026/12/29/",
+  "text": "29",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "10659017d449",
+  "sursa": "jurnalul-olteniei",
+  "sursa_nume": "Jurnalul Olteniei — știri din Vâlcea",
+  "url": "https://jurnalulolteniei.ro/gallo-nero-restaurant-rafinat-in-ramnicu-valcea/",
+  "text": "Gallo Nero, restaurant rafinat în Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "fb4159e613df",
+  "sursa": "jurnalul-olteniei",
+  "sursa_nume": "Jurnalul Olteniei — știri din Vâlcea",
+  "url": "https://jurnalulolteniei.ro/valcea-primeste-inca-10-milioane-de-lei-pentru-caldura/",
+  "text": "Vâlcea primește încă 10 milioane de lei pentru căldură",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0cc3da6225cb",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/foto-autocamion-derapat-pe-dn-7-in-zona-lotrisor-semiremorca-a-blocat-un-sens-de-mers/",
+  "text": "FOTO: Autocamion derapat pe DN 7, în zona Lotrișor! Semiremorca a blocat un sens de mers",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "03c496b22c39",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/ziua-de-marti-incepe-cu-accident-pe-dn-7-valea-oltului-circulatie-ingreunata/",
+  "text": "Ziua de marți începe cu accident pe DN 7 – Valea Oltului. Circulație îngreunată",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "bda623e05a50",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/tir-derapat-in-sant-pe-dn-7-la-lotrisor-semiremorca-blocheaza-sensul-spre-ramnicu-valcea/",
+  "text": "TIR DERAPAT ÎN ȘANȚ PE DN 7, LA LOTRIȘOR! Semiremorca blochează sensul spre Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "4f0c3d73dee8",
+  "sursa": "politia-valcea-stiri",
+  "sursa_nume": "IPJ Vâlcea — știri",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525848",
+  "text": "ȘTIRE DE PRESĂ",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "481f0f6dc14b",
+  "sursa": "politia-valcea-stiri",
+  "sursa_nume": "IPJ Vâlcea — știri",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525604",
+  "text": "ȘTIRE DE PRESĂ",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9800820d1fb6",
+  "sursa": "politia-valcea-stiri",
+  "sursa_nume": "IPJ Vâlcea — știri",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/accident-rutier-pe-dj-676-in-localitatea-slatioara",
+  "text": "ACCIDENT RUTIER PE DJ 676, ÎN LOCALITATEA SLĂTIOARA",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Județ",
+  "gasit": "2026-12-29T07:14:25+00:00",
+  "stare": "nou"
  }
 ]

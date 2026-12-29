@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-29T05:53:25+00:00",
+ "cand": "2026-12-29T07:14:25+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -152,7 +152,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 56,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -229,7 +229,7 @@
    "sursa": "arhiepiscopia-ramnicului",
    "http": 200,
    "linkuri": 5,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -277,7 +277,7 @@
   {
    "sursa": "agerpres-social",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
@@ -333,8 +333,8 @@
   {
    "sursa": "curierul-de-valcea",
    "http": 200,
-   "linkuri": 318,
-   "noi": 0,
+   "linkuri": 319,
+   "noi": 5,
    "eroare": ""
   },
   {
@@ -354,29 +354,29 @@
   {
    "sursa": "jurnalul-olteniei",
    "http": 200,
-   "linkuri": 6,
-   "noi": 0,
+   "linkuri": 7,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 63,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 110,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -516,7 +516,7 @@
    "sursa": "politia-valcea-stiri",
    "http": 200,
    "linkuri": 72,
-   "noi": 0,
+   "noi": 3,
    "eroare": ""
   },
   {
