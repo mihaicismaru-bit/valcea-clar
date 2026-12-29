@@ -1,6 +1,11 @@
 {
- "cand": "2026-12-29T08:23:21+00:00",
- "cost_rulare_usd": 0.0014,
- "cost_luna_usd": 13.4357,
- "jurnal": []
+ "cand": "2026-12-29T09:55:17+00:00",
+ "cost_rulare_usd": 0.2359,
+ "cost_luna_usd": 13.6715,
+ "jurnal": [
+  "căutare: 0 piste noi",
+  "respins la scriere: https://primaria-calimanesti.ro/consiliul-local/hotarari-adoptate/22600-hcl-nr-120-22-12-2026-privind-privind-aprobarea-documentatiei-tehnico-economice-faza-pt-si-a-indicatorilor-tehnico-economici-aferenti-proiectului-imbunatatirea-mediului-urban-in-orasul-calimanesti-prin-extinderea-si-modernizarea-trotuarelor.html — Pagina conține doar titlul hotărârii (HCL nr. 120/22.12.2026), fără textul documentului: nu apar valori, indicatori, termene, finanțare sau străzi. Un articol ar putea spune doar că proiectul tehnic a fost aprobat, fără nicio informație utilă cititorilor. Se așteaptă textul hotărârii sau anexele.",
+  "respins la scriere: https://primaria-calimanesti.ro/consiliul-local/hotarari-adoptate/22599-hcl-nr-119-22-12-2026-privind-aprobarea-documentatiei-tehnico-economice-faza-pt-si-a-indicatorilor-tehnico-economici-aferenti-proiectului-imbunatatirea-mediului-urban-in-orasul-calimanesti-prin-investitii-in-spatiile-destinate-utilizarii-public.html — Pagina conține doar titlul hotărârii (HCL nr. 119/22.12.2026) și lista altor hotărâri vechi. Conținutul documentului nu poate fi citit, așa că nu există cifre, costuri, termene sau detalii despre lucrări care să poată fi scrise fără să adăugăm ceva ce nu e în sursă.",
+  "propus: Bărbătești: concurs pentru un post de șofer de microbuz școlar, dosare până pe 19 ianuarie → https://github.com/mihaicismaru-bit/valcea-clar/pull/352"
+ ]
 }

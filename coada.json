@@ -8694,7 +8694,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bb5eb724d2fd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Proiectul ordinii de zi din ședința din 22 decembrie 2026, document de procedură deja depășit de hotărârile adoptate."
+  }
  },
  {
   "id": "d2d2318f4d2d",
@@ -8706,7 +8716,18 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d2d2318f4d2d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre oficială T1 privind documentația tehnico-economică pentru modernizarea trotuarelor din Călimănești; util local, fără grabă."
+  },
+  "motiv": "Pagina conține doar titlul hotărârii (HCL nr. 120/22.12.2026), fără textul documentului: nu apar valori, indicatori, termene, finanțare sau străzi. Un articol ar putea spune doar că proiectul tehnic a fost aprobat, fără nicio informație utilă cititorilor. Se așteaptă textul hotărârii sau anexele."
  },
  {
   "id": "37b48fa929d8",
@@ -8718,7 +8739,18 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "37b48fa929d8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre oficială T1 privind documentația pentru investiții în spații de utilizare publică din Călimănești; proiect distinct de cel din HCL 120."
+  },
+  "motiv": "Pagina conține doar titlul hotărârii (HCL nr. 119/22.12.2026) și lista altor hotărâri vechi. Conținutul documentului nu poate fi citit, așa că nu există cifre, costuri, termene sau detalii despre lucrări care să poată fi scrise fără să adăugăm ceva ce nu e în sursă."
  },
  {
   "id": "09827f57dd65",
@@ -8730,7 +8762,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "09827f57dd65",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificare internă a statului de funcții, fără efect direct pentru cititori."
+  }
  },
  {
   "id": "fee46e0b913f",
@@ -8742,7 +8784,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fee46e0b913f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificare internă a statului de funcții al aparatului primarului, fără efect direct pentru cititori."
+  }
  },
  {
   "id": "bb8a30ca8219",
@@ -8754,7 +8806,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bb8a30ca8219",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Subiect din Sibiu, legătura cu Vâlcea este doar originea ofițerului; semnal T2, fără sursă oficială."
+  }
  },
  {
   "id": "876395ab9400",
@@ -8766,7 +8828,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "876395ab9400",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incident cu o persoană reținută, din presă T2; fără document oficial, nu se scrie și persoana nu se numește."
+  }
  },
  {
   "id": "12c4dc45974a",
@@ -8778,7 +8850,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "12c4dc45974a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea primește alte 10 milioane de lei pentru căldură. Total: 40 de milioane."
+  }
  },
  {
   "id": "0026b38ad186",
@@ -8790,7 +8872,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0026b38ad186",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Semnal din presă T2 despre parcarea gratuită de Revelion; de urmărit comunicatul Primăriei înainte de publicare."
+  }
  },
  {
   "id": "f2aa4df4a8ec",
@@ -8802,7 +8894,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f2aa4df4a8ec",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Transfer sportiv din presă T2, fără sursă oficială a clubului."
+  }
  },
  {
   "id": "505402ece33c",
@@ -8814,7 +8916,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "505402ece33c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Plan de investiții din presă T2 pentru Băile Olănești; de urmărit documentul oficial al Primăriei."
+  }
  },
  {
   "id": "ab825f150b20",
@@ -8826,7 +8938,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab825f150b20",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Reținere și ordin de protecție din presă T2; persoană identificabilă prin localitate și rudenie, fără document oficial."
+  }
  },
  {
   "id": "62851cda26c5",
@@ -8838,7 +8960,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "62851cda26c5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Dosar penal pentru mită, din presă T2; fapt divers cu persoană neidentificată oficial, fără sursă oficială."
+  }
  },
  {
   "id": "9b9abca95249",
@@ -8850,7 +8982,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9b9abca95249",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același eveniment ca linkul ab825f150b20 (reținere pentru încălcarea ordinului de protecție), din presă T2."
+  }
  },
  {
   "id": "19fdc96d3690",
@@ -8862,6 +9004,17 @@
   "whitelist": true,
   "zona": "Bărbătești",
   "gasit": "2026-12-29T09:53:07+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "19fdc96d3690",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial T1 al Primăriei Bărbătești despre concurs pentru post de șofer de microbuz; util pentru cei interesați, fără grabă."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/352"
  }
 ]
