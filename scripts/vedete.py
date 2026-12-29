@@ -38,7 +38,7 @@ ORE_IN_URMA = 48
 MIN_TEXT = 120
 MAX_PE_CONT = 3
 MAX_COADA = 400
-CAMPURI = ('username,name,biography,followers_count,'
+CAMPURI = ('username,name,biography,website,followers_count,'
            'media.limit(10){caption,media_type,media_url,permalink,timestamp,children{media_url,media_type}}')
 
 
@@ -158,8 +158,8 @@ def proba(nume: list[str], citeste) -> None:
         except RuntimeError as err:
             print(f'-- @{n}: {err}')
             continue
-        bio = ' '.join((c.get('biography') or '').split())[:140]
-        print(f'OK @{n} | {c.get("name")} | {c.get("followers_count")} urmăritori | {bio}')
+        bio = ' '.join((c.get('biography') or '').split())
+        print(f'OK @{n} | {c.get("name")} | {c.get("followers_count")} urmăritori | {bio} | site: {c.get("website") or "-"}')
         recente = (datetime.now(timezone.utc) - timedelta(days=5)).strftime('%Y-%m-%d')
         for i, p in enumerate((c.get('media') or {}).get('data') or []):
             nou = p['timestamp'][:10] >= recente
@@ -246,7 +246,7 @@ def main(argv=None) -> int:
         return cont_public(ig_id, token, nume)
 
     if args.proba:
-        proba([args.cont] if args.cont else [c['instagram'] for c in doc['conturi']] + doc.get('candidati', []), citeste)
+        proba(args.cont.split(',') if args.cont else [c['instagram'] for c in doc['conturi']] + doc.get('candidati', []), citeste)
     else:
         ruleaza(args.stare, doc['conturi'], citeste)
     return 0
