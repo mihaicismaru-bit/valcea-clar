@@ -1,28 +1,5 @@
 [
  {
-  "id": "8e38aac96c0d",
-  "sursa": "cautare",
-  "sursa_nume": "ramnicuvalceaweek.ro",
-  "url": "https://www.ramnicuvalceaweek.ro/noul-cet-valcea-stadiul-lucrarilor-la-jumatatea-lui-decembrie-2026/",
-  "text": "Noul CET Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T20:00:04+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8e38aac96c0d",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Stadiul lucrărilor la Noul CET Vâlcea, la jumătatea lui decembrie. Este un proiect diferit de CET Govora din titlurile publicate, deci nu e deja acoperit."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "motiv": "Singura sursă este un articol de presă locală (T2), cu mult conținut de opinie și simulări economice ipotetice. Faptele nu pot fi verificate pe un document oficial: comunicatul Consiliului Județean din 14 decembrie și Hotărârea nr. 197 din 23 octombrie 2026 nu sunt atașate. Conform ghidului, știrea se scrie din documentul instituției, nu din formulările ziarului."
- },
- {
   "id": "2b28d7858600",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
@@ -8990,6 +8967,28 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Doar titlul paginii, fără detalii despre accident, victime sau circulație. Nu se poate scrie din acest material; de verificat pagina IPJ Vâlcea înainte de orice decizie."
+  }
+ },
+ {
+  "id": "4c08f32058b7",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798529263",
+  "text": "REȚINUT PENTRU 24 DE ORE",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T08:23:11+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "4c08f32058b7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Titlu generic, fără conținutul comunicatului în text; nu știm cine e reținut sau pentru ce. Dacă e o reținere cu persoană numită, trece la redactor."
   }
  }
 ]
