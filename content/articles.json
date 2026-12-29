@@ -47,29 +47,40 @@
     {
       "id": "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
       "section": "EVENIMENTE",
-      "headline": "Horezu: I.Gh. Duca, comemorat marți, la 93 de ani de la asasinare",
-      "dek": "Sunt programate depuneri de coroane la Râmnicu Vâlcea și Horezu și un parastas la Urșani. La Horezu au venit Ilie Bolojan și Ludovic Orban. Știre în desfășurare.",
+      "headline": "Horezu: coroane și slujbă la 93 de ani de la asasinarea lui I.Gh. Duca",
+      "dek": "Comemorarea organizată marți de PNL Vâlcea a avut loc la Râmnicu Vâlcea, Horezu și Urșani. Au participat Ilie Bolojan și Ludovic Orban.",
       "paragraphs": [
-        "Fostul prim-ministru liberal I.Gh. Duca este comemorat marți, 29 decembrie, la Râmnicu Vâlcea și Horezu. Se împlinesc 93 de ani de la asasinarea lui.",
-        "Programul primit de la PNL cuprinde depuneri de coroane de flori la Râmnicu Vâlcea și la Horezu, apoi un parastas la bisericuța din Urșani, localitate care ține de orașul Horezu.",
-        "Președintele PNL, Ilie Bolojan, și președintele Forței Dreptei, Ludovic Orban, sunt la Horezu pentru comemorare, potrivit informațiilor redacției.",
-        "I.Gh. Duca a fost ucis de legionari pe 29 decembrie 1933, pe peronul gării din Sinaia, când era prim-ministru. Este înmormântat la Urșani.",
-        "Știre în desfășurare. O completăm pe măsură ce apar informații noi."
+        "Fostul prim-ministru liberal I.Gh. Duca a fost comemorat marți, 29 decembrie, la Râmnicu Vâlcea și Horezu, la 93 de ani de la asasinarea lui.",
+        "Au fost depuse coroane de flori la busturile lui din Râmnicu Vâlcea și Horezu, iar la Biserica Urșani, unde este înmormântat, a avut loc o slujbă de pomenire, potrivit PNL Vâlcea, organizatorul comemorării.",
+        "Au participat președintele PNL, Ilie Bolojan, secretarul general al partidului, Dan Motreanu, fostul președinte al PNL Ludovic Orban și președintele PNL Vâlcea, Cristian Buican, alături de primari și de consilieri județeni și locali, anunță filiala.",
+        "I.Gh. Duca a fost asasinat pe 29 decembrie 1933, pe peronul gării din Sinaia, de un grup de legionari. Era prim-ministru din 14 noiembrie 1933 și președinte al PNL din decembrie 1930, amintește PNL.",
+        "PNL Vâlcea a transmis în direct, pe pagina sa de Facebook, declarațiile de presă ale lui Ilie Bolojan. Înregistrarea are 11 minute.",
+        "Actualizat pe 29 decembrie: am adăugat desfășurarea comemorării, participanții confirmați de PNL Vâlcea și o fotografie de la eveniment."
       ],
       "sources": [
         {
-          "name": "PNL — programul comemorării din 29 decembrie 2026, document primit de redacție",
-          "url": "https://pnl.ro/",
+          "name": "PNL Vâlcea — postarea despre comemorare, 29 decembrie 2026",
+          "url": "https://www.facebook.com/PNLFilialaValcea/posts/pfbid0MEV5bDVEwFwS4E2aM2i4ujRirADafUk5b7KReWVkQsvDYcFsJ4NpRTwC8KzzbRxyl",
+          "tier": "T1"
+        },
+        {
+          "name": "PNL Vâlcea — transmisiunea în direct cu declarațiile de presă, 29 decembrie 2026",
+          "url": "https://www.facebook.com/PNLFilialaValcea/videos/1807781716978899/",
+          "tier": "T1"
+        },
+        {
+          "name": "Partidul Național Liberal — postarea despre I.G. Duca, 29 decembrie 2026",
+          "url": "https://www.facebook.com/pnl.ro",
           "tier": "T1"
         }
       ],
-      "image": "vc-horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026.jpg",
+      "image": "vc-horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026-2.jpg",
       "editorial_product": "VÂLCEA AZI",
       "foto": {
-        "fisier": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
-        "credit": "gov.ro / Guvernul României, prin Wikimedia Commons",
-        "sursa": "https://commons.wikimedia.org/wiki/File:Ilie_Bolojan_(16_April_2026).jpg",
-        "legenda": "Ilie Bolojan, președintele PNL. Imagine de arhivă de la o ședință de guvern din 16 aprilie 2026, nu de la Horezu"
+        "fisier": "editorial/foto/horezu-comemorare-duca-2026-12-29.jpg",
+        "credit": "PNL Vâlcea",
+        "sursa": "https://www.facebook.com/photo/?fbid=1612417787580696",
+        "legenda": "Ceremonia de la Horezu, marți, 29 decembrie, la care au participat Ilie Bolojan și Ludovic Orban"
       },
       "priority": 2000150,
       "canonical_source": "VÂLCEA CLAR",
@@ -78,18 +89,19 @@
       "active_now": true,
       "archive_status": "active",
       "published": "2026-12-29T11:21:56+02:00",
-      "image_caption": "Ilie Bolojan, președintele PNL. Imagine de arhivă de la o ședință de guvern din 16 aprilie 2026, nu de la Horezu",
-      "image_origin_url": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
-      "image_fetch_url": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ilie_Bolojan_(16_April_2026).jpg",
-      "image_credit": "gov.ro / Guvernul României, prin Wikimedia Commons",
+      "image_caption": "Ceremonia de la Horezu, marți, 29 decembrie, la care au participat Ilie Bolojan și Ludovic Orban",
+      "image_origin_url": "editorial/foto/horezu-comemorare-duca-2026-12-29.jpg",
+      "image_fetch_url": "editorial/foto/horezu-comemorare-duca-2026-12-29.jpg",
+      "image_source_url": "https://www.facebook.com/photo/?fbid=1612417787580696",
+      "image_credit": "PNL Vâlcea",
       "image_rights_basis": "official_press_material",
       "image_provenance_status": "VERIFIED",
       "image_contextual_archive": false,
       "image_story_id": "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
-      "image_asset_role": "site_visual"
+      "image_asset_role": "site_visual",
+      "updated": "2026-12-29T17:49:41+02:00"
     },
     {
       "id": "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
