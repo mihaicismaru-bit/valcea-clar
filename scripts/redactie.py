@@ -685,6 +685,39 @@ class Redactie:
 
 # ---------------------------------------------------------------- propuneri
 
+def _fara_diacritice(text: str) -> str:
+    return unicodedata.normalize('NFKD', text or '').encode('ascii', 'ignore').decode('ascii').lower()
+
+
+def angajare_prea_deasa(articol: dict, element: dict, surse: list[dict], cand: datetime,
+                        propuse: list[str] = ()) -> str | None:
+    """Localitățile cu `angajari_la_zile` în surse.json: motivul amânării, sau None dacă articolul poate merge.
+
+    Contează titlul, nu dek-ul: o listă de posturi din tot județul nu e anunțul unei comune.
+    `propuse` = titlurile de angajare propuse, dar încă nepublicate.
+    """
+    if articol.get('section') != 'LOCURI DE MUNCĂ' or (element.get('triere') or {}).get('prioritate') == '1':
+        return None
+    titlu = _fara_diacritice(articol['headline'])
+    publicate = citeste_json(ROOT / 'content' / 'articles.json', {}).get('articles', [])
+    for s in surse:
+        zile, loc = s.get('angajari_la_zile'), _fara_diacritice(s.get('area'))
+        if not zile or not (loc in titlu or element.get('sursa') == s['id']):
+            continue
+        if any(loc in _fara_diacritice(t) for t in propuse):
+            return f'{s["area"]}: un anunț de angajare e deja propus'
+        for a in publicate:
+            if a.get('section') != 'LOCURI DE MUNCĂ' or loc not in _fara_diacritice(a.get('headline')):
+                continue
+            try:
+                trecut = cand - datetime.fromisoformat(a['published'])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if trecut < timedelta(days=zile):
+                return f'{s["area"]}: cel mult un anunț de angajare la {zile} de zile, ultimul pe {a["published"][:10]}'
+    return None
+
+
 def doar_la_imobiliare(articol: dict) -> bool:
     return bool(articol.get('imobiliare')) and articol.get('relevanta', 'niciuna') == 'niciuna'
 
@@ -1094,6 +1127,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
                        and (not doar_alerte or e_urgent(e, surse_alerta))),
                       key=lambda e: (e['triere']['prioritate'], e['tier'], e['gasit']))
     scrise = 0
+    # PR-urile deschise la rulările trecute n-au secțiune, deci angajările se recunosc după titlu
+    angajari_propuse = [t for t in titluri_pr_deschise() if re.search(r'(?i)\bpost(ul|uri)?\b|\bangaj|\bconcurs|locuri de munc', t)]
     for e in de_scris:
         if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
             break
@@ -1113,6 +1148,12 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
                 e['motiv'] = verificare['motiv']
                 jurnal.append(f'respins la verificare: {articol["headline"]} — {verificare["motiv"]}')
                 continue
+            prea_des = angajare_prea_deasa(articol, e, surse, cand, angajari_propuse)
+            if prea_des:
+                e['stare'] = 'respins'
+                e['motiv'] = prea_des
+                jurnal.append(f'nu îl propunem ({prea_des}): {articol["headline"]}')
+                continue
             titlu = redactie.verifica_titlul(articol)
             propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna, titlu)
             if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
@@ -1129,6 +1170,8 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
                 e['pr'] = deschide_pr(propunere, foto)
             e['stare'] = 'propus'
             scrise += 1
+            if articol['section'] == 'LOCURI DE MUNCĂ':
+                angajari_propuse.append(articol['headline'])
             jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')
         except FaraSursaOficiala as err:
             e['stare'] = 'asteapta_oficial'
