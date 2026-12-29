@@ -1,46 +1,5 @@
 [
  {
-  "id": "ea834d5630cd",
-  "sursa": "gazeta-valceana",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/anchetedezvaluri/sa-nu-treaca-vreo-zi-fara-arestati-in-judetul-valcea-gainarii-pusi-la-adapost-inainte-de-sarbatori/",
-  "text": "Să nu treacă vreo zi fără arestați în județul Vâlcea! Găinarii, puși „la adăpost” înainte de sărbători",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ea834d5630cd",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Ton senzaționalist, format de tip anchetă-spectacol, fără fapt nou clar atribuit; sursă T2 de verificat."
-  }
- },
- {
-  "id": "976d66a7cb85",
-  "sursa": "vocea-valcii",
-  "sursa_nume": "Vocea Vâlcii",
-  "url": "https://vocea-valcii.ro/fapt-divers/a-amenintat-doi-tineri-cu-un-cutit-apoi-i-a-urmarit-pe-strada-barbat-de-36-de-ani-retinut-la-ramnicu-valcea/",
-  "text": "A amenințat doi tineri cu un cuțit, apoi i-a urmărit pe stradă! Bărbat de 36 de ani, reținut la Râmnicu Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "976d66a7cb85",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "prioritate": "3",
-   "motiv": "Același eveniment ca linkul 5e5886697d90 (cuțit, bărbat reținut), deja primit."
-  }
- },
- {
   "id": "f8b26ae178d9",
   "sursa": "vocea-valcii",
   "sursa_nume": "Vocea Vâlcii",
@@ -8946,6 +8905,31 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "5de9c79eaf87",
+  "sursa": "curierul-de-valcea",
+  "sursa_nume": "Curierul de Vâlcea",
+  "url": "https://www.curierul.ro/inclusive-dialogue-experiences-and-ai-solutions-for-youth-workers-ideasun-proiect-pentru-lucratori-de-tineret-din-15-tari-si-17-organizatii-de-tineret-o-retea-europeana/",
+  "text": "„Inclusive Dialogue, Experiences and AI Solutions for Youth Workers (IDEAS)”Un proiect pentru lucrători de tineret din 15 țări și 17 organizații de tineret – O rețea europeană pentru utilizarea incluzivă și responsabilă a inteligenței artificiale",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T13:53:30+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-7f64b23f30",
+  "sursa": "instagram",
+  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
+  "url": "https://www.instagram.com/reel/DhiG4D1KUxB/",
+  "text": "Lucas Tohătan, la finalul derby-ului cu CSO Voluntari. Despre meci, momentele decisive și susținerea pe care o simțim de fiecare dată în Sala Traian. 🐺 #CSValcea1924 #LupiiNegri #LNBMBCR #RomaniaBasketball #ConsiliulJudeteanValcea",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-29\n\nLucas Tohătan, la finalul derby-ului cu CSO Voluntari. Despre meci, momentele decisive și susținerea pe care o simțim de fiecare dată în Sala Traian. 🐺\n\n#CSValcea1924 #LupiiNegri #LNBMBCR #RomaniaBasketball #ConsiliulJudeteanValcea\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-29T13:54:37+00:00",
   "stare": "nou"
  }
 ]
