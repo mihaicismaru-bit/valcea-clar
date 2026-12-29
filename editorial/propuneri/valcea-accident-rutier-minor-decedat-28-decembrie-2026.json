@@ -31,21 +31,7 @@
   "tier": "T1",
   "whitelist": true,
   "risc": "persoane",
-  "verificare": {
-   "ok": false,
-   "probleme": [
-    {
-     "fragment": "Racovița: un minor a murit în urma unui accident rutier pe 28 decembrie",
-     "problema": "Articolul privește un minor decedat într-un accident, iar localitatea este numită în titlu, dek și corp. Minorii și victimele nu trebuie să fie identificabili. Combinația dintre localitate, data accidentului și decesul unui minor poate duce la identificarea victimei într-o comunitate mică. Articolul trebuie să treacă obligatoriu pe la redactor.",
-     "fel": "stil",
-     "cere_schimbare": true
-    }
-   ],
-   "recomandare": "redactor",
-   "motiv": "Faptele reies din sursa IPJ Vâlcea, iar vârstele și identitatea persoanelor nu sunt date. Subiectul privește un minor decedat într-un accident, iar ghidul cere ca asemenea articole să treacă obligatoriu pe la redactor. Titlul cu localitatea poate face victima identificabilă, iar redactorul trebuie să decidă asupra acestui risc."
-  },
   "probleme_prima_ciorna": 4,
-  "titlu": null,
   "scris": "2026-12-29T07:15:57+00:00",
   "model": "claude-sonnet-5-5",
   "relevanta": "",
