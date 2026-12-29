@@ -92,6 +92,281 @@
    "verificat": "2026-12-29"
   },
   {
+   "titlu": "Avengers: Doomsday 2D Sub",
+   "fel": "film",
+   "start": "2027-01-04T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/KATCXOUUNS/avengers-doomsday-2d-sub-04-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/KATCXOUUNS/avengers-doomsday-2d-sub-04-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "avengers-doomsday-2d-sub-2027-01-04",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Dune III – 2D Sub",
+   "fel": "film",
+   "start": "2027-01-05T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/7LEQ5NCCYD/dune-iii-2d-sub-05-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/7LEQ5NCCYD/dune-iii-2d-sub-05-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "dune-iii-2d-sub-2027-01-05",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Avengers: Doomsday 2D Sub",
+   "fel": "film",
+   "start": "2027-01-06T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/ZUDRXRHOBU/avengers-doomsday-2d-sub-06-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/ZUDRXRHOBU/avengers-doomsday-2d-sub-06-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "avengers-doomsday-2d-sub-2027-01-06",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Dune III – 2D Sub",
+   "fel": "film",
+   "start": "2027-01-06T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/3P3FSEMRVX/dune-iii-2d-sub-06-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/3P3FSEMRVX/dune-iii-2d-sub-06-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "dune-iii-2d-sub-2027-01-06",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Hexed – 3D DUB",
+   "fel": "film",
+   "start": "2027-01-07T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/BSPMJMUHAH/hexed-3d-dub-07-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/BSPMJMUHAH/hexed-3d-dub-07-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "hexed-3d-dub-2027-01-07",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-09T11:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/ORJOG3OHJ2/the-angry-birds-movie-3-2d-dub-09-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/ORJOG3OHJ2/the-angry-birds-movie-3-2d-dub-09-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-09",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Hexed – 3D DUB",
+   "fel": "film",
+   "start": "2027-01-09T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/FBDEOIVC2B/hexed-3d-dub-09-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/FBDEOIVC2B/hexed-3d-dub-09-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "hexed-3d-dub-2027-01-09",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Dune III – 2D Sub",
+   "fel": "film",
+   "start": "2027-01-09T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/ZIVFNLEFSQ/dune-iii-2d-sub-09-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/ZIVFNLEFSQ/dune-iii-2d-sub-09-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "dune-iii-2d-sub-2027-01-09",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Avengers: Doomsday 2D Sub",
+   "fel": "film",
+   "start": "2027-01-09T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/TQ4QNS65QY/avengers-doomsday-2d-sub-09-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/TQ4QNS65QY/avengers-doomsday-2d-sub-09-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "avengers-doomsday-2d-sub-2027-01-09",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Hexed – 3D DUB",
+   "fel": "film",
+   "start": "2027-01-10T11:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/GZ2QNSRP3I/hexed-3d-dub-10-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/GZ2QNSRP3I/hexed-3d-dub-10-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "hexed-3d-dub-2027-01-10",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-10T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/QRMGKE7TAD/the-angry-birds-movie-3-2d-dub-10-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/QRMGKE7TAD/the-angry-birds-movie-3-2d-dub-10-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-10",
+   "verificat": "2026-12-29"
+  },
+  {
    "titlu": "Concert de Anul Nou",
    "fel": "concert",
    "start": "2027-01-11T19:00",
@@ -135,6 +410,56 @@
     "filarmonica"
    ],
    "id": "concert-de-anul-nou-2027-01-11",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-13T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/UBMP4HT3OA/the-angry-birds-movie-3-2d-dub-13-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/UBMP4HT3OA/the-angry-birds-movie-3-2d-dub-13-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-13",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Dune III – 2D Sub",
+   "fel": "film",
+   "start": "2027-01-13T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/SYSATPQ3IZ/dune-iii-2d-sub-13-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/SYSATPQ3IZ/dune-iii-2d-sub-13-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "dune-iii-2d-sub-2027-01-13",
    "verificat": "2026-12-29"
   },
   {
@@ -188,6 +513,31 @@
     "iabilet"
    ],
    "id": "fiecare-sot-distruge-putin-viata-sotiei-sale-2027-01-13",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-14T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/KO26DPMOJE/the-angry-birds-movie-3-2d-dub-14-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/KO26DPMOJE/the-angry-birds-movie-3-2d-dub-14-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-14",
    "verificat": "2026-12-29"
   },
   {
@@ -250,6 +600,56 @@
    "verificat": "2026-12-29"
   },
   {
+   "titlu": "Hexed – 3D DUB",
+   "fel": "film",
+   "start": "2027-01-16T11:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/UD5EIDNIG5/hexed-3d-dub-16-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/UD5EIDNIG5/hexed-3d-dub-16-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "hexed-3d-dub-2027-01-16",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-16T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/PG2ONZKTD3/fjord-2d-16-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/PG2ONZKTD3/fjord-2d-16-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-16",
+   "verificat": "2026-12-29"
+  },
+  {
    "titlu": "Motanul încălțat",
    "fel": "copii",
    "start": "2027-01-17T11:00",
@@ -284,6 +684,81 @@
     "bilete"
    ],
    "id": "motanul-incaltat-2027-01-17",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-17T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/LD7H7DIB3D/the-angry-birds-movie-3-2d-dub-17-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/LD7H7DIB3D/the-angry-birds-movie-3-2d-dub-17-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-17",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-17T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/MY3U6PFTWN/fjord-2d-17-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/MY3U6PFTWN/fjord-2d-17-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-17",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-18T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/U7KWNTPTP6/fjord-2d-18-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/U7KWNTPTP6/fjord-2d-18-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-18",
    "verificat": "2026-12-29"
   },
   {
@@ -334,6 +809,56 @@
    "verificat": "2026-12-29"
   },
   {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-19T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/OBYJZQJN6U/the-angry-birds-movie-3-2d-dub-19-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/OBYJZQJN6U/the-angry-birds-movie-3-2d-dub-19-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-19",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-20T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/A7VFC4ZQID/fjord-2d-20-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/A7VFC4ZQID/fjord-2d-20-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-20",
+   "verificat": "2026-12-29"
+  },
+  {
    "titlu": "Take, Ianke și Cadîr",
    "fel": "teatru",
    "start": "2027-01-22T19:00",
@@ -375,6 +900,56 @@
    "verificat": "2026-12-29"
   },
   {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-23T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/HKYSELIJSN/the-angry-birds-movie-3-2d-dub-23-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/HKYSELIJSN/the-angry-birds-movie-3-2d-dub-23-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-23",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-23T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/5FHHRGW4MW/fjord-2d-23-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/5FHHRGW4MW/fjord-2d-23-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-23",
+   "verificat": "2026-12-29"
+  },
+  {
    "titlu": "Concert Bucovina",
    "fel": "concert",
    "start": "2027-01-23T20:00",
@@ -412,6 +987,106 @@
     "iabilet"
    ],
    "id": "concert-bucovina-2027-01-23",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-24T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/MVH2TFQSSI/the-angry-birds-movie-3-2d-dub-24-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/MVH2TFQSSI/the-angry-birds-movie-3-2d-dub-24-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-24",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-24T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/EBTYFXA7XA/fjord-2d-24-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/EBTYFXA7XA/fjord-2d-24-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-24",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Hexed – 3D DUB",
+   "fel": "film",
+   "start": "2027-01-25T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/2Z7WYPSPL3/hexed-3d-dub-25-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/2Z7WYPSPL3/hexed-3d-dub-25-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "hexed-3d-dub-2027-01-25",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Fjord 2D",
+   "fel": "film",
+   "start": "2027-01-25T19:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/4TF2IXCOPW/fjord-2d-25-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/4TF2IXCOPW/fjord-2d-25-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "fjord-2d-2027-01-25",
    "verificat": "2026-12-29"
   },
   {
@@ -493,6 +1168,56 @@
    "verificat": "2026-12-29"
   },
   {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-26T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/H2X6MCBYI7/the-angry-birds-movie-3-2d-dub-26-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/H2X6MCBYI7/the-angry-birds-movie-3-2d-dub-26-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-26",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-27T17:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/YXLW3TGF26/the-angry-birds-movie-3-2d-dub-27-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/YXLW3TGF26/the-angry-birds-movie-3-2d-dub-27-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-27",
+   "verificat": "2026-12-29"
+  },
+  {
    "titlu": "Tartuffe",
    "fel": "teatru",
    "start": "2027-01-29T19:00",
@@ -534,6 +1259,56 @@
    "verificat": "2026-12-29"
   },
   {
+   "titlu": "The Angry Birds Movie 3 – 2D DUB",
+   "fel": "film",
+   "start": "2027-01-30T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/FGU42I7ERA/the-angry-birds-movie-3-2d-dub-30-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/FGU42I7ERA/the-angry-birds-movie-3-2d-dub-30-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "the-angry-birds-movie-3-2d-dub-2027-01-30",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Micile Sperante 2D",
+   "fel": "film",
+   "start": "2027-01-30T16:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/VUFRTPQOKD/micile-sperante-2d-30-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/VUFRTPQOKD/micile-sperante-2d-30-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "micile-sperante-2d-2027-01-30",
+   "verificat": "2026-12-29"
+  },
+  {
    "titlu": "Jack și vrejul de fasole",
    "fel": "copii",
    "start": "2027-01-31T11:00",
@@ -568,6 +1343,31 @@
     "bilete"
    ],
    "id": "jack-si-vrejul-de-fasole-2027-01-31",
+   "verificat": "2026-12-29"
+  },
+  {
+   "titlu": "Hexed – 3D DUB",
+   "fel": "film",
+   "start": "2027-01-31T14:00",
+   "loc": "cinema-geo-saizescu",
+   "loc_nume": "Cinema Geo Saizescu",
+   "bilete": [
+    {
+     "vanzator": "Bilete.ro",
+     "url": "https://www.bilete.ro/bilete/47ZNDPBVMY/hexed-3d-dub-31-ian-2027",
+     "preturi": [],
+     "epuizat": false,
+     "comision": false
+    }
+   ],
+   "sursa": {
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/47ZNDPBVMY/hexed-3d-dub-31-ian-2027"
+   },
+   "surse": [
+    "bilete"
+   ],
+   "id": "hexed-3d-dub-2027-01-31",
    "verificat": "2026-12-29"
   },
   {
@@ -1279,125 +2079,14 @@
   "aby-stage-bar": "2026-12-29"
  },
  "cinema": {
-  "la": "2026-12-29T14:54+02:00",
+  "la": "2026-12-29T19:54+02:00",
   "zile": [
    {
     "zi": "2026-12-29",
     "filme": [
      {
-      "film": "8535s2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T14:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798138?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T17:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798141?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T19:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798136?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T22:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798135?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8394s2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T15:30",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798158?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T19:00",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772480?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8392s2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T15:40",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798126?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7879s2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T16:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798144?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T18:15",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798159?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T19:10",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798127?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T21:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798161?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T22:15",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798128?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "8105s2r",
       "seanse": [
-       {
-        "start": "2026-12-29T16:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798133?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2026-12-29T19:50",
         "format": "2D",
@@ -1422,13 +2111,20 @@
       ]
      },
      {
-      "film": "7797d2r",
+      "film": "7879s2r",
       "seanse": [
        {
-        "start": "2026-12-29T17:20",
+        "start": "2026-12-29T21:20",
         "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798137?lang=ro",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798161?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-29T22:15",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798128?lang=ro",
         "epuizat": false
        }
       ]
@@ -1441,6 +2137,18 @@
         "format": "2D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/798163?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8535s2r",
+      "seanse": [
+       {
+        "start": "2026-12-29T22:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798135?lang=ro",
         "epuizat": false
        }
       ]
@@ -3108,17 +3816,6 @@
      "comedie"
     ]
    },
-   "7797d2r": {
-    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
-    "durata": 91,
-    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
-    "varsta": "AG",
-    "genuri": [
-     "aventură",
-     "animație",
-     "familie"
-    ]
-   },
    "8105s2r": {
     "titlu": "Dune: Partea III",
     "durata": 150,
@@ -3129,29 +3826,6 @@
      "aventură",
      "dramă",
      "SF"
-    ]
-   },
-   "8394s2r": {
-    "titlu": "Jumanji: Marea evadare",
-    "durata": 126,
-    "link": "https://www.cinemacity.ro/films/jumanji-marea-evadare/8394s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "acțiune",
-     "aventură",
-     "comedie",
-     "fantezie"
-    ]
-   },
-   "8392s2r": {
-    "titlu": "The Angry Birds filmul 3",
-    "durata": 97,
-    "link": "https://www.cinemacity.ro/films/the-angry-birds-filmul-3/8392s2r",
-    "varsta": "AG",
-    "genuri": [
-     "acțiune",
-     "aventură",
-     "comedie"
     ]
    },
    "8535s2r": {
@@ -3176,6 +3850,17 @@
      "fantezie"
     ]
    },
+   "7797d2r": {
+    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
+    "durata": 91,
+    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
+    "varsta": "AG",
+    "genuri": [
+     "aventură",
+     "animație",
+     "familie"
+    ]
+   },
    "8297d2r": {
     "titlu": "Hexe: Regatul magiei",
     "durata": 112,
@@ -3188,6 +3873,18 @@
      "familie"
     ]
    },
+   "8394s2r": {
+    "titlu": "Jumanji: Marea evadare",
+    "durata": 126,
+    "link": "https://www.cinemacity.ro/films/jumanji-marea-evadare/8394s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "comedie",
+     "fantezie"
+    ]
+   },
    "8766d2r": {
     "titlu": "Prințesele vikinge",
     "durata": 90,
@@ -3197,6 +3894,17 @@
      "aventură",
      "animație",
      "familie"
+    ]
+   },
+   "8392s2r": {
+    "titlu": "The Angry Birds filmul 3",
+    "durata": 97,
+    "link": "https://www.cinemacity.ro/films/the-angry-birds-filmul-3/8392s2r",
+    "varsta": "AG",
+    "genuri": [
+     "acțiune",
+     "aventură",
+     "comedie"
     ]
    },
    "8414s2r": {
