@@ -2,6 +2,167 @@
  "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică. \"pana_la\" (LL-ZZ) scoate poza de tot după acea zi, până în decembrie: pozele cu luminile de sărbători. \"tema\": true = poză de subiect (pompieri, poliție, apă), folosită când nu există una cu locul exact. \"rezerva_oras\": true = instituție din Râmnicu Vâlcea: când toate pozele ei au apărut în ultimele 7 zile, știrea primește o poză din oraș. O poză nu se repetă 7 zile cât timp există alta potrivită; pune mai multe poze cu aceleași \"cuvinte\" ca să se alterneze.",
  "fotografii": [
   {
+   "id": "pasaj-dinu-sararu",
+   "fisier": "editorial/foto/pasaj-dinu-sararu-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Pasajul Dinu Săraru, Râmnicu Vâlcea",
+   "cuvinte": [
+    "pasajul dinu săraru",
+    "pasajului dinu săraru"
+   ],
+   "oras": true
+  },
+  {
+   "id": "pasaj-dinu-sararu-galerie",
+   "fisier": "editorial/foto/pasaj-dinu-sararu-galerie-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Pasajul Dinu Săraru, Râmnicu Vâlcea",
+   "cuvinte": [
+    "pasajul dinu săraru",
+    "pasajului dinu săraru"
+   ]
+  },
+  {
+   "id": "hala-veche-pasaj",
+   "fisier": "editorial/foto/hala-veche-pasaj-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Trecerea spre hala veche, Râmnicu Vâlcea",
+   "cuvinte": [
+    "hala veche din râmnicu",
+    "halei vechi din râmnicu"
+   ],
+   "oras": true
+  },
+  {
+   "id": "centru-casute-ziua",
+   "fisier": "editorial/foto/centru-casute-ziua-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Căsuțele de Crăciun, ziua, în centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "căsuțele de crăciun din râmnicu",
+    "căsuțelor de crăciun din râmnicu"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "bulevard-centru-iarna",
+   "fisier": "editorial/foto/bulevard-centru-iarna-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Bulevard în centrul Râmnicu Vâlcea, în decembrie",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "river-plaza-mall-iarna",
+   "fisier": "editorial/foto/river-plaza-mall-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "River Plaza Mall, Râmnicu Vâlcea",
+   "cuvinte": [
+    "river plaza"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "raul-olanesti-iarna",
+   "fisier": "editorial/foto/raul-olanesti-promenada-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Râul Olănești și promenada, Râmnicu Vâlcea",
+   "cuvinte": [
+    "râul olănești",
+    "râului olănești",
+    "promenada olănești",
+    "promenadei olănești",
+    "albia olănești",
+    "albia râului olănești",
+    "malul olăneștiului",
+    "olăneștiului"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "pod-raul-olanesti",
+   "fisier": "editorial/foto/pod-raul-olanesti-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Pod peste râul Olănești, Râmnicu Vâlcea",
+   "cuvinte": [
+    "râul olănești",
+    "râului olănești",
+    "promenada olănești",
+    "promenadei olănești",
+    "albia olănești",
+    "albia râului olănești",
+    "malul olăneștiului",
+    "olăneștiului",
+    "podul peste olănești",
+    "podului peste olănești"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "supermarket-raion",
+   "fisier": "editorial/foto/supermarket-raion-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Raion de supermarket",
+   "cuvinte": [
+    "supermarket",
+    "hipermarket",
+    "prețurile alimentelor",
+    "prețul alimentelor",
+    "prețurile la alimente",
+    "coșul de cumpărături"
+   ],
+   "tema": true
+  },
+  {
    "id": "brad-craciun-centru",
    "fisier": "editorial/foto/brad-centru-2026-12-27.jpg",
    "sursa": "",
