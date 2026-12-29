@@ -1,0 +1,43 @@
+{
+ "articol": {
+  "id": "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
+  "section": "EVENIMENTE",
+  "headline": "Horezu: I.Gh. Duca, comemorat marți, la 93 de ani de la asasinare",
+  "dek": "Sunt programate depuneri de coroane la Râmnicu Vâlcea și Horezu și un parastas la Urșani. La Horezu au venit Ilie Bolojan și Ludovic Orban. Știre în desfășurare.",
+  "paragraphs": [
+   "Fostul prim-ministru liberal I.Gh. Duca este comemorat marți, 29 decembrie, la Râmnicu Vâlcea și Horezu. Se împlinesc 93 de ani de la asasinarea lui.",
+   "Programul primit de la PNL cuprinde depuneri de coroane de flori la Râmnicu Vâlcea și la Horezu, apoi un parastas la bisericuța din Urșani, localitate care ține de orașul Horezu.",
+   "Președintele PNL, Ilie Bolojan, și președintele Forței Dreptei, Ludovic Orban, sunt la Horezu pentru comemorare, potrivit informațiilor redacției.",
+   "I.Gh. Duca a fost ucis de legionari pe 29 decembrie 1933, pe peronul gării din Sinaia, când era prim-ministru. Este înmormântat la Urșani.",
+   "Știre în desfășurare. O completăm pe măsură ce apar informații noi."
+  ],
+  "sources": [
+   {
+    "name": "PNL — programul comemorării din 29 decembrie 2026, document primit de redacție",
+    "url": "https://pnl.ro/",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI",
+  "foto": {
+   "fisier": "editorial/foto/ilie-bolojan-guvern-2026-04.jpg",
+   "credit": "gov.ro / Guvernul României, prin Wikimedia Commons",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ilie_Bolojan_(16_April_2026).jpg",
+   "legenda": "Ilie Bolojan, președintele PNL. Imagine de arhivă de la o ședință de guvern din 16 aprilie 2026, nu de la Horezu"
+  }
+ },
+ "social": {
+  "facebook": "I.Gh. Duca este comemorat marți, 29 decembrie, la Râmnicu Vâlcea și Horezu, la 93 de ani de la asasinare. La Horezu au venit Ilie Bolojan și Ludovic Orban, potrivit informațiilor redacției. Știre în desfășurare. Foto: imagine de arhivă. Urmăriți pagina VÂLCEA CLAR pentru știri verificate din județ.",
+  "instagram": "I.Gh. Duca este comemorat marți, 29 decembrie, la 93 de ani de la asasinare, cu depuneri de coroane la Râmnicu Vâlcea și Horezu și un parastas la Urșani. Știre în desfășurare. Foto: imagine de arhivă. Link în bio. #valcea #horezu"
+ },
+ "redactie": {
+  "sursa": "pnl-document",
+  "sursa_url": "https://pnl.ro/",
+  "tier": "T1",
+  "whitelist": false,
+  "risc": "politica",
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
