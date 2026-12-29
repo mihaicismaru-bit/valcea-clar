@@ -62,6 +62,7 @@ LIMITA_LUNARA_USD = float(os.environ.get('REDACTIE_LIMITA_USD', '45'))
 MAX_ARTICOLE_PE_RULARE = int(os.environ.get('REDACTIE_MAX_ARTICOLE', '2'))
 MAX_TRIERE_PE_RULARE = 60
 MAX_TEXT_SURSA = 40_000
+MAX_INCEPUT = 2_500  # cât din pagină vede trierea, la un titlu generic
 MAX_INCERCARI_BLOCATE = 8  # două zile, la 4 rulări pe zi
 MAX_SCANATE_PE_RULARE = 3  # PDF-uri fără text, citite de model din imagine
 MAX_PAGINI_SCANATE = 12
@@ -428,6 +429,7 @@ def _sistem(stil: str, rol: str) -> list[dict]:
 ROL_TRIERE = (
     'Ești editorul de serviciu al publicației locale VÂLCEA CLAR din județul Vâlcea. '
     'Primești linkuri noi găsite pe site-urile urmărite (text-ul linkului și adresa). '
+    'La titlurile generice („Știre de presă”) primești și începutul paginii: decizi după el, nu după titlu. '
     'Pentru fiecare decizi: e o știre sau un anunț util pentru cititorii din județul Vâlcea '
     '(nu meniu, nu pagină de categorie, nu arhivă veche, nu reclamă)? Privește județul Vâlcea? '
     'Ce risc editorial are (serviciu = întreruperi, avertizări, program, evenimente, hotărâri neutre; '
@@ -546,6 +548,7 @@ class Redactie:
     def _trieaza_lot(self, elemente: list[dict]) -> dict[str, dict]:
         lista = '\n'.join(
             f'- id={e["id"]} | sursa={e["sursa_nume"]} ({e["tier"]}) | text="{e["text"]}" | url={e["url"]}'
+            + (f' | începutul paginii="{e["inceput"]}"' if e.get('inceput') else '')
             for e in elemente)
         resp = self.client.messages.create(
             model=MODEL_TRIERE,
@@ -961,6 +964,32 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
     return text
 
 
+# Poliția Vâlcea își pune la toate știrile titlul „ȘTIRE DE PRESĂ”, iar AGERPRES „Comunicat de presă - <instituția>”.
+TITLU_GENERIC = re.compile(r'(?i)^\W*(știre|stire|comunicat|informare|anunț|anunt)( de pres[aă])?\b(\s*[-–—].*)?[\W\d]*$')
+
+
+def e_titlu_generic(e: dict) -> bool:
+    return e.get('tier') == 'T1' and not e.get('text_sursa') and bool(TITLU_GENERIC.match(e.get('text') or ''))
+
+
+def completeaza_titluri_generice(redactie, elemente: list[dict]) -> None:
+    """La titlurile care nu spun nimic, trierea primește și începutul paginii. Pagina necitită nu oprește rularea."""
+    for e in elemente:
+        if not e_titlu_generic(e) or e.get('inceput'):
+            continue
+        try:
+            text = redactie.citeste(e['url'])
+        except Exception as err:
+            print(f'titlu generic, pagina nu s-a citit ({type(err).__name__}: {err}): {e["url"]}'[:300])
+            continue
+        if e_verificare_antirobot(text):
+            continue
+        text = ' '.join(text.split())
+        # meniul stă înaintea știrii: pornim de la primul loc unde apare titlul (mai jos pot fi alte știri cu același titlu)
+        loc = text.find(' '.join(e['text'].split()))
+        e['inceput'] = text[max(loc, 0):][:MAX_INCEPUT]
+
+
 def e_urgent(e: dict, surse_alerta: set[str]) -> bool:
     """Pentru rularea din oră în oră: alertele citite din pagină și știrile de prioritate 1 din sursele de urgență."""
     return bool(e.get('alerta')) or (e.get('sursa') in surse_alerta and (e.get('triere') or {}).get('prioritate') == '1')
@@ -1033,10 +1062,18 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
                 and re.search(r'(?i)prea puțin text|sursei este gol|control characters', e.get('motiv') or '')):
             e.update(stare='de_scris', reluat_scanat=True)
 
+    # comunicatele cu titlu generic, respinse înainte să le citim pagina, se reiau o dată
+    limita = (cand - timedelta(days=2)).isoformat()
+    for e in coada:
+        if (e.get('stare') == 'respins' and e.get('triere') and e_titlu_generic(e) and not e.get('inceput')
+                and not e.get('reluat_generic') and e.get('gasit', '') >= limita):
+            e.update(stare='nou', reluat_generic=True)
+
     # 1. triere
     noi = [e for e in coada if e.get('stare') == 'nou'
            and (not doar_alerte or e.get('sursa') in surse_alerta)][:MAX_TRIERE_PE_RULARE]
     if noi:
+        completeaza_titluri_generice(redactie, noi)
         decizii = redactie.trieaza(noi)
         for e in noi:
             d = decizii.get(e['id'])
