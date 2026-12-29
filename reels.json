@@ -623,9 +623,14 @@
   "foto_repetata": true
  },
  "baile-olanesti-accident-atv-drum-forestier-decembrie-2026": {
-  "incercari": 1,
+  "incercari": 2,
   "facebook": "2411283469620689",
-  "eroare": "Încărcarea video a eșuat: HTTP 400",
-  "tiktok": "6b335e0af01cea63a0e078dd"
+  "tiktok": "6b335e0af01cea63a0e078dd",
+  "instagram": "18320418565305159",
+  "publicat": "2026-12-29T07:22:37+00:00",
+  "foto": "c9ed8faee668b462c35615b3879e7e449104ebb8"
+ },
+ "valcea-accident-rutier-minor-decedat-28-decembrie-2026": {
+  "fara_foto": true
  }
 }
