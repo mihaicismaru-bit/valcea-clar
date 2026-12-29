@@ -292,6 +292,42 @@ class RedactieTests(unittest.TestCase):
         stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
         self.assertEqual(stari, {'a1': 'asteapta_oficial', 'b2': 'de_scris', 'c3': 'de_scris', 'd4': 'asteapta_oficial'})
 
+    def test_stirea_politiei_cu_titlu_generic_se_triaza_dupa_text(self):
+        baza = json.loads((self.stare / 'coada.json').read_text())[0]
+        acum = redactie.acum_utc().isoformat()
+        coada = [dict(baza, id='a1', url='https://vl.politiaromana.ro/ro/stire1', text='ȘTIRE DE PRESĂ', gasit=acum),
+                 # respinsă înainte, doar după titlu: se reia o singură dată
+                 dict(baza, id='b2', url='https://vl.politiaromana.ro/ro/stire2', text='ȘTIRE DE PRESĂ', gasit=acum,
+                      stare='respins', triere={'e_stire': False}),
+                 dict(baza, id='c3', url='https://vl.politiaromana.ro/ro/stire3', text='Stire de presa', gasit=acum)]
+        (self.stare / 'coada.json').write_text(json.dumps(coada))
+        cereri = []
+
+        def triere(kw):
+            if 'Linkuri noi' in kw['messages'][0]['content']:
+                cereri.append(kw['messages'][0]['content'])
+            d = {'e_stire': True, 'din_valcea': True, 'risc': 'persoane', 'fapt_divers': True, 'imagine_politica': False,
+                 'motiv': '', 'prioritate': '2'}
+            return {'elemente': [{**d, 'id': i} for i in ('a1', 'b2', 'c3')]}
+
+        def pagina(url, *a, **k):
+            if url.endswith('3'):
+                raise OSError('timeout')
+            return f'Știre de presă Meniu Contact ȘTIRE DE PRESĂ Accident pe DN 7, numărul {url[-1]}'
+        with patch.object(redactie, 'MAX_ARTICOLE_PE_RULARE', 0), patch.object(redactie, 'descarca_sursa', side_effect=pagina):
+            redactie.ruleaza(self.stare, True, ClientFals(triere, ARTICOL, VERIFICARE))
+        self.assertIn('începutul paginii="ȘTIRE DE PRESĂ Accident pe DN 7, numărul 1"', cereri[0])
+        self.assertIn('numărul 2', cereri[0])
+        stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(stari, {'a1': 'de_scris', 'b2': 'de_scris', 'c3': 'de_scris'})
+
+    def test_titluri_generice(self):
+        for text, asteptat in (('ȘTIRE DE PRESĂ', True), ('Comunicat de presă - Primăria Municipiului Râmnicu Vâlcea', True),
+                               ('Știre de presă 28.12.2026', True), ('Anunț privind oprirea apei', False),
+                               ('Incendiu la o casă', False)):
+            self.assertEqual(redactie.e_titlu_generic({'tier': 'T1', 'text': text}), asteptat, text)
+        self.assertFalse(redactie.e_titlu_generic({'tier': 'T2', 'text': 'Știre de presă'}))
+
     def _ruleaza_pista_din_presa(self, surse_de_baza):
         coada = json.loads((self.stare / 'coada.json').read_text())
         e = dict(coada[0], tier='T2', url='https://ziar.ro/1', sursa_nume='Ziar', stare='de_scris',
