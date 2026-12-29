@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă. {an} în url devine anul curent. pana_la taie pagina la primul titlu cu acest text. alerta=true: sursa e citită și de alerte.yml, din oră în oră. canal anm/infp: alerta e chiar în pagină (scripts/alerte.py), iar pagina_publica e adresa citată în articol.",
+  "note": "Paginile pe care le urmărește colectorul. Un link nou apărut pe pagină devine un element în coadă. whitelist=true înseamnă că, din Faza 2, știrile de serviciu din sursă se pot publica fără aprobare dacă trec verificarea. include/exclude sunt expresii regulate aplicate pe linkul complet. activ=false oprește o sursă fără s-o scoată din listă. {an} în url devine anul curent. pana_la taie pagina la primul titlu cu acest text. angajari_la_zile=N: cel mult un articol de angajare la N zile despre localitatea din area. alerta=true: sursa e citită și de alerte.yml, din oră în oră. canal anm/infp: alerta e chiar în pagină (scripts/alerte.py), iar pagina_publica e adresa citată în articol.",
   "sources": [
     {
       "id": "primaria-rmv",
@@ -857,7 +857,8 @@
       "tier": "T1",
       "whitelist": true,
       "area": "Bărbătești",
-      "nota": "Adăugată 22.12.2026."
+      "angajari_la_zile": 30,
+      "nota": "Adăugată 22.12.2026. Din 29.12.2026, cel mult un anunț de angajare la 30 de zile, din orice sursă; trece peste limită doar ce e urgent (prioritate 1)."
     },
     {
       "id": "comuna-vladesti",

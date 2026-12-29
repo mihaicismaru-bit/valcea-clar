@@ -104,6 +104,47 @@ class RedactieTests(unittest.TestCase):
         self.assertEqual(apeluri[1]['model'], redactie.MODEL_SCRIERE)
         self.assertEqual(apeluri[1]['fallbacks'], 'default')
 
+    def test_angajarile_dintr_o_comuna_limitata_ies_cel_mult_o_data_la_30_de_zile(self):
+        root = self.root / 'repo'
+        (root / 'content').mkdir(parents=True)
+        (root / 'content' / 'articles.json').write_text(json.dumps({'articles': [
+            {'section': 'LOCURI DE MUNCĂ', 'headline': 'Bărbătești: concurs pentru un șofer',
+             'published': '2026-12-29T11:59:50+02:00'}]}), encoding='utf-8')
+        surse = [{'id': 'comuna-barbatesti', 'area': 'Bărbătești', 'angajari_la_zile': 30}]
+        post = {'section': 'LOCURI DE MUNCĂ', 'headline': 'Bărbătești: post de contabil'}
+        element = {'sursa': 'comuna-barbatesti', 'triere': {'prioritate': '2'}}
+        ianuarie = datetime(2027, 1, 15, tzinfo=timezone.utc)
+        with patch.object(redactie, 'ROOT', root):
+            prea_des = lambda a=post, e=element, cand=ianuarie, p=(): redactie.angajare_prea_deasa(a, e, surse, cand, p)
+            self.assertIn('2026-12-29', prea_des())
+            # același post, găsit pe alt site
+            self.assertTrue(prea_des(e={'sursa': 'posturi', 'triere': {'prioritate': '3'}}))
+            # trec: ce e urgent, alt subiect, lista pe județ, altă comună, după 30 de zile
+            self.assertIsNone(prea_des(e={**element, 'triere': {'prioritate': '1'}}))
+            self.assertIsNone(prea_des(a={**post, 'section': 'UTIL'}))
+            for titlu in ('15 locuri de muncă la stat, în Vâlcea', 'Runcu: trei posturi'):
+                self.assertIsNone(prea_des(a={**post, 'headline': titlu}, e={'sursa': 'posturi'}))
+            februarie = datetime(2027, 2, 1, tzinfo=timezone.utc)
+            self.assertIsNone(prea_des(cand=februarie))
+            # al doilea din aceeași rulare
+            self.assertTrue(prea_des(cand=februarie, p=['Bărbătești: post de paznic']))
+
+    def test_limita_angajarilor_se_aplica_in_flux(self):
+        articol = dict(ARTICOL, section='LOCURI DE MUNCĂ', headline='Horezu: post de contabil')
+        surse = self.root / 'surse.json'
+        surse.write_text(json.dumps({'sources': [
+            {'id': 'apavil', 'name': 'Apavil', 'url': 'https://apavil.ro/', 'tier': 'T1', 'area': 'Horezu',
+             'angajari_la_zile': 30}]}), encoding='utf-8')
+
+        def triere(kw):
+            return {'elemente': [{'id': i, 'e_stire': True, 'din_valcea': True, 'risc': 'serviciu',
+                                  'prioritate': '2', 'motiv': ''} for i in ('a1', 'b2')]}
+        with patch.object(redactie, 'SURSE', surse):
+            redactie.ruleaza(self.stare, fara_pr=True, client=ClientFals(triere, articol, VERIFICARE))
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual([coada['a1']['stare'], coada['b2']['stare']], ['propus', 'respins'])
+        self.assertIn('deja propus', coada['b2']['motiv'])
+
     def test_verificarea_care_respinge_nu_creeaza_propunere(self):
         client = ClientFals(self._triere, ARTICOL, dict(VERIFICARE, ok=False, recomandare='respinge', motiv='ora greșită'))
         redactie.ruleaza(self.stare, fara_pr=True, client=client)
