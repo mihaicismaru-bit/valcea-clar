@@ -1,109 +1,5 @@
 [
  {
-  "id": "b38f1397dfb0",
-  "sursa": "gazeta-valceana",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/eveniment/sa-punem-clasamentul-in-rama-premiera-absoluta-in-sportul-valcean-stabilita-de-lupii-negri/",
-  "text": "Să punem clasamentul în ramă! Premieră absolută în sportul vâlcean, stabilită de Lupii Negri",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T11:29:30+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b38f1397dfb0",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Text promoțional al clubului despre o premieră, fără document oficial și fără miză practică; sursă presă."
-  }
- },
- {
-  "id": "ig-751e731edf",
-  "sursa": "instagram",
-  "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
-  "url": "https://www.instagram.com/p/DhP7hSplrm7/",
-  "text": "#playerInfo | Zoë Sprengers, intervenție cu succes Extrema stângă, Zoë Sprengers, a fost operată ieri, 21 decembrie, la Bergman Clinics din Naarden (Țările de Jos), iar intervenția la ligamentul încrucișat anterior a decurs conform planului. Sportiva noastră s-a accidentat pe 6 decembrie, la Campion",
-  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2026-12-22\n\n#playerInfo | Zoë Sprengers, intervenție cu succes\n\nExtrema stângă, Zoë Sprengers, a fost operată ieri, 21 decembrie, la Bergman Clinics din Naarden (Țările de Jos), iar intervenția la ligamentul încrucișat anterior a decurs conform planului.\n\nSportiva noastră s-a accidentat pe 6 decembrie, la Campionatul European, în partida Țările de Jos - Austria, motiv pentru care a fost necesară o intervenție chirurgicală.\n\n„Ieri am fost operată cu succes la ligamentul încrucișat anterior. În zilele următoare mă voi reface după operație și voi petrece Crăciunul alături de familie. După aceea, toată atenția mea va fi pe recuperare, cu un obiectiv clar: să revin la Râmnicu Vâlcea în formă și puternică. Le mulțumesc tuturor suporterilor pentru sprijinul incredibil și pentru mesajele frumoase. Înseamnă foarte mult pentru mine. Abia aștept să vă revăd pe toți! ❤️” este mesajul transmis de sportivă.\n\nÎnsănătoșire grabnică, Zoë. Te așteptăm acasă, la Vâlcea!\n\n#teamValcea \n#powerGirls\n",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-23T11:30:10+00:00",
-  "stare": "deja_publicat",
-  "triere": {
-   "id": "ig-751e731edf",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "sanatate",
-   "prioritate": "3",
-   "motiv": "Handbalista SCM Râmnicu Vâlcea operată după accidentare; știre sportivă despre sănătatea unei sportive, de trecut pe redactor."
-  }
- },
- {
-  "id": "ig-3fa68a0a83",
-  "sursa": "instagram",
-  "sursa_nume": "Carpathian Latino Fest (Instagram)",
-  "url": "https://www.instagram.com/reel/DhN-9_yopjQ/",
-  "text": "✨ Some moments deserve to be watched again and again! 🔥 Get ready for the next edition! 📅 26–29 MARCH 2027 📍 Râmnicu Vâlcea, Romania 🏨 Ramada by Wyndham ⭐⭐⭐⭐ 🎩 Organizer: bailando.contigo 🎟️ BOOK YOUR TICKETS & ACCOMMODATION NOW! 👉 Tickets available: Go&dance Movegroove 👉 Link in Bio #CarpathianLati",
-  "text_sursa": "Postare publică pe Instagram a contului @carpathianlatinofest\nTitular: Carpathian Latino Fest, festival de dans din Râmnicu Vâlcea\nData postării: 2026-12-21\n\n✨ Some moments deserve to be watched again and again!\n\n🔥 Get ready for the next edition!\n\n📅 26–29 MARCH 2027\n📍 Râmnicu Vâlcea, Romania\n🏨 Ramada by Wyndham ⭐⭐⭐⭐\n\n🎩 Organizer: bailando.contigo\n\n🎟️ BOOK YOUR TICKETS & ACCOMMODATION NOW!\n\n👉 Tickets available:\nGo&dance\nMovegroove\n👉 Link in Bio\n\n#CarpathianLatinoFest #SocialDancing #Bachata #Salsa #dancefestival2026\n",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-23T11:30:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ig-3fa68a0a83",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Promovare pentru o ediție viitoare a festivalului, reclamă, fără fapt nou."
-  }
- },
- {
-  "id": "b0ab85efd04a",
-  "sursa": "cautare",
-  "sursa_nume": "indiscret.ro",
-  "url": "https://www.indiscret.ro/2026/12/23/baschet-cupa-romaniei-meci-mare-astazi-la-sala-sporturilor-traian-cs-valcea-se-lupta-cu-cs-rapid-bucuresti/",
-  "text": "Baschet -Cupa României.  Meci mare, astăzi, la Sala Sporturilor Traian! CS Vâlcea se luptă cu CS Rapid București. - Indiscret.ro",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T12:37:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b0ab85efd04a",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian."
-  }
- },
- {
-  "id": "3aef02fdb2fa",
-  "sursa": "cautare",
-  "sursa_nume": "tribunavalceana.ro",
-  "url": "https://www.tribunavalceana.ro/tinerii-sportivi-de-la-scm-rm-valcea-au-primit-cadouri-de-craciun-din-partea-primarului-mircia-gutau/",
-  "text": "Tinerii sportivi de la SCM Rm. Vâlcea au primit cadouri de Crăciun din partea primarului Mircia Gutău",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T12:37:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3aef02fdb2fa",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Subiect minor, cadouri de Crăciun pentru sportivi, similar altor acțiuni de sărbători deja publicate; sursă T2 fără fapt nou important."
-  }
- },
- {
   "id": "40eea1a06276",
   "sursa": "cj-valcea",
   "sursa_nume": "Consiliul Județean Vâlcea",
@@ -9068,5 +8964,65 @@
    "prioritate": "3",
    "motiv": "deja acoperit: meciul cu CSO Voluntari; declarația antrenorului nu adaugă un fapt nou"
   }
+ },
+ {
+  "id": "34abf93c9579",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/29/caz-neobisnuit-intr-o-comuna-din-valcea-si-a-reclamat-tatal-la-politie-pentru-ca-s-ar-fi-apropiat-de-sotia-sa/",
+  "text": "Caz neobișnuit într-o comună din Vâlcea: Și-a reclamat tatăl la poliție pentru că s-ar fi apropiat de soția sa",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T20:47:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "6b3b565dcb9f",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/post/dj676-slatioara-accident-pasagera-ranita/",
+  "text": "Pasageră de 76 de ani, rănită în coliziunea de pe DJ 676 la Slătioara 29 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T20:47:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "aca659fa871b",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/post/ramona-badescu-valcea-director-imputernicit-sibiu/",
+  "text": "Ramona-Maria Bădescu, fostă în Jandarmeria Vâlcea, conduce interimar centrul chinologic din Sibiu 29 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T20:47:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c43b905f53c8",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/economie/transparenta-salariala-ajunge-pe-piata-muncii-din-romania-ce-obligatii-vor-avea-angajatorii-si-ce-drepturi-castiga-salariatii/",
+  "text": "Transparența salarială ajunge pe piața muncii din România. Ce obligații vor avea angajatorii și ce drepturi câștigă salariații",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T20:47:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7056ef606f69",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/sport/eduard-floarea-din-ramnicu-valcea-in-lotul-national-al-romaniei-pentru-al-doilea-an-consecutiv-urmeaza-campionatul-european-din-spania/",
+  "text": "Eduard Floarea, din Râmnicu Vâlcea, în Lotul Național al României pentru al doilea an consecutiv. Urmează Campionatul European din Spania",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T20:47:27+00:00",
+  "stare": "nou"
  }
 ]
