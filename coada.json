@@ -7810,7 +7810,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bab8c182f717",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: Revelion cu foc de artificii în Scuarul Mircea cel Bătrân, pe 31 decembrie"
+  }
  },
  {
   "id": "f67843e0d942",
@@ -7822,7 +7832,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f67843e0d942",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de promovare al unor oficiali guvernamentali, fără fapt util concret și cu citate din presă, nu din document oficial."
+  }
  },
  {
   "id": "8832be07867b",
@@ -7834,7 +7854,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8832be07867b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători a unei primării, fără informație utilă."
+  }
  },
  {
   "id": "9f30ebad8e75",
@@ -7846,7 +7876,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9f30ebad8e75",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători, fără informație utilă."
+  }
  },
  {
   "id": "b83a8804a88c",
@@ -7858,7 +7898,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "b83a8804a88c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial de concurs Apavil pentru un post de încasator-cititor, util pentru cei interesați din Râmnicu Vâlcea."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "6fd26fa28eaa",
@@ -7870,7 +7923,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "6fd26fa28eaa",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial Apavil de concurs pentru un post de mecanic utilaj, util pentru candidați."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "8a40b9fe78f5",
@@ -7882,7 +7948,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8a40b9fe78f5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători a bibliotecii, fără informație utilă."
+  }
  },
  {
   "id": "c6dba5ec1162",
@@ -7894,7 +7970,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "c6dba5ec1162",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial Apavil de concurs pentru un post de biolog pe perioadă determinată, util pentru candidați."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "f34094e8ad09",
@@ -7906,7 +7995,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f34094e8ad09",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de sărbători a primăriei, fără informație utilă."
+  }
  },
  {
   "id": "84619c29bca2",
@@ -7918,7 +8017,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "84619c29bca2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Călimănești: Pădurea-Parc s-a deschis publicului"
+  }
  },
  {
   "id": "09495aef47f3",
@@ -7930,7 +8039,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "09495aef47f3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial Apavil de concurs pentru un post de încasator-cititor în subzona Mihăești, util pentru candidați."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "9ef6d3cac54c",
@@ -7942,7 +8064,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "9ef6d3cac54c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Program modificat de lucru cu publicul la Direcția Economico-Financiară a Primăriei, util pentru cetățeni în perioada sărbătorilor."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "5ac99c134291",
@@ -7954,7 +8089,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "5ac99c134291",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Dezmințire oficială privind informații false despre conducta principală Hobas Dn 600, relevantă pentru serviciul de apă."
+  },
+  "surse_de_baza": [
+   "https://apavil.ro/?p=8775"
+  ],
+  "baza_citita": [
+   "https://apavil.ro/?p=8775"
+  ],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/344"
  },
  {
   "id": "12c1cd280ce4",
@@ -7966,7 +8118,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "12c1cd280ce4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Reclamă comercială, nu știre."
+  }
  },
  {
   "id": "67c2cf68d8a2",
@@ -7978,7 +8140,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "67c2cf68d8a2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Călimănești a preluat 44 de hectare de pădure și pregătește un proiect de amenajare; util, fără urgență, din presă locală fără document oficial verificat."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "389846926a03",
@@ -7990,7 +8165,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "389846926a03",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Subiect local util despre statutul administrativ al Băilor Olănești, dar sursa e T2 și trebuie urmărită până la documentul oficial înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "8a88669dde58",
@@ -8002,7 +8190,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "8a88669dde58",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident rutier cu deces la Racovița, victimă minoră. Fapt divers cu victimă, trece pe la redactor; nu se numește victima și nu se scrie din presă fără sursă oficială."
+  }
  },
  {
   "id": "0b975db40ccf",
@@ -8014,7 +8212,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0b975db40ccf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autoturism intrat într-un gard în Râmnicu Vâlcea, fără informații despre răniți și fără interes public clar; nu e știre utilă."
+  }
  },
  {
   "id": "74fa0551cf6b",
@@ -8026,7 +8234,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "74fa0551cf6b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Sumă concretă de 10 milioane de lei pentru apă caldă și căldură, care îi privește pe locuitori; anunțată de un politician, dar faptul e util, deci nu e promovare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "156ba79be97f",
@@ -8038,7 +8259,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "156ba79be97f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "6ff80d318d0c",
@@ -8050,7 +8281,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6ff80d318d0c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "fec88c97f00a",
@@ -8062,7 +8303,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fec88c97f00a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "295983ac1fc2",
@@ -8074,7 +8325,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "295983ac1fc2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "e04374db33bc",
@@ -8086,7 +8347,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e04374db33bc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "1914b996f07c",
@@ -8098,7 +8369,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1914b996f07c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "74cfa46570d7",
@@ -8110,7 +8391,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "74cfa46570d7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "f0dbc207fccd",
@@ -8122,7 +8413,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f0dbc207fccd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "8d840eb07518",
@@ -8134,7 +8435,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8d840eb07518",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al primarilor, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "08abb3c36ec5",
@@ -8146,7 +8457,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "08abb3c36ec5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al unor reprezentanți profesionali, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "6dbe8356e948",
@@ -8158,7 +8479,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6dbe8356e948",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al conducerii unor instituții de sănătate, urare fără fapt util; nu se publică."
+  }
  },
  {
   "id": "e1c848e923c2",
@@ -8170,7 +8501,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e1c848e923c2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al unei instituții, fără informație nouă și utilă; urare."
+  }
  },
  {
   "id": "047f9e283008",
@@ -8182,7 +8523,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "047f9e283008",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al conducerii ISJ, doar urare, fără fapt util."
+  }
  },
  {
   "id": "ab0e3997fc8e",
@@ -8194,7 +8545,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab0e3997fc8e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al parlamentarilor AUR, imagine politică, fără fapt util."
+  }
  },
  {
   "id": "7b9fa5bc1d14",
@@ -8206,7 +8567,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7b9fa5bc1d14",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al deputatului USR, imagine politică, fără fapt util."
+  }
  },
  {
   "id": "e2bbc7dc9932",
@@ -8218,7 +8589,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e2bbc7dc9932",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al deputatului PNL, imagine politică, fără fapt util."
+  }
  },
  {
   "id": "2a1fec98af0e",
@@ -8230,7 +8611,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2a1fec98af0e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al parlamentarilor PSD, imagine politică, fără fapt util."
+  }
  },
  {
   "id": "612e8a810a34",
@@ -8242,7 +8633,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "612e8a810a34",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al conducerii Primăriei, imagine politică, fără fapt util."
+  }
  },
  {
   "id": "9aee47fb1f69",
@@ -8254,7 +8655,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9aee47fb1f69",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al conducerii CJ Vâlcea, imagine politică, fără fapt util."
+  }
  },
  {
   "id": "18e2cc091110",
@@ -8266,7 +8677,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "18e2cc091110",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de Anul Nou al prefectului, doar urare, fără fapt util."
+  }
  },
  {
   "id": "6ff9a7dd9765",
@@ -8278,7 +8699,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6ff9a7dd9765",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rezultatul meciului de baschet al CS Vâlcea 1924, din comunicat T1 AGERPRES; sport local, nu e în lista publicată."
+  },
+  "motiv": "Sursa este o relatare a agenției de presă AGERPRES, nu un comunicat sau o postare oficială a CS Vâlcea 1924 sau a Ligii Naționale. Conform ghidului, presa este doar semnal, iar pentru sport sursa este postarea oficială a clubului. Se așteaptă postarea clubului despre meciul cu CSO Voluntari."
  },
  {
   "id": "220ac3daa7b6",
@@ -8290,7 +8722,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "220ac3daa7b6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit de 6ff9a7dd9765: același meci, relatare T2 fără sursă oficială proprie."
+  }
  },
  {
   "id": "2ab0b32ca4b7",
@@ -8302,7 +8744,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2ab0b32ca4b7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident mortal cu un minor, doar din presă T2; fără comunicat oficial nu se scrie, iar victima minoră cere redactor."
+  }
  },
  {
   "id": "b3c0f7766ad5",
@@ -8314,7 +8766,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b3c0f7766ad5",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Creșterea pensiei minime e măsură națională, fără legătură specifică cu județul; titlu senzațional din presă T2."
+  }
  },
  {
   "id": "f27ea00f217a",
@@ -8326,7 +8788,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f27ea00f217a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident cu un minor decedat, relatare T2 senzațională, fără sursă oficială; nu se știe dacă e același eveniment."
+  }
  },
  {
   "id": "ee24ef5be600",
@@ -8338,7 +8810,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ee24ef5be600",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Sumă concretă pentru apă caldă și căldură, dar doar din presă T2 cu ton de promovare; așteptăm hotărârea sau comunicatul CJ Vâlcea."
+  }
  },
  {
   "id": "4b12613909af",
@@ -8350,7 +8832,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "4b12613909af",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident rutier la Racovița cu un minor decedat; fapt divers cu victimă minoră, sursă doar T2, trece pe la redactor până la un document oficial."
+  }
  },
  {
   "id": "a794c578d818",
@@ -8362,7 +8854,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-28T23:23:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "a794c578d818",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Sumă concretă de 10 milioane de lei pentru căldura din Râmnicu Vâlcea, cu impact pentru mulți locuitori; sursă doar T2, necesită document oficial al Guvernului sau CET Govora."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "ig-89ec305fa6",
@@ -8375,12 +8880,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T23:24:12+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-89ec305fa6.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhgWKActbfT/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-89ec305fa6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de mulțumire al clubului după meci, fără scor sau detalii noi; posibil deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian."
   }
  },
  {
@@ -8394,12 +8909,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T23:24:12+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-7eda4d4b0d.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhgVQY1NWyk/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-7eda4d4b0d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Înfrângere comentată fără scor, adversar sau dată; probabil același meci deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian."
   }
  },
  {
@@ -8413,12 +8938,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-28T23:24:12+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-48b3ed76c4.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhgL_qWRvxA/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-48b3ed76c4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Actualizare din pauza meciului (48-34), fără rezultat final; nu e știre utilă până la scorul final din postarea oficială."
   }
  }
 ]
