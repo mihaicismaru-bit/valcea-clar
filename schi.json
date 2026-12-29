@@ -1,38 +1,38 @@
 {
  "telefoane": {
-  "0740040481": "2026-12-29T20:48:54+00:00",
-  "0744700180": "2026-12-29T20:48:54+00:00",
-  "0753335577": "2026-12-29T20:48:54+00:00",
-  "0720133333": "2026-12-29T20:48:54+00:00",
-  "0743475398": "2026-12-29T17:54:50+00:00",
-  "0745632032": "2026-12-29T17:54:50+00:00",
-  "0728588439": "2026-12-29T17:54:50+00:00"
+  "0740040481": "2026-12-29T22:25:26+00:00",
+  "0744700180": "2026-12-29T22:25:26+00:00",
+  "0753335577": "2026-12-29T22:25:26+00:00",
+  "0720133333": "2026-12-29T22:25:26+00:00",
+  "0743475398": "2026-12-29T22:25:26+00:00",
+  "0745632032": "2026-12-29T22:25:26+00:00",
+  "0728588439": "2026-12-29T22:25:26+00:00"
  },
  "statii": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "PARANG": {
-    "la": "2026-12-29T22:00:00+02:00",
+    "la": "2026-12-30T00:00:00+02:00",
     "temperatura": -3.7,
-    "vant": 5,
+    "vant": 14,
     "zapada": ""
    },
    "VOINEASA": {
-    "la": "2026-12-29T22:00:00+02:00",
-    "temperatura": -0.1,
+    "la": "2026-12-30T00:00:00+02:00",
+    "temperatura": -1.1,
     "vant": 1,
     "zapada": ""
    },
    "RANCA": {
-    "la": "2026-12-29T22:00:00+02:00",
-    "temperatura": -3.7,
-    "vant": 5,
+    "la": "2026-12-30T00:00:00+02:00",
+    "temperatura": -1.7,
+    "vant": 36,
     "zapada": ""
    }
   }
  },
  "avertizari": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": [
    {
     "fel": "atenționare imediată",
@@ -43,31 +43,11 @@
     "text": "Intensificări ale vântului cu viteze la rafală de 90...120 km/h.",
     "interval": "",
     "pana": "2026-12-30T50:00"
-   },
-   {
-    "fel": "atenționare imediată",
-    "culoare": "galben",
-    "judete": [
-     "GJ"
-    ],
-    "text": "Intensificări ale vântului cu viteze la rafală de 70…90 km/h.",
-    "interval": "",
-    "pana": "2026-12-29T23:00"
-   },
-   {
-    "fel": "atenționare imediată",
-    "culoare": "galben",
-    "judete": [
-     "GJ"
-    ],
-    "text": "Intensificări ale vântului cu viteze la rafală de 90...120 km/h.",
-    "interval": "",
-    "pana": "2026-12-29T23:00"
    }
   ]
  },
  "avalanse": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "riscuri": [
     {
@@ -83,7 +63,7 @@
   }
  },
  "drumuri": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": [
    {
     "drum": "DN67C",
@@ -133,17 +113,8 @@
   ]
  },
  "prognoza_transalpina_sus": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": [
-   {
-    "zi": "2026-12-29",
-    "min": -7,
-    "max": -7,
-    "vant": 16,
-    "mm": 0.0,
-    "cad": [],
-    "cer": "fog"
-   },
    {
     "zi": "2026-12-30",
     "min": -7,
@@ -184,21 +155,23 @@
      "ploaie"
     ],
     "cer": "lightsnow"
+   },
+   {
+    "zi": "2027-01-03",
+    "min": -2,
+    "max": -1,
+    "vant": 15,
+    "mm": 6.9,
+    "cad": [
+     "ninsoare"
+    ],
+    "cer": "lightsnow"
    }
   ]
  },
  "prognoza_transalpina_jos": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": [
-   {
-    "zi": "2026-12-29",
-    "min": -3,
-    "max": -3,
-    "vant": 16,
-    "mm": 0.0,
-    "cad": [],
-    "cer": "fog"
-   },
    {
     "zi": "2026-12-30",
     "min": -3,
@@ -240,21 +213,24 @@
      "ploaie"
     ],
     "cer": "lightsnow"
+   },
+   {
+    "zi": "2027-01-03",
+    "min": 2,
+    "max": 3,
+    "vant": 15,
+    "mm": 6.9,
+    "cad": [
+     "lapoviță",
+     "ploaie"
+    ],
+    "cer": "lightrain"
    }
   ]
  },
  "prognoza_ranca_sus": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": [
-   {
-    "zi": "2026-12-29",
-    "min": -6,
-    "max": -6,
-    "vant": 16,
-    "mm": 0.0,
-    "cad": [],
-    "cer": "fog"
-   },
    {
     "zi": "2026-12-30",
     "min": -6,
@@ -295,21 +271,24 @@
      "ploaie"
     ],
     "cer": "lightsnow"
+   },
+   {
+    "zi": "2027-01-03",
+    "min": -2,
+    "max": 0,
+    "vant": 10,
+    "mm": 5.7,
+    "cad": [
+     "ninsoare",
+     "ploaie"
+    ],
+    "cer": "cloudy"
    }
   ]
  },
  "prognoza_ranca_jos": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": [
-   {
-    "zi": "2026-12-29",
-    "min": -5,
-    "max": -4,
-    "vant": 16,
-    "mm": 0.0,
-    "cad": [],
-    "cer": "fog"
-   },
    {
     "zi": "2026-12-30",
     "min": -5,
@@ -350,12 +329,25 @@
      "ploaie"
     ],
     "cer": "lightsnow"
+   },
+   {
+    "zi": "2027-01-03",
+    "min": -1,
+    "max": 1,
+    "vant": 10,
+    "mm": 5.7,
+    "cad": [
+     "lapoviță",
+     "ninsoare",
+     "ploaie"
+    ],
+    "cer": "cloudy"
    }
   ]
  },
- "actualizat": "2026-12-29T20:48:54+00:00",
+ "actualizat": "2026-12-29T22:25:26+00:00",
  "transalpina": {
-  "la": "2026-12-29T17:54:50+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "actualizat": "2026-12-19",
    "sezon": "Sezon 2026–2027",
@@ -557,7 +549,7 @@
   }
  },
  "ranca_tarife": {
-  "la": "2026-12-29T17:54:50+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "modificat": "2026-03-24",
    "abonamente": [
@@ -595,7 +587,7 @@
   }
  },
  "ranca_echipament": {
-  "la": "2026-12-29T17:54:50+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "modificat": "2026-03-24",
    "preturi": [
@@ -619,7 +611,7 @@
   }
  },
  "transalpina_echipament": {
-  "la": "2026-12-29T17:54:50+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "modificat": "",
    "preturi": [
@@ -647,7 +639,7 @@
   }
  },
  "camere": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "https://webcamromania.ro/embed/webcam-partia-transalpina/": true,
    "https://webcamromania.ro/embed/webcam-ski-resort-transalpina/": true,
@@ -656,7 +648,7 @@
   }
  },
  "camere_linkuri": {
-  "la": "2026-12-29T20:48:54+00:00",
+  "la": "2026-12-29T22:25:26+00:00",
   "date": {
    "https://camere-live.ro/webcam-ranca-m1/": true,
    "https://camere-live.ro/camera-live-ranca-telescaun-m3/": true,
