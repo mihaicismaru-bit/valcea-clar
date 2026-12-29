@@ -7,7 +7,7 @@
  "tiktok": "Budești, Vâlcea: vin verii, nașii și finii de la Pesceana! 🍷 Marian e un personaj AI, iar curtea e creată cu AI. #valcea #budesti #revelion #oltenia",
  "control": {
   "subtitrari": true,
-  "voce": false,
+  "voce": true,
   "numere": true,
   "miscare": true
  }
