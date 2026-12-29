@@ -1,8 +1,11 @@
 {
- "cand": "2026-12-29T13:57:59+00:00",
- "cost_rulare_usd": 0.0334,
- "cost_luna_usd": 14.0066,
+ "cand": "2026-12-29T14:17:26+00:00",
+ "cost_rulare_usd": 0.0617,
+ "cost_luna_usd": 14.0683,
  "jurnal": [
-  "căutare: 0 piste noi"
+  "căutare: 0 piste noi",
+  "așteaptă comunicatul oficial: Accident în județul Vâlcea. Șoferul care ar fi părăsit locul impactului a fost găsit de polițiști — https://www.radiooltenia.ro/accident-in-judetul-valcea-soferul-care-ar-fi-parasit-locul-impactului-a-fost-gasit-de-politisti/",
+  "eroare: https://www.opiniavl.ro/2026/12/29/sedinta-extraordinara-a-consiliului-local-ramnicu-valcea-40/ — URLError: <urlopen error timed out>",
+  "amânat (verificare anti-robot, încercarea 1): https://vocea-valcii.ro/administratie-2/parcare-gratuita-de-revelion-in-centrul-ramnicului-de-cand-pot-soferii-sa-lase-masinile-in-parcarea-subterana/"
  ]
 }

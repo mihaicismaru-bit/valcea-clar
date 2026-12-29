@@ -8947,7 +8947,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T14:14:46+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "fe7c844a939a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Sedinta extraordinara a Consiliului Local Ramnicu Valcea, hotarari locale neutre; linkul T2 nu arata continutul, de verificat in documentul oficial al Primariei."
+  },
+  "motiv": "URLError: <urlopen error timed out>"
  },
  {
   "id": "04e06169c3c1",
@@ -8959,7 +8970,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-29T14:14:46+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "04e06169c3c1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident rutier in judetul Valcea, cu sofer care a parasit locul impactului, gasit de politisti; sursa T2, de confirmat cu Politia Valcea."
+  }
  },
  {
   "id": "3ac1fd0c71cb",
@@ -8971,7 +8992,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T14:14:46+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "3ac1fd0c71cb",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Parcare gratuita in centrul Ramnicului de Revelion, util pentru soferi; sursa T2, de verificat in comunicatul Primariei Ramnicu Valcea."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "2cd4c1c0742c",
@@ -8983,6 +9017,16 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-29T14:14:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2cd4c1c0742c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Baschet: CS Valcea 1924 a pierdut la un punct, 102–103, meciul cu CSO Voluntari"
+  }
  }
 ]
