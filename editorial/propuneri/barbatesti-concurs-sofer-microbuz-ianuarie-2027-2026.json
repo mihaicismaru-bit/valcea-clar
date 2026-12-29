@@ -1,0 +1,49 @@
+{
+ "articol": {
+  "id": "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
+  "section": "LOCURI DE MUNCĂ",
+  "headline": "Bărbătești: concurs pentru un post de șofer de microbuz școlar, dosare până pe 19 ianuarie",
+  "dek": "Primăria Bărbătești angajează un șofer de microbuz pentru transportul elevilor. Dosarele se depun până pe 19 ianuarie 2027, ora 12:00, iar proba scrisă e pe 26 ianuarie.",
+  "paragraphs": [
+   "Primăria Bărbătești organizează concurs pentru un post vacant de șofer microbuz, treapta II, cu normă întreagă, pe perioadă nedeterminată. Postul este în Compartimentul Administrativ Gospodăresc, iar scopul principal este transportul elevilor și, după caz, al cadrelor didactice.",
+   "Candidații trebuie să aibă permis de conducere pentru categoriile B, C, D1 și D, certificat profesional pentru transport de persoane eliberat de ARR și un an de experiență la volanul autovehiculelor sau utilajelor. Sunt cerute și 10 clase cu școală profesională sau studii medii ori diplomă de bacalaureat, precum și aptitudine medicală și psihologică.",
+   "Dosarele se depun până pe 19 ianuarie 2027, ora 12:00, la Compartimentul Resurse Umane al Primăriei Bărbătești. Persoana de contact este Nicula Eli, la telefon 0724129157 sau pe e-mail la primaria_barbatesti@yahoo.com.",
+   "Proba scrisă are loc pe 26 ianuarie 2027, ora 10:00, iar interviul pe 1 februarie 2027, ora 10:00. Rezultatele finale se afișează pe 3 februarie 2027, ora 15:00. Pentru a fi declarați admiși, candidații au nevoie de minimum 50 de puncte la fiecare probă."
+  ],
+  "sources": [
+   {
+    "name": "Primăria Bărbătești — Anunț nr. 8714 din 28.12.2026 privind organizarea concursului pentru postul de șofer microbuz",
+    "url": "https://primariabarbatesti.ro/upload/anunturi/Anunt nr. 8714 din 28.12.2026 - organizare concurs sofer microbuz.PDF",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CE URMEAZĂ"
+ },
+ "social": {
+  "facebook": "Bărbătești angajează șofer de microbuz școlar: dosarele se depun până pe 19 ianuarie 2027, ora 12:00. Proba scrisă are loc pe 26 ianuarie, iar rezultatele finale se afișează pe 3 februarie. Urmăriți pagina VÂLCEA CLAR pentru știri locale utile.",
+  "instagram": "Primăria Bărbătești organizează concurs pentru un post de șofer de microbuz școlar. Dosarele se depun până pe 19 ianuarie 2027, ora 12:00, iar proba scrisă este pe 26 ianuarie. Link în bio. #valcea #barbatesti"
+ },
+ "redactie": {
+  "element_id": "19fdc96d3690",
+  "sursa": "comuna-barbatesti",
+  "sursa_url": "https://primariabarbatesti.ro/upload/anunturi/Anunt nr. 8714 din 28.12.2026 - organizare concurs sofer microbuz.PDF",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Toate cifrele, datele, orele, condițiile și contactele reies din anunțul oficial al Primăriei Bărbătești. Nu sunt probleme de fapt, atribuire sau senzaționalism. Observațiile sunt minore și nu cer schimbări în text."
+  },
+  "probleme_prima_ciorna": 0,
+  "titlu": null,
+  "scris": "2026-12-29T09:55:17+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
