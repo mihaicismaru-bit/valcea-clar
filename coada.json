@@ -8811,7 +8811,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "de_scris",
+  "stare": "eroare",
   "triere": {
    "id": "9cecf3f63ebf",
    "e_stire": true,
@@ -8821,7 +8821,8 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "Comunicat T1 al Poliției Vâlcea despre o persoană reținută pentru 24 de ore, nu e acoperit de titlurile publicate. Doar titlul e disponibil, fără corpul comunicatului. Trece pe la redactor: persoană reținută, prezumția de nevinovăție."
-  }
+  },
+  "motiv": "RuntimeError: răspuns trunchiat (max_tokens)"
  },
  {
   "id": "ceb8161446c5",
@@ -8833,7 +8834,18 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ceb8161446c5",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț oficial T1 de concurs la Primăria Călimănești, util pentru cei care caută un loc de muncă în administrație."
+  },
+  "motiv": "Sursa conține doar titlul anunțului de concurs, anexe atașate și datele de contact ale primăriei. Nu are date despre termene, condiții, date ale probelor sau perioada de înscriere, iar documentul PDF nu poate fi citit. Nu există o știre completă și verificabilă pentru cititori."
  },
  {
   "id": "604a1ba4c43a",
@@ -8845,7 +8857,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "604a1ba4c43a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca linkul AGERPRES (T1) b9bc3b3a3477; presa T2 nu e sursă de articol."
+  }
  },
  {
   "id": "b9bc3b3a3477",
@@ -8857,7 +8879,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "inceput": "Comunicat de presă - Direcția Generală Anticorupție - Serviciul Județean Anticorupție Vâlcea - AGERPRES Agerpres – Agenția Națională de Presă: Știri de actualitate cu informații de încredere pentru o societate bine informată. Acasă Abonați Foto Agerpres Monitorizare de presă Bucuresti Piaţa Presei Libere nr. 1, sector 1 Telefon: +4 021.2076.110 office@agerpres.ro Comunicat de presă - Direcția Generală Anticorupție - Serviciul Județean Anticorupție Vâlcea Flux: COMUNICATE Data: 29-12-2026 12:44 A- A A+ Vâlcea | A refuzat 2.000 de lei și a sesizat fapta la Call-center anticorupție Integritatea în exercitarea atribuțiilor de serviciu presupune, înainte de toate, refuzul oricărei tentative de corupere și semnalarea unor astfel de situații către autoritățile competente. Ofițerii de poliție judiciară din cadrul Direcției Generale Anticorupție - Serviciul Județean Anticorupție Vâlcea au fost sesizați, prin intermediul Call-center-ului anticorupție, cu privire la o posibilă faptă de dare de mită. La data de 27.12.2026, un agent de poliție din cadrul Inspectoratului de Poliție Județean Vâlcea a apelat linia telefonică Call-center Anticorupție și a semnalat faptul că, în timp ce își exercita atribuțiile de serviciu, pe raza municipiului Râmnicu Vâlcea, a oprit un autovehicul neînmatriculat, al cărui conducător emana halenă alcoolică. Pentru a evita luarea măsurilor legale, conducătorul auto i-ar fi promis polițistului suma de 2.000 de lei. În urma sesizării, ofițerii de poliție judiciară din cadrul DGA - SJA Vâlcea au informat unitatea de parchet competentă, în vederea dispunerii măsurilor legale. DGA încurajează semnalarea faptelor de corupție prin intermediul Call-center-ului anticorupție - 0800.806.806, apel gratuit, disponibil non-stop. BIROUL INFORMARE ȘI RELAȚII PUBLICE Comunicat postat pe site-ul Direcției Generale Anticorupție: https://www.mai-dga.ro/arhive/71395 Afisari: 124 Conținutul website-ului www.agerpres.ro este destinat exclusiv informării publice. Toate informaţiile publicate pe acest site de către AGERPRES sunt protejate de dispoziţiile legale incidente. Sunt interzise copierea, reproducerea, recompilarea, modificarea, precum şi orice modalitate de exploatare a conţinutului acestui website. Informaţiile transmise pe www.agerpres.ro pot fi preluate, în conformitate cu legislaţia aplicabilă, în limita a 500 de semne. Detalii în secţiunea Condiţii de utilizare. Dacă sunteţi interesaţi de preluarea ştirilor AGERPRES, vă rugăm să contactaţi Direcţia Ma",
+  "triere": {
+   "id": "b9bc3b3a3477",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicat oficial T1 al DGA Vâlcea despre un polițist care a refuzat 2.000 de lei; fără nume, cu atribuire la instituție și la parchet."
+  },
+  "motiv": "Sursa oficială este un comunicat DGA despre o posibilă faptă de dare de mită, în care un conducător auto cercetat penal este implicat. Conform ghidului (secțiunea 5), articolele despre persoane acuzate sau cercetate în infracțiuni trec obligatoriu pe la redactor, iar fluxul automat nu le publică singur. Se recomandă verificarea de către redactor."
  },
  {
   "id": "e862fd65128b",
@@ -8869,7 +8903,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "e862fd65128b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Conflict între CJ Vâlcea și Primăria Drăgășani despre 6 dosare de investiții, cu bani publici; sursă doar T2, deci de verificat pe documentele oficiale înainte de scriere."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "654269fc17c6",
@@ -8881,7 +8928,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "654269fc17c6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca linkul AGERPRES (T1) b9bc3b3a3477; sursă doar T2."
+  }
  },
  {
   "id": "058b32d221ff",
@@ -8893,7 +8950,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "058b32d221ff",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Conflict familial privat, cu persoane identificabile și fără sursă oficială T1; nu e util pentru cititori."
+  }
  },
  {
   "id": "0dffebc58ebb",
@@ -8905,7 +8972,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T12:34:14+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0dffebc58ebb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca linkul AGERPRES (T1) b9bc3b3a3477; sursă doar T2."
+  }
  },
  {
   "id": "5de9c79eaf87",
@@ -8917,7 +8994,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T13:53:30+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5de9c79eaf87",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Proiect european pentru lucrători de tineret, fără legătură cu județul Vâlcea și fără utilitate pentru cititori."
+  }
  },
  {
   "id": "ig-7f64b23f30",
@@ -8930,6 +9017,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-29T13:54:37+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-7f64b23f30",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: meciul cu CSO Voluntari apare în titlul publicat „Baschet: CS Vâlcea 1924 a pierdut la un punct, 102–103”; declarația jucătorului e doar Instagram."
+  }
  }
 ]
