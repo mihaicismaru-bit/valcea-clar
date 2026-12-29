@@ -551,8 +551,7 @@
    "loc": "Alunu",
    "cuvinte": [
     "alunu"
-   ],
-   "subiect": "biserica"
+   ]
   },
   {
    "id": "loc-berislavesti",
@@ -674,8 +673,7 @@
    "cuvinte": [
     "costesti",
     "costești"
-   ],
-   "subiect": "biserica"
+   ]
   },
   {
    "id": "loc-caineni",
@@ -1135,21 +1133,6 @@
    ]
   },
   {
-   "id": "cj-valcea-intrare",
-   "fisier": "editorial/foto/consiliul-judetean-intrare-2026-08.jpg",
-   "sursa": "",
-   "credit": "Foto: Vâlcea Clar",
-   "an": "2026",
-   "loc": "Intrarea Consiliului Județean Vâlcea",
-   "cuvinte": [
-    "consiliul județean vâlcea",
-    "consiliului județean vâlcea",
-    "cj vâlcea",
-    "președintele consiliului județean"
-   ],
-   "rezerva_oras": true
-  },
-  {
    "id": "cj-valcea-strada",
    "fisier": "editorial/foto/consiliul-judetean-strada-2026-08.jpg",
    "sursa": "",
@@ -1188,27 +1171,6 @@
    "credit": "Foto: Vâlcea Clar",
    "an": "2026",
    "loc": "Primăria Râmnicu Vâlcea",
-   "cuvinte": [
-    "primăria râmnicu vâlcea",
-    "primăriei râmnicu vâlcea",
-    "primăria municipiului râmnicu vâlcea",
-    "primăriei municipiului râmnicu vâlcea",
-    "primăria râmnicu",
-    "primăriei râmnicu",
-    "consiliul local râmnicu vâlcea",
-    "consiliului local râmnicu vâlcea",
-    "primarul municipiului râmnicu vâlcea",
-    "primarul râmnicului"
-   ],
-   "rezerva_oras": true
-  },
-  {
-   "id": "primaria-rmv-giratoriu",
-   "fisier": "editorial/foto/primaria-rmv-sens-giratoriu-2026-08.jpg",
-   "sursa": "",
-   "credit": "Foto: Vâlcea Clar",
-   "an": "2026",
-   "loc": "Primăria Râmnicu Vâlcea, văzută din sensul giratoriu",
    "cuvinte": [
     "primăria râmnicu vâlcea",
     "primăriei râmnicu vâlcea",
