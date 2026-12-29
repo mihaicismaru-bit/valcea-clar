@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-29T07:14:25+00:00",
+ "cand": "2026-12-29T09:53:07+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -81,7 +81,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 71,
+   "linkuri": 72,
    "noi": 0,
    "eroare": ""
   },
@@ -96,7 +96,7 @@
    "sursa": "calimanesti",
    "http": 200,
    "linkuri": 122,
-   "noi": 0,
+   "noi": 5,
    "eroare": ""
   },
   {
@@ -151,22 +151,22 @@
   {
    "sursa": "se-intampla-in-valcea",
    "http": 200,
-   "linkuri": 56,
+   "linkuri": 54,
    "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
-   "http": 200,
-   "linkuri": 117,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error timed out>"
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
    "linkuri": 3,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -185,10 +185,10 @@
   },
   {
    "sursa": "primaria-babeni",
-   "http": 200,
-   "linkuri": 214,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   {
    "sursa": "ajofm-valcea",
@@ -334,7 +334,7 @@
    "sursa": "curierul-de-valcea",
    "http": 200,
    "linkuri": 319,
-   "noi": 5,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -354,15 +354,15 @@
   {
    "sursa": "jurnalul-olteniei",
    "http": 200,
-   "linkuri": 7,
-   "noi": 2,
+   "linkuri": 6,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 1,
+   "noi": 4,
    "eroare": ""
   },
   {
@@ -381,10 +381,10 @@
   },
   {
    "sursa": "baile-govora",
-   "http": 200,
-   "linkuri": 108,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error timed out>"
   },
   {
    "sursa": "voineasa",
@@ -445,30 +445,30 @@
   {
    "sursa": "comuna-fartatesti",
    "http": 200,
-   "linkuri": 135,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12014 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "comuna-fauresti",
    "http": 200,
-   "linkuri": 1191,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12117 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "comuna-tomsani",
    "http": 200,
-   "linkuri": 127,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12116 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "comuna-pietrari",
    "http": 200,
-   "linkuri": 115,
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: niciun link găsit: 12067 caractere, titlu „Un moment, vă rog…”, text „Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este veri”"
   },
   {
    "sursa": "comuna-stanesti",
@@ -494,8 +494,8 @@
   {
    "sursa": "comuna-barbatesti",
    "http": 200,
-   "linkuri": 339,
-   "noi": 0,
+   "linkuri": 340,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -516,7 +516,7 @@
    "sursa": "politia-valcea-stiri",
    "http": 200,
    "linkuri": 72,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -542,10 +542,10 @@
   },
   {
    "sursa": "comuna-rosiile",
-   "http": 200,
-   "linkuri": 177,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   {
    "sursa": "comuna-pausesti-maglasi",
