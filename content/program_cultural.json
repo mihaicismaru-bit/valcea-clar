@@ -1279,87 +1279,11 @@
   "aby-stage-bar": "2026-12-29"
  },
  "cinema": {
-  "la": "2026-12-29T01:24+02:00",
+  "la": "2026-12-29T11:54+02:00",
   "zile": [
    {
     "zi": "2026-12-29",
     "filme": [
-     {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T11:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798156?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T13:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798157?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7482s2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T11:20",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798129?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7797d2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T11:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798143?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T13:30",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798142?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T17:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798137?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8392s2r",
-      "seanse": [
-       {
-        "start": "2026-12-29T11:30",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798162?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-29T15:40",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798126?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
      {
       "film": "8297d2r",
       "seanse": [
@@ -1415,6 +1339,37 @@
         "format": "3D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/798128?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8766d2r",
+      "seanse": [
+       {
+        "start": "2026-12-29T13:20",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798157?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "7797d2r",
+      "seanse": [
+       {
+        "start": "2026-12-29T13:30",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798142?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-29T17:20",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798137?lang=ro",
         "epuizat": false
        }
       ]
@@ -1519,6 +1474,18 @@
         "format": "3D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/772480?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8392s2r",
+      "seanse": [
+       {
+        "start": "2026-12-29T15:40",
+        "format": "3D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798126?lang=ro",
         "epuizat": false
        }
       ]
@@ -3198,18 +3165,6 @@
      "muzical"
     ]
    },
-   "7482s2r": {
-    "titlu": "Cotoi cu pălărioi",
-    "durata": 107,
-    "link": "https://www.cinemacity.ro/films/cotoi-cu-palarioi-dub/7482s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "aventură",
-     "animație",
-     "comedie",
-     "fantezie"
-    ]
-   },
    "8346s2r": {
     "titlu": "Crăciun de coșmar 2",
     "durata": 110,
@@ -3297,6 +3252,18 @@
     "genuri": [
      "dramă",
      "thriller"
+    ]
+   },
+   "7482s2r": {
+    "titlu": "Cotoi cu pălărioi",
+    "durata": 107,
+    "link": "https://www.cinemacity.ro/films/cotoi-cu-palarioi-dub/7482s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "aventură",
+     "animație",
+     "comedie",
+     "fantezie"
     ]
    },
    "8414s2r": {
