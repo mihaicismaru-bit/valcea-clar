@@ -8770,7 +8770,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T14:14:46+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "3ac1fd0c71cb",
    "e_stire": true,
@@ -8783,7 +8783,8 @@
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "2cd4c1c0742c",
@@ -8817,7 +8818,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2ed5f38c75f7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "1",
+   "motiv": "deja acoperit: același eveniment ca linkul 28bb9657637f (prețul gigacaloriei din 2027), anunțat de primar, fără cifră în titlu"
+  }
  },
  {
   "id": "ccf6690987cf",
@@ -8829,7 +8840,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ccf6690987cf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "proiect școlar cu foto, fără informație utilă practic pentru cititori"
+  }
  },
  {
   "id": "8efbcd2bcd37",
@@ -8841,7 +8862,20 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "8efbcd2bcd37",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "termen concret pentru plățile locale din 2026 la Râmnicu Vâlcea, util azi"
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "d51469aeb03b",
@@ -8853,7 +8887,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d51469aeb03b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: același eveniment ca linkul 28bb9657637f (prețul gigacaloriei din 2027)"
+  }
  },
  {
   "id": "9d7ad9ca3cdf",
@@ -8865,7 +8909,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9d7ad9ca3cdf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "deja acoperit: comemorarea lui I.Gh. Duca la Horezu, cu vizita președintelui PNL"
+  }
  },
  {
   "id": "011fdc857e8a",
@@ -8877,7 +8931,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "011fdc857e8a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "avertisment util al IPJ Vâlcea înainte de Revelion privind petardele și artificiile, cu unghi diferit de vânzarea pirotehnicelor"
+  },
+  "surse_de_baza": [
+   "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040"
+  ],
+  "baza_citita": [
+   "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040"
+  ],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/361"
  },
  {
   "id": "6d98178fff8d",
@@ -8889,7 +8960,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6d98178fff8d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "1",
+   "motiv": "deja acoperit: același eveniment ca linkul 28bb9657637f (prețul gigacaloriei din 2027), formulat ca veste de la primar"
+  }
  },
  {
   "id": "28bb9657637f",
@@ -8901,7 +8982,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "28bb9657637f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "preț concret la gigacalorie pentru râmniceni de la 1 ianuarie 2027, cu cifră, util pentru cititori"
+  },
+  "surse_de_baza": [
+   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---primaria-municipiului-ramnicu-valcea--1625767"
+  ],
+  "baza_citita": [
+   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---primaria-municipiului-ramnicu-valcea--1625767"
+  ],
+  "motiv": "dublură: ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026 există deja"
  },
  {
   "id": "e19847ec6450",
@@ -8913,7 +9011,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T17:53:24+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e19847ec6450",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "modificare legislativă națională, fără legătură specifică cu județul Vâlcea"
+  }
  },
  {
   "id": "ig-78b187c381",
@@ -8926,7 +9034,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-29T17:54:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-78b187c381",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: rezultatul meciului CS Vâlcea 1924 cu CSO Voluntari; restul este mesaj de suporteri"
+  }
  },
  {
   "id": "ig-10f63091e1",
@@ -8939,6 +9057,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-29T17:54:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-10f63091e1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: meciul cu CSO Voluntari; declarația antrenorului nu adaugă un fapt nou"
+  }
  }
 ]
