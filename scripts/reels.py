@@ -193,7 +193,8 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
         with urllib.request.urlopen(req, timeout=300) as resp:
             return json.loads(resp.read().decode() or '{}')
     except urllib.error.HTTPError as err:
-        raise RuntimeError(f'Încărcarea video a eșuat: HTTP {err.code}') from None
+        detalii = err.read()[:300].decode('utf-8', 'replace')
+        raise RuntimeError(f'Încărcarea video a eșuat: HTTP {err.code} {detalii}') from None
 
 
 def legenda_facebook(art: dict, credit: str) -> str:
