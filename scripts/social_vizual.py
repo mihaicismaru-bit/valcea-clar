@@ -164,8 +164,81 @@ def _se_potriveste_subiectul(f: dict, text: str) -> bool:
     return f.get('subiect') != 'biserica' or bool(DESPRE_BISERICA.search(text))
 
 
-def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
-                 azi: date | None = None) -> tuple[bytes, dict] | None:
+ZILE_FARA_REPETARE = 7
+
+
+def _istoric_poze(articole: list[dict] | None = None) -> list[tuple[str, date, str]]:
+    """(id-ul știrii, ziua publicării, poza) pentru pozele puse deja pe site."""
+    if articole is None:
+        try:
+            articole = json.loads((ROOT / 'content' / 'articles.json').read_text(encoding='utf-8'))['articles']
+        except (OSError, KeyError, json.JSONDecodeError):
+            return []
+    rezultat = []
+    for a in articole:
+        try:
+            if a.get('image') and a.get('image_origin_url'):
+                rezultat.append((a['id'], datetime.fromisoformat(a['published']).date(), a['image_origin_url']))
+        except (KeyError, ValueError):
+            continue
+    return rezultat
+
+
+def _adresa(f: dict) -> str:
+    # Pozele proprii (fisier) se citesc din depozit la build, deci nu au un URL de sursă.
+    return f.get('fisier') or f.get('url', '')
+
+
+def _ordine_context(lista: list[dict], art: dict, azi: date, istoric: list[tuple[str, date, str]]) -> list[dict]:
+    """Pozele potrivite știrii, de la prima alegere la ultima.
+
+    Întâi locul exact, apoi subiectul (`tema`: pompieri, poliție, apă), apoi orașul prin rotație.
+    În fiecare treaptă trec înainte pozele nefolosite în ultimele ZILE_FARA_REPETARE zile, iar o
+    poză recentă se repetă doar dacă nu mai e alta potrivită.
+    """
+    text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
+
+    def in_text(f):
+        return any(c.lower() in text for c in f.get('cuvinte', []))
+
+    # Luminile de sărbători nu apar după ce se scot, nici la știrile despre acel loc.
+    valabile = [f for f in lista if _se_potriveste_subiectul(f, text) and (not f.get('pana_la') or _in_sezon(f, azi))]
+    folosite: dict[str, date] = {}
+    for id_, zi, url in istoric:
+        if id_ == art.get('id'):  # aceeași știre: site-ul, cardul și reel-ul au aceeași poză
+            aleasa = [f for f in valabile if _adresa(f) == url]
+            if aleasa:
+                return aleasa + [f for f in _ordine_context(lista, art, azi, []) if f not in aleasa]
+        elif zi <= azi:
+            folosite[url] = max(zi, folosite.get(url, zi))
+
+    exacte = [f for f in valabile if not f.get('general') and not f.get('tema') and in_text(f)]
+    # La același loc: pozele proprii, apoi cele de sezon, apoi cele folosite cel mai demult.
+    exacte.sort(key=lambda f: (not f.get('fisier'), not _in_sezon(f, azi), folosite.get(_adresa(f), date.min)))
+    # Știrile de sport numesc orașul doar prin numele clubului: fără poze de subiect sau de oraș.
+    sport = (art.get('section') or '').upper() == 'SPORT'
+    teme = [] if sport else [f for f in valabile if f.get('tema') and in_text(f)]
+    teme.sort(key=lambda f: folosite.get(_adresa(f), date.min))
+    despre_oras = any(f.get('general') and in_text(f) for f in lista) or any(f.get('rezerva_oras') for f in exacte)
+    oras = [] if sport or not despre_oras else [f for f in _rotatie_oras(lista, art, azi) if f not in exacte]
+
+    def recenta(f):
+        zi = folosite.get(_adresa(f))
+        return zi is not None and (azi - zi).days < ZILE_FARA_REPETARE
+
+    # O știre din alt loc (Brezoi) nu primește o poză din oraș doar ca să nu se repete a ei.
+    if any(not f.get('rezerva_oras') and not f.get('oras') for f in exacte):
+        trepte, rezerva = [exacte, teme], oras
+    else:
+        trepte, rezerva = [exacte, teme, oras], []
+    toate = [f for t in trepte for f in t]
+    noi = [f for f in toate if not recenta(f)]
+    vechi = sorted((f for f in toate if recenta(f)), key=lambda f: folosite[_adresa(f)])
+    return noi + vechi + rezerva
+
+
+def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT, azi: date | None = None,
+                 istoric: list[tuple[str, date, str]] | None = None) -> tuple[bytes, dict] | None:
     if art.get('fara_foto_context'):
         return None
     try:
@@ -173,29 +246,14 @@ def foto_context(art: dict, descarca=_descarca, biblioteca: Path = FOTO_CONTEXT,
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
         return None
     azi = azi or datetime.now(timezone.utc).date()
-    text = f'{art.get("headline", "")} {art.get("dek", "")}'.lower()
-    # Locul cel mai precis câștigă: pozele proprii, apoi locurile anume. Orașul-reședință
-    # (pomenit în aproape orice știre) vine la urmă, cu o poză aleasă prin rotație.
-    potrivite = [f for f in lista if not f.get('general') and _se_potriveste_subiectul(f, text)
-                 and any(c.lower() in text for c in f.get('cuvinte', []))
-                 # Luminile de sărbători nu apar după ce se scot, nici la știrile despre acel loc.
-                 and (not f.get('pana_la') or _in_sezon(f, azi))]
-    # La același loc, poza de sezon trece înaintea celei din alt anotimp.
-    potrivite.sort(key=lambda f: (not f.get('fisier'), not _in_sezon(f, azi)))
-    # Știrile de sport numesc orașul doar prin numele clubului: fără poze generale de oraș.
-    sport = (art.get('section') or '').upper() == 'SPORT'
-    if not sport and any(any(c.lower() in text for c in f.get('cuvinte', [])) for f in lista if f.get('general')):
-        potrivite += [f for f in _rotatie_oras(lista, art, azi) if f not in potrivite]
-    for f in potrivite:
+    for f in _ordine_context(lista, art, azi, _istoric_poze() if istoric is None else istoric):
         try:
-            date = (ROOT / f['fisier']).read_bytes() if f.get('fisier') else descarca(f['url'])
+            date_foto = (ROOT / f['fisier']).read_bytes() if f.get('fisier') else descarca(f['url'])
         except Exception:
             continue
-        if _imagine_buna(date):
-            # Pozele proprii (fisier) se citesc din depozit la build, deci nu au un URL de sursă.
-            url = f.get('fisier') or f.get('url', '')
-            return date, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or f.get('url', ''), 'url_imagine': url,
-                          'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
+        if _imagine_buna(date_foto):
+            return date_foto, {'tip': 'context', 'credit': f['credit'], 'sursa': f.get('sursa') or f.get('url', ''),
+                               'url_imagine': _adresa(f), 'marcaj': f'FOTO DE CONTEXT · {f["loc"]}, {f["an"]}'}
     return None
 
 
