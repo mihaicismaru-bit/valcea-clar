@@ -1,97 +1,5 @@
 [
  {
-  "id": "f8b26ae178d9",
-  "sursa": "vocea-valcii",
-  "sursa_nume": "Vocea Vâlcii",
-  "url": "https://vocea-valcii.ro/fapt-divers/a-dat-lovitura-in-doua-firme-apoi-a-incercat-sa-fure-un-scuter-hotul-din-ramnicu-valcea-dupa-gratii-pentru-30-de-zile/",
-  "text": "A dat lovitura în două firme, apoi a încercat să fure un scuter! Hoțul din Râmnicu Vâlcea, după gratii pentru 30 de zile",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "f8b26ae178d9",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "prioritate": "3",
-   "motiv": "Furt eșuat și arest de 30 de zile pentru un bărbat, din presă; fapt divers minor, fără utilitate pentru cititori."
-  }
- },
- {
-  "id": "62e74c6bdf68",
-  "sursa": "vocea-valcii",
-  "sursa_nume": "Vocea Vâlcii",
-  "url": "https://vocea-valcii.ro/administratie-2/constantin-radulescu-nemultumit-de-informatiile-despre-bugetul-pe-2027-s-ar-putea-ca-la-anumite-capitole-sa-nu-fim-acoperiti/",
-  "text": "Constantin Rădulescu, nemulțumit de informațiile despre bugetul pe 2027. „S-ar putea ca la anumite capitole să nu fim acoperiți”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "62e74c6bdf68",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "politica",
-   "prioritate": "2",
-   "motiv": "Declarații ale șefului CJ Vâlcea despre bugetul pe 2027, nepublicate ca subiect; implică aleși, cere redactor."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/247"
- },
- {
-  "id": "08e5aeee1cc2",
-  "sursa": "baile-govora",
-  "sursa_nume": "Primăria Băile Govora — anunțuri",
-  "url": "https://primaria-baile-govora.ro/anunt/anunt-important-privind-plata-impozitelor-si-taxelor-locale-la-sfarsit-de-an",
-  "text": "📢 ANUNȚ IMPORTANT PRIVIND PLATA IMPOZITELOR ȘI TAXELOR LOCALE LA SFÂRȘIT DE AN",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Băile Govora",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "08e5aeee1cc2",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "2",
-   "motiv": "Anunț oficial T1 al Primăriei Băile Govora despre plata impozitelor și taxelor la sfârșit de an; util și nou față de titluri."
-  },
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/245"
- },
- {
-  "id": "ig-0d172a7b6e",
-  "sursa": "instagram",
-  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
-  "url": "https://www.instagram.com/p/DhSHWDyKU1e/",
-  "text": "Se spune că valoarea unui antrenor stă în rezultatul ultimei zile – o idee pe care Mircea Lucescu a transformat-o în regulă de viață. Noi, aici, la Vâlcea, am strâns oamenii în jurul unei idei și al unui club care, pentru unii, a devenit locul iubirii, al familiei, al vieții – locul de unde lumea ne",
-  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-23\n\nSe spune că valoarea unui antrenor stă în rezultatul ultimei zile – o idee pe care Mircea Lucescu a transformat-o în regulă de viață.\n\nNoi, aici, la Vâlcea, am strâns oamenii în jurul unei idei și al unui club care, pentru unii, a devenit locul iubirii, al familiei, al vieții – locul de unde lumea ne știe mai buni.\n\nTocmai de aceea, nu credem că totul se termină acum, când privim clasamentul de sus. Știm cât de greu va fi și suntem pregătiți și pentru zile mai puțin senine. Dar un lucru ne ține drepți: faptul că suntem din ce în ce mai mulți.\n\nSe zice că rezultatele aduc publicul. Noi nu suntem așa. Noi am fost acolo și când jucam cu Focșaniul pentru salvare, și când luptam cu Voluntariul pentru bronz. Din sete de baschet, umpleam „Sanitarul” încă din Divizia B.\n\nDar niciodată în cei 102 ani de istorie ai sportului masculin vâlcean nu am intrat pe parchet, acasă, de pe prima poziție.\n\nAstăzi, 23 decembrie, de la ora 19:00, în Sala Traian, avem în față Rapidul, o echipă cu o tradiție uriașă, într-un meci greu din Cupa României.\n\nDă mai departe acest mesaj, ia-ți prietenii și familia și hai la sală, să ne bucurăm împreună de ceea ce trăim aici, la noi acasă.\n\nPuterea Haitei! 🖤\n\n#CSValcea1924 #CupaRomaniei #ConsiliulJudeteanValcea #RomaniaBasketball #LNBMBCR\n",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-23T09:54:00+00:00",
-  "stare": "respins",
-  "foto": {
-   "fisier_stare": "vedete/ig-0d172a7b6e.jpg",
-   "credit": "CS Vâlcea 1924",
-   "sursa": "https://www.instagram.com/p/DhSHWDyKU1e/",
-   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
-  },
-  "triere": {
-   "id": "ig-0d172a7b6e",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Post motivațional pe Instagram fără fapt nou sau util; nu e știre."
-  }
- },
- {
   "id": "7220b5983b9d",
   "sursa": "cautare",
   "sursa_nume": "ramnicuvalceaweek.ro",
@@ -9028,5 +8936,53 @@
    "prioritate": "3",
    "motiv": "Deja acoperit: meciul cu CSO Voluntari apare în titlul publicat „Baschet: CS Vâlcea 1924 a pierdut la un punct, 102–103”; declarația jucătorului e doar Instagram."
   }
+ },
+ {
+  "id": "fe7c844a939a",
+  "sursa": "opinia-valcea",
+  "sursa_nume": "Opinia Vâlcea",
+  "url": "https://www.opiniavl.ro/2026/12/29/sedinta-extraordinara-a-consiliului-local-ramnicu-valcea-40/",
+  "text": "Read More Read more about Sedinţă extraordinară a Consiliului Local Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T14:14:46+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "04e06169c3c1",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/accident-in-judetul-valcea-soferul-care-ar-fi-parasit-locul-impactului-a-fost-gasit-de-politisti/",
+  "text": "Accident în județul Vâlcea. Șoferul care ar fi părăsit locul impactului a fost găsit de polițiști",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-29T14:14:46+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "3ac1fd0c71cb",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/administratie-2/parcare-gratuita-de-revelion-in-centrul-ramnicului-de-cand-pot-soferii-sa-lase-masinile-in-parcarea-subterana/",
+  "text": "Parcare gratuită de Revelion în centrul Râmnicului! De când pot șoferii să lase mașinile în parcarea subterană",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T14:14:46+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "2cd4c1c0742c",
+  "sursa": "cs-valcea-site",
+  "sursa_nume": "CS Vâlcea 1924 — site oficial",
+  "url": "https://www.csvalcea.ro/galerie/cs-valcea-1924-cso-voluntari-3/",
+  "text": "Galerie foto • CS Valcea 1924 – CSO Voluntari",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-29T14:14:46+00:00",
+  "stare": "nou"
  }
 ]
