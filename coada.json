@@ -8975,7 +8975,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T20:47:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "34abf93c9579",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Caz privat între membri ai unei familii, cu persoane identificabile, fără interes public util. Sursa e T2 și nu există document oficial."
+  }
  },
  {
   "id": "6b3b565dcb9f",
@@ -8987,7 +8997,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T20:47:27+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "6b3b565dcb9f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident rutier cu o persoană rănită pe DJ 676, util local. Sursa e T2: de confirmat la Poliția Vâlcea sau ISU, iar vârsta și identitatea rănitei nu se publică."
+  }
  },
  {
   "id": "aca659fa871b",
@@ -8999,7 +9019,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T20:47:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "aca659fa871b",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Numire a unei persoane private într-o funcție la un centru din Sibiu, fără legătură utilă cu județul Vâlcea. Sursa e T2."
+  }
  },
  {
   "id": "c43b905f53c8",
@@ -9011,7 +9041,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T20:47:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c43b905f53c8",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Subiect național despre transparența salarială, fără component vâlcean. Sursa e T2 și explică o lege, nu e știre locală."
+  }
  },
  {
   "id": "7056ef606f69",
@@ -9023,6 +9063,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-29T20:47:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7056ef606f69",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Sportiv din Râmnicu Vâlcea convocat în lotul național, de interes local. Nu există sursă oficială (federație sau club) și presa T2 e doar semnal; de așteptat confirmarea oficială."
+  }
  }
 ]
