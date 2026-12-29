@@ -1,25 +1,5 @@
 [
  {
-  "id": "9ce3bf50d462",
-  "sursa": "curierul-de-ramnic",
-  "sursa_nume": "Curierul de Râmnic",
-  "url": "https://curierulderamnic.ro/2026/12/22/centrul-social-de-urgenta-ioana-casa-calduroasa-pentru-19-persoane-fara-adapost/",
-  "text": "Centrul Social de Urgență „Ioana” – casă călduroasă pentru 19 persoane fără adăpost",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9ce3bf50d462",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "prioritate": "3",
-   "motiv": "Deja acoperit: Râmnicu Vâlcea: Centrul „Ioana” găzduiește 19 persoane fără adăpost"
-  }
- },
- {
   "id": "0d0867d075cb",
   "sursa": "curierul-de-ramnic",
   "sursa_nume": "Curierul de Râmnic",
