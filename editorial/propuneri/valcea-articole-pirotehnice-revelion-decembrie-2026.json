@@ -1,0 +1,51 @@
+{
+ "articol": {
+  "id": "valcea-articole-pirotehnice-revelion-decembrie-2026",
+  "section": "SIGURANȚĂ",
+  "headline": "Poliția Vâlcea reamintește: de la 16 ani se pot folosi doar articole pirotehnice F1",
+  "dek": "Poliția Vâlcea îi îndeamnă pe cetățeni să cumpere articole pirotehnice doar de la comercianți autorizați și spune că desfășoară acțiuni împotriva operațiunilor ilegale cu acestea.",
+  "paragraphs": [
+   "Persoanele fizice care au împlinit 16 ani pot deține și folosi, în scop recreativ, doar articole pirotehnice din categoria F1, a transmis IPJ Vâlcea pe 29 decembrie, înaintea Revelionului.",
+   "Potrivit poliției, articolele pirotehnice pot provoca arsuri, răni grave și chiar pierderi de vieți omenești. Zgomotele lor pot speria animalele.",
+   "Polițiștii recomandă să nu fie cumpărate și folosite articole interzise. Produsele se achiziționează doar de la comercianți autorizați, iar cumpărătorii trebuie să verifice categoria de pe ambalaj și să respecte instrucțiunile de utilizare. Cei care vând ilegal pot răspunde penal.",
+   "IPJ Vâlcea spune că desfășoară acțiuni pentru prevenirea și combaterea operațiunilor ilegale cu articole pirotehnice și că le va continua. Pentru un spectacol impresionant, poliția recomandă focurile de artificii organizate legal, de persoane autorizate."
+  ],
+  "sources": [
+   {
+    "name": "IPJ Vâlcea — comunicatul „Reținut pentru 24 de ore” din 29 decembrie",
+    "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Poliția Vâlcea reamintește că, înainte de Revelion, de la 16 ani se pot folosi doar articole pirotehnice din categoria F1, cumpărate de la comercianți autorizați. Urmăriți pagina VÂLCEA CLAR pentru informații utile.",
+  "instagram": "Înainte de Revelion, IPJ Vâlcea reamintește că persoanele de la 16 ani pot folosi doar articole pirotehnice din categoria F1. Poliția recomandă cumpărarea lor de la comercianți autorizați, cu categoria verificată pe ambalaj. Polițiștii spun că desfășoară acțiuni împotriva operațiunilor ilegale cu articole pirotehnice. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "011fdc857e8a",
+  "sursa": "eveniment-valcean",
+  "sursa_url": "https://evenimentvalcean.ro/ipj-valcea-avertisment-inainte-de-revelion-petardele-si-artificiile-pot-transforma-distractia-in-tragedie/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Articolul respectă sursa: 16 ani, categoria F1, comercianți autorizați, răspundere penală, acțiuni în desfășurare, toate atribuite poliției. Nu apar cifre sau nume inventate și nici persoane private. Observațiile sunt doar de stil și nu cer modificări."
+  },
+  "probleme_prima_ciorna": 3,
+  "titlu": null,
+  "scris": "2026-12-29T17:55:17+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": [
+   "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040"
+  ]
+ },
+ "eveniment": null
+}
