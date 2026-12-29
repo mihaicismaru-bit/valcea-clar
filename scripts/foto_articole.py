@@ -93,7 +93,7 @@ def ruleaza(acum: datetime | None = None, descarca=social_vizual._descarca) -> i
             continue
         vizual = _pentru_vizual(art, gazde)
         foto = (social_vizual.foto_atasata(vizual) or social_vizual.foto_oficiala(vizual, descarca)
-                or social_vizual.foto_context(vizual, descarca))
+                or social_vizual.foto_context(vizual, descarca, istoric=social_vizual._istoric_poze(doc['articles'])))
         if foto:
             date, meta = foto
             art.update(campuri_imagine(art, date, meta))

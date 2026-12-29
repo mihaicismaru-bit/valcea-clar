@@ -100,7 +100,7 @@ class TestFotoArticole(unittest.TestCase):
             def descarca(url, *a):
                 raise AssertionError('nu trebuie descărcat nimic')
             with mock.patch.object(sv, 'ROOT', root), mock.patch.object(sv, '_imagine_buna', return_value=True):
-                _, meta = sv.foto_context(art, descarca, bib)
+                _, meta = sv.foto_context(art, descarca, bib, istoric=[])
         url = 'editorial/foto/tribunal.jpg'
         self.assertEqual(meta['url_imagine'], url)
         self.assertEqual(meta['sursa'], '')
@@ -125,7 +125,7 @@ class TestFotoArticole(unittest.TestCase):
             with mock.patch.object(sv, 'ROOT', root), mock.patch.object(sv, '_imagine_buna', return_value=True):
                 def loc(id_, luna, titlu='Anunț pentru cei din Râmnicu Vâlcea'):
                     art = {'id': id_, 'headline': titlu, 'dek': ''}
-                    return sv.foto_context(art, None, bib, azi=date(2026, luna, 15))[1]['marcaj'].split(' · ')[1].split(',')[0]
+                    return sv.foto_context(art, None, bib, azi=date(2026, luna, 15), istoric=[])[1]['marcaj'].split(' · ')[1].split(',')[0]
                 decembrie = {loc(f'stire-{i}', 12) for i in range(30)}
                 iulie = {loc(f'stire-{i}', 7) for i in range(30)}
                 self.assertEqual(decembrie, {'Lacul', 'craciun1', 'craciun2'})
@@ -139,7 +139,7 @@ class TestFotoArticole(unittest.TestCase):
         import social_vizual as sv
         def poza(sectiune, titlu, **extra):
             art = {'id': 'x', 'section': sectiune, 'headline': titlu, 'dek': '', **extra}
-            foto = sv.foto_context(art, lambda url, *a: b'x', azi=date(2026, 12, 15))
+            foto = sv.foto_context(art, lambda url, *a: b'x', azi=date(2026, 12, 15), istoric=[])
             return foto and foto[1]['marcaj']
         with mock.patch.object(sv, '_imagine_buna', return_value=True):
             # sportul nu primește poze generale de oraș, dar un loc anume da
@@ -158,7 +158,7 @@ class TestFotoArticole(unittest.TestCase):
         sarbatori = {f['fisier'] for f in biblioteca if f.get('pana_la')}
         def poze(titlu, azi):
             with mock.patch.object(sv, '_imagine_buna', return_value=True):
-                return {sv.foto_context({'id': f's{i}', 'headline': titlu, 'dek': ''}, lambda *a: b'x', azi=azi)[1]['url_imagine']
+                return {sv.foto_context({'id': f's{i}', 'headline': titlu, 'dek': ''}, lambda *a: b'x', azi=azi, istoric=[])[1]['url_imagine']
                         for i in range(60)}
         oras, brad = 'Anunț pentru Râmnicu Vâlcea', 'Bradul de Crăciun din Râmnicu Vâlcea a fost strâns'
         self.assertTrue(poze(oras, date(2027, 1, 8)) & sarbatori)
@@ -171,10 +171,46 @@ class TestFotoArticole(unittest.TestCase):
         import social_vizual as sv
         art = {'id': 'x', 'headline': 'Program nou la Piața Centrală din Râmnicu Vâlcea', 'dek': ''}
         with mock.patch.object(sv, '_imagine_buna', return_value=True):
-            decembrie = sv.foto_context(art, None, azi=date(2026, 12, 15))[1]['url_imagine']
-            iulie = sv.foto_context(art, None, azi=date(2026, 7, 15))[1]['url_imagine']
+            decembrie = sv.foto_context(art, None, azi=date(2026, 12, 15), istoric=[])[1]['url_imagine']
+            iulie = sv.foto_context(art, None, azi=date(2026, 7, 15), istoric=[])[1]['url_imagine']
         self.assertTrue(decembrie.endswith('piata-centrala-interior-craciun-2026-12.jpg'))
         self.assertTrue(iulie.endswith('piata-centrala-legume-2026-12.jpg'))
+
+    def test_poza_nu_se_repeta_cat_timp_exista_alta(self):
+        import social_vizual as sv
+        azi = date(2027, 1, 20)
+        def stiri(titlu, n, istoric=(), sectiune='ADMINISTRAȚIE'):
+            istoric, poze = list(istoric), []
+            with mock.patch.object(sv, '_imagine_buna', return_value=True):
+                for i in range(n):
+                    art = {'id': f's{i}', 'section': sectiune, 'headline': titlu, 'dek': ''}
+                    poza = sv.foto_context(art, lambda *a: b'x', azi=azi, istoric=istoric)[1]['url_imagine']
+                    # cardul și reel-ul, făcute după site, primesc aceeași poză
+                    istoric.append((f's{i}', azi, poza))
+                    self.assertEqual(sv.foto_context(art, lambda *a: b'x', azi=azi, istoric=istoric)[1]['url_imagine'], poza)
+                    poze.append(poza)
+            return poze
+        cj = stiri('Consiliul Județean Vâlcea a votat bugetul', 8)
+        self.assertEqual(len(set(cj)), 8)
+        self.assertTrue(all('consiliul-judetean' in p for p in cj[:3]))
+        self.assertEqual(len(set(stiri('Anunț pentru Râmnicu Vâlcea', 6))), 6)
+        # alt loc: nu primește o poză din Râmnicu Vâlcea, chiar dacă a lui se repetă
+        self.assertEqual(len(set(stiri('Bărbătești: anunț pentru Râmnicu Vâlcea', 3))), 1)
+        # după o săptămână poza poate reveni
+        veche = [('x', date(2027, 1, 13), cj[0]), ('y', azi, cj[1]), ('z', azi, cj[2])]
+        self.assertEqual(stiri('Consiliul Județean Vâlcea a votat bugetul', 1, veche), cj[:1])
+
+    def test_poza_de_subiect_cand_nu_exista_locul_exact(self):
+        import social_vizual as sv
+        def loc(titlu, sectiune='URGENȚE'):
+            art = {'id': 'x', 'section': sectiune, 'headline': titlu, 'dek': ''}
+            with mock.patch.object(sv, '_imagine_buna', return_value=True):
+                foto = sv.foto_context(art, lambda *a: b'x', azi=date(2027, 1, 20), istoric=[])
+            return foto and foto[1]['marcaj']
+        self.assertIn('pompieri', loc('Râmnicu Vâlcea: incendiu la un autoturism'))
+        self.assertIn('Poliției', loc('Vâlcea: cinci șoferi depistați pozitiv la etilotest'))
+        self.assertIn('Brezoi', loc('Brezoi: incendiu la o casă'))
+        self.assertIsNone(loc('Handbal: pompierii au câștigat meciul', 'SPORT'))
 
     def test_sursele_facebook_nu_se_colecteaza(self):
         surse = json.loads((Path(__file__).resolve().parents[1] / 'editorial' / 'surse.json').read_text(encoding='utf-8'))
