@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-29T17:53:16+02:00",
+  "updated_local": "2026-12-29T19:59:16+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-articole-pirotehnice-revelion-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Poliția Vâlcea reamintește: de la 16 ani se pot folosi doar articole pirotehnice F1",
+      "dek": "Poliția Vâlcea îi îndeamnă pe cetățeni să cumpere articole pirotehnice doar de la comercianți autorizați și spune că desfășoară acțiuni împotriva operațiunilor ilegale cu acestea.",
+      "paragraphs": [
+        "Persoanele fizice care au împlinit 16 ani pot deține și folosi, în scop recreativ, doar articole pirotehnice din categoria F1, a transmis IPJ Vâlcea pe 29 decembrie, înaintea Revelionului.",
+        "Potrivit poliției, articolele pirotehnice pot provoca arsuri, răni grave și chiar pierderi de vieți omenești. Zgomotele lor pot speria animalele.",
+        "Polițiștii recomandă să nu fie cumpărate și folosite articole interzise. Produsele trebuie cumpărate doar de la comercianți autorizați, iar cumpărătorii sunt sfătuiți să verifice categoria de pe ambalaj și să respecte instrucțiunile de utilizare. Cei care vând ilegal riscă să răspundă penal, potrivit poliției.",
+        "IPJ Vâlcea spune că desfășoară acțiuni pentru prevenirea și combaterea operațiunilor ilegale cu articole pirotehnice și că le va continua. Poliția recomandă focurile de artificii organizate legal, de persoane autorizate."
+      ],
+      "sources": [
+        {
+          "name": "Poliția Vâlcea — comunicatul din 29 decembrie",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-articole-pirotehnice-revelion-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000155,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-articole-pirotehnice-revelion-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T19:59:16+02:00",
+      "image_caption": "Foto de context: Mașină a Poliției Române, 2018; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2004.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2004.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Police_car_of_Romaina_04.jpg",
+      "image_credit": "Dickelbers / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-articole-pirotehnice-revelion-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -562,9 +602,9 @@
       "priority": 2000143,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/calimanesti-incendiu-casa-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-28T16:00:16+02:00",
       "image_caption": "Fotografie publicată de ISU Vâlcea odată cu comunicatul.",
       "image_origin_url": "https://isuvl.igsu.ro/./resources/506c7282-3e77-43ec-8603-6d1a32efa2ef.jpeg",
@@ -6135,6 +6175,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-articole-pirotehnice-revelion-decembrie-2026",
     "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
     "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
     "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
@@ -6145,10 +6186,10 @@
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
     "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
     "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
-    "ramnicu-valcea-autorizatii-construire-decembrie-2026",
-    "calimanesti-incendiu-casa-decembrie-2026"
+    "ramnicu-valcea-autorizatii-construire-decembrie-2026"
   ],
   "archive_story_ids": [
+    "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
