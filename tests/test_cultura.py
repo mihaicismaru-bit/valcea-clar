@@ -132,6 +132,12 @@ class Pagini(unittest.TestCase):
         agenda = self.agenda(stiri=[{**stire, 'venue': 'Sala Traian', 'category': 'Sport'}])
         self.assertEqual([e['fel'] for e in agenda], ['concert', 'sport'])
 
+    def test_evenimentul_din_stiri_iese_dupa_ultima_zi(self):
+        meci = {'title': 'Derby', 'category': 'Sport', 'event_start': '2026-12-28', 'event_end': '2026-12-28', 'start_time': '20:00', 'venue': 'Sala Traian', 'story_id': 'd', 'checked_at': AZI}
+        festival = {**meci, 'title': 'Festival', 'event_end': '2026-12-30', 'story_id': 'f'}
+        titluri = lambda zi: {e['titlu'] for e in self.agenda(date(2026, 12, zi), [meci, festival])} & {'Derby', 'Festival'}
+        self.assertEqual([titluri(zi) for zi in (28, 29, 30, 31)], [{'Derby', 'Festival'}, {'Festival'}, {'Festival'}, set()])
+
     def test_pagina_evenimentului_compara_casele(self):
         e = self.agenda()[0]
         pagina = ghid_pagini.pagina_eveniment(e, [e], self.locuri, lambda c: c, 'https://valceaclar.ro/x/')

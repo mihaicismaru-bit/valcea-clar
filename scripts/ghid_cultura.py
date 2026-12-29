@@ -78,11 +78,15 @@ def din_stiri(eveniment, locuri):
         'verificat': str(eveniment.get('checked_at') or '')[:10]}
 
 
+def trecut(e, azi):
+    return max(e['start'], e.get('sfarsit') or '')[:10] < azi.isoformat()
+
+
 def agenda(program, ghid, stiri, azi):
     """Toate evenimentele de azi încolo, verificate la zi, fiecare o singură dată."""
     toate = {}
     for e in (program.get('evenimente') or []) + ghid['evenimente']:
-        if max(e['start'], e.get('sfarsit') or '')[:10] < azi.isoformat() or not proaspat(e.get('verificat'), azi):
+        if trecut(e, azi) or not proaspat(e.get('verificat'), azi):
             continue
         e = {**e, 'id': e.get('id') or re.sub(r'[^a-z0-9]+', '-', e['titlu'].lower()).strip('-') + '-' + e['start'][:10]}
         vechi = zile(e['verificat'], azi) > TERMEN_PRET
@@ -92,6 +96,9 @@ def agenda(program, ghid, stiri, azi):
         toate.setdefault(cheie(e), e)
     for rand in stiri:
         e = din_stiri(rand, ghid['locuri'])
+        # events.json se curăță doar când intră o știre nouă; până atunci cele trecute se opresc aici
+        if trecut(e, azi):
+            continue
         if e['loc'] and cheie(e) in toate:
             comun = toate[cheie(e)]
             toate[cheie(e)] = {**comun, 'stire': e['stire'], 'intrare': comun.get('intrare') or e['intrare']}

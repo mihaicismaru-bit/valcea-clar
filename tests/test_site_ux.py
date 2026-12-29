@@ -223,8 +223,12 @@ class SiteUXContract(unittest.TestCase):
             legatura = f'href="/stiri/{event["story_id"]}/"' if event.get('story_id') else html.escape(str(event['title']))
             pagini = [page] + [p.read_text(encoding='utf-8') for p in (ROOT / '_site' / 'unde-iesim' / 'eveniment').glob('*/index.html')]
             self.assertTrue(any(legatura in p for p in pagini), event['title'])
+        # titlul singur nu ajunge: același spectacol se poate juca din nou la altă dată
+        carduri = [(card.split('data-start="', 1)[1][:10], card.split('</article>', 1)[0]) for card in page.split('class="event-card"')[1:]]
         for event in past:
-            self.assertNotIn(html.escape(str(event['title'])), page, 'evenimentele trecute nu se afișează')
+            ziua = str(event.get('event_start') or event.get('start') or '')[:10]
+            ramase = [zi for zi, card in carduri if zi == ziua and html.escape(str(event['title'])) in card]
+            self.assertEqual(ramase, [], f'{event["title"]}: evenimentele trecute nu se afișează')
         self.assertNotIn('editorial_card', page)
         css = self.read('assets/site.css')
         self.assertIn('UNDE IEȘIM — event discovery UX', css)
