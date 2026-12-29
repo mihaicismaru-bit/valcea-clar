@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-29T14:14:46+00:00",
+ "cand": "2026-12-29T17:53:24+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -123,7 +123,7 @@
   {
    "sursa": "zilesinopti-valcea",
    "http": 200,
-   "linkuri": 16,
+   "linkuri": 15,
    "noi": 0,
    "eroare": ""
   },
@@ -137,7 +137,7 @@
   {
    "sursa": "cinema-geo-saizescu",
    "http": 200,
-   "linkuri": 2,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
@@ -152,29 +152,29 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 2,
    "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "prefectura-valcea",
-   "http": 502,
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 99,
    "noi": 0,
-   "eroare": "HTTP 502"
+   "eroare": ""
   },
   {
    "sursa": "primaria-baile-olanesti",
@@ -362,21 +362,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 0,
+   "noi": 3,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
-   "linkuri": 64,
-   "noi": 0,
+   "linkuri": 63,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
-   "linkuri": 111,
-   "noi": 1,
+   "linkuri": 110,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -432,7 +432,7 @@
    "sursa": "cs-valcea-site",
    "http": 200,
    "linkuri": 29,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -444,10 +444,10 @@
   },
   {
    "sursa": "comuna-fartatesti",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 135,
    "noi": 0,
-   "eroare": "TimeoutError: The read operation timed out"
+   "eroare": ""
   },
   {
    "sursa": "comuna-fauresti",
