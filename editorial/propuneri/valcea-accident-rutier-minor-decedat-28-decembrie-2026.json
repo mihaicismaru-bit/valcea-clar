@@ -1,0 +1,56 @@
+{
+ "articol": {
+  "id": "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
+  "section": "URGENȚE",
+  "headline": "Vâlcea: un minor a murit după un accident rutier produs luni, 28 decembrie",
+  "dek": "Un autoturism ar fi lovit un triciclu în care se aflau doi minori. Polițiștii continuă cercetările, potrivit IPJ Vâlcea.",
+  "paragraphs": [
+   "Un minor a murit după un accident rutier produs luni, 28 decembrie, în jurul orei 12:00, în județul Vâlcea, potrivit IPJ Vâlcea.",
+   "Din verificările polițiștilor, conducătorul unui autoturism ar fi intrat în coliziune cu un triciclu în care se aflau doi minori. Cei doi minori au fost răniți și transportați la spital.",
+   "În cursul serii, potrivit IPJ Vâlcea, a survenit decesul unuia dintre minori. Conducătorul auto a fost testat cu aparatul etilotest, iar rezultatul a fost negativ.",
+   "Polițiștii continuă cercetările pentru stabilirea cauzelor și a împrejurărilor în care s-a produs accidentul."
+  ],
+  "sources": [
+   {
+    "name": "IPJ Vâlcea — știre de presă din 28 decembrie 2026",
+    "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525604",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Un minor a murit după un accident rutier produs luni, 28 decembrie, în județul Vâlcea. Polițiștii continuă cercetările, potrivit IPJ Vâlcea. Urmăriți pagina VÂLCEA CLAR pentru știri verificate din județ.",
+  "instagram": "Un minor a murit și altul a fost rănit într-un accident rutier produs luni, 28 decembrie, în județul Vâlcea. Potrivit IPJ Vâlcea, polițiștii continuă cercetările. Link în bio. #valcea"
+ },
+ "redactie": {
+  "element_id": "481f0f6dc14b",
+  "sursa": "politia-valcea-stiri",
+  "sursa_url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525604",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "persoane",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Racovița: un minor a murit în urma unui accident rutier pe 28 decembrie",
+     "problema": "Articolul privește un minor decedat într-un accident, iar localitatea este numită în titlu, dek și corp. Minorii și victimele nu trebuie să fie identificabili. Combinația dintre localitate, data accidentului și decesul unui minor poate duce la identificarea victimei într-o comunitate mică. Articolul trebuie să treacă obligatoriu pe la redactor.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Faptele reies din sursa IPJ Vâlcea, iar vârstele și identitatea persoanelor nu sunt date. Subiectul privește un minor decedat într-un accident, iar ghidul cere ca asemenea articole să treacă obligatoriu pe la redactor. Titlul cu localitatea poate face victima identificabilă, iar redactorul trebuie să decidă asupra acestui risc."
+  },
+  "probleme_prima_ciorna": 4,
+  "titlu": null,
+  "scris": "2026-12-29T07:15:57+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
