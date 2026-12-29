@@ -1,9 +1,88 @@
 {
-  "updated_local": "2026-12-29T17:48:18+02:00",
+  "updated_local": "2026-12-29T17:53:16+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Titluri de proprietate: propuneri din 14 localități vâlcene, analizate la Prefectură",
+      "dek": "Comisia județeană de fond funciar s-a întrunit pe 28 decembrie. Pe listă sunt Horezu, Băile Olănești, Bălcești și 11 comune.",
+      "paragraphs": [
+        "Comisia județeană pentru stabilirea dreptului de proprietate privată asupra terenurilor s-a întrunit luni, 28 decembrie, la Prefectura Vâlcea. Membrii ei au analizat propunerile trimise de comisiile locale de fond funciar din 14 localități, privind punerea în posesie și emiterea titlurilor de proprietate.",
+        "Localitățile sunt Ghioroiu, Diculești, Fârtățești, Pesceana, Câineni, Păușești, Copăceni, Frâncești, Scundu, Șușani, Lungești, Bălcești, Horezu și Băile Olănești.",
+        "Pe ordinea de zi s-au mai aflat hotărâri judecătorești definitive și o informare despre procesele în care comisia județeană este parte, pentru perioada 20 noiembrie – 16 decembrie 2026.",
+        "Anunțul Prefecturii nu precizează câte propuneri au fost analizate și nici câte au fost aprobate."
+      ],
+      "sources": [
+        {
+          "name": "Instituția Prefectului – Județul Vâlcea, anunț din 28 decembrie 2026",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid03814f7roiGAZivtyh3cAspnkN6iVeKaJhJsyoLVuKhLJGXi4WnxeGPic4XyYT8Rbol&id=100069135642957",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-comisia-fond-funciar-14-localitati-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000154,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-comisia-fond-funciar-14-localitati-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T17:53:16+02:00",
+      "image_caption": "Foto de context: Băile Olănești, 2013; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baile%20Olanesti%2C%20Romania%20-%20panoramio%20%283%29.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baile%20Olanesti%2C%20Romania%20-%20panoramio%20%283%29.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Baile_Olanesti%2C_Romania_-_panoramio_%283%29.jpg",
+      "image_credit": "Lucian Duma / Wikimedia Commons, CC BY-SA 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Râmnicu Vâlcea: parcarea subterană din centru, gratuită de Revelion",
+      "dek": "Accesul este gratuit pe 31 decembrie, de la ora 12:00 până la încheierea spectacolului de Revelion, anunță Primăria Râmnicu Vâlcea.",
+      "paragraphs": [
+        "Accesul în parcarea subterană din zona centrală a municipiului Râmnicu Vâlcea este gratuit joi, 31 decembrie, începând cu ora 12:00. Gratuitatea ține până la încheierea spectacolului de Revelion, potrivit anunțului publicat marți, 29 decembrie, de Primăria Râmnicu Vâlcea.",
+        "Spectacolul de Revelion are loc în Scuarul Mircea cel Bătrân și începe la 21:30. Accesul la eveniment este tot gratuit, după cum a anunțat anterior Primăria.",
+        "Anunțul Primăriei se referă doar la parcarea subterană din zona centrală. Nu sunt menționate alte parcări și nici o oră exactă la care se încheie gratuitatea."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Municipiului Râmnicu Vâlcea, anunț din 29 decembrie 2026",
+          "url": "https://www.facebook.com/primariavl/posts/pfbid0UoqY3nRfcHzJDgXHGj8pQoKBgmGiXaHP4PhnQbRcATw9mNKjeAgfua63NsAfyxRnl",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000153,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-29T17:53:16+02:00",
+      "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/primaria-rmv-intrare-2026-08.jpg",
+      "image_fetch_url": "editorial/foto/primaria-rmv-intrare-2026-08.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -522,9 +601,9 @@
       "priority": 2000142,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-28T15:59:09+02:00",
       "image_caption": "Foto de context: Căsuțele de Crăciun și Winmarkt, centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/piata-casute-craciun-winmarkt-2026-12.jpg",
@@ -562,9 +641,9 @@
       "priority": 2000141,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-28T11:59:07+02:00",
       "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/primaria-rmv-2026-08.jpg",
@@ -6056,6 +6135,8 @@
     }
   ],
   "current_story_ids": [
+    "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
+    "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
     "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
     "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
     "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
@@ -6065,11 +6146,11 @@
     "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
     "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
     "ramnicu-valcea-autorizatii-construire-decembrie-2026",
-    "calimanesti-incendiu-casa-decembrie-2026",
-    "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
-    "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026"
+    "calimanesti-incendiu-casa-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
+    "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
     "valcea-locuri-de-munca-stat-dosare-ianuarie-2027",
     "ramnicu-valcea-scm-handbal-european-league-program-2027",
     "ramnicu-valcea-impozite-locuinte-terenuri-masini-2027-decembrie-2026",
