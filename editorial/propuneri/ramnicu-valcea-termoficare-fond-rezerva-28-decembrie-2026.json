@@ -1,0 +1,50 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
+  "section": "BANI PUBLICI",
+  "headline": "Râmnicu Vâlcea primește alte 10 milioane de lei pentru căldură. Total: 40 de milioane",
+  "dek": "Guvernul a aprobat banii luni, 28 decembrie, din Fondul de rezervă. Împreună cu sumele din noiembrie și de la mijlocul lunii decembrie, orașul ajunge la 40 de milioane de lei.",
+  "paragraphs": [
+   "Guvernul a alocat luni, 28 decembrie, încă 10 milioane de lei municipiului Râmnicu Vâlcea, din Fondul de rezervă bugetară. Hotărârea a fost pe ordinea de zi a ședinței extraordinare de luni seară.",
+   "Banii sunt pentru „asigurarea continuității serviciului public de alimentare cu energie termică în sistem centralizat”, potrivit comunicatului Guvernului, citat de AGERPRES.",
+   "Este a doua alocare din această lună. Guvernul a mai aprobat 20 de milioane de lei pe 12 noiembrie și 10 milioane pe 14 decembrie. Adunate, cele trei sume ajung la 40 de milioane de lei."
+  ],
+  "sources": [
+   {
+    "name": "Guvernul României — comunicatul despre ședința extraordinară din 28 decembrie, publicat de AGERPRES",
+    "url": "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---guvern--1625965",
+    "tier": "T1"
+   },
+   {
+    "name": "AGERPRES — sumele alocate din Fondul de rezervă, conform comunicatului Guvernului",
+    "url": "https://agerpres.ro/politic/2026/12/28/guvernul-a-alocat-sume-suplimentare-pentru-mai-multe-unitati-administrativ-teritoriale-din-fondul-de--1625992",
+    "tier": "T2"
+   },
+   {
+    "name": "Guvernul României — comunicatul din 14 decembrie, publicat de AGERPRES",
+    "url": "https://agerpres.ro/comunicate/2026/12/14/comunicat-de-presa---guvern--1622369",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Râmnicu Vâlcea primește încă 10 milioane de lei pentru căldură, din Fondul de rezervă al Guvernului. Cu sumele din noiembrie și din 14 decembrie, totalul ajunge la 40 de milioane. Urmăriți pagina VÂLCEA CLAR pentru știri verificate din județ.",
+  "instagram": "Guvernul a alocat pe 28 decembrie încă 10 milioane de lei pentru căldura din Râmnicu Vâlcea. Cu cele 20 de milioane din noiembrie și cele 10 din 14 decembrie, totalul ajunge la 40 de milioane de lei. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "sursa": "agerpres-comunicate",
+  "sursa_url": "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---guvern--1625965",
+  "tier": "T1",
+  "risc": "altul",
+  "model": "redactor",
+  "surse_de_baza": [
+   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---guvern--1625965",
+   "https://agerpres.ro/politic/2026/12/28/guvernul-a-alocat-sume-suplimentare-pentru-mai-multe-unitati-administrativ-teritoriale-din-fondul-de--1625992",
+   "https://agerpres.ro/comunicate/2026/12/14/comunicat-de-presa---guvern--1622369"
+  ],
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
