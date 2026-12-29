@@ -351,7 +351,7 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
     pagina = ig_id = None
     for art in lista:
         e = evidenta.setdefault(art['id'], {})
-        if not social.pagina_live(art['url']):
+        if art['url'] and not social.pagina_live(art['url']):  # fără articol: Reel de sine stătător
             print(f'Încă nu e pe site: {art["url"]}')
             continue
         try:
