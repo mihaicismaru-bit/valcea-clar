@@ -1,25 +1,5 @@
 [
  {
-  "id": "39646ae95e33",
-  "sursa": "filarmonica",
-  "sursa_nume": "Filarmonica Vâlcea — evenimente",
-  "url": "https://filarmonica-valcea.ro/eveniment/magic-of-horn/",
-  "text": "MAGIC OF HORN",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-22T17:52:59+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "39646ae95e33",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "Doar titlul unui eveniment din agenda Filarmonicii, fără dată sau detalii în link; pagină de eveniment, nu știre."
-  }
- },
- {
   "id": "9ce3bf50d462",
   "sursa": "curierul-de-ramnic",
   "sursa_nume": "Curierul de Râmnic",
@@ -8955,5 +8935,17 @@
    "prioritate": "3",
    "motiv": "Actualizare din pauza meciului (48-34), fără rezultat final; nu e știre utilă până la scorul final din postarea oficială."
   }
+ },
+ {
+  "id": "50af7e034d70",
+  "sursa": "arhiepiscopia-ramnicului",
+  "sursa_nume": "Arhiepiscopia Râmnicului — știri",
+  "url": "https://arhiepiscopiaramnicului.ro/stiri/stiri-din-tara",
+  "text": "Știri din țară",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "județ",
+  "gasit": "2026-12-29T05:53:25+00:00",
+  "stare": "nou"
  }
 ]
