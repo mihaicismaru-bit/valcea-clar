@@ -271,7 +271,15 @@ def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=
         extra['is_ai_generated'] = 'true'
     container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', upload_type='resumable',
                              caption=legenda, share_to_feed='true', **extra)
-    _rupload(container['uri'], token, video)
+    try:
+        _rupload(container['uri'], token, video)
+    except RuntimeError as err:  # a doua cale oficială: Instagram ia singur fișierul de la o adresă publică
+        adresa = os.environ.get('VIDEO_PUBLIC')
+        if not adresa:
+            raise
+        print(f'{err}; încerc de la adresa publică')
+        container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', video_url=adresa,
+                                 caption=legenda, share_to_feed='true', **extra)
     for _ in range(40):
         stare = social.graph('GET', container['id'], token, fields='status_code').get('status_code')
         if stare == 'FINISHED':
