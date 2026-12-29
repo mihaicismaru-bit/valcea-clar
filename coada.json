@@ -1,180 +1,5 @@
 [
  {
-  "id": "9c357b20c72e",
-  "sursa": "curierul-de-valcea",
-  "sursa_nume": "Curierul de Vâlcea",
-  "url": "https://www.curierul.ro/c-i-m-another-kind-of-math-srl-anunt-public-privind-decizia-etapei-de-incadrare/",
-  "text": "C.I.M. ANOTHER KIND OF MATH SRL – anunț public privind decizia etapei de încadrare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "9c357b20c72e",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț public de mediu cu decizia etapei de încadrare, util pentru comunitate, fără grabă."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/262"
- },
- {
-  "id": "726ff060b915",
-  "sursa": "curierul-de-valcea",
-  "sursa_nume": "Curierul de Vâlcea",
-  "url": "https://www.curierul.ro/ereste-star-c-m-anunt-privind-solicitarea-autorizatiei-de-mediu/",
-  "text": "Ereste Star C.M – anunț privind solicitarea autorizației de mediu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "726ff060b915",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Anunț public de mediu privind solicitarea autorizației pentru Ereste Star, util, fără grabă."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/263"
- },
- {
-  "id": "77199cb140af",
-  "sursa": "curierul-de-valcea",
-  "sursa_nume": "Curierul de Vâlcea",
-  "url": "https://www.curierul.ro/comunicat-de-presa-finalizare-proiect-construire-pensiune-turistica-sdp1em-fosa-septica-si-imprejmuire-proprietate-2/",
-  "text": "Comunicat de presă finalizare proiect „CONSTRUIRE PENSIUNE TURISTICĂ S+D+P+1E+M, FOSĂ SEPTICĂ ȘI ÎMPREJMUIRE PROPRIETATE”",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "77199cb140af",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Comunicat privat despre finalizarea unei pensiuni, fără interes util pentru cititori; nu e știre de interes general."
-  }
- },
- {
-  "id": "b700f4b4a523",
-  "sursa": "curierul-de-valcea",
-  "sursa_nume": "Curierul de Vâlcea",
-  "url": "https://www.curierul.ro/2026/12/23/",
-  "text": "23",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b700f4b4a523",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de arhivă după dată, nu un articol cu fapt nou."
-  }
- },
- {
-  "id": "0b3b66e937b3",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/investitii-importante-in-sanatatea-valceana-noul-ambulatoriu-al-spitalului-judetean-va-avea-doua-blocuri-operatorii-si-noua-sali-de-operatie/",
-  "text": "Investiții importante în sănătatea vâlceană! Noul Ambulatoriu al Spitalului Județean va avea două blocuri operatorii și nouă săli de operație",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "0b3b66e937b3",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "sanatate",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Investiție în Ambulatoriul Spitalului Județean, cu două blocuri operatorii și nouă săli; util, fără urgență, sursă presă."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/272"
- },
- {
-  "id": "2a3286a9f97c",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/lupii-negri-vor-sa-bata-rapidul-in-cupa-romaniei/",
-  "text": "Lupii negri vor să bată Rapidul în Cupa României!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2a3286a9f97c",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "3",
-   "motiv": "deja acoperit: Baschet, Cupa României: CS Vâlcea 1924 – Rapid București, la Sala Traian"
-  }
- },
- {
-  "id": "712f61e8d205",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/ceata-densa-pe-drumurile-din-valcea-vizibilitate-sub-200-de-metri-in-ramnicu-valcea-brezoi-si-vidra/",
-  "text": "Ceață densă pe drumurile din Vâlcea! Vizibilitate sub 200 de metri în Râmnicu Vâlcea, Brezoi și Vidra",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "712f61e8d205",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "prioritate": "1",
-   "motiv": "Avertizare de circulație cu vizibilitate sub 200 de metri pe drumuri din Vâlcea, util azi; nu e în titlurile publicate."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/244"
- },
- {
-  "id": "c182a4a104de",
-  "sursa": "gazeta-valceana",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/justitie/scandalagiul-de-la-miezul-noptii-in-arestul-politiei-ramnicu-valcea-detalii-despre-barbatul-retinut-in-cartierul-nord/",
-  "text": "Scandalagiul de la miezul nopții, în arestul Poliției Râmnicu Vâlcea! DETALII despre bărbatul reținut în cartierul Nord",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T09:53:16+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c182a4a104de",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "prioritate": "3",
-   "motiv": "Detalii despre un bărbat reținut, din presă, fără comunicat oficial; identifică o persoană privată și nu e util pentru cititor."
-  }
- },
- {
   "id": "ea834d5630cd",
   "sursa": "gazeta-valceana",
   "sursa_nume": "Gazeta Vâlceană",
@@ -9016,5 +8841,101 @@
    "motiv": "Anunț oficial T1 al Primăriei Bărbătești despre concurs pentru post de șofer de microbuz; util pentru cei interesați, fără grabă."
   },
   "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/352"
+ },
+ {
+  "id": "9cecf3f63ebf",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040",
+  "text": "REȚINUT PENTRU 24 DE ORE",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ceb8161446c5",
+  "sursa": "calimanesti",
+  "sursa_nume": "Primăria Călimănești",
+  "url": "https://primaria-calimanesti.ro/anunturi/posturi-vacante/22601-anunt-concurs-de-recrutare-pentru-ocuparea-functiei-publice-de-executie-vacante-de-consilier-clasa-i-grad-profesional-superior-compartimentul-juridic-administratie-publica-locala-resurse-umane.html",
+  "text": "ANUNȚ concurs de recrutare pentru ocuparea functiei publice de executie vacante DE consilier,...",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Călimănești",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "604a1ba4c43a",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/29/ramnicu-valcea-un-politist-de-la-ordine-publica-a-refuzat-2-000-de-lei-oferiti-de-un-sofer-oprit-in-zona-strandului-ostroveni/",
+  "text": "RÂMNICU VÂLCEA | Un polițist de la Ordine Publică a refuzat 2.000 de lei oferiți de un șofer oprit în zona Ștrandului Ostroveni",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "b9bc3b3a3477",
+  "sursa": "agerpres-comunicate",
+  "sursa_nume": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
+  "url": "https://agerpres.ro/comunicate/2026/12/29/comunicat-de-presa---directia-generala-anticoruptie---serviciul-judetean-anticoruptie-valcea--1626124",
+  "text": "Comunicat de presă - Direcția Generală Anticorupție - Serviciul Județean Anticorupție Vâlcea",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "e862fd65128b",
+  "sursa": "jurnalul-olteniei",
+  "sursa_nume": "Jurnalul Olteniei — știri din Vâlcea",
+  "url": "https://jurnalulolteniei.ro/tensiuni-intre-cj-valcea-si-primaria-dragasani-din-cauza-a-6-dosare-de-investitii-ce-spune-constantin-radulescu/",
+  "text": "Tensiuni între CJ Vâlcea și Primăria Drăgășani din cauza a 6 dosare de investiții: ce spune Constantin Rădulescu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "654269fc17c6",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/a-vrut-sa-scape-de-politie-cu-2-000-de-lei-agentul-din-valcea-a-refuzat-mita-si-a-sesizat-dga/",
+  "text": "A vrut să scape de poliție cu 2.000 de lei! Agentul din Vâlcea a refuzat mita și a sesizat DGA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "058b32d221ff",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/justitie/conflicte-familiale-dupa-craciun-la-tara-s-a-apropiat-de-nora-lui-desi-judecatoria-ii-interzisese-prin-ordin-de-protectie/",
+  "text": "CONFLICTE familiale, după Crăciun, la țară! S-a apropiat de nora lui, deși judecătoria îi interzisese prin ordin de protecție",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0dffebc58ebb",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/a-refuzat-mita-de-2-000-de-lei-un-sofer-prins-in-trafic-a-incercat-sa-scape-de-politisti/",
+  "text": "A refuzat mita de 2.000 de lei! Un șofer prins în trafic a încercat să scape de polițiști",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-29T12:34:14+00:00",
+  "stare": "nou"
  }
 ]
