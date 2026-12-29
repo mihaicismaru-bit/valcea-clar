@@ -1,12 +1,8 @@
 {
- "cand": "2026-12-29T13:55:17+00:00",
- "cost_rulare_usd": 0.3004,
- "cost_luna_usd": 13.9732,
+ "cand": "2026-12-29T13:57:59+00:00",
+ "cost_rulare_usd": 0.0334,
+ "cost_luna_usd": 14.0066,
  "jurnal": [
-  "căutare: 0 piste noi",
-  "eroare: https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/retinut-pentru-24-de-ore1798547040 — RuntimeError: răspuns trunchiat (max_tokens)",
-  "respins la scriere: https://agerpres.ro/comunicate/2026/12/29/comunicat-de-presa---directia-generala-anticoruptie---serviciul-judetean-anticoruptie-valcea--1626124 — Sursa oficială este un comunicat DGA despre o posibilă faptă de dare de mită, în care un conducător auto cercetat penal este implicat. Conform ghidului (secțiunea 5), articolele despre persoane acuzate sau cercetate în infracțiuni trec obligatoriu pe la redactor, iar fluxul automat nu le publică singur. Se recomandă verificarea de către redactor.",
-  "nu o scriem (doar în presă, fără pagină oficială): Tensiuni între CJ Vâlcea și Primăria Drăgășani din cauza a 6 dosare de investiții: ce spune Constantin Rădulescu — https://jurnalulolteniei.ro/tensiuni-intre-cj-valcea-si-primaria-dragasani-din-cauza-a-6-dosare-de-investitii-ce-spune-constantin-radulescu/",
-  "respins la scriere: https://primaria-calimanesti.ro/anunturi/posturi-vacante/22601-anunt-concurs-de-recrutare-pentru-ocuparea-functiei-publice-de-executie-vacante-de-consilier-clasa-i-grad-profesional-superior-compartimentul-juridic-administratie-publica-locala-resurse-umane.html — Sursa conține doar titlul anunțului de concurs, anexe atașate și datele de contact ale primăriei. Nu are date despre termene, condiții, date ale probelor sau perioada de înscriere, iar documentul PDF nu poate fi citit. Nu există o știre completă și verificabilă pentru cititori."
+  "căutare: 0 piste noi"
  ]
 }
