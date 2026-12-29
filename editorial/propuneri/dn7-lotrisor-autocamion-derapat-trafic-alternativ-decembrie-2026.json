@@ -1,0 +1,49 @@
+{
+ "articol": {
+  "id": "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
+  "section": "MOBILITATE",
+  "headline": "DN 7, la Lotrișor: circulație alternativă după un autocamion ieșit în șanț",
+  "dek": "Potrivit IPJ Vâlcea, pe 29 decembrie traficul pe DN 7 în zona Lotrișor se desfășoară pe un singur sens, alternativ, până la eliberarea carosabilului.",
+  "paragraphs": [
+   "Polițiștii Serviciului Rutier Vâlcea acționează pe DN 7, în zona Lotrișor, pentru fluidizarea traficului, după un eveniment rutier soldat doar cu pagube materiale, potrivit IPJ Vâlcea.",
+   "Un autocamion ar fi derapat și ar fi ajuns în șanțul de pe marginea drumului. Semiremorca blochează sensul de mers Sibiu – Râmnicu Vâlcea. Nu au fost înregistrate victime.",
+   "Polițiștii rutieri se află la fața locului și dirijează circulația alternativ, pe un singur sens, până la eliberarea părții carosabile.",
+   "Polițiștii recomandă șoferilor să fie prudenți, să adapteze viteza la condițiile de drum, să păstreze distanța de siguranță și să respecte indicațiile polițiștilor rutieri."
+  ],
+  "sources": [
+   {
+    "name": "IPJ Vâlcea — știrea de presă din 29 decembrie",
+    "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525848",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Pe DN 7, la Lotrișor, circulația se face alternativ, pe un singur sens, după ce un autocamion a ieșit în șanț. Potrivit IPJ Vâlcea, nu sunt victime, iar polițiștii rutieri dirijează traficul. Urmăriți pagina VÂLCEA CLAR pentru știri utile.",
+  "instagram": "Pe DN 7, în zona Lotrișor, traficul se desfășoară alternativ, pe un singur sens. Un autocamion ar fi derapat și ajuns în șanț, iar semiremorca blochează sensul Sibiu – Râmnicu Vâlcea. Nu sunt victime, spune IPJ Vâlcea. Link în bio. #valcea #ramnicuvalcea #lotrisor"
+ },
+ "redactie": {
+  "element_id": "4f0c3d73dee8",
+  "sursa": "politia-valcea-stiri",
+  "sursa_url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798525848",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Articolul respectă sursa: locul, evenimentul, blocarea sensului Sibiu – Râmnicu Vâlcea, lipsa victimelor și circulația alternativă sunt fidele comunicatului IPJ Vâlcea. Condiționalul „ar fi derapat” e păstrat, iar atribuirea apare în dek și în primul paragraf. Titlul are 72 de caractere, iar dek-ul are sub 220. Data de 29 decembrie se potrivește cu ziua curentă, deci nu are an. Nu sunt persoane numite."
+  },
+  "probleme_prima_ciorna": 0,
+  "titlu": null,
+  "scris": "2026-12-29T07:15:57+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
