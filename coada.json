@@ -7596,7 +7596,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "fac324471e03",
    "e_stire": true,
@@ -7606,7 +7606,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre T1 privind PUZ pentru introducerea în intravilan a unei străzi din Râmnicu Vâlcea; decizie administrativă cu efect local, fără urgență."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/389"
  },
  {
   "id": "8d4c46664b13",
@@ -7618,7 +7619,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "8d4c46664b13",
    "e_stire": true,
@@ -7628,7 +7629,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre T1 de mandatare în ADI APA pentru strategia privind redevența, cu legătură la serviciul de apă; util, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/390"
  },
  {
   "id": "ed34593afe50",
@@ -8936,7 +8938,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T19:33:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4650c0b03b83",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de meniu a site-ului, nu o știre."
+  }
  },
  {
   "id": "d80745a2aeea",
@@ -8948,7 +8960,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T19:33:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d80745a2aeea",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de categorie, nu o știre."
+  }
  },
  {
   "id": "b9baf8dcb574",
@@ -8960,7 +8982,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T19:33:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b9baf8dcb574",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu instituții, nu o știre."
+  }
  },
  {
   "id": "9280afaa1d18",
@@ -8972,7 +9004,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T19:33:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9280afaa1d18",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de meniu cu locuri, nu o știre."
+  }
  },
  {
   "id": "61f172ef9906",
@@ -8984,7 +9026,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T19:33:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "61f172ef9906",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagina generală de categorie Știri, nu un articol."
+  }
  },
  {
   "id": "314400cc24b5",
@@ -8996,7 +9048,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T19:33:01+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "314400cc24b5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagina de categorie Știri locale, nu un articol."
+  }
  },
  {
   "id": "ig-88d4196fe1",
@@ -9009,6 +9071,41 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T19:33:51+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-88d4196fe1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare de sponsorizare și mesaj de imagine al clubului, fără fapt util pentru cititori."
+  }
+ },
+ {
+  "id": "0d09e806c7a1",
+  "sursa": "cautare",
+  "sursa_nume": "epitesti.ro",
+  "url": "https://epitesti.ro/stiri/caleidoscop/auto/restrictii-de-circulatie-pe-dn7-intre-pitesti-si-valcea-de-revelion-si-boboteaza",
+  "text": "Restricții de circulație pe DN7, între Pitești și Vâlcea, de Revelion și Bobotează",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-30T20:25:33+00:00",
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "0d09e806c7a1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pe DN7 de Revelion și Bobotează, utile pentru șoferii din Vâlcea. Sursă T2: trebuie verificată în comunicatul oficial (Poliție, DRDP sau administrator) înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]

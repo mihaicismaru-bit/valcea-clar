@@ -1,14 +1,11 @@
 {
- "cand": "2026-12-30T17:55:19+00:00",
- "cost_rulare_usd": 0.3432,
- "cost_luna_usd": 15.5103,
+ "cand": "2026-12-30T20:25:33+00:00",
+ "cost_rulare_usd": 0.2946,
+ "cost_luna_usd": 15.8049,
  "jurnal": [
-  "căutare: 0 piste noi",
-  "respins la scriere: https://primariavoineasa.ro/documente/hotararea-nr-74-din-20-11-2026-privind-stabilirea-impozitelor-taxelor-locale-a-altor-taxe-asimilate-si-a-amenzilor-aplicabile-in-anul-2027/ — Sursa este doar pagina de listare a documentului (Hotărârea nr. 74 din 20.11.2026), fără conținutul hotărârii: PDF-ul nu e redat, iar textul conține doar meniuri și titlul. Nu există cifre, rate sau termene din care să se scrie o știre fără a adăuga ceva ce nu e în sursă.",
-  "nu o scriem (doar în presă, fără pagină oficială): Autostrada Sibiu–Pitești: autorizație de construire pentru secțiunea Cornetu–Tigveni — https://seintamplainvalcea.ro/2026/12/30/autostrada-sibiu-pitesti-autorizatie-de-construire-pentru-sectiunea-cornetu-tigveni/",
-  "nu o scriem (doar în presă, fără pagină oficială): Viceprimarul Lucian Borța anunță menținerea taxelor locale la Drăgășani și obținerea unor reduceri de 50% pentru mai mul — https://seintamplainvalcea.ro/2026/12/30/viceprimarul-lucian-borta-anunta-mentinerea-taxelor-locale-la-dragasani-si-obtinerea-unor-reduceri-de-50-pentru-mai-multe-categorii-de-cetateni-video/",
-  "nu o scriem (doar în presă, fără pagină oficială): Autostrada Sibiu–Pitești: undă verde pentru întregul șantier Cornetu–Tigveni! A fost emisă Autorizația de Construire — https://evenimentvalcean.ro/autostrada-sibiu-pitesti-unda-verde-pentru-intregul-santier-cornetu-tigveni-a-fost-emisa-autorizatia-de-construire/",
-  "propus: Râmnicu Vâlcea: amplasamentele pentru Mărțișor 2027 se atribuie prin licitație cu strigare → https://github.com/mihaicismaru-bit/valcea-clar/pull/384",
-  "propus: Râmnicu Vâlcea: Căminul pentru Persoane Vârstnice va avea un post de medic specialist → https://github.com/mihaicismaru-bit/valcea-clar/pull/385"
+  "căutare: 1 piste noi",
+  "nu o scriem (doar în presă, fără pagină oficială): Restricții de circulație pe DN7, între Pitești și Vâlcea, de Revelion și Bobotează — https://epitesti.ro/stiri/caleidoscop/auto/restrictii-de-circulatie-pe-dn7-intre-pitesti-si-valcea-de-revelion-si-boboteaza",
+  "propus: Râmnicu Vâlcea: plan aprobat pentru locuințe pe strada Pictor Constantin Iliescu → https://github.com/mihaicismaru-bit/valcea-clar/pull/389",
+  "propus: Râmnicu Vâlcea: Consiliul Local a votat mandatul pentru strategia redevenței Apavil → https://github.com/mihaicismaru-bit/valcea-clar/pull/390"
  ]
 }
