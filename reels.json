@@ -746,7 +746,12 @@
   "foto": "c98ca1f0fe59fc08a85d996b0305aa03b0290733",
   "tiktok": "6b3510491ce30ac4b7ed4d70"
  },
- "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026": {},
+ "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026": {
+  "incercari": 1,
+  "facebook": "2597603104060819",
+  "eroare": "Încărcarea video a eșuat: HTTP 400",
+  "tiktok": "6b351a7e2d966fc1e3a8c52c"
+ },
  "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026": {
   "incercari": 1,
   "facebook": "1869934130722087",
