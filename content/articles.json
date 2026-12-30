@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-30T19:05:57+02:00",
+  "updated_local": "2026-12-30T19:59:21+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: amplasamentele pentru Mărțișor 2027 se atribuie prin licitație cu strigare",
+      "dek": "Locurile de pe domeniul public pentru comerțul cu mărțișoare, între 19 februarie și 8 martie 2027, se atribuie prin licitație publică cu strigare, a hotărât Consiliul Local pe 22 decembrie 2026.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie 2026 atribuirea prin licitație publică cu strigare a amplasamentelor de pe domeniul public pentru comerțul stradal ocazional „Mărțișor 2027”. Hotărârea a întrunit 23 de voturi „pentru”, la ședință participând toți cei 23 de consilieri în funcție.",
+        "Amplasamentele se atribuie pentru perioada 19 februarie 2027 – 8 martie 2027 și sunt identificate în anexele 2–5 ale caietului de sarcini. Tot prin hotărâre a fost aprobat caietul de sarcini.",
+        "Potrivit hotărârii, comerțul stradal cu mărțișoare atrage un număr mare de participanți, în principal persoane fizice, dar și persoane juridice care doresc să vândă mărțișoare și flori. Același document arată că licitația publică cu strigare este necesară pentru menținerea unei atmosfere civilizate și pentru asigurarea transparenței în centralizarea solicitărilor.",
+        "Caietul de sarcini include cererea tip de participare la licitație, planurile amplasamentelor, acordul de folosire a domeniului public și împuternicirea pentru licitație. Hotărârea este pusă în aplicare de Serviciul Autorizări Activități Comerciale, Evenimente Publice din Primărie."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 499 din 22 decembrie 2026",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/766F17D23A61E22EC2258EDD003A041E/$FILE/hotarirea%20499%20-%2022%20decembrie%202026%20-%20atribuire%20amplasamente%20Martisor%202027.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000165,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T19:59:21+02:00",
+      "image_caption": "Foto de context: Statuia lui Mircea cel Bătrân, Râmnicu Vâlcea, 2020; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202020%20%281%29.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202020%20%281%29.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2020_%281%29.jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-buget-2027-handicap-grav-asistenti-personali",
       "section": "BANI PUBLICI",
@@ -569,9 +609,9 @@
       "priority": 2000153,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T17:53:16+02:00",
       "image_caption": "Foto de context: Primăria Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/primaria-rmv-intrare-2026-08.jpg",
@@ -6638,6 +6678,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
     "valcea-buget-2027-handicap-grav-asistenti-personali",
     "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
     "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
@@ -6648,10 +6689,10 @@
     "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
-    "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
-    "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026"
+    "valcea-comisia-fond-funciar-14-localitati-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
     "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
     "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
     "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
