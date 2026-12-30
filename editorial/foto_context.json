@@ -2491,6 +2491,64 @@
     1
    ],
    "pana_la": "01-08"
+  },
+  {
+   "id": "spitalul-judetean",
+   "centru": 0.5,
+   "fisier": "editorial/foto/spitalul-judetean-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Spitalul Județean de Urgență Vâlcea",
+   "cuvinte": [
+    "spitalul județean de urgență vâlcea",
+    "spitalul județean vâlcea",
+    "spitalul județean de urgență râmnicu vâlcea",
+    "spitalul județean din râmnicu vâlcea",
+    "spitalului județean de urgență vâlcea",
+    "spitalului județean vâlcea",
+    "spitalului județean de urgență râmnicu vâlcea",
+    "spitalului județean din râmnicu vâlcea"
+   ],
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "liceul-forestier",
+   "centru": 0.42,
+   "fisier": "editorial/foto/liceul-forestier-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Liceul Tehnologic Forestier, Râmnicu Vâlcea",
+   "cuvinte": [
+    "liceul tehnologic forestier",
+    "liceului tehnologic forestier",
+    "liceul forestier",
+    "liceului forestier"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "parcare-etajata-teren",
+   "centru": 0.45,
+   "fisier": "editorial/foto/parcare-etajata-teren-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcarea etajată din zona Nord, Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcarea etajată",
+    "parcării etajate",
+    "parcarea supraetajată",
+    "parcării supraetajate"
+   ]
   }
  ]
 }
