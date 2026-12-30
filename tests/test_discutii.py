@@ -78,15 +78,17 @@ class Discutii(unittest.TestCase):
         self.assertNotIn('parere', json.dumps(note))
 
     def test_citirea_sare_peste_noi_si_peste_ascunse(self):
+        baza = {'message': 'Un  text', 'created_time': '2026-12-28T10:00:00+0000'}
+
         def graph(metoda, cale, token, **p):
             if cale == '1/posts':
-                return {'data': [{'id': '1_10', 'comments': {'summary': {'total_count': 3}}},
-                                 {'id': '1_99', 'permalink_url': '/reel/777/', 'comments': {'summary': {'total_count': 1}}},
-                                 {'id': '1_50', 'comments': {'summary': {'total_count': 1}}}]}
-            baza = {'message': 'Un  text', 'created_time': '2026-12-28T10:00:00+0000'}
-            return {'data': {'1_10/comments': [{'id': 'a', 'from': {'id': '1'}, **baza}, {'id': 'b', 'is_hidden': True, **baza},
-                                               {'id': 'c', **baza}],
-                             '1_99/comments': [{'id': 'd', 'parent': {'id': 'x'}, **baza}]}[cale]}
+                return {'data': [
+                    {'id': '1_10', 'comments': {'data': [{'id': 'a', 'from': {'id': '1'}, **baza},
+                                                         {'id': 'b', 'is_hidden': True, **baza}, {'id': 'c', **baza}]}},
+                    {'id': '1_99', 'permalink_url': '/reel/777/', 'comments': {'data': [{'id': 'x', **baza}], 'paging': {'next': 'u'}}},
+                    {'id': '1_50', 'comments': {'data': [{'id': 'z', **baza}]}}]}
+            self.assertEqual(cale, '1_99/comments')
+            return {'data': [{'id': 'd', 'parent': {'id': 'x'}, **baza}]}
         rez = discutii.citeste(graph, '1', 'T', {'10': 'handbal', '777': 'handbal'}, datetime(2026, 12, 1, tzinfo=timezone.utc))
         self.assertEqual([(c['id'], c['text'], c['raspuns']) for c in rez['handbal']],
                          [('c', 'Un text', False), ('d', 'Un text', True)])
