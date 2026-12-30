@@ -1,9 +1,38 @@
 {
-  "updated_local": "2026-12-30T08:48:18+02:00",
+  "updated_local": "2026-12-30T09:02:14+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
+      "section": "SIGURANȚĂ",
+      "headline": "Slătioara: șofer testat cu 1,53 mg/l alcool, după un accident cu o persoană rănită",
+      "dek": "Potrivit Poliției, bărbatul a plecat de la locul accidentului de pe DJ 676 și a fost găsit pe un câmp din apropiere.",
+      "paragraphs": [
+        "Două mașini s-au ciocnit luni, 28 decembrie, în jurul orei 10:00, pe DJ 676, la Slătioara. O pasageră a fost rănită și transportată la spital, potrivit Poliției Vâlcea.",
+        "Din primele verificări ale polițiștilor din Horezu, unul dintre șoferi ar fi făcut o depășire neregulamentară și ar fi lovit cealaltă mașină. El a plecat de la locul accidentului fără încuviințarea poliției și a fost găsit ulterior pe un câmp din apropiere.",
+        "Testul cu etilotestul a indicat 1,53 mg/l alcool pur în aerul expirat. Șoferul a fost dus la o unitate medicală pentru recoltarea de probe biologice. Celălalt conducător auto a avut rezultat negativ la testare.",
+        "Polițiștii continuă cercetările pentru a stabili împrejurările accidentului."
+      ],
+      "sources": [
+        {
+          "name": "Inspectoratul de Poliție Județean Vâlcea, știre despre accidentul din 28 decembrie 2026",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/accident-rutier-pe-dj-676-in-localitatea-slatioara",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000157,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/slatioara-accident-dj-676-sofer-plecat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T09:02:14+02:00",
+      "image_cautat": "2026-12-30"
+    },
     {
       "id": "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
       "section": "BANI PUBLICI",
@@ -470,9 +499,9 @@
       "priority": 2000145,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/baile-olanesti-accident-atv-drum-forestier-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T09:10:17+02:00",
       "image_caption": "Foto de context: Băile Olănești, 2014; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
@@ -6205,6 +6234,7 @@
     }
   ],
   "current_story_ids": [
+    "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
     "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
@@ -6215,10 +6245,10 @@
     "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
     "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
-    "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
-    "baile-olanesti-accident-atv-drum-forestier-decembrie-2026"
+    "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026"
   ],
   "archive_story_ids": [
+    "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
     "ramnicu-valcea-autorizatii-construire-decembrie-2026",
     "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
