@@ -1,5 +1,6 @@
 """Teste pentru scripts/social.py (fără rețea)."""
 import json
+import shutil
 import sys
 import tempfile
 import unittest
@@ -150,6 +151,37 @@ class TestSocial(unittest.TestCase):
         postate = json.loads((self.stare / 'postate.json').read_text())
         self.assertEqual(postate['a2']['facebook'], 'P1_99')
         self.assertNotIn('instagram', postate['a2'])
+
+    def test_ilustratia_primeste_eticheta_ai_iar_fotografia_nu(self):
+        for reusita in (True, False):
+            for tip in ('ilustratie', 'context'):
+                shutil.rmtree(self.stare / 'carduri', ignore_errors=True)
+                (self.stare / 'postate.json').unlink(missing_ok=True)
+                self.scrie(articol('a1'))
+                (self.stare / 'carduri').mkdir(parents=True)
+                (self.stare / 'carduri/a1.json').write_text(json.dumps({'tip': tip, 'credit': 'c'}), encoding='utf-8')
+                etichete = []
+
+                def fals(metoda, cale, token, **p):
+                    if cale == 'me/accounts':
+                        raise RuntimeError('token de pagină')
+                    if cale == 'me':
+                        return {'id': 'P1', 'name': 'Vâlcea Clar'}
+                    if cale == 'P1/photos':
+                        return {'id': '9', 'post_id': 'P1_9'}
+                    if cale == 'P1_9' and metoda == 'POST':
+                        etichete.append((p['is_ai_generated'], p['_baza']))
+                        if not reusita:
+                            raise RuntimeError('Graph 400')
+                        return {'success': True}
+                    return {'id': 'x'}
+
+                with mock.patch.object(social, 'graph', fals), mock.patch.object(social, 'pagina_live', return_value=True):
+                    social.posteaza(self.stare, 'tok', 'o/r')
+                e = json.loads((self.stare / 'postate.json').read_text())['a1']
+                self.assertEqual(e['facebook'], 'P1_9')  # o etichetă nereușită nu repetă postarea
+                self.assertNotIn('eroare', e)
+                self.assertEqual(etichete, [('true', social.GRAPH_ETICHETA)] if tip == 'ilustratie' else [])
 
     def test_posteaza_fb_si_ig(self):
         self.scrie(articol('a1'))

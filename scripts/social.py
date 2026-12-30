@@ -37,6 +37,7 @@ PAUZA = ROOT / 'sync' / 'pauza'
 # Reels; statisticile din decembrie 2026 au arătat 0 vizualizări la postările foto).
 RETELE = ROOT / 'editorial' / 'retele.json'
 GRAPH = 'https://graph.facebook.com/v26.0'
+GRAPH_ETICHETA = 'https://graph.facebook.com/v27.0'  # prima versiune care schimbă eticheta AI după publicare
 USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
 MAX_PE_RULARE = 3
 MAX_VECHIME_ORE = 72
@@ -64,13 +65,14 @@ def citeste_json(path: Path, implicit):
 # ---------------------------------------------------------------- Graph API
 
 def graph(metoda: str, cale: str, token: str, **parametri) -> dict:
+    baza = parametri.pop('_baza', None) or GRAPH
     parametri['access_token'] = token
     date = urllib.parse.urlencode(parametri).encode()
     if metoda in ('GET', 'DELETE'):
-        req = urllib.request.Request(f'{GRAPH}/{cale}?{date.decode()}', method=metoda,
+        req = urllib.request.Request(f'{baza}/{cale}?{date.decode()}', method=metoda,
                                      headers={'User-Agent': USER_AGENT})
     else:
-        req = urllib.request.Request(f'{GRAPH}/{cale}', data=date, method='POST', headers={'User-Agent': USER_AGENT})
+        req = urllib.request.Request(f'{baza}/{cale}', data=date, method='POST', headers={'User-Agent': USER_AGENT})
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
             return json.loads(resp.read().decode())
@@ -154,9 +156,20 @@ def posteaza_facebook(pagina_id: str, token: str, art: dict, imagine_url: str | 
     return postare
 
 
-def posteaza_instagram(ig_id: str, token: str, art: dict, imagine_url: str, asteapta=time.sleep) -> str:
+def eticheta_ai(postare: str, token: str) -> str:
+    """Eticheta AI oficială a Meta pe o postare de Facebook. O nereușită nu oprește și nu repetă postarea."""
+    try:
+        r = graph('POST', postare, token, is_ai_generated='true', _baza=GRAPH_ETICHETA)
+    except (RuntimeError, OSError) as err:
+        return f'EȘUAT ({err})'
+    return 'pusă' if r.get('success') is True else 'EȘUAT (fără confirmare)'
+
+
+def posteaza_instagram(ig_id: str, token: str, art: dict, imagine_url: str, asteapta=time.sleep,
+                       ai: bool = False) -> str:
     legenda = f'{art["instagram"]}{_credit(art)}\n\nArticolul complet pe valceaclar.ro (link în bio).'
-    container = graph('POST', f'{ig_id}/media', token, image_url=imagine_url, caption=legenda)['id']
+    container = graph('POST', f'{ig_id}/media', token, image_url=imagine_url, caption=legenda,
+                      **({'is_ai_generated': 'true'} if ai else {}))['id']
     for _ in range(12):
         stare = graph('GET', container, token, fields='status_code').get('status_code')
         if stare == 'FINISHED':
@@ -254,14 +267,18 @@ def posteaza(stare: Path, token: str, repo: str) -> int:
         try:
             baza = f'https://raw.githubusercontent.com/{repo}/redactie-stare/carduri/{art["id"]}'
             meta = citeste_json(stare / 'carduri' / f'{art["id"]}.json', None)
+            ai = bool(meta) and meta.get('tip') == 'ilustratie'
             if meta is not None:
                 art['credit_foto'] = meta.get('credit', '')
             if not evidenta.get('facebook') and art.get('facebook'):
                 evidenta['facebook'] = posteaza_facebook(pagina['id'], token, art, f'{baza}-fb.jpg' if meta else None)
                 print(f'Facebook: {art["headline"]}')
+                if ai:
+                    evidenta['eticheta_ai'] = eticheta_ai(evidenta['facebook'], token)
+                    print(f'Eticheta AI: {evidenta["eticheta_ai"]}')
             if ig_id and instagram_foto() and not evidenta.get('instagram') and art.get('instagram'):
                 imagine = f'{baza}-ig.jpg' if meta else f'{baza}.jpg'
-                evidenta['instagram'] = posteaza_instagram(ig_id, token, art, imagine)
+                evidenta['instagram'] = posteaza_instagram(ig_id, token, art, imagine, ai=ai)
                 print(f'Instagram: {art["headline"]}')
             evidenta.pop('eroare', None)
         except Exception as err:
