@@ -1,9 +1,89 @@
 {
-  "updated_local": "2026-12-30T15:59:30+02:00",
+  "updated_local": "2026-12-30T16:00:52+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Râmnicu Vâlcea: bugetul Centrului Cultural Municipal crește cu 2,76 milioane de lei de la stat",
+      "dek": "Consiliul Local a rectificat pe 22 decembrie bugetul Centrului Cultural Municipal pe 2026, care ajunge la 16.028.150 de lei.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie rectificarea bugetului Centrului Cultural Municipal pe 2026. Bugetul crește cu 2.763.720 de lei, bani repartizați de la bugetul de stat pentru instituții publice de spectacole și concerte, potrivit Hotărârii 513. Hotărârea a trecut cu 23 de voturi „pentru”, niciunul „împotrivă” și nicio abținere.",
+        "Din suma suplimentară, 1.900.000 de lei merg la cheltuieli de personal, iar 863.720 de lei la bunuri și servicii. Banii vin conform Hotărârii Guvernului nr. 1065/2026.",
+        "Bugetul inițial al instituției, aprobat prin Hotărârea 124/2026, era de 8.402.000 de lei. După rectificări anterioare ajunsese la 13.264.430 de lei, iar acum are 16.028.150 de lei.",
+        "Veniturile includ 7.500.000 de lei subvenții de la bugetul local, 600.000 de lei venituri proprii și 29.150 de lei donații și sponsorizări. Fondurile de la stat însumează 7.899.000 de lei, în trei tranșe: 3.245.480, 1.889.800 și 2.763.720 de lei.",
+        "La cheltuieli, 12.333.200 de lei sunt pentru personal și 3.707.270 de lei pentru bunuri și servicii. Mai sunt 30.000 de lei pentru fondul de handicap și o corecție de minus 42.320 de lei, sume recuperate în anul curent."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 513 din 22 decembrie 2026 privind rectificarea bugetului Centrului Cultural Municipal",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/5DFA91F9274F864AC2258EDD003C554D/$FILE/hotarirea%20513%20-%2022%20decembrie%202026%20-%20rectificare%20buget%20Centrul%20Cultural%20pe%20anul%202026.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000163,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T16:00:52+02:00",
+      "image_caption": "Foto de context: Palatul Copiilor, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/palatul-copiilor-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/palatul-copiilor-2026-12-30.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: costul mediu lunar la Căminul pentru Persoane Vârstnice, stabilit pe 2027",
+      "dek": "Consiliul Local a aprobat pe 22 decembrie costul mediu lunar de întreținere la cămin, pe grade de dependență, pentru anul 2027.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a aprobat, pe 22 decembrie 2026, costul mediu lunar de întreținere la Căminul pentru Persoane Vârstnice Râmnicu Vâlcea pentru anul 2027. Hotărârea nr. 496 a fost votată de toți cei 23 de consilieri în funcție, fără voturi împotrivă sau abțineri.",
+        "Costul diferă după gradul de dependență: 4.141,16 lei pentru persoanele independente, 5.515,13 lei pentru cele semidependente și 8.786,66 lei pentru cele dependente.",
+        "Sumele reprezintă costul mediu lunar de întreținere. Hotărârea nu precizează cât plătesc rezidenții sau familiile lor."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 496 din 22 decembrie 2026",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/48C337D616D2E85BC2258EDD0039C6AA/$FILE/hotarirea%20496%20-%2022%20decembrie%202026%20-%20aprobare%20cost%20mediu%20lunar%20pentru%20Camin%20pe%20anul%202027.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000162,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T16:00:52+02:00",
+      "image_caption": "Foto de context: Parcul Mircea cel Bătrân, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/parc-mircea-craciun-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/parc-mircea-craciun-2026-12-30.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
       "section": "MOBILITATE",
@@ -414,9 +494,9 @@
       "priority": 2000151,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T11:59:50+02:00",
       "image_caption": "Foto de context: Bărbătești, văzut din dronă, 2023; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Imagine%20din%20drona%20a%20satului%20Barbatesti.jpg?width=1920",
@@ -472,9 +552,9 @@
       "priority": 2000150,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T11:21:56+02:00",
       "image_caption": "Ceremonia de la Horezu, marți, 29 decembrie, la care au participat Ilie Bolojan și Ludovic Orban",
       "image_origin_url": "editorial/foto/horezu-comemorare-duca-2026-12-29.jpg",
@@ -6404,6 +6484,8 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
+    "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
     "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
     "babeni-accident-dn64-pieton-decedat-decembrie-2026",
     "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026",
@@ -6413,11 +6495,11 @@
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
     "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
     "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
-    "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
-    "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
-    "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026"
+    "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026"
   ],
   "archive_story_ids": [
+    "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
+    "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
     "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
     "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
