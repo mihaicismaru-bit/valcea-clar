@@ -262,7 +262,7 @@ def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, l
 
 def reel_instagram(ig_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
     # videoclipul din articol (câmpul `video`) e public pe site: a doua cale, dacă încărcarea directă e refuzată
-    adresa = f'https://valceaclar.ro/video/{art["id"]}.mp4' if (PREGATITE / f'{art["id"]}.mp4').is_file() else ''
+    adresa = art.get('video_url') or (f'https://valceaclar.ro/video/{art["id"]}.mp4' if (PREGATITE / f'{art["id"]}.mp4').is_file() else '')
     return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi, adresa=adresa)
 
 
@@ -362,7 +362,8 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
     pagina = ig_id = None
     for art in lista:
         e = evidenta.setdefault(art['id'], {})
-        if not social.pagina_live(art['url']):
+        retele = art.get('retele', ['facebook', 'instagram', 'tiktok'])  # clip fără articol: poate merge doar pe unele
+        if art['url'] and not social.pagina_live(art['url']):
             print(f'Încă nu e pe site: {art["url"]}')
             continue
         try:
@@ -382,23 +383,25 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         e['incercari'] = e.get('incercari', 0) + 1
         credit = meta.get('credit', '')
         try:
-            if not e.get('facebook'):
+            if 'facebook' in retele and not e.get('facebook'):
                 e['facebook'] = reel_facebook(pagina['id'], token, video, art, credit)
                 print(f'Reel Facebook: {art["headline"]}')
-            if ig_id and not e.get('instagram'):
+            if 'instagram' in retele and ig_id and not e.get('instagram'):
                 e['instagram'] = reel_instagram(ig_id, token, video, art, credit)
                 print(f'Reel Instagram: {art["headline"]}')
-            e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+            # clipurile de mână nu ocupă locurile știrilor din ziua respectivă
+            e['publicat_manual' if 'retele' in art else 'publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
             if meta.get('amprenta'):
                 e['foto'] = meta['amprenta']
             e.pop('eroare', None)
         except Exception as err:
             e['eroare'] = str(err)[:200]
             print(f'Eroare la {art["id"]}: {e["eroare"]}')
-        if cfg.get('tiktok'):  # separat de Meta: o eroare dintr-o parte nu o oprește pe cealaltă
-            text = legenda_tiktok(art, credit)
+        if cfg.get('tiktok') and 'tiktok' in retele:  # separat de Meta: o eroare dintr-o parte nu o oprește pe cealaltă
+            text = art.get('tiktok') or legenda_tiktok(art, credit)
+            la = datetime.fromisoformat(art['tiktok_la']) if art.get('tiktok_la') else None
             buffer.publica(os.environ.get('BUFFER_API_KEY', ''), facut[0], text, e, lambda: cale_ev.write_text(
-                json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'), ai=bool(re.search(r'\bAI\b', text)))
+                json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'), la=la, ai=bool(re.search(r'\bAI\b', text)))
         break  # un singur Reel pe rulare
     cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return 0
