@@ -2,6 +2,385 @@
  "nota": "`centru` (0 = stânga, 1 = dreapta) spune unde e subiectul unei poze orizontale: cu el, Reelul o decupează pe tot ecranul; fără el, poza rămâne întreagă. Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică. \"pana_la\" (LL-ZZ) scoate poza de tot după acea zi, până în decembrie: pozele cu luminile de sărbători. \"tema\": true = poză de subiect (pompieri, poliție, apă), folosită când nu există una cu locul exact. \"rezerva_oras\": true = instituție din Râmnicu Vâlcea: când toate pozele ei au apărut în ultimele 7 zile, știrea primește o poză din oraș. O poză nu se repetă 7 zile cât timp există alta potrivită; pune mai multe poze cu aceleași \"cuvinte\" ca să se alterneze.",
  "fotografii": [
   {
+   "id": "primaria-rmv-craciun",
+   "centru": 0.47,
+   "fisier": "editorial/foto/primaria-rmv-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Primăria Râmnicu Vâlcea",
+   "cuvinte": [
+    "primăria râmnicu vâlcea",
+    "primăriei râmnicu vâlcea",
+    "primăria municipiului râmnicu vâlcea",
+    "primăriei municipiului râmnicu vâlcea",
+    "primăria râmnicu",
+    "primăriei râmnicu",
+    "consiliul local râmnicu vâlcea",
+    "consiliului local râmnicu vâlcea",
+    "primarul municipiului râmnicu vâlcea",
+    "primarul râmnicului"
+   ],
+   "rezerva_oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "prefectura-valcea-iarna",
+   "centru": 0.62,
+   "fisier": "editorial/foto/prefectura-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Prefectura Vâlcea",
+   "cuvinte": [
+    "prefectura vâlcea",
+    "prefecturii vâlcea",
+    "instituția prefectului",
+    "instituției prefectului",
+    "prefectul județului vâlcea",
+    "prefectul vâlcii"
+   ],
+   "rezerva_oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "palatul-de-justitie-craciun",
+   "centru": 0.5,
+   "fisier": "editorial/foto/palatul-de-justitie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Palatul de Justiție, Tribunalul Vâlcea",
+   "cuvinte": [
+    "tribunalul vâlcea",
+    "tribunalului vâlcea",
+    "palatul de justiție",
+    "judecătoria ",
+    "judecătoriei ",
+    "judecătoria râmnicu vâlcea",
+    "judecătoriei râmnicu vâlcea"
+   ],
+   "rezerva_oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "cas-valcea",
+   "centru": 0.46,
+   "fisier": "editorial/foto/cas-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Casa de Asigurări de Sănătate Vâlcea",
+   "cuvinte": [
+    "cas vâlcea",
+    "casa de asigurări de sănătate vâlcea",
+    "casei de asigurări de sănătate vâlcea",
+    "casa județeană de asigurări de sănătate vâlcea",
+    "casei județene de asigurări de sănătate vâlcea"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "ocpi-valcea",
+   "centru": 0.75,
+   "fisier": "editorial/foto/ocpi-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Oficiul de Cadastru și Publicitate Imobiliară Vâlcea",
+   "cuvinte": [
+    "ocpi vâlcea",
+    "oficiul de cadastru și publicitate imobiliară vâlcea",
+    "oficiului de cadastru și publicitate imobiliară vâlcea"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "finantele-publice-valcea",
+   "centru": 0.47,
+   "fisier": "editorial/foto/finantele-publice-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Finanțele Publice Vâlcea",
+   "cuvinte": [
+    "finanțele publice vâlcea",
+    "finanțelor publice vâlcea",
+    "ajfp vâlcea",
+    "anaf vâlcea",
+    "fiscul vâlcean",
+    "fiscului vâlcean"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "asistenta-sociala-rmv",
+   "centru": 0.5,
+   "fisier": "editorial/foto/directia-asistenta-sociala-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Direcția de Asistență Socială Râmnicu Vâlcea",
+   "cuvinte": [
+    "direcția de asistență socială râmnicu",
+    "direcția de asistență socială din râmnicu",
+    "direcția de asistență socială a municipiului râmnicu",
+    "direcției de asistență socială râmnicu",
+    "direcției de asistență socială din râmnicu",
+    "direcției de asistență socială a municipiului râmnicu"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "spitalul-vechi-rmv",
+   "centru": 0.59,
+   "fisier": "editorial/foto/spitalul-vechi-rmv-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Clădirea vechiului spital din Râmnicu Vâlcea",
+   "cuvinte": [
+    "spitalul vechi din râmnicu",
+    "spitalului vechi din râmnicu",
+    "vechiul spital din râmnicu",
+    "vechiului spital din râmnicu"
+   ]
+  },
+  {
+   "id": "colegiul-lahovari",
+   "centru": 0.42,
+   "fisier": "editorial/foto/colegiul-lahovari-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Colegiul Național „Alexandru Lahovari”, Râmnicu Vâlcea",
+   "cuvinte": [
+    "alexandru lahovari",
+    "colegiul lahovari",
+    "colegiului lahovari",
+    "colegiul național lahovari",
+    "sala lahovari"
+   ]
+  },
+  {
+   "id": "scoala-take-ionescu",
+   "centru": 0.55,
+   "fisier": "editorial/foto/scoala-take-ionescu-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Școala „Take Ionescu”, Râmnicu Vâlcea",
+   "cuvinte": [
+    "școala take ionescu",
+    "școlii take ionescu",
+    "școala „take ionescu",
+    "școlii „take ionescu",
+    "școala gimnazială take ionescu",
+    "școala gimnazială „take ionescu",
+    "școlii gimnaziale take ionescu",
+    "școlii gimnaziale „take ionescu"
+   ]
+  },
+  {
+   "id": "muzeul-de-istorie",
+   "centru": 0.41,
+   "fisier": "editorial/foto/muzeul-de-istorie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Muzeul de Istorie, Râmnicu Vâlcea",
+   "cuvinte": [
+    "muzeul județean",
+    "muzeului județean",
+    "muzeul de istorie din râmnicu",
+    "muzeului de istorie din râmnicu",
+    "muzeul de istorie vâlcea",
+    "muzeului de istorie vâlcea"
+   ]
+  },
+  {
+   "id": "centrul-cultural-valcea",
+   "centru": 0.49,
+   "fisier": "editorial/foto/centrul-cultural-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Centrul Cultural Vâlcea",
+   "cuvinte": [
+    "centrul cultural vâlcea",
+    "centrului cultural vâlcea",
+    "centrul cultural „vâlcea",
+    "centrul cultural județean vâlcea",
+    "centrului cultural județean vâlcea"
+   ]
+  },
+  {
+   "id": "palatul-copiilor",
+   "centru": 0.38,
+   "fisier": "editorial/foto/palatul-copiilor-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Palatul Copiilor, Râmnicu Vâlcea",
+   "cuvinte": [
+    "palatul copiilor",
+    "palatului copiilor"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "parc-mircea-statuie",
+   "centru": 0.56,
+   "fisier": "editorial/foto/parc-mircea-statuie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcul Mircea cel Bătrân, Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcul mircea cel bătrân",
+    "parcului mircea cel bătrân"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "parc-mircea-craciun",
+   "centru": 0.45,
+   "fisier": "editorial/foto/parc-mircea-craciun-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcul Mircea cel Bătrân, Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcul mircea cel bătrân",
+    "parcului mircea cel bătrân"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "parcare-subterana-centru",
+   "centru": 0.66,
+   "fisier": "editorial/foto/parcare-subterana-centru-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcarea subterană din centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcarea subterană",
+    "parcării subterane"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "parcare-cu-plata-primarie",
+   "centru": 0.5,
+   "fisier": "editorial/foto/parcare-cu-plata-primarie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcare cu plată lângă Primăria Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcare",
+    "parcări",
+    "parcăril",
+    "locuri de parcat"
+   ],
+   "tema": true
+  },
+  {
+   "id": "raz-tower-iarna",
+   "centru": 0.78,
+   "fisier": "editorial/foto/raz-tower-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Raz Tower, Râmnicu Vâlcea",
+   "cuvinte": [
+    "raz tower"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "trotuar-bulevard-iarna",
+   "centru": 0.32,
+   "fisier": "editorial/foto/trotuar-bulevard-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Bulevard în centrul Râmnicu Vâlcea, iarna",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "scuar-platani-centru",
+   "centru": 0.45,
+   "fisier": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Platanii din centrul Râmnicu Vâlcea, la sfârșit de decembrie",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
    "id": "pasaj-dinu-sararu",
    "centru": 0.72,
    "fisier": "editorial/foto/pasaj-dinu-sararu-2026-12.jpg",
@@ -2042,6 +2421,61 @@
     "etilotest"
    ],
    "tema": true
+  },
+  {
+   "id": "piata-centrala-exterior",
+   "centru": 0.6,
+   "fisier": "editorial/foto/piata-centrala-exterior-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Piața Centrală din Râmnicu Vâlcea",
+   "cuvinte": [
+    "piața centrală din râmnicu",
+    "piața centrală râmnicu",
+    "piața centrală a râmnicului",
+    "piața centrală din municipiu",
+    "piața centrală a municipiului",
+    "pieței centrale din râmnicu",
+    "pieței centrale râmnicu",
+    "pieței centrale a râmnicului",
+    "pieței centrale din municipiu",
+    "pieței centrale a municipiului"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "piata-centrala-cosuri",
+   "centru": 0.48,
+   "fisier": "editorial/foto/piata-centrala-cosuri-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "La Piața Centrală din Râmnicu Vâlcea",
+   "cuvinte": [
+    "piața centrală din râmnicu",
+    "piața centrală râmnicu",
+    "piața centrală a râmnicului",
+    "piața centrală din municipiu",
+    "piața centrală a municipiului",
+    "pieței centrale din râmnicu",
+    "pieței centrale râmnicu",
+    "pieței centrale a râmnicului",
+    "pieței centrale din municipiu",
+    "pieței centrale a municipiului"
+   ],
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
   }
  ]
 }
