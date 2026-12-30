@@ -9,6 +9,8 @@ import re
 from datetime import timedelta
 from urllib.parse import quote
 
+from scrie_ne import sau_pe_whatsapp
+
 RUTA = '/unde-iesim/schi/'
 DATE = '/date/schi.json'
 CORECTURI = 'redactie@valceaclar.ro'
@@ -68,7 +70,7 @@ def pagina(corp, statiuni, u, file_locale, titlu, date, id_=''):
         '<a href="https://www.meteoromania.ro/" rel="noopener">Administrația Națională de Meteorologie</a>. Prognoza e de la '
         '<a href="https://api.met.no/" rel="noopener">MET Norway</a> (licența CC BY 4.0). Drumurile vin de la '
         '<a href="https://dispecerat.andnet.ro/" rel="noopener">dispeceratul CNAIR</a>.</p>'
-        f'<p>Ai văzut altceva pe pârtie? Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul de schi")}">{CORECTURI}</a>.</p></aside>'
+        f'<p>Ai văzut altceva pe pârtie? Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul de schi")}">{CORECTURI}</a>{sau_pe_whatsapp("De pe pârtie: ")}.</p></aside>'
         f'<script type="application/json" class="schi-config">{config}</script>'
         f'<script src="{u("/assets/schi.js")}" defer></script></div>'
     )

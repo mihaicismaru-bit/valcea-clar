@@ -39,6 +39,7 @@ on:
       - 'content/schi.js'
       - 'content/schi.json'
       - 'scripts/ghid_schi.py'
+      - 'scripts/scrie_ne.py'
       - 'content/vendor/**'
       - 'scripts/ghid_restaurante.py'
       - 'scripts/prospetime.py'

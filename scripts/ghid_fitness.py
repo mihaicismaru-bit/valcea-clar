@@ -12,6 +12,7 @@ from ghid_restaurante import (
     CORECTURI, OSM, adresa, corectura, distanta, ferestre, h, harta, json_ld, pastile, program_citibil,
     telefon_citibil, zi)
 from prospetime import proaspat
+from scrie_ne import sau_pe_whatsapp
 
 RUTA = '/unde-iesim/fitness/'
 RUTA_PRETURI = RUTA + 'preturi/'
@@ -160,7 +161,7 @@ def pagina_lista(sali, u, file_locale, baza='https://valceaclar.ro'):
         '<div class="ghid-gol" hidden><p>Nicio sală nu se potrivește.</p><button type="button" class="ghid-sterge">Șterge filtrele</button></div>'
         '<button type="button" class="ghid-inca" hidden></button>'
         '<aside class="ghid-despre"><h2>Lipsește o sală sau e ceva greșit?</h2>'
-        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul sălilor de fitness")}">{CORECTURI}</a>. '
+        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul sălilor de fitness")}">{CORECTURI}</a>{sau_pe_whatsapp("Ghidul sălilor: ")}. '
         'Apariția în ghid e gratuită, iar locul în listă nu se cumpără: apar întâi sălile cu datele complete, apoi studiourile și restul, alfabetic.</p>'
         '<p>Prețurile și programul vin de la săli: de pe site sau de pe Instagram. Unde nu apar, sala nu le-a publicat. '
         'Le căutăm din nou la sursă în fiecare săptămână, iar ce nu mai regăsim în 45 de zile dispare. „Deschis acum” '
@@ -330,6 +331,6 @@ def pagina_sala(sala, u, url, sali=()):
         + (f'<p><a href="{u(RUTA_PRETURI)}">Compară cu prețurile altor săli</a></p>' if (sala.get('preturi') or {}).get('luna') else '')
         + pagini + bloc_apropiere(sala, sali, u) +
         f'<p class="ghid-mic">{provenienta(sala)}E sala ta sau ai găsit o greșeală? '
-        f'<a href="{h(corectura(sala, url))}">Trimite corectura</a>, e gratuit.</p>'
+        f'<a href="{h(corectura(sala, url))}">Trimite corectura</a>{sau_pe_whatsapp(sala["nume"] + " " + url + chr(10) + "Corectură: ", "scrie-ne pe WhatsApp")}, e gratuit.</p>'
         + date_structurate(sala, url)
         + (f'<script src="{u("/assets/sali.js")}" defer></script>' if date_program(sala) else '') + '</div>')

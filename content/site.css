@@ -1213,3 +1213,18 @@ body.theme-editorial-2026{
 .art-grafic b{display:block;height:100%;background:var(--accent)}
 .art-grafic [role=cell]{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
 .art-grafic figcaption{margin-top:14px;font-size:13px;line-height:1.45;color:var(--muted)}
+
+/* Contactul pe WhatsApp: butoane conturate, ca să nu concureze cu acțiunea principală a fiecărui bloc */
+.buton-contur{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 18px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--accent);font:700 15px/1.2 var(--ui);text-decoration:none}
+.buton-contur:hover{background:var(--accent);color:#fff}
+.wa-simbol{flex:none;width:18px;height:18px;margin-right:8px;fill:currentColor}
+.scrie-ne{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;margin:24px 0 0;padding:18px 0 4px;border-top:1px solid var(--line)}
+.scrie-ne p{margin:0;color:var(--muted);font:400 15px/1.45 var(--ui)}
+.scrie-ne strong{display:block;color:var(--ink);font:700 19px/1.25 var(--display)}
+.scrie-ne .buton-contur{flex:none}
+.scrie-ne-cai{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 12px}
+.scrie-ne-date{color:var(--muted);font:400 15px/1.6 var(--ui)}
+@media(max-width:620px){
+  .scrie-ne{align-items:stretch;flex-direction:column}
+  .scrie-ne-cai{flex-direction:column}
+}
