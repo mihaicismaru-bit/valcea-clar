@@ -23,8 +23,8 @@ CONFIDENTIALITATE = [
     'verificăm informația, să îți răspundem și, dacă se confirmă, să scriem știrea. Nu îți publicăm numele sau numărul fără acordul '
     'tău. Mesajele trec prin Meta, care operează WhatsApp după propriile reguli, și sunt păstrate la furnizorii noștri tehnici, '
     'Cloudflare și GitHub, într-un spațiu care nu e public. Le citește și un sistem de inteligență artificială al companiei '
-    'Anthropic, care ne ajută să găsim subiectele și să pregătim răspunsuri. Le păstrăm cât e nevoie pentru verificare și pentru '
-    f'articol. Poți cere ștergerea lor pe WhatsApp sau la {EMAIL}.']
+    'Anthropic, care ne ajută să găsim subiectele și să pregătim răspunsuri. Le ștergem automat după 180 de zile. '
+    f'Poți cere ștergerea lor pe WhatsApp sau la {EMAIL}.']
 
 
 def numar():
