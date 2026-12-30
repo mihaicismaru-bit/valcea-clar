@@ -1,9 +1,39 @@
 {
-  "updated_local": "2026-12-29T19:59:16+02:00",
+  "updated_local": "2026-12-30T08:48:18+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "România dă 300 de milioane de lei pentru arme americane destinate Ucrainei, prin NATO",
+      "dek": "Guvernul a aprobat contribuția luni, 28 decembrie. Potrivit comunicatului oficial, banii nu intră în bugetul Ucrainei și nu cresc cheltuielile bugetare.",
+      "paragraphs": [
+        "România contribuie cu 300 de milioane de lei la mecanismul prin care aliații NATO cumpără arme și muniții din Statele Unite pentru Ucraina. Guvernul a aprobat hotărârea luni, 28 decembrie, într-o ședință extraordinară.",
+        "Mecanismul se numește PURL și este coordonat de NATO. Prin el, aliații europeni, Canada și statele partenere plătesc sisteme de armament și muniții pe care, potrivit Guvernului, doar SUA le pot furniza.",
+        "Guvernul spune că suma „nu crește cheltuielile bugetare, nu afectează deficitul și nu redirecționează bani de la alte domenii esențiale”. Contribuția este recunoscută de NATO în contul cheltuielilor de apărare ale României pe 2026.",
+        "România a mai contribuit la acest mecanism în 2025, cu 50 de milioane de euro. Până acum au contribuit 28 de state aliate, potrivit Guvernului.",
+        "În aceeași ședință, Guvernul a alocat 150 de milioane de lei pentru plata parțială a contribuției României la Facilitatea Europeană pentru Pace. Tot atunci, municipiul Râmnicu Vâlcea a primit 10 milioane de lei pentru căldură."
+      ],
+      "sources": [
+        {
+          "name": "Guvernul României — actele normative adoptate în ședința extraordinară din 28 decembrie",
+          "url": "https://gov.ro/ro/guvernul/sedinte-guvern/informatie-de-presa-privind-actele-normative-adoptate-in-cadrul-edintei-extraordinare-a-guvernului-romaniei-din-28-decembrie-2026",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "image_cautat": "2026-12-30",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000156,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T08:48:18+02:00"
+    },
     {
       "id": "valcea-articole-pirotehnice-revelion-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -563,9 +593,9 @@
       "priority": 2000144,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-autorizatii-construire-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-28T16:17:23+02:00",
       "image_caption": "Primăria Râmnicu Vâlcea, care a emis autorizațiile. Imagine din august 2026",
       "image_origin_url": "editorial/foto/primaria-rmv-2026-08.jpg",
@@ -6175,6 +6205,7 @@
     }
   ],
   "current_story_ids": [
+    "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
     "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
     "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
@@ -6185,10 +6216,10 @@
     "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
     "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
-    "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
-    "ramnicu-valcea-autorizatii-construire-decembrie-2026"
+    "baile-olanesti-accident-atv-drum-forestier-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-autorizatii-construire-decembrie-2026",
     "calimanesti-incendiu-casa-decembrie-2026",
     "ramnicu-valcea-incendiu-autoturism-strada-frunzisului-decembrie-2026",
     "ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026",
