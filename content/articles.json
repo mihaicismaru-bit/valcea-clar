@@ -1,9 +1,157 @@
 {
-  "updated_local": "2026-12-30T16:00:52+02:00",
+  "updated_local": "2026-12-30T19:05:57+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-buget-2027-handicap-grav-asistenti-personali",
+      "section": "BANI PUBLICI",
+      "headline": "353,8 milioane de lei în 2027 pentru îngrijirea vâlcenilor cu handicap grav",
+      "dek": "Este mai mult de jumătate din banii din TVA repartizați județului prin bugetul de stat. Câți oameni sunt, cât revine pe fiecare și cu ce se compară suma.",
+      "paragraphs": [
+        "Episodul 1 din 5 al serialului „Banii Vâlcii în bugetul pe 2027”. Cea mai mare sumă din TVA repartizată județului prin bugetul de stat nu e pentru drumuri sau școli. Sunt 353,8 milioane de lei pentru îngrijirea oamenilor cu handicap grav. Asta înseamnă 54% din totalul de 654,3 milioane și aproape un milion de lei pe zi.",
+        "Banii vin din TVA, adică din ce plătim cu toții la cumpărături. Ajung la primării, care îi folosesc în două feluri. Fie angajează un asistent personal, care îl îngrijește pe om acasă. Fie îi plătesc omului o indemnizație lunară egală cu salariul net al asistentului: 2.574 de lei în prima jumătate a anului 2026, potrivit Ministerului Muncii. Este un drept din Legea 448/2006, iar banii au această destinație prin lege.",
+        "Cât de mare e suma? Este de 7,6 ori cât cheltuielile materiale ale școlilor din județ și de aproape 16 ori cât banii pentru drumurile județene și comunale. Este de 23 de ori cât transportul elevilor și de 107 ori cât lista de lucrări trecute cu nume în buget pentru Vâlcea.",
+        "Alte două repere. Alocațiile tuturor celor 53.552 de copii din județ au costat 110,3 milioane de lei în prima jumătate a anului 2026, deci cam 220 de milioane pe an. Iar pentru toată autostrada Sibiu–Pitești, bugetul pe 2027 prevede plăți de 2,55 miliarde de lei, de șapte ori mai mult.",
+        "Câți oameni sunt în spatele sumei? La 31 martie 2026, în Vâlcea trăiau acasă, nu în centre, 12.576 de oameni cu handicap grav, dintre care 1.024 de copii, arată statistica autorității naționale pentru persoanele cu dizabilități. Aproximativ 1.040 dintre adulți au handicap vizual și primesc indemnizația de la Ministerul Muncii, din alți bani. Rămân în jur de 11.500 de oameni.",
+        "Cât revine pe om? Împărțită la cei 11.500, suma înseamnă cam 30.700 de lei pe an, adică în jur de 2.550 de lei pe lună. Este o medie calculată de noi, nu suma primită de fiecare: la un asistent angajat, primăria plătește și contribuțiile. Legea bugetului prevede că primăriile adaugă și bani proprii, ca să acopere tot costul.",
+        "De ce e suma atât de mare aici? Nu pentru că un vâlcean ar primi mai mult. Împărțită la toți oamenii cu handicap grav care trăiesc acasă, suma e de 28.100 de lei pe an în Vâlcea și de 28.700 în toată țara. Diferența o face numărul lor: 12.576 în Vâlcea, față de 7.892 în Dolj și 6.368 în Gorj. Oltul are și mai mulți, 15.621. În Vâlcea erau 11.407 în martie 2021, deci numărul a crescut cu 10% în cinci ani.",
+        "Îngrijirea într-un centru costă mai mult. Pentru centrele de zi și cele rezidențiale pentru adulți cu handicap, bugetul pe 2027 prevede 50,5 milioane de lei. La 31 martie, statistica arată 483 de oameni în centre, deci în jur de 8.700 de lei pe lună de om. Acolo însă suma acoperă și cazarea, masa și personalul.",
+        "Față de legea bugetului pe 2026, suma pentru handicap grav crește cu 10,8 milioane de lei, adică 3,2%. Anexele nu arată câți vâlceni au asistent angajat și câți iau indemnizația și nici cât primește fiecare primărie. Împărțirea pe localități se face separat, după aprobarea bugetului. Episodul 2 apare pe 31 decembrie: toți banii Vâlcii din buget și pe ce se duc."
+      ],
+      "grafic": {
+        "titlu": "Unde merg banii din TVA pentru Vâlcea în 2027, în milioane de lei",
+        "dupa": 3,
+        "randuri": [
+          [
+            "Îngrijirea oamenilor cu handicap grav",
+            353.808,
+            "353,8"
+          ],
+          [
+            "Echilibrarea bugetelor locale",
+            85.26,
+            "85,3"
+          ],
+          [
+            "Centre pentru adulți cu handicap",
+            50.534,
+            "50,5"
+          ],
+          [
+            "Cheltuieli materiale ale școlilor",
+            46.371,
+            "46,4"
+          ],
+          [
+            "Protecția copilului",
+            29.658,
+            "29,7"
+          ],
+          [
+            "Drumuri județene și comunale",
+            22.431,
+            "22,4"
+          ],
+          [
+            "Transportul elevilor",
+            15.323,
+            "15,3"
+          ],
+          [
+            "Lapte, corn și fructe la școală",
+            8.189,
+            "8,2"
+          ],
+          [
+            "Lucrări trecute cu nume în buget",
+            3.3,
+            "3,3"
+          ]
+        ],
+        "nota": "Cele mai mari sume și câteva repere; nu sunt toate destinațiile. Sursa: anexele 4–7 la Legea bugetului de stat pe 2027."
+      },
+      "sources": [
+        {
+          "name": "Legea bugetului de stat pe anul 2027 nr. 246/2026, art. 4 și 6 (Ministerul Finanțelor)",
+          "url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+          "tier": "T1"
+        },
+        {
+          "name": "Senatul României — bugetul pe 2027, anexa 5: sumele din TVA pentru comune, orașe și municipii",
+          "url": "https://www.senat.ro/legis/PDF/2026/26L726AB5.PDF",
+          "tier": "T1"
+        },
+        {
+          "name": "Senatul României — bugetul pe 2027, anexa 4: sumele din TVA pentru județe",
+          "url": "https://www.senat.ro/legis/PDF/2026/26L726AB4.PDF",
+          "tier": "T1"
+        },
+        {
+          "name": "Senatul României — bugetul pe 2027, anexa 6: drumurile județene și comunale",
+          "url": "https://www.senat.ro/legis/PDF/2026/26L726AB6.PDF",
+          "tier": "T1"
+        },
+        {
+          "name": "Senatul României — bugetul pe 2027, anexa 7: echilibrarea bugetelor locale și lista de lucrări",
+          "url": "https://www.senat.ro/legis/PDF/2026/26L726AB7.PDF",
+          "tier": "T1"
+        },
+        {
+          "name": "Ministerul Transporturilor — bugetul pe 2027, plățile pentru autostrada Sibiu–Pitești",
+          "url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/Ministerul_Transporturilor_Infrastructurii.pdf",
+          "tier": "T1"
+        },
+        {
+          "name": "Legea bugetului de stat pe 2026, forma pentru promulgare (Senat)",
+          "url": "https://www.senat.ro/legis/PDF/2026/26L146FP.PDF",
+          "tier": "T1"
+        },
+        {
+          "name": "Autoritatea Națională pentru Protecția Drepturilor Persoanelor cu Dizabilități — numărul persoanelor cu handicap pe județe, 31 martie 2026 și anii anteriori",
+          "url": "https://anpd.gov.ro/web/transparenta/statistici/",
+          "tier": "T1"
+        },
+        {
+          "name": "Ministerul Muncii — raport statistic privind asistența socială, semestrul I 2026",
+          "url": "https://mmuncii.gov.ro/wp-content/uploads/2026/10/Raport_sem_I_2026.pdf.pdf",
+          "tier": "T1"
+        },
+        {
+          "name": "Legea 448/2006 privind drepturile persoanelor cu handicap",
+          "url": "https://legislatie.just.ro/Public/FormaPrintabila/00000G0DNXAPWJ74FIX33MFIJ1CSVPR4",
+          "tier": "T1"
+        }
+      ],
+      "foto": {
+        "fisier": "editorial/foto/directia-asistenta-sociala-2026-12-30.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "https://valceaclar.ro/",
+        "legenda": "Foto de context: Direcția de Asistență Socială Râmnicu Vâlcea, decembrie 2026."
+      },
+      "image": "vc-valcea-buget-2027-handicap-grav-asistenti-personali.jpg",
+      "editorial_product": "CLARIFICĂM",
+      "priority": 2000164,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-buget-2027-handicap-grav-asistenti-personali/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T19:05:57+02:00",
+      "image_caption": "Foto de context: Direcția de Asistență Socială Râmnicu Vâlcea, decembrie 2026.",
+      "image_origin_url": "editorial/foto/directia-asistenta-sociala-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/directia-asistenta-sociala-2026-12-30.jpg",
+      "image_source_url": "https://valceaclar.ro/",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-buget-2027-handicap-grav-asistenti-personali",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
       "section": "BANI PUBLICI",
@@ -454,9 +602,9 @@
       "priority": 2000152,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T17:48:18+02:00",
       "image_caption": "Foto de context: Mașină a Poliției Române, 2018; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2002.jpg?width=1920",
@@ -6484,6 +6632,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-buget-2027-handicap-grav-asistenti-personali",
     "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
     "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
     "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
@@ -6494,10 +6643,10 @@
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
     "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
-    "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
-    "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026"
+    "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
     "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
     "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
     "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
