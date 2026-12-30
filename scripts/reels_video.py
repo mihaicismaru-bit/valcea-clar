@@ -23,7 +23,7 @@ import subprocess
 import wave
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from social_vizual import (ACCENT, ALB, CERNEALA, FOTO_CONTEXT, GRI, HARTIE, SANS, SANS_BOLD, SERIF_BOLD, TAGLINE,
                            _adresa, _font, _rupe)
@@ -160,11 +160,11 @@ def _coloana(img: Image.Image, centru: float, sus: int) -> Image.Image:
 
 def _cer_de_taiat(img: Image.Image) -> int:
     """Câți pixeli de cer se pot tăia de sus, ca subiectul să stea deasupra casetei cu titlul, nu sub ea."""
-    import numpy as np
-    m = np.asarray(img.convert('L').resize((90, 160)).filter(ImageFilter.GaussianBlur(1)), dtype=float)
-    randuri = np.abs(np.diff(m, axis=1)).mean(axis=1)
-    randuri = np.convolve(randuri, np.ones(5) / 5, 'same')
-    inceput = float((randuri > 0.4 * randuri.max()).argmax()) / 160
+    mic = img.convert('L').resize((90, 160)).filter(ImageFilter.GaussianBlur(1))
+    detalii = ImageChops.difference(mic.crop((0, 0, 89, 160)), mic.crop((1, 0, 90, 160))).tobytes()
+    brut = [sum(detalii[r * 89:(r + 1) * 89]) for r in range(160)]
+    randuri = [sum(brut[max(0, r - 2):r + 3]) for r in range(160)]
+    inceput = next(r for r in range(160) if randuri[r] >= 0.4 * max(randuri)) / 160
     taiat = max(0.0, min(0.3, (inceput - 0.17) / 0.83))
     return int(max(0, min(taiat * img.height, img.height - INALTIME_DECUPAJ)))
 
