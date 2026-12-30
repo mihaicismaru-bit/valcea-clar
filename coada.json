@@ -1,27 +1,5 @@
 [
  {
-  "id": "374c992c14e5",
-  "sursa": "gazeta-valceana",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/i/pastorala-la-sarbatoarea-nasterii-domnului-2026-nasterea-domnului-risipirea-instrainarii-si-redobandirea-comuniunii-cu-dumnezeu/",
-  "text": "Pastorală la sărbătoarea Nașterii Domnului – 2026. Nașterea Domnului, risipirea înstrăinării și redobândirea comuniunii cu Dumnezeu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "374c992c14e5",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Pastorală religioasă, mesaj spiritual fără informație practică pentru cititori."
-  }
- },
- {
   "id": "ce5310ede017",
   "sursa": "vocea-valcii",
   "sursa_nume": "Vocea Vâlcii",
