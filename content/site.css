@@ -1116,6 +1116,13 @@ body.theme-editorial-2026{
 /* Decembrie 2026: drumul cititorului venit de pe Facebook (citește, trimite mai departe, revine) */
 .buton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:var(--radius);background:var(--accent);color:#fff;font:700 15px/1.2 var(--ui);text-decoration:none}
 .buton:hover{background:#6f1a26}
+.discutie{margin:32px 0 0;padding-top:16px;border-top:3px solid var(--ink)}
+.discutie h2{margin:0 0 12px;font:700 26px/1.15 var(--display)}
+.discutie ul{margin:0 0 20px;padding:0;list-style:none}
+.discutie li{padding:14px 0;border-bottom:1px solid var(--line)}
+.discutie blockquote{margin:0 0 6px;font-size:18px;line-height:1.5;overflow-wrap:anywhere}
+.discutie small,.discutie-nota{color:var(--muted);font-size:14px}
+.discutie p{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 12px}
 .urmareste{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;margin:32px 0 0;padding:20px;border-radius:var(--radius);background:var(--accent-soft)}
 .urmareste strong{font:700 21px/1.2 var(--display)}
 .urmareste p{margin:4px 0 0;font-size:15px}
