@@ -18,32 +18,7 @@
     {
      "vanzator": "iaBilet",
      "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-regal-vienez-concert-extraordinar-de-craciun-125864/",
-     "preturi": [
-      [
-       "Categoria I",
-       291.64
-      ],
-      [
-       "Categoria II",
-       238.61
-      ]
-     ],
-     "epuizat": false,
-     "comision": true
-    },
-    {
-     "vanzator": "Ticketstore",
-     "url": "https://ticketstore.ro/ro/bilete/11850/regal-vienez-concert-extraordinar-de-craciun-ramnicu-valcea",
-     "preturi": [
-      [
-       "Categoria 1",
-       288.75
-      ],
-      [
-       "Categoria 2",
-       236.25
-      ]
-     ],
+     "preturi": [],
      "epuizat": false,
      "comision": true
     }
@@ -53,10 +28,36 @@
     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-regal-vienez-concert-extraordinar-de-craciun-125864/"
    },
    "surse": [
-    "iabilet",
-    "ticketstore"
+    "iabilet"
    ],
    "id": "regal-vienez-concert-extraordinar-de-craciun-2026-12-30",
+   "verificat": "2026-12-30"
+  },
+  {
+   "titlu": "Electric Band Sibiu – Concert live la ABY Stage Bar",
+   "fel": "petrecere",
+   "start": "2026-12-31",
+   "acces": "21:00",
+   "loc": "aby-stage-bar",
+   "loc_nume": "Aby Stage Bar",
+   "adresa": "Calea lui Traian",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-electric-band-sibiu-concert-live-la-aby-stage-bar-ufSX4YnB-150593/",
+     "preturi": [],
+     "epuizat": true,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-electric-band-sibiu-concert-live-la-aby-stage-bar-ufSX4YnB-150593/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "electric-band-sibiu-concert-live-la-aby-stage-bar-2026-12-31",
    "verificat": "2026-12-30"
   },
   {
@@ -850,22 +851,11 @@
    "verificat": "2026-12-30"
   },
   {
-   "titlu": "Motanul încălțat",
-   "fel": "copii",
+   "titlu": "Motanul incaltat",
+   "fel": "teatru",
    "start": "2027-01-17T11:00",
    "loc": "cinema-geo-saizescu",
    "loc_nume": "Cinema Geo Saizescu",
-   "organizator": "Teatrul Municipal Ariel",
-   "interpreti": [
-    "Regia: Vlad Popescu"
-   ],
-   "durata": "1 h",
-   "preturi": [
-    [
-     "Întreg",
-     15
-    ]
-   ],
    "bilete": [
     {
      "vanzator": "Bilete.ro",
@@ -876,11 +866,10 @@
     }
    ],
    "sursa": {
-    "nume": "Teatrul Ariel",
-    "url": "https://www.arieltheatre.ro/evenimente/motanul-incaltat-17-ianuarie-2027"
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/4NI64MKTIZ/motanul-incaltat-17-ian-2027"
    },
    "surse": [
-    "ariel",
     "bilete"
    ],
    "id": "motanul-incaltat-2027-01-17",
@@ -1134,26 +1123,11 @@
    "verificat": "2026-12-30"
   },
   {
-   "titlu": "Take, Ianke și Cadîr",
+   "titlu": "Take, Ianke si Cadir",
    "fel": "teatru",
    "start": "2027-01-22T19:00",
    "loc": "cinema-geo-saizescu",
    "loc_nume": "Cinema Geo Saizescu",
-   "organizator": "Teatrul Municipal Ariel",
-   "interpreti": [
-    "Regia: Vlad Popescu"
-   ],
-   "durata": "2 h și 10 minute",
-   "preturi": [
-    [
-     "Întreg",
-     40
-    ],
-    [
-     "Elevi, studenți și pensionari",
-     20
-    ]
-   ],
    "bilete": [
     {
      "vanzator": "Bilete.ro",
@@ -1164,11 +1138,10 @@
     }
    ],
    "sursa": {
-    "nume": "Teatrul Ariel",
-    "url": "https://www.arieltheatre.ro/evenimente/take-ianke-si-cadir-22-ianuarie-2027"
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/M4ZDGM5A7V/take-ianke-si-cadir-22-ian-2027"
    },
    "surse": [
-    "ariel",
     "bilete"
    ],
    "id": "take-ianke-si-cadir-2027-01-22",
@@ -2159,156 +2132,14 @@
   "aby-stage-bar": "2026-12-30"
  },
  "cinema": {
-  "la": "2026-12-30T14:04+02:00",
+  "la": "2026-12-30T19:54+02:00",
   "zile": [
    {
     "zi": "2026-12-30",
     "filme": [
      {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T14:00",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798170?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8535s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T14:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798185?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T17:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798188?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T19:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798183?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T22:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798182?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8392s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T15:40",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798166?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7879s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T16:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798191?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T18:15",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798175?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T19:10",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798173?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T21:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798174?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T22:15",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798172?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7797d2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T16:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798176?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T17:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798184?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8394s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T16:20",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798164?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T19:00",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772481?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "8105s2r",
       "seanse": [
-       {
-        "start": "2026-12-30T16:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798180?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2026-12-30T19:50",
         "format": "2D",
@@ -2333,6 +2164,25 @@
       ]
      },
      {
+      "film": "7879s2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T21:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798174?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T22:15",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798172?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
       "film": "8346s2r",
       "seanse": [
        {
@@ -2340,6 +2190,18 @@
         "format": "2D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/798178?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8535s2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T22:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798182?lang=ro",
         "epuizat": false
        }
       ]
@@ -3999,17 +3861,6 @@
      "comedie"
     ]
    },
-   "7797d2r": {
-    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
-    "durata": 91,
-    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
-    "varsta": "AG",
-    "genuri": [
-     "aventură",
-     "animație",
-     "familie"
-    ]
-   },
    "8105s2r": {
     "titlu": "Dune: Partea III",
     "durata": 150,
@@ -4020,6 +3871,27 @@
      "aventură",
      "dramă",
      "SF"
+    ]
+   },
+   "8535s2r": {
+    "titlu": "Zero A.D.: Nașterea lui Hristos",
+    "durata": 115,
+    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "dramă",
+     "thriller"
+    ]
+   },
+   "7797d2r": {
+    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
+    "durata": 91,
+    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
+    "varsta": "AG",
+    "genuri": [
+     "aventură",
+     "animație",
+     "familie"
     ]
    },
    "8394s2r": {
@@ -4054,16 +3926,6 @@
      "acțiune",
      "aventură",
      "comedie"
-    ]
-   },
-   "8535s2r": {
-    "titlu": "Zero A.D.: Nașterea lui Hristos",
-    "durata": 115,
-    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "dramă",
-     "thriller"
     ]
    },
    "8414s2r": {
