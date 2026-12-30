@@ -7971,7 +7971,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "28a0be852e7f",
    "e_stire": true,
@@ -7981,7 +7981,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre oficială T1 cu rectificarea bugetului Centrului Cultural pe 2026; util pentru transparența banilor publici, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/379"
  },
  {
   "id": "24a9e9dcb03b",
@@ -7993,7 +7994,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "24a9e9dcb03b",
    "e_stire": true,
@@ -8003,7 +8004,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre oficială T1 de rectificare a bugetului local pe 2026; bani publici, util, fără termen urgent."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/380"
  },
  {
   "id": "354c1786d222",
@@ -8898,7 +8900,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "64fec4d95889",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Județul Vâlcea: bugetul pe 2026 crește cu 1,4 milioane de lei, din sume pentru instituții de spectacole (același document, hotărârea 261)."
+  }
  },
  {
   "id": "4df30c0b5500",
@@ -8910,7 +8922,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4df30c0b5500",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Acordare a unei medalii de merit pentru un ierarh, fără efect practic pentru cititori; nu e o știre utilă."
+  }
  },
  {
   "id": "a515eb030780",
@@ -8922,7 +8944,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a515eb030780",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Predarea comenzii la Jandarmeria Vâlcea este un eveniment de protocol, fără utilitate directă pentru cititori; sursa e T2."
+  }
  },
  {
   "id": "9b5875ab99d1",
@@ -8934,7 +8966,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9b5875ab99d1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Anunț despre taxe și reduceri la Drăgășani, dat de primar doar în presă (T2); așteptăm documentul oficial al Primăriei Drăgășani înainte de publicare."
+  }
  },
  {
   "id": "f0be6eb32c10",
@@ -8946,7 +8988,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f0be6eb32c10",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Reportaj despre un meșter din Mateești, fără fapt nou sau util pentru cititori; sursa e T2."
+  }
  },
  {
   "id": "90364f6e6132",
@@ -8958,7 +9010,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "90364f6e6132",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același eveniment ca id a515eb030780 (predarea comenzii la Jandarmeria Vâlcea), fără utilitate clară; sursa e T2."
+  }
  },
  {
   "id": "c045c6e3f4b4",
@@ -8970,7 +9032,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c045c6e3f4b4",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Articol general despre garduri din aluminiu pentru case de la mare, cu aspect de reclamă; nu privește județul Vâlcea."
+  }
  },
  {
   "id": "85c9323658ce",
@@ -8982,7 +9054,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T13:53:43+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "85c9323658ce",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același anunț ca id 9b5875ab99d1 (taxe și reduceri la Drăgășani), doar din presă T2; așteptăm documentul oficial."
+  }
  },
  {
   "id": "ig-aeabcae397",
@@ -8995,12 +9077,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T13:54:35+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-aeabcae397.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhkssvQjZ9V/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
+  },
+  "triere": {
+   "id": "ig-aeabcae397",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: CS Vâlcea 1924 joacă ultimul meci al anului luni, la Sala Traian (postarea de Instagram anunță același meci)."
   }
  }
 ]
