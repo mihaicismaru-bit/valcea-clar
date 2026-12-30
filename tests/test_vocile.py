@@ -142,6 +142,21 @@ class TestVocile(unittest.TestCase):
                 reels.publica_instagram('IG', 't', b'v', 'd', dormi=lambda s: None, coautori=coautori)
             self.assertEqual(g.call_args_list[0].kwargs.get('collaborators'), asteptat)
 
+    def test_incarcare_refuzata_ia_videoclipul_de_pe_site(self):
+        apeluri = []
+
+        def graph(metoda, cale, token, **k):
+            apeluri.append((cale, k))
+            return {'id': 'X', 'uri': 'u', 'status_code': 'FINISHED'}
+        refuz = RuntimeError('HTTP 400')
+        with mock.patch.object(social, 'graph', side_effect=graph), \
+                mock.patch.object(social, 'pagina_live', return_value=True), \
+                mock.patch.object(reels, '_rupload', side_effect=refuz):
+            reels.publica_instagram('IG', 't', b'v', 'd', dormi=lambda s: None, adresa='https://x/v.mp4')
+            self.assertEqual(apeluri[1][1]['video_url'], 'https://x/v.mp4')
+            with self.assertRaises(RuntimeError):
+                reels.publica_instagram('IG', 't', b'v', 'd', dormi=lambda s: None)
+
     def test_coautorii_din_clip_ajung_la_instagram(self):
         self.clip()
         cale = self.dir / 'x.json'
