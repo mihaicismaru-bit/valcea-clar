@@ -9022,7 +9022,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T01:53:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9f58340dbcb2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "deja acoperit: Râmnicu Vâlcea primește alte 10 milioane de lei pentru căldură. Total: 40 de milioane"
+  }
  },
  {
   "id": "c33b170a0e05",
@@ -9034,7 +9044,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T05:53:27+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "c33b170a0e05",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Anunț util pentru plata impozitelor 2027 în Râmnicu Vâlcea, cu termen și recomandare de a evita aglomerația. Este doar din presă (T2): de scris numai după sursa oficială a Primăriei."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "7af05c115d09",
@@ -9046,6 +9069,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T05:53:27+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7af05c115d09",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Miezul este prezentarea unui deputat despre telemedicină, o promovare politică fără fapt verificabil din document oficial. De revăzut dacă există un program oficial cu termene și servicii concrete."
+  }
  }
 ]
