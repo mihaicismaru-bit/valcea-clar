@@ -1,9 +1,53 @@
 {
-  "updated_local": "2026-12-30T09:02:14+02:00",
+  "updated_local": "2026-12-30T09:22:15+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "regula-fermoarului-codul-rutier-decembrie-2026",
+      "section": "MOBILITATE",
+      "headline": "Regula fermoarului, votată de Parlament: când ești obligat să lași o mașină în față",
+      "dek": "Legea adoptată pe 29 decembrie se referă la două situații: banda care se închide și strada laterală fără semafor. Încă nu se aplică.",
+      "paragraphs": [
+        "Șoferii vor fi obligați să lase, pe rând, câte o mașină să intre în coloană, în două situații de trafic aglomerat. Camera Deputaților a adoptat legea marți, 29 decembrie, cu 228 de voturi pentru, niciunul împotrivă și o abținere.",
+        "Prima situație: un drum cu două benzi pe sens, unde una nu mai poate fi folosită din cauza unui obstacol, a unei lucrări sau a unei îngustări. Cei de pe banda liberă trebuie să permită, alternativ, încadrarea mașinilor de pe banda afectată.",
+        "A doua situație este valabilă doar în localități: o stradă secundară dă într-o arteră principală, fără semafor sau altă dirijare, iar pe arteră coloana stă ori se mișcă lent. Șoferii de pe arteră trebuie să lase, alternativ, câte un vehicul de pe strada secundară să intre, în condiții de siguranță.",
+        "Nerespectarea regulii intră în clasa I de sancțiuni din Codul rutier, adică două sau trei puncte-amendă. Un punct este 5% din salariul minim brut, acum de 4.325 de lei, deci amenda ar fi de 432,50 sau 648,75 de lei.",
+        "Legea trebuie promulgată și publicată în Monitorul Oficial înainte să se aplice. Regulamentul Codului rutier trebuie actualizat în 30 de zile de la intrarea ei în vigoare."
+      ],
+      "sources": [
+        {
+          "name": "Camera Deputaților — PL-x 221/2025, fișa legii, votul din 29 decembrie și forma trimisă la promulgare",
+          "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.proiect?cam=2&idp=22458",
+          "tier": "T1"
+        },
+        {
+          "name": "Portalul Legislativ — OUG 195/2002 (Codul rutier), articolele 98 și 99",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/74028",
+          "tier": "T1"
+        },
+        {
+          "name": "Hotărârea Guvernului 146/2026 — salariul minim brut de la 1 iulie 2026 (copie PDF)",
+          "url": "https://www.legistm.ro/wp-content/uploads/2026/12/HG-146-2026-salariul-minim.pdf",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "image_cautat": "2026-12-30",
+      "video": {
+        "fisier": "editorial/reels/regula-fermoarului-codul-rutier-decembrie-2026.mp4",
+        "legenda": "Cum funcționează regula, în cele două situații din lege. Animație: VÂLCEA CLAR."
+      },
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000158,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/regula-fermoarului-codul-rutier-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T09:22:15+02:00"
+    },
     {
       "id": "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
       "section": "SIGURANȚĂ",
@@ -470,9 +514,9 @@
       "priority": 2000146,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/cs-valcea-1924-cso-voluntari-102-103-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T09:10:17+02:00",
       "image_cautat": "2026-12-29"
     },
@@ -6234,6 +6278,7 @@
     }
   ],
   "current_story_ids": [
+    "regula-fermoarului-codul-rutier-decembrie-2026",
     "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
@@ -6244,10 +6289,10 @@
     "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
     "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
     "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
-    "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
-    "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026"
+    "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026"
   ],
   "archive_story_ids": [
+    "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
     "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
     "ramnicu-valcea-autorizatii-construire-decembrie-2026",
     "calimanesti-incendiu-casa-decembrie-2026",
