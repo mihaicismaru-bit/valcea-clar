@@ -3,8 +3,9 @@ import io, json, os, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw
 import social
-social_pag, token = social.deschide_pagina(os.environ['META_PAGE_TOKEN'])
-ig = social.graph('GET', social_pag, token, fields='instagram_business_account')['instagram_business_account']['id']
+pag, token = social.deschide_pagina(os.environ['META_PAGE_TOKEN'])
+social_pag = pag['id']
+ig = pag['instagram_business_account']['id']
 Path('raport').mkdir(exist_ok=True)
 def toate(cale, campuri, maxim=120):
     r, dupa = [], {}
