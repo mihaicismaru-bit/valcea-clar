@@ -26,9 +26,10 @@ VÂLCEA CLAR uses a **Washington Post–inspired editorial information architect
 3. lead story + latest rail
 4. ski conditions, in season
 5. continuous local stream (“În Vâlcea, acum”)
-6. upcoming events
-7. invitation to follow the Facebook page
-8. footer/legal
+6. one-line invitation to write to the newsroom on WhatsApp
+7. upcoming events
+8. invitation to follow the Facebook page
+9. footer/legal
 
 Each current story appears in only one homepage block. Placeholder tiles (empty menus, counters, past events) are not shown.
 
@@ -43,10 +44,12 @@ Each current story appears in only one homepage block. Placeholder tiles (empty 
 7. format signpost
 8. article body
 9. share buttons (after the text)
-10. sources and documents
-11. related stories: two from the same section, then the newest from the others
-12. one guide that fits the section; never under SIGURANȚĂ stories
-13. invitation to follow the Facebook page
+10. Facebook discussion: up to four selected reader comments without names, and the “Comentează și tu” button; never under accidents, deaths, crimes or minors
+11. sources and documents
+12. “Știi mai mult sau ai găsit o greșeală?”: WhatsApp message to the newsroom, with the story already named
+13. related stories: two from the same section, then the newest from the others
+14. one guide that fits the section; never under SIGURANȚĂ stories
+15. invitation to follow the Facebook page
 
 ## Commercial rules
 
@@ -56,6 +59,14 @@ Each current story appears in only one homepage block. Placeholder tiles (empty 
 - Do not publish prices or offers for businesses before they are decided.
 - No text under 12px; buttons and chips are at least 44px tall.
 - “Ultimele știri” is strictly chronological.
+
+## WhatsApp contact
+
+- On only while `content/site.json` has a number in `whatsapp` (`407` + 8 digits); empty means e-mail only. Publish the number only when incoming messages reach the newsroom.
+- “Trimite o informație” in the header and footer opens `/scrie-ne/`, with WhatsApp, e-mail and what happens to a message.
+- Contact buttons on articles and the homepage are outlined, in the site colors: one filled button per block stays for the main action. No floating bubble, no WhatsApp green.
+- “Scrie-ne pe WhatsApp” is the contact; “Trimite mai departe” is sharing. Keep the two wordings apart.
+- The article invitation never asks for photos, because it also appears under accidents and deaths.
 
 ## Product-aware article UX
 

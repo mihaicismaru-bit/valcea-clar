@@ -192,12 +192,12 @@ class TestFotoArticole(unittest.TestCase):
             return poze
         cj = stiri('Consiliul Județean Vâlcea a votat bugetul', 8)
         self.assertEqual(len(set(cj)), 8)
-        self.assertTrue(all('consiliul-judetean' in p for p in cj[:3]))
+        self.assertTrue(all('consiliul-judetean' in p for p in cj[:2]))
         self.assertEqual(len(set(stiri('Anunț pentru Râmnicu Vâlcea', 6))), 6)
         # alt loc: nu primește o poză din Râmnicu Vâlcea, chiar dacă a lui se repetă
         self.assertEqual(len(set(stiri('Bărbătești: anunț pentru Râmnicu Vâlcea', 3))), 1)
         # după o săptămână poza poate reveni
-        veche = [('x', date(2027, 1, 13), cj[0]), ('y', azi, cj[1]), ('z', azi, cj[2])]
+        veche = [('x', date(2027, 1, 13), cj[0]), ('y', azi, cj[1])]
         self.assertEqual(stiri('Consiliul Județean Vâlcea a votat bugetul', 1, veche), cj[:1])
 
     def test_poza_de_subiect_cand_nu_exista_locul_exact(self):

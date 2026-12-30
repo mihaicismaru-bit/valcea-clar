@@ -11,6 +11,8 @@ import re
 import unicodedata
 from urllib.parse import quote
 
+from scrie_ne import sau_pe_whatsapp
+
 RUTA = '/unde-iesim/restaurante/'
 PAGINA_PROPRIE = 8  # localuri; sub atât, un oraș are doar filtru, fiindcă pagina lui ar fi prea săracă
 RUTA_MENIU = '/unde-iesim/meniul-zilei/'
@@ -169,7 +171,7 @@ def pagina_lista(date, api, u, file_locale, localitate='', baza='https://valceac
         + ''.join(f'<a href="{u(ruta_localitate(loc))}">{h(loc)} ({n})</a>' for loc, n in localitati_principale(toate, PAGINA_PROPRIE).items() if loc != localitate)
         + '</nav>'
         '<aside class="ghid-despre"><h2>Lipsește un local sau e ceva greșit?</h2>'
-        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul de restaurante")}">{CORECTURI}</a>. '
+        f'<p>Scrie-ne la <a href="mailto:{CORECTURI}?subject={quote("Ghidul de restaurante")}">{CORECTURI}</a>{sau_pe_whatsapp("Ghidul de restaurante: ")}. '
         'Apariția în ghid e gratuită, iar locul în listă nu se cumpără: apar întâi localurile cu datele complete, apoi alfabetic.</p>'
         f'<p>Localurile și pozițiile lor provin din <a href="{OSM}" rel="noopener">OpenStreetMap</a> (licența ODbL), '
         'completate din site-urile localurilor și din ghiduri publice. Sursa fiecărui telefon e pe pagina localului. '
@@ -373,7 +375,7 @@ def pagina_local(local, api, u, url, localuri=()):
         '<dl class="ghid-fisa">' + ''.join(f'<div><dt>{t}</dt><dd>{v}</dd></div>' for t, v in randuri) + '</dl>'
         + pagini + bloc_recenzii(local, api) + bloc_apropiere(local, localuri, u) +
         f'<p class="ghid-mic">{provenienta(local)} E localul tău sau ai găsit o greșeală? '
-        f'<a href="{h(corectura(local, url))}">Trimite corectura</a>, e gratuit.</p>'
+        f'<a href="{h(corectura(local, url))}">Trimite corectura</a>{sau_pe_whatsapp(local["nume"] + " " + url + chr(10) + "Corectură: ", "scrie-ne pe WhatsApp")}, e gratuit.</p>'
         + date_structurate(local, url)
         + (f'<script src="{u("/assets/restaurante.js")}" defer></script>' if api else '')
         + '</div>'

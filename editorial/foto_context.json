@@ -1,6 +1,555 @@
 {
- "nota": "Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică. \"pana_la\" (LL-ZZ) scoate poza de tot după acea zi, până în decembrie: pozele cu luminile de sărbători. \"tema\": true = poză de subiect (pompieri, poliție, apă), folosită când nu există una cu locul exact. \"rezerva_oras\": true = instituție din Râmnicu Vâlcea: când toate pozele ei au apărut în ultimele 7 zile, știrea primește o poză din oraș. O poză nu se repetă 7 zile cât timp există alta potrivită; pune mai multe poze cu aceleași \"cuvinte\" ca să se alterneze.",
+ "nota": "`centru` (0 = stânga, 1 = dreapta) spune unde e subiectul unei poze orizontale: cu el, Reelul o decupează pe tot ecranul; fără el, poza rămâne întreagă. Fotografii reale de context, cu drepturi clare. Se folosesc doar când știrea e despre exact acel loc sau acea instituție, mereu cu mențiunea FOTO DE CONTEXT și creditul. Adaugă aici pozele proprii (fisier în editorial/foto/) sau imagini Wikimedia cu licență liberă. Pozele cu \"oras\": true intră în rotația pentru știrile generale din Râmnicu Vâlcea (fiecare știre primește alta), doar în lunile din \"luni\" (fără \"luni\" = tot anul). Pozele cu \"subiect\": \"biserica\" (biserici, mănăstiri, troițe) apar doar la știrile despre biserică. \"pana_la\" (LL-ZZ) scoate poza de tot după acea zi, până în decembrie: pozele cu luminile de sărbători. \"tema\": true = poză de subiect (pompieri, poliție, apă), folosită când nu există una cu locul exact. \"rezerva_oras\": true = instituție din Râmnicu Vâlcea: când toate pozele ei au apărut în ultimele 7 zile, știrea primește o poză din oraș. O poză nu se repetă 7 zile cât timp există alta potrivită; pune mai multe poze cu aceleași \"cuvinte\" ca să se alterneze.",
  "fotografii": [
+  {
+   "id": "primaria-rmv-craciun",
+   "centru": 0.47,
+   "fisier": "editorial/foto/primaria-rmv-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Primăria Râmnicu Vâlcea",
+   "cuvinte": [
+    "primăria râmnicu vâlcea",
+    "primăriei râmnicu vâlcea",
+    "primăria municipiului râmnicu vâlcea",
+    "primăriei municipiului râmnicu vâlcea",
+    "primăria râmnicu",
+    "primăriei râmnicu",
+    "consiliul local râmnicu vâlcea",
+    "consiliului local râmnicu vâlcea",
+    "primarul municipiului râmnicu vâlcea",
+    "primarul râmnicului"
+   ],
+   "rezerva_oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "prefectura-valcea-iarna",
+   "centru": 0.62,
+   "fisier": "editorial/foto/prefectura-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Prefectura Vâlcea",
+   "cuvinte": [
+    "prefectura vâlcea",
+    "prefecturii vâlcea",
+    "instituția prefectului",
+    "instituției prefectului",
+    "prefectul județului vâlcea",
+    "prefectul vâlcii"
+   ],
+   "rezerva_oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "palatul-de-justitie-craciun",
+   "centru": 0.5,
+   "fisier": "editorial/foto/palatul-de-justitie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Palatul de Justiție, Tribunalul Vâlcea",
+   "cuvinte": [
+    "tribunalul vâlcea",
+    "tribunalului vâlcea",
+    "palatul de justiție",
+    "judecătoria ",
+    "judecătoriei ",
+    "judecătoria râmnicu vâlcea",
+    "judecătoriei râmnicu vâlcea"
+   ],
+   "rezerva_oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "cas-valcea",
+   "centru": 0.46,
+   "fisier": "editorial/foto/cas-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Casa de Asigurări de Sănătate Vâlcea",
+   "cuvinte": [
+    "cas vâlcea",
+    "casa de asigurări de sănătate vâlcea",
+    "casei de asigurări de sănătate vâlcea",
+    "casa județeană de asigurări de sănătate vâlcea",
+    "casei județene de asigurări de sănătate vâlcea"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "ocpi-valcea",
+   "centru": 0.75,
+   "fisier": "editorial/foto/ocpi-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Oficiul de Cadastru și Publicitate Imobiliară Vâlcea",
+   "cuvinte": [
+    "ocpi vâlcea",
+    "oficiul de cadastru și publicitate imobiliară vâlcea",
+    "oficiului de cadastru și publicitate imobiliară vâlcea"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "finantele-publice-valcea",
+   "centru": 0.47,
+   "fisier": "editorial/foto/finantele-publice-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Finanțele Publice Vâlcea",
+   "cuvinte": [
+    "finanțele publice vâlcea",
+    "finanțelor publice vâlcea",
+    "ajfp vâlcea",
+    "anaf vâlcea",
+    "fiscul vâlcean",
+    "fiscului vâlcean"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "asistenta-sociala-rmv",
+   "centru": 0.5,
+   "fisier": "editorial/foto/directia-asistenta-sociala-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Direcția de Asistență Socială Râmnicu Vâlcea",
+   "cuvinte": [
+    "direcția de asistență socială râmnicu",
+    "direcția de asistență socială din râmnicu",
+    "direcția de asistență socială a municipiului râmnicu",
+    "direcției de asistență socială râmnicu",
+    "direcției de asistență socială din râmnicu",
+    "direcției de asistență socială a municipiului râmnicu"
+   ],
+   "rezerva_oras": true
+  },
+  {
+   "id": "spitalul-vechi-rmv",
+   "centru": 0.59,
+   "fisier": "editorial/foto/spitalul-vechi-rmv-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Clădirea vechiului spital din Râmnicu Vâlcea",
+   "cuvinte": [
+    "spitalul vechi din râmnicu",
+    "spitalului vechi din râmnicu",
+    "vechiul spital din râmnicu",
+    "vechiului spital din râmnicu"
+   ]
+  },
+  {
+   "id": "colegiul-lahovari",
+   "centru": 0.42,
+   "fisier": "editorial/foto/colegiul-lahovari-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Colegiul Național „Alexandru Lahovari”, Râmnicu Vâlcea",
+   "cuvinte": [
+    "alexandru lahovari",
+    "colegiul lahovari",
+    "colegiului lahovari",
+    "colegiul național lahovari",
+    "sala lahovari"
+   ]
+  },
+  {
+   "id": "scoala-take-ionescu",
+   "centru": 0.55,
+   "fisier": "editorial/foto/scoala-take-ionescu-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Școala „Take Ionescu”, Râmnicu Vâlcea",
+   "cuvinte": [
+    "școala take ionescu",
+    "școlii take ionescu",
+    "școala „take ionescu",
+    "școlii „take ionescu",
+    "școala gimnazială take ionescu",
+    "școala gimnazială „take ionescu",
+    "școlii gimnaziale take ionescu",
+    "școlii gimnaziale „take ionescu"
+   ]
+  },
+  {
+   "id": "muzeul-de-istorie",
+   "centru": 0.41,
+   "fisier": "editorial/foto/muzeul-de-istorie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Muzeul de Istorie, Râmnicu Vâlcea",
+   "cuvinte": [
+    "muzeul județean",
+    "muzeului județean",
+    "muzeul de istorie din râmnicu",
+    "muzeului de istorie din râmnicu",
+    "muzeul de istorie vâlcea",
+    "muzeului de istorie vâlcea"
+   ]
+  },
+  {
+   "id": "centrul-cultural-valcea",
+   "centru": 0.49,
+   "fisier": "editorial/foto/centrul-cultural-valcea-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Centrul Cultural Vâlcea",
+   "cuvinte": [
+    "centrul cultural vâlcea",
+    "centrului cultural vâlcea",
+    "centrul cultural „vâlcea",
+    "centrul cultural județean vâlcea",
+    "centrului cultural județean vâlcea"
+   ]
+  },
+  {
+   "id": "palatul-copiilor",
+   "centru": 0.38,
+   "fisier": "editorial/foto/palatul-copiilor-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Palatul Copiilor, Râmnicu Vâlcea",
+   "cuvinte": [
+    "palatul copiilor",
+    "palatului copiilor"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "parc-mircea-statuie",
+   "centru": 0.56,
+   "fisier": "editorial/foto/parc-mircea-statuie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcul Mircea cel Bătrân, Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcul mircea cel bătrân",
+    "parcului mircea cel bătrân"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "parc-mircea-craciun",
+   "centru": 0.45,
+   "fisier": "editorial/foto/parc-mircea-craciun-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcul Mircea cel Bătrân, Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcul mircea cel bătrân",
+    "parcului mircea cel bătrân"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "parcare-subterana-centru",
+   "centru": 0.66,
+   "fisier": "editorial/foto/parcare-subterana-centru-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcarea subterană din centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcarea subterană",
+    "parcării subterane"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "parcare-cu-plata-primarie",
+   "centru": 0.5,
+   "fisier": "editorial/foto/parcare-cu-plata-primarie-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Parcare cu plată lângă Primăria Râmnicu Vâlcea",
+   "cuvinte": [
+    "parcare",
+    "parcări",
+    "parcăril",
+    "locuri de parcat"
+   ],
+   "tema": true
+  },
+  {
+   "id": "raz-tower-iarna",
+   "centru": 0.78,
+   "fisier": "editorial/foto/raz-tower-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Raz Tower, Râmnicu Vâlcea",
+   "cuvinte": [
+    "raz tower"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "trotuar-bulevard-iarna",
+   "centru": 0.32,
+   "fisier": "editorial/foto/trotuar-bulevard-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Bulevard în centrul Râmnicu Vâlcea, iarna",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "scuar-platani-centru",
+   "centru": 0.45,
+   "fisier": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Platanii din centrul Râmnicu Vâlcea, la sfârșit de decembrie",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "pasaj-dinu-sararu",
+   "centru": 0.72,
+   "fisier": "editorial/foto/pasaj-dinu-sararu-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Pasajul Dinu Săraru, Râmnicu Vâlcea",
+   "cuvinte": [
+    "pasajul dinu săraru",
+    "pasajului dinu săraru"
+   ],
+   "oras": true
+  },
+  {
+   "id": "pasaj-dinu-sararu-galerie",
+   "centru": 0.45,
+   "fisier": "editorial/foto/pasaj-dinu-sararu-galerie-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Pasajul Dinu Săraru, Râmnicu Vâlcea",
+   "cuvinte": [
+    "pasajul dinu săraru",
+    "pasajului dinu săraru"
+   ]
+  },
+  {
+   "id": "hala-veche-pasaj",
+   "centru": 0.38,
+   "fisier": "editorial/foto/hala-veche-pasaj-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Trecerea spre hala veche, Râmnicu Vâlcea",
+   "cuvinte": [
+    "hala veche din râmnicu",
+    "halei vechi din râmnicu"
+   ],
+   "oras": true
+  },
+  {
+   "id": "centru-casute-ziua",
+   "centru": 0.78,
+   "fisier": "editorial/foto/centru-casute-ziua-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Căsuțele de Crăciun, ziua, în centrul Râmnicu Vâlcea",
+   "cuvinte": [
+    "căsuțele de crăciun din râmnicu",
+    "căsuțelor de crăciun din râmnicu"
+   ],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "bulevard-centru-iarna",
+   "centru": 0.5,
+   "fisier": "editorial/foto/bulevard-centru-iarna-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Bulevard în centrul Râmnicu Vâlcea, în decembrie",
+   "cuvinte": [],
+   "oras": true,
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
+  },
+  {
+   "id": "river-plaza-mall-iarna",
+   "centru": 0.55,
+   "fisier": "editorial/foto/river-plaza-mall-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "River Plaza Mall, Râmnicu Vâlcea",
+   "cuvinte": [
+    "river plaza"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "raul-olanesti-iarna",
+   "centru": 0.62,
+   "fisier": "editorial/foto/raul-olanesti-promenada-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Râul Olănești și promenada, Râmnicu Vâlcea",
+   "cuvinte": [
+    "râul olănești",
+    "râului olănești",
+    "promenada olănești",
+    "promenadei olănești",
+    "albia olănești",
+    "albia râului olănești",
+    "malul olăneștiului",
+    "olăneștiului"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "pod-raul-olanesti",
+   "centru": 0.6,
+   "fisier": "editorial/foto/pod-raul-olanesti-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Pod peste râul Olănești, Râmnicu Vâlcea",
+   "cuvinte": [
+    "râul olănești",
+    "râului olănești",
+    "promenada olănești",
+    "promenadei olănești",
+    "albia olănești",
+    "albia râului olănești",
+    "malul olăneștiului",
+    "olăneștiului",
+    "podul peste olănești",
+    "podului peste olănești"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "supermarket-raion",
+   "centru": 0.5,
+   "fisier": "editorial/foto/supermarket-raion-2026-12.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Raion de supermarket",
+   "cuvinte": [
+    "supermarket",
+    "hipermarket",
+    "prețurile alimentelor",
+    "prețul alimentelor",
+    "prețurile la alimente",
+    "coșul de cumpărături"
+   ],
+   "tema": true
+  },
   {
    "id": "brad-craciun-centru",
    "fisier": "editorial/foto/brad-centru-2026-12-27.jpg",
@@ -22,6 +571,7 @@
   },
   {
    "id": "arcada-la-multi-ani",
+   "centru": 0.45,
    "fisier": "editorial/foto/arcada-la-multi-ani-2026-12-27.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -64,6 +614,7 @@
   },
   {
    "id": "piata-centrala-legume",
+   "centru": 0.55,
    "fisier": "editorial/foto/piata-centrala-legume-2026-12.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -122,6 +673,7 @@
   },
   {
    "id": "magazin-arhiepiscopia-ramnicului",
+   "centru": 0.73,
    "fisier": "editorial/foto/magazin-arhiepiscopia-ramnicului-2026-12.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -134,6 +686,7 @@
   },
   {
    "id": "parcul-capela",
+   "centru": 0.42,
    "fisier": "editorial/foto/parcul-capela-primaria-rmv-2026-12.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -156,6 +709,7 @@
   },
   {
    "id": "centru-turn-sticla",
+   "centru": 0.42,
    "fisier": "editorial/foto/centru-turn-sticla-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -174,6 +728,7 @@
   },
   {
    "id": "bulevard-tei-centru",
+   "centru": 0.5,
    "fisier": "editorial/foto/bulevard-tei-centru-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -192,6 +747,7 @@
   },
   {
    "id": "centru-terase-muzeu",
+   "centru": 0.8,
    "fisier": "editorial/foto/centru-terase-muzeu-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -210,6 +766,7 @@
   },
   {
    "id": "sens-giratoriu-centru",
+   "centru": 0.52,
    "fisier": "editorial/foto/sens-giratoriu-centru-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -308,6 +865,7 @@
   },
   {
    "id": "nova-luxury-santier",
+   "centru": 0.8,
    "fisier": "editorial/foto/nova-luxury-santier-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -319,6 +877,7 @@
   },
   {
    "id": "raz-tower",
+   "centru": 0.82,
    "fisier": "editorial/foto/raz-tower-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -330,6 +889,7 @@
   },
   {
    "id": "raul-olanesti-promenada",
+   "centru": 0.64,
    "fisier": "editorial/foto/raul-olanesti-promenada-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -357,6 +917,7 @@
   },
   {
    "id": "river-plaza-mall",
+   "centru": 0.65,
    "fisier": "editorial/foto/river-plaza-mall-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -383,6 +944,7 @@
   },
   {
    "id": "cci-valcea",
+   "centru": 0.5,
    "fisier": "editorial/foto/cci-cultura-valcea-strada-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -452,6 +1014,7 @@
   },
   {
    "id": "primaria-rmv",
+   "centru": 0.63,
    "fisier": "editorial/foto/primaria-rmv-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -473,6 +1036,7 @@
   },
   {
    "id": "stadion-municipal-rmv",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul_Municipal.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -485,6 +1049,7 @@
   },
   {
    "id": "lac-bradisor",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Bradisor%20Lake.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Bradisor_Lake.jpg",
    "credit": "Compactforever / Wikimedia Commons, CC BY 3.0",
@@ -496,6 +1061,7 @@
   },
   {
    "id": "baraj-bradisor",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Malaia%202020%20%283%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Malaia_2020_%283%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -507,6 +1073,7 @@
   },
   {
    "id": "brezoi-panorama",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg",
    "credit": "Claudiupt / Wikimedia Commons, CC0",
@@ -518,6 +1085,7 @@
   },
   {
    "id": "salina-ocnele-mari",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202068.JPG",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2068.JPG",
    "credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
@@ -531,6 +1099,7 @@
   },
   {
    "id": "buila-vanturarita",
+   "centru": 0.6,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Buila%2001.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Buila_01.jpg",
    "credit": "Petr Vodička / Wikimedia Commons, CC BY-SA 4.0",
@@ -544,6 +1113,7 @@
   },
   {
    "id": "loc-alunu",
+   "centru": 0.3,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Bodesti%20wooden%20church%2030.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Bodesti_wooden_church_30.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -551,11 +1121,11 @@
    "loc": "Alunu",
    "cuvinte": [
     "alunu"
-   ],
-   "subiect": "biserica"
+   ]
   },
   {
    "id": "loc-berislavesti",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bradisor%202021.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Bradisor_2021.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -568,6 +1138,7 @@
   },
   {
    "id": "loc-bujoreni",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2026-09-08-Muzeul-Satului-Valcean-01.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:2026-09-08-Muzeul-Satului-Valcean-01.jpg",
    "credit": "Roeland P. / Wikimedia Commons, CC0",
@@ -579,6 +1150,7 @@
   },
   {
    "id": "loc-babeni",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Babeni%202019.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Babeni_2019.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -592,6 +1164,7 @@
   },
   {
    "id": "loc-baile-govora",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baile%20Govora%202015.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Baile_Govora_2015.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -604,6 +1177,7 @@
   },
   {
    "id": "loc-baile-olanesti",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Livadia%2C%20Romania%20-%20panoramio%20%2813%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Livadia,_Romania_-_panoramio_(13).jpg",
    "credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
@@ -616,6 +1190,7 @@
   },
   {
    "id": "loc-balcesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20%22%20Sfin%C8%9Bii%20Voievozi%20Mihail%20%C8%99i%20Gavriil%20%22%20din%20Ora%C8%99ul%20B%C4%83lce%C8%99ti%2C%20Jude%C8%9Bul%20V%C3%A2lcea.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Biserica_%22_Sfin%C8%9Bii_Voievozi_Mihail_%C8%99i_Gavriil_%22_din_Ora%C8%99ul_B%C4%83lce%C8%99ti,_Jude%C8%9Bul_V%C3%A2lcea.jpg",
    "credit": "GeorgiaD / Wikimedia Commons, CC BY-SA 4.0",
@@ -629,6 +1204,7 @@
   },
   {
    "id": "loc-barbatesti",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Imagine%20din%20drona%20a%20satului%20Barbatesti.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Imagine_din_drona_a_satului_Barbatesti.jpg",
    "credit": "Ionut Paduretu / Wikimedia Commons, CC BY-SA 4.0",
@@ -641,6 +1217,7 @@
   },
   {
    "id": "loc-cernisoara",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Armasesti%202.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Armasesti_2.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -654,6 +1231,7 @@
   },
   {
    "id": "loc-copaceni",
+   "centru": 0.72,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Copaceni%202014%20%281%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Copaceni_2014_(1).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -666,6 +1244,7 @@
   },
   {
    "id": "loc-costesti",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Arnota%20monastery%2033.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Arnota_monastery_33.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -674,11 +1253,11 @@
    "cuvinte": [
     "costesti",
     "costești"
-   ],
-   "subiect": "biserica"
+   ]
   },
   {
    "id": "loc-caineni",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hidro%20Robesti.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Hidro_Robesti.jpg",
    "credit": "Drobescu / Wikimedia Commons, CC BY-SA 4.0",
@@ -691,6 +1270,7 @@
   },
   {
    "id": "loc-calimanesti",
+   "centru": 0.47,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Calimanesti%202021%20%284%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Calimanesti_2021_(4).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -704,6 +1284,7 @@
   },
   {
    "id": "loc-dragoesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ograda%20din%20satul%20Buciumeni%2C%20judetul%20Valcea%2C%20Romania.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ograda_din_satul_Buciumeni,_judetul_Valcea,_Romania.jpg",
    "credit": "Cristiaciobanu / Wikimedia Commons, CC BY-SA 4.0",
@@ -716,6 +1297,7 @@
   },
   {
    "id": "loc-dragasani",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
    "credit": "Biruitorul / Wikimedia Commons, CC0",
@@ -728,6 +1310,7 @@
   },
   {
    "id": "loc-daesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daesti%202017%20%285%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Daesti_2017_(5).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -740,6 +1323,7 @@
   },
   {
    "id": "loc-danicei",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Danicei-Valea%20Scheiului%202019.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Danicei-Valea_Scheiului_2019.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -753,6 +1337,7 @@
   },
   {
    "id": "loc-galicea",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Galicea%202019.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Galicea_2019.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -765,6 +1350,7 @@
   },
   {
    "id": "loc-ghioroiu",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2024%20Biserica%20%E2%80%9ESf.%20Voievozi%E2%80%9D%20Ghioroiu%2002.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:2024_Biserica_%E2%80%9ESf._Voievozi%E2%80%9D_Ghioroiu_02.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -777,6 +1363,7 @@
   },
   {
    "id": "loc-golesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Biserica%20din%20Poenita%2CGolesti%20VL%2001.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Biserica_din_Poenita,Golesti_VL_01.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -790,6 +1377,7 @@
   },
   {
    "id": "loc-gradistea",
+   "centru": 0.7,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Obislavu%20new%20church%201.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Obislavu_new_church_1.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -803,6 +1391,7 @@
   },
   {
    "id": "loc-horezu",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Countryside%20walk%20in%20Horezu%20%2854906753547%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Countryside_walk_in_Horezu_(54906753547).jpg",
    "credit": "Jocelyn Erskine-Kellie from London, UK / Wikimedia Commons, CC BY-SA 4.0",
@@ -814,6 +1403,7 @@
   },
   {
    "id": "loc-ionesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Ionesti%20Olt%20river%20lake.JPG",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Ionesti_Olt_river_lake.JPG",
    "credit": "The original uploader was Țetcu Mircea Rareș at Romanian Wik / Wikimedia Commons, CC BY 2.5",
@@ -826,6 +1416,7 @@
   },
   {
    "id": "loc-ladesti",
+   "centru": 0.45,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20Cerna%20river%20view.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_Cerna_river_view.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -838,6 +1429,7 @@
   },
   {
    "id": "loc-malaia",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vidra%20-%20panoramio%20%281%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Vidra_-_panoramio_(1).jpg",
    "credit": "IonutDragu / Wikimedia Commons, CC BY-SA 3.0",
@@ -849,6 +1441,7 @@
   },
   {
    "id": "loc-mihaesti",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vulpuesti%20-M.Govora%202016%20%283%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Vulpuesti_-M.Govora_2016_(3).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -861,6 +1454,7 @@
   },
   {
    "id": "loc-milcoiu",
+   "centru": 0.42,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Milcou%20Romania.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Milcou_Romania.jpg",
    "credit": "Liilia Moroz / Wikimedia Commons, CC BY-SA 4.0",
@@ -872,6 +1466,7 @@
   },
   {
    "id": "loc-muereasca",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Suta-Frasinei%202019%20%283%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Suta-Frasinei_2019_(3).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -883,6 +1478,7 @@
   },
   {
    "id": "loc-maldaresti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Casa%20de%20vara%20I.G%20Duca.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Casa_de_vara_I.G_Duca.jpg",
    "credit": "Oprea.alex / Wikimedia Commons, CC BY-SA 3.0",
@@ -895,6 +1491,7 @@
   },
   {
    "id": "loc-ocnele-mari",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocnele%20Mari%202064.JPG",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ocnele_Mari_2064.JPG",
    "credit": "Stoschmidt / Wikimedia Commons, CC BY-SA 4.0",
@@ -906,6 +1503,7 @@
   },
   {
    "id": "loc-perisani",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Perisani%202021%20%283%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Perisani_2021_(3).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -918,6 +1516,7 @@
   },
   {
    "id": "loc-pietrari",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conac%20boieresc%20-%20Pietrari%2C%20V%C3%A2lcea.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Conac_boieresc_-_Pietrari,_V%C3%A2lcea.jpg",
    "credit": "Crina-Steliana / Wikimedia Commons, CC BY-SA 4.0",
@@ -929,6 +1528,7 @@
   },
   {
    "id": "loc-popesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Popesti%2C%20Romania%20-%20panoramio%20%285%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Popesti,_Romania_-_panoramio_(5).jpg",
    "credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
@@ -941,6 +1541,7 @@
   },
   {
    "id": "loc-pausesti",
+   "centru": 0.35,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CerneleleVL.JPG",
    "sursa": "https://commons.wikimedia.org/wiki/File:CerneleleVL.JPG",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -954,6 +1555,7 @@
   },
   {
    "id": "loc-pausesti-maglasi",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Valea%20Cheii%20VL%202017%2001.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Valea_Cheii_VL_2017_01.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -967,6 +1569,7 @@
   },
   {
    "id": "loc-racovita",
+   "centru": 0.45,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Valea%20Oltului%20de%20pe%20Vf.%20Cozia%20%281668m%29%20-%20panoramio.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Valea_Oltului_de_pe_Vf._Cozia_(1668m)_-_panoramio.jpg",
    "credit": "Cioboata Andrei / Wikimedia Commons, CC BY 3.0",
@@ -979,6 +1582,7 @@
   },
   {
    "id": "loc-roesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Comuna%20Roe%C8%99ti.JPG",
    "sursa": "https://commons.wikimedia.org/wiki/File:Comuna_Roe%C8%99ti.JPG",
    "credit": "WIKNIK / Wikimedia Commons, CC BY-SA 3.0",
@@ -991,6 +1595,7 @@
   },
   {
    "id": "loc-runcu",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Runcu%20VL%2001.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Runcu_VL_01.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1002,6 +1607,7 @@
   },
   {
    "id": "loc-ramnicu-valcea",
+   "centru": 0.7,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Lacul_Ostroveni.jpg",
    "credit": "HyperPigeon / Wikimedia Commons, CC BY-SA 4.0",
@@ -1015,6 +1621,7 @@
   },
   {
    "id": "loc-slatioara",
+   "centru": 0.45,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Gorunesti%20large%20church%201.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Gorunesti_large_church_1.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -1028,6 +1635,7 @@
   },
   {
    "id": "loc-stoenesti",
+   "centru": 0.75,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stoenesti%202019.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Stoenesti_2019.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1041,6 +1649,7 @@
   },
   {
    "id": "loc-stroesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Ciresu%20concrete%20church.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Ciresu_concrete_church.jpg",
    "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia / Wikimedia Commons, CC BY-SA 2.5",
@@ -1054,6 +1663,7 @@
   },
   {
    "id": "loc-salatrucel",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Salatrucel%202021.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Salatrucel_2021.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1066,6 +1676,7 @@
   },
   {
    "id": "loc-titesti",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Titesti%2Csat%20Cucoiu%2001.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Titesti,sat_Cucoiu_01.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1078,6 +1689,7 @@
   },
   {
    "id": "loc-tomsani",
+   "centru": 0.78,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Scoala%20cu%20clasele%20I-VIII%20Folestii%20de%20Sus.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Scoala_cu_clasele_I-VIII_Folestii_de_Sus.jpg",
    "credit": "Crin etti / Wikimedia Commons, CC BY-SA 3.0",
@@ -1090,6 +1702,7 @@
   },
   {
    "id": "loc-vaideeni",
+   "centru": 0.52,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vaideeni%202019%20%285%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Vaideeni_2019_(5).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1101,6 +1714,7 @@
   },
   {
    "id": "loc-vladesti",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vladesti%202017%20%281%29.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Vladesti_2017_(1).jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1113,6 +1727,7 @@
   },
   {
    "id": "loc-voineasa",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Obarsia%20Lotrului%202021.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Obarsia_Lotrului_2021.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1124,6 +1739,7 @@
   },
   {
    "id": "loc-sirineasa",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halta%20Sirineasa.jpg",
    "sursa": "https://commons.wikimedia.org/wiki/File:Halta_Sirineasa.jpg",
    "credit": "Myself / Wikimedia Commons, CC0",
@@ -1135,22 +1751,8 @@
    ]
   },
   {
-   "id": "cj-valcea-intrare",
-   "fisier": "editorial/foto/consiliul-judetean-intrare-2026-08.jpg",
-   "sursa": "",
-   "credit": "Foto: Vâlcea Clar",
-   "an": "2026",
-   "loc": "Intrarea Consiliului Județean Vâlcea",
-   "cuvinte": [
-    "consiliul județean vâlcea",
-    "consiliului județean vâlcea",
-    "cj vâlcea",
-    "președintele consiliului județean"
-   ],
-   "rezerva_oras": true
-  },
-  {
    "id": "cj-valcea-strada",
+   "centru": 0.7,
    "fisier": "editorial/foto/consiliul-judetean-strada-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -1166,6 +1768,7 @@
   },
   {
    "id": "prefectura-valcea-intrare",
+   "centru": 0.25,
    "fisier": "editorial/foto/prefectura-valcea-intrare-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -1183,6 +1786,7 @@
   },
   {
    "id": "primaria-rmv-intrare",
+   "centru": 0.48,
    "fisier": "editorial/foto/primaria-rmv-intrare-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -1203,28 +1807,8 @@
    "rezerva_oras": true
   },
   {
-   "id": "primaria-rmv-giratoriu",
-   "fisier": "editorial/foto/primaria-rmv-sens-giratoriu-2026-08.jpg",
-   "sursa": "",
-   "credit": "Foto: Vâlcea Clar",
-   "an": "2026",
-   "loc": "Primăria Râmnicu Vâlcea, văzută din sensul giratoriu",
-   "cuvinte": [
-    "primăria râmnicu vâlcea",
-    "primăriei râmnicu vâlcea",
-    "primăria municipiului râmnicu vâlcea",
-    "primăriei municipiului râmnicu vâlcea",
-    "primăria râmnicu",
-    "primăriei râmnicu",
-    "consiliul local râmnicu vâlcea",
-    "consiliului local râmnicu vâlcea",
-    "primarul municipiului râmnicu vâlcea",
-    "primarul râmnicului"
-   ],
-   "rezerva_oras": true
-  },
-  {
    "id": "cladire-giratoriu-centru",
+   "centru": 0.47,
    "fisier": "editorial/foto/cladire-sens-giratoriu-centru-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -1243,6 +1827,7 @@
   },
   {
    "id": "parcare-zona-a",
+   "centru": 0.6,
    "fisier": "editorial/foto/parcare-zona-a-centru-2026-08.jpg",
    "sursa": "",
    "credit": "Foto: Vâlcea Clar",
@@ -1258,6 +1843,7 @@
   },
   {
    "id": "mircea-zapada",
+   "centru": 0.62,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202018%20%2820%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2018_%2820%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1273,6 +1859,7 @@
   },
   {
    "id": "mircea-iarna",
+   "centru": 0.53,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202020%20%281%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2020_%281%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1291,6 +1878,7 @@
   },
   {
    "id": "mircea-vara",
+   "centru": 0.6,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2019%20Statuia%20domnitorului%20Mircea%20cel%20B%C4%83tr%C3%A2n%2001.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:2019_Statuia_domnitorului_Mircea_cel_B%C4%83tr%C3%A2n_01.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1309,6 +1897,7 @@
   },
   {
    "id": "drapel-centru-iarna",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202018%20%2821%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2018_%2821%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1325,6 +1914,7 @@
   },
   {
    "id": "piata-pavata-centru",
+   "centru": 0.45,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202021%20%2816%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2021_%2816%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1344,6 +1934,7 @@
   },
   {
    "id": "centru-iarna-2015",
+   "centru": 0.48,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Centru%2C%20R%C3%A2mnicu%20V%C3%A2lcea%2C%20Romania%20-%20panoramio%20%2831%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Centru%2C_R%C3%A2mnicu_V%C3%A2lcea%2C_Romania_-_panoramio_%2831%29.jpg",
    "credit": "Viorel Marcu / Wikimedia Commons, CC BY 3.0",
@@ -1361,6 +1952,7 @@
   },
   {
    "id": "strada-toamna",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202021%20%281%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2021_%281%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1375,6 +1967,7 @@
   },
   {
    "id": "banci-toamna",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202021%20%287%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2021_%287%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1389,6 +1982,7 @@
   },
   {
    "id": "scuarul-revolutiei",
+   "centru": 0.45,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ramnicu%20Valcea.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ramnicu_Valcea.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -1409,6 +2003,7 @@
   },
   {
    "id": "panorama-2016",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ramnicu%20Valcea%20-%20view.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ramnicu_Valcea_-_view.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -1426,6 +2021,7 @@
   },
   {
    "id": "bd-tudor-vladimirescu",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bulevardul%20Tudor%20Vladimirescu.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Bulevardul_Tudor_Vladimirescu.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -1445,6 +2041,7 @@
   },
   {
    "id": "bd-dem-radulescu",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ramnicu%20Valcea%20-%20Bulevardul%20Dem%20Radulescu.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ramnicu_Valcea_-_Bulevardul_Dem_Radulescu.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -1464,6 +2061,7 @@
   },
   {
    "id": "parcul-zavoi",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Parcul%20Z%C4%83voi%20-%20panoramio%20%287%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Parcul_Z%C4%83voi_-_panoramio_%287%29.jpg",
    "credit": "Akrep Scorpion / Wikimedia Commons, CC BY-SA 3.0",
@@ -1478,6 +2076,7 @@
   },
   {
    "id": "tribunal-lateral",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tribunal%20Jude%C8%9Bean%20V%C3%A2lcea%20%28fost%C4%83%20Cas%C4%83%20de%20Cultur%C4%83%29.%20Vedere%20lateral%C4%83.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Tribunal_Jude%C8%9Bean_V%C3%A2lcea_%28fost%C4%83_Cas%C4%83_de_Cultur%C4%83%29._Vedere_lateral%C4%83.jpg",
    "credit": "Biblioteca Județeană „Antim Ivireanul” Vâlcea / Wikimedia Commons, CC BY-SA 4.0",
@@ -1496,6 +2095,7 @@
   },
   {
    "id": "tribunal-frontal",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tribunalul%20Jude%C8%9Bean%20V%C3%A2lcea%20%28fost%C4%83%20Cas%C4%83%20de%20Cultur%C4%83%29.%20Vedere%20frontal%C4%83.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Tribunalul_Jude%C8%9Bean_V%C3%A2lcea_%28fost%C4%83_Cas%C4%83_de_Cultur%C4%83%29._Vedere_frontal%C4%83.jpg",
    "credit": "Biblioteca Județeană „Antim Ivireanul” Vâlcea / Wikimedia Commons, CC BY-SA 4.0",
@@ -1514,6 +2114,7 @@
   },
   {
    "id": "stadion-tribuna",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stadionul%20Municipal%202.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Stadionul_Municipal_2.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -1526,6 +2127,7 @@
   },
   {
    "id": "sala-traian",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CS%20Oltchim%20Valcea%201.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:CS_Oltchim_Valcea_1.jpg",
    "credit": "Nenea hartia / Wikimedia Commons, CC BY-SA 4.0",
@@ -1539,6 +2141,7 @@
   },
   {
    "id": "cet-govora",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/CET%20Govora%20%28dinspre%20nord-vest%29.JPG?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:CET_Govora_%28dinspre_nord-vest%29.JPG",
    "credit": "Tudorcfr90 / Wikimedia Commons, CC BY-SA 3.0",
@@ -1549,7 +2152,23 @@
    ]
   },
   {
+   "id": "autostrada-a1-sibiu",
+   "centru": 0.5,
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Autostrada_Sibiu_02.jpg?width=1920",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Autostrada_Sibiu_02.jpg",
+   "credit": "El bes / Wikimedia Commons, CC BY-SA 3.0",
+   "an": "2011",
+   "loc": "Autostrada A1 lângă Sibiu",
+   "cuvinte": [
+    "autostrada sibiu–pitești",
+    "autostrada sibiu-pitești",
+    "autostrăzii sibiu–pitești",
+    "autostrăzii sibiu-pitești"
+   ]
+  },
+  {
    "id": "dn7-valea-oltului",
+   "centru": 0.55,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2%2B1%20road%20on%20the%20DN7%2C%20Olt%20Valley%20section%2C%20Romania.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:2%2B1_road_on_the_DN7%2C_Olt_Valley_section%2C_Romania.jpg",
    "credit": "TrainSimFan / Wikimedia Commons, CC BY-SA 4.0",
@@ -1576,6 +2195,7 @@
   },
   {
    "id": "transalpina-vara",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Transalpina%20-%20panoramio.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Transalpina_-_panoramio.jpg",
    "credit": "Fülöp Attila / Wikimedia Commons, CC BY 3.0",
@@ -1596,6 +2216,7 @@
   },
   {
    "id": "drum-iarna-vidruta",
+   "centru": 0.75,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L%C3%A2ng%C4%83%20Curm%C4%83tura%20Vidru%C5%A3ei%20-%20panoramio.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:L%C3%A2ng%C4%83_Curm%C4%83tura_Vidru%C5%A3ei_-_panoramio.jpg",
    "credit": "Cioboata Andrei / Wikimedia Commons, CC BY 3.0",
@@ -1618,6 +2239,7 @@
   },
   {
    "id": "olanesti-drum",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baile%20Olanesti%2C%20Romania%20-%20panoramio%20%283%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Baile_Olanesti%2C_Romania_-_panoramio_%283%29.jpg",
    "credit": "Lucian Duma / Wikimedia Commons, CC BY-SA 3.0",
@@ -1637,6 +2259,7 @@
   },
   {
    "id": "brezoi-monument",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Monumentul%20Eroilor%20din%20ora%C8%99ul%20Brezoi.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Monumentul_Eroilor_din_ora%C8%99ul_Brezoi.jpg",
    "credit": "Claudiupt / Wikimedia Commons, CC0",
@@ -1657,6 +2280,7 @@
   },
   {
    "id": "malaia-vale",
+   "centru": 0.4,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Malaia%202020%20%284%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Malaia_2020_%284%29.jpg",
    "credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
@@ -1668,6 +2292,7 @@
   },
   {
    "id": "horezu-olari",
+   "centru": 0.45,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ceramics%20Museum%2C%20Olari%20Village%20%2855022998429%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ceramics_Museum%2C_Olari_Village_%2855022998429%29.jpg",
    "credit": "Jocelyn Erskine-Kellie / Wikimedia Commons, CC BY-SA 4.0",
@@ -1679,6 +2304,7 @@
   },
   {
    "id": "voineasa-lotru",
+   "centru": 0.35,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Lotru%20river%202011.3.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:RO_VL_Lotru_river_2011.3.jpg",
    "credit": "Țetcu Mircea Rareș / Wikimedia Commons, CC BY-SA 3.0",
@@ -1690,6 +2316,7 @@
   },
   {
    "id": "obarsia-lotrului-pod",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ob%C3%A2r%C8%99ia%20Lotrului%2C%20Lotru%2C%20bridge%2C%202022%20%2801%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Ob%C3%A2r%C8%99ia_Lotrului%2C_Lotru%2C_bridge%2C_2022_%2801%29.jpg",
    "credit": "Draceane / Wikimedia Commons, CC BY-SA 4.0",
@@ -1719,6 +2346,7 @@
   },
   {
    "id": "macara",
+   "centru": 0.6,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crane%20in%20Ramnicu%20Valcea.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Crane_in_Ramnicu_Valcea.jpg",
    "credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
@@ -1733,6 +2361,7 @@
   },
   {
    "id": "tema-pompieri-renault",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Renault%20K530%20Romanian%20fire%20truck.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Renault_K530_Romanian_fire_truck.jpg",
    "credit": "Spotting the World / Wikimedia Commons, CC BY 4.0",
@@ -1746,6 +2375,7 @@
   },
   {
    "id": "tema-pompieri-volvo",
+   "centru": 0.35,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pompieri%20-%20Sibiu%20%28Volvo%20FL%20240%29.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Pompieri_-_Sibiu_%28Volvo_FL_240%29.jpg",
    "credit": "Kyah117 / Wikimedia Commons, CC BY 4.0",
@@ -1759,6 +2389,7 @@
   },
   {
    "id": "tema-smurd-sprinter",
+   "centru": 0.62,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Smurd%20ambulanta%20c1%20sprinter.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Smurd_ambulanta_c1_sprinter.jpg",
    "credit": "Spotting the World / Wikimedia Commons, CC BY-SA 4.0",
@@ -1772,6 +2403,7 @@
   },
   {
    "id": "tema-politia-02",
+   "centru": 0.5,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2002.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Police_car_of_Romaina_02.jpg",
    "credit": "Dickelbers / Wikimedia Commons, CC BY-SA 4.0",
@@ -1789,6 +2421,7 @@
   },
   {
    "id": "tema-politia-04",
+   "centru": 0.72,
    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2004.jpg?width=1920",
    "sursa": "https://commons.wikimedia.org/wiki/File:Police_car_of_Romaina_04.jpg",
    "credit": "Dickelbers / Wikimedia Commons, CC BY-SA 4.0",
@@ -1803,6 +2436,61 @@
     "etilotest"
    ],
    "tema": true
+  },
+  {
+   "id": "piata-centrala-exterior",
+   "centru": 0.6,
+   "fisier": "editorial/foto/piata-centrala-exterior-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "Piața Centrală din Râmnicu Vâlcea",
+   "cuvinte": [
+    "piața centrală din râmnicu",
+    "piața centrală râmnicu",
+    "piața centrală a râmnicului",
+    "piața centrală din municipiu",
+    "piața centrală a municipiului",
+    "pieței centrale din râmnicu",
+    "pieței centrale râmnicu",
+    "pieței centrale a râmnicului",
+    "pieței centrale din municipiu",
+    "pieței centrale a municipiului"
+   ],
+   "oras": true,
+   "luni": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "piata-centrala-cosuri",
+   "centru": 0.48,
+   "fisier": "editorial/foto/piata-centrala-cosuri-2026-12-30.jpg",
+   "sursa": "",
+   "credit": "Foto: Vâlcea Clar",
+   "an": "2026",
+   "loc": "La Piața Centrală din Râmnicu Vâlcea",
+   "cuvinte": [
+    "piața centrală din râmnicu",
+    "piața centrală râmnicu",
+    "piața centrală a râmnicului",
+    "piața centrală din municipiu",
+    "piața centrală a municipiului",
+    "pieței centrale din râmnicu",
+    "pieței centrale râmnicu",
+    "pieței centrale a râmnicului",
+    "pieței centrale din municipiu",
+    "pieței centrale a municipiului"
+   ],
+   "luni": [
+    12,
+    1
+   ],
+   "pana_la": "01-08"
   }
  ]
 }

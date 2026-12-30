@@ -16,6 +16,7 @@ import ghid_restaurante
 import ghid_schi
 import imobiliare
 import prospetime
+import scrie_ne
 from media_assets import materialize_media
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -142,6 +143,23 @@ def image_html(article, hero=False):
         f'<img class="thumb" src="{u("/media/" + h(name))}" alt="{h(caption)}" loading="{"eager" if hero else "lazy"}">'
         f'<figcaption class="photo-note">{h(caption)}{attribution}</figcaption>'
         '</figure>'
+    )
+
+
+def video_html(article):
+    """Videoclipul propriu al articolului: câmpul `video` = {"fisier": "editorial/reels/<id>.mp4", "legenda": "…"}."""
+    video = article.get('video') or {}
+    sursa = ROOT / str(video.get('fisier') or '')
+    if not video.get('fisier') or not sursa.is_file():
+        return ''
+    nume = article['id'] + '.mp4'
+    (OUT / 'video').mkdir(exist_ok=True)
+    shutil.copy(sursa, OUT / 'video' / nume)
+    legenda = video.get('legenda') or ''
+    return (
+        '<figure class="story-video">'
+        f'<video controls playsinline preload="metadata" width="1080" height="1920" src="{u("/video/" + quote(nume))}#t=0.1" aria-label="{h(legenda)}"></video>'
+        f'<figcaption class="photo-note">{h(legenda)}</figcaption></figure>'
     )
 
 
@@ -462,7 +480,8 @@ RETELE = (
     ('Instagram', 'https://www.instagram.com/valceaclar/'),
     ('TikTok', 'https://www.tiktok.com/@valceaclar'),
 )
-TIP_HREF = 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
+WHATSAPP = scrie_ne.numar()
+TIP_HREF = u(scrie_ne.RUTA) if WHATSAPP else 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
 footer_html = (
     '<footer class="site-footer"><div class="footer-grid">'
     '<div class="footer-about">'
@@ -470,6 +489,7 @@ footer_html = (
     '<p>Știri locale din județul Vâlcea, cu sursele la vedere. Ce se întâmplă. Ce știm. Ce contează.</p>'
     f'<p><a class="footer-tip" href="{TIP_HREF}">Trimite o informație →</a></p>'
     '<p class="footer-mail"><a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a></p>'
+    + (f'<p class="footer-mail"><a href="{scrie_ne.legatura()}" rel="nofollow noopener">WhatsApp {scrie_ne.citibil(WHATSAPP)}</a></p>' if WHATSAPP else '') +
     '<p class="footer-social">' + ''.join(f'<a href="{url}" rel="noopener">{name}</a>' for name, url in RETELE) + '</p>'
     '</div>'
     '<nav aria-label="Secțiuni"><h2>Secțiuni</h2>'
@@ -500,6 +520,36 @@ def urmareste():
         '<p>Urmărește pagina și vezi știrile noi când apar.</p></div>'
         f'<a class="buton" href="{RETELE[0][1]}" rel="noopener">Urmărește Vâlcea Clar</a></aside>'
     )
+
+
+def _discutii():
+    """Discuțiile de pe Facebook, puse la dispoziție la construirea site-ului. Nu stau în depozit: e public,
+    iar istoricul lui ar păstra și comentariile șterse între timp. Fără fișier, articolele rămân neschimbate."""
+    cale = os.environ.get('VALCEA_CLAR_DISCUTII', '')
+    return json.loads(Path(cale).read_text(encoding='utf-8')) if cale and Path(cale).is_file() else {}
+
+
+discutii = _discutii()
+
+
+def discutie_facebook(article):
+    """{"<id articol>": {"link", "numar", "alese": [{"text", "data"}]}}; autorii nu apar niciodată."""
+    d = discutii.get(article['id'])
+    if not d or not d['link'].startswith('https://www.facebook.com/'):
+        return ''
+    numar, alese = d.get('numar') or 0, d.get('alese') or []
+    cate = f'{numar} {"comentariu" if numar == 1 else "de comentarii" if numar % 100 == 0 or numar % 100 > 19 else "comentarii"} pe Facebook'
+    citate = ''.join(
+        f'<li><blockquote>{h(c["text"])}</blockquote><small>Un cititor, pe Facebook · {h(short_date(c["data"]))}</small></li>'
+        for c in alese)
+    return (
+        '<section class="discutie"><h2>' + ('Ce spun cititorii pe Facebook' if alese else 'Discuția de pe Facebook') + '</h2>'
+        + (f'<ul>{citate}</ul>' if alese else '')
+        + f'<p><a class="buton" href="{h(d["link"])}" rel="nofollow noopener">Comentează și tu</a>'
+        + (f'<span>{cate}</span>' if numar else '') + '</p>'
+        + ('<p class="discutie-nota">Comentarii alese automat, cu inteligență artificială. Sunt părerile cititorilor, nu informații verificate de noi. '
+           '<a href="mailto:redactie@valceaclar.ro?subject=' + quote('Comentariu de pe Facebook') + '">Cere ștergerea unui comentariu</a></p>' if alese else '')
+        + '</section>')
 
 
 def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_path='/', body_class=''):
@@ -705,6 +755,7 @@ if current_articles:
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
         '</section>'
+        + scrie_ne.invitatie_acasa()
         + home_local_life()
         + urmareste()
     )
@@ -996,13 +1047,33 @@ def ghid_potrivit(article):
     )
 
 
+def grafic_articol(g):
+    """Bare orizontale de la zero: {"titlu", "nota", "dupa": n, "randuri": [["Etichetă", valoare, "text afișat"]]}."""
+    maxim = max(valoare for _, valoare, _ in g['randuri'])
+    randuri = ''.join(
+        f'<div role="row"><span role="rowheader">{h(eticheta)}</span>'
+        f'<i aria-hidden="true"><b style="width:{max(valoare / maxim * 100, .4):.1f}%"></b></i>'
+        f'<span role="cell">{h(text)}</span></div>' for eticheta, valoare, text in g['randuri'])
+    nota = f'<figcaption>{h(g["nota"])}</figcaption>' if g.get('nota') else ''
+    return (f'<figure class="art-grafic"><h2>{h(g["titlu"])}</h2>'
+            f'<div role="table" aria-label="{h(g["titlu"])}">{randuri}</div>{nota}</figure>')
+
+
+def corp_articol(article):
+    """Paragrafele și, dacă articolul are câmpul `grafic`, graficul după paragraful `dupa`."""
+    bucati = [f'<p>{h(p)}</p>' for p in article['paragraphs']]
+    if article.get('grafic'):
+        bucati.insert(article['grafic'].get('dupa', len(bucati)), grafic_articol(article['grafic']))
+    return ''.join(bucati)
+
+
 for article in articles:
     canonical_path = '/stiri/' + article['id'] + '/'
     canonical = route_url(canonical_path)
     fb = 'https://www.facebook.com/sharer/sharer.php?u=' + quote(canonical, safe='')
     wa = 'https://wa.me/?text=' + quote(article['headline'] + ' ' + canonical, safe='')
     mail = 'mailto:?subject=' + quote(article['headline']) + '&body=' + quote(canonical)
-    paragraphs = ''.join(f'<p>{h(p)}</p>' for p in article['paragraphs'])
+    paragraphs = corp_articol(article)
     article_media_html = image_html(article, True)
     article_media_block = f'<div class="article-media">{article_media_html}</div>' if article_media_html else ''
     sources = ''.join(
@@ -1020,11 +1091,14 @@ for article in articles:
         f'{article_media_block}'
         f'{product_signpost(article)}'
         f'<div class="article-body">{paragraphs}</div>'
+        f'{video_html(article)}'
         '<div class="share-bar" aria-label="Distribuie articolul"><span>Trimite mai departe</span>'
         f'<a href="{h(fb)}" rel="nofollow noopener">Facebook</a>'
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
         f'<a href="{h(mail)}">Email</a></div>'
+        f'{discutie_facebook(article)}'
         f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul>{nota_ai(article)}</section>'
+        f'{scrie_ne.invitatie_articol(article["headline"], canonical)}'
         f'{related_block(article)}'
         f'{ghid_potrivit(article)}'
         f'{urmareste()}'
@@ -1073,6 +1147,13 @@ write_route('pentru-firme', shell(
     'Pentru firme și organizatori — VÂLCEA CLAR', firme,
     'Cum apar localurile și evenimentele în ghidurile Vâlcea Clar și cum trimiți un comunicat.', '/pentru-firme/'))
 
+if WHATSAPP:
+    write_route(scrie_ne.RUTA.strip('/'), shell(
+        'Trimite o informație — VÂLCEA CLAR', scrie_ne.pagina(u),
+        'Cum trimiți redacției Vâlcea Clar o informație, o poză sau un document, pe WhatsApp ori pe e-mail.', scrie_ne.RUTA))
+    sectiuni = legal['confidentialitate']['sections']
+    sectiuni.insert(next(i for i, sec in enumerate(sectiuni) if sec[0] == 'Comunicate primite pe e-mail'), scrie_ne.CONFIDENTIALITATE)
+
 for slug in ['termeni', 'confidentialitate']:
     item = legal[slug]
     body = (
@@ -1103,6 +1184,8 @@ sitemap_entries = [
     ('/termeni/', ''),
     ('/confidentialitate/', ''),
 ]
+if WHATSAPP:
+    sitemap_entries.append((scrie_ne.RUTA, ''))
 for path, page_articles in product_routes + section_routes:
     page_dates = [parse_dt(article.get('published')) for article in page_articles]
     page_dates = [value for value in page_dates if value]

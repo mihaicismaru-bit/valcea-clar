@@ -1116,6 +1116,13 @@ body.theme-editorial-2026{
 /* Decembrie 2026: drumul cititorului venit de pe Facebook (citește, trimite mai departe, revine) */
 .buton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:var(--radius);background:var(--accent);color:#fff;font:700 15px/1.2 var(--ui);text-decoration:none}
 .buton:hover{background:#6f1a26}
+.discutie{margin:32px 0 0;padding-top:16px;border-top:3px solid var(--ink)}
+.discutie h2{margin:0 0 12px;font:700 26px/1.15 var(--display)}
+.discutie ul{margin:0 0 20px;padding:0;list-style:none}
+.discutie li{padding:14px 0;border-bottom:1px solid var(--line)}
+.discutie blockquote{margin:0 0 6px;font-size:18px;line-height:1.5;overflow-wrap:anywhere}
+.discutie small,.discutie-nota{color:var(--muted);font-size:14px}
+.discutie p{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 12px}
 .urmareste{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;margin:32px 0 0;padding:20px;border-radius:var(--radius);background:var(--accent-soft)}
 .urmareste strong{font:700 21px/1.2 var(--display)}
 .urmareste p{margin:4px 0 0;font-size:15px}
@@ -1195,4 +1202,29 @@ body.theme-editorial-2026{
   .event-card{gap:12px}.ghid .event-pret{font-size:15px}
   .ghid .event-facts{display:flex}.ghid .event-facts span{display:inline;margin:0}.ghid .event-facts span:not(:last-child)::after{display:inline;margin-left:8px}.ghid .event-facts{gap:2px 8px}
   .film-ore>span:first-child{flex-basis:100%}
+}
+.story-video{margin:28px 0;max-width:380px}.story-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#141414}
+
+.art-grafic{margin:30px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--ui)}
+.art-grafic h2{margin:0 0 14px;font:700 18px/1.3 var(--ui)}
+.art-grafic [role=table]{display:grid;gap:12px}
+.art-grafic [role=row]{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:15px;line-height:1.35}
+.art-grafic i{grid-column:1/-1;grid-row:2;height:12px;background:var(--soft);display:block}
+.art-grafic b{display:block;height:100%;background:var(--accent)}
+.art-grafic [role=cell]{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.art-grafic figcaption{margin-top:14px;font-size:13px;line-height:1.45;color:var(--muted)}
+
+/* Contactul pe WhatsApp: butoane conturate, ca să nu concureze cu acțiunea principală a fiecărui bloc */
+.buton-contur{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 18px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--accent);font:700 15px/1.2 var(--ui);text-decoration:none}
+.buton-contur:hover{background:var(--accent);color:#fff}
+.wa-simbol{flex:none;width:18px;height:18px;margin-right:8px;fill:currentColor}
+.scrie-ne{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;margin:24px 0 0;padding:18px 0 4px;border-top:1px solid var(--line)}
+.scrie-ne p{margin:0;color:var(--muted);font:400 15px/1.45 var(--ui)}
+.scrie-ne strong{display:block;color:var(--ink);font:700 19px/1.25 var(--display)}
+.scrie-ne .buton-contur{flex:none}
+.scrie-ne-cai{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 12px}
+.scrie-ne-date{color:var(--muted);font:400 15px/1.6 var(--ui)}
+@media(max-width:620px){
+  .scrie-ne{align-items:stretch;flex-direction:column}
+  .scrie-ne-cai{flex-direction:column}
 }

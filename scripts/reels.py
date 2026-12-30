@@ -21,6 +21,7 @@ Reguli:
 - o intrare cu `doar_reel` în editorial/social nu are articol și nici postare foto, doar Reel;
 - dacă există editorial/reels/<id>.mp4, se publică acel videoclip pregătit (ex. o urare), cu
   textul din câmpul `reel`, fără eticheta seriei de știri;
+- când Instagram refuză încărcarea, Reel-ul se reia mai târziu doar acolo (vezi `reia_instagram`);
 - nimic noaptea (23–7), ca știrile vechi să nu consume locurile zilei la o oră fără public;
 - nimic dacă editorial/reels.json are "activ": false sau există sync/pauza.
 
@@ -56,6 +57,7 @@ ORA_RO = ZoneInfo('Europe/Bucharest')
 MAX_VECHIME_ORE = 24
 ORE_PROASPATA = 3  # seria se numește „Ce s-a întâmplat azi”: știrile de acum au întâietate
 MAX_INCERCARI = 2
+MAX_RELUARI_IG = 4  # după primul refuz; pe 30 decembrie 2026 același fișier a trecut la 25–45 de minute după refuz
 ORE_FOTO_DIFERITA = 48
 PAUZA_MINUTE = 40  # între două Reels; aceeași valoare în reels-urmatorul.yml
 # Sănătatea și sportul au urcat pe 25 decembrie 2026: știrile cu cele mai multe vizualizări pe Facebook.
@@ -107,7 +109,7 @@ def foto_site(art_id: str, descarca=social_vizual._descarca) -> tuple[bytes, dic
             except Exception:
                 continue
             if social_vizual._imagine_buna(continut):
-                return continut, meta
+                return continut, {**meta, 'url_imagine': url}
     return None
 
 
@@ -139,8 +141,9 @@ def prea_devreme(evidenta: dict, acum: datetime) -> bool:
 def mai_sunt(stare: Path, acum: datetime) -> bool:
     """Mai e o știre de publicat azi, după pauza dintre Reels? reels-urmatorul.yml pornește atunci rularea."""
     cfg, evidenta = config(), social.citeste_json(stare / 'reels.json', {})
-    return bool(cfg['activ'] and not e_noapte(acum + timedelta(minutes=PAUZA_MINUTE))
-                and de_publicat(evidenta, acum, int(cfg['max_pe_zi'])))
+    urmatorul = acum + timedelta(minutes=PAUZA_MINUTE)
+    return bool(cfg['activ'] and not e_noapte(urmatorul)
+                and (de_publicat(evidenta, acum, int(cfg['max_pe_zi'])) or de_reluat_ig(evidenta, urmatorul)))
 
 
 def e_proaspata(art: dict, acum: datetime) -> bool:
@@ -183,7 +186,25 @@ def candidati(evidenta: dict, acum: datetime) -> list[dict]:
     return sorted(rezultat, key=cheie)
 
 
+def de_reluat_ig(evidenta: dict, acum: datetime) -> list[dict]:
+    """Știrile publicate pe Facebook, dar refuzate la încărcare de Instagram, cărora le-a venit rândul."""
+    lista = []
+    for art_id, e in evidenta.items():
+        refuz, cale = e.get('instagram_refuz'), social.SOCIAL / f'{art_id}.json'
+        if not refuz or e.get('instagram') or e.get('reluari_ig', 0) >= MAX_RELUARI_IG or not cale.is_file():
+            continue
+        art = json.loads(cale.read_text(encoding='utf-8'))
+        if acum - datetime.fromisoformat(refuz) >= timedelta(minutes=PAUZA_MINUTE - 5) and \
+                acum - datetime.fromisoformat(art['published']) <= timedelta(hours=MAX_VECHIME_ORE):
+            lista.append(art)
+    return lista
+
+
 # ---------------------------------------------------------------- Meta
+
+class IncarcareRefuzata(RuntimeError):
+    """Meta a refuzat fișierul înainte de publicare, deci reluarea nu poate dubla postarea."""
+
 
 def _rupload(url: str, token: str, video: bytes) -> dict:
     req = urllib.request.Request(url, data=video, method='POST', headers={
@@ -193,8 +214,9 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
         with urllib.request.urlopen(req, timeout=300) as resp:
             return json.loads(resp.read().decode() or '{}')
     except urllib.error.HTTPError as err:
-        detalii = err.read()[:300].decode('utf-8', 'replace')
-        raise RuntimeError(f'Încărcarea video a eșuat: HTTP {err.code} {detalii}') from None
+        motiv = err.read().decode('utf-8', 'replace')[:300].replace(token, '***')
+        print(f'Răspunsul la încărcare: {motiv}')
+        raise IncarcareRefuzata(f'Încărcarea video a eșuat: HTTP {err.code}') from None
 
 
 def legenda_facebook(art: dict, credit: str) -> str:
@@ -260,11 +282,13 @@ def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, l
 
 
 def reel_instagram(ig_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
-    return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi)
+    # videoclipul din articol (câmpul `video`) e public pe site: a doua cale, dacă încărcarea directă e refuzată
+    adresa = f'https://valceaclar.ro/video/{art["id"]}.mp4' if (PREGATITE / f'{art["id"]}.mp4').is_file() else ''
+    return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi, adresa=adresa)
 
 
 def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=time.sleep,
-                      coautori: list[str] | None = None, ai: bool = False) -> str:
+                      coautori: list[str] | None = None, ai: bool = False, adresa: str = '') -> str:
     """`coautori`: conturi invitate la postarea comună (Collab); apare la ele după ce acceptă invitația."""
     extra = {'collaborators': json.dumps(coautori)} if coautori else {}
     if ai:  # eticheta AI se pune doar acum: după publicare, API-ul Instagram nu o mai schimbă
@@ -273,11 +297,10 @@ def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=
                              caption=legenda, share_to_feed='true', **extra)
     try:
         _rupload(container['uri'], token, video)
-    except RuntimeError as err:  # a doua cale oficială: Instagram ia singur fișierul de la o adresă publică
-        adresa = os.environ.get('VIDEO_PUBLIC')
-        if not adresa:
+    except RuntimeError as err:
+        if not adresa or not social.pagina_live(adresa):
             raise
-        print(f'{err}; încerc de la adresa publică')
+        print(f'{err}; Instagram ia videoclipul de pe site.')
         container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', video_url=adresa,
                                  caption=legenda, share_to_feed='true', **extra)
     for _ in range(40):
@@ -333,6 +356,34 @@ def proba(art_id: str, iesire: Path) -> int:
     return 0
 
 
+def reia_instagram(evidenta: dict, cale_ev: Path, token: str, iesire: Path, acum: datetime) -> None:
+    """Reia doar Instagramul, câte o știre pe rulare. Facebook și TikTok nu sunt atinse, iar locurile zilei nu se consumă."""
+    for art in de_reluat_ig(evidenta, acum):
+        if not social.pagina_live(art['url']):  # articolul a fost retras între timp
+            continue
+        e = evidenta[art['id']]
+        e['reluari_ig'] = e.get('reluari_ig', 0) + 1
+        try:
+            facut = fa_video(art, iesire)
+            if not facut:
+                raise RuntimeError('fotografia nu mai e disponibilă')
+            pagina, token = social.deschide_pagina(token)
+            ig_id = pagina['instagram_business_account']['id']
+            e['instagram'] = reel_instagram(ig_id, token, facut[0].read_bytes(), art, facut[1].get('credit', ''))
+            print(f'Reel Instagram, la reluarea {e["reluari_ig"]}: {art["headline"]}')
+            e.pop('instagram_refuz')
+            e.pop('eroare', None)
+        except IncarcareRefuzata as err:
+            e['instagram_refuz'] = acum.replace(microsecond=0).isoformat()
+            print(f'Instagram refuză din nou {art["id"]} (reluarea {e["reluari_ig"]} din {MAX_RELUARI_IG}): {err}')
+        except Exception as err:  # poate a apucat să publice: nu mai reluăm, ca să nu apară de două ori
+            e.pop('instagram_refuz')
+            e['eroare'] = str(err)[:200]
+            print(f'Eroare la reluarea {art["id"]}: {e["eroare"]}')
+        cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        return
+
+
 def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
     cfg = config()
     if not cfg['activ'] and not fortat:
@@ -341,6 +392,8 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
     cale_ev = stare / 'reels.json'
     evidenta = social.citeste_json(cale_ev, {})
     acum = datetime.now(timezone.utc)
+    if not fortat and not e_noapte(acum):
+        reia_instagram(evidenta, cale_ev, token, iesire, acum)
     if fortat:
         lista = [json.loads((social.SOCIAL / f'{fortat}.json').read_text(encoding='utf-8'))]
     elif e_noapte(acum):
@@ -380,13 +433,18 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         e['incercari'] = e.get('incercari', 0) + 1
         credit = meta.get('credit', '')
         try:
-            if not e.get('facebook') and 'facebook' in art.get('retele', ['facebook']):
+            if not e.get('facebook'):
                 e['facebook'] = reel_facebook(pagina['id'], token, video, art, credit)
                 print(f'Reel Facebook: {art["headline"]}')
             if ig_id and not e.get('instagram'):
-                e['instagram'] = reel_instagram(ig_id, token, video, art, credit)
-                print(f'Reel Instagram: {art["headline"]}')
-            e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+                try:
+                    e['instagram'] = reel_instagram(ig_id, token, video, art, credit)
+                    e.pop('instagram_refuz', None)
+                    print(f'Reel Instagram: {art["headline"]}')
+                except IncarcareRefuzata as err:  # pe Facebook e publicat; Instagramul se reia separat
+                    e['instagram_refuz'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+                    print(f'Instagram a refuzat {art["id"]}, îl reiau mai târziu: {err}')
+            e['publicat'] = e.get('publicat') or datetime.now(timezone.utc).replace(microsecond=0).isoformat()
             if meta.get('amprenta'):
                 e['foto'] = meta['amprenta']
             e.pop('eroare', None)

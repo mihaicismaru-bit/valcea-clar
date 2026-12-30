@@ -214,6 +214,60 @@ class TestReels(unittest.TestCase):
         self.assertEqual(up.call_count, 2)
         self.assertIn(('POST', 'v1/comments', None), apeluri)
 
+    def ruleaza_refuz(self, ig, minute=0):
+        """O rulare la `minute` după refuz; întoarce evidența și apelurile (Facebook, Instagram, TikTok)."""
+        cale = self.stare / 'reels.json'
+        if minute:
+            ev = json.loads(cale.read_text(encoding='utf-8'))
+            ev['a']['instagram_refuz'] = (datetime.now(timezone.utc) - timedelta(minutes=minute)).isoformat()
+            cale.write_text(json.dumps(ev), encoding='utf-8')
+        video = self.stare / 'a.mp4'
+        video.write_bytes(b'mp4')
+        pagina = {'id': 'P', 'instagram_business_account': {'id': 'IG'}}
+        with mock.patch.object(social, 'pagina_live', return_value=True), \
+                mock.patch.object(reels, 'fa_video', return_value=(video, {'credit': 'Foto: X'})), \
+                mock.patch.object(social, 'deschide_pagina', return_value=(pagina, 't')), \
+                mock.patch.object(reels, 'reel_facebook', return_value='fb1') as fb, \
+                mock.patch.object(reels, 'reel_instagram', side_effect=ig) as insta, \
+                mock.patch.object(reels.buffer, 'publica') as tiktok:
+            reels.posteaza(self.stare, 'tok', self.stare / 'v')
+        return json.loads(cale.read_text(encoding='utf-8'))['a'], (fb.call_count, insta.call_count, tiktok.call_count)
+
+    def test_instagram_refuzat_se_reia_doar_acolo(self):
+        self.cfg.write_text('{"activ": true, "max_pe_zi": 1, "tiktok": true}', encoding='utf-8')
+        self.scrie(articol('a'))
+        refuz = reels.IncarcareRefuzata('HTTP 400')
+        e, apeluri = self.ruleaza_refuz(refuz)
+        self.assertEqual((e['facebook'], 'publicat' in e, 'instagram' in e, apeluri), ('fb1', True, False, (1, 1, 1)))
+        self.assertTrue(reels.mai_sunt(self.stare, datetime.now(timezone.utc)))
+        self.assertEqual(self.ruleaza_refuz(refuz)[1], (0, 0, 0))  # prea devreme
+        publicat = e['publicat']
+        e, apeluri = self.ruleaza_refuz(refuz, 41)
+        self.assertEqual((e['reluari_ig'], apeluri), (1, (0, 1, 0)))
+        e, apeluri = self.ruleaza_refuz(['ig1'], 41)
+        self.assertEqual((e['instagram'], e['publicat'], apeluri), ('ig1', publicat, (0, 1, 0)))
+        self.assertNotIn('instagram_refuz', e)
+        self.assertFalse(reels.mai_sunt(self.stare, datetime.now(timezone.utc)))
+
+    def test_reluarile_pe_instagram_au_limite(self):
+        self.scrie(articol('a'))
+        self.scrie(articol('veche', ore_in_urma=30))
+        acum = datetime.now(timezone.utc)
+        refuz = {'facebook': 'f', 'instagram_refuz': (acum - timedelta(hours=1)).isoformat()}
+        ids = lambda ev: [a['id'] for a in reels.de_reluat_ig(ev, acum)]
+        self.assertEqual(ids({'a': refuz, 'veche': refuz, 'stearsa': refuz}), ['a'])
+        self.assertEqual(ids({'a': {**refuz, 'reluari_ig': reels.MAX_RELUARI_IG}}), [])
+        # refuzurile de dinaintea reluării automate nu au `instagram_refuz` și rămân nepublicate
+        self.assertEqual(ids({'a': {'facebook': 'f', 'incercari': 2, 'eroare': 'Încărcarea video a eșuat: HTTP 400'}}), [])
+
+    def test_eroare_neclara_la_reluare_nu_se_repeta(self):
+        self.cfg.write_text('{"activ": true}', encoding='utf-8')
+        self.scrie(articol('a'))
+        self.ruleaza_refuz(reels.IncarcareRefuzata('HTTP 400'))
+        e, _ = self.ruleaza_refuz(RuntimeError('Graph 500'), 41)
+        self.assertNotIn('instagram_refuz', e)
+        self.assertEqual(e['eroare'], 'Graph 500')
+
     def test_legende_cu_credit_fara_link_in_text_fb(self):
         art = articol('a')
         self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'),

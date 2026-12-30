@@ -16,6 +16,8 @@ on:
     branches: [main]
     paths:
       - 'sync/run-now'
+      - 'sync/fara-comentarii'
+      - 'scripts/discutii.py'
       - 'scripts/build.py'
       - 'scripts/history_projection.py'
       - 'scripts/enrich_metadata.py'
@@ -37,6 +39,7 @@ on:
       - 'content/schi.js'
       - 'content/schi.json'
       - 'scripts/ghid_schi.py'
+      - 'scripts/scrie_ne.py'
       - 'content/vendor/**'
       - 'scripts/ghid_restaurante.py'
       - 'scripts/prospetime.py'
@@ -188,9 +191,25 @@ jobs:
         if: steps.state.outputs.deploy == 'true'
         run: python3 -m unittest discover -s tests -v
 
+      # Comentariile se recitesc la fiecare publicare. Dacă pasul cade, site-ul se publică fără ele.
+      - name: Comentariile de pe Facebook
+        if: steps.state.outputs.deploy == 'true'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          set -euo pipefail
+          pip install --quiet 'anthropic>=2.19,<3'
+          git fetch -q --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare "$RUNNER_TEMP/stare" FETCH_HEAD
+          python3 scripts/discutii.py --stare "$RUNNER_TEMP/stare" --iesire "$RUNNER_TEMP/discutii.json"
+          bash scripts/salveaza_stare.sh "$RUNNER_TEMP/stare" 'comentarii'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
       - name: Build production site
         if: steps.state.outputs.deploy == 'true'
-        run: python3 scripts/build.py
+        run: VALCEA_CLAR_DISCUTII="$RUNNER_TEMP/discutii.json" python3 scripts/build.py
 
       - name: Validate historical projection contract
         if: steps.state.outputs.deploy == 'true'

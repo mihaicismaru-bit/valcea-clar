@@ -31,6 +31,8 @@ import reels  # noqa: E402
 import social  # noqa: E402
 
 VOCILE = social.ROOT / 'editorial' / 'vocile'
+# clipul e public în depozit: a doua cale spre Instagram, dacă încărcarea directă e refuzată
+ADRESA_VIDEO = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/vocile/'
 ETICHETA_AI = 'personaj ai'
 # Lista de control, bifată la vizionarea clipului final. Fiecare punct a fost o greșeală reală.
 CONTROL = {
@@ -81,7 +83,8 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
             print(f'Reel Facebook: {clip_id} ({e["facebook"]})')
         if ig_id and not e.get('instagram'):
             e['instagram'] = reels.publica_instagram(ig_id, token, video, clip['instagram'],
-                                                      coautori=clip.get('instagram_coautori'), ai=True)
+                                                      coautori=clip.get('instagram_coautori'), ai=True,
+                                                      adresa=ADRESA_VIDEO + clip['video'])
             print(f'Reel Instagram: {clip_id} ({e["instagram"]})')
         e['publicat'] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
         e.pop('eroare', None)
