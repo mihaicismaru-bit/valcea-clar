@@ -1,0 +1,55 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-camin-persoane-varstnice-medic-specialist-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: Căminul pentru Persoane Vârstnice va avea un post de medic specialist",
+  "dek": "Din 1 ianuarie 2027, un post vacant de medic de la Căminul pentru Persoane Vârstnice devine post de medic specialist, potrivit hotărârii Consiliului Local din 22 decembrie.",
+  "paragraphs": [
+   "Începând cu 1 ianuarie 2027, un post vacant de medic din Compartimentul Socio-Medical al Căminului pentru Persoane Vârstnice Râmnicu Vâlcea se transformă în post de medic specialist. Hotărârea nr. 497 a fost adoptată de Consiliul Local pe 22 decembrie.",
+   "Modificarea se face în statul de funcții al căminului. În Regulamentul de organizare și funcționare, funcția „medic” din lista posturilor devine „medic specialist”, tot cu un post.",
+   "Hotărârea a întrunit 23 de voturi „pentru”, niciunul „împotrivă” și nicio abținere, cu toți cei 23 de consilieri în funcție prezenți. Aplicarea ei revine Căminului pentru Persoane Vârstnice Râmnicu Vâlcea."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 497 din 22 decembrie 2026",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/B73867D6D9858452C2258EDD0039DA53/$FILE/hotarirea%20497%20-%2022%20decembrie%202026%20-%20modificare%20stat%20functii%20si%20ROF%20Camin.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Din 1 ianuarie 2027, Căminul pentru Persoane Vârstnice din Râmnicu Vâlcea are un post de medic specialist în loc de unul vacant de medic. Consiliul Local a votat modificarea pe 22 decembrie. Urmăriți VÂLCEA CLAR pentru știri verificate din județ.",
+  "instagram": "Căminul pentru Persoane Vârstnice din Râmnicu Vâlcea va avea, din 1 ianuarie 2027, un post de medic specialist. Un post vacant de medic se transformă, prin hotărârea Consiliului Local din 22 decembrie. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "2b52b9c698ba",
+  "sursa": "primaria-rmv-hcl",
+  "sursa_url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/B73867D6D9858452C2258EDD0039DA53/$FILE/hotarirea%20497%20-%2022%20decembrie%202026%20-%20modificare%20stat%20functii%20si%20ROF%20Camin.htm",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Căminul pentru Persoane Vârstnice va avea un post de medic specialist",
+     "problema": "Titlul spune că va exista un post de medic specialist, dar sursa spune doar că un post vacant de medic se transformă în post de medic specialist. Postul rămâne vacant, deci titlul poate sugera angajarea unui medic sau un post nou. Titlul trebuie să spună că postul se transformă, de exemplu „Un post de medic de la Căminul pentru Persoane Vârstnice devine post de medic specialist”.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Datele, numărul hotărârii, voturile și prezența sunt corecte față de sursă. Titlul poate induce în eroare, pentru că postul este vacant și doar se transformă. Cere o corectură mică de titlu."
+  },
+  "probleme_prima_ciorna": 1,
+  "titlu": null,
+  "scris": "2026-12-30T17:55:19+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
