@@ -1,11 +1,11 @@
 {
- "cand": "2026-12-30T11:53:39+00:00",
+ "cand": "2026-12-30T13:53:43+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
    "http": 200,
    "linkuri": 55,
-   "noi": 29,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -25,8 +25,8 @@
   {
    "sursa": "cj-valcea-hotarari",
    "http": 200,
-   "linkuri": 343,
-   "noi": 0,
+   "linkuri": 345,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -159,7 +159,7 @@
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -270,28 +270,28 @@
   {
    "sursa": "agerpres-comunicate",
    "http": 200,
-   "linkuri": 1,
-   "noi": 1,
+   "linkuri": 0,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-social",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-administratie",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "agerpres-economic",
    "http": 200,
-   "linkuri": 1,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
@@ -334,7 +334,7 @@
    "sursa": "curierul-de-valcea",
    "http": 200,
    "linkuri": 319,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -355,7 +355,7 @@
    "sursa": "jurnalul-olteniei",
    "http": 200,
    "linkuri": 5,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -369,14 +369,14 @@
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 64,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 110,
-   "noi": 1,
+   "noi": 2,
    "eroare": ""
   },
   {
