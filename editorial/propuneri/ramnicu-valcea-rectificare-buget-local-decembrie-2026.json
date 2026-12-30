@@ -1,0 +1,56 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-rectificare-buget-local-decembrie-2026",
+  "section": "BANI PUBLICI",
+  "headline": "Râmnicu Vâlcea: bugetul local pe 2026 crește cu 2.763.720 de lei",
+  "dek": "Consiliul Local a aprobat pe 22 decembrie o nouă rectificare. Bugetul ajunge la 802.300.270 de lei la venituri și 807.229.270 de lei la cheltuieli.",
+  "paragraphs": [
+   "Consiliul Local al municipiului Râmnicu Vâlcea a aprobat pe 22 decembrie rectificarea bugetului local pe 2026, prin Hotărârea nr. 512. Bugetul crește cu 2.763.720 de lei, atât la venituri, cât și la cheltuieli.",
+   "După rectificare, bugetul are 802.300.270 de lei la partea de venituri și 807.229.270 de lei la partea de cheltuieli. În cifra totală a cheltuielilor intră 4.929.000 de lei, excedent din anul 2025.",
+   "Bugetul inițial, aprobat prin Hotărârea nr. 118/2026, avea 738.146.470 de lei la venituri și 743.075.470 de lei la cheltuieli. Ulterior fusese rectificat până la 799.536.550 de lei la venituri și 804.465.550 de lei la cheltuieli.",
+   "Hotărârea invocă și Hotărârea Guvernului nr. 1065/2026, privind sumele pentru finanțarea instituțiilor publice de spectacole. Hotărârea a fost votată de toți cei 23 de consilieri prezenți, iar anexele nr. 1b, 2b și 3–8 rămân nemodificate. Direcția Economico-Financiară se ocupă de punerea ei în aplicare."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 512 din 22 decembrie 2026 privind rectificarea bugetului local pe anul 2026",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/AF84F6987439509AC2258EDD003C41DC/$FILE/hotarirea%20512%20-%2022%20decembrie%202026%20-%20rectificare%20buget%20local%20pe%20anul%202026.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Bugetul local al Râmnicului Vâlcea pe 2026 crește cu 2.763.720 de lei, ajungând la 807.229.270 de lei la cheltuieli. Consiliul Local a votat rectificarea pe 22 decembrie. Urmăriți pagina VÂLCEA CLAR pentru știri din județ.",
+  "instagram": "Bugetul local al Râmnicului Vâlcea pe 2026 a fost rectificat pe 22 decembrie. Suma crește cu 2.763.720 de lei, la venituri și la cheltuieli. Cheltuielile ajung la 807.229.270 de lei. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "24a9e9dcb03b",
+  "sursa": "primaria-rmv-hcl",
+  "sursa_url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/AF84F6987439509AC2258EDD003C41DC/$FILE/hotarirea%20512%20-%2022%20decembrie%202026%20-%20rectificare%20buget%20local%20pe%20anul%202026.htm",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Hotărârea invocă și Hotărârea Guvernului nr. 1065/2026, privind sumele pentru finanțarea instituțiilor publice de spectacole. Hotărârea a fost votată",
+     "problema": "Cuvântul „Hotărârea” apare de patru ori în două propoziții consecutive, cu sensuri diferite (hotărârea consiliului și hotărârea guvernului). Se poate încurca cititorul. Mai clar: „Documentul se bazează și pe HG nr. 1065/2026”, apoi „Consiliul a votat-o cu 23 de voturi”.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, data, numărul hotărârii și votul se potrivesc cu sursa. Nu există persoane private, senzaționalism sau afirmații inventate. Rămâne de corectat doar repetarea cuvântului „Hotărârea” în ultimul paragraf. Mai e un detaliu de stil: articolul nu spune pentru ce sunt banii în plus, fiindcă sursa nu o spune. Subiectul e administrativ-financiar, nu politic, iar sursa e T1."
+  },
+  "probleme_prima_ciorna": 1,
+  "titlu": null,
+  "scris": "2026-12-30T13:55:38+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
