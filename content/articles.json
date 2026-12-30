@@ -18,6 +18,7 @@
         "Cât revine pe om? Împărțită la cei 11.500, suma înseamnă cam 30.700 de lei pe an, adică în jur de 2.550 de lei pe lună. Este o medie calculată de noi, nu suma primită de fiecare: la un asistent angajat, primăria plătește și contribuțiile. Legea bugetului prevede că primăriile adaugă și bani proprii, ca să acopere tot costul.",
         "De ce e suma atât de mare aici? Nu pentru că un vâlcean ar primi mai mult. Împărțită la toți oamenii cu handicap grav care trăiesc acasă, suma e de 28.100 de lei pe an în Vâlcea și de 28.700 în toată țara. Diferența o face numărul lor: 12.576 în Vâlcea, față de 7.892 în Dolj și 6.368 în Gorj. Oltul are și mai mulți, 15.621. În Vâlcea erau 11.407 în martie 2021, deci numărul a crescut cu 10% în cinci ani.",
         "Îngrijirea într-un centru costă mai mult. Pentru centrele de zi și cele rezidențiale pentru adulți cu handicap, bugetul pe 2027 prevede 50,5 milioane de lei. La 31 martie, statistica arată 483 de oameni în centre, deci în jur de 8.700 de lei pe lună de om. Acolo însă suma acoperă și cazarea, masa și personalul.",
+        "Ce aleg oamenii? În 2025, direcția județeană de asistență socială a trimis primăriilor 2.926 de acorduri, arată raportul ei de activitate. 805 oameni au cerut asistent personal, iar 2.121 au cerut indemnizația, adică peste șapte din zece. Sunt opțiunile din acel an, nu situația tuturor celor 11.500.",
         "Față de legea bugetului pe 2026, suma pentru handicap grav crește cu 10,8 milioane de lei, adică 3,2%. Anexele nu arată câți vâlceni au asistent angajat și câți iau indemnizația și nici cât primește fiecare primărie. Împărțirea pe localități se face separat, după aprobarea bugetului. Episodul 2 apare pe 31 decembrie: toți banii Vâlcii din buget și pe ce se duc."
       ],
       "grafic": {
@@ -116,6 +117,11 @@
         {
           "name": "Ministerul Muncii — raport statistic privind asistența socială, semestrul I 2026",
           "url": "https://mmuncii.gov.ro/wp-content/uploads/2026/10/Raport_sem_I_2026.pdf.pdf",
+          "tier": "T1"
+        },
+        {
+          "name": "Direcția Generală de Asistență Socială și Protecția Copilului Vâlcea — raportul de activitate pe 2025, pagina 29",
+          "url": "https://dgaspc-vl.ro/images/15062026.pdf",
           "tier": "T1"
         },
         {
