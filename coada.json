@@ -1,48 +1,5 @@
 [
  {
-  "id": "b05c8206fe78",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/23/foto-un-deceniu-de-solidaritate-la-dragasani-anul-acesta-voluntarii-au-oferit-peste-40-de-cadouri-la-ionesti-si-stefanesti/",
-  "text": "FOTO – Un deceniu de solidaritate la Drăgășani. Anul acesta, voluntarii au oferit peste 40 de cadouri la Ionești și Ștefănești",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b05c8206fe78",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Poveste de voluntariat cu cadouri, fără informație utilă pentru cititori."
-  }
- },
- {
-  "id": "a7b5603548b0",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/23/foto-tanar-din-valcea-ranit-intr-un-accident-la-sibiu-o-femeie-insarcinata-a-ajuns-si-ea-la-spital/",
-  "text": "FOTO – Tânăr din Vâlcea, rănit într-un accident la Sibiu. O femeie însărcinată a ajuns și ea la spital",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a7b5603548b0",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "prioritate": "3",
-   "motiv": "Accident rutier la Sibiu cu un tânăr din Vâlcea rănit; eveniment din afara județului, aflat din presă."
-  }
- },
- {
   "id": "4240eb15ec58",
   "sursa": "agerpres-comunicate",
   "sursa_nume": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
@@ -9065,6 +9022,30 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T01:53:06+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "c33b170a0e05",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/administratie/anunt-important-pentru-evitarea-aglomeratiei-la-ghiseele-de-plata-a-impozitelor-pentru-anul-2027-in-ramnicu-valcea/",
+  "text": "ANUNȚ IMPORTANT pentru evitarea aglomerației la ghișeele de plată a impozitelor pentru anul 2027, în Râmnicu Vâlcea",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-30T05:53:27+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "7af05c115d09",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/politica/telemedicina-ajunge-si-mai-aproape-de-locuitorii-judetului-valcea-deputatul-antonio-popescu-prezinta-detalii/",
+  "text": "Telemedicina ajunge și mai aproape de locuitorii județului Vâlcea! Deputatul Antonio Popescu prezintă detalii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-30T05:53:27+00:00",
   "stare": "nou"
  }
 ]
