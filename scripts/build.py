@@ -544,7 +544,7 @@ def discutie_facebook(article):
         + (f'<ul>{citate}</ul>' if alese else '')
         + f'<p><a class="buton" href="{h(d["link"])}" rel="nofollow noopener">Comentează și tu</a>'
         + (f'<span>{cate}</span>' if numar else '') + '</p>'
-        + ('<p class="discutie-nota">Comentarii alese de redacție. Sunt părerile cititorilor, nu informații verificate de noi. '
+        + ('<p class="discutie-nota">Comentarii alese automat, cu inteligență artificială. Sunt părerile cititorilor, nu informații verificate de noi. '
            '<a href="mailto:redactie@valceaclar.ro?subject=' + quote('Comentariu de pe Facebook') + '">Cere ștergerea unui comentariu</a></p>' if alese else '')
         + '</section>')
 

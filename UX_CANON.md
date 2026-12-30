@@ -43,10 +43,11 @@ Each current story appears in only one homepage block. Placeholder tiles (empty 
 7. format signpost
 8. article body
 9. share buttons (after the text)
-10. sources and documents
-11. related stories: two from the same section, then the newest from the others
-12. one guide that fits the section; never under SIGURANȚĂ stories
-13. invitation to follow the Facebook page
+10. Facebook discussion: up to four selected reader comments without names, and the “Comentează și tu” button; never under accidents, deaths, crimes or minors
+11. sources and documents
+12. related stories: two from the same section, then the newest from the others
+13. one guide that fits the section; never under SIGURANȚĂ stories
+14. invitation to follow the Facebook page
 
 ## Commercial rules
 
