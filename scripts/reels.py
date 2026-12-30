@@ -193,6 +193,8 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
         with urllib.request.urlopen(req, timeout=300) as resp:
             return json.loads(resp.read().decode() or '{}')
     except urllib.error.HTTPError as err:
+        motiv = err.read().decode('utf-8', 'replace')[:300].replace(token, '***')
+        print(f'Răspunsul la încărcare: {motiv}')
         raise RuntimeError(f'Încărcarea video a eșuat: HTTP {err.code}') from None
 
 
@@ -259,18 +261,27 @@ def publica_facebook(pagina_id: str, token: str, video: bytes, descriere: str, l
 
 
 def reel_instagram(ig_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
-    return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi)
+    # videoclipul din articol (câmpul `video`) e public pe site: a doua cale, dacă încărcarea directă e refuzată
+    adresa = f'https://valceaclar.ro/video/{art["id"]}.mp4' if (PREGATITE / f'{art["id"]}.mp4').is_file() else ''
+    return publica_instagram(ig_id, token, video, legenda_instagram(art, credit), dormi, adresa=adresa)
 
 
 def publica_instagram(ig_id: str, token: str, video: bytes, legenda: str, dormi=time.sleep,
-                      coautori: list[str] | None = None, ai: bool = False) -> str:
+                      coautori: list[str] | None = None, ai: bool = False, adresa: str = '') -> str:
     """`coautori`: conturi invitate la postarea comună (Collab); apare la ele după ce acceptă invitația."""
     extra = {'collaborators': json.dumps(coautori)} if coautori else {}
     if ai:  # eticheta AI se pune doar acum: după publicare, API-ul Instagram nu o mai schimbă
         extra['is_ai_generated'] = 'true'
     container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', upload_type='resumable',
                              caption=legenda, share_to_feed='true', **extra)
-    _rupload(container['uri'], token, video)
+    try:
+        _rupload(container['uri'], token, video)
+    except RuntimeError as err:
+        if not adresa or not social.pagina_live(adresa):
+            raise
+        print(f'{err}; Instagram ia videoclipul de pe site.')
+        container = social.graph('POST', f'{ig_id}/media', token, media_type='REELS', video_url=adresa,
+                                 caption=legenda, share_to_feed='true', **extra)
     for _ in range(40):
         stare = social.graph('GET', container['id'], token, fields='status_code').get('status_code')
         if stare == 'FINISHED':
