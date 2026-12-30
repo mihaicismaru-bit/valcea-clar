@@ -24,6 +24,7 @@ CONFIDENTIALITATE = [
     'tău. Mesajele trec prin Meta, care operează WhatsApp după propriile reguli, și sunt păstrate la furnizorii noștri tehnici, '
     'Cloudflare și GitHub, într-un spațiu care nu e public. Le citește și un sistem de inteligență artificială al companiei '
     'Anthropic, care ne ajută să găsim subiectele și să pregătim răspunsuri. Le ștergem automat după 180 de zile. '
+    'La primul mesaj primești automat o mulțumire. Ca să nu o repetăm, păstrăm tot 180 de zile un cod obținut din numărul tău, nu numărul însuși. '
     f'Poți cere ștergerea lor pe WhatsApp sau la {EMAIL}.']
 
 
