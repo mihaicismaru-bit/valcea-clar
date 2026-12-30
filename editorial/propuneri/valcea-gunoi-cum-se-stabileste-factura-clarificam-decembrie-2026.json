@@ -1,0 +1,69 @@
+{
+  "articol": {
+    "id": "valcea-gunoi-cum-se-stabileste-factura-clarificam-decembrie-2026",
+    "section": "ADMINISTRAȚIE",
+    "headline": "Gunoiul din județul Vâlcea: cum se va stabili suma de pe factură după licitație",
+    "dek": "Modelul de contract prevede un tarif în lei de persoană pe lună, plătit direct firmei. Documentele arată și cine aprobă scumpirile și ce plafon s-a pus. Suma exactă nu se știe încă.",
+    "paragraphs": [
+      "Trei concurenți au depus oferte pe 28 decembrie pentru colectarea gunoiului din județul Vâlcea, pe 8 ani. Cât va plăti fiecare locuitor nu se știe încă: plicurile cu tarifele erau sigilate la deschiderea ofertelor. Regulile după care se ajunge la sumă apar însă în documentația publicată de Primăria Horezu în martie.",
+      "Cine plătește și cui. Potrivit modelului de contract, oamenii plătesc direct firmei, pe baza unui contract individual. Tariful pentru locuințe este în lei de persoană pe lună. El are trei părți: reciclabile, biodeșeuri și restul deșeurilor. Include și costul tratării și al eliminării gunoiului. Strategia de contractare prevede tarife diferite la oraș și la sat.",
+      "Cum se alege firma. Potrivit fișei de date, prețul aduce 90 din cele 100 de puncte, iar vechimea mașinilor de gunoi, 10. Cel mai mic tarif ia punctajul maxim la fiecare categorie. Firmele oferă însă prețuri în lei pe tonă. De aceea, cifrele din oferte nu vor arăta direct cât plătește o familie.",
+      "Cât poate crește. Strategia limitează tariful maxim al întregului serviciu la 1,8% din veniturile celei mai sărace zecimi a populației. Firma poate cere ajustarea tarifelor în funcție de inflație. Modificările se aprobă în adunarea generală a asociației județene de salubrizare, ADISSL Vâlcea, pe baza hotărârilor luate de localitățile membre. Asta înseamnă că subiectul ajunge și în consiliile locale.",
+      "Ce se întâmplă fără contract. Caietul de sarcini spune că, pentru utilizatorii fără contract, autoritatea locală plătește firmei serviciul. Plata se face pe baza taxei de salubrizare aprobate de consiliul local.",
+      "Când începe. După intrarea în vigoare a contractului, firma are cel mult 150 de zile de pregătire, cu o singură prelungire de maximum 30 de zile. În acest interval încheie și contractele cu locuitorii. La case, caietul de sarcini prevede ridicarea din poartă în poartă, cu pubele de 80 sau 120 de litri pentru deșeurile reziduale și saci dați de firmă pentru plastic și metal.",
+      "Ce nu știm încă: câștigătorul, tariful pe persoană și data de începere. Documentația citată este varianta din martie, cu o valoare estimată de 789 de milioane de lei fără TVA. La deschiderea ofertelor, valoarea era de 810,3 milioane, deci unele prevederi s-ar fi putut schimba între timp."
+    ],
+    "sources": [
+      {
+        "name": "Primăria Horezu — modelul de contract pentru colectarea deșeurilor, articolele 1, 3, 10 și 18 (PDF)",
+        "url": "http://www.orasul-horezu.ro/sites/default/files/2026-03/ANEXA%202.5%20-%20Contract%20Colectare%20rev_0.pdf",
+        "tier": "T1"
+      },
+      {
+        "name": "Primăria Horezu — strategia de contractare, capitolele despre tarife și valoarea estimată (PDF)",
+        "url": "http://www.orasul-horezu.ro/sites/default/files/2026-03/ANEXA%202.2%20-%20Strategia%20de%20contractare%20Colectare%20rev0.pdf",
+        "tier": "T1"
+      },
+      {
+        "name": "Primăria Horezu — fișa de date a licitației, criteriul de atribuire (PDF)",
+        "url": "http://www.orasul-horezu.ro/sites/default/files/2026-03/ANEXA%202.4%20-%20Fisa_de_date_instructiuni%20Colectare_rev0.pdf",
+        "tier": "T1"
+      },
+      {
+        "name": "Primăria Horezu — caietul de sarcini, articolele 65 și 73 (PDF)",
+        "url": "http://www.orasul-horezu.ro/sites/default/files/2026-03/ANEXA%202.1%20-%20Caiet%20de%20sarcini%20Colectare%20rev2.pdf",
+        "tier": "T1"
+      },
+      {
+        "name": "ADISSL Vâlcea — procesul-verbal nr. 1079 din 28 decembrie 2026, citat în articolul Vâlcea Clar despre deschiderea ofertelor",
+        "url": "https://valceaclar.ro/stiri/valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026/",
+        "tier": "T1"
+      }
+    ],
+    "image": null,
+    "editorial_product": "CLARIFICĂM"
+  },
+  "social": {
+    "facebook": "În județul Vâlcea, factura la gunoi ar urma să fie calculată în lei de persoană pe lună și plătită direct firmei. Așa prevede modelul de contract al licitației de 810 milioane de lei. Suma nu se știe încă, dar documentele arată cine aprobă scumpirile și ce plafon s-a stabilit.",
+    "instagram": "Cum se va stabili factura la gunoi în județul Vâlcea? Modelul de contract prevede un tarif în lei de persoană pe lună, plătit direct firmei. Suma exactă nu se știe încă. Link în bio. #valcea #ramnicuvalcea"
+  },
+  "redactie": {
+    "element_id": null,
+    "sursa": "clarificam-saptamanal",
+    "sursa_url": "http://www.orasul-horezu.ro/sites/default/files/2026-03/ANEXA%202.5%20-%20Contract%20Colectare%20rev_0.pdf",
+    "tier": "T1",
+    "whitelist": false,
+    "risc": "bani publici",
+    "verificare": {
+      "ok": false,
+      "probleme": [],
+      "recomandare": "redactor",
+      "motiv": "Se publică numai după acordul redactorului."
+    },
+    "scris": "2026-12-30T11:27:27+00:00",
+    "model": "claude-opus-5-6",
+    "persoane_publice": [],
+    "surse_de_baza": []
+  },
+  "eveniment": null
+}
