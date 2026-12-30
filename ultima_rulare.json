@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-30T13:53:43+00:00",
+ "cand": "2026-12-30T17:53:17+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -26,7 +26,7 @@
    "sursa": "cj-valcea-hotarari",
    "http": 200,
    "linkuri": 345,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -152,21 +152,21 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 1,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "opinia-valcea",
    "http": 200,
    "linkuri": 117,
-   "noi": 0,
+   "noi": 7,
    "eroare": ""
   },
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 0,
-   "noi": 0,
+   "linkuri": 2,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -263,8 +263,8 @@
   {
    "sursa": "iabilet-valcea",
    "http": 200,
-   "linkuri": 15,
-   "noi": 0,
+   "linkuri": 16,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -327,7 +327,7 @@
    "sursa": "autostrada-a1",
    "http": 200,
    "linkuri": 27,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -362,21 +362,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 3,
+   "noi": 5,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
-   "linkuri": 64,
-   "noi": 0,
+   "linkuri": 65,
+   "noi": 2,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 110,
-   "noi": 2,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -389,8 +389,8 @@
   {
    "sursa": "voineasa",
    "http": 200,
-   "linkuri": 161,
-   "noi": 0,
+   "linkuri": 162,
+   "noi": 3,
    "eroare": ""
   },
   {
