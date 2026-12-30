@@ -1,0 +1,78 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
+  "section": "MOBILITATE",
+  "headline": "Râmnicu Vâlcea: mandat în ADI pentru stabilirea tarifelor la transportul public",
+  "dek": "Consiliul Local a votat pe 22 decembrie mandatul reprezentantului său în ADI Transport. Tarifele se stabilesc potrivit anexelor aprobate de localitățile asociate.",
+  "paragraphs": [
+   "Consiliul Local Râmnicu Vâlcea a adoptat pe 22 decembrie hotărârea nr. 506, cu 23 de voturi „pentru”, 0 „împotrivă” și 0 abțineri. Reprezentantul municipiului în Adunarea Generală a ADI pentru Transportul Public Vâlcea este mandatat să stabilească tarifele de călătorie pentru transportul public local de persoane, potrivit anexelor aprobate de unitățile administrativ-teritoriale asociate.",
+   "Reprezentantul municipiului este mandatat și să voteze modificarea Contractului de delegare nr. 17 din 28 mai 2026, încheiat între ADI și ETA S.A. Mandatul privește actualizarea a patru anexe: programul de transport local pentru rețeaua de autobuze din Zona Urbană Funcțională, tarifele de călătorie din UAT-urile membre, categoriile de pasageri cu gratuități și reduceri și modul de acordare a diferențelor de tarif.",
+   "Potrivit hotărârii, anexele contractului cu tarifele au fost întocmite doar pentru Râmnicu Vâlcea. Tarifele pentru celelalte localități din aria de delegare urmează să fie stabilite pe măsura operaționalizării serviciului în zonele respective.",
+   "Președintele ADI, Florinel Constantinescu, este împuternicit să semneze actul adițional la contract. ADI Transport Vâlcea a cerut mandatarea printr-o adresă din 26 noiembrie."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 506 din 22 decembrie 2026",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/22CD77BD7A72A556C2258EDD003BE742/$FILE/hotarirea%20506%20-%2022%20decembrie%202026%20-%20mandatare%20reprezentant%20AGA%20ADI%20Transport%20stabilire%20tarife%20calatorie%20pentru%20serviciul%20de%20transport.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Local Râmnicu Vâlcea a votat pe 22 decembrie mandatul reprezentantului municipiului în ADI Transport pentru stabilirea tarifelor de călătorie, potrivit anexelor aprobate de localitățile asociate. Mandatul include și votul pentru actualizarea anexelor cu gratuități și reduceri. Urmăriți pagina VÂLCEA CLAR pentru știri locale.",
+  "instagram": "Consiliul Local Râmnicu Vâlcea a votat pe 22 decembrie mandatul reprezentantului municipiului în ADI Transport pentru stabilirea tarifelor de călătorie. Reprezentantul poate vota și actualizarea anexelor contractului cu ETA S.A.: programul autobuzelor, tarifele, gratuitățile și diferențele de tarif. Tarifele pentru alte localități se stabilesc pe măsura operaționalizării serviciului. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "2e11eb158ab8",
+  "sursa": "primaria-rmv-hcl",
+  "sursa_url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/22CD77BD7A72A556C2258EDD003BE742/$FILE/hotarirea%20506%20-%2022%20decembrie%202026%20-%20mandatare%20reprezentant%20AGA%20ADI%20Transport%20stabilire%20tarife%20calatorie%20pentru%20serviciul%20de%20transport.htm",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Transport public: reprezentantul Râmnicului în ADI poate stabili tarifele de călătorie",
+     "problema": "Titlul spune că reprezentantul poate stabili tarifele, fără limita din hotărâre: tarifele se stabilesc potrivit anexelor aprobate de consiliile locale ale UAT-urilor asociate. Titlul nu spune ce schimbă pentru cititori și sună ca o decizie finală asupra tarifelor. Nu spune nici că nu s-au stabilit tarife noi sau că nu se știe dacă ele se schimbă.",
+     "fel": "stil",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Consiliul Local a votat pe 22 decembrie mandatul reprezentantului municipiului în ADI pentru stabilirea tarifelor de călătorie și pentru actualizarea anexelor contractului de transport public.",
+     "problema": "Dek-ul are peste 220 de caractere (circa 230) și nu spune ce înseamnă pentru călători. Este formulat ca un act administrativ, fără stadiul exact: este doar mandat, nu tarife aprobate.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Textul este fidel hotărârii, dar titlul și dek-ul pun accent pe actul administrativ și pot da impresia că tarifele sunt stabilite. Dek-ul depășește limita de 220 de caractere. Subiectul este politic-administrativ, deci merită verificat de redactor."
+  },
+  "probleme_prima_ciorna": 4,
+  "titlu": null,
+  "scris": "2026-12-30T13:06:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [
+   {
+    "nume": "Florinel Constantinescu",
+    "functie": "președintele Asociației de Dezvoltare Intercomunitară pentru Transportul Public Vâlcea",
+    "partid": ""
+   },
+   {
+    "nume": "Valeru Amza",
+    "functie": "președinte de ședință al Consiliului Local Râmnicu Vâlcea",
+    "partid": ""
+   },
+   {
+    "nume": "Ion Didoiu",
+    "functie": "secretar general al municipiului Râmnicu Vâlcea",
+    "partid": ""
+   }
+  ],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
