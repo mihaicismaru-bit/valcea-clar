@@ -68,5 +68,10 @@
   "facebook": "1211878534756544",
   "instagram": "18045541775896893",
   "publicat": "2026-12-29T10:01:18+00:00"
+ },
+ "deny-brad": {
+  "facebook": "1543562571313873",
+  "eroare": "Încărcarea video a eșuat: HTTP 400",
+  "tiktok": "6b34d699816c717eb794c5d6"
  }
 }
