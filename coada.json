@@ -8180,7 +8180,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "28a0be852e7f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre oficială T1 cu rectificarea bugetului Centrului Cultural pe 2026; util pentru transparența banilor publici, fără grabă."
+  }
  },
  {
   "id": "24a9e9dcb03b",
@@ -8192,7 +8202,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "24a9e9dcb03b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre oficială T1 de rectificare a bugetului local pe 2026; bani publici, util, fără termen urgent."
+  }
  },
  {
   "id": "354c1786d222",
@@ -8204,7 +8224,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "354c1786d222",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o singură adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "9b8db9eabbe1",
@@ -8216,7 +8246,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9b8db9eabbe1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o singură adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "4796bc3cf1f9",
@@ -8228,7 +8268,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4796bc3cf1f9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o singură adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "c452aecf1d54",
@@ -8240,7 +8290,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c452aecf1d54",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o singură adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "2f130e8ea0cd",
@@ -8252,7 +8312,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2f130e8ea0cd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o singură adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "2e11eb158ab8",
@@ -8264,7 +8334,18 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "2e11eb158ab8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Hotărâre T1 de mandatare pentru stabilirea tarifelor de călătorie în transportul public; poate afecta direct pasagerii, cu tarifele din document."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/377"
  },
  {
   "id": "103602b05b15",
@@ -8276,7 +8357,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "103602b05b15",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație de jocuri de noroc (slot machine) pentru o singură firmă și o adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "417300c06ada",
@@ -8288,7 +8379,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "417300c06ada",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație de jocuri de noroc (slot machine) pentru o singură firmă și o adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "391bcd6cfc8f",
@@ -8300,7 +8401,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "391bcd6cfc8f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "4229b72d1227",
@@ -8312,7 +8423,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4229b72d1227",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "03f2dcbbfbea",
@@ -8324,7 +8445,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "03f2dcbbfbea",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Autorizație anuală de jocuri de noroc pentru o singură firmă și o adresă; caz izolat, fără efect general."
+  }
  },
  {
   "id": "7cebb4bd086c",
@@ -8336,7 +8467,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "7cebb4bd086c",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre T1 de atribuire a amplasamentelor pentru târgul de Mărțișor 2027; util pentru comercianți și cumpărători, fără grabă."
+  }
  },
  {
   "id": "15f96dc78d1a",
@@ -8348,7 +8489,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "15f96dc78d1a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Act aditional la o convenție de parteneriat cu Centrul pentru Familie; administrativ și de nișă, fără efect direct pentru cititori."
+  }
  },
  {
   "id": "2b52b9c698ba",
@@ -8360,7 +8511,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "2b52b9c698ba",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre T1 a Consiliului Local Râmnicu Vâlcea privind modificarea statului de funcții și a ROF la Cămin; utilă pentru instituție, fără grabă."
+  }
  },
  {
   "id": "3556d4cf28e6",
@@ -8372,7 +8533,18 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "3556d4cf28e6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Hotărâre T1 cu costul mediu lunar pentru Cămin în 2027, care afectează familiile beneficiarilor."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/378"
  },
  {
   "id": "fac324471e03",
@@ -8384,7 +8556,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "fac324471e03",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre T1 privind PUZ pentru introducerea în intravilan a unei străzi din Râmnicu Vâlcea; decizie administrativă cu efect local, fără urgență."
+  }
  },
  {
   "id": "8d4c46664b13",
@@ -8396,7 +8578,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "8d4c46664b13",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre T1 de mandatare în ADI APA pentru strategia privind redevența, cu legătură la serviciul de apă; util, fără grabă."
+  }
  },
  {
   "id": "ed34593afe50",
@@ -8408,7 +8600,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "ed34593afe50",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre T1 de dare în administrare a PT 35 către SCM; decizie locală neutră, fără termen imediat."
+  }
  },
  {
   "id": "eb55c7a5eb26",
@@ -8420,7 +8622,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "eb55c7a5eb26",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea: patru unități de învățământ special în rețeaua școlară 2027-2028"
+  }
  },
  {
   "id": "8830953e2a40",
@@ -8432,7 +8644,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8830953e2a40",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Prelungirea concesionării unui teren de 3 mp este un act minor, fără impact pentru cititori."
+  }
  },
  {
   "id": "9baf1c58b680",
@@ -8444,7 +8666,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9baf1c58b680",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Prelungirea unui contract cu un operator de telefonie este o decizie tehnică minoră, fără impact larg."
+  }
  },
  {
   "id": "582b3e9b71d4",
@@ -8456,7 +8688,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "582b3e9b71d4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Hotărâre T1 privind majorarea salarială și ocuparea a 7 posturi la Piețe; util pentru servicii și angajări publice."
+  }
  },
  {
   "id": "1ee51b2495a2",
@@ -8468,7 +8710,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "1ee51b2495a2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rectificare de buget la ETA SA din hotărâre T1; bani publici locali, util dar fără urgență."
+  }
  },
  {
   "id": "5e03ff142edc",
@@ -8480,7 +8732,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5e03ff142edc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Majorare salarială internă la ETA, decizie de personal fără impact direct pentru cititori."
+  }
  },
  {
   "id": "d9231048672d",
@@ -8492,7 +8754,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d9231048672d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea: impozitele pe locuințe, terenuri și mașini nu cresc în 2027"
+  }
  },
  {
   "id": "8654a2ffd2a6",
@@ -8504,7 +8776,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "8654a2ffd2a6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rectificare de buget SCM pe 2026 din hotărâre T1; bani publici pentru clubul municipal, util fără grabă."
+  }
  },
  {
   "id": "cf593d5a196d",
@@ -8516,7 +8798,17 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "cf593d5a196d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Contul de execuție al bugetului local la 30 noiembrie 2026, hotărâre T1; informație utilă despre banii publici, fără urgență."
+  }
  },
  {
   "id": "4da81f979ea2",
@@ -8528,7 +8820,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4da81f979ea2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Prezentare comercială a unui brand local, fără știre și fără sursă oficială; nu e util pentru cititori."
+  }
  },
  {
   "id": "e85687ba8d76",
@@ -8540,7 +8842,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e85687ba8d76",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanțul anual al Primăriei, promovare pentru primar; același comunicat apare în sursa T1 AGERPRES, iar sursa T2 nu se folosește."
+  }
  },
  {
   "id": "3e46bd41073d",
@@ -8552,7 +8864,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "inceput": "Comunicat de presă - Primăria Municipiului Râmnicu Vâlcea - AGERPRES Agerpres – Agenția Națională de Presă: Știri de actualitate cu informații de încredere pentru o societate bine informată. Acasă Abonați Foto Agerpres Monitorizare de presă Bucuresti Piaţa Presei Libere nr. 1, sector 1 Telefon: +4 021.2076.110 office@agerpres.ro Comunicat de presă - Primăria Municipiului Râmnicu Vâlcea Flux: COMUNICATE Data: 30-12-2026 12:31 A- A A+ Bilanțul anului 2026 Așa cum se cuvine la final de an, voi încerca o cât mai succintă recapitulare a celor petrecute în cursul lui 2026, un bilanț, altfel spus, al activității Primăriei Municipiului Râmnicu Vâlcea. Investiții în viitorul și confortul râmnicenilor În cursul anului 2026 au fost finalizate mai multe proiecte de anvergură: - Închiderea la termen și fără penalități a celor 28 de proiecte finanțate prin PNRR cu peste 130 mil. euro: 10 blocuri de locuințe reabilitate energetic, iar un altul renovat energetic și consolidat seismic, creșterea eficienței energetice pentru 10 imobile școlare, dotarea cu mobilier, materiale didactice și echipamente digitale a 27 de unități de învățământ, reabilitarea a trei imobile publice, construirea a două noi creșe sau crearea unei rețele de transport de călători către zonele turistice din județ cu autobuze și microbuze electrice. - Finalizarea cu fonduri europene a reabilitării Parcului Mircea cel Bătrân, care acum se prezintă ca o grădină verde cu facilități moderne de mare impact. - Deschiderea parcării etajate din zona Nord, de lângă Spitalul Județean, investiție foarte utilă celor ce au nevoie de serviciile unității sanitare, dar și locatarilor din zonă; deasupra s-a amenajat o bază sportivă școlară modernă pentru elevii Liceului Forestier cu două terenuri, prevăzută cu grupuri sanitare, vestiare, un punct de prim-ajutor, iluminat nocturn și panouri fotovoltaice. - Modernizarea Colegiul Energetic, unde mai multe lucrări finanțate de la bugetul local s-au alăturat eficientizării energetice finanțată prin PNRR, făcând din această unitate școlară una etalon pentru învățământul liceal din Râmnic. - S-a finalizat modernizarea internatului Liceului Tehnologic 'General Magheru'. - S-au executat lucrări de redimensionare și reconfigurare a rețelei de canalizare pluvială din zona centrală a Căii lui Traian astfel încât zona să poată face față precipitațiilor abundente, din ce în ce mai prezente mai ales în sezonul cald. În cursul acestui an, au fost demarate mari investiții în infrastructu",
+  "triere": {
+   "id": "3e46bd41073d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanț cu laude și merite ale primăriei, fără o schimbare concretă pentru cititori; bilanțurile și autopromovarea primarului trec doar pe la redactor."
+  }
  },
  {
   "id": "8870757f1aa5",
@@ -8564,7 +8887,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "8870757f1aa5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Finalizarea unui proiect de formare cu fonduri europene, util doar pentru un public restrâns; sursă T2 fără comunicat oficial."
+  }
  },
  {
   "id": "69e40780abde",
@@ -8576,7 +8909,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "69e40780abde",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Finalizarea unui alt proiect de formare cu fonduri europene, interes redus; sursă T2 fără comunicat oficial."
+  }
  },
  {
   "id": "6ff8e41a0aff",
@@ -8588,7 +8931,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6ff8e41a0aff",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Slătioara: șofer testat cu 1,53 mg/l alcool, după un accident cu o persoană rănită"
+  }
  },
  {
   "id": "6a191e90a0fd",
@@ -8600,7 +8953,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6a191e90a0fd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanț al primăriei cu laude pentru PNRR și căldură; promovare, nu fapt nou util, și sursă T2."
+  }
  },
  {
   "id": "d9e8a213e7d3",
@@ -8612,7 +8975,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d9e8a213e7d3",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanțul unui primar cu superlative (cea mai ieftină gigacalorie), promovare pentru politician; sursă T2."
+  }
  },
  {
   "id": "9c9dae10a16f",
@@ -8624,7 +8997,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9c9dae10a16f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Slătioara: șofer testat cu 1,53 mg/l alcool, după un accident cu o persoană rănită"
+  }
  },
  {
   "id": "94ce1cd65dea",
@@ -8636,7 +9019,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "94ce1cd65dea",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Dispozitiv de pompieri și SMURD de Revelion, util, dar sursă T2 fără comunicat oficial al ISU; de așteptat sursa oficială."
+  }
  },
  {
   "id": "806673913765",
@@ -8648,7 +9041,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "806673913765",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Slătioara: șofer testat cu 1,53 mg/l alcool, după un accident cu o persoană rănită"
+  }
  },
  {
   "id": "bcf447571075",
@@ -8660,7 +9063,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bcf447571075",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanț al administrației din Gutău, promovare pentru politician; sursă T2 fără document oficial."
+  }
  },
  {
   "id": "a8fb26032197",
@@ -8672,6 +9085,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a8fb26032197",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Slătioara: șofer testat cu 1,53 mg/l alcool, după un accident cu o persoană rănită"
+  }
  }
 ]
