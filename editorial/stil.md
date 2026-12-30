@@ -61,6 +61,8 @@ Verifică lista asta înainte de a preda articolul:
 | DOSAR / ANCHETĂ | material lung, multe documente | doar redactorul |
 | PAMFLET / SATIRĂ | — | nu se folosește în fluxul automat |
 
+**Grafic în articol.** Când o sumă trebuie comparată cu altele, articolul poate avea câmpul `grafic`: `{"titlu": "…", "nota": "…", "dupa": 3, "randuri": [["Etichetă", 353.8, "353,8"]]}`. Barele pornesc de la zero și apar după paragraful `dupa`.
+
 ## 4b. Știrile imobiliare
 
 Știrile despre clădiri, terenuri, prețuri, vânzări și autorizații de construire apar pe pagina „Imobiliare”. În fluxul principal (prima pagină, Facebook, Instagram, TikTok) intră numai dacă trec clar unul dintre aceste criterii:

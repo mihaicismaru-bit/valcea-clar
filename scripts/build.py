@@ -1013,13 +1013,33 @@ def ghid_potrivit(article):
     )
 
 
+def grafic_articol(g):
+    """Bare orizontale de la zero: {"titlu", "nota", "dupa": n, "randuri": [["Etichetă", valoare, "text afișat"]]}."""
+    maxim = max(valoare for _, valoare, _ in g['randuri'])
+    randuri = ''.join(
+        f'<div role="row"><span role="rowheader">{h(eticheta)}</span>'
+        f'<i aria-hidden="true"><b style="width:{max(valoare / maxim * 100, .4):.1f}%"></b></i>'
+        f'<span role="cell">{h(text)}</span></div>' for eticheta, valoare, text in g['randuri'])
+    nota = f'<figcaption>{h(g["nota"])}</figcaption>' if g.get('nota') else ''
+    return (f'<figure class="art-grafic"><h2>{h(g["titlu"])}</h2>'
+            f'<div role="table" aria-label="{h(g["titlu"])}">{randuri}</div>{nota}</figure>')
+
+
+def corp_articol(article):
+    """Paragrafele și, dacă articolul are câmpul `grafic`, graficul după paragraful `dupa`."""
+    bucati = [f'<p>{h(p)}</p>' for p in article['paragraphs']]
+    if article.get('grafic'):
+        bucati.insert(article['grafic'].get('dupa', len(bucati)), grafic_articol(article['grafic']))
+    return ''.join(bucati)
+
+
 for article in articles:
     canonical_path = '/stiri/' + article['id'] + '/'
     canonical = route_url(canonical_path)
     fb = 'https://www.facebook.com/sharer/sharer.php?u=' + quote(canonical, safe='')
     wa = 'https://wa.me/?text=' + quote(article['headline'] + ' ' + canonical, safe='')
     mail = 'mailto:?subject=' + quote(article['headline']) + '&body=' + quote(canonical)
-    paragraphs = ''.join(f'<p>{h(p)}</p>' for p in article['paragraphs'])
+    paragraphs = corp_articol(article)
     article_media_html = image_html(article, True)
     article_media_block = f'<div class="article-media">{article_media_html}</div>' if article_media_html else ''
     sources = ''.join(
