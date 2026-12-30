@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-30T05:53:27+00:00",
+ "cand": "2026-12-30T09:53:18+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -19,7 +19,7 @@
    "sursa": "cj-valcea",
    "http": 200,
    "linkuri": 121,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -81,7 +81,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 72,
+   "linkuri": 69,
    "noi": 0,
    "eroare": ""
   },
@@ -95,8 +95,8 @@
   {
    "sursa": "calimanesti",
    "http": 200,
-   "linkuri": 122,
-   "noi": 0,
+   "linkuri": 124,
+   "noi": 3,
    "eroare": ""
   },
   {
@@ -152,7 +152,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -165,7 +165,7 @@
   {
    "sursa": "radio-oltenia",
    "http": 200,
-   "linkuri": 2,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   },
@@ -263,8 +263,8 @@
   {
    "sursa": "iabilet-valcea",
    "http": 200,
-   "linkuri": 14,
-   "noi": 0,
+   "linkuri": 15,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -333,8 +333,8 @@
   {
    "sursa": "curierul-de-valcea",
    "http": 200,
-   "linkuri": 319,
-   "noi": 0,
+   "linkuri": 318,
+   "noi": 10,
    "eroare": ""
   },
   {
@@ -362,21 +362,21 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 52,
-   "noi": 0,
+   "noi": 4,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 63,
-   "noi": 2,
+   "noi": 1,
    "eroare": ""
   },
   {
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 110,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -516,7 +516,7 @@
    "sursa": "politia-valcea-stiri",
    "http": 200,
    "linkuri": 72,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
