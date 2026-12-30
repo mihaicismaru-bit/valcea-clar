@@ -1196,3 +1196,4 @@ body.theme-editorial-2026{
   .ghid .event-facts{display:flex}.ghid .event-facts span{display:inline;margin:0}.ghid .event-facts span:not(:last-child)::after{display:inline;margin-left:8px}.ghid .event-facts{gap:2px 8px}
   .film-ore>span:first-child{flex-basis:100%}
 }
+.story-video{margin:28px 0;max-width:380px}.story-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#141414}

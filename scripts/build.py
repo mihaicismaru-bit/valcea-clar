@@ -145,6 +145,23 @@ def image_html(article, hero=False):
     )
 
 
+def video_html(article):
+    """Videoclipul propriu al articolului: câmpul `video` = {"fisier": "editorial/reels/<id>.mp4", "legenda": "…"}."""
+    video = article.get('video') or {}
+    sursa = ROOT / str(video.get('fisier') or '')
+    if not video.get('fisier') or not sursa.is_file():
+        return ''
+    nume = article['id'] + '.mp4'
+    (OUT / 'video').mkdir(exist_ok=True)
+    shutil.copy(sursa, OUT / 'video' / nume)
+    legenda = video.get('legenda') or ''
+    return (
+        '<figure class="story-video">'
+        f'<video controls playsinline preload="metadata" width="1080" height="1920" src="{u("/video/" + quote(nume))}#t=0.1" aria-label="{h(legenda)}"></video>'
+        f'<figcaption class="photo-note">{h(legenda)}</figcaption></figure>'
+    )
+
+
 def reading_time(article):
     text = ' '.join(str(value or '') for value in article.get('paragraphs') or [])
     words = len(text.split())
@@ -1020,6 +1037,7 @@ for article in articles:
         f'{article_media_block}'
         f'{product_signpost(article)}'
         f'<div class="article-body">{paragraphs}</div>'
+        f'{video_html(article)}'
         '<div class="share-bar" aria-label="Distribuie articolul"><span>Trimite mai departe</span>'
         f'<a href="{h(fb)}" rel="nofollow noopener">Facebook</a>'
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
