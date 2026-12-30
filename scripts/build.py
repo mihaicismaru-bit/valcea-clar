@@ -16,6 +16,7 @@ import ghid_restaurante
 import ghid_schi
 import imobiliare
 import prospetime
+import scrie_ne
 from media_assets import materialize_media
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -479,7 +480,8 @@ RETELE = (
     ('Instagram', 'https://www.instagram.com/valceaclar/'),
     ('TikTok', 'https://www.tiktok.com/@valceaclar'),
 )
-TIP_HREF = 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
+WHATSAPP = scrie_ne.numar()
+TIP_HREF = u(scrie_ne.RUTA) if WHATSAPP else 'mailto:redactie@valceaclar.ro?subject=Informa%C8%9Bie%20pentru%20V%C3%82LCEA%20CLAR'
 footer_html = (
     '<footer class="site-footer"><div class="footer-grid">'
     '<div class="footer-about">'
@@ -487,6 +489,7 @@ footer_html = (
     '<p>Știri locale din județul Vâlcea, cu sursele la vedere. Ce se întâmplă. Ce știm. Ce contează.</p>'
     f'<p><a class="footer-tip" href="{TIP_HREF}">Trimite o informație →</a></p>'
     '<p class="footer-mail"><a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a></p>'
+    + (f'<p class="footer-mail"><a href="{scrie_ne.legatura()}" rel="nofollow noopener">WhatsApp {scrie_ne.citibil(WHATSAPP)}</a></p>' if WHATSAPP else '') +
     '<p class="footer-social">' + ''.join(f'<a href="{url}" rel="noopener">{name}</a>' for name, url in RETELE) + '</p>'
     '</div>'
     '<nav aria-label="Secțiuni"><h2>Secțiuni</h2>'
@@ -752,6 +755,7 @@ if current_articles:
         '<div class="section-head"><h2>În Vâlcea, acum</h2><a href="' + u('/stiri/') + '">Flux complet →</a></div>'
         '<div class="story-stream">' + ''.join(stream_story(a) for a in stream_articles) + '</div>'
         '</section>'
+        + scrie_ne.invitatie_acasa()
         + home_local_life()
         + urmareste()
     )
@@ -1094,6 +1098,7 @@ for article in articles:
         f'<a href="{h(mail)}">Email</a></div>'
         f'{discutie_facebook(article)}'
         f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul>{nota_ai(article)}</section>'
+        f'{scrie_ne.invitatie_articol(article["headline"], canonical)}'
         f'{related_block(article)}'
         f'{ghid_potrivit(article)}'
         f'{urmareste()}'
@@ -1142,6 +1147,13 @@ write_route('pentru-firme', shell(
     'Pentru firme și organizatori — VÂLCEA CLAR', firme,
     'Cum apar localurile și evenimentele în ghidurile Vâlcea Clar și cum trimiți un comunicat.', '/pentru-firme/'))
 
+if WHATSAPP:
+    write_route(scrie_ne.RUTA.strip('/'), shell(
+        'Trimite o informație — VÂLCEA CLAR', scrie_ne.pagina(u),
+        'Cum trimiți redacției Vâlcea Clar o informație, o poză sau un document, pe WhatsApp ori pe e-mail.', scrie_ne.RUTA))
+    sectiuni = legal['confidentialitate']['sections']
+    sectiuni.insert(next(i for i, sec in enumerate(sectiuni) if sec[0] == 'Comunicate primite pe e-mail'), scrie_ne.CONFIDENTIALITATE)
+
 for slug in ['termeni', 'confidentialitate']:
     item = legal[slug]
     body = (
@@ -1172,6 +1184,8 @@ sitemap_entries = [
     ('/termeni/', ''),
     ('/confidentialitate/', ''),
 ]
+if WHATSAPP:
+    sitemap_entries.append((scrie_ne.RUTA, ''))
 for path, page_articles in product_routes + section_routes:
     page_dates = [parse_dt(article.get('published')) for article in page_articles]
     page_dates = [value for value in page_dates if value]

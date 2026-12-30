@@ -12,6 +12,7 @@ from urllib.parse import quote
 from cultura import cheie, gaseste_loc
 from ghid_restaurante import CORECTURI, h, json_ld, telefon_citibil, zi
 from prospetime import proaspat, zile
+from scrie_ne import sau_pe_whatsapp
 
 RUTA = '/unde-iesim/'
 RUTA_TEATRU = RUTA + 'teatru/'
@@ -429,7 +430,7 @@ def pagina_eveniment(e, evenimente, locuri, u, url):
             for x in vecine) + '</ul></section>' if vecine else '')
         + f'<p><a href="{u("/unde-iesim/restaurante/")}">Unde mănânci înainte sau după</a></p>'
         f'<p class="ghid-mic">Sursa: <a href="{h(e["sursa"]["url"])}" rel="nofollow noopener">{h(e["sursa"]["nume"])}</a>, verificată la {zi(e["verificat"])}. '
-        f'Ai găsit o greșeală? <a href="mailto:{CORECTURI}?subject={quote("Corectură în agendă: " + e["titlu"])}&amp;body={quote(url)}">Trimite corectura</a>.</p>'
+        f'Ai găsit o greșeală? <a href="mailto:{CORECTURI}?subject={quote("Corectură în agendă: " + e["titlu"])}&amp;body={quote(url)}">Trimite corectura</a>{sau_pe_whatsapp(e["titlu"] + " " + url + chr(10) + "Corectură: ", "scrie-ne pe WhatsApp")}.</p>'
         + date_structurate(e, loc, url) + script(u) + '</div>')
 
 
