@@ -168,6 +168,7 @@ class TestVocile(unittest.TestCase):
                 mock.patch.object(reels, 'publica_instagram', return_value='ig1') as ig:
             self.assertEqual(vocile.publica('x', self.stare, 't'), 0)
         self.assertEqual(ig.call_args.kwargs['coautori'], ['raeilinca'])
+        self.assertTrue(ig.call_args.kwargs['adresa'].startswith('https://') and ig.call_args.kwargs['adresa'].endswith('.mp4'))
 
     def test_starea_necitibila_nu_pierde_reelul(self):
         citiri = []
