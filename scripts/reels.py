@@ -107,7 +107,7 @@ def foto_site(art_id: str, descarca=social_vizual._descarca) -> tuple[bytes, dic
             except Exception:
                 continue
             if social_vizual._imagine_buna(continut):
-                return continut, meta
+                return continut, {**meta, 'url_imagine': url}
     return None
 
 
