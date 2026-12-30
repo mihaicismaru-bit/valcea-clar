@@ -519,6 +519,36 @@ def urmareste():
     )
 
 
+def _discutii():
+    """Discuțiile de pe Facebook, puse la dispoziție la construirea site-ului. Nu stau în depozit: e public,
+    iar istoricul lui ar păstra și comentariile șterse între timp. Fără fișier, articolele rămân neschimbate."""
+    cale = os.environ.get('VALCEA_CLAR_DISCUTII', '')
+    return json.loads(Path(cale).read_text(encoding='utf-8')) if cale and Path(cale).is_file() else {}
+
+
+discutii = _discutii()
+
+
+def discutie_facebook(article):
+    """{"<id articol>": {"link", "numar", "alese": [{"text", "data"}]}}; autorii nu apar niciodată."""
+    d = discutii.get(article['id'])
+    if not d or not d['link'].startswith('https://www.facebook.com/'):
+        return ''
+    numar, alese = d.get('numar') or 0, d.get('alese') or []
+    cate = f'{numar} {"comentariu" if numar == 1 else "de comentarii" if numar % 100 == 0 or numar % 100 > 19 else "comentarii"} pe Facebook'
+    citate = ''.join(
+        f'<li><blockquote>{h(c["text"])}</blockquote><small>Un cititor, pe Facebook · {h(short_date(c["data"]))}</small></li>'
+        for c in alese)
+    return (
+        '<section class="discutie"><h2>' + ('Ce spun cititorii pe Facebook' if alese else 'Discuția de pe Facebook') + '</h2>'
+        + (f'<ul>{citate}</ul>' if alese else '')
+        + f'<p><a class="buton" href="{h(d["link"])}" rel="nofollow noopener">Comentează și tu</a>'
+        + (f'<span>{cate}</span>' if numar else '') + '</p>'
+        + ('<p class="discutie-nota">Comentarii alese automat, cu inteligență artificială. Sunt părerile cititorilor, nu informații verificate de noi. '
+           '<a href="mailto:redactie@valceaclar.ro?subject=' + quote('Comentariu de pe Facebook') + '">Cere ștergerea unui comentariu</a></p>' if alese else '')
+        + '</section>')
+
+
 def shell(title, body, desc='Știri locale verificate din Vâlcea.', canonical_path='/', body_class=''):
     robots = '<meta name="robots" content="noindex,nofollow">' if PREVIEW else ''
     canonical = route_url(canonical_path)
@@ -1062,6 +1092,7 @@ for article in articles:
         f'<a href="{h(fb)}" rel="nofollow noopener">Facebook</a>'
         f'<a href="{h(wa)}" rel="nofollow noopener">WhatsApp</a>'
         f'<a href="{h(mail)}">Email</a></div>'
+        f'{discutie_facebook(article)}'
         f'<section class="sources"><h2>Surse și documente</h2><p>Materialul este construit pe surse identificabile. Linkurile de mai jos permit verificarea informațiilor.</p><ul>{sources}</ul>{nota_ai(article)}</section>'
         f'{related_block(article)}'
         f'{ghid_potrivit(article)}'
