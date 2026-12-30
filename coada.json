@@ -8561,7 +8561,17 @@
   "whitelist": true,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "36a51c565d80",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de ședință extraordinară fără conținut vizibil în link; agenda nu se vede, nu putem scrie o știre."
+  }
  },
  {
   "id": "25fc54c579cb",
@@ -8573,7 +8583,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "25fc54c579cb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Ofertă de vânzare teren pentru un proprietar, Legea 17/2014; interes restrâns, doar la Imobiliare."
+  }
  },
  {
   "id": "64cd7d0583bc",
@@ -8585,7 +8605,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "64cd7d0583bc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Ofertă de vânzare teren, Legea 17/2014; interes restrâns, doar la Imobiliare."
+  }
  },
  {
   "id": "ab6e0152d0b9",
@@ -8597,7 +8627,17 @@
   "whitelist": true,
   "zona": "Călimănești",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab6e0152d0b9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Ofertă de vânzare teren, Legea 17/2014; interes restrâns, doar la Imobiliare."
+  }
  },
  {
   "id": "fa694ca94a59",
@@ -8609,7 +8649,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fa694ca94a59",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanț al primarului, sursă T2, fără fapt util concret; rubrica de imagine politică nu se publică de rutină."
+  }
  },
  {
   "id": "931314d3e9ce",
@@ -8621,7 +8671,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "931314d3e9ce",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident mortal la Băbeni; sursă doar T2, necesită document oficial și trece pe la redactor; victima nu se numește."
+  }
  },
  {
   "id": "e7a7ec192f5b",
@@ -8633,7 +8693,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e7a7ec192f5b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de bilete pentru un concert, reclamă, nu știre."
+  }
  },
  {
   "id": "ad6b240e269b",
@@ -8645,7 +8715,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ad6b240e269b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de partajare pe Facebook, fără conținut de știre."
+  }
  },
  {
   "id": "56c971b288f2",
@@ -8657,7 +8737,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "56c971b288f2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de partajare pe X, fără conținut de știre."
+  }
  },
  {
   "id": "c5896d617a9d",
@@ -8669,7 +8759,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c5896d617a9d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de imprimare, fără conținut de știre."
+  }
  },
  {
   "id": "d818defa7153",
@@ -8681,7 +8781,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "d818defa7153",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "CAS Vâlcea: solicitările de dispozitive medicale soluționate; sursă doar T2, de confirmat la CAS Vâlcea."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "16732b7bafad",
@@ -8693,7 +8806,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "16732b7bafad",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Link de partajare; deja acoperit: Râmnicu Vâlcea: un polițist a refuzat 2.000 de lei de la un șofer, potrivit DGA"
+  }
  },
  {
   "id": "d762204bfd12",
@@ -8705,7 +8828,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d762204bfd12",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Link de partajare; deja acoperit: Râmnicu Vâlcea: un polițist a refuzat 2.000 de lei de la un șofer, potrivit DGA"
+  }
  },
  {
   "id": "52d860a0d088",
@@ -8717,7 +8850,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "52d860a0d088",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Link de imprimare; deja acoperit: Râmnicu Vâlcea: un polițist a refuzat 2.000 de lei de la un șofer, potrivit DGA"
+  }
  },
  {
   "id": "1ced86714866",
@@ -8729,7 +8872,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1ced86714866",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Deja acoperit: Râmnicu Vâlcea: un polițist a refuzat 2.000 de lei de la un șofer, potrivit DGA"
+  }
  },
  {
   "id": "dd618d2d82e3",
@@ -8741,7 +8894,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "dd618d2d82e3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de licitație pentru închirierea a 28 de spații comerciale la Piețe Prest S.A., util pentru comercianți. Nu e acoperit de titlurile publicate. Sursa e presă (T2), deci se verifică anunțul oficial al companiei."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "a3bf1995cc4c",
@@ -8753,7 +8919,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a3bf1995cc4c",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagina de arhivă a unei zile din Curierul de Vâlcea, nu o știre."
+  }
  },
  {
   "id": "3955ab1e5a10",
@@ -8765,7 +8941,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3955ab1e5a10",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Baschet: CS Vâlcea 1924 a pierdut la un punct, 102–103, meciul cu CSO Voluntari"
+  }
  },
  {
   "id": "177768542591",
@@ -8777,7 +8963,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "177768542591",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Curte amenajată ca grădină senzorială la Școala Gimnazială „Spiru Haret”, pentru 212 elevi. Util pentru părinți, dar sursa e presă (T2) și trebuie confirmată la școală sau la primărie."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "33b8f8b5e418",
@@ -8789,7 +8988,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "33b8f8b5e418",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Trecerea în rezervă a opt pompieri la final de an este o știre de personal, fără un efect concret pentru cititori. Nu e acoperită de titlul despre misiunea din Serbia."
+  }
  },
  {
   "id": "371e553c22a9",
@@ -8801,7 +9010,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "371e553c22a9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca linkul IPJ Vâlcea 7e916c2ec7a3, sursa oficială pe care se scrie știrea (accident pe DN 64, la Băbeni)."
+  }
  },
  {
   "id": "af1687d53d58",
@@ -8813,7 +9032,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "af1687d53d58",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Rezumat al mai multor tragedii rutiere din județ, care nu se scrie din presă. Cazul Băbeni se scrie din comunicatul IPJ Vâlcea 7e916c2ec7a3."
+  }
  },
  {
   "id": "2770824a6c47",
@@ -8825,7 +9054,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2770824a6c47",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Același eveniment ca linkul IPJ Vâlcea 7e916c2ec7a3 (accidentul de la Băbeni). Presa e doar semnal, iar sursa oficială e comunicatul."
+  }
  },
  {
   "id": "ae4d6dc2a3b5",
@@ -8837,7 +9076,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ae4d6dc2a3b5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanțul primarului pe 2026 este autopromovare. Lucrările finalizate se scriu din documente oficiale, cu costuri și termene, nu din prezentarea politicianului."
+  }
  },
  {
   "id": "7e916c2ec7a3",
@@ -8849,6 +9098,18 @@
   "whitelist": true,
   "zona": "Județ",
   "gasit": "2026-12-30T09:53:18+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "inceput": "ȘTIRE DE PRESĂ Măreste font Micșorează font Text îngroșat Fără culori Contrast ridicat Contrast negativ Evidențiere link-uri Resetare Ministerul Afacerilor Interne Poliția Română I.P.J. VÂLCEA 112 Pentru situaţii de urgenţă, apelaţi I.P.J. Vâlcea Cadru legal Organigrama Echipa managerială Formaţiuni judeţene Subunități de poliție Secții de poliție Rurală Poliţia de proximitate Informaţii generale Scurt istoric Uniforma Poliţiei Române Ziua Poliției Române Ştiri şi media Purtător de cuvânt Ştiri Comunicate Buletine de presă Conferințe de presă Agenda conducerii Acreditări Utile Program de lucru Program audienţe Program Centrul de Reţinere și Arest Preventiv Adrese şi telefoane utile Documente eliberare acte Trimitere documente scanate Poliția Rutieră Poliția animalelor Bunuri găsite Noutăți legislative Întrebări frecvente Informații publice Responsabil Legea 544 Protecţia datelor cu caracter personal Drepturile victimelor infracțiunilor Transparenţă instituţională Achizitii publice Donații, sponsorizări conform Ordinului nr. 53/2017 Bunuri primite potrivit legii nr.251/2004 Statistici, Evaluări Date deschise Integritate Instituțională Prevenirea criminalităţii Carieră Informaţii generale Admitere - Informații generale Admitere instituții învățământ Posturi scoase la concurs Anunțuri Relații internaționale Proiecte europene Schengen Contact Știri Acasă Ştiri şi media Ştiri ȘTIRE DE PRESĂ 30 Decembrie 2026Sursa: IPJ VALCEA ȘTIRE DE PRESĂ Polițiștii Serviciului Rutier Vâlcea, împreună cu polițiștii Formațiunii Rutiere Băbeni, au fost solicitați să intervină, în urmă cu puțin timp, la un accident rutier produs pe DN 64, la kilometrul 98, pe raza orașului Băbeni. Din primele verificări efectuate de polițiști, s-a stabilit că o femeie de 67 de ani, din orașul Băbeni, în timp ce ar fi traversat neregulamentar partea carosabilă, ar fi fost acroșată de un autoturism, la volanul căruia se afla un bărbat de 56 de ani, din municipiul Râmnicu Vâlcea. Din păcate, în urma impactului, a fost declarat decesul pietonului. Conducătorul auto a fost testat cu aparatul etilotest, rezultatul indicând o valoare de 0,09 mg/l alcool pur în aerul expirat, motiv pentru care acesta a fost transportat la spital, în vederea recoltării de probe biologice de sânge. La acest moment, traficul rutier este blocat în ambele sensuri de mers, în vederea efectuării cercetării la fața locului. În cauză, polițiștii continuă cercetările, în cadrul unui dosar penal pentru ucidere din culpă, în vederea",
+  "triere": {
+   "id": "7e916c2ec7a3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicatul IPJ Vâlcea din 30 decembrie 2026 despre accidentul mortal de pe DN 64 de la Băbeni, sursă T1. Se verifică mai întâi că nu e deja publicat sub titlul generic „ȘTIRE DE PRESĂ”. Pietonul și conducătorul auto nu se numesc."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/371"
  }
 ]
