@@ -1,50 +1,16 @@
 {
- "actualizat": "2026-12-29T22:48+02:00",
- "postari": [
-  {
-   "local": "zadis-pizza-pasta-ramnicu-valcea",
-   "nume": "Zadis Pizza & Pasta",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-29T17:08+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "🎆 Programul nostru de Revelion! Vă mulțumim că ați fost alături de noi și vă dorim un 2027 plin de bucurii! 🥂 La mulți ani din partea echipei Zadis Pizza & Pasta! ❤️",
-   "url": "https://www.instagram.com/p/DhiXV02BPe6/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-29T11:04+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Perioada magică în care nu mai știm exact în ce zi suntem, frigiderul încă e plin, pijamalele sunt ținuta oficială, iar planurile pentru un nou început de luni… pardon…",
-   "url": "https://www.instagram.com/reel/DhhtpnvKF4K/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "gallo-nero-ramnicu-valcea",
-   "nume": "Gallo Nero",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-29T09:14+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Crăciunul a trecut, dar la Gallo Nero sărbătorile continuă. Mai avem câteva seri din anul acesta de petrecut la masă, cu cei dragi. Vă așteptăm cu drag! ✨",
-   "url": "https://www.instagram.com/p/Dhhg68qIdBA/",
-   "sursa": "Instagram"
-  }
- ],
+ "actualizat": "2026-12-30T03:54+02:00",
+ "postari": [],
  "confirmari": {
-  "bean-belt-bistro-ramnicu-valcea": "2026-12-29",
-  "gallo-nero-ramnicu-valcea": "2026-12-29",
-  "hanul-haiducilor-ramnicu-valcea": "2026-12-29",
-  "old-city-garden-ramnicu-valcea": "2026-12-29",
-  "restaurant-belvedere-ramnicu-valcea": "2026-12-29",
-  "restaurant-bulevard-ramnicu-valcea": "2026-12-29",
-  "restaurant-flamingo-ramnicu-valcea": "2026-12-29",
-  "restaurant-mezza-luna-ramnicu-valcea": "2026-12-29",
-  "restaurant-queen-ramnicu-valcea": "2026-12-29"
+  "bean-belt-bistro-ramnicu-valcea": "2026-12-30",
+  "gallo-nero-ramnicu-valcea": "2026-12-30",
+  "hanul-haiducilor-ramnicu-valcea": "2026-12-30",
+  "old-city-garden-ramnicu-valcea": "2026-12-30",
+  "restaurant-belvedere-ramnicu-valcea": "2026-12-30",
+  "restaurant-bulevard-ramnicu-valcea": "2026-12-30",
+  "restaurant-flamingo-ramnicu-valcea": "2026-12-30",
+  "restaurant-mezza-luna-ramnicu-valcea": "2026-12-30",
+  "restaurant-queen-ramnicu-valcea": "2026-12-30"
  },
  "publicari": {}
 }
