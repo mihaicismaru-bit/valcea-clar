@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-30T11:00:53+02:00",
+  "updated_local": "2026-12-30T11:59:05+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "babeni-accident-dn64-pieton-decedat-decembrie-2026",
+      "section": "URGENȚE",
+      "headline": "Accident mortal pe DN 64, la Băbeni: un pieton a murit, potrivit IPJ Vâlcea",
+      "dek": "Accidentul s-a produs pe 30 decembrie, la kilometrul 98 al DN 64. La momentul comunicatului, traficul era blocat în ambele sensuri pentru cercetarea la fața locului.",
+      "paragraphs": [
+        "Un pieton a murit pe 30 decembrie într-un accident rutier produs pe DN 64, la kilometrul 98, pe raza orașului Băbeni. Potrivit IPJ Vâlcea, la fața locului au intervenit polițiștii Serviciului Rutier și ai Formațiunii Rutiere Băbeni.",
+        "Din primele verificări ale polițiștilor, pietonul ar fi traversat neregulamentar partea carosabilă și ar fi fost acroșat de un autoturism. În urma impactului a fost declarat decesul pietonului.",
+        "Conducătorul auto a fost testat cu etilotestul, iar rezultatul a indicat 0,09 mg/l alcool pur în aerul expirat, potrivit IPJ Vâlcea. Șoferul a fost transportat la spital, pentru recoltarea de probe biologice de sânge.",
+        "La momentul comunicatului, traficul rutier era blocat în ambele sensuri de mers, pentru cercetarea la fața locului. Polițiștii continuă cercetările într-un dosar penal pentru ucidere din culpă, pentru a stabili cauzele și împrejurările accidentului."
+      ],
+      "sources": [
+        {
+          "name": "IPJ Vâlcea — știre de presă din 30 decembrie 2026",
+          "url": "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/stire-de-presa1798612377",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-babeni-accident-dn64-pieton-decedat-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000160,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/babeni-accident-dn64-pieton-decedat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-30T11:59:05+02:00",
+      "image_caption": "Foto de context: Mașină a Poliției Române, 2018; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2002.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2002.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Police_car_of_Romaina_02.jpg",
+      "image_credit": "Dickelbers / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "babeni-accident-dn64-pieton-decedat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -462,9 +502,9 @@
       "priority": 2000148,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T09:18:45+02:00",
       "image_caption": "Foto de context: Râmnicu Vâlcea, 2021; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lacul%20Ostroveni.jpg",
@@ -6324,6 +6364,7 @@
     }
   ],
   "current_story_ids": [
+    "babeni-accident-dn64-pieton-decedat-decembrie-2026",
     "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026",
     "regula-fermoarului-codul-rutier-decembrie-2026",
     "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
@@ -6334,10 +6375,10 @@
     "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
     "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
     "horezu-ursani-comemorare-ig-duca-93-de-ani-decembrie-2026",
-    "valcea-accident-rutier-minor-decedat-28-decembrie-2026",
-    "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026"
+    "valcea-accident-rutier-minor-decedat-28-decembrie-2026"
   ],
   "archive_story_ids": [
+    "dn7-lotrisor-autocamion-derapat-trafic-alternativ-decembrie-2026",
     "ramnicu-valcea-termoficare-fond-rezerva-28-decembrie-2026",
     "cs-valcea-1924-cso-voluntari-102-103-decembrie-2026",
     "baile-olanesti-accident-atv-drum-forestier-decembrie-2026",
