@@ -29,6 +29,7 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 FOTO_CONTEXT = ROOT / 'editorial' / 'foto_context.json'
@@ -44,6 +45,33 @@ SANS_BOLD = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
              '/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf']
 CHEMARE = 'Urmărește Vâlcea Clar pentru știrile din județ'
 TAGLINE = 'Ce se întâmplă. Ce știm. Ce contează.'
+
+# Cartoline variate, alese de Mihai pe 30 decembrie 2026: culoarea se schimbă zilnic, așezarea în fiecare luni.
+# Urgențele rămân roșii și nu primesc fundal colorat; „VC.” nu se schimbă niciodată.
+START_VARIAT = date(2027, 1, 4)
+CULORI_ZILE = [(31, 58, 95), (30, 91, 58), (143, 86, 0), (122, 31, 61), (11, 94, 107), (168, 63, 14), (79, 59, 120)]
+ASEZARI = ('clasic', 'banda', 'foto', 'titlu_sus')
+
+
+def azi_ro() -> date:
+    return datetime.now(ZoneInfo('Europe/Bucharest')).date()
+
+
+def _urgenta(art: dict) -> bool:
+    return (art.get('section') or '').upper() == 'URGENȚE'
+
+
+def culoare_zi(art: dict, zi: date | None = None) -> tuple[int, int, int]:
+    zi = zi or azi_ro()
+    return ACCENT if zi < START_VARIAT or _urgenta(art) else CULORI_ZILE[zi.weekday()]
+
+
+def asezare(art: dict, zi: date | None = None) -> str:
+    zi = zi or azi_ro()
+    if zi < START_VARIAT:
+        return 'clasic'
+    aleasa = ASEZARI[(zi - START_VARIAT).days // 7 % len(ASEZARI)]
+    return 'clasic' if aleasa == 'banda' and _urgenta(art) else aleasa
 
 
 # ---------------------------------------------------------------- fotografii
@@ -350,11 +378,11 @@ def _potriveste(d, text: str, latime: int, max_linii: int, mare: int, mic: int):
     return f, _rupe(d, text, f, latime, max_linii)
 
 
-def _marca(d, xy, marime: int, culoare) -> int:
-    """„VC.” cu punctul roșu pe aceeași linie de bază."""
+def _marca(d, xy, marime: int, culoare, pe_foto: bool = False) -> int:
+    """„VC.” cu punctul roșu pe aceeași linie de bază; alb pe fundal colorat, unde roșul nu s-ar vedea."""
     f = _font(SERIF_BOLD, marime)
     d.text(xy, 'VC', font=f, fill=culoare)
-    d.text((xy[0] + d.textlength('VC', font=f), xy[1]), '.', font=f, fill=ACCENT)
+    d.text((xy[0] + d.textlength('VC', font=f), xy[1]), '.', font=f, fill=ALB if culoare == ALB and not pe_foto else ACCENT)
     return int(d.textlength('VC.', font=f))
 
 
@@ -386,44 +414,48 @@ def _credit_pe_foto(d, text: str, dreapta: int, jos: int, marime: int = 19):
     d.text((dreapta - w - 10, jos - marime - 8), text, font=f, fill=(235, 235, 235))
 
 
-def _card_tipografic(art: dict, W: int, H: int, M: int):
+def _card_tipografic(art: dict, W: int, H: int, M: int, culoare=ACCENT, stil: str = 'clasic'):
     """Fără fotografie reală: brief pe hârtie, aceeași gramatică a canonului."""
     from PIL import Image, ImageDraw
-    img = Image.new('RGB', (W, H), HARTIE)
+    plin = stil == 'banda'
+    scris, slab, linie_c = (ALB, (240, 238, 232), (240, 238, 232)) if plin else (CERNEALA, GRI, LINIE)
+    img = Image.new('RGB', (W, H), culoare if plin else HARTIE)
     d = ImageDraw.Draw(img)
+    if stil == 'foto':
+        d.rectangle((0, 0, 24, H), fill=culoare)
+    elif stil == 'titlu_sus':
+        d.rectangle((0, 0, W, 24), fill=culoare)
     sus = 84
-    lat_marca = _marca(d, (M, sus), 34, CERNEALA)
+    lat_marca = _marca(d, (M, sus), 34, scris)
     f_sec = _font(SANS_BOLD, 25)
     sectiune = (art.get('section') or 'ȘTIRI').upper()
-    d.text((W - M - d.textlength(sectiune, font=f_sec), sus + 9), sectiune, font=f_sec, fill=CERNEALA)
+    d.text((W - M - d.textlength(sectiune, font=f_sec), sus + 9), sectiune, font=f_sec, fill=scris)
     linie_y = sus + 66
-    d.rectangle((M, linie_y, W - M, linie_y + 1), fill=LINIE)
-    d.rectangle((M, linie_y - 2, M + min(80, lat_marca), linie_y + 4), fill=ACCENT)
+    d.rectangle((M, linie_y, W - M, linie_y + 1), fill=linie_c)
+    d.rectangle((M, linie_y - 2, M + min(80, lat_marca), linie_y + 4), fill=ALB if plin else culoare)
     f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 5, int(W * 0.08), int(W * 0.058))
     y = linie_y + 96
     for linie in linii:
-        d.text((M, y), linie, font=f_t, fill=CERNEALA)
+        d.text((M, y), linie, font=f_t, fill=scris)
         y += int(f_t.size * 1.14)
     y += 44
     f_dek = _font(SANS, int(W * 0.034))
     for linie in _rupe(d, art.get('dek', ''), f_dek, W - 2 * M, 5):
         if y > H - 190:
             break
-        d.text((M, y), linie, font=f_dek, fill=GRI)
+        d.text((M, y), linie, font=f_dek, fill=slab)
         y += int(f_dek.size * 1.42)
     f_sub = _font(SANS, 23)
-    d.rectangle((M, H - 128, W - M, H - 127), fill=LINIE)
-    d.text((M, H - 98), 'valceaclar.ro', font=_font(SANS_BOLD, 25), fill=CERNEALA)
-    d.text((W - M - d.textlength(TAGLINE, font=f_sub), H - 96), TAGLINE, font=f_sub, fill=GRI_DESCHIS)
+    d.rectangle((M, H - 128, W - M, H - 127), fill=linie_c)
+    d.text((M, H - 98), 'valceaclar.ro', font=_font(SANS_BOLD, 25), fill=scris)
+    d.text((W - M - d.textlength(TAGLINE, font=f_sub), H - 96), TAGLINE, font=f_sub, fill=slab if plin else GRI_DESCHIS)
     return img
 
 
-def card_facebook(art: dict, foto: tuple[bytes, dict] | None):
-    """Facebook 1200x1500: fotografie de context sus, brief editorial pe hârtie jos."""
+def _card_clasic(art: dict, foto: tuple[bytes, dict], culoare):
+    """Fotografie sus, brief editorial pe hârtie jos."""
     from PIL import Image, ImageDraw, ImageEnhance
     W, H, M = 1200, 1500, 76
-    if not foto:
-        return _card_tipografic(art, W, H, M)
     date, meta = foto
     h_foto = int(H * 0.55)
     img = Image.new('RGB', (W, H), HARTIE)
@@ -433,7 +465,7 @@ def card_facebook(art: dict, foto: tuple[bytes, dict] | None):
         _eticheta(d, meta['marcaj'], M, h_foto - 66)
     _credit_pe_foto(d, meta['credit'], W, h_foto)
     loc_y = h_foto + 46
-    d.rectangle((M, loc_y, M + 74, loc_y + 5), fill=ACCENT)
+    d.rectangle((M, loc_y, M + 74, loc_y + 5), fill=culoare)
     rand_y = loc_y + 26
     lat = _marca(d, (M, rand_y), 31, CERNEALA)
     d.text((M + lat + 28, rand_y + 7), (art.get('section') or 'ȘTIRI').upper(), font=_font(SANS_BOLD, 24), fill=CERNEALA)
@@ -441,7 +473,7 @@ def card_facebook(art: dict, foto: tuple[bytes, dict] | None):
     d.text((W - M - d.textlength('valceaclar.ro', font=f_dom), rand_y + 9), 'valceaclar.ro', font=f_dom, fill=GRI_DESCHIS)
     linie_y = rand_y + 60
     d.rectangle((M, linie_y, W - M, linie_y + 1), fill=LINIE)
-    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 3, 68, 52)
+    f_t, linii = _potriveste(d, art['headline'], W - 2 * M, 3, 68, 46)
     y = linie_y + 40
     for linie in linii:
         d.text((M, y), linie, font=f_t, fill=CERNEALA)
@@ -456,8 +488,82 @@ def card_facebook(art: dict, foto: tuple[bytes, dict] | None):
         y += h_dek
     if y <= H - 84:  # chemarea se vede și când cardul e distribuit fără textul postării
         d.rectangle((M, H - 78, W - M, H - 77), fill=LINIE)
-        d.text((M, H - 58), CHEMARE, font=_font(SANS_BOLD, 26), fill=ACCENT)
+        d.text((M, H - 58), CHEMARE, font=_font(SANS_BOLD, 26), fill=culoare)
     return img
+
+
+def _cap(d, art: dict, x: int, y: int, dreapta: int, culoare) -> None:
+    lat = _marca(d, (x, y), 31, culoare)
+    d.text((x + lat + 28, y + 7), (art.get('section') or 'ȘTIRI').upper(), font=_font(SANS_BOLD, 24), fill=culoare)
+    f = _font(SANS_BOLD, 22)
+    d.text((dreapta - d.textlength('valceaclar.ro', font=f), y + 9), 'valceaclar.ro', font=f, fill=culoare)
+
+
+def _titlu_si_dek(d, art: dict, x: int, y: int, latime: int, jos: int, titlu, dek, mare: int = 68) -> int:
+    """Titlul (cel mult 3 rânduri) și cât din dek încape până la `jos`."""
+    f_t, linii = _potriveste(d, art['headline'], latime, 3, mare, 46)
+    for linie in linii:
+        d.text((x, y), linie, font=f_t, fill=titlu)
+        y += int(f_t.size * 1.12)
+    y += 18
+    f_dek = _font(SANS, 32)
+    h_dek = int(f_dek.size * 1.32)
+    for linie in _rupe(d, art.get('dek', ''), f_dek, latime, max(1, (jos - y) // h_dek)):
+        d.text((x, y), linie, font=f_dek, fill=dek)
+        y += h_dek
+    return y
+
+
+def _card_variat(art: dict, foto: tuple[bytes, dict], culoare, stil: str):
+    """Celelalte așezări: „banda” (text pe culoarea zilei), „foto” (fotografia pe tot cardul), „titlu_sus”."""
+    from PIL import Image, ImageDraw, ImageEnhance
+    W, H, M = 1200, 1500, 76
+    date_foto, meta = foto
+    y_foto, h_foto = {'banda': (0, 825), 'foto': (0, H), 'titlu_sus': (610, H - 610 - 84)}[stil]
+    img = Image.new('RGB', (W, H), culoare if stil == 'banda' else HARTIE)
+    poza = _decupeaza(Image.open(io.BytesIO(date_foto)), (W, h_foto))
+    img.paste(ImageEnhance.Contrast(poza).enhance(1.03), (0, y_foto))
+    d = ImageDraw.Draw(img)
+    jos_foto = y_foto + h_foto
+    f_chemare = _font(SANS_BOLD, 26)
+    if stil == 'banda':
+        slab = (240, 238, 232)
+        _cap(d, art, M, 868, W - M, ALB)
+        d.rectangle((M, 928, W - M, 929), fill=slab)
+        _titlu_si_dek(d, art, M, 966, W - 2 * M, H - 92, ALB, slab)
+        d.text((M, H - 60), CHEMARE, font=f_chemare, fill=ALB)
+    elif stil == 'foto':
+        x, sus, jos = 56, 900, H - 64
+        d.rectangle((x, sus, W - x, jos), fill=HARTIE)
+        d.rectangle((x, sus, x + 15, jos), fill=culoare)
+        _cap(d, art, x + 56, sus + 36, W - x - 40, CERNEALA)
+        _titlu_si_dek(d, art, x + 56, sus + 104, W - 2 * x - 96, jos - 72, CERNEALA, GRI, 62)
+        d.text((x + 56, jos - 52), CHEMARE, font=f_chemare, fill=culoare)
+        if meta.get('marcaj'):
+            _eticheta(d, meta['marcaj'], x, sus - 58)
+        _credit_pe_foto(d, meta['credit'], W, H)
+        return img
+    else:
+        d.rectangle((0, 0, W, 20), fill=culoare)
+        _cap(d, art, M, 60, W - M, CERNEALA)
+        d.rectangle((M, 120, W - M, 121), fill=LINIE)
+        _titlu_si_dek(d, art, M, 156, W - 2 * M, y_foto - 24, CERNEALA, GRI)
+        d.rectangle((0, H - 84, W, H), fill=culoare)
+        d.text((M, H - 60), CHEMARE, font=f_chemare, fill=ALB)
+    if meta.get('marcaj'):
+        _eticheta(d, meta['marcaj'], M, jos_foto - 66)
+    _credit_pe_foto(d, meta['credit'], W, jos_foto)
+    return img
+
+
+def card_facebook(art: dict, foto: tuple[bytes, dict] | None, zi: date | None = None):
+    """Facebook 1200x1500, în culoarea zilei și așezarea săptămânii."""
+    culoare, stil = culoare_zi(art, zi), asezare(art, zi)
+    if not foto:
+        return _card_tipografic(art, 1200, 1500, 76, culoare, stil)
+    if stil == 'clasic':
+        return _card_clasic(art, foto, culoare)
+    return _card_variat(art, foto, culoare, stil)
 
 
 def card_instagram(art: dict, foto: tuple[bytes, dict] | None):
@@ -479,7 +585,7 @@ def card_instagram(art: dict, foto: tuple[bytes, dict] | None):
     img = Image.alpha_composite(baza, voal)
     d = ImageDraw.Draw(img)
     sus = 64
-    _marca(d, (M, sus), 30, ALB)
+    _marca(d, (M, sus), 30, ALB, pe_foto=True)
     f_sec = _font(SANS_BOLD, 24)
     sectiune = (art.get('section') or 'ȘTIRI').upper()
     d.text((W - M - d.textlength(sectiune, font=f_sec), sus + 6), sectiune, font=f_sec, fill=ALB)

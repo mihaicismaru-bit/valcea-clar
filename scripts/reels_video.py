@@ -26,7 +26,7 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from social_vizual import (ACCENT, ALB, CERNEALA, FOTO_CONTEXT, GRI, HARTIE, SANS, SANS_BOLD, SERIF_BOLD, TAGLINE,
-                           _adresa, _font, _rupe)
+                           _adresa, _font, _rupe, culoare_zi)
 
 W, H, FPS = 1080, 1920, 30
 M = 64                     # marginea din stânga
@@ -60,8 +60,8 @@ def durata_text(text: str) -> float:
 
 # ---------------------------------------------------------------- straturi
 
-def _panou(eticheta: str | None, text: str, titlu: bool) -> Image.Image:
-    """Panoul de hârtie cu bara roșie, ca un strat RGBA de lățimea LATIME_PANOU."""
+def _panou(eticheta: str | None, text: str, titlu: bool, culoare=ACCENT) -> Image.Image:
+    """Panoul de hârtie cu bara în culoarea zilei, ca un strat RGBA de lățimea LATIME_PANOU."""
     d = ImageDraw.Draw(Image.new('RGB', (10, 10)))
     interior = LATIME_PANOU - 2 * 48 - 10
     if titlu:
@@ -79,9 +79,9 @@ def _panou(eticheta: str | None, text: str, titlu: bool) -> Image.Image:
     h = sus + pas * len(linii) + 36
     img = Image.new('RGBA', (LATIME_PANOU, h), HARTIE + (255,))
     d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, 9, h), fill=ACCENT)
+    d.rectangle((0, 0, 9, h), fill=culoare)
     if eticheta:
-        d.text((58, 40), eticheta, font=fe, fill=ACCENT)
+        d.text((58, 40), eticheta, font=fe, fill=culoare)
     for i, linie in enumerate(linii):
         d.text((58, sus + i * pas), linie, font=f, fill=CERNEALA)
     return img
@@ -311,7 +311,7 @@ def randeaza(art: dict, foto: tuple[bytes, dict], iesire: Path, ffmpeg: str = 'f
     final = _final()
     for s in scene:
         if not s.get('final'):
-            s['strat'] = _panou(s['eticheta'], s['text'], s['titlu'])
+            s['strat'] = _panou(s['eticheta'], s['text'], s['titlu'], culoare_zi(art))
 
     wav = iesire.with_suffix('.wav')
     muzica(total, seed, wav)
