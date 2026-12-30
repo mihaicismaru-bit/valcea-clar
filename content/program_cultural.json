@@ -2115,6 +2115,38 @@
    ],
    "id": "deep-forest-fest-editia-a-viii-a-2027-07-30",
    "verificat": "2026-12-30"
+  },
+  {
+   "titlu": "Concert Direcția 5 - E absolut firesc",
+   "fel": "concert",
+   "start": "2027-11-21T19:30",
+   "acces": "19:00",
+   "loc": "teatrul-anton-pann",
+   "loc_nume": "Teatrul Anton Pann",
+   "adresa": "Bulevardul Tudor Vladimirescu 23",
+   "bilete": [
+    {
+     "vanzator": "iaBilet",
+     "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-concert-directia-5-e-absolut-firesc-HR8DTlLL-150539/",
+     "preturi": [
+      [
+       "Acces General - Presale",
+       160
+      ]
+     ],
+     "epuizat": false,
+     "comision": true
+    }
+   ],
+   "sursa": {
+    "nume": "iaBilet",
+    "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-concert-directia-5-e-absolut-firesc-HR8DTlLL-150539/"
+   },
+   "surse": [
+    "iabilet"
+   ],
+   "id": "concert-directia-5-e-absolut-firesc-2027-11-21",
+   "verificat": "2026-12-30"
   }
  ],
  "locuri": {
@@ -2127,160 +2159,11 @@
   "aby-stage-bar": "2026-12-30"
  },
  "cinema": {
-  "la": "2026-12-30T03:54+02:00",
+  "la": "2026-12-30T13:54+02:00",
   "zile": [
    {
     "zi": "2026-12-30",
     "filme": [
-     {
-      "film": "7482s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T11:20",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798168?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T13:50",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798171?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7797d2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T11:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798190?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T13:30",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798189?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T16:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798176?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T17:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798184?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8392s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T11:30",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798165?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T15:40",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798166?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T11:50",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798169?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T14:00",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798170?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8297d2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T12:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798186?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7879s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T12:50",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798167?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T16:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798191?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T18:15",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798175?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T19:10",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798173?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T21:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798174?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T22:15",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798172?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
      {
       "film": "8105s2r",
       "seanse": [
@@ -2322,6 +2205,30 @@
       ]
      },
      {
+      "film": "7482s2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T13:50",
+        "format": "3D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798171?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8766d2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T14:00",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798170?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
       "film": "8535s2r",
       "seanse": [
        {
@@ -2350,6 +2257,77 @@
         "format": "2D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/798182?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8392s2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T15:40",
+        "format": "3D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798166?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "7879s2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T16:00",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798191?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T18:15",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798175?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T19:10",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798173?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T21:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798174?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T22:15",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798172?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "7797d2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T16:10",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798176?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T17:20",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/798184?lang=ro",
         "epuizat": false
        }
       ]
@@ -4073,18 +4051,6 @@
      "aventură",
      "dramă",
      "SF"
-    ]
-   },
-   "8297d2r": {
-    "titlu": "Hexe: Regatul magiei",
-    "durata": 112,
-    "link": "https://www.cinemacity.ro/films/hexe-regatul-magiei-dub/8297d2r",
-    "varsta": "AP12",
-    "genuri": [
-     "aventură",
-     "animație",
-     "comedie",
-     "familie"
     ]
    },
    "8394s2r": {
