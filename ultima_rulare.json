@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-29T20:47:27+00:00",
+ "cand": "2026-12-30T01:53:06+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -81,7 +81,7 @@
   {
    "sursa": "horezu",
    "http": 200,
-   "linkuri": 69,
+   "linkuri": 72,
    "noi": 0,
    "eroare": ""
   },
@@ -152,7 +152,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 54,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -227,10 +227,10 @@
   },
   {
    "sursa": "arhiepiscopia-ramnicului",
-   "http": 200,
-   "linkuri": 5,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "sursa": "scm-stiri",
@@ -348,7 +348,7 @@
    "sursa": "valcea24",
    "http": 200,
    "linkuri": 62,
-   "noi": 2,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -376,7 +376,7 @@
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 110,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {

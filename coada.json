@@ -1,25 +1,5 @@
 [
  {
-  "id": "40eea1a06276",
-  "sursa": "cj-valcea",
-  "sursa_nume": "Consiliul Județean Vâlcea",
-  "url": "https://cjvalcea.ro/avn_proiecte/program-sanatate-pentru-perioada-de-programare-2021-2027-prioritate-p1-cresterea-calitatii-serviciilor-de-asistenta-medicala-primara-comunitara-a-serviciilor-oferite-in-regim-ambulatoriu-si-imbuna/",
-  "text": "Program Sănătate pentru perioada de programare 2021-2027 Prioritate: P1.Creșterea calității serviciilor de asistență medicală primară, comunitară, a serviciilor oferite în regim ambulatoriu și îmbunătățirea și consolidarea serviciilor preventive Obiectiv specific: RSO4.5_Asigurarea accesului egal la",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "județ",
-  "gasit": "2026-12-23T13:53:18+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "40eea1a06276",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "prioritate": "3",
-   "motiv": "Pagină de program de finanțare (Sănătate 2021-2027), fără fapt nou sau termen clar pentru cititori; mai degrabă document de referință."
-  }
- },
- {
   "id": "b05c8206fe78",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
@@ -9074,5 +9054,17 @@
    "prioritate": "3",
    "motiv": "Sportiv din Râmnicu Vâlcea convocat în lotul național, de interes local. Nu există sursă oficială (federație sau club) și presa T2 e doar semnal; de așteptat confirmarea oficială."
   }
+ },
+ {
+  "id": "9f58340dbcb2",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/post/valcea-fond-rezerva-termoficare-municipiu-decembrie-2026/",
+  "text": "Fonduri pentru căldura din Râmnicu Vâlcea: ce prevede hotărârea de guvern 29 decembrie 2026",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-30T01:53:06+00:00",
+  "stare": "nou"
  }
 ]
