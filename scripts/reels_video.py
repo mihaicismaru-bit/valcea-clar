@@ -16,6 +16,7 @@ Cadrele se desenează cu Pillow și se codează cu ffmpeg (H.264 + AAC, 30 fps),
 from __future__ import annotations
 
 import io
+import json
 import math
 import re
 import subprocess
@@ -24,8 +25,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from social_vizual import (ACCENT, ALB, CERNEALA, GRI, HARTIE, SANS, SANS_BOLD, SERIF_BOLD, TAGLINE,
-                           _font, _rupe)
+from social_vizual import (ACCENT, ALB, CERNEALA, FOTO_CONTEXT, GRI, HARTIE, SANS, SANS_BOLD, SERIF_BOLD, TAGLINE,
+                           _adresa, _font, _rupe)
 
 W, H, FPS = 1080, 1920, 30
 M = 64                     # marginea din stânga
@@ -105,9 +106,11 @@ def _antet(sectiune: str) -> Image.Image:
 def _credit(text: str) -> Image.Image:
     f = _font(SANS, 24)
     d = ImageDraw.Draw(Image.new('RGB', (10, 10)))
-    w = int(d.textlength(text, font=f)) + 28
-    img = Image.new('RGBA', (w, 44), (20, 20, 20, 215))
-    ImageDraw.Draw(img).text((14, 8), text, font=f, fill=(238, 238, 238))
+    linii = _rupe(d, text, f, W - 2 * M - 28, 3)  # locul, anul, autorul și licența pot trece de un rând
+    w = int(max(d.textlength(x, font=f) for x in linii)) + 28
+    img = Image.new('RGBA', (w, 14 + 30 * len(linii)), (20, 20, 20, 215))
+    for i, linie in enumerate(linii):
+        ImageDraw.Draw(img).text((14, 8 + 30 * i), linie, font=f, fill=(238, 238, 238))
     return img
 
 
@@ -130,11 +133,52 @@ def _final() -> Image.Image:
 
 # ---------------------------------------------------------------- fotografie
 
-class Fotografie:
-    """Fundal: fotografia estompată; deasupra: fotografia întreagă, în mișcare lentă."""
+INALTIME_DECUPAJ = 750  # sub atât, o fotografie mărită pe tot ecranul se vede neclar
 
-    def __init__(self, date: bytes, seed: int):
+
+def centru_din_biblioteca(adresa: str | None) -> float | None:
+    """`centru` din foto_context.json: unde e subiectul pe orizontală (0 = stânga, 1 = dreapta).
+
+    Se alege cu ochiul, pentru fiecare poză. Fără el, poza rămâne întreagă: un decupaj automat ar putea
+    tăia un om, o emblemă sau un text, cum sunt cele din pozele primite de la surse."""
+    if not adresa:
+        return None
+    try:
+        lista = json.loads(FOTO_CONTEXT.read_text(encoding='utf-8'))['fotografii']
+    except (OSError, KeyError, ValueError):
+        return None
+    return next((f.get('centru') for f in lista if adresa in (f.get('fisier'), _adresa(f))), None)
+
+
+def _coloana(img: Image.Image, centru: float, sus: int) -> Image.Image:
+    """O bucată 9:16 în jurul lui `centru`, de la `sus` până jos."""
+    inaltime = img.height - sus
+    lat = round(inaltime * W / H)
+    x = int(max(0, min(img.width - lat, centru * img.width - lat / 2)))
+    return img.crop((x, sus, x + lat, img.height))
+
+
+def _cer_de_taiat(img: Image.Image) -> int:
+    """Câți pixeli de cer se pot tăia de sus, ca subiectul să stea deasupra casetei cu titlul, nu sub ea."""
+    import numpy as np
+    m = np.asarray(img.convert('L').resize((90, 160)).filter(ImageFilter.GaussianBlur(1)), dtype=float)
+    randuri = np.abs(np.diff(m, axis=1)).mean(axis=1)
+    randuri = np.convolve(randuri, np.ones(5) / 5, 'same')
+    inceput = float((randuri > 0.4 * randuri.max()).argmax()) / 160
+    taiat = max(0.0, min(0.3, (inceput - 0.17) / 0.83))
+    return int(max(0, min(taiat * img.height, img.height - INALTIME_DECUPAJ)))
+
+
+class Fotografie:
+    """Pe tot ecranul (verticală sau decupată), altfel întreagă, peste fundalul ei estompat; în mișcare lentă."""
+
+    def __init__(self, date: bytes, seed: int, centru: float | None = None):
         img = Image.open(io.BytesIO(date)).convert('RGB')
+        if centru is not None and img.width / img.height >= 0.85 and img.height >= INALTIME_DECUPAJ:
+            img = _coloana(img, centru, 0)
+            sus = _cer_de_taiat(img)
+            if sus:
+                img = _coloana(Image.open(io.BytesIO(date)).convert('RGB'), centru, sus)
         raport = img.width / img.height
         self.plin = raport < 0.85  # fotografiile verticale umplu tot ecranul
         fundal = img.copy()
@@ -260,7 +304,7 @@ def randeaza(art: dict, foto: tuple[bytes, dict], iesire: Path, ffmpeg: str = 'f
     seed = sum(art['id'].encode()) or 1
     scene = plan(art)
     total = sum(s['durata'] for s in scene)
-    fotografie = Fotografie(date, seed)
+    fotografie = Fotografie(date, seed, centru_din_biblioteca(meta.get('url_imagine')))
     antet = _antet(art.get('section') or 'ȘTIRI')
     credit_text = ' · '.join(x for x in (meta.get('marcaj'), meta.get('credit')) if x)
     credit = _credit(credit_text) if credit_text else None
@@ -289,7 +333,8 @@ def randeaza(art: dict, foto: tuple[bytes, dict], iesire: Path, ffmpeg: str = 'f
             cadru = fotografie.cadru(t / total).convert('RGBA')
             cadru.alpha_composite(antet, (M, 190))
             if credit and not fotografie.plin:
-                cadru.alpha_composite(credit, (W - credit.width - 24, fotografie.cutie[3] - credit.height - 18))
+                # sus pe fotografie: jos o poate acoperi caseta
+                cadru.alpha_composite(credit, (W - credit.width - 24, fotografie.cutie[1] + 18))
             elif credit:
                 cadru.alpha_composite(credit, (M, 300))
             for a, b, s in limite:
@@ -305,7 +350,9 @@ def randeaza(art: dict, foto: tuple[bytes, dict], iesire: Path, ffmpeg: str = 'f
                     pozitie = (0, 0)
                 else:
                     strat = s['strat']
-                    sus = JOS_PANOU - strat.height if fotografie.plin else fotografie.cutie[3] + 40
+                    sus = JOS_PANOU - strat.height
+                    if not fotografie.plin:  # sub fotografie, dar niciodată sub butoanele aplicației
+                        sus = min(sus, fotografie.cutie[3] + 40)
                     pozitie = (M, int(sus + 60 * (1 - intrare)))
                 if alfa < 1:
                     strat = strat.copy()
