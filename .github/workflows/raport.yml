@@ -40,7 +40,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ACUM: ${{ inputs.acum && '--acum' || '' }}
-        run: python3 scripts/raport.py raport $ACUM
+        run: python3 scripts/raport.py raport $ACUM && python3 scripts/analiza_coperti.py
       - name: Raportul criptat
         run: |
           set -euo pipefail
