@@ -2159,63 +2159,11 @@
   "aby-stage-bar": "2026-12-30"
  },
  "cinema": {
-  "la": "2026-12-30T13:54+02:00",
+  "la": "2026-12-30T14:04+02:00",
   "zile": [
    {
     "zi": "2026-12-30",
     "filme": [
-     {
-      "film": "8105s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T13:45",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798181?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T16:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798180?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T19:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798179?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T20:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798187?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-30T22:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798177?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7482s2r",
-      "seanse": [
-       {
-        "start": "2026-12-30T13:50",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798171?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
      {
       "film": "8766d2r",
       "seanse": [
@@ -2347,6 +2295,39 @@
         "format": "3D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/772481?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8105s2r",
+      "seanse": [
+       {
+        "start": "2026-12-30T16:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798180?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T19:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798179?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T20:30",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798187?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2026-12-30T22:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798177?lang=ro",
         "epuizat": false
        }
       ]
@@ -4006,18 +3987,6 @@
      "acțiune",
      "aventură",
      "SF"
-    ]
-   },
-   "7482s2r": {
-    "titlu": "Cotoi cu pălărioi",
-    "durata": 107,
-    "link": "https://www.cinemacity.ro/films/cotoi-cu-palarioi-dub/7482s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "aventură",
-     "animație",
-     "comedie",
-     "fantezie"
     ]
    },
    "8346s2r": {
