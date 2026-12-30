@@ -7663,7 +7663,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "7cebb4bd086c",
    "e_stire": true,
@@ -7673,7 +7673,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre T1 de atribuire a amplasamentelor pentru târgul de Mărțișor 2027; util pentru comercianți și cumpărători, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/384"
  },
  {
   "id": "15f96dc78d1a",
@@ -7707,7 +7708,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "2b52b9c698ba",
    "e_stire": true,
@@ -7717,7 +7718,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre T1 a Consiliului Local Râmnicu Vâlcea privind modificarea statului de funcții și a ROF la Cămin; utilă pentru instituție, fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/385"
  },
  {
   "id": "3556d4cf28e6",
@@ -8508,7 +8510,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "6c8e1d26a94f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Autorizație de construire pentru o secțiune a autostrăzii Sibiu–Pitești, lucrare cu impact pe trafic în zonă. Nu e în lista titlurilor publicate."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "3edba67b6fa2",
@@ -8520,7 +8535,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "3edba67b6fa2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Taxele locale rămân neschimbate la Drăgășani și există reduceri de 50% pentru categorii de cetățeni, informație concretă pentru locuitori. Sursa e T2, deci trebuie verificată pe documentul oficial."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "09c2e4554748",
@@ -8532,7 +8560,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "09c2e4554748",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "5c0d4c66ca2b",
@@ -8544,7 +8582,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5c0d4c66ca2b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "d05671076664",
@@ -8556,7 +8604,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d05671076664",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "a8ff007a007d",
@@ -8568,7 +8626,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a8ff007a007d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "f8ae2c823b8e",
@@ -8580,7 +8648,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f8ae2c823b8e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "142d9820e08c",
@@ -8592,7 +8670,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "142d9820e08c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "946758781d46",
@@ -8604,7 +8692,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "946758781d46",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare la Apavil, nu știre utilă pentru cititori."
+  }
  },
  {
   "id": "2c8c85a9e564",
@@ -8616,7 +8714,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "2c8c85a9e564",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Șase dosare de investiții din Drăgășani sunt în discuția Consiliului Județean. Subiect local, util, fără grabă."
+  }
  },
  {
   "id": "38fcc9c965cb",
@@ -8628,7 +8736,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "38fcc9c965cb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Râmnicu Vâlcea primește alte 10 milioane de lei pentru căldură. Total: 40 de milioane"
+  }
  },
  {
   "id": "1679fc436afa",
@@ -8640,7 +8758,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1679fc436afa",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de concert din agenda de bilete, reclamă, nu știre."
+  }
  },
  {
   "id": "b7d51bcb14c6",
@@ -8652,7 +8780,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b7d51bcb14c6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Front de lucru complet pe cea mai lungă secțiune a autostrăzii Sibiu–Pitești. Util pentru traficul din județ, dar fără termen clar în text."
+  }
  },
  {
   "id": "01f4e8d7e1e9",
@@ -8664,7 +8802,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "01f4e8d7e1e9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Priorități de investiții pentru 2027 în comuna Vlădești: utilități, drumuri, energie. Informație locală, fără grabă."
+  }
  },
  {
   "id": "cf4b09583067",
@@ -8676,7 +8824,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cf4b09583067",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același anunț despre taxele din Drăgășani apare în linkul 3edba67b6fa2"
+  }
  },
  {
   "id": "0852f5c224e4",
@@ -8688,7 +8846,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0852f5c224e4",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanț de activitate al unui parlamentar, fără fapt util nou pentru cititori; promovare a politicianului."
+  }
  },
  {
   "id": "436b227f2679",
@@ -8700,7 +8868,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "436b227f2679",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Autorizația de construire pentru secțiunea Cornetu–Tigveni a autostrăzii Sibiu–Pitești, fapt concret cu impact pe trafic și șantier; nu e în lista publicată."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "c545cbb8e3df",
@@ -8712,7 +8893,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c545cbb8e3df",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Galerie foto de la un eveniment tradițional, fără informație utilă pentru cititori."
+  }
  },
  {
   "id": "89ff899030ed",
@@ -8724,7 +8915,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "89ff899030ed",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Autorizația pentru autostrada Sibiu–Pitești (Cornetu–Tigveni) este relatată în alt link; titlul e promovarea unui ministru."
+  }
  },
  {
   "id": "3f3d89885cfa",
@@ -8736,7 +8937,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3f3d89885cfa",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: schimbarea de comandă la Jandarmeria Vâlcea este relatată în alt link; aici e doar galerie foto."
+  }
  },
  {
   "id": "b56744e46cd7",
@@ -8748,7 +8959,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "b56744e46cd7",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Schimbare de comandă la Jandarmeria Vâlcea, fapt instituțional confirmat; util, dar fără urgență."
+  }
  },
  {
   "id": "7fd093fef163",
@@ -8760,7 +8981,17 @@
   "whitelist": true,
   "zona": "Voineasa",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7fd093fef163",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de registru administrativ, nu știre; fără informație nouă pentru cititori."
+  }
  },
  {
   "id": "1f749dd7d1d0",
@@ -8772,7 +9003,18 @@
   "whitelist": true,
   "zona": "Voineasa",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1f749dd7d1d0",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Hotărârea Primăriei Voineasa privind impozitele și taxele locale pentru 2027, care afectează direct locuitorii; nu e în lista publicată."
+  },
+  "motiv": "Sursa este doar pagina de listare a documentului (Hotărârea nr. 74 din 20.11.2026), fără conținutul hotărârii: PDF-ul nu e redat, iar textul conține doar meniuri și titlul. Nu există cifre, rate sau termene din care să se scrie o știre fără a adăuga ceva ce nu e în sursă."
  },
  {
   "id": "620d14337fe6",
@@ -8784,7 +9026,17 @@
   "whitelist": true,
   "zona": "Voineasa",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "620d14337fe6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același document PDF al Hotărârii nr. 74 din 20.11.2026, relatat în alt link."
+  }
  },
  {
   "id": "ig-3c894264c5",
@@ -8797,7 +9049,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T17:54:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-3c894264c5",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare promoțională pentru bilete și cazare la festival; reclamă, nu știre."
+  }
  },
  {
   "id": "ig-a32730c533",
@@ -8810,6 +9072,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T17:54:06+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-a32730c533",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare promoțională pentru bilete și cazare la festival; reclamă, nu știre."
+  }
  }
 ]

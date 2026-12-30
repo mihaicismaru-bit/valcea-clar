@@ -1,10 +1,14 @@
 {
- "cand": "2026-12-30T13:55:38+00:00",
- "cost_rulare_usd": 0.2497,
- "cost_luna_usd": 15.1671,
+ "cand": "2026-12-30T17:55:19+00:00",
+ "cost_rulare_usd": 0.3432,
+ "cost_luna_usd": 15.5103,
  "jurnal": [
   "căutare: 0 piste noi",
-  "propus: Râmnicu Vâlcea: Centrul Cultural Municipal primește 2,76 milioane de lei de la stat → https://github.com/mihaicismaru-bit/valcea-clar/pull/379",
-  "propus: Râmnicu Vâlcea: bugetul local pe 2026 crește cu 2.763.720 de lei → https://github.com/mihaicismaru-bit/valcea-clar/pull/380"
+  "respins la scriere: https://primariavoineasa.ro/documente/hotararea-nr-74-din-20-11-2026-privind-stabilirea-impozitelor-taxelor-locale-a-altor-taxe-asimilate-si-a-amenzilor-aplicabile-in-anul-2027/ — Sursa este doar pagina de listare a documentului (Hotărârea nr. 74 din 20.11.2026), fără conținutul hotărârii: PDF-ul nu e redat, iar textul conține doar meniuri și titlul. Nu există cifre, rate sau termene din care să se scrie o știre fără a adăuga ceva ce nu e în sursă.",
+  "nu o scriem (doar în presă, fără pagină oficială): Autostrada Sibiu–Pitești: autorizație de construire pentru secțiunea Cornetu–Tigveni — https://seintamplainvalcea.ro/2026/12/30/autostrada-sibiu-pitesti-autorizatie-de-construire-pentru-sectiunea-cornetu-tigveni/",
+  "nu o scriem (doar în presă, fără pagină oficială): Viceprimarul Lucian Borța anunță menținerea taxelor locale la Drăgășani și obținerea unor reduceri de 50% pentru mai mul — https://seintamplainvalcea.ro/2026/12/30/viceprimarul-lucian-borta-anunta-mentinerea-taxelor-locale-la-dragasani-si-obtinerea-unor-reduceri-de-50-pentru-mai-multe-categorii-de-cetateni-video/",
+  "nu o scriem (doar în presă, fără pagină oficială): Autostrada Sibiu–Pitești: undă verde pentru întregul șantier Cornetu–Tigveni! A fost emisă Autorizația de Construire — https://evenimentvalcean.ro/autostrada-sibiu-pitesti-unda-verde-pentru-intregul-santier-cornetu-tigveni-a-fost-emisa-autorizatia-de-construire/",
+  "propus: Râmnicu Vâlcea: amplasamentele pentru Mărțișor 2027 se atribuie prin licitație cu strigare → https://github.com/mihaicismaru-bit/valcea-clar/pull/384",
+  "propus: Râmnicu Vâlcea: Căminul pentru Persoane Vârstnice va avea un post de medic specialist → https://github.com/mihaicismaru-bit/valcea-clar/pull/385"
  ]
 }
