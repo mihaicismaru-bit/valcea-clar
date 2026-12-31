@@ -1,52 +1,5 @@
 [
  {
-  "id": "9a6b8c16d2f9",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/26/doua-noi-cutremure-in-romania-dupa-cele-noua-seisme-inregistrate-in-ziua-de-craciun/",
-  "text": "Două noi cutremure în România, după cele nouă seisme înregistrate în ziua de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T13:53:18+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "9a6b8c16d2f9",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "deja acoperit: 11 cutremure în Vrancea, pe 25 și 26 decembrie. Cel mai puternic a avut magnitudinea 4,3"
-  }
- },
- {
-  "id": "29e52d7e7b82",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/otesani-incheie-anul-cu-drumuri-asfaltate-si-pasi-importanti-pentru-serviciul-de-apa-si-canalizare/",
-  "text": "Oteșani încheie anul cu drumuri asfaltate și pași importanți pentru serviciul de apă și canalizare",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T13:53:18+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "29e52d7e7b82",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Lucrări locale la drumuri și la serviciul de apă și canalizare din Oteșani, fără titlu similar publicat. Sursă T2: de verificat în documentul primăriei sau al operatorului înainte de publicare."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "motiv": "Singura sursă este un articol de presă (Eveniment Vâlcean, T2), fără document oficial de bază. Tot articolul se sprijină pe ce spune primarul despre proiectele administrației lui (bilanț de final de an, recepție așteptată, angajări viitoare), fără termene sau sume. Conform ghidului, se așteaptă documentul oficial sau faptul împlinit (recepția lucrării, anunțul de concurs pentru posturi)."
- },
- {
   "id": "52d3b74c88c8",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
