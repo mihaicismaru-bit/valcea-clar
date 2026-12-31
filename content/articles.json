@@ -1,9 +1,130 @@
 {
-  "updated_local": "2026-12-31T08:00:24+02:00",
+  "updated_local": "2026-12-31T08:10:45+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026",
+      "section": "IMOBILIARE",
+      "imobiliare": true,
+      "headline": "Râmnicu Vâlcea: PUZ aprobat pentru un teren de pe strada Pictor Constantin Iliescu",
+      "dek": "Consiliul Local a aprobat pe 22 decembrie 2026 planul urbanistic zonal pentru două parcele de pe strada Pictor Constantin Iliescu. Potrivit hotărârii, construcțiile și infrastructura aferentă se fac pe cheltuiala investitorului.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie 2026 planul urbanistic zonal (PUZ) și regulamentul local de urbanism pentru introducerea în intravilan a două imobile de pe strada Pictor Constantin Iliescu, fără număr. Terenul va fi reglementat cu funcțiunea de locuire.",
+        "Hotărârea a fost adoptată cu 23 de voturi „pentru”, niciun vot „împotrivă” și nicio abținere. Imobilele sunt identificate prin CF nr. 64058 și CF nr. 64057.",
+        "Hotărârea impune o condiție: construcțiile propuse, racordurile la utilitățile din zonă și infrastructura aferentă se fac pe cheltuiala investitorului. Potrivit hotărârii, în infrastructură intră drumurile de acces, zidurile de sprijin și consolidările terenului.",
+        "Documentația este valabilă trei ani de la data aprobării. Ea se păstrează la Direcția Urbanism, care răspunde de ducerea hotărârii la îndeplinire."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 495 din 22 decembrie 2026",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/FAB40A27A49D3880C2258EDD0039B34A/$FILE/hotarirea%20495%20-%2022%20decembrie%202026%20-%20aprobare%20PUZ%20si%20RLU%20Elaborare%20Plan%20Urbanistic%20Zonal%20pentru%20introducere%20in%20intravilan%20strada%20Pictor%20Constantinescu%20Iliescu.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000169,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026/",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
+      "published": "2026-12-31T08:10:45+02:00",
+      "image_caption": "Foto de context: Lucrări de construcție în Râmnicu Vâlcea, 2016; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crane%20in%20Ramnicu%20Valcea.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crane%20in%20Ramnicu%20Valcea.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Crane_in_Ramnicu_Valcea.jpg",
+      "image_credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Piețe Prest: cheltuieli salariale mai mari cu 6,5% și 7 posturi de muncitor de ocupat",
+      "dek": "Consiliul Local a aprobat pe 22 decembrie 2026 majorarea cheltuielilor salariale la societatea Piețe Prest din Râmnicu Vâlcea și demararea procedurilor de ocupare a 7 posturi de muncitor, de la 29 decembrie.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a aprobat, pe 22 decembrie 2026, creșterea cu 6,5% a cheltuielilor de natură salarială la societatea Piețe Prest S.A., față de nivelul realizat în 2025. Majorarea se aplică începând cu 29 decembrie. Hotărârea a întrunit 21 de voturi „pentru”, cu 2 neparticipări la vot.",
+        "Tot de la 29 decembrie, societatea poate demara procedurile de ocupare a 7 posturi vacante de muncitor, existente în organigramă la finele anului 2025. Hotărârea prevede pentru ele o majorare corespunzătoare a cheltuielilor salariale.",
+        "Majorarea salarială va fi suportată din veniturile proprii ale societății. Bugetul Piețe Prest pe 2026, aprobat în mai, are venituri de 45.994.000 de lei și cheltuieli de 45.975.000 de lei.",
+        "Potrivit hotărârii, societatea a cerut în iulie 2026 un memorandum pentru aceste majorări, iar analiza care le justifică este anexată unei adrese a Piețe Prest din 8 decembrie 2026. Consiliul Local și-a însușit analiza, iar hotărârea urmează să fie dusă la îndeplinire de Piețe Prest."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 487 din 22 decembrie 2026",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/D35BBBE6BB634D41C2258EDD0037CC10/$FILE/hotarirea%20487%20-%2022%20decembrie%202026%20-%20aprobare%20majorare%20salariala%20si%20demarare%20procedura%20ocupare%207%20posturi%20PIETE%20PREST.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000168,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-31T08:10:45+02:00",
+      "image_caption": "Foto de context: Parcarea subterană din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/parcare-subterana-centru-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/parcare-subterana-centru-2026-12-30.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "ramnicu-valcea-cladire-pt-35-traian-ii-scm-decembrie-2026",
+      "section": "IMOBILIARE",
+      "imobiliare": true,
+      "headline": "Râmnicu Vâlcea: un spațiu din Traian II va trece în administrarea Sport Club Municipal",
+      "dek": "Consiliul Local a aprobat pe 22 decembrie 2026 darea în administrarea Sport Club Municipal Râmnicu Vâlcea a unui spațiu de 16,17 mp, denumit „club pensionari”, de pe strada Mărășești nr. 5.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie 2026 darea în administrarea Sport Club Municipal Râmnicu Vâlcea a imobilului „Spațiu cu altă destinație – clădire PT 35 (Traian II) – club pensionari”. Hotărârea nr. 493 a întrunit 23 de voturi „pentru”, niciun vot „împotrivă” și nicio abținere.",
+        "Imobilul are 16,17 metri pătrați, se află pe strada Mărășești nr. 5 și face parte dintr-o construcție mai mare. Este proprietate publică a municipiului, iar valoarea lui de inventar este de 14.560,83 de lei. Sport Club Municipal a cerut transmiterea lui printr-o adresă din 14 decembrie 2026.",
+        "Spațiul va fi predat pe bază de proces-verbal de predare-primire între Direcția Dezvoltare Locală a municipiului și Sport Club Municipal. Darea în administrare se face în condițiile din Hotărârea Consiliului Local nr. 210 din 31 mai 2017."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 493 din 22 decembrie 2026",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/34AD5137D9E88193C2258EDD00398B0A/$FILE/hotarirea%20493%20-%2022%20decembrie%202026%20-%20dare%20in%20administrare%20PT%2035%20catre%20SCM.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-cladire-pt-35-traian-ii-scm-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000167,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-cladire-pt-35-traian-ii-scm-decembrie-2026/",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
+      "published": "2026-12-31T08:10:45+02:00",
+      "image_caption": "Foto de context: Bulevard în centrul Râmnicu Vâlcea, iarna, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/trotuar-bulevard-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/trotuar-bulevard-2026-12-30.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-cladire-pt-35-traian-ii-scm-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -570,9 +691,9 @@
       "priority": 2000155,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-articole-pirotehnice-revelion-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T19:59:16+02:00",
       "image_caption": "Foto de context: Mașină a Poliției Române, 2018; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Police%20car%20of%20Romaina%2004.jpg?width=1920",
@@ -6718,6 +6839,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
     "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
     "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
     "valcea-buget-2027-handicap-grav-asistenti-personali",
@@ -6728,10 +6850,12 @@
     "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026",
     "regula-fermoarului-codul-rutier-decembrie-2026",
     "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
-    "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
-    "valcea-articole-pirotehnice-revelion-decembrie-2026"
+    "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-articole-pirotehnice-revelion-decembrie-2026",
+    "ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026",
+    "ramnicu-valcea-cladire-pt-35-traian-ii-scm-decembrie-2026",
     "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
     "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
     "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
