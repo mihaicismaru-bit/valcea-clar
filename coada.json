@@ -1,87 +1,5 @@
 [
  {
-  "id": "edffa1b8a26f",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/florin-maracine-primarul-din-galicea-apel-catre-localnici-dupa-ce-a-fost-descoperita-o-noua-rampa-de-gunoi-clandestina-la-cocoru/",
-  "text": "Florin Mărăcine, primarul din Galicea, apel către localnici după ce a fost descoperită o nouă rampă de gunoi clandestină la Cocoru",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "edffa1b8a26f",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "fapt_divers": false,
-   "imagine_politica": true,
-   "prioritate": "3",
-   "motiv": "Apelul primarului Galicea despre o rampă clandestină de gunoi la Cocoru. Miezul este un avertisment al primarului; subiectul e util pentru localnici. Sursă T2, de verificat pe documentele Primăriei."
-  }
- },
- {
-  "id": "45fa50e1802b",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/scm-ramnicu-valcea-revine-la-antrenamente-primul-meci-oficial-din-2027-pe-6-ianuarie-in-sala-traian/",
-  "text": "SCM Râmnicu Vâlcea revine la antrenamente! Primul meci oficial din 2027, pe 6 ianuarie, în Sala Traian",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "propus",
-  "triere": {
-   "id": "45fa50e1802b",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "SCM Râmnicu Vâlcea (handbal) revine la antrenamente și are primul meci oficial din 2027, pe 6 ianuarie, în Sala Traian. Sursă T2, de verificat pe postarea clubului."
-  },
-  "surse_de_baza": [],
-  "baza_citita": [],
-  "incercari_blocate": 1,
-  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/301"
- },
- {
-  "id": "21b90a7bf287",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/trafic-blocat-pe-dn-7-in-zona-brezoi-dupa-ce-un-autocamion-a-derapat-circulatia-a-fost-reluata-alternativ/",
-  "text": "Trafic blocat pe DN 7, în zona Brezoi, după ce un autocamion a derapat. Circulația a fost reluată alternativ",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "21b90a7bf287",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "1",
-   "motiv": "deja acoperit: Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion"
-  }
- },
- {
-  "id": "ef473caaf935",
-  "sursa": "gazeta-valceana",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/fapt-divers/foto-video-accident-pe-dn-7-valea-oltului-in-aceasta-dimineata-circulatie-blocata/",
-  "text": "FOTO/VIDEO. Accident pe DN 7 – Valea Oltului, în această dimineață. Circulație blocată!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "deja_publicat"
- },
- {
   "id": "b45b55d1baf1",
   "sursa": "vocea-valcii",
   "sursa_nume": "Vocea Vâlcii",
@@ -9106,5 +9024,53 @@
    "prioritate": "1",
    "motiv": "Același eveniment ca linkul 6f60a29e9ec1 (vizite restricționate la Spitalul Județean Vâlcea), deja acoperit."
   }
+ },
+ {
+  "id": "d9726cb5b958",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/restrictii-pentru-vehiculele-grele-pe-valea-oltului-de-revelion-si-boboteaza/",
+  "text": "Restricții pentru vehiculele grele pe Valea Oltului, de Revelion și Bobotează",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-31T13:53:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "247206f1db0a",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/municipalitatea-din-ramnicu-valcea-raporteaza-finalizarea-a-28-de-proiecte-pnrr/",
+  "text": "Municipalitatea din Râmnicu Vâlcea raportează finalizarea a 28 de proiecte PNRR",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-31T13:53:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d885fa937910",
+  "sursa": "radio-oltenia",
+  "sursa_nume": "Radio Oltenia Craiova",
+  "url": "https://www.radiooltenia.ro/cas-valcea-a-eliminat-lista-de-asteptare-pentru-dispozitive-medicale/",
+  "text": "CAS Vâlcea a eliminat lista de așteptare pentru dispozitive medicale",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "regiune",
+  "gasit": "2026-12-31T13:53:10+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "346d08c9af1d",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/actualitate/tragedie-inainte-de-revelion-lucian-ponorache-a-murit-in-accidentul-de-la-bujoreni/",
+  "text": "Tragedie înainte de Revelion! Lucian Ponorache a murit în accidentul de la Bujoreni",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T13:53:10+00:00",
+  "stare": "nou"
  }
 ]
