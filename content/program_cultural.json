@@ -2127,71 +2127,14 @@
   "aby-stage-bar": "2026-12-31"
  },
  "cinema": {
-  "la": "2026-12-31T07:54+02:00",
+  "la": "2026-12-31T14:22+02:00",
   "zile": [
    {
     "zi": "2026-12-31",
     "filme": [
      {
-      "film": "8535s2r",
-      "seanse": [
-       {
-        "start": "2026-12-31T11:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798198?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-31T13:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798199?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-31T16:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798200?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8392s2r",
-      "seanse": [
-       {
-        "start": "2026-12-31T11:00",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798206?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2026-12-31T11:15",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798195?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "8105s2r",
       "seanse": [
-       {
-        "start": "2026-12-31T11:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798201?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2026-12-31T14:30",
         "format": "2D",
@@ -2212,20 +2155,6 @@
       "film": "7879s2r",
       "seanse": [
        {
-        "start": "2026-12-31T12:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798203?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2026-12-31T12:50",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/798193?lang=ro",
-        "epuizat": false
-       },
-       {
         "start": "2026-12-31T15:10",
         "format": "2D",
         "limba": "subtitrat",
@@ -2245,13 +2174,6 @@
       "film": "8394s2r",
       "seanse": [
        {
-        "start": "2026-12-31T13:10",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798207?lang=ro",
-        "epuizat": false
-       },
-       {
         "start": "2026-12-31T16:00",
         "format": "3D",
         "limba": "subtitrat",
@@ -2261,13 +2183,13 @@
       ]
      },
      {
-      "film": "7797d2r",
+      "film": "8535s2r",
       "seanse": [
        {
-        "start": "2026-12-31T13:15",
+        "start": "2026-12-31T16:00",
         "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/798196?lang=ro",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/798200?lang=ro",
         "epuizat": false
        }
       ]
@@ -4022,17 +3944,6 @@
      "SF"
     ]
    },
-   "7797d2r": {
-    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
-    "durata": 91,
-    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
-    "varsta": "AG",
-    "genuri": [
-     "aventură",
-     "animație",
-     "familie"
-    ]
-   },
    "8105s2r": {
     "titlu": "Dune: Partea III",
     "durata": 150,
@@ -4057,6 +3968,27 @@
      "fantezie"
     ]
    },
+   "8535s2r": {
+    "titlu": "Zero A.D.: Nașterea lui Hristos",
+    "durata": 115,
+    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "dramă",
+     "thriller"
+    ]
+   },
+   "7797d2r": {
+    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
+    "durata": 91,
+    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
+    "varsta": "AG",
+    "genuri": [
+     "aventură",
+     "animație",
+     "familie"
+    ]
+   },
    "8766d2r": {
     "titlu": "Prințesele vikinge",
     "durata": 90,
@@ -4068,6 +4000,15 @@
      "familie"
     ]
    },
+   "8414s2r": {
+    "titlu": "Vârcolacul",
+    "durata": 120,
+    "link": "https://www.cinemacity.ro/films/varcolacul/8414s2r",
+    "varsta": "IM18",
+    "genuri": [
+     "horror"
+    ]
+   },
    "8392s2r": {
     "titlu": "The Angry Birds filmul 3",
     "durata": 97,
@@ -4077,25 +4018,6 @@
      "acțiune",
      "aventură",
      "comedie"
-    ]
-   },
-   "8535s2r": {
-    "titlu": "Zero A.D.: Nașterea lui Hristos",
-    "durata": 115,
-    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "dramă",
-     "thriller"
-    ]
-   },
-   "8414s2r": {
-    "titlu": "Vârcolacul",
-    "durata": 120,
-    "link": "https://www.cinemacity.ro/films/varcolacul/8414s2r",
-    "varsta": "IM18",
-    "genuri": [
-     "horror"
     ]
    },
    "8246s2r": {
