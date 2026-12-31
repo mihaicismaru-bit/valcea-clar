@@ -1,9 +1,48 @@
 {
-  "updated_local": "2026-12-31T09:02:22+02:00",
+  "updated_local": "2026-12-31T09:32:42+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "transalpina-program-partie-revelion-decembrie-2026",
+      "section": "UTIL",
+      "headline": "Transalpina: pe 31 decembrie instalațiile merg doar până la 14:00",
+      "dek": "Pe 1 ianuarie pornesc la 10:00, iar din 2 ianuarie se revine la programul normal.",
+      "paragraphs": [
+        "Pe 31 decembrie, instalațiile de la Domeniul schiabil Transalpina – Voineasa funcționează între 9:00 și 14:00, anunță administratorul pe pagina sa de Facebook.",
+        "Pe 1 ianuarie 2027 programul este 10:00–16:30. Din 2 ianuarie, instalațiile revin la programul normal, 9:00–16:30.",
+        "Camerele live, prognoza, starea drumurilor și prețurile skipass-urilor sunt în ghidul de schi Vâlcea Clar, la Unde ieșim."
+      ],
+      "sources": [
+        {
+          "name": "Domeniul schiabil Transalpina – Voineasa — programul de sărbători, publicat pe Facebook pe 30 decembrie",
+          "url": "https://www.facebook.com/fagia.vl/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-transalpina-program-partie-revelion-decembrie-2026.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000171,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/transalpina-program-partie-revelion-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-31T09:32:42+02:00",
+      "image_caption": "Foto de context: Drum de munte lângă Curmătura Vidruței, 2009; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L%C3%A2ng%C4%83%20Curm%C4%83tura%20Vidru%C5%A3ei%20-%20panoramio.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L%C3%A2ng%C4%83%20Curm%C4%83tura%20Vidru%C5%A3ei%20-%20panoramio.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:L%C3%A2ng%C4%83_Curm%C4%83tura_Vidru%C5%A3ei_-_panoramio.jpg",
+      "image_credit": "Cioboata Andrei / Wikimedia Commons, CC BY 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "transalpina-program-partie-revelion-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-buget-2027-toti-banii-din-tva",
       "section": "BANI PUBLICI",
@@ -749,9 +788,9 @@
       "priority": 2000157,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/slatioara-accident-dj-676-sofer-plecat-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-30T09:02:14+02:00",
       "image_cautat": "2026-12-30"
     },
@@ -6956,6 +6995,7 @@
     }
   ],
   "current_story_ids": [
+    "transalpina-program-partie-revelion-decembrie-2026",
     "valcea-buget-2027-toti-banii-din-tva",
     "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
     "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
@@ -6966,10 +7006,10 @@
     "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
     "babeni-accident-dn64-pieton-decedat-decembrie-2026",
     "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026",
-    "regula-fermoarului-codul-rutier-decembrie-2026",
-    "slatioara-accident-dj-676-sofer-plecat-decembrie-2026"
+    "regula-fermoarului-codul-rutier-decembrie-2026"
   ],
   "archive_story_ids": [
+    "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
     "ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026",
