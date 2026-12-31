@@ -9035,7 +9035,20 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-31T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "d9726cb5b958",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de trafic pentru vehiculele grele pe Valea Oltului de Revelion și Bobotează; utilă șoferilor în scurt timp. Nu e în lista titlurilor publicate. Sursă T2, de verificat pe comunicatul oficial."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "247206f1db0a",
@@ -9047,7 +9060,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-31T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "247206f1db0a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Raport de realizări al Primăriei Râmnicu Vâlcea despre 28 de proiecte PNRR. Miezul este autopromovarea administrației, cu puțin fapt util concret. Sursă T2, de verificat pe documentul oficial."
+  }
  },
  {
   "id": "d885fa937910",
@@ -9059,7 +9082,20 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-31T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "d885fa937910",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "CAS Vâlcea a eliminat lista de așteptare pentru dispozitive medicale, lucru concret pentru pacienți. Nu e în lista titlurilor publicate. Sursă T2, de verificat pe comunicatul CAS."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "346d08c9af1d",
@@ -9071,6 +9107,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T13:53:10+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "346d08c9af1d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident mortal la Bujoreni, cu o persoană numită. Nu e acoperit de titlurile publicate, care au alte accidente. Trece pe la redactor; sursă T2, de confirmat cu IPJ Vâlcea."
+  }
  }
 ]
