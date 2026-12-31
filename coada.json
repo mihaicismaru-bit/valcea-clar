@@ -9041,7 +9041,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T17:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "69f051ecdebb",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagina de autor de pe Vâlcea 24, nu o știre. Nu are un eveniment concret."
+  }
  },
  {
   "id": "869bfe29df9e",
@@ -9053,7 +9063,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T17:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "869bfe29df9e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagina generală a redacției Vâlcea 24, nu o știre. Nu are un eveniment concret."
+  }
  },
  {
   "id": "ig-1ba7e563ba",
@@ -9066,12 +9086,22 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T17:54:21+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-1ba7e563ba.jpg",
    "credit": "SCM Râmnicu Vâlcea",
    "sursa": "https://www.instagram.com/p/DhnaYEbzXs5/",
    "legenda": "Imagine publicată de SCM Râmnicu Vâlcea pe Instagram."
+  },
+  "triere": {
+   "id": "ig-1ba7e563ba",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de Anul Nou a clubului SCM Râmnicu Vâlcea, fără informație nouă și utilă. Nu se publică."
   }
  },
  {
@@ -9085,6 +9115,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T17:54:21+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-6f005c8772",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urare de Anul Nou a Teatrului Anton Pann, fără informație nouă și utilă. Nu se publică."
+  }
  }
 ]
