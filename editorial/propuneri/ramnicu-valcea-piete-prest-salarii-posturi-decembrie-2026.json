@@ -1,0 +1,73 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: Consiliul Local aprobă la Piețe Prest salarii cu 6,5% mai mari și 7 posturi",
+  "dek": "Consiliul Local a aprobat pe 22 decembrie majorarea cheltuielilor salariale la Piețe Prest și demararea procedurilor de ocupare a 7 posturi de muncitor, de la 29 decembrie.",
+  "paragraphs": [
+   "Consiliul Local Râmnicu Vâlcea a aprobat, pe 22 decembrie, creșterea cu 6,5% a cheltuielilor de natură salarială la societatea Piețe Prest S.A., față de nivelul realizat în 2025. Majorarea se aplică începând cu 29 decembrie. Hotărârea a întrunit 21 de voturi „pentru”, cu 2 neparticipări la vot.",
+   "Tot de la 29 decembrie, societatea poate demara procedurile de ocupare a 7 posturi vacante de muncitor, existente în organigramă la finele anului 2025. Hotărârea prevede pentru ele o majorare corespunzătoare a cheltuielilor salariale, fără o sumă în lei.",
+   "Majorarea salarială va fi suportată din veniturile proprii ale societății. Bugetul Piețe Prest pe 2026, aprobat în mai, are venituri de 45.994.000 de lei și cheltuieli de 45.975.000 de lei.",
+   "Societatea a cerut în iulie 2026 un memorandum pentru aceste majorări, iar pe 8 decembrie a transmis Primăriei analiza care le justifică. Consiliul Local și-a însușit analiza, iar hotărârea urmează să fie dusă la îndeplinire de Piețe Prest."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 487 din 22 decembrie 2026",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/D35BBBE6BB634D41C2258EDD0037CC10/$FILE/hotarirea%20487%20-%2022%20decembrie%202026%20-%20aprobare%20majorare%20salariala%20si%20demarare%20procedura%20ocupare%207%20posturi%20PIETE%20PREST.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Local a aprobat pentru Piețe Prest din Râmnicu Vâlcea salarii cu 6,5% mai mari și demararea ocupării a 7 posturi, de la 29 decembrie. Hotărârea a fost votată pe 22 decembrie. Urmăriți pagina VÂLCEA CLAR pentru știri din județ.",
+  "instagram": "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie majorarea cu 6,5% a cheltuielilor salariale la Piețe Prest. Societatea poate demara, din 29 decembrie, procedurile de ocupare a 7 posturi vacante de muncitor. Majorarea se plătește din veniturile proprii ale societății. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "582b3e9b71d4",
+  "sursa": "primaria-rmv-hcl",
+  "sursa_url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/D35BBBE6BB634D41C2258EDD0037CC10/$FILE/hotarirea%20487%20-%2022%20decembrie%202026%20-%20aprobare%20majorare%20salariala%20si%20demarare%20procedura%20ocupare%207%20posturi%20PIETE%20PREST.htm",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Râmnicu Vâlcea: Consiliul Local aprobă la Piețe Prest salarii cu 6,5% mai mari și 7 posturi",
+     "problema": "Titlul spune că salariile sunt „cu 6,5% mai mari”, dar hotărârea majorează nivelul cheltuielilor de natură salarială ale societății față de cel realizat în 2025, nu salariile angajaților. Formularea promite mai mult decât sursa. În plus, „aprobă” e la prezent, deși hotărârea e din 22 decembrie, iar titlul nu spune ce sunt cele 7 posturi (de muncitor, de ocupat).",
+     "fel": "fapt",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Societatea a cerut în iulie 2026 un memorandum pentru aceste majorări, iar pe 8 decembrie a transmis Primăriei analiza care le justifică.",
+     "problema": "Sursa spune că adresa din 8 decembrie a fost înregistrată la Primărie pe 10 decembrie, iar analiza e anexă la adresa din 8 decembrie. „A transmis pe 8 decembrie” e aproximativ corect, dar data primirii la Primărie e 10 decembrie. De asemenea, cererea din iulie e prezentată de societate, deci afirmația ar trebui atribuită („arată societatea în adresa sa”).",
+     "fel": "atribuire",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Hotărârea prevede pentru ele o majorare corespunzătoare a cheltuielilor salariale, fără o sumă în lei.",
+     "problema": "Notă de redacție despre ce nu spune sursa („fără o sumă în lei”). Ghidul interzice astfel de note; tăcerea documentului nu se scrie.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Titlul spune „salarii cu 6,5% mai mari”, deși hotărârea majorează cheltuielile salariale ale societății, nu salariile. Textul are și o notă de redacție („fără o sumă în lei”), iar cererea din iulie ar trebui atribuită societății. Sunt corecturi mici, fără greșeli de fond; subiectul nu e sensibil.}"
+  },
+  "probleme_prima_ciorna": 5,
+  "titlu": {
+   "initial": "Râmnicu Vâlcea: Consiliul Local aprobă la Piețe Prest salarii cu 6,5% mai mari și 7 posturi",
+   "propus": "Râmnicu Vâlcea: salariile de la Piețe Prest cresc cu 6,5% și se ocupă 7 posturi de muncitor",
+   "problema": "Titlul depășește limita de 90 de caractere (are 91).",
+   "schimbat": false
+  },
+  "scris": "2026-12-31T05:55:43+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
