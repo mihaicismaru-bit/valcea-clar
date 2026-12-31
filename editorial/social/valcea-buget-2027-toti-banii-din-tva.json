@@ -1,0 +1,66 @@
+{
+ "id": "valcea-buget-2027-toti-banii-din-tva",
+ "headline": "Vâlcea primește 654 de milioane de lei din TVA în 2027. Unde crește și unde scade suma",
+ "dek": "Totalul e cu 1,3% mai mare decât în legea bugetului pe 2026. Transportul elevilor primește mai mult, iar lista de lucrări trecute cu nume scade de la 15,3 la 3,3 milioane de lei.",
+ "section": "BANI PUBLICI",
+ "url": "https://valceaclar.ro/stiri/valcea-buget-2027-toti-banii-din-tva/",
+ "published": "2026-12-31T09:02:22+02:00",
+ "facebook": "Transportul elevilor din Vâlcea primește cu jumătate mai mulți bani în 2027, iar lucrările trecute cu nume în buget scad de la 15,3 la 3,3 milioane de lei. În total, județul are 654 de milioane de lei din TVA în bugetul de stat.",
+ "instagram": "Vâlcea are 654,25 de milioane de lei din TVA în bugetul de stat pe 2027, cu 1,3% peste 2026. Crește suma pentru transportul elevilor, scade lista de lucrări trecute cu nume. Episodul 2 din 5. #valcea #ramnicuvalcea",
+ "paragraphs": [
+  "Episodul 2 din 5 al serialului „Banii Vâlcii în bugetul pe 2027”. Județul Vâlcea și localitățile lui au 654,25 de milioane de lei din TVA în legea bugetului de stat pe 2027. În legea pe 2026 erau 645,57 de milioane. Creșterea este de 1,3%.",
+  "Cum ajung banii aici? O parte din TVA-ul strâns în toată țara se împarte pe județe, prin anexele legii. Cea mai mare parte are destinație fixă, deci primăriile și Consiliul Județean nu o pot muta la alte cheltuieli.",
+  "Două treimi, adică 438,9 milioane, merg la serviciile localităților: îngrijirea oamenilor cu handicap grav, școli, cămine, transportul elevilor. Alte 97,7 milioane sunt pentru serviciile județului, mai ales protecția copilului și centrele pentru adulți cu handicap.",
+  "Cel mai mult crește suma pentru transportul elevilor, de la 10,1 la 15,3 milioane de lei, adică o jumătate în plus. Cheltuielile materiale ale școlilor de stat primesc 46,4 milioane, față de 44 de milioane. Învățământul particular și confesional are 6,6 milioane, față de 5,3.",
+  "Drumurile județene și comunale au 22,4 milioane de lei, cu o jumătate de milion peste 2026. Pentru fiecare dintre anii 2028–2030, legea estimează 23,7 milioane.",
+  "Cel mai mult scade lista de lucrări trecute cu nume, de la 15,3 la 3,3 milioane de lei. Banii de echilibrare, care ajută bugetele locale să își acopere cheltuielile, scad mai puțin: de la 88,8 la 85,3 milioane, adică 4%. Pentru anii următori, legea estimează echilibrări de 55,6 milioane de lei în 2028 și de 23,5 milioane în 2030. Estimările se pot schimba la fiecare buget anual.",
+  "Cele 654 de milioane nu sunt toți banii publici care ajung în județ. Pensiile, salariile profesorilor și plățile pentru spitale vin pe alte căi. Impozitul pe venit și programele naționale, cum sunt „Anghel Saligny” și termoficarea, nu au în lege sume împărțite pe județe. CET Govora și Spitalul Județean nu apar cu nume în anexele consultate, ceea ce nu înseamnă că nu vor primi bani.",
+  "Comparațiile sunt făcute cu legea inițială pe 2026, fără modificările din timpul anului. Episodul 3 apare tot astăzi: câți bani are autostrada Sibiu–Pitești în 2027."
+ ],
+ "surse": [
+  {
+   "name": "Legea bugetului de stat pe anul 2027 nr. 246/2026, Monitorul Oficial nr. 1067 din 29 decembrie 2026",
+   "url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+   "tier": "T1"
+  },
+  {
+   "name": "Senatul României — bugetul pe 2027, anexa 5: sume pentru comune, orașe și municipii",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L726AB5.PDF",
+   "tier": "T1"
+  },
+  {
+   "name": "Senatul României — bugetul pe 2027, anexa 4: sume pentru județe",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L726AB4.PDF",
+   "tier": "T1"
+  },
+  {
+   "name": "Senatul României — bugetul pe 2027, anexa 7: echilibrare și lista de lucrări",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L726AB7.PDF",
+   "tier": "T1"
+  },
+  {
+   "name": "Senatul României — bugetul pe 2027, anexa 6: drumuri județene și comunale",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L726AB6.PDF",
+   "tier": "T1"
+  },
+  {
+   "name": "Senatul României — bugetul pe 2027, anexa 8: învățământ particular și confesional",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L726AB8.PDF",
+   "tier": "T1"
+  },
+  {
+   "name": "Legea bugetului de stat pe 2026, forma pentru promulgare (Senat)",
+   "url": "https://www.senat.ro/legis/PDF/2026/26L146FP.PDF",
+   "tier": "T1"
+  }
+ ],
+ "sursa_url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+ "whitelist": false,
+ "foto": {
+  "fisier": "editorial/foto/finantele-publice-valcea-2026-12-30.jpg",
+  "credit": "Vâlcea Clar",
+  "sursa": "https://valceaclar.ro/",
+  "legenda": "Foto de context: Finanțele Publice Vâlcea, decembrie 2026."
+ },
+ "fara_foto_context": false
+}
