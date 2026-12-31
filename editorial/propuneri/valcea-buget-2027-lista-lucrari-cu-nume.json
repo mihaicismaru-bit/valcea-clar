@@ -1,0 +1,87 @@
+{
+ "articol": {
+  "id": "valcea-buget-2027-lista-lucrari-cu-nume",
+  "section": "BANI PUBLICI",
+  "headline": "Lucrările din Vâlcea trecute cu nume în buget scad de la 15,3 la 3,3 milioane de lei",
+  "dek": "În 2026 erau pe listă 50 de beneficiari din județ. În 2027 sunt patru: Consiliul Județean, Râmnicu Vâlcea, Golești și Drăgoești.",
+  "paragraphs": [
+   "Episodul 4 din 5 al serialului „Banii Vâlcii în bugetul pe 2027”. Bugetul de stat are o listă de lucrări și cheltuieli pentru care legea spune exact cine primește banii și pentru ce. În Vâlcea, lista are 3,3 milioane de lei în 2027. În legea pe 2026 avea 15,27 de milioane, deci scade cu 78%.",
+   "La Râmnicu Vâlcea sunt 677.000 de lei pentru reparații interioare la Grădinița Ostroveni nr. 6 și 323.000 de lei pentru instalații la sala de sport Take Ionescu, pe Calea lui Traian 128.",
+   "La Golești, 300.000 de lei sunt pentru reabilitarea, dotarea și extinderea școlii gimnaziale din satul Popești. La Drăgoești, 250.000 de lei merg la biserica din Buciumeni și 50.000 de lei la cea din Boncani, pentru reabilitare și centrală termică.",
+   "Consiliul Județean Vâlcea are 700.000 de lei pentru cheltuieli curente și de capital, fără altă precizare. Mai are un milion de lei pentru spitalul orășenesc din Pucioasa, un oraș din Dâmbovița. Despre această poziție scriem în episodul 5.",
+   "Cum arăta lista în 2026? Avea 50 de beneficiari din județ. Cele mai mari sume erau pentru Brezoi, 5,37 milioane de lei, Consiliul Județean, 2,5 milioane, Băile Govora, 1 milion, Horezu, 770.000 de lei, și Stoilești, 750.000 de lei. Niciuna dintre cele patru localități nu mai apare în 2027.",
+   "Patru județe vecine au mai mult în aceeași listă: Argeșul are 12,6 milioane de lei, Oltul aproape 9 milioane, Gorjul 5,5 milioane și Sibiul 3,7 milioane. Numai două județe din țară au o sumă mai mică decât Vâlcea.",
+   "Legea mai cuprinde 29 de lucrări și cheltuieli cu sume mai mari, în total 114,5 milioane de lei, trecute separat în nota anexei. Niciuna nu este în Vâlcea.",
+   "O localitate care lipsește de pe listă nu rămâne fără bani. Localitățile primesc sume din TVA pentru servicii și pot avea lucrări prin programele naționale, care nu sunt împărțite pe localități în această lege. Anexa nu spune cum au fost alese lucrările."
+  ],
+  "sources": [
+   {
+    "name": "Legea bugetului de stat pe anul 2027 nr. 246/2026, Monitorul Oficial nr. 1067 din 29 decembrie 2026",
+    "url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+    "tier": "T1"
+   },
+   {
+    "name": "Senatul României — bugetul pe 2027, anexa 7: echilibrare și lista de lucrări",
+    "url": "https://www.senat.ro/legis/PDF/2026/26L726AB7.PDF",
+    "tier": "T1"
+   },
+   {
+    "name": "Legea bugetului de stat pe 2026, forma pentru promulgare (Senat)",
+    "url": "https://www.senat.ro/legis/PDF/2026/26L146FP.PDF",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CLARIFICĂM",
+  "grafic": {
+   "titlu": "Lista de lucrări trecute cu nume, pe județe, în milioane de lei",
+   "dupa": 6,
+   "randuri": [
+    [
+     "Argeș",
+     12.6,
+     "12,6"
+    ],
+    [
+     "Olt",
+     8.99,
+     "9,0"
+    ],
+    [
+     "Gorj",
+     5.5,
+     "5,5"
+    ],
+    [
+     "Sibiu",
+     3.69,
+     "3,7"
+    ],
+    [
+     "Vâlcea",
+     3.3,
+     "3,3"
+    ]
+   ],
+   "nota": "Vâlcea și patru județe vecine, în 2027. Sursa: anexa 7/03 la Legea bugetului de stat."
+  },
+  "foto": {
+   "fisier": "editorial/foto/scoala-take-ionescu-2026-12-30.jpg",
+   "credit": "Vâlcea Clar",
+   "sursa": "https://valceaclar.ro/",
+   "legenda": "Foto de context: Școala „Take Ionescu”, Râmnicu Vâlcea, decembrie 2026."
+  }
+ },
+ "social": {
+  "facebook": "Doar patru beneficiari din Vâlcea mai au lucrări trecute cu nume în bugetul de stat pe 2027, față de 50 în 2026. Suma scade de la 15,3 la 3,3 milioane de lei. Lista completă e în articol.",
+  "instagram": "Lucrările din Vâlcea trecute cu nume în bugetul de stat scad de la 15,3 la 3,3 milioane de lei. Pe listă au rămas o grădiniță și o sală de sport din Râmnicu Vâlcea, școala din Popești, două biserici din Drăgoești și Consiliul Județean. Episodul 4 din 5. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "sursa": "buget-stat-2027",
+  "sursa_url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+  "tier": "T1",
+  "whitelist": false,
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
