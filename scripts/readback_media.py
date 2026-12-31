@@ -15,8 +15,10 @@ instead of blocking an otherwise verified deployment.
 from __future__ import annotations
 
 import json
+import sys
 import time
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
@@ -25,8 +27,30 @@ ARTICLES = ROOT / "content" / "articles.json"
 SITE = "https://valceaclar.ro"
 UA = "VÂLCEA-CLAR-Live-Media-Readback/1.0 (+https://valceaclar.ro/)"
 
+# Serverul răspunde uneori cu 503 la o singură cerere din sute. Reîncercăm erorile trecătoare; un 404 rămâne
+# eroare din prima. Limita pe întreaga rulare ține verificarea scurtă dacă site-ul chiar nu răspunde.
+TRANSIENT_HTTP = {429, 500, 502, 503, 504}
+RETRY_WAITS = (5, 15, 30)
+MAX_TOTAL_WAIT = 180
+_waited = 0
+
 
 def _get(url: str, accept: str = "*/*") -> tuple[bytes, str]:
+    global _waited
+    for wait in (*RETRY_WAITS, None):
+        try:
+            return _get_once(url, accept)
+        except (URLError, TimeoutError, ConnectionError) as exc:
+            transient = not isinstance(exc, HTTPError) or exc.code in TRANSIENT_HTTP
+            if not transient or wait is None or _waited + wait > MAX_TOTAL_WAIT:
+                raise
+            print(f"LIVE MEDIA READBACK RETRY in {wait}s: {url} {type(exc).__name__}: {exc}", file=sys.stderr)
+            _waited += wait
+            time.sleep(wait)
+    raise AssertionError("unreachable")
+
+
+def _get_once(url: str, accept: str = "*/*") -> tuple[bytes, str]:
     req = Request(
         url,
         headers={
