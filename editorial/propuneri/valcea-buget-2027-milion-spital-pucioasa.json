@@ -1,0 +1,54 @@
+{
+ "articol": {
+  "id": "valcea-buget-2027-milion-spital-pucioasa",
+  "section": "BANI PUBLICI",
+  "headline": "Un milion de lei din lista Vâlcii este pentru spitalul din Pucioasa, județul Dâmbovița",
+  "dek": "Aceeași lucrare, cu același text și aceeași sumă, apare de două ori în bugetul de stat pe 2027: o dată la orașul Pucioasa și o dată la Consiliul Județean Vâlcea.",
+  "paragraphs": [
+   "Episodul 5 din 5 al serialului „Banii Vâlcii în bugetul pe 2027”. În lista de lucrări din bugetul de stat, Consiliul Județean Vâlcea are un milion de lei pentru „modernizarea finisajelor interioare și a camerelor curate la spitalul Orășenesc Pucioasa”. Pucioasa este un oraș din județul Dâmbovița.",
+   "Aceeași lucrare apare și la locul ei. La poziția 428 din listă, în Monitorul Oficial nr. 1067, pagina 157, orașul Pucioasa are tot un milion de lei, cu același text. La poziția 1024, pagina 174, textul și suma se repetă la județul Vâlcea.",
+   "De ce contează? Lista Vâlcii are în total 3,3 milioane de lei, iar milionul pentru Pucioasa este cea mai mare sumă din ea. Fără el, pentru lucrări și cheltuieli din Vâlcea rămân 2,3 milioane. În legea pe 2026 erau 15,27 de milioane.",
+   "Ce nu știm? Documentele nu arată dacă repetarea este o greșeală sau dacă există un motiv pentru care banii trec prin Vâlcea. Nu arată nici dacă milionul era gândit pentru un spital din județ. Răspunsul îl pot da Ministerul Finanțelor, care a pregătit bugetul, și Consiliul Județean Vâlcea, care ar primi banii.",
+   "Vâlcea Clar a cerut explicații, pe 30 decembrie, Ministerului Finanțelor și Consiliului Județean Vâlcea, în baza Legii 544/2001. Consiliul Județean a înregistrat cererea pe 31 decembrie, cu numărul 87. Răspunsurile vor fi adăugate aici când vin.",
+   "Ce am aflat din cele cinci episoade? Vâlcea are 654,25 de milioane de lei din TVA în 2027, iar peste jumătate merg la îngrijirea oamenilor cu handicap grav. Banii de echilibrare și lista de lucrări scad. Autostrada Sibiu–Pitești are 2,55 miliarde de lei la plată, pe tot traseul.",
+   "Mai lipsesc fișele de investiții pe 2027, care arată banii pentru fiecare drum sau clădire. Ele sunt publicate în Monitorul Oficial nr. 1067 bis și nu sunt între fișierele puse online de Senat și de Ministerul Finanțelor."
+  ],
+  "sources": [
+   {
+    "name": "Legea bugetului de stat pe anul 2027 nr. 246/2026, Monitorul Oficial nr. 1067 din 29 decembrie 2026",
+    "url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+    "tier": "T1"
+   },
+   {
+    "name": "Senatul României — bugetul pe 2027, anexa 7: echilibrare și lista de lucrări",
+    "url": "https://www.senat.ro/legis/PDF/2026/26L726AB7.PDF",
+    "tier": "T1"
+   },
+   {
+    "name": "Legea bugetului de stat pe 2026, forma pentru promulgare (Senat)",
+    "url": "https://www.senat.ro/legis/PDF/2026/26L146FP.PDF",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "CLARIFICĂM",
+  "foto": {
+   "fisier": "editorial/foto/consiliul-judetean-strada-2026-08.jpg",
+   "credit": "Vâlcea Clar",
+   "sursa": "https://valceaclar.ro/",
+   "legenda": "Foto de context: Consiliul Județean Vâlcea, 2026."
+  }
+ },
+ "social": {
+  "facebook": "Un milion de lei din banii trecuți pentru Vâlcea în bugetul de stat este pentru spitalul din Pucioasa, în Dâmbovița. Aceeași lucrare apare și la orașul Pucioasa, cu același text și aceeași sumă.",
+  "instagram": "În bugetul de stat pe 2027, Consiliul Județean Vâlcea are un milion de lei pentru spitalul din Pucioasa, județul Dâmbovița. Lucrarea apare de două ori în listă, cu același text și aceeași sumă. Ce arată documentele și ce nu știm încă. Episodul 5 din 5. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "sursa": "buget-stat-2027",
+  "sursa_url": "https://mfinante.gov.ro/static/10/Mfp/buget2027/legeabugetuluidestat2027.pdf",
+  "tier": "T1",
+  "whitelist": false,
+  "persoane_publice": []
+ },
+ "eveniment": null
+}
