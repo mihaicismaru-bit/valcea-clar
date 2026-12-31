@@ -1219,7 +1219,10 @@ for path, lastmod in unique_entries:
 sitemap_xml.append('</urlset>')
 (OUT / 'sitemap.xml').write_text(''.join(sitemap_xml), encoding='utf-8')
 
-news_cutoff = latest_published - timedelta(days=2) if latest_published else None
+# O știre IMOBILIARE mai nouă nu trebuie să scoată din news-sitemap știrile din fluxul principal.
+latest_news = max((parse_dt(article.get('published')) for article in articles
+                   if parse_dt(article.get('published')) and article.get('section') != imobiliare.SECTIUNE), default=None)
+news_cutoff = latest_news - timedelta(days=2) if latest_news else None
 news_articles = [
     article for article in articles
     if parse_dt(article.get('published')) and article.get('section') != imobiliare.SECTIUNE

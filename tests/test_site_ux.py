@@ -20,7 +20,8 @@ class SiteUXContract(unittest.TestCase):
         subprocess.run([sys.executable, str(ROOT / 'scripts' / 'enrich_metadata.py')], check=True)
         cls.content = json.loads((ROOT / 'content' / 'articles.json').read_text(encoding='utf-8'))
         cls.articles = cls.content['articles']
-        cls.lead = cls.articles[0]
+        # Știrile IMOBILIARE apar doar la /imobiliare/, deci nu pot fi articolul principal.
+        cls.lead = next(a for a in cls.articles if a.get('section') != 'IMOBILIARE')
 
     def read(self, rel):
         return (ROOT / '_site' / rel).read_text(encoding='utf-8')
@@ -174,6 +175,12 @@ class SiteUXContract(unittest.TestCase):
             row.find('s:loc', news_ns).text == article_loc
             for row in news_urls
         ))
+        news_locs = {row.find('s:loc', news_ns).text for row in news_urls}
+        for article in self.articles:
+            if article.get('section') == 'IMOBILIARE':
+                loc = f'https://valceaclar.ro/stiri/{article["id"]}/'
+                self.assertIn(loc, locs)
+                self.assertNotIn(loc, news_locs)
         robots = self.read('robots.txt')
         self.assertIn('Sitemap: https://valceaclar.ro/sitemap.xml', robots)
         self.assertIn('Sitemap: https://valceaclar.ro/news-sitemap.xml', robots)
