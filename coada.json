@@ -8791,7 +8791,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a7a9032e06b2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Program de cinema din agenda culturală, meniu sau reclamă, nu știre."
+  }
  },
  {
   "id": "a9528d0048da",
@@ -8803,7 +8813,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a9528d0048da",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Program de cinema din agenda culturală, meniu sau reclamă, nu știre."
+  }
  },
  {
   "id": "218f89a1e43b",
@@ -8815,7 +8835,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "218f89a1e43b",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Program de cinema din agenda culturală, meniu sau reclamă, nu știre."
+  }
  },
  {
   "id": "d6ac9cfb42f8",
@@ -8827,7 +8857,17 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d6ac9cfb42f8",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Program de cinema din agenda culturală, meniu sau reclamă, nu știre."
+  }
  },
  {
   "id": "721efbe0752a",
@@ -8839,7 +8879,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "721efbe0752a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Concurs public de angajare la Apavil, cu dată; sursă T2, trebuie verificat anunțul oficial Apavil înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "85b6a16935cc",
@@ -8851,7 +8904,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "85b6a16935cc",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Concurs public de angajare la Apavil, Sectorul Băbeni, cu dată; sursă T2, de verificat în anunțul oficial."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "a8e815a957a8",
@@ -8863,7 +8929,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "a8e815a957a8",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Concurs public de angajare la Apavil, două posturi; sursă T2, de verificat în anunțul oficial."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "fbeb54e2c602",
@@ -8875,7 +8954,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "fbeb54e2c602",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Concurs public de angajare la Apavil, cu termen; sursă T2, de verificat în anunțul oficial."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "e0954da2b2ba",
@@ -8887,7 +8979,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e0954da2b2ba",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Incendiu izbucnit la un autoturism, în municipiul Râmnicu Vâlcea. Incendiu fără victime, fără interes larg."
+  }
  },
  {
   "id": "6f60a29e9ec1",
@@ -8899,7 +9001,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "6f60a29e9ec1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Vizite limitate la Spitalul Județean Vâlcea și patru secții închise, afectează mulți pacienți și familii; de verificat în comunicatul spitalului."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "bbba8b564aa1",
@@ -8911,7 +9026,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "bbba8b564aa1",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Același eveniment ca linkul 6f60a29e9ec1 (vizite restricționate la Spitalul Județean Vâlcea), deja acoperit."
+  }
  },
  {
   "id": "1207e54319d3",
@@ -8923,7 +9048,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "1207e54319d3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Program nou de depistare a cancerului pulmonar și aparatură medicală în Vâlcea; de confirmat din sursă oficială și nu din anunțul unui politician."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "b22a9735d166",
@@ -8935,7 +9073,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b22a9735d166",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "politica",
+   "fapt_divers": false,
+   "imagine_politica": true,
+   "prioritate": "3",
+   "motiv": "Bilanț parlamentar al unui deputat, autopromovare fără fapt util concret pentru cititori."
+  }
  },
  {
   "id": "d61242fda5d0",
@@ -8947,6 +9095,16 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T12:21:13+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d61242fda5d0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Același eveniment ca linkul 6f60a29e9ec1 (vizite restricționate la Spitalul Județean Vâlcea), deja acoperit."
+  }
  }
 ]
