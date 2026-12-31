@@ -1,27 +1,5 @@
 [
  {
-  "id": "16104781a7de",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/foto-video-in-ajun-de-craciun-locuitorii-din-zlatarei-au-o-singura-dorinta-asfalt-nicolae-mindrescu-ii-cere-primarului-din-dragasani-sa-rezolve-problema-drumurilor/",
-  "text": "FOTO/VIDEO: În Ajun de Crăciun, locuitorii din Zlătărei au o singură dorință: asfalt! Nicolae Mîndrescu îi cere primarului din Drăgășani să rezolve problema drumurilor",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "16104781a7de",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "politica",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Deja acoperit: VIDEO | Drăgășani: Sărbători în noroi pentru locuitorii din Zlătărei. Deputatul Nicolae Mîndrescu cere explicații primarului"
-  }
- },
- {
   "id": "c278c16d46d2",
   "sursa": "eveniment-valcean",
   "sursa_nume": "Eveniment Vâlcean",
@@ -9093,6 +9071,28 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "Comunicat T1 al IPJ Vâlcea despre măsurile de ordine și trafic de Revelion, util pentru cititori. Nu repetă titlul despre petarde, care e alt comunicat."
+  }
+ },
+ {
+  "id": "8192c7d27b24",
+  "sursa": "politia-valcea",
+  "sursa_nume": "Poliția Vâlcea — comunicate",
+  "url": "https://vl.politiaromana.ro/ro/stiri-si-media/comunicate/actiuni-pentru-combaterea-operatiunilor-ilegale-cu-articole-pirotehnice",
+  "text": "ACȚIUNI PENTRU COMBATEREA OPERAȚIUNILOR ILEGALE CU ARTICOLE PIROTEHNICE",
+  "tier": "T1",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T08:22:56+00:00",
+  "stare": "de_scris",
+  "triere": {
+   "id": "8192c7d27b24",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Comunicat T1 al Poliției Vâlcea despre acțiuni împotriva operațiunilor ilegale cu articole pirotehnice, util înainte de Revelion. Pare o comunicare distinctă de „Poliția Vâlcea reamintește: de la 16 ani…”, dar merită verificată la redactor."
   }
  }
 ]
