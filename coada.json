@@ -1,139 +1,5 @@
 [
  {
-  "id": "ce5310ede017",
-  "sursa": "vocea-valcii",
-  "sursa_nume": "Vocea Vâlcii",
-  "url": "https://vocea-valcii.ro/fapt-divers/prins-de-politisti-dupa-ce-a-fost-testat-pozitiv-la-droguri-ce-au-gasit-oamenii-legii-in-masina-unui-tanar-din-valcea/",
-  "text": "Prins de polițiști după ce a fost testat pozitiv la droguri! Ce au găsit oamenii legii în mașina unui tânăr din Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ce5310ede017",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Infracțiune cunoscută doar din presă locală; se așteaptă comunicatul Poliției Vâlcea, probabil același caz ca fapt divers existent."
-  }
- },
- {
-  "id": "d8dfbf5d8b4f",
-  "sursa": "cs-valcea-site",
-  "sursa_nume": "CS Vâlcea 1924 — site oficial",
-  "url": "https://www.csvalcea.ro/galerie/cs-valcea-1924-cs-rapid-bucuresti-3/",
-  "text": "Galerie foto • CS Valcea 1924 – CS Rapid Bucuresti",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-24T13:53:15+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "d8dfbf5d8b4f",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Galerie foto a meciului, material vizual care poate ilustra un articol, nu știre de sine stătătoare."
-  }
- },
- {
-  "id": "ig-0cdc8eee65",
-  "sursa": "instagram",
-  "sursa_nume": "CS Vâlcea 1924 (Instagram)",
-  "url": "https://www.instagram.com/reel/DhVOqz1KQR-/",
-  "text": "🎙️ Antonis, despre victoria cu Rapid, returul din Cupă și obiectivele echipei pentru următoarea perioadă. Un mesaj și pentru toți suporterii Lupilor Negri, cu ocazia sărbătorilor de iarnă. 🐺 Crăciun fericit, Vâlcea! 🖤🤍 #CSValcea1924 #LupiiNegri #RomaniaBasketball #LNBMBCR #ConsiliulJudeteanValcea",
-  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2026-12-24\n\n🎙️ Antonis, despre victoria cu Rapid, returul din Cupă și obiectivele echipei pentru următoarea perioadă.\n\nUn mesaj și pentru toți suporterii Lupilor Negri, cu ocazia sărbătorilor de iarnă. 🐺\n\nCrăciun fericit, Vâlcea! 🖤🤍\n\n#CSValcea1924 #LupiiNegri #RomaniaBasketball #LNBMBCR  #ConsiliulJudeteanValcea\n",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-24T13:53:53+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "ig-0cdc8eee65",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Declarațiile antrenorului după victoria cu Rapid, din postarea clubului sportiv, cu informație sportivă nouă."
-  },
-  "motiv": "Postarea este doar o prezentare a unui interviu video cu antrenorul și o urare de sărbători. Textul nu conține scorul, data sau alte fapte noi despre victoria cu Rapid, returul din Cupă sau obiectivele echipei. Declarațiile sunt doar în video, iar textul sursei nu permite o știre fără a adăuga informații."
- },
- {
-  "id": "484d7357db6d",
-  "sursa": "cautare",
-  "sursa_nume": "ramnicuvalceaweek.ro",
-  "url": "https://www.ramnicuvalceaweek.ro/valcea-la-inaltimea-marilor-echipe-ale-baschetului-romanesc-cs-valcea-1924-campioana-de-toamna-si-victorioasa-in-fata-rapidului/",
-  "text": "Vâlcea, la înălțimea marilor echipe ale baschetului românesc! CS Vâlcea 1924, campioană de toamnă și victorioasă în fața Rapidului - Ramnicu Valcea Week",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-24T13:54:57+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "484d7357db6d",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Presă locală despre victoria cu Rapid; același eveniment se scrie din postarea clubului, nu din acest text."
-  }
- },
- {
-  "id": "083accc2e0fb",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/craciun-fara-semnal-2/",
-  "text": "Craciun fara semnal",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "083accc2e0fb",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Anunț de agendă pentru un eveniment de Crăciun, fără sursă T1 și fără fapt nou util; seamănă cu reclamă sau pagină de evenimente."
-  }
- },
- {
-  "id": "98b416d9e397",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/concert-de-anul-nou-filarmonica-ramnicu-valcea/",
-  "text": "CONCERT DE ANUL NOU – Filarmonica Ramnicu Valcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "98b416d9e397",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Anunț de agendă pentru un concert de Anul Nou, fără sursă T1; este promovare de eveniment, nu știre."
-  }
- },
- {
   "id": "8df9dc66c5ab",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
@@ -9085,5 +8951,77 @@
   "surse_de_baza": [],
   "baza_citita": [],
   "motiv": "doar în presă, fără pagină oficială"
+ },
+ {
+  "id": "ac69c9d57678",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/30/foto-inca-un-accident-pe-dn-7-doua-autoturisme-s-au-ciocnit-in-ramnicu-valcea-o-persoana-ranita/",
+  "text": "FOTO – Încă un accident pe DN 7! Două autoturisme s-au “ciocnit” în Râmnicu Vâlcea, o persoană rănită",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "f15f7a6ee3f2",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2026/12/30/video-accident-grav-la-bujoreni-pe-dn-7-doua-victime-una-inconstienta-trafic-blocat-spre-sibiu/",
+  "text": "VIDEO. Accident grav la Bujoreni, pe DN 7! Două victime, una inconștientă. Trafic blocat spre Sibiu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "da249fdff0ba",
+  "sursa": "jurnalul-olteniei",
+  "sursa_nume": "Jurnalul Olteniei — știri din Vâlcea",
+  "url": "https://jurnalulolteniei.ro/valcea-accident-grav-pe-dn7-trafic-blocat-la-bujoreni/",
+  "text": "Vâlcea: Accident grav pe DN7, trafic blocat la Bujoreni",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "4f50e45428c9",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/ultima-ora-accidentul-de-la-bujoreni-s-a-transformat-intr-o-tragedie-un-barbat-de-41-de-ani-a-murit-la-spital/",
+  "text": "ULTIMA ORĂ! Accidentul de la Bujoreni s-a transformat într-o tragedie. Un bărbat de 41 de ani a murit la spital",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "a73cb98bc622",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/fapt-divers/accident-grav-pe-dn-7-la-bujoreni-doua-victime-una-este-inconstienta-trafic-blocat-spre-sibiu/",
+  "text": "Accident grav pe DN 7, la Bujoreni! Două victime, una este inconștientă. Trafic blocat spre Sibiu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "33e5e5b9bbce",
+  "sursa": "vocea-valcii",
+  "sursa_nume": "Vocea Vâlcii",
+  "url": "https://vocea-valcii.ro/social/reabilitarea-energetica-a-cladirilor-o-investitie-cu-beneficii-pe-termen-lung/",
+  "text": "Reabilitarea energetică a clădirilor, o investiție cu beneficii pe termen lung",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
  }
 ]
