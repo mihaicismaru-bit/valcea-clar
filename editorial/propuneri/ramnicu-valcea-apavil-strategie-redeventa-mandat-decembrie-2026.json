@@ -1,0 +1,73 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: mandat pentru votul din ADI pe strategia redevenței de apă",
+  "dek": "Consiliul Local l-a mandatat pe 22 decembrie 2026 pe reprezentantul municipiului să voteze în ADI „APA Vâlcea” strategia privind redevența pentru perioada 2026-2032. Strategia urmează să fie supusă votului în asociație.",
+  "paragraphs": [
+   "Consiliul Local Râmnicu Vâlcea a adoptat pe 22 decembrie 2026 Hotărârea nr. 494. Aceasta dă mandat special reprezentantului municipiului în Adunarea Generală a ADI „APA Vâlcea” să voteze Strategia privind redevența pentru perioada 2026-2032.",
+   "Strategia rezultă din Planul de afaceri aferent strategiei de tarifare pentru serviciul de alimentare cu apă și de canalizare. Ea a fost transmisă de operatorul regional Apavil S.A. și elaborată de S.C. APARO Consult SRL, potrivit hotărârii. Ea este legată de modificarea Contractului de delegare a gestiunii nr. 1/2008.",
+   "Hotărârea mandatează și ADI „APA Vâlcea” să semneze, prin președintele său, în numele municipiului, actul adițional la contractul de delegare cu Apavil S.A.",
+   "Hotărârea a întrunit 22 de voturi „pentru” și 1 vot „împotrivă”, cu 0 abțineri, din cei 23 de consilieri prezenți."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 494 din 22 decembrie 2026",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/F2BF4AA78AAEDE9DC2258EDD00399F85/$FILE/hotarirea%20494%20-%2022%20decembrie%202026%20-%20mandatare%20reprezentant%20municipiu%20in%20ADI%20APA%20pentru%20aprobare%20Strategie%20privind%20redeventa.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Local Râmnicu Vâlcea a dat pe 22 decembrie 2026 mandat pentru votul din ADI „APA Vâlcea” pe strategia privind redevența din perioada 2026-2032. Hotărârea vizează și un act adițional la contractul de delegare cu Apavil.",
+  "instagram": "Consiliul Local Râmnicu Vâlcea a adoptat Hotărârea nr. 494 din 22 decembrie 2026. Reprezentantul municipiului în ADI „APA Vâlcea” poate vota Strategia privind redevența Apavil 2026-2032. Votul în Consiliu: 22 pentru, 1 împotrivă. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "8d4c46664b13",
+  "sursa": "primaria-rmv-hcl",
+  "sursa_url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/F2BF4AA78AAEDE9DC2258EDD00399F85/$FILE/hotarirea%20494%20-%2022%20decembrie%202026%20-%20mandatare%20reprezentant%20municipiu%20in%20ADI%20APA%20pentru%20aprobare%20Strategie%20privind%20redeventa.htm",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "serviciu",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Consiliul Local a votat pe 22 decembrie mandatul pentru strategia privind redevența Apavil din perioada 2026-2032, care modifică contractul de delegare a apei și canalizării.",
+     "problema": "Dek-ul spune că strategia „modifică” contractul. Sursa spune că strategia este transmisă pentru modificarea și completarea contractului, iar modificarea se face printr-un act adițional care urmează să fie încheiat. Formularea prezintă ca fapt împlinit ceva ce nu s-a întâmplat încă. În plus, dek-ul nu spune ce se schimbă pentru cititor.",
+     "fel": "fapt",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Strategia rezultă din Planul de afaceri aferent strategiei de tarifare pentru serviciul de alimentare cu apă și de canalizare. Ea a fost transmisă de operatorul regional Apavil S.A. și elaborată de S.C. APARO Consult SRL, potrivit hotărârii.",
+     "problema": "Titlul și corpul nu spun clar stadiul. Consiliul Local doar a dat mandat reprezentantului său să voteze în Adunarea Generală a ADI, nu a aprobat strategia. Titlul („mandat... votat”) e corect, dar textul nu precizează că strategia încă nu e aprobată. Sursa nu conține costuri, tarife sau efecte pentru cititori, iar articolul nu le menționează.",
+     "fel": "stil",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Râmnicu Vâlcea: mandat pentru strategia redevenței Apavil 2026-2032, votat în Consiliul Local",
+     "problema": "Titlul e greoi și birocratic, nu spune ce înseamnă pentru oameni și folosește „redevența Apavil”, formulare care nu apare ca atare în sursă. Pe de altă parte, sursa nu oferă informații despre efectul asupra cititorilor, așa că nu se poate completa. Titlul trebuie cel puțin să fie precis: Consiliul a dat mandat pentru votul din ADI.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Articolul respectă în mare sursa, dar dek-ul prezintă ca fapt împlinit modificarea contractului, deși hotărârea doar mandatează votul și semnarea unui act adițional viitor. Titlul și textul trebuie să precizeze stadiul exact (mandat dat, strategia încă neaprobată). Subiectul e administrativ, fără risc major, deci merge la redactor pentru ajustări."
+  },
+  "probleme_prima_ciorna": 3,
+  "titlu": {
+   "initial": "Râmnicu Vâlcea: mandat pentru strategia redevenței Apavil 2026-2032, votat în Consiliul Local",
+   "propus": "Râmnicu Vâlcea: Consiliul Local a votat mandatul pentru strategia redevenței Apavil",
+   "problema": "Titlul depășește 90 de caractere (are 93) și nu spune pe înțeles ce se întâmplă: „mandat pentru strategia redevenței” e jargon administrativ.",
+   "schimbat": true
+  },
+  "scris": "2026-12-30T20:25:33+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
