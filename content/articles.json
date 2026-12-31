@@ -1,9 +1,50 @@
 {
-  "updated_local": "2026-12-31T09:32:42+02:00",
+  "updated_local": "2026-12-31T11:58:31+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Râmnicu Vâlcea: bugetul Sport Club Municipal crește cu 63.980 de lei din sponsorizări",
+      "dek": "Consiliul Local a aprobat pe 22 decembrie suplimentarea bugetului pe 2026 cu 63.980 de lei, bani din sponsorizări încasate.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a rectificat pe 22 decembrie bugetul instituției Sport Club Municipal pentru 2026. Bugetul crește cu 63.980 de lei, de la 28.847.410 lei la 28.911.390 de lei.",
+        "Suma suplimentară vine din sponsorizări încasate și este trecută la cheltuieli, la titlul „Bunuri și servicii”.",
+        "Bugetul a fost aprobat inițial în mai, prin Hotărârea nr. 125, la 24.500.000 de lei. Ulterior a fost suplimentat prin rectificare, până la 28.847.410 lei.",
+        "Din totalul rectificat, 25.800.000 de lei sunt subvenție de la bugetul local, 600.000 de lei subvenție de la Consiliul Județean Vâlcea și 2.511.390 de lei venituri proprii. La cheltuieli, 2.000.370 de lei merg pe personal, iar 26.950.180 de lei pe bunuri și servicii. Separat, hotărârea trece cu minus 39.160 de lei, sume recuperate în anul curent.",
+        "Hotărârea a întrunit 20 de voturi „pentru” și 3 abțineri, din cei 23 de consilieri prezenți. Execuția o fac Direcția Economico-Financiară și Sport Club Municipal."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 483 din 22 decembrie 2026, rectificarea bugetului Sport Club Municipal",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/B35647C47E0C6D3AC2258EDD00379822/$FILE/hotarirea%20483%20-%2022%20decembrie%202026%20-%20rectificare%20buget%20SCM%20pe%20anul%202026.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-buget-sport-club-municipal-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000172,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-buget-sport-club-municipal-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-31T11:58:31+02:00",
+      "image_caption": "Foto de context: Bradul de Crăciun din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/brad-centru-2026-12-27.jpg",
+      "image_fetch_url": "editorial/foto/brad-centru-2026-12-27.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "transalpina-program-partie-revelion-decembrie-2026",
       "section": "UTIL",
@@ -760,9 +801,9 @@
       "priority": 2000158,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/regula-fermoarului-codul-rutier-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-30T09:22:15+02:00"
     },
     {
@@ -6995,6 +7036,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
     "transalpina-program-partie-revelion-decembrie-2026",
     "valcea-buget-2027-toti-banii-din-tva",
     "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
@@ -7005,10 +7047,10 @@
     "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
     "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
     "babeni-accident-dn64-pieton-decedat-decembrie-2026",
-    "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026",
-    "regula-fermoarului-codul-rutier-decembrie-2026"
+    "valcea-licitatie-salubrizare-oferte-financiare-sigilate-decembrie-2026"
   ],
   "archive_story_ids": [
+    "regula-fermoarului-codul-rutier-decembrie-2026",
     "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
     "valcea-articole-pirotehnice-revelion-decembrie-2026",
