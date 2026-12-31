@@ -21,6 +21,13 @@
   const cifra = (n) => String(n).replace('.', ',').replace('-', '−');
   const cate = (n, unu, multe) => (n === 1 ? `o ${unu}` : `${n}${n % 100 > 19 || (n && n % 100 === 0) ? ' de' : ''} ${multe}`);
 
+  // zile cu alt program la Transalpina, anunțate de operator pe Facebook; fișierul lui le ignoră
+  const PROGRAM_SPECIAL = {
+    zile: { '2026-12-31': '09:00 – 14:00', '2027-01-01': '10:00 – 16:30' },
+    sursa: 'https://www.facebook.com/fagia.vl/',
+  };
+  const programAzi = PROGRAM_SPECIAL.zile[azi];
+
   function el(tip, continut, clasa) {
     const e = document.createElement(tip);
     if (clasa) e.className = clasa;
@@ -181,7 +188,7 @@
         ['Pârtii deschise', stare ? [`${deschise(stare.partii)} din ${stare.partii.length}`, el('small', `lista din ${zi(stare.actualizat)}`)] : '',
           ['Operatorul nu publică', el('small', 'vezi pe cameră sau sună')]],
         ['Azi sus', vremea(t), vremea(r)],
-        ['Instalațiile merg', operator ? operator.program.instalatii : '', pretRanca ? '09:00 – 18:00' : ''],
+        ['Instalațiile merg', programAzi ? [programAzi, el('small', `doar azi, ${zi(azi)}`)] : operator ? operator.program.instalatii : '', pretRanca ? '09:00 – 18:00' : ''],
         ['Skipass, 1 zi, adult', total.transalpina ? lei(total.transalpina.skipass) : '', total.ranca ? lei(total.ranca.skipass) : ''],
         ['Schiuri, clăpari, bețe', lei(set('transalpina')), lei(set('ranca'))],
         ['Parcare', pretTransalpina ? lei(pretTransalpina.parcare) : '', 'fără preț publicat'],
@@ -206,6 +213,14 @@
         if (pretRanca) cale.append(el('p', 'Program obișnuit: 09:00–18:00, în funcție de vreme. O zi pe săptămână instalațiile sunt oprite pentru revizie, iar operatorul nu spune care.'));
         return;
       }
+      const speciale = Object.entries(PROGRAM_SPECIAL.zile).filter(([z]) => z >= azi);
+      if (speciale.length) {
+        const ultima = new Date(`${speciale.at(-1)[0]}T12:00:00Z`);
+        ultima.setUTCDate(ultima.getUTCDate() + 1);
+        cale.append(el('p', [el('strong', 'Program de sărbători: '),
+          speciale.map(([z, ore]) => `${z === azi ? 'azi, ' : ''}${zi(z)}, ${ore}`).join('; '),
+          `. Din ${zi(ultima.toISOString().slice(0, 10))}, program normal, 09:00 – 16:30. `, link(PROGRAM_SPECIAL.sursa, 'Anunțul operatorului'), '.'], 'schi-atentie'));
+      }
       if (!stare) {
         cale.append(el('p', ['Lista pârtiilor nu a mai fost actualizată de curând. ', link('https://transalpinaski.ro/', 'Vezi la operator'), '.']));
         return;
@@ -218,7 +233,7 @@
       const semn = (p) => el('span', p.deschisa ? 'Deschisă' : 'Închisă', p.deschisa ? 'schi-da' : 'schi-nu');
       cale.append(tabel(['Pârtie', 'Lungime', 'Dificultate', 'Stare'], stare.partii.map((p) => [p.nume, `${p.lungime.toLocaleString('ro-RO')} m`, p.dificultate, semn(p)])));
       cale.append(tabel(['Instalație', 'Stare'], stare.instalatii.map((p) => [p.nume, semn({ deschisa: p.deschisa })])));
-      cale.append(el('p', `Instalațiile merg între ${stare.program.instalatii}, casa de bilete între ${stare.program.casa}. Când bate vântul tare, telescaunul și telegondola de sus se pot opri.`));
+      cale.append(el('p', `${speciale.length ? 'În zilele obișnuite, instalațiile' : 'Instalațiile'} merg între ${stare.program.instalatii}, casa de bilete între ${stare.program.casa}. Când bate vântul tare, telescaunul și telegondola de sus se pot opri.`));
       cale.append(mic(['Date publicate de ', link('https://transalpinaski.ro/', 'operator'), ` pe ${zi(stare.actualizat)}, citite ${citita('transalpina')}.`]));
     }
 
@@ -295,6 +310,7 @@
       const rand = (nume, valoare, nota) => randuri.push(el('div', [el('dt', nume), el('dd', [valoare, nota ? el('small', nota) : ''])]));
       const z = prognozaAzi('transalpina');
       if (z) rand('Sus, la 1.974 m', interval(z), `${cer(z)}, vânt ${z.vant} km/h`);
+      if (programAzi) rand('Instalațiile merg azi', programAzi, 'program de sărbători');
       if (stare) rand('Pârtii deschise', `${deschise(stare.partii)} din ${stare.partii.length}`, `lista operatorului din ${zi(stare.actualizat)}`);
       const lista = parte('drumuri', 26);
       if (lista) {
