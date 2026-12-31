@@ -1,93 +1,5 @@
 [
  {
-  "id": "b45b55d1baf1",
-  "sursa": "vocea-valcii",
-  "sursa_nume": "Vocea Vâlcii",
-  "url": "https://vocea-valcii.ro/fapt-divers/autocamion-derapat-pe-dn7-la-brezoi-traficul-a-fost-blocat-complet/",
-  "text": "Autocamion derapat pe DN7, la Brezoi! Traficul a fost blocat complet",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T09:53:11+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b45b55d1baf1",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "1",
-   "motiv": "deja acoperit: Valea Oltului, blocată sâmbătă dimineață la Brezoi după derapajul unui camion"
-  }
- },
- {
-  "id": "a32d1df00d50",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/26/foto-doua-dosare-penale-si-cinci-contraventii-in-urma-controalelor-rutiere-din-valcea-in-noaptea-de-craciun/",
-  "text": "FOTO | Două dosare penale și cinci contravenții, în urma controalelor rutiere din Vâlcea, în noaptea de Crăciun",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "asteapta_oficial",
-  "triere": {
-   "id": "a32d1df00d50",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Dosare penale și contravenții din controale rutiere în Vâlcea, în noaptea de Crăciun. Infracțiuni din presă T2, deci trece pe la redactor. Același subiect cu celelalte linkuri despre șoferi băuți."
-  }
- },
- {
-  "id": "c4c74ce74eeb",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/26/accident-in-seara-de-craciun-intr-o-comuna-din-valcea-fara-permis-si-sub-influenta-alcoolului-s-a-rasturnat-cu-masina/",
-  "text": "Accident în seara de Crăciun, într-o comună din Vâlcea. Fără permis și sub influența alcoolului, s-a răsturnat cu mașina",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "c4c74ce74eeb",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Accident fără victime confirmate, cunoscut doar din presă T2 (Se întâmplă în Vâlcea). Nu se scrie fără comunicat oficial, iar subiectul șoferului fără permis e acoperit de a32d1df00d50."
-  }
- },
- {
-  "id": "efee121237c6",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/26/ro-alert-ar-putea-fi-modificat-nu-toate-mesajele-vor-mai-declansa-alarma-telefonului/",
-  "text": "RO-ALERT ar putea fi modificat. Nu toate mesajele vor mai declanșa alarma telefonului",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T10:59:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "efee121237c6",
-   "e_stire": false,
-   "din_valcea": false,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Modificare națională a sistemului RO-ALERT, nu un fapt specific județului Vâlcea. Este doar un proiect de modificare, fără decizie luată."
-  }
- },
- {
   "id": "47d948d65b39",
   "sursa": "eveniment-valcean",
   "sursa_nume": "Eveniment Vâlcean",
@@ -9118,5 +9030,61 @@
    "prioritate": "2",
    "motiv": "Accident mortal la Bujoreni, cu o persoană numită. Nu e acoperit de titlurile publicate, care au alte accidente. Trece pe la redactor; sursă T2, de confirmat cu IPJ Vâlcea."
   }
+ },
+ {
+  "id": "69f051ecdebb",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/autor/vlad-enache/",
+  "text": "Vlad Enache",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T17:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "869bfe29df9e",
+  "sursa": "valcea24",
+  "sursa_nume": "Vâlcea 24",
+  "url": "https://valcea24.ro/autor/redactia/",
+  "text": "Redacția",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T17:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ig-1ba7e563ba",
+  "sursa": "instagram",
+  "sursa_nume": "SCM Râmnicu Vâlcea (Instagram)",
+  "url": "https://www.instagram.com/p/DhnaYEbzXs5/",
+  "text": "🎆⚽ LA MULȚI ANI, VÂLCEA! 🔴🔵 Familia SCM Râmnicu Vâlcea vă urează un An Nou plin de sănătate, bucurii și împliniri! Încheiem anul 2026 cu recunoștință și privim spre 2027 cu ambiție, încredere și dorința de a realiza lucruri mărețe împreună. Mulțumim suporterilor, sponsorilor și tuturor celor care ne",
+  "text_sursa": "Postare publică pe Instagram a contului @scmramnicuvalcea\nTitular: SCM Râmnicu Vâlcea, club sportiv\nData postării: 2026-12-31\n\n🎆⚽ LA MULȚI ANI, VÂLCEA! 🔴🔵\n\nFamilia SCM Râmnicu Vâlcea vă urează un An Nou plin de sănătate, bucurii și împliniri!\n\nÎncheiem anul 2026 cu recunoștință și privim spre 2027 cu ambiție, încredere și dorința de a realiza lucruri mărețe împreună.\n\nMulțumim suporterilor, sponsorilor și tuturor celor care ne-au fost alături!\n\nSă avem un 2027 plin de victorii și momente memorabile! 🥂\n\nPENTRU ORAȘ. PENTRU JUDEȚ. PENTRU VÂLCEA!\n\n#SCMRAMNICUVALCEA #TEAMVALCEA #FORZAVALCEA #LAMULTIANI2027\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-31T17:54:21+00:00",
+  "stare": "nou",
+  "foto": {
+   "fisier_stare": "vedete/ig-1ba7e563ba.jpg",
+   "credit": "SCM Râmnicu Vâlcea",
+   "sursa": "https://www.instagram.com/p/DhnaYEbzXs5/",
+   "legenda": "Imagine publicată de SCM Râmnicu Vâlcea pe Instagram."
+  }
+ },
+ {
+  "id": "ig-6f005c8772",
+  "sursa": "instagram",
+  "sursa_nume": "Teatrul Anton Pann (Instagram)",
+  "url": "https://www.instagram.com/p/Dhnb4l4ukYi/",
+  "text": "✨Cortina acestui an se lasă încet. Vă mulțumim că ați râs, ați visat și ați aplaudat alături de noi! Să aveți un 2027🎆 cu replici inspirate, povești memorabile și oameni dragi alături! 🎇Ne revedem curând în sala de spectacole!🎭 ✨Un An Nou fericit și plin de lumină!✨ 🎇La Mulți Ani! Manager Octavian C",
+  "text_sursa": "Postare publică pe Instagram a contului @teatrul_anton_pann_\nTitular: Teatrul Anton Pann, instituție publică de spectacole\nData postării: 2026-12-31\n\n✨Cortina acestui an se lasă încet.\nVă mulțumim că ați râs, ați visat și ați aplaudat alături de noi!\nSă aveți un 2027🎆 cu replici inspirate, povești memorabile și oameni dragi alături!\n🎇Ne revedem curând în sala de spectacole!🎭\n\n✨Un An Nou fericit și plin de lumină!✨\n 🎇La Mulți Ani!\nManager Octavian Costin\n",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "Râmnicu Vâlcea",
+  "gasit": "2026-12-31T17:54:21+00:00",
+  "stare": "nou"
  }
 ]
