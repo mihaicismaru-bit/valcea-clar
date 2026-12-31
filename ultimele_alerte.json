@@ -1,5 +1,5 @@
 {
- "cand": "2026-12-31T10:22:53+00:00",
+ "cand": "2026-12-31T11:22:58+00:00",
  "raport": [
   {
    "sursa": "isu-valcea-stiri",
@@ -46,8 +46,8 @@
   {
    "sursa": "infp-cutremure",
    "http": 200,
-   "linkuri": 0,
-   "noi": 0,
+   "linkuri": 1,
+   "noi": 1,
    "eroare": ""
   },
   {

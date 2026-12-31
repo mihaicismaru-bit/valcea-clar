@@ -1,27 +1,5 @@
 [
  {
-  "id": "87049421f8ca",
-  "sursa": "valcea24",
-  "sursa_nume": "Vâlcea 24",
-  "url": "https://valcea24.ro/post/valcea-smurd-66-persoane-48-ore-decembrie-2026/",
-  "text": "66 de persoane asistate de SMURD Vâlcea între 21 și 23 decembrie 25 decembrie 2026",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-25T13:53:27+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "87049421f8ca",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Bilanț de intervenții SMURD din presă locală, fără document oficial și fără informație utilă de făcut. Lipsește și un eveniment cu impact asupra cititorilor."
-  }
- },
- {
   "id": "ig-933e1f47f0",
   "sursa": "instagram",
   "sursa_nume": "CS Vâlcea 1924 (Instagram)",
@@ -9101,5 +9079,30 @@
    "prioritate": "3",
    "motiv": "Urări și mesaj de imagine al clubului pe Instagram, fără informație nouă și utilă; nu se publică."
   }
+ },
+ {
+  "id": "6b869fca6c97",
+  "sursa": "infp-cutremure",
+  "sursa_nume": "INFP — cutremure recente",
+  "url": "https://www.infp.ro/",
+  "text": "Cutremur de 4.1: MUNTENIA, BRAILA L-ai simţit? Lasă-ne un feedback!, 31.12.2026, 12:30",
+  "tier": "T1",
+  "whitelist": true,
+  "zona": "Național",
+  "gasit": "2026-12-31T11:22:58+00:00",
+  "stare": "respins",
+  "text_sursa": "ALERTĂ OFICIALĂ. Institutul Național pentru Fizica Pământului (INFP), lista cutremurelor recente.\nData: 31.12.2026, ora României: 12:30:10\nMagnitudine: 4.1 ml\nZona: MUNTENIA, BRAILA L-ai simţit? Lasă-ne un feedback!\nAdâncime: 17.1km\nLista nu spune dacă au fost pagube sau răniți și nici unde s-a simțit cutremurul.",
+  "alerta": true,
+  "triere": {
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "alertă oficială"
+  },
+  "expira": "2027-01-01T00:30:10+02:00",
+  "motiv": "Cutremurul de 4,1 s-a produs în zona Brăila (Muntenia), iar sursa nu spune că s-ar fi simțit în Vâlcea. Nu e o știre pentru cititorii din județ."
  }
 ]
