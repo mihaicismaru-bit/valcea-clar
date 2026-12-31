@@ -1,27 +1,5 @@
 [
  {
-  "id": "8df9dc66c5ab",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/ce-o-fi-o-fi-doru-octavian-dumitru-ramnicu-valcea/",
-  "text": "CE-O FI, O FI! – Doru Octavian Dumitru – Ramnicu Valcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-24T17:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8df9dc66c5ab",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Anunț de agendă pentru un spectacol, fără sursă T1; este promovare de eveniment, nu știre."
-  }
- },
- {
   "id": "12737b048611",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
@@ -9022,6 +9000,18 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "3fcfc534bcf9",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/dn7-restrictii-camioane-anul-nou-2027-valea-oltului/",
+  "text": "Restricții pentru camioane pe DN7 de Anul Nou. Programul pe Valea Oltului până la 7 ianuarie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T05:53:16+00:00",
   "stare": "nou"
  }
 ]
