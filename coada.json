@@ -7047,7 +7047,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "1ee51b2495a2",
    "e_stire": true,
@@ -7057,7 +7057,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Rectificare de buget la ETA SA din hotărâre T1; bani publici locali, util dar fără urgență."
-  }
+  },
+  "motiv": "Hotărârea rectifică doar structura bugetului ETA SA, fără modificarea veniturilor totale, a cheltuielilor totale sau a rezultatului brut. Detaliile sunt în anexe care lipsesc din text. Nu schimbă nimic concret pentru cititori și nu conține cifre noi, termene sau costuri, deci nu are valoare de știre."
  },
  {
   "id": "5e03ff142edc",
@@ -7113,7 +7114,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "8654a2ffd2a6",
    "e_stire": true,
@@ -7123,7 +7124,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Rectificare de buget SCM pe 2026 din hotărâre T1; bani publici pentru clubul municipal, util fără grabă."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/399"
  },
  {
   "id": "cf593d5a196d",
@@ -7135,7 +7137,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "respins",
   "triere": {
    "id": "cf593d5a196d",
    "e_stire": true,
@@ -7145,7 +7147,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Contul de execuție al bugetului local la 30 noiembrie 2026, hotărâre T1; informație utilă despre banii publici, fără urgență."
-  }
+  },
+  "motiv": "Hotărârea aprobă doar formal contul de execuție al bugetului la 30 noiembrie 2026. Cifrele sunt în anexe care nu apar în textul sursei, deci nu avem sume, deficit sau investiții de raportat. Fără aceste date, articolul nu ar spune cititorilor nimic concret."
  },
  {
   "id": "4da81f979ea2",
@@ -7853,7 +7856,7 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "2c8c85a9e564",
    "e_stire": true,
@@ -7863,7 +7866,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Șase dosare de investiții din Drăgășani sunt în discuția Consiliului Județean. Subiect local, util, fără grabă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "38fcc9c965cb",
@@ -7919,7 +7925,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "b7d51bcb14c6",
    "e_stire": true,
@@ -7929,7 +7935,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Front de lucru complet pe cea mai lungă secțiune a autostrăzii Sibiu–Pitești. Util pentru traficul din județ, dar fără termen clar în text."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "01f4e8d7e1e9",
@@ -7941,7 +7950,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "01f4e8d7e1e9",
    "e_stire": true,
@@ -7951,7 +7960,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Priorități de investiții pentru 2027 în comuna Vlădești: utilități, drumuri, energie. Informație locală, fără grabă."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "cf4b09583067",
@@ -8098,7 +8110,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-30T17:53:17+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "b56744e46cd7",
    "e_stire": true,
@@ -8108,7 +8120,10 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Schimbare de comandă la Jandarmeria Vâlcea, fapt instituțional confirmat; util, dar fără urgență."
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "7fd093fef163",
@@ -8575,7 +8590,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T06:22:57+00:00",
-  "stare": "de_scris",
+  "stare": "eroare",
   "inceput": "COMUNICAT DE PRESĂ Măreste font Micșorează font Text îngroșat Fără culori Contrast ridicat Contrast negativ Evidențiere link-uri Resetare Ministerul Afacerilor Interne Poliția Română I.P.J. VÂLCEA 112 Pentru situaţii de urgenţă, apelaţi I.P.J. Vâlcea Cadru legal Organigrama Echipa managerială Formaţiuni judeţene Subunități de poliție Secții de poliție Rurală Poliţia de proximitate Informaţii generale Scurt istoric Uniforma Poliţiei Române Ziua Poliției Române Ştiri şi media Purtător de cuvânt Ştiri Comunicate Buletine de presă Conferințe de presă Agenda conducerii Acreditări Utile Program de lucru Program audienţe Program Centrul de Reţinere și Arest Preventiv Adrese şi telefoane utile Documente eliberare acte Trimitere documente scanate Poliția Rutieră Poliția animalelor Bunuri găsite Noutăți legislative Întrebări frecvente Informații publice Responsabil Legea 544 Protecţia datelor cu caracter personal Drepturile victimelor infracțiunilor Transparenţă instituţională Achizitii publice Donații, sponsorizări conform Ordinului nr. 53/2017 Bunuri primite potrivit legii nr.251/2004 Statistici, Evaluări Date deschise Integritate Instituțională Prevenirea criminalităţii Carieră Informaţii generale Admitere - Informații generale Admitere instituții învățământ Posturi scoase la concurs Anunțuri Relații internaționale Proiecte europene Schengen Contact Comunicate Acasă Ştiri şi media Comunicate COMUNICAT DE PRESĂ 31 Decembrie 2026Sursa: IPJ VALCEA COMUNICAT DE PRESĂ În contextul trecerii în noul an, Inspectoratul de Poliție Județean Vâlcea a dispus o serie de măsuri pentru asigurarea unui climat de ordine și siguranță publică, astfel încât cetățenii să se bucure de această perioadă în liniște și în siguranță. Polițiștii vâlceni se vor afla la datorie, atât în mediul urban, cât și în mediul rural, pentru prevenirea faptelor antisociale, menținerea ordinii publice și intervenția promptă în sprijinul cetățenilor. O atenție deosebită va fi acordată zonelor aglomerate și locurilor în care vor fi organizate manifestări publice dedicate trecerii în noul an, inclusiv evenimentului organizat în zona centrală a municipiului Râmnicu Vâlcea. Pe linie rutieră, colegii noștri vor acționa pentru fluidizarea traficului, prevenirea accidentelor de circulație și depistarea conducătorilor auto care pun în pericol siguranța participanților la trafic, în special a celor care conduc sub influența alcoolului sau a substanțelor psihoactive. Le recomandăm conducătorilor auto să respecte reg",
   "triere": {
    "id": "f44b62b65f31",
@@ -8586,7 +8601,8 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "Comunicat T1 al IPJ Vâlcea despre măsurile de ordine și trafic de Revelion, util pentru cititori. Nu repetă titlul despre petarde, care e alt comunicat."
-  }
+  },
+  "motiv": "SursaInterzisa: robots.txt nu permite"
  },
  {
   "id": "8192c7d27b24",
@@ -8598,7 +8614,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T08:22:56+00:00",
-  "stare": "de_scris",
+  "stare": "eroare",
   "triere": {
    "id": "8192c7d27b24",
    "e_stire": true,
@@ -8608,7 +8624,8 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "Comunicat T1 al Poliției Vâlcea despre acțiuni împotriva operațiunilor ilegale cu articole pirotehnice, util înainte de Revelion. Pare o comunicare distinctă de „Poliția Vâlcea reamintește: de la 16 ani…”, dar merită verificată la redactor."
-  }
+  },
+  "motiv": "SursaInterzisa: robots.txt nu permite"
  },
  {
   "id": "bcceeaa862e6",
@@ -8620,7 +8637,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "bcceeaa862e6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Bujoreni risca pierderea a 24 de milioane de lei pentru apă și canalizare din cauza unui aviz neeliberat; subiect util, dar sursa e doar T2 și titlul e formulat ca întrebare, de verificat în documentul APAVIL."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "cf3d78f95648",
@@ -8632,7 +8662,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "cf3d78f95648",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Percheziții în Vâlcea cu 2,3 tone de articole pirotehnice ridicate și 25 de persoane cercetate penal; fapt divers, de tratat cu prezumția de nevinovăție și de trecut pe la redactor. Primul link al evenimentului."
+  }
  },
  {
   "id": "1d0994b97b8b",
@@ -8644,7 +8684,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "1d0994b97b8b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la o casă din Mateești, fără victime menționate; eveniment local nepublicat. Primul link al evenimentului."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "0bab1c70b270",
@@ -8656,7 +8709,22 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "0bab1c70b270",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pe DN 7 de Revelion, Bobotează și Sfântul Ioan, pentru camioane; util azi și în zilele următoare. Primul link al evenimentului."
+  },
+  "surse_de_baza": [
+   "https://vl.politiaromana.ro/ro/stiri-si-media/stiri/restrictii-de-circulatie-pe-dn-71798696855"
+  ],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "da3b1d36c9b6",
@@ -8668,7 +8736,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "da3b1d36c9b6",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare APAVIL, nu știre."
+  }
  },
  {
   "id": "892cf96281e0",
@@ -8680,7 +8758,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "892cf96281e0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare APAVIL, nu știre."
+  }
  },
  {
   "id": "a62c2844b13d",
@@ -8692,7 +8780,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a62c2844b13d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare APAVIL, nu știre."
+  }
  },
  {
   "id": "b3a3deec0c70",
@@ -8704,7 +8802,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b3a3deec0c70",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de angajare APAVIL, nu știre."
+  }
  },
  {
   "id": "dcceea278ecd",
@@ -8716,7 +8824,17 @@
   "whitelist": false,
   "zona": "regiune",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "dcceea278ecd",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: același eveniment ca restricțiile de circulație pe DN 7 (0bab1c70b270)."
+  }
  },
  {
   "id": "a3c774856267",
@@ -8728,7 +8846,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a3c774856267",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "deja acoperit: același eveniment ca perchezițiile pirotehnice (cf3d78f95648)."
+  }
  },
  {
   "id": "5faa8520e49e",
@@ -8740,7 +8868,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "5faa8520e49e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Prezentare de eveniment pentru tineri, fără detalii verificabile din sursă; arată a promovare, nu știre."
+  }
  },
  {
   "id": "45da2c8adb49",
@@ -8752,7 +8890,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "45da2c8adb49",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "deja acoperit: același eveniment ca perchezițiile pirotehnice (cf3d78f95648)."
+  }
  },
  {
   "id": "a77f1aa56ea7",
@@ -8764,7 +8912,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a77f1aa56ea7",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același incendiu din Mateești (1d0994b97b8b)."
+  }
  },
  {
   "id": "7ca58ce394d0",
@@ -8776,7 +8934,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "7ca58ce394d0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "deja acoperit: același eveniment ca restricțiile de circulație pe DN 7 (0bab1c70b270)."
+  }
  },
  {
   "id": "a4a259e0a685",
@@ -8788,7 +8956,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a4a259e0a685",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Text de opinie și îndemn, nu raportare de fapte; nu e știre."
+  }
  },
  {
   "id": "09e52755c480",
@@ -8800,7 +8978,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "09e52755c480",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Sursă T2 fără comunicat oficial; probabil acoperă accidente deja publicate (Băbeni, Vâlcea minor), iar titlul nu identifică un eveniment verificabil."
+  }
  },
  {
   "id": "ba1995caa68c",
@@ -8812,7 +9000,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ba1995caa68c",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Doar presă T2, fără sursă oficială; incendiu local fără victime și fără document de bază."
+  }
  },
  {
   "id": "9f823caedfae",
@@ -8824,7 +9022,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9f823caedfae",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Portret personal al unui pensionar din Jandarmerie, fără utilitate pentru cititori; doar presă T2."
+  }
  },
  {
   "id": "92726aeb040e",
@@ -8836,7 +9044,17 @@
   "whitelist": true,
   "zona": "Județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "92726aeb040e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "deja acoperit: DN 7, la Lotrișor: trafic alternativ marți dimineață, după derapajul unui camion"
+  }
  },
  {
   "id": "052efb0eb31f",
@@ -8848,7 +9066,18 @@
   "whitelist": true,
   "zona": "Județ",
   "gasit": "2026-12-31T09:53:19+00:00",
-  "stare": "nou"
+  "stare": "eroare",
+  "triere": {
+   "id": "052efb0eb31f",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident rutier pe DN 7 la Bujoreni din comunicatul IPJ Vâlcea (T1), neacoperit de titlurile publicate; fără răniți menționați în titlu, de verificat în comunicat."
+  },
+  "motiv": "SursaInterzisa: robots.txt nu permite"
  },
  {
   "id": "ig-6bd00c0259",
@@ -8861,6 +9090,16 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T09:54:03+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-6bd00c0259",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Urări și mesaj de imagine al clubului pe Instagram, fără informație nouă și utilă; nu se publică."
+  }
  }
 ]
