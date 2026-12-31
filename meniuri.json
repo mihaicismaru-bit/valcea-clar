@@ -1,6 +1,29 @@
 {
- "actualizat": "2026-12-31T11:56+02:00",
- "postari": [],
+ "actualizat": "2026-12-31T12:16+02:00",
+ "postari": [
+  {
+   "local": "restaurant-queen-ramnicu-valcea",
+   "nume": "Restaurant Queen",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-31T12:12+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "Sărbători fericite și un An Nou plin de bucurie! 🥂",
+   "url": "https://www.instagram.com/p/Dhm_DcWR31J/",
+   "sursa": "Instagram"
+  },
+  {
+   "local": "restaurant-queen-ramnicu-valcea",
+   "nume": "Restaurant Queen",
+   "localitate": "Râmnicu Vâlcea",
+   "la": "2026-12-31T12:02+02:00",
+   "meniu": false,
+   "pret": "",
+   "text": "La multi ani! Va asteptam sa începem noul an cu muzica si prieteni aproape !",
+   "url": "https://www.instagram.com/reel/Dhm9x_kxcQx/",
+   "sursa": "Instagram"
+  }
+ ],
  "confirmari": {
   "bean-belt-bistro-ramnicu-valcea": "2026-12-31",
   "gallo-nero-ramnicu-valcea": "2026-12-31",
