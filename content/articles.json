@@ -1,9 +1,49 @@
 {
-  "updated_local": "2026-12-30T19:59:21+02:00",
+  "updated_local": "2026-12-31T08:00:24+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: mandat pentru votul din ADI pe strategia redevenței de apă",
+      "dek": "Consiliul Local l-a mandatat pe 22 decembrie 2026 pe reprezentantul municipiului să voteze în ADI „APA Vâlcea” strategia privind redevența pentru perioada 2026-2032. Strategia urmează să fie supusă votului în asociație.",
+      "paragraphs": [
+        "Consiliul Local Râmnicu Vâlcea a adoptat pe 22 decembrie 2026 Hotărârea nr. 494. Aceasta dă mandat special reprezentantului municipiului în Adunarea Generală a ADI „APA Vâlcea” să voteze Strategia privind redevența pentru perioada 2026-2032.",
+        "Strategia rezultă din Planul de afaceri aferent strategiei de tarifare pentru serviciul de alimentare cu apă și de canalizare. Ea a fost transmisă de operatorul regional Apavil S.A. și elaborată de S.C. APARO Consult SRL, potrivit hotărârii. Ea este legată de modificarea Contractului de delegare a gestiunii nr. 1/2008.",
+        "Hotărârea mandatează și ADI „APA Vâlcea” să semneze, prin președintele său, în numele municipiului, actul adițional la contractul de delegare cu Apavil S.A.",
+        "Hotărârea a întrunit 22 de voturi „pentru” și 1 vot „împotrivă”, cu 0 abțineri, din cei 23 de consilieri prezenți."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 494 din 22 decembrie 2026",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/F2BF4AA78AAEDE9DC2258EDD00399F85/$FILE/hotarirea%20494%20-%2022%20decembrie%202026%20-%20mandatare%20reprezentant%20municipiu%20in%20ADI%20APA%20pentru%20aprobare%20Strategie%20privind%20redeventa.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000166,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2026-12-31T08:00:24+02:00",
+      "image_caption": "Foto de context: Raz Tower, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/raz-tower-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/raz-tower-2026-12-30.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
       "section": "ADMINISTRAȚIE",
@@ -570,9 +610,9 @@
       "priority": 2000154,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-comisia-fond-funciar-14-localitati-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-29T17:53:16+02:00",
       "image_caption": "Foto de context: Băile Olănești, 2013; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baile%20Olanesti%2C%20Romania%20-%20panoramio%20%283%29.jpg?width=1920",
@@ -6678,6 +6718,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
     "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
     "valcea-buget-2027-handicap-grav-asistenti-personali",
     "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
@@ -6688,10 +6729,10 @@
     "regula-fermoarului-codul-rutier-decembrie-2026",
     "slatioara-accident-dj-676-sofer-plecat-decembrie-2026",
     "romania-300-milioane-lei-arme-ucraina-purl-decembrie-2026",
-    "valcea-articole-pirotehnice-revelion-decembrie-2026",
-    "valcea-comisia-fond-funciar-14-localitati-decembrie-2026"
+    "valcea-articole-pirotehnice-revelion-decembrie-2026"
   ],
   "archive_story_ids": [
+    "valcea-comisia-fond-funciar-14-localitati-decembrie-2026",
     "ramnicu-valcea-parcare-subterana-gratuita-revelion-decembrie-2026",
     "ramnicu-valcea-politist-refuza-mita-2000-lei-decembrie-2026",
     "barbatesti-concurs-sofer-microbuz-ianuarie-2027-2026",
