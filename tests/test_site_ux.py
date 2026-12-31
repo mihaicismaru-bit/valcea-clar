@@ -318,7 +318,7 @@ class SiteUXContract(unittest.TestCase):
         article = self.read(f'stiri/{self.lead["id"]}/index.html')
         related = article.split('class="related-stories"', 1)[1].split('</section>', 1)[0]
         self.assertEqual(related.count('class="stream-story'), 4)
-        by_date = sorted((a for a in self.articles if a['id'] != self.lead['id']), key=lambda a: a['published'], reverse=True)
+        by_date = sorted((a for a in self.articles if a['id'] != self.lead['id'] and a.get('section') != 'IMOBILIARE'), key=lambda a: a['published'], reverse=True)
         self.assertIn(f'/stiri/{by_date[0]["id"]}/', related)
 
     def test_latest_is_chronological(self):
