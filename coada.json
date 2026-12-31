@@ -7464,7 +7464,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "ed34593afe50",
    "e_stire": true,
@@ -7474,7 +7474,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre T1 de dare în administrare a PT 35 către SCM; decizie locală neutră, fără termen imediat."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/394"
  },
  {
   "id": "eb55c7a5eb26",
@@ -7552,7 +7553,7 @@
   "whitelist": true,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-30T11:53:39+00:00",
-  "stare": "de_scris",
+  "stare": "propus",
   "triere": {
    "id": "582b3e9b71d4",
    "e_stire": true,
@@ -7562,7 +7563,8 @@
    "imagine_politica": false,
    "prioritate": "3",
    "motiv": "Hotărâre T1 privind majorarea salarială și ocuparea a 7 posturi la Piețe; util pentru servicii și angajări publice."
-  }
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/395"
  },
  {
   "id": "1ee51b2495a2",
@@ -8940,7 +8942,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "ac69c9d57678",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Accident în Râmnicu Vâlcea cu o persoană rănită, un eveniment separat de Bujoreni. Fapt divers, util local, fără grabă."
+  }
  },
  {
   "id": "f15f7a6ee3f2",
@@ -8952,7 +8964,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f15f7a6ee3f2",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același accident de la Bujoreni, pentru care e ales linkul cu bilanțul final (Eveniment Vâlcean)."
+  }
  },
  {
   "id": "da249fdff0ba",
@@ -8964,7 +8986,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "da249fdff0ba",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același accident de la Bujoreni, pentru care e ales linkul cu bilanțul final (Eveniment Vâlcean)."
+  }
  },
  {
   "id": "4f50e45428c9",
@@ -8976,7 +9008,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "4f50e45428c9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Accident pe DN 7 la Bujoreni cu un mort, trafic blocat spre Sibiu. Eveniment nou, de interes imediat, fără alt titlu publicat."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "a73cb98bc622",
@@ -8988,7 +9033,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a73cb98bc622",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: același accident de la Bujoreni, pentru care e ales linkul cu bilanțul final (Eveniment Vâlcean)."
+  }
  },
  {
   "id": "33e5e5b9bbce",
@@ -9000,7 +9055,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T01:03:26+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "33e5e5b9bbce",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Articol general despre reabilitarea energetică, fără fapt nou concret și fără termen sau sumă din document. Nu e știre."
+  }
  },
  {
   "id": "3fcfc534bcf9",
@@ -9012,6 +9077,21 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T05:53:16+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "3fcfc534bcf9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de trafic pentru camioane pe DN 7 și Valea Oltului până pe 7 ianuarie. Informație utilă pentru șoferi, cu termen."
+  },
+  "surse_de_baza": [
+   "https://www.cnadnr.ro/ro/comunicare/comunicate-de-presa/interes-general/restric%C8%9Bii-de-circula%C8%9Bie-75-tone-%C3%AEn-perioada-8"
+  ],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
