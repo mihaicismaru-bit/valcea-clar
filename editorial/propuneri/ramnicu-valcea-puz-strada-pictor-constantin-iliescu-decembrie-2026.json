@@ -1,0 +1,62 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-puz-strada-pictor-constantin-iliescu-decembrie-2026",
+  "section": "IMOBILIARE",
+  "imobiliare": true,
+  "headline": "Râmnicu Vâlcea: PUZ aprobat pentru un teren de pe strada Pictor Constantin Iliescu",
+  "dek": "Consiliul Local a aprobat pe 22 decembrie 2026 planul urbanistic zonal pentru două parcele de pe strada Pictor Constantin Iliescu. Potrivit hotărârii, construcțiile și infrastructura aferentă se fac pe cheltuiala investitorului.",
+  "paragraphs": [
+   "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie 2026 planul urbanistic zonal (PUZ) și regulamentul local de urbanism pentru introducerea în intravilan a două imobile de pe strada Pictor Constantin Iliescu, fără număr. Terenul va fi reglementat cu funcțiunea de locuire.",
+   "Hotărârea a fost adoptată cu 23 de voturi „pentru”, niciun vot „împotrivă” și nicio abținere. Imobilele sunt identificate prin CF nr. 64058 și CF nr. 64057.",
+   "Hotărârea impune o condiție: construcțiile propuse, racordurile la utilitățile din zonă și infrastructura aferentă se fac pe cheltuiala investitorului. Potrivit hotărârii, în infrastructură intră drumurile de acces, zidurile de sprijin și consolidările terenului.",
+   "Documentația este valabilă trei ani de la data aprobării. Ea se păstrează la Direcția Urbanism, care răspunde de ducerea hotărârii la îndeplinire."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 495 din 22 decembrie 2026",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/FAB40A27A49D3880C2258EDD0039B34A/$FILE/hotarirea%20495%20-%2022%20decembrie%202026%20-%20aprobare%20PUZ%20si%20RLU%20Elaborare%20Plan%20Urbanistic%20Zonal%20pentru%20introducere%20in%20intravilan%20strada%20Pictor%20Constantinescu%20Iliescu.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie 2026 planul urbanistic zonal pentru două parcele de pe strada Pictor Constantin Iliescu, cu funcțiunea de locuire. Potrivit hotărârii, racordurile și drumurile de acces se fac pe cheltuiala investitorului.",
+  "instagram": "Consiliul Local Râmnicu Vâlcea a aprobat pe 22 decembrie 2026 un PUZ pentru două parcele de pe strada Pictor Constantin Iliescu. Terenul va fi reglementat cu funcțiunea de locuire. Potrivit hotărârii, construcțiile, racordurile la utilități și infrastructura aferentă se fac pe cheltuiala investitorului. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "fac324471e03",
+  "sursa": "primaria-rmv-hcl",
+  "sursa_url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/FAB40A27A49D3880C2258EDD0039B34A/$FILE/hotarirea%20495%20-%2022%20decembrie%202026%20-%20aprobare%20PUZ%20si%20RLU%20Elaborare%20Plan%20Urbanistic%20Zonal%20pentru%20introducere%20in%20intravilan%20strada%20Pictor%20Constantinescu%20Iliescu.htm",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Râmnicu Vâlcea: plan aprobat pentru locuințe pe un teren din strada Pictor Constantin Iliescu",
+     "problema": "Titlul spune „plan aprobat pentru locuințe”, dar hotărârea aprobă doar un PUZ pentru introducerea în intravilan și reglementarea terenului cu funcțiunea de locuire. Nu sunt aprobate locuințe și nu există autorizații sau lucrări. În plus, e o știre imobiliară fără niciunul dintre criteriile pentru fluxul principal (fără număr de locuințe, fără investiție de cel puțin 5 milioane de lei, fără bani publici). Rămâne doar la Imobiliare. Titlul ar trebui să spună exact stadiul: PUZ aprobat pentru reglementarea terenului cu funcțiunea de locuire.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Datele din text se potrivesc cu hotărârea: data, voturile, CF-urile, condiția cu cheltuielile investitorului, valabilitatea de trei ani și Direcția Urbanism. Titlul nu precizează stadiul exact și face impresia că s-au aprobat locuințe, nu doar un PUZ. Subiectul este imobiliar și nu îndeplinește criteriile pentru fluxul principal, deci trebuie verificat de redactor."
+  },
+  "probleme_prima_ciorna": 4,
+  "titlu": {
+   "initial": "Râmnicu Vâlcea: plan aprobat pentru locuințe pe un teren din strada Pictor Constantin Iliescu",
+   "propus": "Râmnicu Vâlcea: plan aprobat pentru locuințe pe strada Pictor Constantin Iliescu",
+   "problema": "Titlul are 93 de caractere, peste limita de 90.",
+   "schimbat": true
+  },
+  "scris": "2026-12-30T20:25:33+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "niciuna",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
