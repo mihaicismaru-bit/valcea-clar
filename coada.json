@@ -9064,7 +9064,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T20:32:57+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "e44251deda3d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Retragere de produse pentru copii din magazine Carrefour și SUPECO, care pot conține fragmente metalice. Util și urgent, dar sursa este T2; de verificat la ANPC sau în comunicatul retailerului înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "24c32195a07a",
@@ -9076,7 +9089,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2026-12-31T20:32:57+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "24c32195a07a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de felicitare al publicației, fără informație utilă pentru cititori."
+  }
  },
  {
   "id": "ig-42d19e7d5f",
@@ -9089,12 +9112,69 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2026-12-31T20:33:29+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-42d19e7d5f.jpg",
    "credit": "SCM Râmnicu Vâlcea",
    "sursa": "https://www.instagram.com/p/Dhn0oOsF7TW/",
    "legenda": "Imagine publicată de SCM Râmnicu Vâlcea (handbal) pe Instagram."
+  },
+  "triere": {
+   "id": "ig-42d19e7d5f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Mesaj de final de an al clubului, fără schimbare sau informație utilă."
   }
+ },
+ {
+  "id": "698d646d5daf",
+  "sursa": "cautare",
+  "sursa_nume": "turnulsfatului.ro",
+  "url": "https://www.turnulsfatului.ro/2026/12/31/restrictii-camioane-dn7-pitesti-vestem-anul-nou-boboteaza/",
+  "text": "Restricții pentru camioane pe DN7, de Revelion și de Bobotează - Știri Sibiu",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T20:40:34+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "698d646d5daf",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "duplicat: același anunț despre restricțiile pentru camioane pe DN7 ca linkul id 7b7f3bbed83d, din sursă T2 de la Sibiu."
+  }
+ },
+ {
+  "id": "7b7f3bbed83d",
+  "sursa": "cautare",
+  "sursa_nume": "mediaflux.ro",
+  "url": "https://mediaflux.ro/restrictii-de-circulatie-pe-dn-7-pe-traseul-pitesti-ramnicu-valcea-vestem-pentru-vehiculele-rutiere-de-peste-75-tone-transmite-cnair/",
+  "text": "Restricții de circulație pe DN 7 pe traseul Pitești - Râmnicu Vâlcea - Veștem pentru vehiculele rutiere de peste 7,5 tone, transmite CNAIR",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2026-12-31T20:40:34+00:00",
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "7b7f3bbed83d",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pe DN 7 Pitești–Râmnicu Vâlcea–Veștem pentru vehicule peste 7,5 tone, de Revelion și Bobotează. Informație de trafic utilă, transmisă de CNAIR; de confirmat în comunicatul CNAIR înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
