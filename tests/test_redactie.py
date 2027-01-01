@@ -232,7 +232,7 @@ class RedactieTests(unittest.TestCase):
 
     def test_subiect_deja_publicat_e_respins_ca_dublura(self):
         client = ClientFals(self._triere, ARTICOL, VERIFICARE)
-        with patch.object(redactie, 'iduri_ocupate', return_value={'horezu-apa-oprita-luni-2026'}):
+        with patch.object(redactie, 'iduri_ocupate', return_value={f'horezu-apa-oprita-luni-{redactie.acum_utc().year}'}):
             redactie.ruleaza(self.stare, fara_pr=True, client=client)
         coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
         self.assertEqual(coada['a1']['stare'], 'respins')
