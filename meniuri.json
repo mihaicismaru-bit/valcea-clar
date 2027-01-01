@@ -1,83 +1,28 @@
 {
- "actualizat": "2026-12-31T22:34+02:00",
+ "actualizat": "2027-01-01T03:57+02:00",
  "postari": [
   {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-31T21:11+02:00",
+   "local": "restaurant-zan-hotel-voineasa",
+   "nume": "Restaurant Zan Hotel",
+   "localitate": "Voineasa",
+   "la": "2027-01-01T01:56+02:00",
    "meniu": false,
    "pret": "",
-   "text": "🥂 Un toast pentru toate momentele frumoase pe care le-am trăit împreună și pentru cele care ne așteaptă! Vă mulțumim că ați făcut parte din povestea La Trattoria și în…",
-   "url": "https://www.instagram.com/p/Dhn8vuclJax/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "zadis-pizza-pasta-ramnicu-valcea",
-   "nume": "Zadis Pizza & Pasta",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-31T19:24+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Vă mulțumim din suflet că ne-ați ales și ne-ați fost alături în 2026! ❤️ Vă dorim un An Nou plin de sănătate, bucurii și împliniri! Ne revedem cu drag în 2027, începând…",
-   "url": "https://www.instagram.com/p/DhnwduWtVSY/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "la-trattoria-ramnicu-valcea",
-   "nume": "La Trattoria",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-31T16:06+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Citește asta și lasă postarea salvată pe ecranul tău ca promisiune pentru 2027. ✨ Fie ca anul care vine să fie mai strălucitor, mai efervescent, plin de seri memorabile…",
-   "url": "https://www.instagram.com/p/DhnZzBiKKJ1/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "gallo-nero-ramnicu-valcea",
-   "nume": "Gallo Nero",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-31T14:32+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Vă mulțumim pentru toate serile frumoase petrecute împreună la Gallo Nero în 2026. La mulți ani și ne revedem cu drag în 2027! ✨ 31 decembrie — Închidem la ora 18 1…",
-   "url": "https://www.instagram.com/p/DhnO83jqOF4/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-queen-ramnicu-valcea",
-   "nume": "Restaurant Queen",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-31T12:12+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Sărbători fericite și un An Nou plin de bucurie! 🥂",
-   "url": "https://www.instagram.com/p/Dhm_DcWR31J/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-queen-ramnicu-valcea",
-   "nume": "Restaurant Queen",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2026-12-31T12:02+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "La multi ani! Va asteptam sa începem noul an cu muzica si prieteni aproape !",
-   "url": "https://www.instagram.com/reel/Dhm9x_kxcQx/",
+   "text": "La mulți ani! Vă dorim un An Nou frumos, cu sănătate, bucurii, împlinirea tuturor dorințelor și călătorii în care să descoperiți locuri minunate! Cu drag, Zan Hotel…",
+   "url": "https://www.instagram.com/reel/DhodP-ggKPG/",
    "sursa": "Instagram"
   }
  ],
  "confirmari": {
-  "bean-belt-bistro-ramnicu-valcea": "2026-12-31",
-  "gallo-nero-ramnicu-valcea": "2026-12-31",
-  "hanul-haiducilor-ramnicu-valcea": "2026-12-31",
-  "old-city-garden-ramnicu-valcea": "2026-12-31",
-  "restaurant-belvedere-ramnicu-valcea": "2026-12-31",
-  "restaurant-bulevard-ramnicu-valcea": "2026-12-31",
-  "restaurant-flamingo-ramnicu-valcea": "2026-12-31",
-  "restaurant-mezza-luna-ramnicu-valcea": "2026-12-31",
-  "restaurant-queen-ramnicu-valcea": "2026-12-31"
+  "bean-belt-bistro-ramnicu-valcea": "2027-01-01",
+  "gallo-nero-ramnicu-valcea": "2027-01-01",
+  "hanul-haiducilor-ramnicu-valcea": "2027-01-01",
+  "old-city-garden-ramnicu-valcea": "2027-01-01",
+  "restaurant-belvedere-ramnicu-valcea": "2027-01-01",
+  "restaurant-bulevard-ramnicu-valcea": "2027-01-01",
+  "restaurant-flamingo-ramnicu-valcea": "2027-01-01",
+  "restaurant-mezza-luna-ramnicu-valcea": "2027-01-01",
+  "restaurant-queen-ramnicu-valcea": "2027-01-01"
  },
  "publicari": {}
 }
