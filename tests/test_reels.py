@@ -176,10 +176,24 @@ class TestReels(unittest.TestCase):
 
     def test_legenda_tiktok(self):
         art = {**articol('a'), 'instagram': 'Text. Lista completă: link în bio. #a #b #c #d #e #f'}
-        self.assertEqual(reels.legenda_tiktok(art, 'Foto: X'), 'Text. Lista completă: valceaclar.ro.\n\nFoto: X.\n\n#a #b #c #d #e')
+        self.assertEqual(reels.legenda_tiktok(art, 'Foto: X'), f'Text. Lista completă: valceaclar.ro.\n\n{social.NOTA_AI}\n\nFoto: X.\n\n#a #b #c #d #e')
         for text in ('Text. #a', 'Text. Link în bio. #a'):
             art['instagram'] = text
-            self.assertEqual(reels.legenda_tiktok(art, ''), 'Text.\n\nArticolul complet: valceaclar.ro\n\n#a')
+            self.assertEqual(reels.legenda_tiktok(art, ''), f'Text.\n\nArticolul complet: valceaclar.ro\n\n{social.NOTA_AI}\n\n#a')
+
+    def test_eticheta_tiktok(self):
+        art = articol('a')
+        with mock.patch.object(reels, 'PREGATITE', self.stare):
+            self.assertFalse(reels.eticheta_tiktok({**art, 'instagram': 'Știre despre AI.'}))  # fotografie reală
+            (self.stare / 'a.mp4').write_bytes(b'mp4')
+            self.assertTrue(reels.eticheta_tiktok(art))  # videoclip pregătit care nu spune ce este
+            self.assertFalse(reels.eticheta_tiktok({**art, 'video_ai': False}))
+
+    def test_nota_ai_doar_la_stiri(self):
+        art = {**articol('a'), 'reel': 'Reel.', 'instagram': 'Insta.'}
+        for legenda in (reels.legenda_facebook, reels.legenda_instagram, reels.legenda_tiktok):
+            self.assertIn(social.NOTA_AI, legenda(art, ''))
+            self.assertNotIn(social.NOTA_AI, legenda({**art, 'url': ''}, ''))
 
     def test_publica_pe_ambele_retele(self):
         self.cfg.write_text('{"activ": true}', encoding='utf-8')
@@ -271,7 +285,7 @@ class TestReels(unittest.TestCase):
     def test_legende_cu_credit_fara_link_in_text_fb(self):
         art = articol('a')
         self.assertEqual(reels.legenda_facebook(art, 'Foto: ISU Vâlcea'),
-                         f'Text Facebook\n\nFoto: ISU Vâlcea.\n\n{social.CHEMARE_FB}')
+                         f'Text Facebook\n\n{social.NOTA_AI}\n\nFoto: ISU Vâlcea.\n\n{social.CHEMARE_FB}')
         self.assertIn('@valceaclar', reels.legenda_instagram(art, ''))
         self.assertIn('link în bio', reels.legenda_instagram(art, ''))
 
@@ -281,7 +295,7 @@ class TestReels(unittest.TestCase):
             (self.stare / 'urare.mp4').write_bytes(b'video')
             cale, meta = reels.fa_video(art, self.stare / 'v')
         self.assertEqual(cale.read_bytes(), b'video')
-        self.assertEqual(reels.legenda_facebook(art, meta['credit']), 'Crăciun fericit!\n\nFoto: Vâlcea Clar.')
+        self.assertEqual(reels.legenda_facebook(art, meta['credit']), f'Crăciun fericit!\n\n{social.NOTA_AI}\n\nFoto: Vâlcea Clar.')
         self.assertNotIn(reels.PREFIX_SERIE, reels.legenda_instagram(art, ''))
 
     def test_rezumat_oprit_si_devreme(self):

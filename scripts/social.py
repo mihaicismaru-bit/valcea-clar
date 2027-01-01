@@ -42,6 +42,8 @@ USER_AGENT = 'ValceaClarBot/1.0 (+https://valceaclar.ro/despre/)'
 MAX_PE_RULARE = 3
 MAX_VECHIME_ORE = 72
 MAX_INCERCARI = 3
+# Nota stă la începutul textului, nu la sfârșit: AI Act, art. 50 alin. 4, aplicat din 2 august 2026.
+NOTA_AI = 'Text redactat cu AI, pe baza surselor din articol.'
 CHEMARE_FB = 'Urmărește pagina Vâlcea Clar pentru știrile din Vâlcea, pe scurt.'
 CHEMARE_FB_SECTIUNE = {
     'LOCURI DE MUNCĂ': 'Urmărește pagina Vâlcea Clar pentru anunțurile de angajare și știrile din județ.',
@@ -127,12 +129,12 @@ def chemare_facebook(art: dict) -> str:
 
 
 def text_facebook(art: dict) -> str:
-    """Textul complet al postării: introducerea, articolul, creditul și chemarea; fără link în text."""
+    """Textul complet al postării: introducerea, nota AI, articolul, creditul și chemarea; fără link în text."""
     intro = art['facebook'].strip()
     corp = [p.strip() for p in art.get('paragraphs') or [] if p.strip()] or [art.get('dek', '')]
     if _repeta(corp[0], intro):
         corp = corp[1:]
-    return '\n\n'.join([intro, *corp]).strip() + _credit(art) + f'\n\n{chemare_facebook(art)}'
+    return '\n\n'.join([intro, NOTA_AI, *corp]).strip() + _credit(art) + f'\n\n{chemare_facebook(art)}'
 
 
 def comentariu_facebook(art: dict) -> str:

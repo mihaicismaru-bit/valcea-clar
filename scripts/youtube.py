@@ -258,7 +258,7 @@ def text_rezumat(scurte: list[dict], arts: list[dict], credite: list[str], zi: d
     adrese = {a['id']: a['url'] for a in arts}
     randuri = '\n\n'.join(f'{i}. ' + (f'{s["loc"]}: ' if s.get('loc') else '') + f'{s["titlu"]}\n{adrese[s["id"]]}'
                           for i, s in enumerate(scurte, 1))
-    desc = f'Știrile zilei din județul Vâlcea, {data}.\n\n{randuri}\n\nArticolele complete și sursele lor: https://valceaclar.ro/'
+    desc = f'Știrile zilei din județul Vâlcea, {data}. {social.NOTA_AI.replace("din articol", "din articole")}\n\n{randuri}\n\nArticolele complete și sursele lor: https://valceaclar.ro/'
     if credite:
         desc += '\n\n' + '\n'.join(credite)
     return titlu, f'{desc}\n\n#valcea #ramnicuvalcea #stiri'

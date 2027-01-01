@@ -8,8 +8,8 @@ citeste: scrie comentarii.json, cu comentariile altora la care pagina nu a răsp
 rulării e public, deci pe ecran apar doar numere; workflow-ul tipărește fișierul criptat.
 
 raspunde: RASPUNSURI = [{"retea": "facebook" | "instagram", "id": "<id comentariu>", "text": "..."}].
-Trimite doar texte aprobate de redactor. Sare peste comentariile la care am răspuns deja, face pauză
-între răspunsuri și se oprește la prima eroare, ca să nu pară spam. Respectă sync/pauza.
+Răspunsul primește semnătura AI, în afară de cel văzut și aprobat de redactor, care are "aprobat": true.
+Sare peste comentariile la care am răspuns deja, face pauză între răspunsuri și se oprește la prima eroare, ca să nu pară spam. Respectă sync/pauza.
 """
 from __future__ import annotations
 
@@ -28,6 +28,7 @@ from raport import moment  # noqa: E402
 MAX_RASPUNSURI = 15
 PAUZA_SECUNDE = 20
 MAX_TEXT = 1000
+SEMNATURA_AI = '🤖 Răspuns scris cu AI pentru redacția Vâlcea Clar.'  # AI Act, art. 50 alin. 1
 CAMPURI_FB = 'id,message,created_time,permalink_url,from,parent{id}'
 CAMPURI_IG = 'id,text,timestamp,username'
 
@@ -123,10 +124,10 @@ def valideaza(brut: str) -> list[dict]:
     if not isinstance(lista, list) or not 1 <= len(lista) <= MAX_RASPUNSURI:
         raise SystemExit(f'RASPUNSURI trebuie să aibă între 1 și {MAX_RASPUNSURI} răspunsuri.')
     for r in lista:
-        if (not isinstance(r, dict) or set(r) != {'retea', 'id', 'text'} or r['retea'] not in ('facebook', 'instagram')
+        if (not isinstance(r, dict) or set(r) - {'aprobat'} != {'retea', 'id', 'text'} or r['retea'] not in ('facebook', 'instagram')
                 or not isinstance(r['id'], str) or not r['id'].replace('_', '').isdigit()
                 or not isinstance(r['text'], str) or not 1 <= len(r['text'].strip()) <= MAX_TEXT):
-            raise SystemExit('Fiecare răspuns are doar retea, id (cifre) și text (cel mult 1000 de caractere).')
+            raise SystemExit('Fiecare răspuns are retea, id (cifre), text (cel mult 1000 de caractere) și, opțional, aprobat.')
     if len({r['id'] for r in lista}) != len(lista):
         raise SystemExit('Același comentariu apare de două ori.')
     return lista
@@ -153,7 +154,7 @@ def raspunde(lista: list[dict], token: str, graph=social.graph, dormi=time.sleep
             if trimise:
                 dormi(PAUZA_SECUNDE)
             cale = f'{r["id"]}/{"comments" if r["retea"] == "facebook" else "replies"}'
-            nou = graph('POST', cale, token, message=r['text'].strip())['id']
+            nou = graph('POST', cale, token, message=r['text'].strip() + ('' if r.get('aprobat') is True else f'\n\n{SEMNATURA_AI}'))['id']
         except (RuntimeError, OSError, KeyError) as err:
             print(f'{r["retea"]} {r["id"]}: EROARE ({err}). Mă opresc; verifică înainte de reluare.')
             return 1

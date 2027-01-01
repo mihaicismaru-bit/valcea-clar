@@ -195,6 +195,8 @@ def story_meta(article, compact=False):
         f'<span>Publicat {h(published)}</span>',
         f'<span>{minutes} min de citit</span>',
     ]
+    if str(article.get('published') or '')[:10] >= REDACTARE_AI_DIN:
+        parts.insert(1, f'<span><a href="{u("/despre/")}#inteligenta-artificiala">Text redactat cu AI</a></span>')
     if updated:
         parts.append(f'<span>Actualizat {h(updated)}</span>')
     return '<div class="story-meta">' + ''.join(parts) + '</div>'

@@ -219,18 +219,31 @@ def _rupload(url: str, token: str, video: bytes) -> dict:
         raise IncarcareRefuzata(f'Încărcarea video a eșuat: HTTP {err.code}') from None
 
 
+def _nota(art: dict) -> str:
+    """Nota AI, doar la știri: urările și glumele publicate direct (fără adresă) nu informează publicul."""
+    return f'\n\n{social.NOTA_AI}' if art.get('url') else ''
+
+
 def legenda_facebook(art: dict, credit: str) -> str:
     if art.get('reel'):
-        return art['reel'].strip() + (f'\n\n{credit}.' if credit else '')
+        return art['reel'].strip() + _nota(art) + (f'\n\n{credit}.' if credit else '')
     # Fără PREFIX_SERIE: Facebook arată doar primele cuvinte, iar eticheta seriei e deja pe video.
-    return art['facebook'].strip() + (f'\n\n{credit}.' if credit else '') + f'\n\n{social.chemare_facebook(art)}'
+    return art['facebook'].strip() + _nota(art) + (f'\n\n{credit}.' if credit else '') + f'\n\n{social.chemare_facebook(art)}'
 
 
 def legenda_instagram(art: dict, credit: str) -> str:
     if art.get('reel'):
-        return art['instagram'].strip() + (f'\n\n{credit}.' if credit else '')
-    return (f'{PREFIX_SERIE}{art["instagram"].strip()}' + (f'\n\n{credit}.' if credit else '')
+        return art['instagram'].strip() + _nota(art) + (f'\n\n{credit}.' if credit else '')
+    return (f'{PREFIX_SERIE}{art["instagram"].strip()}{_nota(art)}' + (f'\n\n{credit}.' if credit else '')
             + f'\n\nArticolul complet pe valceaclar.ro (link în bio). {CHEMARE_IG}')
+
+
+def eticheta_tiktok(art: dict) -> bool:
+    """TikTok cere eticheta AI și pe desenele animate făcute integral cu AI, dar o interzice pe imagini reale.
+
+    Un videoclip pregătit spune singur ce este, prin "video_ai"; dacă nu spune, primește eticheta.
+    Celelalte sunt fotografii reale sau grafice desenate din cifre."""
+    return bool(art.get('video_ai', (PREGATITE / f'{art["id"]}.mp4').is_file()))
 
 
 def legenda_tiktok(art: dict, credit: str) -> str:
@@ -242,7 +255,7 @@ def legenda_tiktok(art: dict, credit: str) -> str:
     text = re.sub(r'\s*#\w+', '', text).strip()
     if 'valceaclar.ro' not in text:
         text += '\n\nArticolul complet: valceaclar.ro'
-    return '\n\n'.join(p for p in (text, f'{credit}.' if credit else '', ' '.join(etichete[:5])) if p)
+    return '\n\n'.join(p for p in (text, _nota(art).strip(), f'{credit}.' if credit else '', ' '.join(etichete[:5])) if p)
 
 
 def reel_facebook(pagina_id: str, token: str, video: bytes, art: dict, credit: str, dormi=time.sleep) -> str:
@@ -460,7 +473,7 @@ def posteaza(stare: Path, token: str, iesire: Path, fortat: str = '') -> int:
         if cfg.get('tiktok'):  # separat de Meta: o eroare dintr-o parte nu o oprește pe cealaltă
             text = legenda_tiktok(art, credit)
             buffer.publica(os.environ.get('BUFFER_API_KEY', ''), facut[0], text, e, lambda: cale_ev.write_text(
-                json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'), ai=bool(re.search(r'\bAI\b', text)))
+                json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'), ai=eticheta_tiktok(art))
         break  # un singur Reel pe rulare
     cale_ev.write_text(json.dumps(evidenta, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return 0
