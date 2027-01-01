@@ -8916,7 +8916,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a5f6acb38794",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Schimbare națională de la 1 ianuarie 2027, nu specifică Vâlcea; sursă T2, fără document oficial. Se așteaptă sursa oficială."
+  }
  },
  {
   "id": "fe99f994f667",
@@ -8928,7 +8938,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "fe99f994f667",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Casă cuprinsă de flăcări în noaptea dintre ani, într-o comună vâlceană; fără victime menționate. Nu apare printre titlurile publicate, dar e un incendiu local de interes limitat."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "f1d7e60e8684",
@@ -8940,7 +8963,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "f1d7e60e8684",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Accident grav pe DN 67, la Copăcelu, cu mașină răsturnată pe carosabil. Nu e acoperit de titlurile publicate."
+  }
  },
  {
   "id": "4a4a733c8372",
@@ -8952,7 +8985,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4a4a733c8372",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Creșterea prețului motorinei este doar o posibilitate (\"s-ar putea\"), pe plan național; nu e fapt confirmat din document oficial."
+  }
  },
  {
   "id": "92e1c94ad3de",
@@ -8964,7 +9007,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "92e1c94ad3de",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă/etichetă a sitului, nu o știre."
+  }
  },
  {
   "id": "392feaf94608",
@@ -8976,7 +9029,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "392feaf94608",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Reguli de vizită de maximum 10 minute la spitalul din Vâlcea, util pentru pacienți și aparținători. Nu e acoperit de titlurile publicate."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "e44398331def",
@@ -8988,7 +9054,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e44398331def",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deja acoperit: probabil același incendiu din noaptea dintre ani acoperit de fe99f994f667."
+  }
  },
  {
   "id": "ccfaf5fb0fc9",
@@ -9000,7 +9076,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ccfaf5fb0fc9",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Deja acoperit: probabil același accident de pe DN 67, la Copăcelu, acoperit de f1d7e60e8684."
+  }
  },
  {
   "id": "03530e9cecee",
@@ -9012,7 +9098,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "03530e9cecee",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă lunară a sitului, nu o știre."
+  }
  },
  {
   "id": "534de3aafdc7",
@@ -9024,6 +9120,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T09:53:28+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "534de3aafdc7",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la o casă de 80 m² la Lădești, fără victime menționate. Nu e acoperit de titlurile publicate, deși are legătură cu incendiul din noaptea dintre ani."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
