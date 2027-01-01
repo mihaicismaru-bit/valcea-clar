@@ -123,6 +123,7 @@ Hotărârile și lucrările administrației se distribuie mult, deci contează c
 - Sursa principală pentru sport este **CS Vâlcea 1924 („Lupii Negri”)**, clubul multisport al orașului: pagina oficială de Facebook a clubului și paginile secțiilor (volei, fotbal feminin, judo), listate în `editorial/surse.json`. Pentru handbal, programul SCM Râmnicu Vâlcea.
 - Scriem din postarea clubului: rezultatul, adversarul, competiția, data și locul, cine a marcat sau a fost decisiv, dacă postarea o spune. Declarațiile sunt atribuite („spune antrenorul…, citat de club”).
 - Clubul pune pozele la dispoziție. Poza de meci se salvează în `editorial/foto/` și se trece în câmpul `foto` al articolului: `{"fisier": "editorial/foto/…jpg", "credit": "CS Vâlcea 1924", "sursa": "<linkul postării>", "legenda": "…"}`. Pe site și pe rețele apare cu creditul „Foto: CS Vâlcea 1924”.
+- **Banii cluburilor publice** (CS Vâlcea 1924 și Sport Club Municipal): știrea spune pe ce se duc banii și ce primește comunitatea: copii și juniori, sport de masă, prețul biletelor, acces gratuit. Comparația cu un oraș sau un club care face bine același lucru are și ea document oficial, iar cifrele compară lucruri de același fel. Dacă nu există un asemenea document, știrea rămâne fără comparație. Trece mereu pe la redactor.
 - Ton: corect și cald cu echipa orașului, dar fără „umilință”, „dezastru” sau superlative goale. Un rezultat slab se spune simplu.
 
 ## 7. Social media
