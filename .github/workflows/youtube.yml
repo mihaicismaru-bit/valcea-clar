@@ -1,0 +1,95 @@
+name: Redacție — YouTube
+
+# Canalul VÂLCEA CLAR: un clip din editorial/youtube.json pe zi (la prânz) și rezumatul zilei (seara).
+# Îl pornește reels.yml după fiecare rulare a redacției; orele de mai jos sunt plasa de siguranță, fiindcă
+# GitHub le întârzie. Rulările în plus nu publică nimic: evidența e în youtube.json pe redactie-stare.
+# „leaga” se rulează o singură dată: primul job scrie codul, al doilea așteaptă aprobarea lui.
+
+on:
+  schedule:
+    - cron: '35 8,10,17,18,20,22 * * *'
+  workflow_dispatch:
+    inputs:
+      etapa:
+        type: choice
+        options: [ruleaza, proba, verifica, leaga]
+        default: ruleaza
+
+concurrency:
+  group: valcea-clar-youtube
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cod:
+    if: inputs.etapa == 'leaga'
+    runs-on: ubuntu-latest
+    outputs:
+      cod: ${{ steps.cere.outputs.cod }}
+      interval: ${{ steps.cere.outputs.interval }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet 'pillow>=11'
+      - id: cere
+        run: python3 scripts/youtube.py cere-cod
+
+  youtube:
+    needs: cod
+    if: always() && (inputs.etapa != 'leaga' || needs.cod.result == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      ETAPA: ${{ inputs.etapa || 'ruleaza' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet 'pillow>=11'
+      - name: Deschide ramura de stare
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+          git -C stare config user.name 'valcea-clar-bot'
+          git -C stare config user.email 'valcea-clar-bot@users.noreply.github.com'
+      - name: Așteaptă aprobarea
+        if: inputs.etapa == 'leaga'
+        env:
+          COD: ${{ needs.cod.outputs.cod }}
+          INTERVAL: ${{ needs.cod.outputs.interval }}
+        run: python3 scripts/youtube.py asteapta-cod --stare stare
+      - name: Verifică accesul
+        if: inputs.etapa == 'leaga' || inputs.etapa == 'verifica'
+        run: python3 scripts/youtube.py verifica --stare stare
+      - name: E ceva de publicat?
+        id: acum
+        run: |
+          if [ "$ETAPA" = proba ]; then r=da; elif [ "$ETAPA" = ruleaza ]; then r=$(python3 scripts/youtube.py de-facut --stare stare); else r=nu; fi
+          echo "raspuns=$r" | tee -a "$GITHUB_OUTPUT"
+      - name: Pregătește uneltele
+        if: steps.acum.outputs.raspuns == 'da'
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-inter >/dev/null
+          pip install --quiet 'numpy>=2' anthropic
+      - name: Face și publică
+        if: steps.acum.outputs.raspuns == 'da'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/youtube.py "$ETAPA" --stare stare --iesire youtube
+      - name: Salvează evidența
+        if: always() && inputs.etapa != 'proba' && inputs.etapa != 'verifica'
+        run: |
+          if [ -d stare ]; then bash scripts/salveaza_stare.sh stare "youtube"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: youtube
+          path: youtube/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14
