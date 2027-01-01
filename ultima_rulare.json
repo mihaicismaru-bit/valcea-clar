@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-01T12:50:46+00:00",
+ "cand": "2027-01-01T13:53:23+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -152,7 +152,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 55,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -228,7 +228,7 @@
   {
    "sursa": "arhiepiscopia-ramnicului",
    "http": 200,
-   "linkuri": 6,
+   "linkuri": 5,
    "noi": 0,
    "eroare": ""
   },
@@ -341,7 +341,7 @@
    "sursa": "cronica-valcii",
    "http": 200,
    "linkuri": 131,
-   "noi": 8,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -362,7 +362,7 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 3,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -376,7 +376,7 @@
    "sursa": "vocea-valcii",
    "http": 200,
    "linkuri": 109,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
