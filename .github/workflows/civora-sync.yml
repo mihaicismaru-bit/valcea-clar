@@ -384,6 +384,11 @@ jobs:
         if: steps.state.outputs.deploy == 'true'
         run: python3 scripts/readback_media.py
 
+      - name: Anunță Bing și motoarele din IndexNow
+        if: steps.state.outputs.deploy == 'true'
+        continue-on-error: true
+        run: python3 scripts/indexnow.py
+
       - name: Persist canonical projection state
         shell: bash
         run: |

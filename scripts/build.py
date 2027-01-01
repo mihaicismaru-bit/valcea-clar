@@ -16,6 +16,7 @@ import ghid_restaurante
 import ghid_schi
 import grafice
 import imobiliare
+import indexnow
 import prospetime
 import scrie_ne
 from media_assets import materialize_media
@@ -520,7 +521,8 @@ def urmareste():
     """Invitația de a reveni: cei mai mulți cititori vin o dată, dintr-o postare."""
     return (
         '<aside class="urmareste"><div><strong>Știrile din Vâlcea, pe Facebook</strong>'
-        '<p>Urmărește pagina și vezi știrile noi când apar.</p></div>'
+        '<p>Urmărește pagina și vezi știrile noi când apar. Ne vrei mai des și în Căutarea Google? '
+        '<a href="https://www.google.com/preferences/favorites?q=valceaclar.ro" rel="noopener">Adaugă-ne la favorite</a>.</p></div>'
         f'<a class="buton" href="{RETELE[0][1]}" rel="noopener">Urmărește Vâlcea Clar</a></aside>'
     )
 
@@ -1102,7 +1104,12 @@ about = (
     '<p>Știrile sunt redactate cu ajutorul inteligenței artificiale. Folosim modelele Claude, făcute de compania Anthropic: '
     'Claude Haiku 5.5 caută și sortează informațiile, iar Claude Sonnet 5.5 scrie textul și îl compară apoi cu sursele.</p>'
     '<p>Și inteligența artificială poate greși. De aceea sursele sunt la finalul fiecărei știri, iar greșelile le poți semnala la '
-    '<a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a>.</p></section></div>'
+    '<a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a>.</p></section>'
+    '<section id="corecturi"><h2>Corecturi</h2><p>Când o greșeală se confirmă, corectăm articolul cât mai repede. '
+    'Trimite linkul și ce e greșit la <a href="mailto:redactie@valceaclar.ro?subject=Corectur%C4%83">redactie@valceaclar.ro</a>.</p></section>'
+    '<section id="contact"><h2>Contact</h2><p>VÂLCEA CLAR este o publicație locală online despre județul Vâlcea. Articolele sunt semnate de redacție.</p>'
+    '<p>Scrie-ne la <a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a>. Ne găsești și pe '
+    + ', '.join(f'<a href="{h(adresa)}" rel="noopener">{h(nume)}</a>' for nume, adresa in RETELE) + '.</p></section></div>'
 )
 write_route('despre', shell('Despre — VÂLCEA CLAR', about, canonical_path='/despre/'))
 
@@ -1155,6 +1162,9 @@ for slug in ['termeni', 'confidentialitate']:
     ),
     encoding='utf-8',
 )
+
+if not PREVIEW:
+    (OUT / f'{indexnow.CHEIE}.txt').write_text(indexnow.CHEIE, encoding='utf-8')
 
 latest_published = max((parse_dt(article.get('published')) for article in articles if parse_dt(article.get('published'))), default=None)
 latest_value = latest_published.isoformat(timespec='seconds') if latest_published else ''
