@@ -1223,6 +1223,19 @@ body.theme-editorial-2026{
 .art-suta strong{font-size:18px;white-space:nowrap}
 .art-suta small{grid-column:1/-1;padding-left:20px;text-align:left!important;font-weight:400!important;font-size:13px;color:var(--muted)}
 @media(min-width:680px){.suta{grid-template-columns:280px minmax(0,1fr)}}
+.art-etape>p span{margin-right:16px;color:var(--ink)}
+.art-etape p b,.art-etape small b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
+.art-etape [role=table]{gap:16px}
+.art-etape i{display:flex;gap:2px;height:22px;background:none}
+.art-etape i b{border-radius:3px}
+.art-etape small{grid-column:1/-1;text-align:left!important;font-weight:400!important;font-size:13px;color:var(--muted)}
+.art-etape small span{margin-right:14px}
+.asteapta.art-etape i>b{transform:none}
+.asteapta.art-etape i{clip-path:inset(0 100% 0 0)}
+.porneste.art-etape i>b{animation:none}
+.porneste.art-etape i{animation:dezvelire .8s calc(var(--n)*350ms) ease-out both}
+@keyframes dezvelire{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media print{.asteapta.art-etape i{clip-path:none}}
 .asteapta .monede i{opacity:0}
 .asteapta i>b{transform:scaleX(0)}
 .porneste i>b{transform-origin:left;animation:bara .9s calc(var(--n)*90ms) cubic-bezier(.2,.7,.2,1) both}

@@ -65,6 +65,26 @@ class TestDinOSuta(unittest.TestCase):
                 self.assertEqual(grafice.probleme_parti(a['grafic']), [], a['id'])
 
 
+class TestEtape(unittest.TestCase):
+    PRET = {'titlu': 'Prețul', 'unitate': 'lei', 'parti': ['Cumpărătorul', 'Primăria'], 'culori': [1, 0],
+            'etape': [['Ianuarie 2026', 100.5, [90.5, 10]], ['Iunie 2026', 201, [50.25, 150.75]]]}
+
+    def test_barele_au_aceeasi_scara_si_culorile_alese(self):
+        html = grafice.grafic_html(self.PRET)
+        self.assertIn(f'width:75.00%;background:{grafice.CULORI[0]}', html)
+        self.assertIn(f'width:45.02%;background:{grafice.CULORI[1]}', html)
+        self.assertIn('100,50 lei', html)
+
+    def test_o_etapa_gresita_opreste_build_ul(self):
+        with self.assertRaises(ValueError):
+            grafice.grafic_html({**self.PRET, 'etape': [['Ianuarie', 100, [90.5, 10]]]})
+
+    def test_caldura_se_arata_in_procente_nu_in_lei(self):
+        html = grafice.grafic_html({'titlu': 'T', 'unitate': 'MWh', 'total': 200, 'parti': [['Vândută', 150], ['Pierdută', 50]]})
+        self.assertIn('25,0%', html)
+        self.assertNotIn(' lei', html)
+
+
 class TestPropunereAutomata(unittest.TestCase):
     def test_graficul_trece_si_sta_dupa_paragraful_cu_sumele(self):
         g, motiv = grafice.din_propunere(impartire(), ['Intro 2026', 'Din total, 25.800.000 și 600.000.', 'Final'], SURSA, 'HCL')

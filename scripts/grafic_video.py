@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Videoclipul vertical „Din 100 de lei”: graficul din articol (scripts/grafice.py), animat, 1080x1920.
+"""Videoclipul vertical al graficului din articol (scripts/grafice.py), animat, 1080x1920.
 
-O sută de monede se întorc pe rând și iau culoarea celui care dă banii, iar cifra crește lângă ele. Întrebarea
-și monedele sunt pe ecran din primul cadru. Fără voce, fără comentariu, muzica și sunetul monedelor sunt din cod.
+„Din 100 de lei”: o sută de monede se întorc pe rând și iau culoarea celui care dă banii, iar cifra crește lângă ele. Întrebarea
+și monedele sunt pe ecran din primul cadru. Graficul pe etape: coloanele cresc pe rând, de la prima la ultima.
+Fără voce, fără comentariu, muzica și sunetul monedelor sunt din cod.
 
     python3 scripts/grafic_video.py <id-articol> <ieșire.mp4>
 """
@@ -34,7 +35,7 @@ def _rgb(hexa: str) -> tuple[int, int, int]:
     return tuple(int(hexa[i:i + 2], 16) for i in (1, 3, 5))
 
 
-def _moneda(bucati: list[tuple[tuple, float, float]]) -> Image.Image:
+def _moneda(bucati: list[tuple[tuple, float, float]], semn: str = '1') -> Image.Image:
     s = MONEDA * 4
     masca = Image.new('L', (s, s), 0)
     ImageDraw.Draw(masca).ellipse((0, 0, s - 1, s - 1), fill=255)
@@ -46,7 +47,7 @@ def _moneda(bucati: list[tuple[tuple, float, float]]) -> Image.Image:
     dl = ImageDraw.Draw(luciu)
     dl.ellipse((14, 14, s - 15, s - 15), outline=(255, 255, 255, 105), width=9)
     f = _font(INTER_BOLD, 108)
-    dl.text((s / 2, s / 2), '1', font=f, fill=(255, 255, 255, 175), anchor='mm')
+    dl.text((s / 2, s / 2), semn, font=f, fill=(255, 255, 255, 175), anchor='mm')
     img = fata.convert('RGBA')
     img.alpha_composite(luciu)
     img.putalpha(masca)
@@ -86,19 +87,136 @@ def _sunet(durata: float, clipe: list[float], seed: int, cale: Path) -> None:
         w.writeframes((np.clip(out, -1, 1) * 32767).astype('<i2').tobytes())
 
 
+def _ffmpeg(ffmpeg: str, wav: Path, iesire: Path) -> subprocess.Popen:
+    return subprocess.Popen(
+        [ffmpeg, '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
+         '-i', '-', '-i', str(wav), '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-preset', 'medium',
+         '-crf', '20', '-g', str(FPS * 2), '-c:a', 'aac', '-b:a', '128k', '-ar', str(RATA),
+         '-af', 'loudnorm=I=-18:TP=-2', '-shortest', '-movflags', '+faststart', str(iesire)], stdin=subprocess.PIPE)
+
+
+def _inchide(proc: subprocess.Popen, wav: Path) -> None:
+    proc.stdin.close()
+    cod = proc.wait()
+    wav.unlink(missing_ok=True)
+    if cod:
+        raise RuntimeError(f'ffmpeg a eșuat (cod {cod})')
+
+
+def _baza(art: dict, subtitlu: str) -> Image.Image:
+    """Fundalul: marca, titlul graficului și rândul de sub el."""
+    baza = Image.new('RGB', (W, H), HARTIE)
+    d = ImageDraw.Draw(baza)
+    antet = _antet(art.get('section') or 'BANI PUBLICI')
+    baza.paste(antet, (M, 190), antet)
+    for marime in range(64, 44, -4):
+        f = _font(SERIF_BOLD, marime)
+        linii = _rupe(d, art['grafic']['titlu'], f, LATIME, 3)
+        if len(linii) <= 2 and not linii[-1].endswith('…'):
+            break
+    for i, linie in enumerate(linii):
+        d.text((M, 300 + i * int(f.size * 1.22)), linie, font=f, fill=CERNEALA)
+    d.text((M, 462), subtitlu, font=_font(INTER, 32), fill=GRI)
+    return baza
+
+
+def _nota(d: ImageDraw.ImageDraw, g: dict, sus: int) -> None:
+    f = _font(INTER, 25)
+    for i, linie in enumerate(_rupe(d, g.get('nota') or '', f, LATIME, 3)):
+        d.text((M, sus + 31 * i), linie, font=f, fill=GRI)
+
+
+MAX_ETAPE, JOS_COLOANE, INALTIME_COLOANE = 4, 1290, 620
+CRESTE, PAUZA_ETAPA = .7, 1.5   # fiecare parte a coloanei crește atât, apoi coloana stă să fie citită
+
+
+def _randeaza_etape(art: dict, iesire: Path, ffmpeg: str) -> dict:
+    """Coloanele unui preț la mai multe date, împărțite pe plătitori. Prima e întreagă din primul cadru."""
+    g = art['grafic']
+    erori = grafice.probleme_etape(g)
+    if erori:
+        raise ValueError('; '.join(erori))
+    etape, paleta = g['etape'][-MAX_ETAPE:], [_rgb(c) for c in grafice.culori(g)]
+    maxim = max(t for _, t, _ in etape)
+    pas_etapa = CRESTE * len(g['parti']) + PAUZA_ETAPA
+    inceputuri = [-99.0] + [1.8 + k * pas_etapa for k in range(len(etape) - 1)]
+    total = inceputuri[-1] + pas_etapa + 1.8 + FINAL
+    baza = _baza(art, g.get('subtitlu') or f'în {g.get("unitate", "lei")}')
+    d = ImageDraw.Draw(baza)
+    pas = LATIME / len(etape)
+    lat = int(min(210, pas * .74))
+    f_et, f_an, f_tot, f_in = _font(INTER_SEMI, 34), _font(INTER, 30), _font(INTER_BOLD, 50), _font(INTER_SEMI, 36)
+    for k, (nume, _, _) in enumerate(etape):
+        x = M + pas * (k + .5)
+        cuv = nume.rsplit(' ', 1)
+        d.text((x, JOS_COLOANE + 14), cuv[0], font=f_et, fill=CERNEALA, anchor='ma')
+        if len(cuv) > 1:
+            d.text((x, JOS_COLOANE + 56), cuv[1], font=f_an, fill=GRI, anchor='ma')
+    d.rectangle((M, JOS_COLOANE, M + LATIME, JOS_COLOANE + 2), fill=GRI)
+    x = M
+    for nume, c in zip(g['parti'], paleta):
+        d.ellipse((x, 528, x + 24, 552), fill=c)
+        d.text((x + 34, 520), nume, font=f_et, fill=CERNEALA)
+        x += 34 + d.textlength(nume, font=f_et) + 44
+    _nota(d, g, JOS_COLOANE + 116)
+    final = _final().convert('RGB')
+    wav = iesire.with_suffix('.wav')
+    _sunet(total, [s + CRESTE * (i + k / 6) for s in inceputuri[1:] for i in range(len(g['parti'])) for k in range(6)],
+           sum(art['id'].encode()) or 1, wav)
+    proc = _ffmpeg(ffmpeg, wav, iesire)
+    cadru = baza
+    try:
+        for i in range(int(total * FPS)):
+            t = i / FPS
+            if t >= total - FINAL:
+                k = _usurare((t - (total - FINAL)) / .35)
+                proc.stdin.write((final if k >= 1 else Image.blend(cadru, final, k)).tobytes())
+                continue
+            cadru = baza.copy()
+            dc = ImageDraw.Draw(cadru)
+            for k, (_, suma, valori) in enumerate(etape):
+                if t < inceputuri[k]:
+                    continue
+                stanga, jos, facut = int(M + pas * (k + .5) - lat / 2), JOS_COLOANE - 2, 0.0
+                for j, v in enumerate(valori):
+                    faza = _usurare((t - inceputuri[k] - j * CRESTE) / CRESTE)
+                    inalt = round(v / maxim * INALTIME_COLOANE * faza)
+                    if inalt < 2:
+                        continue
+                    dc.rectangle((stanga, jos - inalt, stanga + lat, jos - 1), fill=paleta[j])
+                    text, mijloc = grafice.numar(v, 2), jos - inalt / 2
+                    if faza >= 1 and inalt >= 38:
+                        dc.text((stanga + lat / 2, mijloc), text, font=f_in if inalt >= 46 else _font(INTER_SEMI, 30),
+                                fill=(255, 255, 255), anchor='mm')
+                    elif faza >= 1:
+                        dc.text((stanga + lat + 6, mijloc), text, font=_font(INTER_SEMI, 24), fill=CERNEALA, anchor='lm')
+                    jos -= inalt + 3
+                    facut += v * faza
+                dc.text((stanga + lat / 2, jos - 12), grafice.numar(facut if t < inceputuri[k] + CRESTE * len(valori) else suma, 2),
+                        font=f_tot, fill=CERNEALA, anchor='ms')
+            proc.stdin.write(cadru.tobytes())
+    finally:
+        _inchide(proc, wav)
+    return {'durata': round(total, 1), 'etape': len(etape)}
+
+
 def randeaza(art: dict, iesire: Path, ffmpeg: str = 'ffmpeg') -> dict:
     g = art['grafic']
+    if g.get('etape'):
+        return _randeaza_etape(art, iesire, ffmpeg)
     erori = grafice.probleme_parti(g)
     if erori:
         raise ValueError('; '.join(erori))
     scene, gata = plan(g)
     total = gata + FINAL_GRAFIC + FINAL
-    valuta = 'euro' if 'euro' in g.get('unitate', 'lei') else 'lei'
-    culori = [_rgb(c) for c in grafice.CULORI]
+    suta, dupa_cifra = grafice.masura(g)
+    culori = [_rgb(c) for c in grafice.culori(g)]
+    moneda = {'lei': '1 leu', 'euro': '1 euro'}.get(suta)
 
+    semn = '1' if moneda else ''
     # monede: câte o față neutră și una colorată, plus momentul întoarcerii
-    neutra = _moneda([(NEUTRU, 0, 1)])
-    fete = [_moneda([(culori[i], a, b) for i, a, b in m]) for m in grafice.monede(g)]
+    neutra = _moneda([(NEUTRU, 0, 1)], semn)
+    fete = [_moneda([(culori[i], a, b) for i, a, b in m], semn) for m in grafice.monede(g)]
     intoarce = [0.0] * 100
     for s in scene:
         cate = s['ultima'] - s['prima'] + 1
@@ -106,22 +224,11 @@ def randeaza(art: dict, iesire: Path, ffmpeg: str = 'ffmpeg') -> dict:
             intoarce[s['prima'] + k] = s['de_la'] + (s['pana'] - s['de_la']) * k / cate
     loc = [(GRILA_X + k % 10 * PAS, GRILA_Y + k // 10 * PAS) for k in range(100)]
 
-    baza = Image.new('RGB', (W, H), HARTIE)
+    baza = _baza(art, f'Fiecare monedă = {moneda} din 100' if moneda else f'Fiecare cerc = 1 din 100 de {suta}')
     d = ImageDraw.Draw(baza)
-    antet = _antet(art.get('section') or 'BANI PUBLICI')
-    baza.paste(antet, (M, 190), antet)
-    for marime in range(64, 44, -4):
-        f = _font(SERIF_BOLD, marime)
-        linii = _rupe(d, g['titlu'], f, LATIME, 3)
-        if len(linii) <= 2 and not linii[-1].endswith('…'):
-            break
-    for i, linie in enumerate(linii):
-        d.text((M, 300 + i * int(f.size * 1.22)), linie, font=f, fill=CERNEALA)
-    d.text((M, 462), f'Fiecare monedă = 1 {"leu" if valuta == "lei" else "euro"} din 100', font=_font(INTER, 32), fill=GRI)
-    d.text((M, GRILA_Y + 10 * PAS + 5 * RAND + 20), f'Total: {grafice.suma_text(g["total"], g.get("unitate", "lei"))}',
+    d.text((M, GRILA_Y + 10 * PAS + 5 * RAND + 36), f'Total: {grafice.suma_text(g["total"], g.get("unitate", "lei"))}',
            font=_font(INTER_SEMI, 32), fill=GRI)
-    for linie_nr, linie in enumerate(_rupe(d, g.get('nota') or '', _font(INTER, 25), LATIME, 2)):
-        d.text((M, GRILA_Y + 10 * PAS + 5 * RAND + 68 + 31 * linie_nr), linie, font=_font(INTER, 25), fill=GRI)
+    _nota(d, g, GRILA_Y + 10 * PAS + 5 * RAND + 84)
 
     f_nume, f_suma, f_val = _font(INTER_SEMI, 33), _font(INTER, 28), _font(INTER_BOLD, 42)
     randuri = []
@@ -129,7 +236,7 @@ def randeaza(art: dict, iesire: Path, ffmpeg: str = 'ffmpeg') -> dict:
         r = Image.new('RGBA', (LATIME, 78), (0, 0, 0, 0))
         dr = ImageDraw.Draw(r)
         dr.ellipse((0, 10, 24, 34), fill=culori[i])
-        valoare = f'{grafice.la_suta_text(s["procent"])} {valuta}'
+        valoare = grafice.la_suta_text(s["procent"]) + dupa_cifra
         loc_nume = LATIME - 40 - dr.textlength(valoare, font=f_val) - 24
         fn = f_nume
         while dr.textlength(nume, font=fn) > loc_nume and fn.size > 22:
@@ -144,11 +251,7 @@ def randeaza(art: dict, iesire: Path, ffmpeg: str = 'ffmpeg') -> dict:
 
     wav = iesire.with_suffix('.wav')
     _sunet(total, [intoarce[k] + INTOARCERE / 2 for k in range(100)], sum(art['id'].encode()) or 1, wav)
-    cmd = [ffmpeg, '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-           '-i', '-', '-i', str(wav), '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-preset', 'medium',
-           '-crf', '20', '-g', str(FPS * 2), '-c:a', 'aac', '-b:a', '128k', '-ar', str(RATA),
-           '-af', 'loudnorm=I=-18:TP=-2', '-shortest', '-movflags', '+faststart', str(iesire)]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    proc = _ffmpeg(ffmpeg, wav, iesire)
     asezate = set()  # monedele deja întoarse rămân desenate în fundal
     for x, y in loc:
         baza.paste(neutra, (x, y), neutra)
@@ -190,22 +293,18 @@ def randeaza(art: dict, iesire: Path, ffmpeg: str = 'ffmpeg') -> dict:
             x = GRILA_X + 10 * PAS + 24
             if activ is None:
                 dc.text((x, GRILA_Y + 190), '100', font=f_mare, fill=CERNEALA)
-                dc.text((x + 4, GRILA_Y + 300), f'de {valuta}', font=f_sub, fill=GRI)
+                dc.text((x + 4, GRILA_Y + 300), f'de {suta.split()[0]}', font=f_sub, fill=GRI)
             elif t < gata + PAUZA:  # cifra crește odată cu monedele părții de acum
                 s = scene[activ]
                 v = s['procent'] * min(1, (t - s['de_la']) / (s['pana'] - s['de_la']))
                 text = grafice.la_suta_text(s['procent']) if t >= s['pana'] else grafice.numar(v, 1)
                 dc.rounded_rectangle((x + 4, GRILA_Y + 170, x + 74, GRILA_Y + 182), 6, fill=culori[activ])
                 dc.text((x, GRILA_Y + 190), text, font=f_mare, fill=CERNEALA)
-                dc.text((x + 4, GRILA_Y + 300), f'{valuta} din 100', font=f_sub, fill=GRI)
+                dc.text((x + 4, GRILA_Y + 300), f'{suta} din 100' if moneda else 'din 100', font=f_sub, fill=GRI)
             baza_final = cadru
             proc.stdin.write(cadru.tobytes())
     finally:
-        proc.stdin.close()
-        cod = proc.wait()
-        wav.unlink(missing_ok=True)
-    if cod:
-        raise RuntimeError(f'ffmpeg a eșuat (cod {cod})')
+        _inchide(proc, wav)
     return {'durata': round(total, 1), 'parti': len(scene)}
 
 
