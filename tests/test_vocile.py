@@ -3,7 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -105,6 +105,20 @@ class TestVocile(unittest.TestCase):
         ev = json.loads((self.stare / 'vocile.json').read_text(encoding='utf-8'))
         self.assertEqual(ev['x']['facebook'], 'fb1')
         self.assertEqual(ev['x']['instagram'], 'ig1')
+
+    def test_pe_facebook_cel_mult_un_clip_pe_saptamana(self):
+        self.clip()
+        acum = datetime(2027, 1, 5, 10, tzinfo=timezone.utc)
+        pagina = {'id': 'P', 'instagram_business_account': {'id': 'IG'}}
+        for zile, asteptat in ((5, 0), (8, 1)):
+            vechi = {'alt': {'facebook': 'f0', 'publicat': (acum - timedelta(days=zile)).isoformat()}}
+            (self.stare / 'vocile.json').write_text(json.dumps(vechi), encoding='utf-8')
+            with mock.patch.object(social, 'deschide_pagina', return_value=(pagina, 't')), \
+                    mock.patch.object(reels, 'publica_facebook', return_value='fb1') as fb, \
+                    mock.patch.object(reels, 'publica_instagram', return_value='ig1') as ig:
+                for _ in range(2):
+                    self.assertEqual(vocile.publica('x', self.stare, 't', acum), 0)
+            self.assertEqual((fb.call_count, ig.call_count), (asteptat, 1))
 
     def test_eticheta_ai_oficiala_doar_la_cerere(self):
         def trimise(ai):
