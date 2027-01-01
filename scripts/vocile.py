@@ -14,6 +14,9 @@ Opțional, "tiktok" (textul) trimite clipul și pe TikTok, prin Buffer, imediat 
 Opțional, "instagram_coautori": ["raeilinca"] face o singură postare comună cu contul
 personajului. Clipul nu se mai urcă separat acolo: Instagram recomandă doar unul din
 două clipuri identice. Invitația se acceptă din contul personajului.
+
+Pe Facebook apare cel mult un clip la ZILE_FACEBOOK zile: Meta cere eticheta „AI-generated Page” paginilor
+care arată regulat oameni AI, iar Vâlcea Clar e o pagină de știri. Celelalte clipuri merg pe Instagram și TikTok.
 """
 from __future__ import annotations
 
@@ -22,7 +25,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -34,6 +37,7 @@ VOCILE = social.ROOT / 'editorial' / 'vocile'
 # clipul e public în depozit: a doua cale spre Instagram, dacă încărcarea directă e refuzată
 ADRESA_VIDEO = 'https://raw.githubusercontent.com/mihaicismaru-bit/valcea-clar/main/editorial/vocile/'
 ETICHETA_AI = 'personaj ai'
+ZILE_FACEBOOK = 7
 # Lista de control, bifată la vizionarea clipului final. Fiecare punct a fost o greșeală reală.
 CONTROL = {
     'subtitrari': 'subtitrarea e a acestui clip și se potrivește cu ce se aude',
@@ -63,7 +67,13 @@ def citeste_clip(clip_id: str) -> tuple[dict, bytes]:
     return clip, (VOCILE / clip['video']).read_bytes()
 
 
-def publica(clip_id: str, stare: Path, token: str) -> int:
+def facebook_ocupat(evidenta: dict, acum: datetime) -> bool:
+    """A apărut deja un clip cu personaje pe Facebook în ultimele ZILE_FACEBOOK zile?"""
+    return any(e.get('facebook') and e.get('publicat')
+               and acum - datetime.fromisoformat(e['publicat']) < timedelta(days=ZILE_FACEBOOK) for e in evidenta.values())
+
+
+def publica(clip_id: str, stare: Path, token: str, acum: datetime | None = None) -> int:
     clip, video = citeste_clip(clip_id)
     cale_ev = stare / 'vocile.json'
     evidenta = social.citeste_json(cale_ev, {})
@@ -71,14 +81,17 @@ def publica(clip_id: str, stare: Path, token: str) -> int:
     for retea in ('facebook', 'instagram'):  # postat deja, dar pierdut din evidență
         if clip.get(f'{retea}_id') and not e.get(retea):
             e[retea] = clip[f'{retea}_id']
-    if e.get('facebook') and e.get('instagram'):
+    if (e.get('facebook') or e.get('fara_facebook')) and e.get('instagram'):
         print(f'{clip_id} e deja publicat.')
         return 0
     pagina, token = social.deschide_pagina(token)
     ig_id = (pagina.get('instagram_business_account') or {}).get('id')
     cod = 0
     try:
-        if not e.get('facebook'):
+        if not e.get('facebook') and (e.get('fara_facebook') or facebook_ocupat(evidenta, acum or datetime.now(timezone.utc))):
+            e['fara_facebook'] = True
+            print(f'{clip_id}: fără Facebook, a apărut deja un clip cu personaje în ultimele {ZILE_FACEBOOK} zile.')
+        elif not e.get('facebook'):
             e['facebook'] = reels.publica_facebook(pagina['id'], token, video, clip['facebook'], '', ai=True)
             print(f'Reel Facebook: {clip_id} ({e["facebook"]})')
         if ig_id and not e.get('instagram'):

@@ -48,7 +48,14 @@ class Comentarii(unittest.TestCase):
                 return {'id': '99'}
             return {'data': [{'from': {'id': '1'}}] if cale == '10/comments' else []}
         self.assertEqual(self.ruleaza(graph), 0)
-        self.assertEqual(trimise, [('20/replies', 'B')])
+        self.assertEqual(trimise, [('20/replies', f'B\n\n{comentarii.SEMNATURA_AI}')])
+
+    def test_raspunsul_aprobat_pleaca_fara_semnatura(self):
+        lista = comentarii.valideaza('[{"retea":"facebook","id":"10","text":"A","aprobat":true}]')
+        graph = mock.Mock(side_effect=lambda metoda, *a, **p: {'id': '9'} if metoda == 'POST' else {'data': []})
+        with mock.patch.object(comentarii.social, 'deschide_pagina', return_value=PAGINA), mock.patch('builtins.print'):
+            self.assertEqual(comentarii.raspunde(lista, 'T', graph), 0)
+        self.assertEqual(graph.call_args.kwargs['message'], 'A')
 
     def test_se_opreste_la_prima_eroare(self):
         trimise = []

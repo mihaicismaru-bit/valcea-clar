@@ -111,6 +111,7 @@ class TestSocial(unittest.TestCase):
         self.assertEqual(text.count('Drumul din Brezoi'), 1)
         self.assertIn('Se redeschide', text)
         self.assertTrue(text.endswith(social.CHEMARE_FB))
+        self.assertLess(text.index(social.NOTA_AI), text.index('Se redeschide'))  # înaintea articolului, nu la final
         art['paragraphs'][0] = 'Drumul din Brezoi se închide luni, 5 ianuarie, la ora 10.'  # o cifră în plus: rămâne
         self.assertIn('la ora 10', social.text_facebook(art))
 
