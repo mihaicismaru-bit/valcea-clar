@@ -8830,7 +8830,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "cb6cf5d48d6f",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Poveste despre un nou-născut, fără informație utilă pentru cititori; implică un minor identificabil."
+  }
  },
  {
   "id": "2b61cb9071be",
@@ -8842,7 +8852,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "2b61cb9071be",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Prognoza meteo pentru județ în weekend, util pentru planificare; sursă T2, de verificat pe ANM."
+  },
+  "surse_de_baza": [
+   "https://www.meteoromania.ro/anm/prognoza-orase-xml.php"
+  ],
+  "baza_citita": [
+   "https://www.meteoromania.ro/anm/prognoza-orase-xml.php"
+  ],
+  "motiv": "Sursa de bază este un fișier XML brut cu prognoze pentru mai multe orașe, fără nume de localități și fără date clare pentru Vâlcea sau Râmnicu Vâlcea. Valorile nu pot fi atribuite județului, iar cifrele din titlul căutat nu pot fi confirmate. Nu e o alertă oficială și nu se poate scrie o știre fără a adăuga informații care lipsesc din sursă."
  },
  {
   "id": "0ebddd309183",
@@ -8854,7 +8881,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "0ebddd309183",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Cereri restante pentru dispozitive medicale soluționate de CAS Vâlcea, relevant pentru pacienți; sursă T2, de verificat la CAS."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "99242c65bf8b",
@@ -8866,7 +8906,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "99242c65bf8b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Zece posturi la Căminul pentru Persoane Vârstnice cu termen de depunere a dosarelor; util pentru candidați, de verificat la instituție."
+  },
+  "surse_de_baza": [
+   "https://posturi.gov.ro/joburi/infirmiera-infirmiera-debutanta-si-asistent-medical/"
+  ],
+  "baza_citita": [
+   "https://posturi.gov.ro/joburi/infirmiera-infirmiera-debutanta-si-asistent-medical/"
+  ],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/409"
  },
  {
   "id": "36cc45bfbc0e",
@@ -8878,7 +8935,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "36cc45bfbc0e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Program de funcționare al patinoarului în weekend; util, dar fără grabă."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "bd91edb510c2",
@@ -8890,7 +8960,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "bd91edb510c2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Eveniment cultural local cu dată și loc; util pentru agendă, fără urgență."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "d6909c18a52a",
@@ -8902,7 +8985,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d6909c18a52a",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Reuniune de pregătire a echipei, fără miză publică; doar presă locală, fără sursă oficială a clubului."
+  }
  },
  {
   "id": "3efeacace987",
@@ -8914,7 +9007,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "3efeacace987",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de meci de baschet din presă locală (T2); fără postare oficială a clubului, doar semnal."
+  }
  },
  {
   "id": "c59362672383",
@@ -8926,7 +9029,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c59362672383",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de meci de handbal din presă locală (T2); fără sursă oficială, doar semnal."
+  }
  },
  {
   "id": "f2d2f58d6899",
@@ -8938,7 +9051,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f2d2f58d6899",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Eveniment folcloric de tip agendă, fără informație practică esențială; presă T2."
+  }
  },
  {
   "id": "074c8cc92725",
@@ -8950,7 +9073,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "074c8cc92725",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Profil al unui tânăr fotbalist, fără fapt nou de interes general; persoană privată numită."
+  }
  },
  {
   "id": "1d392414f9bc",
@@ -8962,7 +9095,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "1d392414f9bc",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Incendiu la o casă fără victime menționate, caz similar celor deja publicate; presă T2, fără sursă oficială."
+  }
  },
  {
   "id": "ddd2ddffecd3",
@@ -8974,7 +9117,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T12:50:46+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ddd2ddffecd3",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Geoportalul ANCPI repus în funcțiune, util proprietarilor din toată țara, inclusiv Vâlcea; sursă T2, de verificat la ANCPI."
+  }
  },
  {
   "id": "ig-c994595792",
@@ -8987,6 +9140,107 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2027-01-01T12:51:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ig-c994595792",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postare motivațională fără fapt nou; nu e știre."
+  }
+ },
+ {
+  "id": "113798c0306a",
+  "sursa": "cautare",
+  "sursa_nume": "wall-street.ro",
+  "url": "https://www.wall-street.ro/articol/lifestyle/revelion-2027-orasele-din-romania-care-organizeaza-concerte-gratuite.html",
+  "text": "Revelion 2027 în stradă. Orașele din România care organizează concerte gratuite, spectacole de drone, lasere și artificii",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T13:54:52+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "113798c0306a",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Listă de evenimente de Revelion din alte orașe ale țării, fără legătură cu județul Vâlcea; și acoperită local."
+  }
+ },
+ {
+  "id": "dee8ee4f5d37",
+  "sursa": "cautare",
+  "sursa_nume": "Știrile ProTV — Vâlcea",
+  "url": "https://stirileprotv.ro/stiri/sport/calendarul-principalelor-evenimente-sportive-din-2027-un-an-plin-de-competitii-de-neratat-pentru-pasionati.html",
+  "text": "Calendarul principalelor evenimente sportive din 2027. Un an plin de competiții de neratat pentru pasionați - Știrile ProTV",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T13:54:52+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "dee8ee4f5d37",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Calendar general al competițiilor sportive din 2027, fără legătură specifică cu județul Vâlcea; sursă T2 de presă națională."
+  }
+ },
+ {
+  "id": "736f56583745",
+  "sursa": "cautare",
+  "sursa_nume": "AGERPRES — economic, știri din Vâlcea",
+  "url": "https://agerpres.ro/documentare/2027/01/01/documentar-anul-2027-in-patriarhia-romana--1626819",
+  "text": "DOCUMENTAR: Anul 2027 în Patriarhia Română - AGERPRES",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T13:54:52+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "736f56583745",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Documentar despre Patriarhia Română în 2027, fără legătură cu județul Vâlcea; sursă T2."
+  }
+ },
+ {
+  "id": "a108f6a49660",
+  "sursa": "cautare",
+  "sursa_nume": "alba24.ro",
+  "url": "https://alba24.ro/restrictii-de-circulatie-pe-valea-oltului-de-revelion-boboteaza-si-sfantul-ioan-2027-programul-pe-zile-si-ore-1175239.html",
+  "text": "Restricții de circulație pe Valea Oltului, de Revelion, Bobotează și Sfântul Ioan 2027. Programul pe zile și ore - Alba24",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T13:54:52+00:00",
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "a108f6a49660",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pe Valea Oltului de Revelion, Bobotează și Sfântul Ioan 2027, utile pentru șoferi; sursa este T2, trebuie verificat programul la o sursă oficială (Poliție, CNAIR sau instituție locală) înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
