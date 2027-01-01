@@ -290,10 +290,12 @@ class SiteUXContract(unittest.TestCase):
             '/unde-iesim/restaurante/',
             '/unde-iesim/meniul-zilei/',
             '/unde-iesim/fitness/',
-            '/unde-iesim/fitness/preturi/',
             '/unde-iesim/fitness/apex-centrum/',
         ):
             self.assertIn('https://valceaclar.ro' + path, sitemap)
+        # comparația de prețuri dispare singură când prețurile nu mai sunt verificate la zi, odată cu trimiterea spre ea
+        preturi = '/unde-iesim/fitness/preturi/'
+        self.assertEqual('https://valceaclar.ro' + preturi in sitemap, f'href="{preturi}"' in self.read('unde-iesim/fitness/index.html'))
         css = self.read('assets/site.css')
         self.assertIn('LOCAL LIFE HUB — compact discovery UX', css)
         self.assertIn('.home-local-life-grid', css)
