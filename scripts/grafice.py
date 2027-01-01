@@ -10,6 +10,7 @@ Câmpul `grafic` al articolului are una dintre trei forme:
   {"titlu", "unitate": "lei", "parti": ["Plătește populația", "Subvenție"], "etape": [["Ianuarie 2026", 603.15,
    [553.15, 50]], …], "nota", "dupa": 2}
 
+Un articol cu mai multe grafice le ține pe celelalte în lista `grafice`, cu aceeași formă. Reelul folosește doar `grafic`.
 Părțile trebuie să dea exact totalul, altfel build-ul se oprește. `culori` (opțional) alege culoarea fiecărei părți
 după poziția din CULORI, ca același plătitor să aibă aceeași culoare în tot serialul: 0 = bugetul local. Graficul arată cifrele și nu le comentează.
 Fără JavaScript, la tipărire sau cu mișcarea redusă, graficul e afișat direct întreg.
@@ -191,11 +192,13 @@ def grafic_html(g: dict) -> str:
 
 
 def corp_articol(article: dict) -> str:
-    """Paragrafele și, dacă articolul are câmpul `grafic`, graficul după paragraful `dupa`."""
+    """Paragrafele, cu graficul din `grafic` și cele din lista `grafice`, fiecare după paragraful lui `dupa`."""
     bucati = [f'<p>{_h(p)}</p>' for p in article['paragraphs']]
-    g = article.get('grafic')
-    if g:
-        bucati.insert(g.get('dupa', len(bucati)), grafic_html(g))
+    grafice = [g for g in [article.get('grafic'), *(article.get('grafice') or [])] if g]
+    # De la ultimul spre primul, ca inserarea să nu mute locurile celorlalte; la același paragraf rămâne ordinea scrisă.
+    for g in sorted(reversed(grafice), key=lambda g: -g.get('dupa', len(bucati))):
+        bucati.insert(g.get('dupa', len(article['paragraphs'])), grafic_html(g))
+    if grafice:
         bucati.append(SCRIPT)
     return ''.join(bucati)
 
