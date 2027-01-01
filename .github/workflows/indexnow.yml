@@ -1,0 +1,18 @@
+name: IndexNow — toate paginile
+
+# Trimite o dată întregul sitemap către Bing și celelalte motoare din IndexNow.
+# Știrile noi sunt anunțate automat de civora-sync.yml, după fiecare publicare.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trimite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/indexnow.py --tot

@@ -134,6 +134,24 @@ def common_block(title: str, description: str, canonical: str, image_url: str | 
     return lines
 
 
+RETELE = [
+    "https://www.facebook.com/valceaclar",
+    "https://www.instagram.com/valceaclar/",
+    "https://www.tiktok.com/@valceaclar",
+]
+
+
+def publicatia() -> dict:
+    """Publicația, descrisă la fel pe prima pagină și în articole: Google News cere cine publică și cum o contactezi."""
+    return {
+        "@type": "NewsMediaOrganization",
+        "@id": SITE + "/#publicatia",
+        "name": "VÂLCEA CLAR",
+        "url": SITE + "/",
+        "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon.png", "width": 192, "height": 192},
+    }
+
+
 def enrich_home(path: Path, text: str) -> None:
     title = "VÂLCEA CLAR — Știri din Vâlcea"
     desc = "Știri locale verificate din Vâlcea. Fapte, documente și context, publicate continuu."
@@ -141,10 +159,13 @@ def enrich_home(path: Path, text: str) -> None:
     lines = common_block(title, desc, canonical)
     lines.insert(-1, json_ld({
         "@context": "https://schema.org",
-        "@type": "NewsMediaOrganization",
-        "name": "VÂLCEA CLAR",
-        "url": SITE + "/",
-        "email": "redactie@valceaclar.ro"
+        **publicatia(),
+        "email": "redactie@valceaclar.ro",
+        "contactPoint": {"@type": "ContactPoint", "contactType": "redacție", "email": "redactie@valceaclar.ro",
+                         "availableLanguage": "ro"},
+        "publishingPrinciples": SITE + "/despre/",
+        "correctionsPolicy": SITE + "/despre/#corecturi",
+        "sameAs": RETELE,
     }))
     lines.insert(-1, json_ld({
         "@context": "https://schema.org",
@@ -163,6 +184,7 @@ def enrich_article(path: Path, article: dict) -> None:
     title = str(article.get("headline") or "VÂLCEA CLAR")
     desc = str(article.get("dek") or "Știri locale verificate din Vâlcea.")
     published = str(article.get("published") or "")
+    modified = str(article.get("updated") or article.get("updated_at") or article.get("modified") or published)
     image_name = str(article.get("image") or "").strip()
     image_exists = bool(image_name and (OUT / "media" / image_name).is_file())
     image_url = f"{SITE}/media/{image_name}" if image_exists else None
@@ -176,11 +198,11 @@ def enrich_article(path: Path, article: dict) -> None:
         "headline": title,
         "description": desc,
         "datePublished": published,
-        "dateModified": published,
+        "dateModified": modified,
         "inLanguage": "ro-RO",
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
         "author": {"@type": "Organization", "name": "Redacția VÂLCEA CLAR", "url": SITE + "/despre/"},
-        "publisher": {"@type": "NewsMediaOrganization", "name": "VÂLCEA CLAR", "url": SITE + "/"},
+        "publisher": publicatia(),
     }
     if image_url:
         schema["image"] = [image_url]
@@ -212,7 +234,7 @@ def _empty_product_page(slug: str, title: str, description: str) -> str:
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} — VÂLCEA CLAR</title><meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}"><link rel="stylesheet" href="/assets/site.css">
-<meta name="robots" content="max-image-preview:large"></head>
+<meta name="robots" content="noindex,follow"></head>
 <body class="theme-editorial-2026"><a class="skip" href="#main">Sari la conținut</a>
 {header}
 <main id="main"><div class="page-head"><div class="eyebrow">Format editorial</div><h1 class="page-title">{esc(title)}</h1><p class="page-dek">{esc(description)}</p></div>
@@ -222,7 +244,7 @@ def _empty_product_page(slug: str, title: str, description: str) -> str:
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} — VÂLCEA CLAR</title><meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}"><link rel="stylesheet" href="/assets/site.css">
-<meta name="robots" content="max-image-preview:large"></head>
+<meta name="robots" content="noindex,follow"></head>
 <body class="theme-editorial-2026"><a class="skip" href="#main">Sari la conținut</a>
 <header class="site-header"><div class="mast"><div class="mast-meta">Vâlcea · publicație locală</div><a class="brand" href="/">VÂLCEA CLAR</a><div class="tag">Ce se întâmplă. Ce știm. Ce contează.</div></div>
 <nav class="nav nav-primary" aria-label="Navigație principală"><a href="/">Acasă</a><a href="/stiri/">Ultimele</a>{nav}<a class="nav-event-link" href="/unde-iesim/">UNDE IEȘIM</a><a href="/despre/">Despre</a></nav></header>
@@ -265,19 +287,7 @@ def ensure_durable_product_routes() -> int:
             if count:
                 page.write_text(new_text, encoding="utf-8")
 
-    sitemap = OUT / "sitemap.xml"
-    if sitemap.is_file():
-        xml = sitemap.read_text(encoding="utf-8")
-        additions = []
-        for slug in DURABLE_PRODUCT_ROUTES:
-            loc = f"{SITE}/{slug}/"
-            if f"<loc>{loc}</loc>" not in xml:
-                additions.append(f"<url><loc>{loc}</loc></url>")
-        if additions:
-            if "</urlset>" not in xml:
-                raise SystemExit("Metadata enrichment refused: malformed sitemap.xml")
-            xml = xml.replace("</urlset>", "".join(additions) + "</urlset>", 1)
-            sitemap.write_text(xml, encoding="utf-8")
+    # Paginile fără niciun articol rămân în navigație, dar nu intră în sitemap: Google le-ar număra drept pagini goale.
     return created
 
 
