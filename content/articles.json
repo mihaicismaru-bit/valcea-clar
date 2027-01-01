@@ -1,9 +1,49 @@
 {
-  "updated_local": "2027-01-01T13:09:24+02:00",
+  "updated_local": "2027-01-01T15:59:14+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
+      "section": "LOCURI DE MUNCĂ",
+      "headline": "Râmnicu Vâlcea: zece posturi la Căminul pentru Persoane Vârstnice, dosare până pe 12 ianuarie",
+      "dek": "Căminul scoate la concurs 7 posturi de infirmieră, 2 de infirmieră debutantă și unul de asistent medical. Dosarele se depun până pe 12 ianuarie 2027, ora 16:30.",
+      "paragraphs": [
+        "Căminul pentru Persoane Vârstnice Râmnicu Vâlcea scoate la concurs zece posturi vacante de personal contractual, pe perioadă nedeterminată, în Compartimentul Socio-Medical: 7 de infirmieră, 2 de infirmieră debutantă și unul de asistent medical (PL). Dosarele se depun până pe 12 ianuarie 2027, ora 16:30.",
+        "Dosarele se depun la sediul căminului, din strada Ostroveni nr. 97, la Compartimentul Financiar-Contabilitate, sau online, la adresa camindebatrani@primariavl.ro. Relații suplimentare se obțin la telefon 0350412053.",
+        "Pentru infirmieră se cer studii generale, certificat de absolvire a cursului de infirmier și minimum 6 luni vechime în muncă. La infirmiera debutantă nu se cere vechime. Pentru asistent medical se cer școală postliceală sanitară, specializarea asistent medical generalist, și minimum un an vechime în specialitate. Programul este de 8 ore pe zi, 40 de ore pe săptămână, în trei ture: 7:00–15:00, 15:00–23:00 și 23:00–7:00.",
+        "Proba scrisă are loc pe 20 ianuarie 2027, la ora 10:00, iar interviul pe 26 ianuarie, la 10:00. Selecția dosarelor se face pe 13 și 14 ianuarie, iar rezultatele finale se comunică pe 1 februarie 2027."
+      ],
+      "sources": [
+        {
+          "name": "Căminul pentru Persoane Vârstnice Râmnicu Vâlcea — anunțul de concurs, publicat pe Posturi.gov.ro",
+          "url": "https://posturi.gov.ro/joburi/infirmiera-infirmiera-debutanta-si-asistent-medical/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000177,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-01T15:59:14+02:00",
+      "image_caption": "Foto de context: Drapelul din centrul Râmnicu Vâlcea, 2018; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202018%20%2821%29.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202018%20%2821%29.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rm.Valcea_2018_%2821%29.jpg",
+      "image_credit": "Leontin l / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
       "section": "UTIL",
@@ -1067,9 +1107,9 @@
       "priority": 2000163,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-30T16:00:52+02:00",
       "image_caption": "Foto de context: Palatul Copiilor, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/palatul-copiilor-2026-12-30.jpg",
@@ -7570,6 +7610,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
     "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
     "valcea-buget-2027-milion-spital-pucioasa",
     "valcea-buget-2027-lista-lucrari-cu-nume",
@@ -7580,10 +7621,10 @@
     "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
     "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
     "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
-    "valcea-buget-2027-handicap-grav-asistenti-personali",
-    "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026"
+    "valcea-buget-2027-handicap-grav-asistenti-personali"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
     "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
     "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",
     "babeni-accident-dn64-pieton-decedat-decembrie-2026",
