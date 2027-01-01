@@ -8876,7 +8876,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f41bd810e168",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Același eveniment ca postarea oficială a clubului (ig-81fcc8a188); presa locală e doar semnal, iar sursa de bază e postarea clubului."
+  }
  },
  {
   "id": "128d6f573ab6",
@@ -8888,7 +8898,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "128d6f573ab6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Copil salvat în stare gravă la UPU-SMURD Vâlcea în noaptea de Revelion; util pentru cititori, dar cu minor și sănătate, deci trece pe la redactor. Sursă presă, nu oficială."
+  }
  },
  {
   "id": "9d0d2406ebc6",
@@ -8900,7 +8920,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "de_scris",
+  "triere": {
+   "id": "9d0d2406ebc6",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Campanie medicală anunțată pentru 2027 în satele vâlcene greu accesibile; informație utilă pentru locuitori, dar sursa e presă locală și trebuie verificată la instituția care o organizează."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "incercari_blocate": 1
  },
  {
   "id": "62c94cf0542d",
@@ -8912,7 +8945,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "62c94cf0542d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de distribuire pe Facebook, fără conținut de știre."
+  }
  },
  {
   "id": "24a5ed926cc6",
@@ -8924,7 +8967,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "24a5ed926cc6",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de distribuire pe X, fără conținut de știre."
+  }
  },
  {
   "id": "f215ed625b00",
@@ -8936,7 +8989,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f215ed625b00",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Link de imprimare, fără conținut de știre."
+  }
  },
  {
   "id": "c637208c14f2",
@@ -8948,7 +9011,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "c637208c14f2",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Articol de educație financiară despre credite de nevoi personale, fără noutate locală; nu e știre."
+  }
  },
  {
   "id": "e1a5befd122d",
@@ -8960,7 +9033,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "e1a5befd122d",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă după dată, nu știre."
+  }
  },
  {
   "id": "fab38e5cac8e",
@@ -8972,7 +9055,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "fab38e5cac8e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Deja acoperit: același eveniment ca id 128d6f573ab6 (copil salvat la UPU în noaptea de Revelion)."
+  }
  },
  {
   "id": "6b1486fa2868",
@@ -8984,7 +9077,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "6b1486fa2868",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "sanatate",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Sfaturi generale despre mahmureală după Revelion, nu știre locală."
+  }
  },
  {
   "id": "a82b2ff0d893",
@@ -8996,7 +9099,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "a82b2ff0d893",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Vâlcea, de la 1 ianuarie: apa, rovinieta, poșta și tarifele de rețea la curent cresc; restul e un rezumat general de presă, fără sursă oficială."
+  }
  },
  {
   "id": "ig-81fcc8a188",
@@ -9009,12 +9122,23 @@
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2027-01-01T17:53:49+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "foto": {
    "fisier_stare": "vedete/ig-81fcc8a188.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhqLkpgq0u7/",
    "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
-  }
+  },
+  "triere": {
+   "id": "ig-81fcc8a188",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Postarea oficială a CS Vâlcea 1924: șase meciuri în ianuarie, în campionat și Cupa României; program util pentru suporteri, sursă oficială de sport."
+  },
+  "motiv": "Postarea este o urare de Anul Nou și spune doar că ianuarie aduce șase meciuri pentru Lupii Negri, în campionat și în Cupa României. Nu conține adversari, date, ore sau locuri, deci nu are informație utilă nouă pentru cititori. Sursa e și postare de imagine, nu știre."
  }
 ]
