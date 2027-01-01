@@ -69,8 +69,10 @@ class TestDinOSuta(unittest.TestCase):
 
     def test_toate_graficele_publicate_sunt_corecte(self):
         for a in json.loads((RADACINA / 'content' / 'articles.json').read_text(encoding='utf-8'))['articles']:
-            if (a.get('grafic') or {}).get('parti'):
-                self.assertEqual(grafice.probleme_parti(a['grafic']), [], a['id'])
+            for g in [a.get('grafic') or {}, *(a.get('grafice') or [])]:
+                if g.get('parti'):
+                    probleme = grafice.probleme_etape if g.get('etape') else grafice.probleme_parti
+                    self.assertEqual(probleme(g), [], a['id'])
 
 
 class TestEtape(unittest.TestCase):
