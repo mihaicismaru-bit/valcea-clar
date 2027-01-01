@@ -8869,7 +8869,7 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T17:53:09+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "triere": {
    "id": "9d0d2406ebc6",
    "e_stire": true,
@@ -8882,7 +8882,8 @@
   },
   "surse_de_baza": [],
   "baza_citita": [],
-  "incercari_blocate": 1
+  "incercari_blocate": 1,
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "62c94cf0542d",
@@ -9100,7 +9101,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T20:52:28+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "bfa7646d0779",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "sanatate",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Info util despre aglomerația de la UPU Vâlcea de Revelion, dar sursa e T2 (Vocea Vâlcii). Se scrie doar după un comunicat oficial al spitalului sau al DSP Vâlcea. Copilul rămâne neidentificabil."
+  }
  },
  {
   "id": "aa150db74a54",
@@ -9112,6 +9123,41 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T20:52:28+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "aa150db74a54",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Modificare legislativă națională, fără legătură specifică cu județul Vâlcea. Sursa e T2, fără document oficial."
+  }
+ },
+ {
+  "id": "a364ac19f0c4",
+  "sursa": "cautare",
+  "sursa_nume": "promotor.ro",
+  "url": "https://www.promotor.ro/infotrafic/restrictii-de-circulatie-pe-valea-oltului-in-perioadele-aglomerate-pe-unde-vor-circula-soferii-de-revelion-boboteaza-si-sfantu-ioan-19602304",
+  "text": "Restricții de circulație pe Valea Oltului în perioadele aglomerate. Pe unde vor circula șoferii de Revelion, Bobotează și Sfântu Ioan",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T22:51:46+00:00",
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "a364ac19f0c4",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pe Valea Oltului în perioada de sărbători, utile pentru mulți șoferi. Nu e acoperit de titlurile publicate. Sursa e T2 (promotor.ro), deci trebuie găsit comunicatul oficial al Poliției, CNAIR sau al administratorului drumului."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
