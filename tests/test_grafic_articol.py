@@ -32,6 +32,14 @@ class TestBare(unittest.TestCase):
         self.assertIn('width:100.0%', html)
         self.assertIn('width:25.0%', html)
 
+    def test_mai_multe_grafice_stau_fiecare_la_locul_lui(self):
+        def g(titlu, dupa):
+            return {'titlu': titlu, 'dupa': dupa, 'randuri': [['X', 1, '1']]}
+        html = grafice.corp_articol({'paragraphs': ['unu', 'doi', 'trei'], 'grafic': g('G1', 1), 'grafice': [g('G2', 2), g('G3', 2)]})
+        locuri = [html.index(x) for x in ('>unu<', '<h2>G1', '>doi<', '<h2>G2', '<h2>G3', '>trei<')]
+        self.assertEqual(locuri, sorted(locuri))
+        self.assertEqual(html.count('<script>'), 1)
+
 
 class TestDinOSuta(unittest.TestCase):
     def test_monedele_sunt_exact_proportionale(self):

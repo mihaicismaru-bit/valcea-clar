@@ -67,7 +67,7 @@ Verifică lista asta înainte de a preda articolul:
 - bare, când se compară sume care nu formează un întreg: `{"titlu": "…", "nota": "…", "dupa": 3, "randuri": [["Etichetă", 353.8, "353,8"]]}`. Barele pornesc de la zero.
 - etape, când același preț sau buget se schimbă în timp și îl plătesc mai mulți: `{"titlu": "…", "unitate": "lei", "parti": ["Plătește populația", "Subvenție din bugetul local"], "culori": [1, 0], "etape": [["Ianuarie 2026", 100, [90, 10]], …], "nota": "…", "dupa": 2}`. Bugetul local păstrează culoarea 0 în toate graficele.
 
-Titlul și numele părților sunt neutre: fără „doar”, „uriaș” sau alte aprecieri. Graficul apare după paragraful `dupa`. Videoclipul aceluiași grafic: `python3 scripts/grafic_video.py <id> <ieșire.mp4>`.
+Titlul și numele părților sunt neutre: fără „doar”, „uriaș” sau alte aprecieri. Graficul apare după paragraful `dupa`. Când articolul are nevoie de mai multe, primul stă în `grafic`, iar celelalte în lista `grafice`, fiecare cu `dupa` al lui. Videoclipul aceluiași grafic: `python3 scripts/grafic_video.py <id> <ieșire.mp4>`.
 
 ## 4b. Știrile imobiliare
 
