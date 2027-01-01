@@ -1,49 +1,5 @@
 [
  {
-  "id": "a0eae6be0edd",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/foto15-soferi-au-ramas-fara-permis-pe-dn-64-in-ramnicu-valcea-amenzi-de-29-000-de-lei-intr-o-singura-ora-si-jumatate/",
-  "text": "FOTO:15 șoferi au rămas fără permis pe DN 64, în Râmnicu Vâlcea! Amenzi de 29.000 de lei într-o singură oră și jumătate",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "a0eae6be0edd",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "deja acoperit: FOTO: 15 șoferi au rămas fără permis pe DN 64 (același eveniment ca id 52d3b74c88c8, doar din presă)."
-  }
- },
- {
-  "id": "452cd7591a35",
-  "sursa": "vocea-valcii",
-  "sursa_nume": "Vocea Vâlcii",
-  "url": "https://vocea-valcii.ro/fapt-divers/15-soferi-au-ramas-fara-permise-in-doar-90-de-minute-amenzi-de-29-000-de-lei-pe-dn-64/",
-  "text": "15 șoferi au rămas fără permise în doar 90 de minute! Amenzi de 29.000 de lei pe DN 64",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-26T17:53:07+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "452cd7591a35",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "deja acoperit: 15 șoferi au rămas fără permis pe DN 64 (același eveniment ca id 52d3b74c88c8, doar din presă)."
-  }
- },
- {
   "id": "40cfffb1348f",
   "sursa": "se-intampla-in-valcea",
   "sursa_nume": "Se întâmplă în Vâlcea",
