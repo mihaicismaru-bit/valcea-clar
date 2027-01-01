@@ -9071,7 +9071,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T01:55:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "af8fccee1949",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă lunară a Curierului de Vâlcea, nu o știre."
+  }
  },
  {
   "id": "ec6462186f4a",
@@ -9083,7 +9093,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-01T01:55:38+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "ec6462186f4a",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Tariful de distribuție a electricității din 2027 afectează consumatorii din Râmnicu Vâlcea; sursa este presă (T2), deci verificare pe documentul oficial."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "b3d4ed74de7d",
@@ -9095,6 +9118,63 @@
   "whitelist": true,
   "zona": "Fârtățești",
   "gasit": "2027-01-01T01:55:38+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "b3d4ed74de7d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Pagină de arhivă a Primăriei Fârtățești, fără conținut de știre."
+  }
+ },
+ {
+  "id": "7b96a8232160",
+  "sursa": "cautare",
+  "sursa_nume": "news.ro",
+  "url": "https://www.news.ro/economic/cnair-restrictii-circulatie-dn-7-traseul-pitesti-ramnicu-valcea-vestem-vehiculele-rutiere-peste-7-5-tone-interdictia-aplica-intre-31-decembrie-2026-2-ianuarie-2027-precum-perioada-5-7-ianuarie-2027-1922405431122026120923104986",
+  "text": "CNAIR: Restricţii de circulaţie pe DN 7 pe traseul Piteşti- Râmnicu Vâlcea - Veştem pentru vehiculele rutiere de peste 7,5 tone/ Interdicţia se aplică între 31 decembrie 2026 şi 2 ianuarie 2027, precum şi în perioada 5-7 ianuarie 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T05:55:42+00:00",
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "7b96a8232160",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Restricții de circulație pentru camioane peste 7,5 tone pe DN 7 Pitești–Râmnicu Vâlcea–Veștem, de Revelion și în ianuarie; eveniment diferit de derapajul de la Lotrișor. Sursa e presă (T2), verificare pe comunicatul CNAIR."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
+ },
+ {
+  "id": "c7d0a561f3ba",
+  "sursa": "cautare",
+  "sursa_nume": "stiri.tractionisti.ro",
+  "url": "https://stiri.tractionisti.ro/2026/12/31/restrictii-camioane-dn7-craciun-2026-valea-oltului/",
+  "text": "Restricții camioane DN7: Revelion și Bobotează 2027",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-01T05:55:42+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "c7d0a561f3ba",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Același eveniment ca linkul CNAIR pentru restricțiile de pe DN 7 (news.ro), deja selectat."
+  }
  }
 ]
