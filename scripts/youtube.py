@@ -3,6 +3,7 @@
 
     python3 scripts/youtube.py de-facut --stare stare                 # „da” dacă e ceva de publicat acum
     python3 scripts/youtube.py ruleaza --stare stare --iesire youtube # publică ce e de publicat
+    python3 scripts/youtube.py ruleaza --clip <id> ...                # clipul acesta acum, peste cel al zilei
     python3 scripts/youtube.py proba --iesire youtube                 # doar face rezumatul de acum
     python3 scripts/youtube.py verifica --stare stare                 # accesul merge și e canalul bun?
     python3 scripts/youtube.py cere-cod / asteapta-cod --stare stare  # legarea canalului, o singură dată
@@ -215,6 +216,16 @@ def clip_de_azi(cfg: dict, evidenta: dict, acum: datetime) -> tuple[dict, dateti
     return None
 
 
+def clip_cerut(cfg: dict, evidenta: dict, clip_id: str) -> tuple[dict, None]:
+    """Clipul cerut anume, public imediat; nu se publică a doua oară."""
+    c = next((c for c in cfg['clipuri'] if c['id'] == clip_id), None)
+    if not c:
+        raise Refuzat(f'clipul {clip_id} nu e în editorial/youtube.json')
+    if not deschis(evidenta.get(clip_id, {})):
+        raise Refuzat(f'clipul {clip_id} e deja trimis')
+    return c, None
+
+
 def rezumat_de_acum(evidenta: dict, acum: datetime) -> tuple[date, datetime | None] | None:
     """(ziua rezumatului, ora programată). Seara apare pe loc; făcut noaptea, apare dimineața."""
     local = acum.astimezone(reels.ORA_RO)
@@ -292,10 +303,13 @@ def fa_rezumat(evidenta: dict, acum: datetime, zi: date, iesire: Path, stare: Pa
 
 # ---------------------------------------------------------------- rulare
 
-def ruleaza(stare: Path, iesire: Path, secret: str, acum: datetime) -> int:
+def ruleaza(stare: Path, iesire: Path, secret: str, acum: datetime, cerut: str = '') -> int:
     cfg, cale_ev = config(), stare / 'youtube.json'
     evidenta = social.citeste_json(cale_ev, {})
-    clip, rezumat = clip_de_azi(cfg, evidenta, acum), rezumat_de_acum(evidenta, acum)
+    if cerut:
+        clip, rezumat = clip_cerut(cfg, evidenta, cerut), None
+    else:
+        clip, rezumat = clip_de_azi(cfg, evidenta, acum), rezumat_de_acum(evidenta, acum)
     if not (clip or rezumat):
         print('Nimic de publicat acum.')
         return 0
@@ -324,6 +338,7 @@ def main(argv=None) -> int:
     ap.add_argument('etapa', choices=['de-facut', 'ruleaza', 'proba', 'verifica', 'cere-cod', 'asteapta-cod'])
     ap.add_argument('--stare', type=Path, default=Path('stare'))
     ap.add_argument('--iesire', type=Path, default=Path('youtube'))
+    ap.add_argument('--clip', default='', help='la ruleaza: publică acum clipul cu acest id')
     args = ap.parse_args(argv)
     acum, cfg, secret = datetime.now(timezone.utc), config(), os.environ.get('YOUTUBE_CLIENT_SECRET', '').strip()
     try:
@@ -344,9 +359,9 @@ def main(argv=None) -> int:
             gata = cfg['activ'] and secret and (args.stare / ACCES).is_file() and not social.PAUZA.exists()
             ev = social.citeste_json(args.stare / 'youtube.json', {})
             if args.etapa == 'de-facut':
-                print('da' if gata and (clip_de_azi(cfg, ev, acum) or rezumat_de_acum(ev, acum)) else 'nu')
+                print('da' if gata and (args.clip or clip_de_azi(cfg, ev, acum) or rezumat_de_acum(ev, acum)) else 'nu')
             elif gata:
-                return ruleaza(args.stare, args.iesire, secret, acum)
+                return ruleaza(args.stare, args.iesire, secret, acum, args.clip)
             else:
                 print('YouTube e oprit sau canalul nu e legat încă.')
     except (Refuzat, Neclar) as err:

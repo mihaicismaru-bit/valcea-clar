@@ -43,6 +43,16 @@ class TestYoutube(unittest.TestCase):
         self.assertEqual(youtube.clip_de_azi(cfg, facut, ora('2027-01-04T13:00'))[0]['id'], 'b')
         self.assertIsNone(youtube.clip_de_azi(cfg, {}, ora('2027-01-03T03:00')))
 
+    def test_clipul_cerut_nu_apare_de_doua_ori(self):
+        cfg = {'clipuri': [{'id': 'a'}, {'id': 'b'}, {'id': 'c'}]}
+        ev = {'a': {'clip': '2027-01-03', 'youtube': 'x'}}
+        self.assertEqual(youtube.clip_cerut(cfg, ev, 'b'), ({'id': 'b'}, None))
+        ev['b'] = {'clip': '2027-01-03', 'youtube': 'y'}
+        for clip_id in ('b', 'lipsa'):
+            with self.assertRaises(youtube.Refuzat):
+                youtube.clip_cerut(cfg, ev, clip_id)
+        self.assertEqual(youtube.clip_de_azi(cfg, ev, ora('2027-01-04T13:00'))[0]['id'], 'c')
+
     def test_rezumatul_seara_sau_dimineata(self):
         self.assertIsNone(youtube.rezumat_de_acum({}, ora('2027-01-03T15:00')))
         self.assertEqual(youtube.rezumat_de_acum({}, ora('2027-01-03T20:30')), (date(2027, 1, 3), None))

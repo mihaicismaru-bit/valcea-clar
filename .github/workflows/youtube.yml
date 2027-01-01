@@ -14,6 +14,9 @@ on:
         type: choice
         options: [ruleaza, proba, verifica, leaga]
         default: ruleaza
+      clip:
+        description: 'Opțional, la ruleaza: id-ul clipului de publicat acum (editorial/youtube.json)'
+        default: ''
 
 concurrency:
   group: valcea-clar-youtube
@@ -43,6 +46,7 @@ jobs:
     env:
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       ETAPA: ${{ inputs.etapa || 'ruleaza' }}
+      CLIP: ${{ inputs.clip }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -68,7 +72,7 @@ jobs:
       - name: E ceva de publicat?
         id: acum
         run: |
-          if [ "$ETAPA" = proba ]; then r=da; elif [ "$ETAPA" = ruleaza ]; then r=$(python3 scripts/youtube.py de-facut --stare stare); else r=nu; fi
+          if [ "$ETAPA" = proba ]; then r=da; elif [ "$ETAPA" = ruleaza ]; then r=$(python3 scripts/youtube.py de-facut --stare stare --clip "$CLIP"); else r=nu; fi
           echo "raspuns=$r" | tee -a "$GITHUB_OUTPUT"
       - name: Pregătește uneltele
         if: steps.acum.outputs.raspuns == 'da'
@@ -81,7 +85,7 @@ jobs:
         if: steps.acum.outputs.raspuns == 'da'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python3 scripts/youtube.py "$ETAPA" --stare stare --iesire youtube
+        run: python3 scripts/youtube.py "$ETAPA" --stare stare --iesire youtube --clip "$CLIP"
       - name: Salvează evidența
         if: always() && inputs.etapa != 'proba' && inputs.etapa != 'verifica'
         run: |
