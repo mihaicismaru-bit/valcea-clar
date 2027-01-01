@@ -1,0 +1,87 @@
+{
+ "activ": true,
+ "nota": "Canalul VÂLCEA CLAR. Un clip pe zi, în ordinea din listă; \"ai\": true pune eticheta YouTube pentru conținut realist făcut cu AI. Rezumatul zilei apare seara. \"client_id\" nu e secret.",
+ "canal_id": "UCjGW2t53es-yQy2U4oFd20w",
+ "client_id": "",
+ "clipuri": [
+  {
+   "id": "dieta-1-ianuarie",
+   "fisier": "editorial/youtube/dieta-1-ianuarie.mp4",
+   "pana_la": "2027-01-02",
+   "ai": false,
+   "titlu": "Dieta de 1 ianuarie ține până la frigider",
+   "descriere": "Omul are un plan. Sarmalele, piftia și salata de boeuf au altul. Desen animat Vâlcea Clar.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#desenanimat #1ianuarie #sarmale"
+  },
+  {
+   "id": "regula-fermoarului",
+   "fisier": "editorial/reels/regula-fermoarului-codul-rutier-decembrie-2026.mp4",
+   "ai": false,
+   "categorie": "25",
+   "etichete": [
+    "regula fermoarului",
+    "codul rutier",
+    "lege",
+    "trafic"
+   ],
+   "titlu": "Regula fermoarului: cum funcționează, pe scurt",
+   "descriere": "Regula fermoarului, votată de Parlament pe 29 decembrie 2026. Când o bandă se închide, cei de pe banda liberă lasă, pe rând, câte o mașină. La data votului, legea nu se aplica încă.\n\nArticolul complet și sursele: https://valceaclar.ro/stiri/regula-fermoarului-codul-rutier-decembrie-2026/\n\n#codulrutier #regulafermoarului #trafic"
+  },
+  {
+   "id": "marian-primarie",
+   "fisier": "editorial/vocile/marian-primarie.mp4",
+   "ai": true,
+   "titlu": "Ce nu crește la Râmnicu Vâlcea în 2027",
+   "descriere": "Impozitele pe locuințe, terenuri și mașini nu cresc în 2027. Doar burta.\n\nMarian din Budești nu e un om real: e un personaj AI, făcut de redacția Vâlcea Clar. Locul e real, din fotografia noastră.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #impozite #umor"
+  },
+  {
+   "id": "oras-piata",
+   "fisier": "editorial/youtube/oras-piata.mp4",
+   "ai": false,
+   "categorie": "19",
+   "etichete": [
+    "Piața Centrală"
+   ],
+   "titlu": "Piața Centrală din Râmnicu Vâlcea, 30 decembrie 2026",
+   "descriere": "Un cadru din fața pieței, filmat de Vâlcea Clar înainte de Revelion. Muzica e a noastră, sunetul original a fost scos.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #piata #valcea"
+  },
+  {
+   "id": "lili-caldura",
+   "fisier": "editorial/vocile/lili-caldura.mp4",
+   "ai": true,
+   "titlu": "Râmnicul a primit 40 de milioane de lei pentru căldură",
+   "descriere": "La voi caloriferul e cald?\n\nDoamna Lili nu e un om real: e un personaj AI, făcut de redacția Vâlcea Clar. Locul e real, din fotografia noastră.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #caldura #valcea"
+  },
+  {
+   "id": "marian-statie",
+   "fisier": "editorial/youtube/marian-statie.mp4",
+   "ai": true,
+   "titlu": "S-a întors din Italia. Primul drum: cu autobuzul verde",
+   "descriere": "„În Italia, autobuzul vine la minut. Aici vine verde.”\n\nMarian din Budești nu e un om real: e un personaj AI, făcut de redacția Vâlcea Clar.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #diaspora #umor"
+  },
+  {
+   "id": "oras-patinoar",
+   "fisier": "editorial/youtube/oras-patinoar.mp4",
+   "ai": false,
+   "categorie": "19",
+   "etichete": [
+    "patinoar"
+   ],
+   "titlu": "Patinoarul din Râmnicu Vâlcea, 30 decembrie 2026",
+   "descriere": "Un cadru de iarnă la patinoar, filmate de Vâlcea Clar. Muzica e a noastră, sunetul original a fost scos.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #patinoar #iarna"
+  },
+  {
+   "id": "ilinca-outfit",
+   "fisier": "editorial/vocile/ilinca-outfit.mp4",
+   "ai": true,
+   "titlu": "Creșă, call, sală: un singur outfit. Teoretic",
+   "descriere": "Voi ce purtați în zilele în care aveți de toate?\n\nIlinca Rae nu e un om real: e un personaj AI, făcut de redacția Vâlcea Clar.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #mamaactiva #umor"
+  },
+  {
+   "id": "marian-noapte",
+   "fisier": "editorial/vocile/marian-noapte.mp4",
+   "ai": true,
+   "titlu": "După doisprezece ani în Italia, prima seară în Râmnic",
+   "descriere": "„Luminițe mai multe aveau. Dar aici… aici e acasă.”\n\nMarian din Budești nu e un om real: e un personaj AI, făcut de redacția Vâlcea Clar.\n\nȘtiri din județul Vâlcea: https://valceaclar.ro/\n\n#ramnicuvalcea #diaspora #acasa"
+  }
+ ]
+}

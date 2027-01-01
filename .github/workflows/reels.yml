@@ -94,6 +94,12 @@ jobs:
           if [ "$(python3 scripts/reels.py mai-sunt --stare stare)" = da ]; then
             gh workflow run reels-urmatorul.yml --ref main
           fi
+      - name: Pornește YouTube
+        # publică doar dacă e ceva de publicat la ora asta; vezi youtube.yml
+        if: always() && (github.event_name != 'workflow_dispatch' || !inputs.doar_proba)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run youtube.yml --ref main || echo 'youtube.yml nu a pornit'
       - name: Păstrează videoclipurile
         if: always()
         uses: actions/upload-artifact@v4
