@@ -791,22 +791,11 @@
    "verificat": "2027-01-01"
   },
   {
-   "titlu": "Motanul încălțat",
-   "fel": "copii",
+   "titlu": "Motanul incaltat",
+   "fel": "teatru",
    "start": "2027-01-17T11:00",
    "loc": "cinema-geo-saizescu",
    "loc_nume": "Cinema Geo Saizescu",
-   "organizator": "Teatrul Municipal Ariel",
-   "interpreti": [
-    "Regia: Vlad Popescu"
-   ],
-   "durata": "1 h",
-   "preturi": [
-    [
-     "Întreg",
-     15
-    ]
-   ],
    "bilete": [
     {
      "vanzator": "Bilete.ro",
@@ -817,11 +806,10 @@
     }
    ],
    "sursa": {
-    "nume": "Teatrul Ariel",
-    "url": "https://www.arieltheatre.ro/evenimente/motanul-incaltat-17-ianuarie-2027"
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/4NI64MKTIZ/motanul-incaltat-17-ian-2027"
    },
    "surse": [
-    "ariel",
     "bilete"
    ],
    "id": "motanul-incaltat-2027-01-17",
@@ -1075,26 +1063,11 @@
    "verificat": "2027-01-01"
   },
   {
-   "titlu": "Take, Ianke și Cadîr",
+   "titlu": "Take, Ianke si Cadir",
    "fel": "teatru",
    "start": "2027-01-22T19:00",
    "loc": "cinema-geo-saizescu",
    "loc_nume": "Cinema Geo Saizescu",
-   "organizator": "Teatrul Municipal Ariel",
-   "interpreti": [
-    "Regia: Vlad Popescu"
-   ],
-   "durata": "2 h și 10 minute",
-   "preturi": [
-    [
-     "Întreg",
-     40
-    ],
-    [
-     "Elevi, studenți și pensionari",
-     20
-    ]
-   ],
    "bilete": [
     {
      "vanzator": "Bilete.ro",
@@ -1105,11 +1078,10 @@
     }
    ],
    "sursa": {
-    "nume": "Teatrul Ariel",
-    "url": "https://www.arieltheatre.ro/evenimente/take-ianke-si-cadir-22-ianuarie-2027"
+    "nume": "Bilete.ro",
+    "url": "https://www.bilete.ro/bilete/M4ZDGM5A7V/take-ianke-si-cadir-22-ian-2027"
    },
    "surse": [
-    "ariel",
     "bilete"
    ],
    "id": "take-ianke-si-cadir-2027-01-22",
@@ -2100,127 +2072,14 @@
   "aby-stage-bar": "2027-01-01"
  },
  "cinema": {
-  "la": "2027-01-01T03:57+02:00",
+  "la": "2027-01-01T15:02+02:00",
   "zile": [
    {
     "zi": "2027-01-01",
     "filme": [
      {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T13:30",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801441?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T14:00",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801803?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T16:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801760?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T17:15",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801158?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8394s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T13:40",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801020?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T14:30",
-        "format": "3D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801156?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T16:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772491?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T19:00",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772486?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T21:40",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772487?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8105s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T13:40",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801975?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T16:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801980?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T19:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801984?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T22:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801986?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
       "film": "7797d2r",
       "seanse": [
-       {
-        "start": "2027-01-01T13:50",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801696?lang=ro",
-        "epuizat": false
-       },
        {
         "start": "2027-01-01T15:30",
         "format": "2D",
@@ -2266,6 +2125,77 @@
         "format": "3D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/801663?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8766d2r",
+      "seanse": [
+       {
+        "start": "2027-01-01T16:10",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801760?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-01T17:15",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801158?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8394s2r",
+      "seanse": [
+       {
+        "start": "2027-01-01T16:20",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772491?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-01T19:00",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772486?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-01T21:40",
+        "format": "3D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/772487?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8105s2r",
+      "seanse": [
+       {
+        "start": "2027-01-01T16:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801980?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-01T19:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801984?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-01T22:50",
+        "format": "2D",
+        "limba": "subtitrat",
+        "link": "https://tickets.cinemacity.ro/api/order/801986?lang=ro",
         "epuizat": false
        }
       ]
