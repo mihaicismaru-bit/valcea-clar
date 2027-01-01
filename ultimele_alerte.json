@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-01T19:23:10+00:00",
+ "cand": "2027-01-01T20:23:22+00:00",
  "raport": [
   {
    "sursa": "isu-valcea-stiri",
@@ -17,10 +17,10 @@
   },
   {
    "sursa": "politia-valcea",
-   "http": 200,
-   "linkuri": 10,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "apavil",
@@ -52,17 +52,17 @@
   },
   {
    "sursa": "prefectura-valcea",
-   "http": 200,
-   "linkuri": 99,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   },
   {
    "sursa": "infotrafic",
-   "http": 200,
+   "http": "-",
    "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "RuntimeError: robots.txt nu permite"
   }
  ]
 }
