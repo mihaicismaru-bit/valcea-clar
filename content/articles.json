@@ -241,12 +241,18 @@
         "Suma suplimentară vine din sponsorizări încasate și este trecută la cheltuieli, la titlul „Bunuri și servicii”.",
         "Bugetul a fost aprobat inițial în mai, prin Hotărârea nr. 125, la 24.500.000 de lei. Ulterior a fost suplimentat prin rectificare, până la 28.847.410 lei.",
         "Din totalul rectificat, 25.800.000 de lei sunt subvenție de la bugetul local, 600.000 de lei subvenție de la Consiliul Județean Vâlcea și 2.511.390 de lei venituri proprii. La cheltuieli, 2.000.370 de lei merg pe personal, iar 26.950.180 de lei pe bunuri și servicii. Separat, hotărârea trece cu minus 39.160 de lei, sume recuperate în anul curent.",
+        "Anexa hotărârii desparte veniturile proprii: 720.970 de lei sunt donații și sponsorizări pe tot anul, inclusiv cei 63.980 de lei adăugați acum, 340.000 de lei vin din manifestări culturale, artistice și sportive, iar 1.450.420 de lei sunt trecuți la „Alte venituri”.",
         "Hotărârea a întrunit 20 de voturi „pentru” și 3 abțineri, din cei 23 de consilieri prezenți. Execuția o fac Direcția Economico-Financiară și Sport Club Municipal."
       ],
       "sources": [
         {
           "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 483 din 22 decembrie 2026, rectificarea bugetului Sport Club Municipal",
           "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/B35647C47E0C6D3AC2258EDD00379822/$FILE/hotarirea%20483%20-%2022%20decembrie%202026%20-%20rectificare%20buget%20SCM%20pe%20anul%202026.htm",
+          "tier": "T1"
+        },
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Anexa la Hotărârea nr. 483 din 22 decembrie 2026, bugetul Sport Club Municipal pe 2026 (PDF scanat)",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/B35647C47E0C6D3AC2258EDD00379822/$FILE/483.Rectificare%20buget%20SCM%20pe%20anul%202026.pdf",
           "tier": "T1"
         }
       ],
@@ -270,7 +276,32 @@
       "image_story_id": "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
-      "image_asset_role": "site_visual"
+      "image_asset_role": "site_visual",
+      "grafic": {
+        "titlu": "De unde vin banii Sport Club Municipal în 2026",
+        "dupa": 5,
+        "total": 28911390,
+        "unitate": "lei",
+        "parti": [
+          [
+            "Subvenție de la Primăria Râmnicu Vâlcea",
+            25800000
+          ],
+          [
+            "Subvenție de la Consiliul Județean",
+            600000
+          ],
+          [
+            "Venituri proprii, fără sponsorizări",
+            1790420
+          ],
+          [
+            "Donații și sponsorizări",
+            720970
+          ]
+        ],
+        "nota": "Bugetul aprobat pe 22 decembrie 2026. Sursa: Hotărârea Consiliului Local nr. 483/2026 și anexa ei."
+      }
     },
     {
       "id": "transalpina-program-partie-revelion-decembrie-2026",
@@ -822,7 +853,32 @@
       "image_story_id": "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
-      "image_asset_role": "site_visual"
+      "image_asset_role": "site_visual",
+      "grafic": {
+        "titlu": "De unde vin banii Centrului Cultural Municipal în 2026",
+        "dupa": 4,
+        "total": 16028150,
+        "unitate": "lei",
+        "parti": [
+          [
+            "Subvenții de la bugetul local",
+            7500000
+          ],
+          [
+            "Fonduri de la bugetul de stat",
+            7899000
+          ],
+          [
+            "Venituri proprii",
+            600000
+          ],
+          [
+            "Donații și sponsorizări",
+            29150
+          ]
+        ],
+        "nota": "Bugetul aprobat pe 22 decembrie 2026. Sursa: Hotărârea Consiliului Local nr. 513/2026."
+      }
     },
     {
       "id": "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
@@ -861,7 +917,29 @@
       "image_story_id": "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
       "image_site_eligible": true,
       "image_synthetic": false,
-      "image_asset_role": "site_visual"
+      "image_asset_role": "site_visual",
+      "grafic": {
+        "titlu": "Costul mediu lunar pe persoană la cămin, în lei",
+        "dupa": 2,
+        "randuri": [
+          [
+            "Persoane independente",
+            4141.16,
+            "4.141,16"
+          ],
+          [
+            "Persoane semidependente",
+            5515.13,
+            "5.515,13"
+          ],
+          [
+            "Persoane dependente",
+            8786.66,
+            "8.786,66"
+          ]
+        ],
+        "nota": "Pentru anul 2027. Sursa: Hotărârea Consiliului Local nr. 496/2026."
+      }
     },
     {
       "id": "ramnicu-valcea-transport-public-tarife-mandat-decembrie-2026",

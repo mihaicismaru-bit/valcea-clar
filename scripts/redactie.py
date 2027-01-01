@@ -44,6 +44,7 @@ from urllib.parse import quote, urljoin
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cautare  # noqa: E402
+import grafice  # noqa: E402
 from colectare import TLS, _Linkuri, _robots_permite  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,6 +132,28 @@ SCHEMA_EVENIMENT = {
     'additionalProperties': False,
 }
 
+# „Din 100 de lei”: din ce e făcută suma din știre (scripts/grafice.py).
+SCHEMA_IMPARTIRE = {
+    'type': 'object',
+    'properties': {
+        'exista': {'type': 'boolean'},
+        'titlu': {'type': 'string'},
+        'unitate': {'type': 'string', 'enum': grafice.UNITATI},
+        'total': {'type': 'number'},
+        'parti': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {'nume': {'type': 'string'}, 'suma': {'type': 'number'}},
+                'required': ['nume', 'suma'],
+                'additionalProperties': False,
+            },
+        },
+    },
+    'required': ['exista', 'titlu', 'unitate', 'total', 'parti'],
+    'additionalProperties': False,
+}
+
 SCHEMA_ARTICOL = {
     'type': 'object',
     'properties': {
@@ -161,6 +184,7 @@ SCHEMA_ARTICOL = {
         'facebook': {'type': 'string'},
         'instagram': {'type': 'string'},
         'eveniment': SCHEMA_EVENIMENT,
+        'impartire': SCHEMA_IMPARTIRE,
         'persoane_publice': {
             'type': 'array',
             'items': {
@@ -176,7 +200,7 @@ SCHEMA_ARTICOL = {
         },
     },
     'required': ['publica', 'motiv_nepublicare', 'slug', 'section', 'editorial_product', 'headline', 'dek',
-                 'paragraphs', 'sources', 'risc', 'imobiliare', 'relevanta', 'facebook', 'instagram', 'eveniment', 'persoane_publice'],
+                 'paragraphs', 'sources', 'risc', 'imobiliare', 'relevanta', 'facebook', 'instagram', 'eveniment', 'impartire', 'persoane_publice'],
     'additionalProperties': False,
 }
 
@@ -485,7 +509,14 @@ ROL_SCRIERE = (
     'data și data_sfarsit în format AAAA-LL-ZZ (data_sfarsit = data dacă ține o zi), ora HH:MM sau "", '
     'loc = sala sau locul exact, pret cum îl dă sursa ("intrare liberă", "50 de lei") sau "", '
     'bilete_url doar dacă sursa dă adresa. Orice câmp necunoscut rămâne "". Dacă exista=false, restul rămâne "" '
-    'și categorie=Altul.'
+    'și categorie=Altul. '
+    'impartire: graficul „Din 100 de lei”, care arată din ce e făcută o sumă. exista=true doar dacă sursa dă un total și '
+    'toate părțile lui (de unde vin banii unui buget sau ai unui proiect; altfel pe ce se duc), iar părțile adunate dau exact '
+    'totalul. 2–5 părți; banii de la bugetul local (primăria) sunt mereu primii, ca să aibă aceeași '
+    'culoare în toate graficele, apoi restul descrescător; fără să aduni tu sume și fără să calculezi ce lipsește. '
+    'Dacă sursa desparte veniturile proprii de sponsorizări, arată-le separat. Cifrele exact ca în sursă, în unitatea ei. '
+    'titlu neutru, care spune al cui e bugetul și pe ce an („De unde vin banii Sport Club Municipal în 2026”); nume de părți '
+    'scurte și neutre, fără aprecieri. Dacă exista=false: titlu "", unitate lei, total 0, parti [].'
 )
 
 ROL_VERIFICARE = (
@@ -822,6 +853,9 @@ def corp_pr(p: dict) -> str:
         agenda += ('\n\n**Apare doar la Imobiliare**, nu pe prima pagină și nici pe rețele: nu trece testul de relevanță.'
                    if a['section'] == SECTIUNE_IMOBILIARE else
                    f"\n\n**Imobiliare, intră și în fluxul principal:** {r.get('relevanta')}")
+    if g := a.get('grafic'):
+        agenda += f"\n\n**Grafic „{g['titlu']}”:** " + ' + '.join(
+            f'{nume} {grafice.numar(v)}' for nume, v in g['parti']) + f" = {grafice.suma_text(g['total'], g['unitate'])}"
     foto = a.get('foto')
     poza = (f"\n\n**Foto:** `{foto['fisier']}`, credit {foto['credit']}. De verificat înainte de merge: fără copii "
             'recognoscibili, fără afiș electoral sau poză de promovare a titularului. Dacă e afiș sau grafică, nu '
@@ -1156,6 +1190,12 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
                 continue
             titlu = redactie.verifica_titlul(articol)
             propunere = construieste_propunere(e, articol, verificare, cand, probleme_ciorna, titlu)
+            grafic, motiv = grafice.din_propunere(articol.get('impartire'), propunere['articol']['paragraphs'], text,
+                                                  articol['sources'][0]['name'])
+            if grafic:
+                propunere['articol']['grafic'] = grafic
+            elif motiv:
+                jurnal.append(f'fără grafic ({motiv}): {articol["headline"]}')
             if propunere['articol']['id'] in iduri_ocupate():  # același subiect deja publicat sau propus
                 e['stare'] = 'respins'
                 e['motiv'] = f'dublură: {propunere["articol"]["id"]} există deja'
