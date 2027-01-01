@@ -332,6 +332,12 @@ def fa_video(art: dict, iesire: Path, foto=None, evitate: set[str] = frozenset()
     if pregatit.is_file():
         print(f'Video pregătit: {pregatit.name}')
         return pregatit, {'credit': art.get('reel_credit', 'Foto: Vâlcea Clar')}
+    if config().get('grafice') and (art.get('grafic') or {}).get('parti'):  # „Din 100 de lei” în loc de fotografie
+        import grafic_video
+        iesire.mkdir(parents=True, exist_ok=True)
+        cale = iesire / f'{art["id"]}.mp4'
+        print(f'Video grafic: {cale.name}, {grafic_video.randeaza(art, cale)["durata"]} s')
+        return cale, {'credit': ''}
     import reels_video
     foto = foto or foto_reala(art)
     if not foto:

@@ -61,7 +61,13 @@ Verifică lista asta înainte de a preda articolul:
 | DOSAR / ANCHETĂ | material lung, multe documente | doar redactorul |
 | PAMFLET / SATIRĂ | — | nu se folosește în fluxul automat |
 
-**Grafic în articol.** Când o sumă trebuie comparată cu altele, articolul poate avea câmpul `grafic`: `{"titlu": "…", "nota": "…", "dupa": 3, "randuri": [["Etichetă", 353.8, "353,8"]]}`. Barele pornesc de la zero și apar după paragraful `dupa`.
+**Grafic în articol.** Când știrea are bani și cifre, graficul le arată, iar noi nu le comentăm. Câmpul `grafic` are trei forme (scripts/grafice.py):
+
+- „Din 100 de lei”, când sursa dă un total și toate părțile lui: `{"titlu": "De unde vin banii …", "total": 28911390, "unitate": "lei", "parti": [["Subvenție de la Primărie", 25800000], …], "nota": "Sursa: …", "dupa": 4}`. Cel mult cinci părți, care dau exact totalul; altfel site-ul nu se construiește. Banii de la primărie stau primii, ca să aibă aceeași culoare peste tot. Sponsorizările se arată separat de celelalte venituri proprii, dacă documentul le desparte. Redacția automată propune singură graficul, iar el rămâne doar dacă fiecare sumă apare în document.
+- bare, când se compară sume care nu formează un întreg: `{"titlu": "…", "nota": "…", "dupa": 3, "randuri": [["Etichetă", 353.8, "353,8"]]}`. Barele pornesc de la zero.
+- etape, când același preț sau buget se schimbă în timp și îl plătesc mai mulți: `{"titlu": "…", "unitate": "lei", "parti": ["Plătește populația", "Subvenție din bugetul local"], "culori": [1, 0], "etape": [["Ianuarie 2026", 100, [90, 10]], …], "nota": "…", "dupa": 2}`. Bugetul local păstrează culoarea 0 în toate graficele.
+
+Titlul și numele părților sunt neutre: fără „doar”, „uriaș” sau alte aprecieri. Graficul apare după paragraful `dupa`. Videoclipul aceluiași grafic: `python3 scripts/grafic_video.py <id> <ieșire.mp4>`.
 
 ## 4b. Știrile imobiliare
 
