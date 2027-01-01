@@ -2100,94 +2100,8 @@
   "aby-stage-bar": "2027-01-01"
  },
  "cinema": {
-  "la": "2027-01-01T19:54+02:00",
+  "la": "2027-01-01T23:45+02:00",
   "zile": [
-   {
-    "zi": "2027-01-01",
-    "filme": [
-     {
-      "film": "8105s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T19:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801984?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T22:50",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801986?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8535s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T20:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801447?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T22:30",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801448?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "7879s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T21:20",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801770?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-01T22:15",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801663?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8394s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T21:40",
-        "format": "3D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/772487?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
-     {
-      "film": "8414s2r",
-      "seanse": [
-       {
-        "start": "2027-01-01T22:00",
-        "format": "2D",
-        "limba": "subtitrat",
-        "link": "https://tickets.cinemacity.ro/api/order/801163?lang=ro",
-        "epuizat": false
-       }
-      ]
-     }
-    ]
-   },
    {
     "zi": "2027-01-02",
     "filme": [
@@ -3721,6 +3635,17 @@
      "SF"
     ]
    },
+   "7797d2r": {
+    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
+    "durata": 91,
+    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
+    "varsta": "AG",
+    "genuri": [
+     "aventură",
+     "animație",
+     "familie"
+    ]
+   },
    "8105s2r": {
     "titlu": "Dune: Partea III",
     "durata": 150,
@@ -3745,36 +3670,6 @@
      "fantezie"
     ]
    },
-   "8414s2r": {
-    "titlu": "Vârcolacul",
-    "durata": 120,
-    "link": "https://www.cinemacity.ro/films/varcolacul/8414s2r",
-    "varsta": "IM18",
-    "genuri": [
-     "horror"
-    ]
-   },
-   "8535s2r": {
-    "titlu": "Zero A.D.: Nașterea lui Hristos",
-    "durata": 115,
-    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
-    "varsta": "AP12",
-    "genuri": [
-     "dramă",
-     "thriller"
-    ]
-   },
-   "7797d2r": {
-    "titlu": "Crăciun fără semnal: Misiunea lui Yoyo",
-    "durata": 91,
-    "link": "https://www.cinemacity.ro/films/craciun-fara-semnal-misiunea-lui-yoyo-d/7797d2r",
-    "varsta": "AG",
-    "genuri": [
-     "aventură",
-     "animație",
-     "familie"
-    ]
-   },
    "8766d2r": {
     "titlu": "Prințesele vikinge",
     "durata": 90,
@@ -3795,6 +3690,25 @@
      "acțiune",
      "aventură",
      "comedie"
+    ]
+   },
+   "8414s2r": {
+    "titlu": "Vârcolacul",
+    "durata": 120,
+    "link": "https://www.cinemacity.ro/films/varcolacul/8414s2r",
+    "varsta": "IM18",
+    "genuri": [
+     "horror"
+    ]
+   },
+   "8535s2r": {
+    "titlu": "Zero A.D.: Nașterea lui Hristos",
+    "durata": 115,
+    "link": "https://www.cinemacity.ro/films/zero-ad-nasterea-lui-hristos/8535s2r",
+    "varsta": "AP12",
+    "genuri": [
+     "dramă",
+     "thriller"
     ]
    },
    "8246s2r": {
