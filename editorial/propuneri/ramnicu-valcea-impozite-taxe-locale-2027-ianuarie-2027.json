@@ -1,0 +1,65 @@
+{
+ "articol": {
+  "id": "ramnicu-valcea-impozite-taxe-locale-2027-ianuarie-2027",
+  "section": "ADMINISTRAȚIE",
+  "headline": "Râmnicu Vâlcea: bonificație de 10% la impozitele plătite integral până la 31 martie",
+  "dek": "Reducerea privește impozitele pe clădiri, terenuri și mașini pe 2027. O primește doar cine achită până atunci tot ce datorează bugetului local, inclusiv amenzile.",
+  "paragraphs": [
+   "Consiliul Local al municipiului Râmnicu Vâlcea a stabilit nivelul impozitelor, taxelor și al altor sume cuvenite bugetului local pentru 2027. Hotărârea nr. 484 a fost adoptată pe 22 decembrie 2026, cu 19 voturi „pentru”, 1 „împotrivă” și 3 abțineri, și se aplică de la 1 ianuarie 2027.",
+   "Bonificația de 10% la impozitul pe clădiri, teren și mijloace de transport se acordă persoanelor fizice și firmelor care plătesc anticipat, până la 31 martie 2027 inclusiv, toate obligațiile către bugetul local. Condiția se aplică pentru fiecare rol fiscal și privește orice fel de impozite și taxe, inclusiv amenzi. Sumele de până la 50 de lei inclusiv nu intră în bonificație.",
+   "Hotărârea cuprinde cotele și sumele fixe pentru impozitul pe clădiri, teren și mijloace de transport, taxele pentru certificate, avize și autorizații, taxele de reclamă și publicitate și taxa de divorț pe cale administrativă. Sunt stabilite și taxele din parcările cu plată, taxele de închiriere pentru bazele sportive și tarifele Poliției Locale.",
+   "Hotărârea mai prevede o reducere de 50% la impozitul pe clădirile rezidențiale la care proprietarii au făcut pe cheltuiala lor lucrări de creștere a performanței energetice, recomandate de auditorul energetic, și o reducere de 20% la impozitul pe mijloacele de transport hibride cu emisii de CO2 de cel mult 50 g/km. Creanțele fiscale restante la 31 decembrie 2026, mai mici de 40 de lei, se anulează.",
+   "Consiliul Local poate majora cu până la 500% impozitul pe clădirile neîngrijite și impozitul pe terenul agricol nelucrat timp de 2 ani consecutiv, în condițiile regulamentului aprobat prin Hotărârea nr. 94 din 28 martie 2019. Pentru terenul agricol, majorarea se aplică începând cu al treilea an, de la data procesului-verbal de constatare. Clădirile și terenurile vizate se stabilesc printr-o hotărâre a Consiliului Local."
+  ],
+  "sources": [
+   {
+    "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 484 din 22 decembrie 2026 privind impozitele și taxele locale pentru 2027",
+    "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/DDD1415969A70187C2258EDD0037A5C2/$FILE/hotarirea%20484%20-%2022%20decembrie%202026%20-%20aprobare%20impozite%20si%20taxe%20locale%202027.htm",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "VÂLCEA AZI"
+ },
+ "social": {
+  "facebook": "La Râmnicu Vâlcea, cine plătește până la 31 martie 2027 tot ce datorează bugetului local primește o bonificație de 10% la impozitul pe clădiri, teren și mașini. Contează și amenzile neplătite. Urmărește pagina VÂLCEA CLAR pentru știri utile din județ.",
+  "instagram": "Bonificație de 10% la impozitul pe clădiri, teren și mașini în Râmnicu Vâlcea, pentru cine achită până la 31 martie 2027 inclusiv tot ce datorează bugetului local, inclusiv amenzile. Așa prevede hotărârea Consiliului Local pentru 2027. Link în bio. #valcea #ramnicuvalcea"
+ },
+ "redactie": {
+  "element_id": "d8f1a7efdad1",
+  "sursa": "vocea-valcii",
+  "sursa_url": "https://vocea-valcii.ro/actualitate/harta-scumpirilor-in-judetul-valcea-in-2027-unde-cresc-taxele-unde-raman-neschimbate-si-in-ce-localitati-proprietarii-platesc-impozite-mai-mari/",
+  "tier": "T2",
+  "whitelist": false,
+  "risc": "altul",
+  "verificare": {
+   "ok": false,
+   "probleme": [
+    {
+     "fragment": "Cine plătește integral până la 31 martie primește o bonificație de 10%, iar locuința de domiciliu este scutită de impozit.",
+     "problema": "Dek-ul generalizează: bonificația privește impozitul pe clădiri, teren și mijloace de transport, nu orice plată, iar scutirea se aplică doar persoanelor fizice cu domiciliul în Râmnicu Vâlcea (și terenului aferent). Lipsește precizarea.",
+     "fel": "fapt",
+     "cere_schimbare": true
+    },
+    {
+     "fragment": "Râmnicu Vâlcea: impozitele și taxele locale pentru 2027, stabilite de Consiliul Local",
+     "problema": "Titlul nu spune ce se schimbă pentru oameni (scutirea de impozit pe locuința de domiciliu, bonificația de 10%), ci actul administrativ; ghidul cere în față ce se schimbă pentru cititor. Are și 83 de caractere, în limită.",
+     "fel": "stil",
+     "cere_schimbare": true
+    }
+   ],
+   "recomandare": "redactor",
+   "motiv": "Cifrele, datele și votul corespund hotărârii. Dek-ul este prea general (nu precizează că scutirea vizează persoanele fizice cu domiciliul în oraș, iar bonificația doar impozitele pe clădiri, teren și mijloace de transport), iar titlul pune actul administrativ în față, nu ce se schimbă pentru oameni. Aceste corecturi le face redactorul."
+  },
+  "probleme_prima_ciorna": 4,
+  "titlu": null,
+  "scris": "2027-01-02T13:57:07+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": [
+   "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/DDD1415969A70187C2258EDD0037A5C2/$FILE/hotarirea%20484%20-%2022%20decembrie%202026%20-%20aprobare%20impozite%20si%20taxe%20locale%202027.htm"
+  ]
+ },
+ "eveniment": null
+}
