@@ -13,7 +13,7 @@ import html
 SCARA = {
     'se-confirma': ('Se confirmă', '✓', '#12724f', 'Documentele găsite arată același lucru.'),
     'partial': ('Parțial adevărat', '≈', '#8a5a00', 'O parte se confirmă, dar lipsește ceva care schimbă înțelesul.'),
-    'nu-se-confirma': ('Nu se confirmă', '✕', '#b8334a', 'Cel puțin un document găsit arată altceva.'),
+    'nu-se-confirma': ('Nu se confirmă', '✕', '#b8334a', 'Documentele găsite nu o susțin sau arată altceva.'),
     'nu-se-poate-verifica': ('Nu se poate verifica', '?', '#5c574e', 'Nu există documente publice din care să reiasă.'),
 }
 OBLIGATORII = ('cine', 'afirmatie', 'rezultat', 'motiv', 'surse', 'data')
