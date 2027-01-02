@@ -792,6 +792,11 @@ def angajare_prea_deasa(articol: dict, element: dict, surse: list[dict], cand: d
     return None
 
 
+def ordine_scriere(e: dict) -> tuple:
+    """Ce se scrie întâi. La aceeași prioritate și același fel de sursă, restul județului trece înaintea Râmnicului."""
+    return e['triere']['prioritate'], e['tier'], e.get('zona') == 'Râmnicu Vâlcea', e['gasit']
+
+
 def doar_la_imobiliare(articol: dict) -> bool:
     return bool(articol.get('imobiliare')) and articol.get('relevanta', 'niciuna') == 'niciuna'
 
@@ -1244,7 +1249,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
     # 2-4. scriere, verificare, propunere
     de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'
                        and (not doar_alerte or e_urgent(e, surse_alerta))),
-                      key=lambda e: (e['triere']['prioritate'], e['tier'], e['gasit']))
+                      key=ordine_scriere)
     scrise = virale = 0
     # PR-urile deschise la rulările trecute n-au secțiune, deci angajările se recunosc după titlu
     angajari_propuse = [t for t in titluri_pr_deschise() if re.search(r'(?i)\bpost(ul|uri)?\b|\bangaj|\bconcurs|locuri de munc', t)]
