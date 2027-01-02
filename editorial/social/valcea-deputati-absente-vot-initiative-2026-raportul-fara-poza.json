@@ -1,0 +1,78 @@
+{
+ "id": "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
+ "headline": "Deputații de Vâlcea în 2026: între 11 și 136 de absențe la 418 voturi finale",
+ "dek": "Câte legi au trecut, cine a întrebat miniștrii și cine a lipsit la vot. Începem „Raportul fără poză”, serialul despre munca aleșilor din Vâlcea.",
+ "section": "ADMINISTRAȚIE",
+ "url": "https://valceaclar.ro/stiri/valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza/",
+ "published": "2027-01-02T07:51:17+02:00",
+ "facebook": "Vâlcea are șase deputați. La cele 418 voturi finale din 2026, unul a lipsit de 11 ori, altul de 136 de ori. Începem „Raportul fără poză”: ce au făcut aleșii județului, cu cifre oficiale și fără nume. Urmărește pagina VÂLCEA CLAR pentru episoadele următoare.",
+ "instagram": "Șase deputați de Vâlcea, 418 voturi finale în 2026. Cel mai prezent a lipsit la 11, cel mai absent la 136. Începe „Raportul fără poză”, serialul despre munca aleșilor, cu cifre oficiale și fără nume. Link în bio. #valcea #ramnicuvalcea",
+ "paragraphs": [
+  "Vâlcea are șase deputați. În 2026, Camera Deputaților a avut 418 voturi finale, adică cele prin care o lege trece sau cade. Cel mai prezent deputat de Vâlcea a lipsit la 11 dintre ele. Cel mai absent a lipsit la 136, aproape o treime.",
+  "Absența nu are motivul trecut în evidență: poate fi concediu medical sau delegație. Separat de absențe, Camera notează și „nu a votat”: 61 de voturi la deputatul AUR de la Râmnicu Vâlcea și 43 la cel de la Drăgășani. La ceilalți sunt între zero și cinci.",
+  "La sfârșit de an, unii aleși își prezintă rapoartele. Noi le punem lângă documentele oficiale și nu dăm nume: contează ce au făcut, nu cine apare în poză. Îi recunoașteți după funcție și partid. Pe cei doi de la AUR îi deosebim după orașul biroului parlamentar, iar pe cei doi de la PSD după comisia în care lucrează.",
+  "Cifra cea mai des întâlnită în rapoarte este numărul de inițiative legislative. O inițiativă nu este însă o lege: unele sunt încă în lucru, altele au fost respinse sau retrase. De la începutul mandatului, în decembrie 2024, cei șase deputați au semnat fiecare între 12 și 161 de inițiative. Graficul arată câte au ajuns legi.",
+  "Aceste legi nu au un singur autor. Cele 40 de legi semnate de cel puțin un deputat de Vâlcea au între 8 și 268 de semnatari, iar jumătate dintre ele au peste 50. Nouă instituie un an sau o zi: Anul Ilie Năstase, Anul Nadia Comăneci, Ziua Reginei Maria.",
+  "Prin întrebări și interpelări, un parlamentar cere explicații Guvernului, de exemplu despre CET, drumuri sau spital. În 2026, deputatul AUR de la Drăgășani a depus 41. Deputatul USR a depus 10 în tot mandatul, toate în 2025. Deputatul PSD de la Comisia juridică nu are niciuna în acest mandat.",
+  "Vâlcea are și doi senatori. De la începutul mandatului, Senatul a avut 112 ședințe cu vot electronic: senatorul PSD apare la 104, iar senatorul AUR la 91. Primul a depus 23 de întrebări și interpelări, al doilea niciuna.",
+  "Ce urmează? În episoadele viitoare luăm pe rând legile, întrebările și răspunsurile primite, apoi primarii și președintele Consiliului Județean. Aplicăm tuturor aceeași grilă: ce este gata și ce este doar promis, câți oameni ajută, cât costă și cine plătește. Birourile parlamentare pot trimite explicații la redactie@valceaclar.ro, iar noi le publicăm."
+ ],
+ "surse": [
+  {
+   "name": "Camera Deputaților — deputații aleși în circumscripția nr. 40 Vâlcea, cu fișele de activitate",
+   "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.ce?cir=39&leg=2024",
+   "tier": "T1"
+  },
+  {
+   "name": "Camera Deputaților — votul electronic în plen",
+   "url": "https://www.cdep.ro/ords/pls/steno/evot2015.data",
+   "tier": "T1"
+  },
+  {
+   "name": "Senatul României — fișele senatorilor",
+   "url": "https://www.senat.ro/FisaSenatori.aspx",
+   "tier": "T1"
+  }
+ ],
+ "sursa_url": "",
+ "whitelist": false,
+ "foto": null,
+ "grafic": {
+  "titlu": "Absențe la voturile finale din 2026",
+  "dupa": 1,
+  "randuri": [
+   [
+    "PNL",
+    136,
+    "136"
+   ],
+   [
+    "AUR, Drăgășani",
+    87,
+    "87"
+   ],
+   [
+    "AUR, Râmnicu Vâlcea",
+    54,
+    "54"
+   ],
+   [
+    "USR",
+    29,
+    "29"
+   ],
+   [
+    "PSD, Comisia de muncă",
+    14,
+    "14"
+   ],
+   [
+    "PSD, Comisia juridică",
+    11,
+    "11"
+   ]
+  ],
+  "nota": "Din 418 voturi finale. Sursa: Camera Deputaților, votul electronic, date citite pe 1 ianuarie 2027."
+ },
+ "fara_foto_context": false
+}
