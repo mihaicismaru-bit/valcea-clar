@@ -921,9 +921,11 @@ def deschide_pr(p: dict, foto: Path | None = None) -> str:
         _git('push', '-q', '-f', 'origin', ramura)
         repo = os.environ['GITHUB_REPOSITORY']
         body = corp_pr(p)
+        # subiectele din scanarea presei stau ca ciornă, care nu se poate publica, până le aprobă proprietarul
+        ciorna = ['-F', 'draft=true'] if p['redactie'].get('viral') else []
         rezultat = subprocess.run(
             ['gh', 'api', f'repos/{repo}/pulls', '-f', f'title={p["articol"]["headline"]}', '-f', f'head={ramura}',
-             '-f', 'base=main', '-f', f'body={body}', '--jq', '.html_url'],
+             '-f', 'base=main', '-f', f'body={body}', *ciorna, '--jq', '.html_url'],
             cwd=ROOT, check=True, capture_output=True, text=True)
         url = rezultat.stdout.strip()
         numar = url.rsplit('/', 1)[-1]

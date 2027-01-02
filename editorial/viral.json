@@ -1,6 +1,6 @@
 {
- "note": "Scanarea presei naționale și internaționale (scripts/viral.py). Presa e doar semnal: articolul se scrie numai din sursă oficială (stil.md, secțiunea 6). activ=false: se face doar clasamentul, nimic nu intră în coada redacției. prag = scorul de la care un subiect devine pistă; max_pe_zi = câte piste intră în coadă într-o zi.",
- "activ": false,
+ "note": "Scanarea presei naționale și internaționale (scripts/viral.py). Presa e doar semnal: articolul se scrie numai din sursă oficială (stil.md, secțiunea 6). activ=false: se face doar clasamentul, nimic nu intră în coada redacției. prag = scorul de la care un subiect devine pistă; max_pe_zi = câte piste intră în coadă într-o zi. Articolele ies ca pull request ciornă și se publică doar după aprobare.",
+ "activ": true,
  "prag": 65,
  "max_pe_zi": 2,
  "surse": [

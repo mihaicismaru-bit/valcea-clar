@@ -62,6 +62,15 @@ class ViralTests(unittest.TestCase):
         e, = self._ruleaza(True)
         self.assertEqual((e['tier'], e['stare'], e['sursa']), ('T2', 'de_scris', 'viral'))
 
+    def test_articolul_din_scanare_iese_ca_ciorna(self):
+        for viralul in ({'scor': 80}, None):
+            p = {'articol': {'id': 'x', 'headline': 'T'}, 'redactie': {'viral': viralul}}
+            with patch.object(redactie, '_git', return_value='main'), patch.object(redactie, 'scrie_json'), \
+                    patch.object(redactie, 'corp_pr', return_value=''), patch.dict('os.environ', {'GITHUB_REPOSITORY': 'a/b'}), \
+                    patch.object(redactie.subprocess, 'run', return_value=SimpleNamespace(stdout='https://x/1')) as run:
+                redactie.deschide_pr(p)
+            self.assertEqual('draft=true' in run.call_args_list[0].args[0], bool(viralul))
+
     def test_surse_oficiale_internationale(self):
         self.assertTrue(cautare.e_oficial('https://www.centcom.mil/MEDIA/PRESS-RELEASES/1', set(), set()))
         self.assertFalse(cautare.e_oficial('https://www.bbc.com/news/1', set(), set()))
