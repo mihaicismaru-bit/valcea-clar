@@ -457,6 +457,15 @@ class RedactieTests(unittest.TestCase):
         self.assertEqual(text, 'Titlu\nCorp text')
 
 
+class OrdineTests(unittest.TestCase):
+    def test_restul_judetului_inaintea_ramnicului_la_aceeasi_prioritate(self):
+        def e(zona, prioritate, gasit):
+            return {'zona': zona, 'tier': 'T1', 'gasit': gasit, 'triere': {'prioritate': prioritate}}
+        coada = [e('Râmnicu Vâlcea', '2', '1'), e('Brezoi', '2', '2'), e('Râmnicu Vâlcea', '1', '3')]
+        self.assertEqual([(x['zona'], x['triere']['prioritate']) for x in sorted(coada, key=redactie.ordine_scriere)],
+                         [('Râmnicu Vâlcea', '1'), ('Brezoi', '2'), ('Râmnicu Vâlcea', '2')])
+
+
 class IntegreazaTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

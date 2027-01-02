@@ -167,6 +167,22 @@ class AnSiTaiereTests(unittest.TestCase):
                           if s.get('activ', True) and re.search(r'20[2-3]\d', s['url'])], [])
 
 
+class AnuntCurentTests(unittest.TestCase):
+    PAGINA = """<a href='pag_contact.php'>Contact</a><p><a class='link44' id='treizeci'> Anunt public </a></h3>
+<font id='data_anunt'>18 Decembrie 2026</font><font id='vizit_anunt'> Nr vizite: 61 </td></table></p>
+<p style='x'> Privind rezultatul campaniei de depunere a proiectelor</p>
+<a href='read_nou.php?ID=314' class='link44' id='151'><font size='2'> mai mult...</font></a>
+<a href='index.php?pag=2'>2</a>"""
+
+    def test_titlul_de_deasupra_ajunge_la_link(self):
+        self.assertEqual(colectare.anunt_curent(self.PAGINA, 'https://daesti.ro/'), [{
+            'url': 'https://daesti.ro/read_nou.php?ID=314',
+            'text': 'Anunt public · 18 Decembrie 2026 · Privind rezultatul campaniei de depunere a proiectelor'}])
+
+    def test_fara_anunt_nu_inventeaza(self):
+        self.assertEqual(colectare.anunt_curent("<a href='pag_contact.php'>Contact</a>", 'https://daesti.ro/'), [])
+
+
 class TestAmorsare(unittest.TestCase):
     def test_alege_titluri_lungi_nedublate(self):
 

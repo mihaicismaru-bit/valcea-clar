@@ -20,7 +20,9 @@ on:
       - '.github/workflows/colectare.yml'
 
 concurrency:
-  group: valcea-clar-redactie-coada  # comun cu redactie.yml: ambele scriu coada.json
+  # comun cu redactie.yml: ambele scriu coada.json. Proba din PR nu scrie nimic și are grupul ei,
+  # altfel un push pe un PR scoate din așteptare o rulare a redacției.
+  group: ${{ github.event_name == 'pull_request' && format('colectare-proba-{0}', github.ref) || 'valcea-clar-redactie-coada' }}
   cancel-in-progress: false
 
 jobs:
