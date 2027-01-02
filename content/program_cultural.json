@@ -2100,37 +2100,11 @@
   "aby-stage-bar": "2027-01-02"
  },
  "cinema": {
-  "la": "2027-01-02T13:32+02:00",
+  "la": "2027-01-02T13:39+02:00",
   "zile": [
    {
     "zi": "2027-01-02",
     "filme": [
-     {
-      "film": "8766d2r",
-      "seanse": [
-       {
-        "start": "2027-01-02T13:20",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801492?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-02T16:10",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801780?lang=ro",
-        "epuizat": false
-       },
-       {
-        "start": "2027-01-02T17:15",
-        "format": "2D",
-        "limba": "dublat",
-        "link": "https://tickets.cinemacity.ro/api/order/801207?lang=ro",
-        "epuizat": false
-       }
-      ]
-     },
      {
       "film": "8394s2r",
       "seanse": [
@@ -2264,6 +2238,25 @@
         "format": "3D",
         "limba": "subtitrat",
         "link": "https://tickets.cinemacity.ro/api/order/801683?lang=ro",
+        "epuizat": false
+       }
+      ]
+     },
+     {
+      "film": "8766d2r",
+      "seanse": [
+       {
+        "start": "2027-01-02T16:10",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801780?lang=ro",
+        "epuizat": false
+       },
+       {
+        "start": "2027-01-02T17:15",
+        "format": "2D",
+        "limba": "dublat",
+        "link": "https://tickets.cinemacity.ro/api/order/801207?lang=ro",
         "epuizat": false
        }
       ]
