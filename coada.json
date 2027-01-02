@@ -1,144 +1,5 @@
 [
  {
-  "id": "19c2ca9c80c6",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/fantezii-de-iarna/",
-  "text": "FANTEZII DE IARNA",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "19c2ca9c80c6",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Anunț de eveniment din agenda T2, fără sursă oficială; posibil reclamă de eveniment."
-  }
- },
- {
-  "id": "272835b76205",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/28/acum-accident-rutier-cu-doua-victime-pe-dj-676-la-slatioara/",
-  "text": "ACUM – Accident rutier cu două victime pe DJ 676, la Slătioara",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "asteapta_oficial",
-  "triere": {
-   "id": "272835b76205",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "2",
-   "motiv": "Accident rutier cu două victime pe DJ 676, fapt divers; sursă T2, de confirmat cu ISU sau Poliția Vâlcea înainte de publicare."
-  }
- },
- {
-  "id": "b9b2524c1083",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/28/foto-tragedie-la-baile-olanesti-un-tanar-de-27-de-ani-a-murit-dupa-ce-a-cazut-cu-atv-ul-in-albia-unui-rau/",
-  "text": "FOTO- Tragedie la Băile Olănești. Un tânăr de 27 de ani a murit după ce a căzut cu ATV-ul în albia unui râu",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b9b2524c1083",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "2",
-   "motiv": "Același eveniment ca ATV-ul căzut în albia unui râu, deja tratat prin linkul d19b8744deb5; nu se publică separat."
-  }
- },
- {
-  "id": "b45908a37674",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/28/revelion-2027-la-ramnicu-valcea-lora-muzica-live-si-foc-de-artificii-in-centrul-orasului/",
-  "text": "Revelion 2027 la Râmnicu Vâlcea: Lora, muzică live și foc de artificii în centrul orașului",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "b45908a37674",
-   "e_stire": true,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Eveniment public de Revelion în centrul Râmnicului, cu program util pentru cititori; sursă T2, de confirmat la organizator."
-  },
-  "surse_de_baza": [
-   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---primaria-municipiului-ramnicu-valcea--1625767"
-  ],
-  "baza_citita": [
-   "https://agerpres.ro/comunicate/2026/12/28/comunicat-de-presa---primaria-municipiului-ramnicu-valcea--1625767"
-  ],
-  "motiv": "dublură: ramnicu-valcea-revelion-2027-scuarul-mircea-cel-batran-decembrie-2026 există deja"
- },
- {
-  "id": "3a1be7d80566",
-  "sursa": "opinia-valcea",
-  "sursa_nume": "Opinia Vâlcea",
-  "url": "https://www.opiniavl.ro/2026/12/28/traditia-continua-la-ramnicu-valcea-revelion-in-centrul-orasului-si-foc-de-artificii-la-miezul-noptii-dintre-ani/",
-  "text": "Read More Read more about Tradiția continuă la Râmnicu Vâlcea: Revelion în centrul orașului și foc de artificii la miezul nopții dintre ani!",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "3a1be7d80566",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Deja acoperit: același eveniment de Revelion ca linkul b45908a37674."
-  }
- },
- {
-  "id": "aa8444e93973",
-  "sursa": "isj-valcea",
-  "sursa_nume": "ISJ Vâlcea — Inspectoratul Școlar",
-  "url": "https://www.isjvalcea.ro/elevi/programe-nationale",
-  "text": "Programe nationale",
-  "tier": "T1",
-  "whitelist": true,
-  "zona": "Județ",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "aa8444e93973",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Pagină de meniu a ISJ Vâlcea, nu o știre."
-  }
- },
- {
   "id": "74f37cfb3130",
   "sursa": "agerpres-comunicate",
   "sursa_nume": "AGERPRES — comunicate ale instituțiilor din Vâlcea",
@@ -9162,5 +9023,77 @@
   "surse_de_baza": [],
   "baza_citita": [],
   "motiv": "doar în presă, fără pagină oficială"
+ },
+ {
+  "id": "5283c36c27b9",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2027/01/02/cod-galben-de-vant-puternic-in-nordul-judetului-valcea-rafale-de-pana-la-120-km-h-la-munte/",
+  "text": "Cod galben de vânt puternic în nordul județului Vâlcea. Rafale de până la 120 km/h la munte",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T09:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "9dffd0b9c607",
+  "sursa": "se-intampla-in-valcea",
+  "sursa_nume": "Se întâmplă în Vâlcea",
+  "url": "https://seintamplainvalcea.ro/2027/01/02/valcea-vrea-sa-atraga-turisti-din-turcia-pentru-tratamente-in-statiunile-balneare/",
+  "text": "Vâlcea vrea să atragă turiști din Turcia pentru tratamente în stațiunile balneare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T09:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "1f48e2117f9e",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/doua-parcuri-de-joaca-vor-fi-amenajate-la-sirineasa-si-ciorasti-primaria-se-pregateste-sa-inceapa-lucrarile/",
+  "text": "Două parcuri de joacă vor fi amenajate la Șirineasa și Ciorăști. Primăria se pregătește să înceapă lucrările",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T09:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "d7119b4438ad",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/cs-valcea-1924-incepe-2027-de-pe-locul-secund-sase-meciuri-importante-ii-asteapta-pe-lupii-negri-in-luna-ianuarie/",
+  "text": "CS Vâlcea 1924 începe 2027 de pe locul secund! Șase meciuri importante îi așteaptă pe Lupii Negri în luna ianuarie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T09:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "ab5befc1ca7d",
+  "sursa": "eveniment-valcean",
+  "sursa_nume": "Eveniment Vâlcean",
+  "url": "https://evenimentvalcean.ro/2-ianuarie-o-zi-neagra-in-istoria-valcii-locul-din-ramnicu-valcea-unde-a-fost-ucis-un-domnitor-al-tarii-romanesti/",
+  "text": "2 ianuarie, o zi neagră în istoria Vâlcii! Locul din Râmnicu Vâlcea unde a fost ucis un domnitor al Țării Românești",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T09:53:25+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0959f4b67918",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/fapt-divers/2027-incepe-cu-un-val-de-scumpiri-pentru-ce-vor-scoate-romanii-mai-multi-bani-din-buzunare/",
+  "text": "2027 începe cu un VAL DE SCUMPIRI! Pentru ce vor scoate românii mai mulți bani din buzunare",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T09:53:25+00:00",
+  "stare": "nou"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-02T07:10:37+00:00",
+ "cand": "2027-01-02T09:53:25+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -166,7 +166,7 @@
    "sursa": "se-intampla-in-valcea",
    "http": 200,
    "linkuri": 55,
-   "noi": 0,
+   "noi": 2,
    "eroare": ""
   },
   {
@@ -390,14 +390,14 @@
    "sursa": "eveniment-valcean",
    "http": 200,
    "linkuri": 51,
-   "noi": 0,
+   "noi": 3,
    "eroare": ""
   },
   {
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 66,
-   "noi": 0,
+   "noi": 1,
    "eroare": ""
   },
   {
@@ -472,31 +472,31 @@
   },
   {
    "sursa": "comuna-fartatesti",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 133,
    "noi": 0,
-   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "eroare": ""
   },
   {
    "sursa": "comuna-fauresti",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 1191,
    "noi": 0,
-   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "eroare": ""
   },
   {
    "sursa": "comuna-tomsani",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 127,
    "noi": 0,
-   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "eroare": ""
   },
   {
    "sursa": "comuna-pietrari",
-   "http": "-",
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 115,
    "noi": 0,
-   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "eroare": ""
   },
   {
    "sursa": "comuna-stanesti",
@@ -913,10 +913,10 @@
   },
   {
    "sursa": "comuna-susani",
-   "http": 503,
-   "linkuri": 0,
+   "http": 200,
+   "linkuri": 150,
    "noi": 0,
-   "eroare": "HTTP 503"
+   "eroare": ""
   },
   {
    "sursa": "comuna-sinesti",
