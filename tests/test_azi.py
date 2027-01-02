@@ -28,7 +28,7 @@ COD = [{'fel': 'avertizare', 'culoare': 'galben', 'judete': ['VL'], 'text': 'Int
 def mesaj(interval, munte='1', judet='0', pana='2027-01-05T10:00'):
     """Forma avertizării ANM din 2 ianuarie 2027: județul fără cod, munții cu cod, fenomenele doar în mesaj."""
     return {'avertizare': [{'@attributes': {'fenomeneVizate': 'conform textelor;', 'intervalul': interval, 'dataExpirarii': pana, 'mesaj':
-            '<p><strong>Fenomene vizate și zone afectate: ploi însemnate cantitativ în județele Arad și Bihor</strong></p>'
+            '<p><strong>Fenomene vizate și zone afectate: ploi însemnate cantitativ în Arad și estul Munteniei</strong></p>'
             '<p><strong>Fenomene vizate și zone afectate: intensificări ale v&acirc;ntului în zona montană</strong></p>'},
         'judet': [{'@attributes': {'cod': 'VL', 'culoare': judet}}], 'zona': [{'@attributes': {'cod': 'AB_munte_1', 'culoare': '3'}}, {'@attributes': {'cod': 'VL_munte', 'culoare': munte}}]}]}
 

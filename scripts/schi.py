@@ -249,7 +249,7 @@ def fenomene(date: dict, munte: bool) -> str:
     blocuri = [text_simplu(p) for p in re.findall(r'(?is)<p\b.*?</p>', str(date.get('mesaj') or ''))]
     sectiuni = [b.split(':', 1)[1].strip().rstrip('.;') for b in blocuri if re.match(r'(?i)fenomene vizate[^:]*:', b)]
     if munte:
-        sectiuni = [s for s in sectiuni if re.search(r'(?i)munte|munți|montan', s)]
+        sectiuni = [s for s in sectiuni if re.search(r'(?i)\bmunte\b|\bmunți|\bmontan', s)]
     return '; '.join(sectiuni) if munte or len(sectiuni) == 1 else ''
 
 
