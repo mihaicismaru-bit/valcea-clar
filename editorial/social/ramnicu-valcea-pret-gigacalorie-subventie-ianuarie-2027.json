@@ -14,7 +14,8 @@
   "De la 1 ianuarie 2027, locatarii de la bloc din Râmnicu Vâlcea plătesc 204,18 lei pe gigacalorie, cu TVA. În noiembrie, prețul era 501,38 lei. Primarul PSD al municipiului spune că este „cel mai mic preț plătit de populație pentru apă caldă și căldură din toată țara”.",
   "Căldura nu s-a ieftinit la fel de mult. Prețul întreg al unei gigacalorii este 836,12 lei, cu TVA. Locatarul plătește 204,18 lei, iar diferența de 631,93 lei este subvenție. Cifrele sunt în proiectul de hotărâre pregătit pentru ședința de îndată din 29 decembrie. În bilanțul anului, primarul spune că majorarea subvenției a fost obținută.",
   "De unde vin banii? Subvenția se plătește din bugetul local. Pe 28 decembrie, Guvernul a alocat orașului 10 milioane de lei din Fondul de rezervă, pentru serviciul de căldură. Sunt bani strânși din taxele tuturor, inclusiv ale celor care se încălzesc cu centrală proprie. La CET erau racordate 23.543 de apartamente în 2024, adică 44% din locuințele orașului.",
-  "Unde ajung banii? După tariful aprobat, 481,30 lei din fiecare gigacalorie sunt pentru producerea căldurii, la prețul stabilit de ANRE pentru centrala firmei private Autoro. Alți 271,96 lei sunt pentru transport și distribuție, adică pentru CET Govora. TVA înseamnă 82,86 lei. Aceasta este împărțirea din tarif, nu situația plăților făcute.",
+  "Unde ajung banii? Căldura din acest preț nu este produsă de CET Govora, ci de o centrală privată, numită CET Autoro. Ea livrează apă fierbinte în rețeaua orașului, iar CET Govora o duce până la bloc. După tarif, 481,30 lei din fiecare gigacalorie sunt pentru Autoro. Alți 271,96 lei sunt pentru transport și distribuție, adică pentru CET Govora. TVA înseamnă 82,86 lei. Aceasta este împărțirea din tarif, nu situația plăților făcute.",
+  "Cine este Autoro? SC Autoro SRL este o firmă privată. Potrivit Registrului Comerțului, la 28 decembrie 2026 avea un singur asociat, Ion Bușcă, care este administratorul firmei din 1994. Centrala firmei produce și curent, și căldură. Prețul la care vinde căldura a fost aprobat de Autoritatea Națională de Reglementare în domeniul Energiei (ANRE), prin Decizia 2529 din 26 octombrie 2026.",
   "Cât costă aceeași căldură cu centrală proprie? Pentru o gigacalorie, o centrală cu randament de 90% consumă gaz de circa 427 de lei, cu TVA. Am folosit oferta Engie valabilă la început de ianuarie, de 0,33 lei pe kWh în rețeaua Distrigaz Sud. La un randament între 85% și 95%, suma este între 404 și 452 de lei. Centrala, montajul, reviziile și curentul ei se plătesc separat.",
   "Este subvenționat gazul? Nu prin plăți de la buget pentru fiecare kWh, cum se întâmplă la gigacalorie. Prețul este însă protejat prin lege până la 31 martie 2027. Producătorii trebuie să vândă gazul pentru populație cu 110 lei pe MWh, iar partea furnizorului este de cel mult 15 lei pe MWh. Regula celor 110 lei se aplică și gazului folosit pentru căldura livrată populației în sistem centralizat.",
   "Este cel mai mic preț din țară? La Cernavodă, operatorul local a anunțat de la 1 august 2026 un preț pentru populație de 96,01 lei pe MWh, adică circa 112 lei pe gigacalorie, fără TVA. La Râmnicu Vâlcea, prețul fără TVA este 183,95 lei. În București era 330 de lei. Cei racordați direct la rețeaua principală din Râmnicu Vâlcea plătesc mai puțin: 65,52 lei, fără TVA.",
@@ -24,6 +25,11 @@
   {
    "name": "Primăria Râmnicu Vâlcea — proiectul de hotărâre privind prețul energiei termice de la 1 ianuarie 2027, referatul și raportul (29 decembrie)",
    "url": "https://primariavl.ro/documente/2026/disp-attached/6b33a7a9e3f27_2._Proiect_de_hotarare_analizare_pret_energie_termica_incepand_cu_01.01.2027.pdf",
+   "tier": "T1"
+  },
+  {
+   "name": "Registrul Comerțului — certificat constatator pentru Autoro SRL (28 decembrie 2026)",
+   "url": "https://www.onrc.ro/",
    "tier": "T1"
   },
   {
