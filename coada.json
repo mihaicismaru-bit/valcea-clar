@@ -1,27 +1,5 @@
 [
  {
-  "id": "8b73109fed31",
-  "sursa": "zilesinopti-valcea",
-  "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",
-  "url": "https://zilesinopti.ro/evenimente/motanul-incaltat-17/",
-  "text": "Motanul incaltat",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "Râmnicu Vâlcea",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "8b73109fed31",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Agendă de evenimente de pe un site T2, fără comunicat oficial al organizatorului; nu se scrie din presă."
-  }
- },
- {
   "id": "19c2ca9c80c6",
   "sursa": "zilesinopti-valcea",
   "sursa_nume": "Zile și Nopți — agenda Râmnicu Vâlcea",

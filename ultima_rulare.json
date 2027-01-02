@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-02T07:02:00+00:00",
+ "cand": "2027-01-02T07:10:37+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -89,6 +89,20 @@
    "sursa": "brezoi",
    "http": 200,
    "linkuri": 86,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "brezoi-proiecte-hcl",
+   "http": 200,
+   "linkuri": 8,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "cnair-restrictii",
+   "http": 200,
+   "linkuri": 7,
    "noi": 0,
    "eroare": ""
   },
@@ -184,9 +198,23 @@
    "eroare": ""
   },
   {
+   "sursa": "primaria-ocnele-mari",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
    "sursa": "primaria-babeni",
    "http": 200,
    "linkuri": 214,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "primaria-berbesti",
+   "http": 200,
+   "linkuri": 55,
    "noi": 0,
    "eroare": ""
   },
@@ -444,31 +472,31 @@
   },
   {
    "sursa": "comuna-fartatesti",
-   "http": 200,
-   "linkuri": 133,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "sursa": "comuna-fauresti",
-   "http": 200,
-   "linkuri": 1191,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "sursa": "comuna-tomsani",
-   "http": 200,
-   "linkuri": 127,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "sursa": "comuna-pietrari",
-   "http": 200,
-   "linkuri": 115,
+   "http": "-",
+   "linkuri": 0,
    "noi": 0,
-   "eroare": ""
+   "eroare": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "sursa": "comuna-stanesti",
@@ -564,14 +592,14 @@
   {
    "sursa": "comuna-budesti",
    "http": 200,
-   "linkuri": 85,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
   {
    "sursa": "comuna-nicolae-balcescu",
    "http": 200,
-   "linkuri": 75,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   },
@@ -614,6 +642,419 @@
    "sursa": "fra-atletism",
    "http": 200,
    "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-amarasti",
+   "http": 200,
+   "linkuri": 135,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-copaceni",
+   "http": 200,
+   "linkuri": 102,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-creteni",
+   "http": 200,
+   "linkuri": 96,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-dragoesti",
+   "http": 200,
+   "linkuri": 86,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-ionesti",
+   "http": 200,
+   "linkuri": 106,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-lalosu",
+   "http": 200,
+   "linkuri": 157,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-lapusata",
+   "http": 200,
+   "linkuri": 93,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-maldaresti",
+   "http": 200,
+   "linkuri": 106,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-olanu",
+   "http": 200,
+   "linkuri": 97,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-prundeni",
+   "http": 200,
+   "linkuri": 142,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-sutesti",
+   "http": 200,
+   "linkuri": 186,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-tetoiu",
+   "http": 200,
+   "linkuri": 106,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-valea-mare",
+   "http": 200,
+   "linkuri": 78,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-ghioroiu",
+   "http": 200,
+   "linkuri": 138,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-ladesti",
+   "http": 200,
+   "linkuri": 174,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-scundu",
+   "http": 200,
+   "linkuri": 107,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-alunu",
+   "http": 200,
+   "linkuri": 62,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-berislavesti",
+   "http": 200,
+   "linkuri": 142,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-bunesti",
+   "http": 200,
+   "linkuri": 10,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-caineni",
+   "http": 200,
+   "linkuri": 17,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-costesti",
+   "http": 200,
+   "linkuri": 27,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-danicei",
+   "http": 200,
+   "linkuri": 7,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-diculesti",
+   "http": 200,
+   "linkuri": 157,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-francesti",
+   "http": 200,
+   "linkuri": 71,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-glavile",
+   "http": 200,
+   "linkuri": 110,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-lacusteni",
+   "http": 200,
+   "linkuri": 37,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-livezi",
+   "http": 200,
+   "linkuri": 198,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-maciuca",
+   "http": 200,
+   "linkuri": 178,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-malaia",
+   "http": 200,
+   "linkuri": 56,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-mateesti",
+   "http": 200,
+   "linkuri": 7,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-mitrofani",
+   "http": 200,
+   "linkuri": 98,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-muereasca",
+   "http": 200,
+   "linkuri": 92,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-otesani",
+   "http": 200,
+   "linkuri": 8,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-pesceana",
+   "http": 200,
+   "linkuri": 68,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-sirineasa",
+   "http": 200,
+   "linkuri": 93,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-slatioara",
+   "http": 200,
+   "linkuri": 277,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-stoenesti",
+   "http": 200,
+   "linkuri": 94,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-stroesti",
+   "http": 200,
+   "linkuri": 189,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-susani",
+   "http": 503,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": "HTTP 503"
+  },
+  {
+   "sursa": "comuna-sinesti",
+   "http": 200,
+   "linkuri": 72,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-lungesti",
+   "http": 200,
+   "linkuri": 96,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-pausesti",
+   "http": 200,
+   "linkuri": 11,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-bujoreni",
+   "http": 200,
+   "linkuri": 41,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-gradistea",
+   "http": 200,
+   "linkuri": 123,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-boisoara",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-cernisoara",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-daesti",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-golesti",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-gusoeni",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-milcoiu",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-orlesti",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-perisani",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-popesti",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-racovita",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-runcu",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-salatrucel",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-stoilesti",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-titesti",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "comuna-voicesti",
+   "http": 200,
+   "linkuri": 1,
    "noi": 0,
    "eroare": ""
   }
