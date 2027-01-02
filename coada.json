@@ -8993,7 +8993,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "400ed3b5e4d3",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Alertă de dispariție a unei minore din Râmnicu Vâlcea, utilă pentru cititori; sursă T2, de verificat la poliție. Minora nu se identifică."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "909ce5cb258e",
@@ -9005,7 +9018,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "909ce5cb258e",
+   "e_stire": true,
+   "din_valcea": false,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Scumpirea motorinei de la 1 ianuarie afectează șoferii din Vâlcea; nu e acoperită de titlul despre apă, rovinietă și tarife, dar sursa e T2, de căutat documentul oficial."
+  }
  },
  {
   "id": "f996ecc58eb0",
@@ -9017,7 +9040,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f996ecc58eb0",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Alertă de dispariție a unei minore din Râmnicu Vâlcea (400ed3b5e4d3)"
+  }
  },
  {
   "id": "caa300e1530e",
@@ -9029,7 +9062,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "caa300e1530e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Alertă de dispariție a unei minore din Râmnicu Vâlcea (400ed3b5e4d3)"
+  }
  },
  {
   "id": "d8f1a7efdad1",
@@ -9041,7 +9084,24 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "propus",
+  "triere": {
+   "id": "d8f1a7efdad1",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Harta impozitelor locale din 2027 pe localități, utilă proprietarilor; nu e același subiect cu titlurile publicate. Sursă T2, de verificat în hotărârile consiliilor locale."
+  },
+  "surse_de_baza": [
+   "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/DDD1415969A70187C2258EDD0037A5C2/$FILE/hotarirea%20484%20-%2022%20decembrie%202026%20-%20aprobare%20impozite%20si%20taxe%20locale%202027.htm"
+  ],
+  "baza_citita": [
+   "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/DDD1415969A70187C2258EDD0037A5C2/$FILE/hotarirea%20484%20-%2022%20decembrie%202026%20-%20aprobare%20impozite%20si%20taxe%20locale%202027.htm"
+  ],
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/433"
  },
  {
   "id": "4ca3a8bc1b9d",
@@ -9053,7 +9113,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "4ca3a8bc1b9d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "persoane",
+   "fapt_divers": true,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Deces al unei persoane private, fără informație utilă pentru cititori și fără sursă oficială; nu se scrie din presă."
+  }
  },
  {
   "id": "efa578627c10",
@@ -9065,7 +9135,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "efa578627c10",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Clasament turistic de opinie, nu știre utilă sau anunț."
+  }
  },
  {
   "id": "f4af82e01d1d",
@@ -9077,7 +9157,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T13:53:42+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "f4af82e01d1d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Articol general de cost al vieții din presă; cifrele și faptele sunt deja acoperite de titluri publicate, iar cifra de 11.600 de lei nu are sursă oficială."
+  }
  },
  {
   "id": "ig-557a9cbf6e",
@@ -9085,18 +9175,52 @@
   "sursa_nume": "SCM Râmnicu Vâlcea (handbal) (Instagram)",
   "url": "https://www.instagram.com/p/DhsYUTOoj4V/",
   "text": "🎟️ Biletele pentru meciul cu CSM Iași sunt disponibile online Ne pregătim pentru un nou duel în Sala Sporturilor Traian, iar biletele pentru partida cu CSM Iași sunt deja disponibile online, pe platforma BLT. Pentru cei care preferă să cumpere biletele direct de la casieria sălii, vă așteptăm confor",
-  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2027-01-02\n\n🎟️ Biletele pentru meciul cu CSM Iași sunt disponibile online\n\nNe pregătim pentru un nou duel în Sala Sporturilor Traian, iar biletele pentru partida cu CSM Iași sunt deja disponibile online, pe platforma BLT.\n\nPentru cei care preferă să cumpere biletele direct de la casieria sălii, vă așteptăm conform următorului program:\n\n📅 Marți, 5 ianuarie: 16:00 - 18:30 \n📅 Miercuri, 6 ianuarie: 14:00 - 18:00\n\n🏟️ Ne revedem în polivalentă!\n\n#teamValcea \n#powerGirls\n",
+  "text_sursa": "Postare publică pe Instagram a contului @scmrmvl\nTitular: SCM Râmnicu Vâlcea (handbal), echipa de handbal feminin\nData postării: 2027-01-02\n\n🎟️ Biletele pentru meciul cu CSM Iași sunt disponibile online\n\nNe pregătim pentru un nou duel în Sala Sporturilor Traian, iar biletele pentru partida cu CSM Iași sunt deja disponibile online, pe platforma BLT.\n\nPentru cei care preferă să cumpere biletele direct de la casieria sălii, vă așteptăm conform următorului program:\n\n📅 Marți, 5 ianuarie: 16:00 - 18:30 \n📅 Miercuri, 6 ianuarie: 14:00 - 18:00\n\n🏟️ Ne revedem în polivalentă!\n\n#teamValcea \n#powerGirls\n\n[TEXTUL DE PE IMAGINEA POSTĂRII]\nLIGA FLORILOR MOL · ETAPA 12\n\nSCM RÂMNICU VÂLCEA\nCSM IAȘI\n\n#teamValcea #powerGirls\n\n6 IAN 18:00 | SALA SPORTURILOR \"TRAIAN\"\n",
   "tier": "T2",
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2027-01-02T13:54:47+00:00",
-  "stare": "nou",
+  "stare": "respins",
   "club": true,
   "foto": {
    "fisier_stare": "vedete/ig-557a9cbf6e.jpg",
    "credit": "SCM Râmnicu Vâlcea",
    "sursa": "https://www.instagram.com/p/DhsYUTOoj4V/",
-   "legenda": "Imagine publicată de SCM Râmnicu Vâlcea (handbal) pe Instagram."
+   "legenda": "Imagine publicată de SCM Râmnicu Vâlcea (handbal) pe Instagram.",
+   "afis": true
+  },
+  "inceput": "LIGA FLORILOR MOL · ETAPA 12 SCM RÂMNICU VÂLCEA CSM IAȘI #teamValcea #powerGirls 6 IAN 18:00 | SALA SPORTURILOR \"TRAIAN\"",
+  "triere": {
+   "id": "ig-557a9cbf6e",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de vânzare de bilete, promovare; programul meciului e deja acoperit de titlul cu cinci meciuri acasă în ianuarie."
+  }
+ },
+ {
+  "id": "2c476dbb05eb",
+  "sursa": "cautare",
+  "sursa_nume": "Gazeta de Sud — Vâlcea",
+  "url": "https://www.gds.ro/Sport/2027-01-02/calendarul-principalelor-evenimente-sportive-din-2027-trimestrul-i/",
+  "text": "Calendarul principalelor evenimente sportive din 2027 ( Trimestrul I)",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T13:57:07+00:00",
+  "stare": "respins",
+  "triere": {
+   "id": "2c476dbb05eb",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Calendar general de evenimente sportive naționale și internaționale, fără legătură clară cu Vâlcea."
   }
  }
 ]
