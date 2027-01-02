@@ -62,6 +62,7 @@ FALLBACK_BETA = 'server-side-fallback-2026-07-01'
 LIMITA_LUNARA_USD = float(os.environ.get('REDACTIE_LIMITA_USD', '45'))
 MAX_ARTICOLE_PE_RULARE = int(os.environ.get('REDACTIE_MAX_ARTICOLE', '2'))
 MAX_TRIERE_PE_RULARE = 60
+MAX_VIRALE_PE_RULARE = 1  # peste MAX_ARTICOLE_PE_RULARE: nu iau locul știrilor locale
 MAX_TEXT_SURSA = 40_000
 MAX_INCEPUT = 2_500  # cât din pagină vede trierea, la un titlu generic
 MAX_INCERCARI_BLOCATE = 8  # două zile, la 4 rulări pe zi
@@ -73,7 +74,7 @@ PRETURI = {MODEL_TRIERE: (0.10, 0.50), MODEL_SCRIERE: (2.00, 10.00)}
 
 SECTIUNI = ['UTIL', 'ADMINISTRAȚIE', 'URGENȚE', 'SIGURANȚĂ', 'MOBILITATE', 'EVENIMENTE', 'CULTURĂ',
             'SPORT', 'LOCURI DE MUNCĂ', 'ECONOMIE', 'MEDIU', 'SĂNĂTATE', 'BANI PUBLICI', 'COMUNITATE',
-            'ENERGIE', 'EDUCAȚIE']
+            'ENERGIE', 'EDUCAȚIE', 'ACTUALITATE']
 PRODUSE = ['PE SCURT', 'VÂLCEA AZI', 'CE URMEAZĂ', 'WEEKEND CLAR']
 # Știrile imobiliare stau pe pagina „Imobiliare”. În fluxul principal intră doar cu unul din motivele de mai jos.
 SECTIUNE_IMOBILIARE = 'IMOBILIARE'
@@ -548,6 +549,13 @@ ROL_TITLU = (
 )
 
 
+CERERE_VIRAL = (
+    'Subiect național sau internațional, ales prin scanarea presei (secțiunea 6c a ghidului). Nu îl respinge pentru că '
+    'nu e din Vâlcea: întrebarea e dacă îi privește pe cititorii din județ. Spune în primul paragraf ce se schimbă pentru ei, '
+    'numai dacă reiese din sursă; nu lega forțat subiectul de Vâlcea și nu pune Vâlcea în titlu dacă sursa nu vorbește de ea.'
+)
+
+
 def titlu_acceptabil(titlu: str, articol: dict) -> bool:
     """Un titlu rescris intră numai dacă respectă lungimea și nu aduce cifre care nu sunt în articol."""
     cifre = lambda text: set(re.findall(r'\d+(?:[.,:]\d+)*', text))
@@ -644,6 +652,8 @@ class Redactie:
             f'Adresa: {element["url"]}\nTitlul linkului: {element["text"]}\n\n'
             f'<sursa>\n{text_sursa}\n</sursa>'
         )
+        if element.get('viral'):
+            continut = f'{CERERE_VIRAL}\nUnghiul bănuit, de verificat în sursă: {element["viral"]["unghi"]}\n\n{continut}'
         return self._sonnet(ROL_SCRIERE, continut, SCHEMA_ARTICOL)
 
     def corecteaza(self, element: dict, articol: dict, verificare: dict, text_sursa: str, azi: str) -> dict:
@@ -787,6 +797,7 @@ def construieste_propunere(element: dict, articol: dict, verificare: dict, cand:
             'relevanta': articol.get('relevanta', '') if articol.get('imobiliare') else '',
             'persoane_publice': articol.get('persoane_publice') or [],
             'surse_de_baza': element.get('baza_citita') or [],
+            **({'viral': element['viral']} if element.get('viral') else {}),
         },
         'eveniment': eveniment_din_articol(articol.get('eveniment')),
     }
@@ -839,9 +850,9 @@ def corp_pr(p: dict) -> str:
     corp = '\n\n'.join(a['paragraphs'])
     baza = ', '.join(r.get('surse_de_baza') or []) or (
         'nu am găsit pagina oficială; de întrebat instituția sau de publicat atribuit' if r['tier'] == 'T2' else r['sursa_url'])
-    titlu = ''
+    titlu = f"\n\n**Subiect din scanarea presei**, scor {r['viral']['scor']} din 100." if r.get('viral') else ''
     if t := r.get('titlu'):
-        titlu = (f"\n\n**Titlu {'corectat automat' if t['schimbat'] else 'de revăzut'}:** {t['problema']}"
+        titlu += (f"\n\n**Titlu {'corectat automat' if t['schimbat'] else 'de revăzut'}:** {t['problema']}"
                  + (f" Inițial: „{t['initial']}”." if t['schimbat'] else f" Variantă neaplicată: „{t['propus']}”."))
     ev = p.get('eveniment')
     agenda = ''
@@ -1160,12 +1171,14 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
     de_scris = sorted((e for e in coada if e.get('stare') == 'de_scris'
                        and (not doar_alerte or e_urgent(e, surse_alerta))),
                       key=lambda e: (e['triere']['prioritate'], e['tier'], e['gasit']))
-    scrise = 0
+    scrise = virale = 0
     # PR-urile deschise la rulările trecute n-au secțiune, deci angajările se recunosc după titlu
     angajari_propuse = [t for t in titluri_pr_deschise() if re.search(r'(?i)\bpost(ul|uri)?\b|\bangaj|\bconcurs|locuri de munc', t)]
     for e in de_scris:
-        if scrise >= MAX_ARTICOLE_PE_RULARE or cost.ramas() <= 0:
+        if cost.ramas() <= 0:
             break
+        if (virale >= MAX_VIRALE_PE_RULARE) if e.get('viral') else (scrise >= MAX_ARTICOLE_PE_RULARE):
+            continue
         try:
             text = text_de_lucru(redactie, surse, e, data_de_azi(cand),
                                  cautare.documente_oficiale(coada))
@@ -1209,7 +1222,10 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
             else:
                 e['pr'] = deschide_pr(propunere, foto)
             e['stare'] = 'propus'
-            scrise += 1
+            if e.get('viral'):
+                virale += 1
+            else:
+                scrise += 1
             if articol['section'] == 'LOCURI DE MUNCĂ':
                 angajari_propuse.append(articol['headline'])
             jurnal.append(f'propus: {propunere["articol"]["headline"]} → {e["pr"]}')

@@ -145,6 +145,22 @@ class RedactieTests(unittest.TestCase):
         self.assertEqual([coada['a1']['stare'], coada['b2']['stare']], ['propus', 'respins'])
         self.assertIn('deja propus', coada['b2']['motiv'])
 
+    def test_subiectul_din_scanare_nu_ia_locul_stirii_locale(self):
+        coada = json.loads((self.stare / 'coada.json').read_text())
+        triere = {'e_stire': True, 'din_valcea': True, 'risc': 'altul', 'fapt_divers': False, 'imagine_politica': False,
+                  'prioritate': '1', 'motiv': ''}
+        for i in '12':
+            coada.append({**coada[0], 'id': f'v{i}', 'url': f'https://gov.ro/{i}', 'sursa': 'viral', 'stare': 'de_scris',
+                          'viral': {'scor': 80, 'unghi': 'unghi', 'sursa_oficiala': 'x'}, 'triere': triere})
+        (self.stare / 'coada.json').write_text(json.dumps(coada))
+        slug = iter('abc')
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+        with patch.object(redactie, 'MAX_ARTICOLE_PE_RULARE', 1), \
+                patch.object(redactie, 'slugifica', side_effect=lambda *a: f'articol-{next(slug)}'):
+            redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(stari, {'a1': 'propus', 'b2': 'respins', 'v1': 'propus', 'v2': 'de_scris'})
+
     def test_verificarea_care_respinge_nu_creeaza_propunere(self):
         client = ClientFals(self._triere, ARTICOL, dict(VERIFICARE, ok=False, recomandare='respinge', motiv='ora greșită'))
         redactie.ruleaza(self.stare, fara_pr=True, client=client)

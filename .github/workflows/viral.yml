@@ -1,0 +1,61 @@
+name: Redacție — subiecte naționale și mondiale
+
+# Citește presa națională, presa internațională și Google Trends România și face clasamentul
+# subiectelor care pot fi distribuite (scripts/viral.py). Setările: editorial/viral.json.
+# Îl pornește sarcina programată a redactorului, înaintea redacției.
+# Oprire: "activ": false în editorial/viral.json sau fișierul sync/pauza pe main.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'editorial/viral.json'
+      - 'scripts/viral.py'
+      - '.github/workflows/viral.yml'
+
+concurrency:
+  # comun cu colectare.yml și redactie.yml: toate scriu coada.json
+  group: ${{ github.event_name == 'pull_request' && format('viral-proba-{0}', github.ref) || 'valcea-clar-redactie-coada' }}
+  cancel-in-progress: false
+
+jobs:
+  proba:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probă pe fluxuri (fără model, nu scrie nimic)
+        run: python3 scripts/viral.py --proba
+
+  viral:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      REDACTIE_LIMITA_USD: '45'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Deschide ramura de stare
+        run: |
+          set -euo pipefail
+          git config --global user.name 'valcea-clar-bot'
+          git config --global user.email 'valcea-clar-bot@users.noreply.github.com'
+          git fetch --depth=1 origin redactie-stare
+          git worktree add -B redactie-stare stare FETCH_HEAD
+      - name: Scanează și notează
+        run: |
+          python3 -m pip install --quiet 'anthropic>=2.19,<3' 'pypdf>=6'
+          python3 scripts/viral.py --stare stare
+      - name: Salvează starea
+        run: bash scripts/salveaza_stare.sh stare "viral"

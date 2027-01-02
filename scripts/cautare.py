@@ -27,11 +27,19 @@ MAX_DOCUMENTE = 150
 # Presă care nu e în surse.json, dar poate apărea la căutare: nu e niciodată sursă de bază.
 PRESA = {'ziaruldevalcea.ro', 'impactreal.ro', 'timpuldevalcea.net', 'emitv.ro', 'ziarulvalcean.ro',
          'vocea-olteniei.ro', 'realitateavalceana.ro', 'primplanpress.ro', 'tribunavalceana.ro',
-         'stirileolteniei.ro', 'cronicaolteniei.ro', 'criterii.ro', 'valcea1.ro', 'hitfm.ro'}
+         'stirileolteniei.ro', 'cronicaolteniei.ro', 'criterii.ro', 'valcea1.ro', 'hitfm.ro',
+         # presa națională și internațională din editorial/viral.json
+         'hotnews.ro', 'g4media.ro', 'digi24.ro', 'libertatea.ro', 'stirileprotv.ro', 'mediafax.ro', 'news.ro', 'adevarul.ro',
+         'antena3.ro', 'economica.net', 'biziday.ro', 'cinemagia.ro', 'bbc.com', 'bbc.co.uk', 'theguardian.com',
+         'aljazeera.com', 'dw.com', 'euronews.com'}
 OFICIAL = re.compile(
     r'(?i)(\.gov\.ro$|^gov\.ro$|\.europa\.eu$|(^|\.)(politiaromana|igsu|anaf|just|mpublic|dna|diicot|cdep|senat|presidency|'
     r'cnadnr|cnair|rowater|insse|anofm|cnas|hidroelectrica|transelectrica|salrom|rosilva|chimcomplex|'
     r'distributieoltenia|meteoromania|hidro)\.(ro|com)$|^(primaria|comuna|oras(ul)?-?)[a-z0-9-]*\.ro$)')
+# Pentru subiectele internaționale: instituțiile care comunică direct.
+OFICIAL_INTERNATIONAL = {'whitehouse.gov', 'state.gov', 'war.gov', 'defense.gov', 'centcom.mil', 'un.org', 'who.int', 'nato.int',
+                         'iaea.org', 'gov.uk', 'gov.il', 'idf.il', 'ecb.europa.eu', 'nasa.gov', 'esa.int', 'bnr.ro',
+                         'monitoruloficial.ro', 'mae.ro', 'edu.ro', 'mapn.ro', 'ms.ro', 'anre.ro', 'cnpp.ro'}
 LUNI = {n: i for i, ns in enumerate(
     ['jan ian', 'feb', 'mar', 'apr', 'may mai', 'jun iun', 'jul iul', 'aug', 'sep', 'oct', 'nov noi', 'dec'], 1)
     for n in ns.split()}
@@ -81,7 +89,7 @@ def e_oficial(url: str, t1: set[str], t2: set[str]) -> bool:
         return False  # prima pagină nu e un document
     if host == 'agerpres.ro':
         return cale.startswith('/comunicate/')
-    return not _in(host, t2) and (_in(host, t1) or bool(OFICIAL.search(host)))
+    return not _in(host, t2) and (_in(host, t1) or _in(host, OFICIAL_INTERNATIONAL) or bool(OFICIAL.search(host)))
 
 
 def e_presa(url: str, t2: set[str]) -> bool:
