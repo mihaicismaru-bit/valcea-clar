@@ -92,6 +92,12 @@ class Vreme(unittest.TestCase):
                          [('portocaliu', ['VL'], 'ninsori'), ('galben', ['GJ'], 'viscol')])
         self.assertEqual(schi.avertizari('Nu exista date', 'Nu exista date'), [])
 
+    def test_codul_dat_doar_pentru_munte(self):
+        general = {'avertizare': {'@attributes': {'fenomeneVizate': 'viscol'}, 'judet': [{'@attributes': {'cod': 'VL', 'culoare': '0'}}],
+                                  'zona': [{'@attributes': {'cod': 'GJ_munte', 'culoare': '1'}}, {'@attributes': {'cod': 'VL_munte_2', 'culoare': '2'}}]}}
+        a, = schi.avertizari(general, 'Nu exista date')
+        self.assertEqual((a['culoare'], a['judete'], a['munte'], a['coduri']), ('portocaliu', ['GJ', 'VL'], True, {'GJ_munte': 'galben', 'VL_munte': 'portocaliu'}))
+
     def test_avalanse_pentru_parang(self):
         text = ('Valabilitate:\n24.12.2026 20:00 — 27.12.2026 20:00\nRAPORT REGIONAL #1 DIN 2\nBucegi\nRISC DE AVALANȘĂ\nRisc MARE - peste 1800m\n'
                 'RAPORT REGIONAL #2 DIN 2\nParang, Sureanu\nRISC DE AVALANȘĂ\nRisc REDUS - peste 1800m\n')

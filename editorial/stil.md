@@ -132,7 +132,7 @@ Scanarea presei (`scripts/viral.py`) ne arată ce se discută în țară și în
 
 Articolul zilnic de dimineață (`scripts/azi.py`, `azi.yml`) se compune din date oficiale, fără AI: ANM, calendarul Patriarhiei, zilele libere din lege, agenda site-ului. Dacă lipsește vremea sau calendarul zilei, nu iese.
 
-- Cardul și Reel-ul arată fila de calendar. Omul cu mustață apare doar la ocazii: începutul unei sărbători legale, ultima zi de lucru înaintea a cel puțin trei zile libere, avertizare meteo pentru Vâlcea.
+- Cardul și Reel-ul arată fila de calendar. Omul cu mustață apare doar la ocazii: începutul unei sărbători legale, ultima zi de lucru înaintea a cel puțin trei zile libere, avertizare meteo pentru tot județul. Un cod dat doar pentru munte se scrie pe fila de calendar, în titlu și în text.
 - Perioada și oprirea: `editorial/azi/zile.json` (`activ`, `de_la`, `pana_la`). Tot acolo se completează calendarul lunii următoare și „De notat”.
 - Spunem „următoarea sărbătoare liberă”, nu „următoarea zi liberă”, când până atunci mai e un weekend.
 

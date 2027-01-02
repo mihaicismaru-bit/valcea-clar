@@ -119,7 +119,7 @@
       if (a.pana && a.pana.replace(' ', 'T') < acumLocal) continue;
       const judete = a.judete.map((j) => ({ VL: 'Vâlcea', GJ: 'Gorj' }[j])).join(' și ');
       const cutie = el('div', [
-        el('strong', a.culoare ? `Cod ${a.culoare}${judete ? ` în ${judete}` : ''}` : 'Avertizare meteo în vigoare'),
+        el('strong', a.culoare ? `Cod ${a.culoare}${a.munte ? ' la munte' : ''}${judete ? `${a.munte ? ',' : ''} în ${judete}` : ''}` : 'Avertizare meteo în vigoare'),
         el('p', [[a.text, a.interval].filter(Boolean).join('. '), a.text || a.interval ? '. ' : '', link('https://www.meteoromania.ro/', 'Citește la ANM')]),
       ], 'schi-alerta');
       cutie.dataset.culoare = a.culoare;
