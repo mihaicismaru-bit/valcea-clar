@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-02T10:22:52+00:00",
+ "cand": "2027-01-02T11:23:04+00:00",
  "raport": [
   {
    "sursa": "isu-valcea-stiri",
@@ -33,7 +33,7 @@
    "sursa": "anm-avertizari",
    "http": 200,
    "linkuri": 2,
-   "noi": 2,
+   "noi": 0,
    "eroare": ""
   },
   {
