@@ -1,9 +1,50 @@
 {
-  "updated_local": "2027-01-02T16:01:58+02:00",
+  "updated_local": "2027-01-02T16:03:51+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-impozite-taxe-locale-2027-ianuarie-2027",
+      "section": "ADMINISTRAȚIE",
+      "headline": "Râmnicu Vâlcea: bonificație de 10% la impozitele plătite integral până la 31 martie",
+      "dek": "Reducerea privește impozitele pe clădiri, terenuri și mașini pe 2027. O primește doar cine achită până atunci tot ce datorează bugetului local, inclusiv amenzile.",
+      "paragraphs": [
+        "Consiliul Local al municipiului Râmnicu Vâlcea a stabilit nivelul impozitelor, taxelor și al altor sume cuvenite bugetului local pentru 2027. Hotărârea nr. 484 a fost adoptată pe 22 decembrie 2026, cu 19 voturi „pentru”, 1 „împotrivă” și 3 abțineri, și se aplică de la 1 ianuarie 2027.",
+        "Bonificația de 10% la impozitul pe clădiri, teren și mijloace de transport se acordă persoanelor fizice și firmelor care plătesc anticipat, până la 31 martie 2027 inclusiv, toate obligațiile către bugetul local. Condiția se aplică pentru fiecare rol fiscal și privește orice fel de impozite și taxe, inclusiv amenzi. Sumele de până la 50 de lei inclusiv nu intră în bonificație.",
+        "Hotărârea cuprinde cotele și sumele fixe pentru impozitul pe clădiri, teren și mijloace de transport, taxele pentru certificate, avize și autorizații, taxele de reclamă și publicitate și taxa de divorț pe cale administrativă. Sunt stabilite și taxele din parcările cu plată, taxele de închiriere pentru bazele sportive și tarifele Poliției Locale.",
+        "Hotărârea mai prevede o reducere de 50% la impozitul pe clădirile rezidențiale la care proprietarii au făcut pe cheltuiala lor lucrări de creștere a performanței energetice, recomandate de auditorul energetic, și o reducere de 20% la impozitul pe mijloacele de transport hibride cu emisii de CO2 de cel mult 50 g/km. Creanțele fiscale restante la 31 decembrie 2026, mai mici de 40 de lei, se anulează.",
+        "Consiliul Local poate majora cu până la 500% impozitul pe clădirile neîngrijite și impozitul pe terenul agricol nelucrat timp de 2 ani consecutiv, în condițiile regulamentului aprobat prin Hotărârea nr. 94 din 28 martie 2019. Pentru terenul agricol, majorarea se aplică începând cu al treilea an, de la data procesului-verbal de constatare. Clădirile și terenurile vizate se stabilesc printr-o hotărâre a Consiliului Local."
+      ],
+      "sources": [
+        {
+          "name": "Consiliul Local Râmnicu Vâlcea — Hotărârea nr. 484 din 22 decembrie 2026 privind impozitele și taxele locale pentru 2027",
+          "url": "https://dm.primariavl.ro/dm/2026/hotarari.nsf/vwHotarariByAn/DDD1415969A70187C2258EDD0037A5C2/$FILE/hotarirea%20484%20-%2022%20decembrie%202026%20-%20aprobare%20impozite%20si%20taxe%20locale%202027.htm",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-ramnicu-valcea-impozite-taxe-locale-2027-ianuarie-2027.jpg",
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000189,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-impozite-taxe-locale-2027-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T16:03:51+02:00",
+      "image_caption": "Foto de context: Trecerea spre hala veche, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "editorial/foto/hala-veche-pasaj-2026-12.jpg",
+      "image_fetch_url": "editorial/foto/hala-veche-pasaj-2026-12.jpg",
+      "image_source_url": "",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "ramnicu-valcea-impozite-taxe-locale-2027-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
       "section": "SPORT",
@@ -899,9 +940,9 @@
       "priority": 2000177,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2027-01-01T15:59:14+02:00",
       "image_caption": "Foto de context: Drapelul din centrul Râmnicu Vâlcea, 2018; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202018%20%2821%29.jpg?width=1920",
@@ -8482,6 +8523,7 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-impozite-taxe-locale-2027-ianuarie-2027",
     "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
     "ramnicu-valcea-pret-gigacalorie-subventie-ianuarie-2027",
     "valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027",
@@ -8492,10 +8534,10 @@
     "brezoi-iluminat-public-proiect-led-decembrie-2026",
     "valcea-azi-2-ianuarie-2027",
     "zile-libere-2027-sarbatori-legale-punti-bugetari",
-    "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
-    "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027"
+    "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
     "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
     "valcea-buget-2027-milion-spital-pucioasa",
     "valcea-buget-2027-lista-lucrari-cu-nume",
