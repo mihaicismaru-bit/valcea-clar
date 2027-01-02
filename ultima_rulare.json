@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-02T05:53:23+00:00",
+ "cand": "2027-01-02T07:02:00+00:00",
  "raport": [
   {
    "sursa": "primaria-rmv-hcl",
@@ -341,7 +341,7 @@
    "sursa": "cronica-valcii",
    "http": 200,
    "linkuri": 131,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -369,7 +369,7 @@
    "sursa": "gazeta-valceana",
    "http": 200,
    "linkuri": 66,
-   "noi": 1,
+   "noi": 0,
    "eroare": ""
   },
   {
@@ -579,6 +579,41 @@
    "sursa": "cj-valcea-sedinte",
    "http": 200,
    "linkuri": 5,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "frf-liga-2",
+   "http": 200,
+   "linkuri": 6,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "frbaschet",
+   "http": 200,
+   "linkuri": 1,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "frvolei",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "frjudo",
+   "http": 200,
+   "linkuri": 0,
+   "noi": 0,
+   "eroare": ""
+  },
+  {
+   "sursa": "fra-atletism",
+   "http": 200,
+   "linkuri": 0,
    "noi": 0,
    "eroare": ""
   }
