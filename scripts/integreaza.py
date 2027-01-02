@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cautare  # noqa: E402
+import verdict  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTICOLE = ROOT / 'content' / 'articles.json'
@@ -67,6 +68,7 @@ def valideaza(propunere: dict, nume: str, existente: set[str]) -> list[str]:
             erori.append(f'{nume}: foto fără credit')
     if len(art.get('paragraphs') or []) < 1:
         erori.append(f'{nume}: articolul nu are paragrafe')
+    erori += [f'{nume}: {e}' for e in verdict.probleme(art)]
     return erori
 
 
@@ -208,6 +210,7 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'facebook': social.get('facebook', ''), 'instagram': social.get('instagram', ''),
                 **({'reel': social['reel']} if social.get('reel') else {}),
                 **({'reel_credit': social['reel_credit']} if 'reel_credit' in social else {}),
+                **({'video_ai': social['video_ai']} if 'video_ai' in social else {}),
                 'paragraphs': art.get('paragraphs') or [],
                 'surse': art.get('sources') or [],
                 'sursa_url': (p.get('redactie') or {}).get('sursa_url', ''),

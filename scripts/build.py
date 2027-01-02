@@ -15,6 +15,7 @@ import ghid_fitness
 import ghid_restaurante
 import ghid_schi
 import grafice
+import verdict
 import imobiliare
 import indexnow
 import prospetime
@@ -1075,6 +1076,7 @@ for article in articles:
         f'<p class="dek">{h(article["dek"])}</p>{story_meta(article)}'
         f'{article_media_block}'
         f'{product_signpost(article)}'
+        f'{verdict.verdict_html(article, u("/despre/") + "#verificari")}'
         f'<div class="article-body">{paragraphs}</div>'
         f'{video_html(article)}'
         '<div class="share-bar" aria-label="Distribuie articolul"><span>Trimite mai departe</span>'
@@ -1105,6 +1107,7 @@ about = (
     'Claude Haiku 5.5 caută și sortează informațiile, iar Claude Sonnet 5.5 scrie textul și îl compară apoi cu sursele.</p>'
     '<p>Și inteligența artificială poate greși. De aceea sursele sunt la finalul fiecărei știri, iar greșelile le poți semnala la '
     '<a href="mailto:redactie@valceaclar.ro">redactie@valceaclar.ro</a>.</p></section>'
+    + verdict.scara_html() +
     '<section id="corecturi"><h2>Corecturi</h2><p>Când o greșeală se confirmă, corectăm articolul cât mai repede. '
     'Trimite linkul și ce e greșit la <a href="mailto:redactie@valceaclar.ro?subject=Corectur%C4%83">redactie@valceaclar.ro</a>.</p></section>'
     '<section id="contact"><h2>Contact</h2><p>VÂLCEA CLAR este o publicație locală online despre județul Vâlcea. Articolele sunt semnate de redacție.</p>'
