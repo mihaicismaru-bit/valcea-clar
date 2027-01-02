@@ -940,6 +940,28 @@
       "include": "/scm/20\\d\\d/"
     },
     {
+      "id": "scm-documente",
+      "name": "SCM Râmnicu Vâlcea — bugete și documente publice",
+      "url": "http://scmrmvalcea.ro/scm/declaratii-publice/",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "activ": true,
+      "include": "(?i)/documente/(buget|exec|bil|sitfin|bf|progccj)[^/]*\\.pdf",
+      "nota": "Banii clubului: buget, execuție, bilanț. Fără declarațiile de avere. Mereu pe la redactor, după regula din stil.md, 6b."
+    },
+    {
+      "id": "cs-valcea-documente",
+      "name": "CS Vâlcea 1924 — situații financiare",
+      "url": "https://www.csvalcea.ro/informatii-publice/situatii-financiare/",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Râmnicu Vâlcea",
+      "activ": true,
+      "include": "(?i)/wp-content/uploads/.+\\.pdf",
+      "nota": "Rapoartele financiare ale clubului. Mereu pe la redactor, după regula din stil.md, 6b."
+    },
+    {
       "id": "frh",
       "name": "Federația Română de Handbal",
       "url": "https://frh.ro/",
