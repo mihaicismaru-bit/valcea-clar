@@ -9095,5 +9095,31 @@
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
   "stare": "nou"
+ },
+ {
+  "id": "a8322a07af9f",
+  "sursa": "viral",
+  "sursa_nume": "Scanarea presei",
+  "url": "https://hotnews.ro/alerta-de-la-anm-cod-galben-de-ninsori-viscolite-si-vant-puternic-ce-judete-sunt-vizate-2447561",
+  "text": "Cod galben de ninsori, viscol și vânt puternic, avertizări ANM",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "național",
+  "gasit": "2027-01-02T09:55:36+00:00",
+  "stare": "de_scris",
+  "viral": {
+   "scor": 68,
+   "unghi": "Vâlcenii care merg la munte sau pe drumurile din zonă trebuie să ia în calcul viscolul și gheața.",
+   "sursa_oficiala": "Administrația Națională de Meteorologie"
+  },
+  "triere": {
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "scanare, scor 68"
+  }
  }
 ]

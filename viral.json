@@ -1,5 +1,5 @@
 {
- "cand": "2027-01-02T07:03:27+00:00",
+ "cand": "2027-01-02T09:55:36+00:00",
  "fluxuri": [
   "Google Trends România: 10 titluri proaspete",
   "HotNews: 20 titluri proaspete",
@@ -12,93 +12,318 @@
   "Adevărul: 25 titluri proaspete",
   "Antena 3 CNN: 25 titluri proaspete",
   "Economica.net: 10 titluri proaspete",
-  "Biziday: 5 titluri proaspete",
-  "BBC News: 14 titluri proaspete",
-  "The Guardian: 25 titluri proaspete",
+  "Biziday: 6 titluri proaspete",
+  "BBC News: 15 titluri proaspete",
+  "The Guardian: 21 titluri proaspete",
   "The Guardian, film: 1 titluri proaspete",
   "Al Jazeera: 25 titluri proaspete",
-  "Deutsche Welle: 10 titluri proaspete",
-  "Euronews: 19 titluri proaspete"
+  "Deutsche Welle: 12 titluri proaspete",
+  "Euronews: 15 titluri proaspete"
  ],
  "clasament": [
   {
-   "subiect": "Ce se schimbă pentru angajați și firme în 2027, cu 37 de măsuri luate de Guvern în ultima zi",
-   "scor": 75,
-   "parti": {
-    "folos": 30,
-    "apropiere": 25,
-    "emotie": 5,
-    "de_povestit": 13,
-    "ecou": 2
-   },
-   "unghi": "Angajații și firmele din Vâlcea află din aceste măsuri ce se schimbă la salarii, contracte și obligații din 2027.",
-   "sursa_oficiala": "Guvernul României (ședința de luni, 28 decembrie)",
-   "motiv": "",
-   "publicatii": [
-    "hotnews"
-   ],
-   "url": "https://hotnews.ro/guvernul-a-inchis-anul-cu-37-de-masuri-ce-se-schimba-pentru-angajati-si-firme-in-2027-2447209",
-   "in_coada": true
-  },
-  {
-   "subiect": "Pensia pe card: când trebuie depusă o nouă cerere",
-   "scor": 56,
-   "parti": {
-    "folos": 24,
-    "apropiere": 20,
-    "emotie": 2,
-    "de_povestit": 8,
-    "ecou": 2
-   },
-   "unghi": "Pensionarii din Vâlcea care primesc pensia pe card trebuie să știe în ce situații trebuie să depună din nou cererea.",
-   "sursa_oficiala": "Casa Națională de Pensii Publice",
-   "motiv": "",
-   "publicatii": [
-    "digi24"
-   ],
-   "url": "https://www.digi24.ro/stiri/actualitate/social/ce-trebuie-sa-stie-romanii-care-primesc-pensia-pe-card-in-ce-situatie-trebuie-depusa-o-noua-cerere-4102307",
-   "in_coada": false
-  },
-  {
-   "subiect": "Furtuna Eric aduce ninsori și scăderi de temperatură în România, cu blocaje în Franța",
-   "scor": 52,
+   "subiect": "Cod galben de ninsori, viscol și vânt puternic, avertizări ANM",
+   "scor": 68,
    "parti": {
     "folos": 18,
     "apropiere": 15,
-    "emotie": 5,
+    "emotie": 7,
     "de_povestit": 8,
-    "ecou": 6
+    "ecou": 20
    },
-   "unghi": "Vâlcenii pot simți răcirea și ninsorile pe drumuri și în casă, iar în zonele montane vor fi condiții mai grele pentru șoferi.",
+   "unghi": "Vâlcenii care merg la munte sau pe drumurile din zonă trebuie să ia în calcul viscolul și gheața.",
    "sursa_oficiala": "Administrația Națională de Meteorologie",
    "motiv": "",
    "publicatii": [
-    "aljazeera",
     "antena3",
-    "dw"
-   ],
-   "url": "https://www.antena3.ro/meteo/furtuna-eric-aduce-ninsori-in-romania-temperaturile-scad-si-cu-20-de-grade-mateescu-deja-se-vorbeste-de-influenta-super-el-nino-816775.html",
-   "in_coada": false
-  },
-  {
-   "subiect": "Ceață densă și risc de polei pe drumurile din 27 de județe",
-   "scor": 44,
-   "parti": {
-    "folos": 18,
-    "apropiere": 10,
-    "emotie": 5,
-    "de_povestit": 5,
-    "ecou": 6
-   },
-   "unghi": "Șoferii care pleacă din Vâlcea spre alte județe trebuie să aibă grijă la vizibilitate sub 50 de metri și la polei.",
-   "sursa_oficiala": "Administrația Națională de Meteorologie și Poliția Rutieră",
-   "motiv": "",
-   "publicatii": [
-    "adevarul",
+    "biziday",
+    "digi24",
+    "g4media",
+    "google-trends",
+    "hotnews",
+    "libertatea",
     "mediafax",
     "protv"
    ],
-   "url": "https://stirileprotv.ro/stiri/actualitate/ceata-densa-pe-drumurile-din-27-de-judete-vizibilitatea-este-sub-50-de-metri-avertisment-pentru-soferi.html",
+   "url": "https://hotnews.ro/alerta-de-la-anm-cod-galben-de-ninsori-viscolite-si-vant-puternic-ce-judete-sunt-vizate-2447561",
+   "in_coada": true
+  },
+  {
+   "subiect": "MAE convoacă celula de criză și trimite recomandări pentru românii din zonă",
+   "scor": 57,
+   "parti": {
+    "folos": 18,
+    "apropiere": 10,
+    "emotie": 7,
+    "de_povestit": 8,
+    "ecou": 14
+   },
+   "unghi": "Dacă ai rude în Emiratele Arabe Unite sau Israel, ai acum un ghid oficial de ce să faci.",
+   "sursa_oficiala": "Ministerul Afacerilor Externe",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "antena3",
+    "g4media",
+    "hotnews",
+    "mediafax",
+    "news-ro",
+    "protv"
+   ],
+   "url": "https://hotnews.ro/celula-de-criza-la-mae-dupa-atacurile-sua-in-iran-recomandari-pentru-romanii-aflati-in-orientul-mijlociu-2447629",
+   "in_coada": false
+  },
+  {
+   "subiect": "Zboruri anulate sau întoarse din Dubai și Tel Aviv, curse de pe Otopeni afectate",
+   "scor": 51,
+   "parti": {
+    "folos": 12,
+    "apropiere": 10,
+    "emotie": 7,
+    "de_povestit": 8,
+    "ecou": 14
+   },
+   "unghi": "Vâlcenii cu rude sau planuri de vacanță în Golf sau în Israel pot rămâne blocați sau pot pierde banii biletelor.",
+   "sursa_oficiala": "Compania Wizz Air, Tarom, Aeroportul Otopeni, ANAT",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "antena3",
+    "biziday",
+    "digi24",
+    "economica",
+    "g4media",
+    "hotnews",
+    "libertatea",
+    "mediafax"
+   ],
+   "url": "https://hotnews.ro/romanii-din-dubai-sfatuiti-sa-nu-si-schimbe-singuri-zborurile-anat-agentiile-cauta-rute-alternative-2447574",
+   "in_coada": false
+  },
+  {
+   "subiect": "Dolarul, moneda câștigătoare în 2026, și efectul pentru România",
+   "scor": 37,
+   "parti": {
+    "folos": 12,
+    "apropiere": 10,
+    "emotie": 5,
+    "de_povestit": 8,
+    "ecou": 2
+   },
+   "unghi": "Cursul dolarului se vede în prețul importurilor și în ratele la bănci pentru vâlcenii care au credite sau lucrează în străinătate.",
+   "sursa_oficiala": "Banca Națională a României",
+   "motiv": "",
+   "publicatii": [
+    "libertatea"
+   ],
+   "url": "https://www.libertatea.ro/stiri/dolarul-american-moneda-castigatoare-in-2026-de-unde-a-venit-avansul-si-ce-inseamna-pentru-romania-suntem-condamnati-la-pauperizare-pl5hdhb",
+   "in_coada": false
+  },
+  {
+   "subiect": "Bomba MOAB, „Mama tuturor bombelor”, folosită în Iran",
+   "scor": 34,
+   "parti": {
+    "folos": 0,
+    "apropiere": 0,
+    "emotie": 10,
+    "de_povestit": 10,
+    "ecou": 14
+   },
+   "unghi": "O armă de 10 tone, cea mai mare non-nucleară a SUA, cifră ușor de spus mai departe.",
+   "sursa_oficiala": "Armata SUA, Departamentul Apărării",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "aljazeera",
+    "antena3",
+    "economica",
+    "g4media",
+    "libertatea",
+    "protv"
+   ],
+   "url": "https://www.g4media.ro/ce-e-mama-tuturor-bombelor-pe-care-sua-a-aruncat-o-asupra-iranului-a-fost-folosit-ultima-data-in-afganistan-e-cea-mai-mare-arma-non-nucleara-din-arsenalul-american.html",
+   "in_coada": false
+  },
+  {
+   "subiect": "Mărturii ale românilor surprinși de atacuri în Israel și Dubai",
+   "scor": 34,
+   "parti": {
+    "folos": 6,
+    "apropiere": 5,
+    "emotie": 10,
+    "de_povestit": 5,
+    "ecou": 8
+   },
+   "unghi": "Povești personale de adăpost și frică, relevante pentru românii cu familie în Orientul Mijlociu.",
+   "sursa_oficiala": "Presa relatează mărturii, fără document oficial",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "hotnews",
+    "libertatea",
+    "protv"
+   ],
+   "url": "https://hotnews.ro/zeci-de-oameni-alergau-spre-adapost-alarma-suiera-marturia-unei-romance-care-si-a-petrecut-noaptea-in-israel-in-timp-ce-tara-ataca-iranul-2447626",
+   "in_coada": false
+  },
+  {
+   "subiect": "Alerte de drone și RO-Alert în Tulcea, după contacte radar din Ucraina",
+   "scor": 33,
+   "parti": {
+    "folos": 6,
+    "apropiere": 0,
+    "emotie": 7,
+    "de_povestit": 8,
+    "ecou": 12
+   },
+   "unghi": "Alertele sunt din Tulcea, departe de Vâlcea, dar arată cât de aproape este războiul de granițele României.",
+   "sursa_oficiala": "MApN, Inspectoratul pentru Situații de Urgență",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "antena3",
+    "digi24",
+    "g4media",
+    "libertatea",
+    "mediafax"
+   ],
+   "url": "https://www.g4media.ro/tulcea-incepe-anul-cu-o-noua-alerta-de-drone-au-fost-peste-150-de-alerte-in-2026-in-judet.html",
+   "in_coada": false
+  },
+  {
+   "subiect": "SUA și Israelul au reluat atacurile asupra Iranului",
+   "scor": 32,
+   "parti": {
+    "folos": 0,
+    "apropiere": 0,
+    "emotie": 12,
+    "de_povestit": 8,
+    "ecou": 12
+   },
+   "unghi": "Războiul din Orientul Mijlociu reluat pare departe de Vâlcea, dar afectează zborurile și prețurile din România.",
+   "sursa_oficiala": "Comunicate ale guvernelor SUA și Israelului, relatate de presa internațională",
+   "motiv": "",
+   "publicatii": [
+    "aljazeera",
+    "dw",
+    "economica",
+    "euronews",
+    "guardian",
+    "hotnews"
+   ],
+   "url": "https://hotnews.ro/imagini-cu-dezastrul-din-iran-dupa-noile-bombardamente-ale-sua-si-israelului-2447572",
+   "in_coada": false
+  },
+  {
+   "subiect": "Iranul a lansat rachete spre Cipru și alte țări europene",
+   "scor": 30,
+   "parti": {
+    "folos": 6,
+    "apropiere": 0,
+    "emotie": 10,
+    "de_povestit": 8,
+    "ecou": 6
+   },
+   "unghi": "Războiul ajunge în Europa, iar românii aflați în Cipru sau în zonă ar putea fi atinși.",
+   "sursa_oficiala": "Guvernul Ciprului, MAE",
+   "motiv": "",
+   "publicatii": [
+    "antena3",
+    "hotnews",
+    "protv"
+   ],
+   "url": "https://hotnews.ro/iranul-a-lansat-rachete-spre-o-tara-europeana-2447644",
+   "in_coada": false
+  },
+  {
+   "subiect": "Saeed Jalili, consilier al liderului suprem iranian, ucis în atac",
+   "scor": 27,
+   "parti": {
+    "folos": 0,
+    "apropiere": 0,
+    "emotie": 10,
+    "de_povestit": 5,
+    "ecou": 12
+   },
+   "unghi": "Un oficial important ucis într-un atac care nu privește direct Vâlcea.",
+   "sursa_oficiala": "Comunicate ale armatei americane și israeliene",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "aljazeera",
+    "digi24",
+    "g4media",
+    "libertatea",
+    "protv"
+   ],
+   "url": "https://www.g4media.ro/ar-fi-fost-ucis-saeed-jalili-fostul-negociator-sef-in-dosarul-nuclear-si-reprezentant-al-liderului-suprem-e-considerat-arhitectul-liniei-dure-anti-occidentale-de-la-teheran.html",
+   "in_coada": false
+  },
+  {
+   "subiect": "Casa Albă declasifică documente pentru a justifica atacurile asupra Iranului",
+   "scor": 27,
+   "parti": {
+    "folos": 0,
+    "apropiere": 0,
+    "emotie": 7,
+    "de_povestit": 8,
+    "ecou": 12
+   },
+   "unghi": "Justificările conflictului sunt greu de verificat și nu schimbă viața vâlcenilor.",
+   "sursa_oficiala": "Casa Albă",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "antena3",
+    "biziday",
+    "digi24",
+    "hotnews",
+    "libertatea"
+   ],
+   "url": "https://hotnews.ro/trump-noua-justificare-pentru-atacul-asupra-iranului-planuia-sa-imprastie-fentanil-sub-forma-de-aerosoli-2447597",
+   "in_coada": false
+  },
+  {
+   "subiect": "Mojtaba Khamenei, liderul suprem al Iranului, posibil ucis sau vizat",
+   "scor": 25,
+   "parti": {
+    "folos": 0,
+    "apropiere": 0,
+    "emotie": 10,
+    "de_povestit": 5,
+    "ecou": 10
+   },
+   "unghi": "Nu se știe încă dacă liderul iranian este viu, iar incertitudinea ține presa internațională în alertă.",
+   "sursa_oficiala": "Declarațiile președintelui SUA, nu există comunicat oficial confirmat",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "aljazeera",
+    "g4media",
+    "hotnews",
+    "protv"
+   ],
+   "url": "https://hotnews.ro/cine-este-mojtaba-khamenei-liderul-suprem-al-iranului-si-ce-se-stie-despre-el-dupa-atacurile-sua-si-israel-2447586",
+   "in_coada": false
+  },
+  {
+   "subiect": "Harta loviturilor SUA publicată de Donald Trump, cu 159 de ținte în Iran",
+   "scor": 21,
+   "parti": {
+    "folos": 0,
+    "apropiere": 0,
+    "emotie": 7,
+    "de_povestit": 10,
+    "ecou": 4
+   },
+   "unghi": "Un număr precis de ținte, ușor de repetat, dar fără legătură directă cu Vâlcea.",
+   "sursa_oficiala": "Președinția SUA",
+   "motiv": "",
+   "publicatii": [
+    "hotnews",
+    "news-ro"
+   ],
+   "url": "https://hotnews.ro/harta-publicata-de-donald-trump-cu-loviturile-asupra-iranului-2447645",
    "in_coada": false
   }
  ],
@@ -117,6 +342,11 @@
    "subiect": "Ce se schimbă pentru angajați și firme în 2027, cu 37 de măsuri luate de Guvern în ultima zi",
    "cand": "2027-01-02T07:03:27+00:00",
    "scor": 75
+  },
+  {
+   "subiect": "Cod galben de ninsori, viscol și vânt puternic, avertizări ANM",
+   "cand": "2027-01-02T09:55:36+00:00",
+   "scor": 68
   }
  ]
 }
