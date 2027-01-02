@@ -1,9 +1,62 @@
 {
-  "updated_local": "2027-01-02T08:51:07+02:00",
+  "updated_local": "2027-01-02T09:17:05+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027",
+      "section": "UTIL",
+      "headline": "Salariul minim se schimbă la 1 iulie 2027. Ce mai aduce ultima ordonanță a anului",
+      "dek": "Minimul separat din construcții, de 4.582 de lei, dispare la aceeași dată. Voucherele de vacanță rămân și în 2027, iar instituțiile care nu-și publică salariile riscă amenzi.",
+      "paragraphs": [
+        "În 2027, salariul minim brut pe țară se schimbă de la 1 iulie, nu de la începutul anului. Suma nu este încă stabilită: o va fixa Guvernul, prin hotărâre. Până atunci rămâne cel de acum, de 4.325 de lei brut pe lună. Regula este în Ordonanța de urgență 72/2026, publicată în Monitorul Oficial pe 31 decembrie.",
+        "Cine lucrează în construcții: tot de la 1 iulie 2027 se abrogă articolul care fixează un salariu minim separat în acest domeniu, de 4.582 de lei brut pe lună. Ordonanța nu spune că salariile deja trecute în contracte scad.",
+        "Voucherele de vacanță: legea pe baza căreia se acordă urma să iasă din vigoare la 1 ianuarie 2027. Termenul a fost mutat la 1 ianuarie 2028, ca voucherele aprobate pentru 2027 să poată fi date.",
+        "Salariile de la stat: primăriile, spitalele și celelalte instituții publice trebuie să afișeze la sediu și pe site, pe 31 mai și 30 noiembrie, lista funcțiilor, cu salariul de bază și sporurile fiecăreia. Conducătorul care nu respectă regula riscă o amendă între 20.000 și 30.000 de lei. Fac excepție instituțiile de apărare, ordine publică și siguranță națională.",
+        "Angajările la stat: în cazuri justificate, Guvernul poate aproba concursuri pentru cel mult 20% din posturile vacante ale unei instituții, dacă sunt bani în buget. Pentru primării și consilii județene, cererea trece prin Ministerul Dezvoltării.",
+        "Firmele: o firmă poate fi declarată inactivă fiscal dacă nu are cont de plăți în România sau cont la Trezorerie. Fac excepție contribuabilii care nu au sediul activității în România.",
+        "Tarifele sanitar-veterinare: cele unice, stabilite de Guvern, se actualizează în fiecare an cu inflația, începând cu 1 ianuarie 2027. Dacă din calcul iese o sumă mai mică, rămâne tariful vechi."
+      ],
+      "sources": [
+        {
+          "name": "Monitorul Oficial, Partea I, nr. 1080 din 31 decembrie 2026: Ordonanța de urgență a Guvernului nr. 72/2026",
+          "url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--1080--2026.html",
+          "tier": "T1"
+        },
+        {
+          "name": "Inspecția Muncii: salariul minim brut pe țară de la 1 iulie 2026",
+          "url": "https://www.inspectiamuncii.ro/documents/66402/268210/Comunicat+1+iulie.pdf/c0655b8a-b9d1-4ec7-b641-b470c7bab969",
+          "tier": "T1"
+        },
+        {
+          "name": "Inspecția Muncii: salariul minim în construcții, potrivit OUG 156/2024",
+          "url": "https://www.inspectiamuncii.ro/documents/66402/201782/Fisier_nr_1_salarizare_RO_2025.pdf/d9186432-8eda-43fb-b8e9-d504d28d8d5d",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027.jpg",
+      "editorial_product": "PE SCURT",
+      "priority": 2000185,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T09:17:05+02:00",
+      "image_caption": "Foto de context: Lucrări de construcție în Râmnicu Vâlcea, 2016; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crane%20in%20Ramnicu%20Valcea.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crane%20in%20Ramnicu%20Valcea.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Crane_in_Ramnicu_Valcea.jpg",
+      "image_credit": "Tiia Monto / Wikimedia Commons, CC BY-SA 4.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "ramnicu-valcea-meciuri-acasa-baschet-handbal-ianuarie-2027",
       "section": "SPORT",
@@ -1034,9 +1087,9 @@
       "priority": 2000173,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/autostrada-sibiu-pitesti-buget-2027/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T12:02:23+02:00",
       "image_caption": "Foto de context: Autostrada A1 lângă Sibiu, 2011; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Autostrada_Sibiu_02.jpg?width=1920",
@@ -8161,6 +8214,7 @@
     }
   ],
   "current_story_ids": [
+    "salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027",
     "ramnicu-valcea-meciuri-acasa-baschet-handbal-ianuarie-2027",
     "voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027",
     "dragasani-pod-olt-dn67b-restrictie-7-5-tone-ianuarie-2027",
@@ -8171,10 +8225,10 @@
     "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
     "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
     "valcea-buget-2027-milion-spital-pucioasa",
-    "valcea-buget-2027-lista-lucrari-cu-nume",
-    "autostrada-sibiu-pitesti-buget-2027"
+    "valcea-buget-2027-lista-lucrari-cu-nume"
   ],
   "archive_story_ids": [
+    "autostrada-sibiu-pitesti-buget-2027",
     "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
     "transalpina-program-partie-revelion-decembrie-2026",
     "valcea-buget-2027-toti-banii-din-tva",
