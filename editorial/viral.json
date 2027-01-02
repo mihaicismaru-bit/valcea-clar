@@ -1,0 +1,26 @@
+{
+ "note": "Scanarea presei naționale și internaționale (scripts/viral.py). Presa e doar semnal: articolul se scrie numai din sursă oficială (stil.md, secțiunea 6). activ=false: se face doar clasamentul, nimic nu intră în coada redacției. prag = scorul de la care un subiect devine pistă; max_pe_zi = câte piste intră în coadă într-o zi. Articolele ies ca pull request ciornă și se publică doar după aprobare.",
+ "activ": true,
+ "prag": 65,
+ "max_pe_zi": 2,
+ "surse": [
+  {"id": "google-trends", "name": "Google Trends România", "url": "https://trends.google.com/trending/rss?geo=RO", "fel": "cautari"},
+  {"id": "hotnews", "name": "HotNews", "url": "https://hotnews.ro/feed", "fel": "national"},
+  {"id": "g4media", "name": "G4Media", "url": "https://www.g4media.ro/feed", "fel": "national"},
+  {"id": "digi24", "name": "Digi24", "url": "https://www.digi24.ro/rss", "fel": "national"},
+  {"id": "libertatea", "name": "Libertatea", "url": "https://www.libertatea.ro/feed", "fel": "national"},
+  {"id": "protv", "name": "Știrile ProTV", "url": "https://stirileprotv.ro/rss", "fel": "national"},
+  {"id": "mediafax", "name": "Mediafax", "url": "https://www.mediafax.ro/rss", "fel": "national"},
+  {"id": "news-ro", "name": "News.ro", "url": "https://www.news.ro/rss", "fel": "national"},
+  {"id": "adevarul", "name": "Adevărul", "url": "https://adevarul.ro/rss/index", "fel": "national"},
+  {"id": "antena3", "name": "Antena 3 CNN", "url": "https://www.antena3.ro/rss", "fel": "national"},
+  {"id": "economica", "name": "Economica.net", "url": "https://www.economica.net/feed", "fel": "national"},
+  {"id": "biziday", "name": "Biziday", "url": "https://www.biziday.ro/feed/", "fel": "national"},
+  {"id": "bbc", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "fel": "mondial"},
+  {"id": "guardian", "name": "The Guardian", "url": "https://www.theguardian.com/world/rss", "fel": "mondial"},
+  {"id": "guardian-film", "name": "The Guardian, film", "url": "https://www.theguardian.com/film/rss", "fel": "mondial"},
+  {"id": "aljazeera", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "fel": "mondial"},
+  {"id": "dw", "name": "Deutsche Welle", "url": "https://rss.dw.com/rdf/rss-en-all", "fel": "mondial"},
+  {"id": "euronews", "name": "Euronews", "url": "https://www.euronews.com/rss", "fel": "mondial"}
+ ]
+}
