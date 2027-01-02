@@ -1,39 +1,16 @@
 {
- "actualizat": "2027-01-01T22:53+02:00",
- "postari": [
-  {
-   "local": "gallo-nero-ramnicu-valcea",
-   "nume": "Gallo Nero",
-   "localitate": "Râmnicu Vâlcea",
-   "la": "2027-01-01T10:59+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "Primul toast, primul dans, prima petrecere din 2027. 🥂 În seara asta ne vedem la Gallo Nero, cu DJ Lukian. La mulți ani!",
-   "url": "https://www.instagram.com/reel/DhpbWsVohx1/",
-   "sursa": "Instagram"
-  },
-  {
-   "local": "restaurant-zan-hotel-voineasa",
-   "nume": "Restaurant Zan Hotel",
-   "localitate": "Voineasa",
-   "la": "2027-01-01T01:56+02:00",
-   "meniu": false,
-   "pret": "",
-   "text": "La mulți ani! Vă dorim un An Nou frumos, cu sănătate, bucurii, împlinirea tuturor dorințelor și călătorii în care să descoperiți locuri minunate! Cu drag, Zan Hotel…",
-   "url": "https://www.instagram.com/reel/DhodP-ggKPG/",
-   "sursa": "Instagram"
-  }
- ],
+ "actualizat": "2027-01-02T04:01+02:00",
+ "postari": [],
  "confirmari": {
-  "bean-belt-bistro-ramnicu-valcea": "2027-01-01",
-  "gallo-nero-ramnicu-valcea": "2027-01-01",
-  "hanul-haiducilor-ramnicu-valcea": "2027-01-01",
-  "old-city-garden-ramnicu-valcea": "2027-01-01",
-  "restaurant-belvedere-ramnicu-valcea": "2027-01-01",
-  "restaurant-bulevard-ramnicu-valcea": "2027-01-01",
-  "restaurant-flamingo-ramnicu-valcea": "2027-01-01",
-  "restaurant-mezza-luna-ramnicu-valcea": "2027-01-01",
-  "restaurant-queen-ramnicu-valcea": "2027-01-01"
+  "bean-belt-bistro-ramnicu-valcea": "2027-01-02",
+  "gallo-nero-ramnicu-valcea": "2027-01-02",
+  "hanul-haiducilor-ramnicu-valcea": "2027-01-02",
+  "old-city-garden-ramnicu-valcea": "2027-01-02",
+  "restaurant-belvedere-ramnicu-valcea": "2027-01-02",
+  "restaurant-bulevard-ramnicu-valcea": "2027-01-02",
+  "restaurant-flamingo-ramnicu-valcea": "2027-01-02",
+  "restaurant-mezza-luna-ramnicu-valcea": "2027-01-02",
+  "restaurant-queen-ramnicu-valcea": "2027-01-02"
  },
  "publicari": {}
 }
