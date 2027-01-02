@@ -1,42 +1,42 @@
 {
  "telefoane": {
   "0740040481": "2027-01-02T07:13:05+00:00",
-  "0744700180": "2027-01-02T07:13:05+00:00",
-  "0753335577": "2027-01-02T07:13:05+00:00",
-  "0720133333": "2027-01-02T07:13:05+00:00",
-  "0743475398": "2027-01-02T07:03:15+00:00",
-  "0745632032": "2027-01-02T07:03:15+00:00",
-  "0728588439": "2027-01-02T07:03:15+00:00"
+  "0744700180": "2027-01-02T09:55:34+00:00",
+  "0753335577": "2027-01-02T09:55:34+00:00",
+  "0720133333": "2027-01-02T09:55:34+00:00",
+  "0743475398": "2027-01-02T09:55:34+00:00",
+  "0745632032": "2027-01-02T09:55:34+00:00",
+  "0728588439": "2027-01-02T09:55:34+00:00"
  },
  "statii": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "PARANG": {
-    "la": "2027-01-02T09:00:00+02:00",
-    "temperatura": -0.7,
-    "vant": 12,
+    "la": "2027-01-02T11:00:00+02:00",
+    "temperatura": -0.4,
+    "vant": 18,
     "zapada": ""
    },
    "VOINEASA": {
-    "la": "2027-01-02T09:00:00+02:00",
-    "temperatura": -2.8,
-    "vant": 3,
+    "la": "2027-01-02T11:00:00+02:00",
+    "temperatura": -0.5,
+    "vant": 2,
     "zapada": ""
    },
    "RANCA": {
-    "la": "2027-01-02T09:00:00+02:00",
-    "temperatura": -1.8,
-    "vant": 30,
+    "la": "2027-01-02T11:00:00+02:00",
+    "temperatura": -0.8,
+    "vant": 35,
     "zapada": ""
    }
   }
  },
  "avertizari": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": []
  },
  "avalanse": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "riscuri": [
     {
@@ -52,7 +52,7 @@
   }
  },
  "drumuri": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": [
    {
     "drum": "DN67C",
@@ -91,43 +91,43 @@
     "pana": "2027-01-31 16:00"
    },
    {
-    "drum": "DN7A",
+    "drum": "DN67C",
     "stare": "eveniment",
-    "de_la": "40+000",
-    "pana_la": "86+601",
-    "intre": "VOINEASA (VL) - OBARSIA LOTRULUI (VL)",
+    "de_la": "30+000",
+    "pana_la": "34+800",
+    "intre": "RANCA (GJ)",
     "cauza": "",
     "pana": ""
    },
    {
-    "drum": "DN67C",
+    "drum": "DN7A",
     "stare": "eveniment",
-    "de_la": "59+800",
-    "pana_la": "75+200",
-    "intre": "OBARSIA LOTRULUI (VL) - CURPAT (SB)",
+    "de_la": "86+601",
+    "pana_la": "91+000",
+    "intre": "PETRILA (HD) - PETRILA (HD)",
     "cauza": "",
     "pana": ""
    }
   ]
  },
  "prognoza_transalpina_sus": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": [
    {
     "zi": "2027-01-02",
     "min": -4,
     "max": -2,
-    "vant": 20,
+    "vant": 18,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    },
    {
     "zi": "2027-01-03",
     "min": -3,
     "max": -2,
-    "vant": 20,
-    "mm": 17.6,
+    "vant": 19,
+    "mm": 16.6,
     "cad": [
      "ninsoare"
     ],
@@ -137,8 +137,8 @@
     "zi": "2027-01-04",
     "min": -11,
     "max": -2,
-    "vant": 15,
-    "mm": 66.6,
+    "vant": 16,
+    "mm": 62.1,
     "cad": [
      "ninsoare"
     ],
@@ -148,8 +148,8 @@
     "zi": "2027-01-05",
     "min": -11,
     "max": -7,
-    "vant": 8,
-    "mm": 1.2,
+    "vant": 10,
+    "mm": 1.4,
     "cad": [
      "ninsoare",
      "ploaie"
@@ -168,23 +168,23 @@
   ]
  },
  "prognoza_transalpina_jos": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": [
    {
     "zi": "2027-01-02",
     "min": 0,
     "max": 2,
-    "vant": 20,
+    "vant": 18,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    },
    {
     "zi": "2027-01-03",
     "min": 1,
     "max": 2,
-    "vant": 20,
-    "mm": 17.6,
+    "vant": 19,
+    "mm": 16.6,
     "cad": [
      "lapoviță",
      "ploaie"
@@ -195,21 +195,21 @@
     "zi": "2027-01-04",
     "min": -7,
     "max": 2,
-    "vant": 15,
-    "mm": 66.6,
+    "vant": 16,
+    "mm": 62.1,
     "cad": [
      "lapoviță",
      "ninsoare",
      "ploaie"
     ],
-    "cer": "heavysleet"
+    "cer": "heavyrain"
    },
    {
     "zi": "2027-01-05",
     "min": -7,
     "max": -3,
-    "vant": 8,
-    "mm": 1.2,
+    "vant": 10,
+    "mm": 1.4,
     "cad": [
      "ninsoare",
      "ploaie"
@@ -228,23 +228,23 @@
   ]
  },
  "prognoza_ranca_sus": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": [
    {
     "zi": "2027-01-02",
     "min": -4,
-    "max": -2,
-    "vant": 18,
+    "max": -3,
+    "vant": 17,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    },
    {
     "zi": "2027-01-03",
     "min": -3,
     "max": -2,
-    "vant": 19,
-    "mm": 18.5,
+    "vant": 18,
+    "mm": 16.3,
     "cad": [
      "ninsoare"
     ],
@@ -253,9 +253,9 @@
    {
     "zi": "2027-01-04",
     "min": -9,
-    "max": -2,
-    "vant": 18,
-    "mm": 59.6,
+    "max": -1,
+    "vant": 22,
+    "mm": 53.5,
     "cad": [
      "ninsoare"
     ],
@@ -265,7 +265,7 @@
     "zi": "2027-01-05",
     "min": -10,
     "max": -7,
-    "vant": 8,
+    "vant": 10,
     "mm": 1.2,
     "cad": [
      "ninsoare",
@@ -285,23 +285,23 @@
   ]
  },
  "prognoza_ranca_jos": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": [
    {
     "zi": "2027-01-02",
     "min": -2,
-    "max": 0,
-    "vant": 18,
+    "max": -1,
+    "vant": 17,
     "mm": 0.0,
     "cad": [],
-    "cer": "partlycloudy"
+    "cer": "cloudy"
    },
    {
     "zi": "2027-01-03",
     "min": -1,
     "max": 0,
-    "vant": 19,
-    "mm": 18.5,
+    "vant": 18,
+    "mm": 16.3,
     "cad": [
      "ninsoare"
     ],
@@ -310,10 +310,11 @@
    {
     "zi": "2027-01-04",
     "min": -7,
-    "max": 0,
-    "vant": 18,
-    "mm": 59.6,
+    "max": 1,
+    "vant": 22,
+    "mm": 53.5,
     "cad": [
+     "lapoviță",
      "ninsoare"
     ],
     "cer": "heavysnow"
@@ -322,7 +323,7 @@
     "zi": "2027-01-05",
     "min": -9,
     "max": -5,
-    "vant": 8,
+    "vant": 10,
     "mm": 1.2,
     "cad": [
      "ninsoare",
@@ -341,9 +342,9 @@
    }
   ]
  },
- "actualizat": "2027-01-02T07:13:05+00:00",
+ "actualizat": "2027-01-02T09:55:34+00:00",
  "transalpina": {
-  "la": "2027-01-02T07:03:15+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "actualizat": "2026-12-19",
    "sezon": "Sezon 2026–2027",
@@ -545,7 +546,7 @@
   }
  },
  "ranca_tarife": {
-  "la": "2027-01-02T07:03:15+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "modificat": "2026-03-24",
    "abonamente": [
@@ -583,7 +584,7 @@
   }
  },
  "ranca_echipament": {
-  "la": "2027-01-02T07:03:15+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "modificat": "2026-03-24",
    "preturi": [
@@ -635,7 +636,7 @@
   }
  },
  "camere": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "https://webcamromania.ro/embed/webcam-partia-transalpina/": true,
    "https://webcamromania.ro/embed/webcam-ski-resort-transalpina/": true,
@@ -644,7 +645,7 @@
   }
  },
  "camere_linkuri": {
-  "la": "2027-01-02T07:13:05+00:00",
+  "la": "2027-01-02T09:55:34+00:00",
   "date": {
    "https://camere-live.ro/webcam-ranca-m1/": true,
    "https://camere-live.ro/camera-live-ranca-telescaun-m3/": true,
