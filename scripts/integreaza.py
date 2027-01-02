@@ -214,6 +214,7 @@ def integreaza(doar_verifica: bool = False, cand: datetime | None = None) -> lis
                 'whitelist': bool((p.get('redactie') or {}).get('whitelist')),
                 'foto': art.get('foto'),
                 **({'grafic': art['grafic']} if art.get('grafic') else {}),
+                **({'azi': p['azi']} if p.get('azi') else {}),  # „Vâlcea azi”: din el se desenează cardul și Reel-ul
                 # `image_cautat` pus în propunere = fără poză de context, nici pe site, nici pe rețele
                 'fara_foto_context': bool(art.get('image_cautat')),
             }, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

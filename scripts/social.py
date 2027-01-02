@@ -213,6 +213,18 @@ def carduri(stare: Path) -> int:
         meta_cale = stare / 'carduri' / f'{art["id"]}.json'
         if meta_cale.exists():
             continue
+        if art.get('azi'):  # „Vâlcea azi” are desenul ei; dacă nu iese, rămâne cardul obișnuit
+            try:
+                import azi_video
+                fb = stare / 'carduri' / f'{art["id"]}-fb.jpg'
+                fb.parent.mkdir(parents=True, exist_ok=True)
+                azi_video.card(art['azi'], fb)
+                (fb.parent / f'{art["id"]}-ig.jpg').write_bytes(fb.read_bytes())
+                meta_cale.write_text(json.dumps({'tip': 'azi', 'credit': ''}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+                print(f'Carduri: {art["id"]} (Vâlcea azi)')
+                continue
+            except Exception as err:
+                print(f'::warning::Desenul „Vâlcea azi” nu a ieșit, fac cardul obișnuit: {err}')
         foto = social_vizual.alege_foto(art)
         social_vizual.salveaza(social_vizual.card_facebook(art, foto), stare / 'carduri' / f'{art["id"]}-fb.jpg')
         social_vizual.salveaza(social_vizual.card_instagram(art, foto), stare / 'carduri' / f'{art["id"]}-ig.jpg')
