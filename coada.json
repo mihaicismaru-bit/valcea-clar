@@ -9155,5 +9155,31 @@
    "prioritate": "3",
    "motiv": "Material de presă (T2) despre șantierul autostrăzii de pe Valea Oltului, fără un eveniment nou și verificabil în text. Subiectul e deja acoperit în parte de știrea despre cei 2,55 miliarde de lei la plată în 2027, iar sursa oficială nu apare."
   }
+ },
+ {
+  "id": "2cb4bf8860f4",
+  "sursa": "viral",
+  "sursa_nume": "Scanarea presei",
+  "url": "https://hotnews.ro/guvernul-a-inchis-anul-cu-37-de-masuri-ce-se-schimba-pentru-angajati-si-firme-in-2027-2447209",
+  "text": "Ce se schimbă pentru angajați și firme în 2027, cu 37 de măsuri luate de Guvern în ultima zi",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "național",
+  "gasit": "2027-01-02T07:03:27+00:00",
+  "stare": "de_scris",
+  "viral": {
+   "scor": 75,
+   "unghi": "Angajații și firmele din Vâlcea află din aceste măsuri ce se schimbă la salarii, contracte și obligații din 2027.",
+   "sursa_oficiala": "Guvernul României (ședința de luni, 28 decembrie)"
+  },
+  "triere": {
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "scanare, scor 75"
+  }
  }
 ]
