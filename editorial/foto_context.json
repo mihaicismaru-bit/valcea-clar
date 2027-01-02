@@ -2549,6 +2549,24 @@
     "parcarea supraetajată",
     "parcării supraetajate"
    ]
+  },
+  {
+   "id": "parlament-plen",
+   "centru": 0.5,
+   "tema": true,
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ilie%20Bolojan%20Government%20Vote%2C%2023%20June%202025.jpg?width=1920",
+   "sursa": "https://commons.wikimedia.org/wiki/File:Ilie_Bolojan_Government_Vote,_23_June_2025.jpg",
+   "credit": "Guvernul României / Wikimedia Commons",
+   "an": "2025",
+   "loc": "Plenul Parlamentului, București",
+   "cuvinte": [
+    "camera deputaților",
+    "camerei deputaților",
+    "senatul româniei",
+    "senatului româniei",
+    "deputații de vâlcea",
+    "parlamentarii de vâlcea"
+   ]
   }
  ]
 }
