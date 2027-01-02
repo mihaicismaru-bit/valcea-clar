@@ -1,9 +1,103 @@
 {
-  "updated_local": "2027-01-02T08:31:47+02:00",
+  "updated_local": "2027-01-02T08:44:11+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-azi-2-ianuarie-2027",
+      "section": "UTIL",
+      "headline": "Vâlcea azi, sâmbătă, 2 ianuarie: zi liberă, cel mult 11 grade și ploaie de mâine",
+      "dek": "Ce e bine de știut despre ziua de azi: vremea, sărbătorile din calendar, unde se poate ieși și ce urmează săptămâna viitoare.",
+      "paragraphs": [
+        "Vremea azi: la Râmnicu Vâlcea, Administrația Națională de Meteorologie anunță cer variabil, temporar noros, și o maximă de 11 grade. La ora 8:00 erau 0,3 grade la Râmnicu Vâlcea, 1,5 la Drăgășani și -2,7 la Voineasa. La ora 9:00 nu era în vigoare nicio avertizare meteo pentru județ.",
+        "Vremea mâine: plouă moderat, cu temperaturi între 3 și 9 grade. Luni plouă din nou, cu maxime de 10 grade, iar marți se răcește, până la 5 grade.",
+        "Zi liberă: 2 ianuarie este sărbătoare legală. Luni și marți, 4 și 5 ianuarie, sunt zile lucrătoare. Următoarele zile libere sunt miercuri și joi, 6 și 7 ianuarie, de Bobotează și de Sfântul Ioan. Vineri, 8 ianuarie, este zi liberă doar la stat și se recuperează.",
+        "În calendarul ortodox: înainte-prăznuirea Botezului Domnului, Sfântul Ierarh Silvestru, episcopul Romei, și Sfântul Cuvios Serafim de Sarov. Marți, 5 ianuarie, în Ajunul Bobotezei, este zi de post.",
+        "În calendarul romano-catolic: Sfinții Vasile cel Mare și Grigore din Nazianz. În calendarul evreiesc este Șabat, ziua de odihnă de sâmbătă. Următoarea sărbătoare este Tu Bișvat, Anul Nou al Pomilor, pe 23 ianuarie.",
+        "Unde ieșim: la Transalpina, programul anunțat al instalațiilor este 9:00–16:30. Administratorul recomandă verificarea camerelor live înainte de plecare, pentru că instalațiile depind de vântul de pe creastă. Diseară, la 22:00, este o petrecere retro la Aby Stage Bar, în Râmnicu Vâlcea, cu intrare pe bază de bilet.",
+        "De notat: miercuri, 6 ianuarie, la 18:00, SCM Râmnicu Vâlcea joacă handbal cu CSM Iași, la Sala Sporturilor Traian. Elevii se întorc la școală luni, 11 ianuarie. În aceeași seară, la 19:00, Filarmonica dă Concertul de Anul Nou, în Sala Lahovari."
+      ],
+      "sources": [
+        {
+          "name": "Administrația Națională de Meteorologie — prognoza pe orașe, starea vremii la ora 8:00 și avertizările, 2 ianuarie 2027",
+          "url": "https://www.meteoromania.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "Patriarhia Română — calendarul creștin ortodox",
+          "url": "https://calendar.patriarhia.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "Dieceza Romano-Catolică de Iași — calendarul liturgic, ianuarie 2027",
+          "url": "https://ercis.ro/liturgie/calendar/2027/1",
+          "tier": "T1"
+        },
+        {
+          "name": "Hebcal.com — calendarul evreiesc 2027 (licență CC BY 4.0)",
+          "url": "https://www.hebcal.com/",
+          "tier": "T1"
+        },
+        {
+          "name": "Codul muncii — articolul 139, sărbătorile legale",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/128647",
+          "tier": "T1"
+        },
+        {
+          "name": "Hotărârea Guvernului nr. 1.060/2026 — ziua liberă de 8 ianuarie la stat",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/317368",
+          "tier": "T1"
+        },
+        {
+          "name": "Ordinul nr. 3.194/2026 — structura anului școlar 2026–2027",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/307408",
+          "tier": "T1"
+        },
+        {
+          "name": "Domeniul schiabil Transalpina — programul instalațiilor",
+          "url": "https://transalpinaski.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "iaBilet — petrecerea retro din 2 ianuarie",
+          "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-retro-party-dj-catalinescu-ocKsbJo7-150304/",
+          "tier": "T1"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea — programul competițional",
+          "url": "https://scmrmvalcea.ro/scm/program-competitional/",
+          "tier": "T1"
+        }
+      ],
+      "editorial_product": "PE SCURT",
+      "foto": {
+        "fisier": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "https://valceaclar.ro/",
+        "legenda": "Foto de context: platanii din centrul municipiului Râmnicu Vâlcea, 30 decembrie 2026."
+      },
+      "priority": 2000180,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-azi-2-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:44:11+02:00",
+      "image": "vc-valcea-azi-2-ianuarie-2027.jpg",
+      "image_caption": "Foto de context: platanii din centrul municipiului Râmnicu Vâlcea, 30 decembrie 2026.",
+      "image_origin_url": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+      "image_source_url": "https://valceaclar.ro/",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-azi-2-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "zile-libere-2027-sarbatori-legale-punti-bugetari",
       "section": "UTIL",
@@ -1135,9 +1229,9 @@
       "priority": 2000166,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T08:00:24+02:00",
       "image_caption": "Foto de context: Raz Tower, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/raz-tower-2026-12-30.jpg",
@@ -7873,6 +7967,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-azi-2-ianuarie-2027",
     "zile-libere-2027-sarbatori-legale-punti-bugetari",
     "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
     "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
@@ -7883,10 +7978,10 @@
     "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
     "transalpina-program-partie-revelion-decembrie-2026",
     "valcea-buget-2027-toti-banii-din-tva",
-    "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
-    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026"
+    "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
     "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
     "valcea-buget-2027-handicap-grav-asistenti-personali",
     "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
