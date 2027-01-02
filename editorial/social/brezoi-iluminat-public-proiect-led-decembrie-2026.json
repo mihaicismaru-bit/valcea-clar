@@ -1,0 +1,49 @@
+{
+ "id": "brezoi-iluminat-public-proiect-led-decembrie-2026",
+ "headline": "Brezoi cere bani pentru iluminatul public: de la 200 de lămpi la 331",
+ "dek": "Proiectul costă 2,54 milioane de lei. Aproape 1,77 milioane ar veni de la Fondul pentru Mediu, iar restul, circa 779.000 de lei, de la oraș.",
+ "section": "BANI PUBLICI",
+ "url": "https://valceaclar.ro/stiri/brezoi-iluminat-public-proiect-led-decembrie-2026/",
+ "published": "2027-01-02T08:50:03+02:00",
+ "facebook": "Brezoiul ar putea avea 331 de lămpi pe străzi, față de 200 acum. Proiectul costă 2,54 milioane de lei, iar orașul cere aproape 1,77 milioane de la Fondul pentru Mediu. Banii nu sunt încă aprobați.",
+ "instagram": "Brezoi vrea să treacă de la 200 de lămpi pe străzi la 331, cu LED. Costul: 2,54 milioane de lei, din care orașul ar plăti circa 779.000. Banii de la Fondul pentru Mediu nu sunt încă aprobați. Link în bio. #valcea #brezoi",
+ "paragraphs": [
+  "Primăria Brezoi vrea să schimbe iluminatul public și să pună lămpi pe stâlpii care nu au. Orașul are acum 200 de corpuri de iluminat. După lucrări ar avea 331, potrivit proiectului de hotărâre nr. 104, trecut pe ordinea de zi a ședinței de consiliu local convocate pentru 22 decembrie 2026.",
+  "Lămpile noi ar fi cu LED: 322 pe stâlpii existenți și 9 pe stâlpi noi, cu panouri solare, pe circa 620 de metri de stradă fără iluminat. Lămpile ar avea senzori și ar putea fi reglate de la distanță.",
+  "Costul total este de 2.543.936,85 lei, cu TVA. Orașul cere 1.765.397,47 lei de la Administrația Fondului pentru Mediu, prin programul pentru eficiența energetică a iluminatului public. Orașul ar plăti 778.539,38 lei: 588.465,82 lei cofinanțare și 190.073,56 lei cheltuieli pe care programul nu le acoperă.",
+  "Banii nu sunt încă aprobați. Documentul privește depunerea cererii de finanțare, iar lucrările depind de răspunsul Fondului pentru Mediu."
+ ],
+ "surse": [
+  {
+   "name": "Primăria Brezoi — proiectul de hotărâre nr. 104, modernizarea iluminatului public (PDF)",
+   "url": "https://primariabrezoi.ro/images/documente/inline/6b2addacd6d2e_Proiect_de_HCL_nr.104_privitor_la_Aprobarea_depunerii_proiectului_Modernizarea_sistemului_de_iluminat.pdf",
+   "tier": "T1"
+  },
+  {
+   "name": "Primăria Brezoi — convocarea ședinței din 22 decembrie 2026",
+   "url": "https://primariabrezoi.ro/consiliul-local/convocari-sedinte/2859-convocare-sedinta-extraordinara-de-indata-a-consiliului-local-al-orasului-brezoi-in-data-de-22-12-2026.html",
+   "tier": "T1"
+  }
+ ],
+ "sursa_url": "https://primariabrezoi.ro/images/documente/inline/6b2addacd6d2e_Proiect_de_HCL_nr.104_privitor_la_Aprobarea_depunerii_proiectului_Modernizarea_sistemului_de_iluminat.pdf",
+ "whitelist": false,
+ "foto": null,
+ "grafic": {
+  "titlu": "Cine ar plăti iluminatul public din Brezoi",
+  "total": 2543936.85,
+  "unitate": "lei",
+  "parti": [
+   [
+    "Orașul Brezoi",
+    778539.38
+   ],
+   [
+    "Fondul pentru Mediu",
+    1765397.47
+   ]
+  ],
+  "nota": "Sursa: proiectul de hotărâre nr. 104 al Primăriei Brezoi. Sume cu TVA.",
+  "dupa": 3
+ },
+ "fara_foto_context": false
+}

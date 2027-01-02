@@ -1,9 +1,297 @@
 {
-  "updated_local": "2027-01-02T08:31:47+02:00",
+  "updated_local": "2027-01-02T08:51:07+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "ramnicu-valcea-meciuri-acasa-baschet-handbal-ianuarie-2027",
+      "section": "SPORT",
+      "headline": "Baschet și handbal: cinci meciuri acasă la Râmnicu Vâlcea, în ianuarie",
+      "dek": "Handbalistele joacă pe 6, 17 și 24 ianuarie, baschetbaliștii pe 16 și 30. Două dintre meciurile de handbal sunt în EHF European League.",
+      "paragraphs": [
+        "Echipele de baschet și handbal din Râmnicu Vâlcea au cinci meciuri oficiale acasă în ianuarie 2027. Programul este cel anunțat de cluburi și, pentru cupa europeană, de Federația Europeană de Handbal.",
+        "Handbal feminin, SCM Râmnicu Vâlcea: miercuri, 6 ianuarie, de la 18:00, cu CSM Iași; duminică, 17 ianuarie, de la 19:00, cu Thüringer HC; duminică, 24 ianuarie, de la 17:00, cu Benfica. Ultimele două sunt în grupa D din EHF European League.",
+        "Baschet masculin, CS Vâlcea 1924: sâmbătă, 16 ianuarie, cu CSM Petrolul Ploiești și sâmbătă, 30 ianuarie, cu CSM Corona Brașov. Clubul a publicat datele pe 1 ianuarie, fără ore.",
+        "În deplasare, echipa de baschet joacă de două ori cu Rapid București: marți, 5 ianuarie, și miercuri, 13 ianuarie, în returul din Cupa României. Mai are meciuri cu Steaua București, duminică, 10 ianuarie, și cu CSM Târgu Mureș, sâmbătă, 23 ianuarie.",
+        "Handbalistele joacă duminică, 10 ianuarie, de la 15:00, ora României, în Suedia, cu IK Sävehof, tot în EHF European League.",
+        "De verificat înainte de drum: în programul de pe site-ul SCM, pe 24 ianuarie apare și un meci la Brașov, cu Corona, în aceeași zi cu cel cu Benfica. Iar Federația Română de Handbal avea meciul cu Iașiul trecut pe 10 ianuarie, când am consultat pagina în decembrie.",
+        "Echipa de fotbal a SCM se reunește pe 11 ianuarie. În Liga 2 revine pe 27 februarie, de la 11:00, pe Stadionul Municipal, cu Concordia, potrivit programului de pe site-ul clubului."
+      ],
+      "sources": [
+        {
+          "name": "CS Vâlcea 1924 — programul lunii ianuarie, postarea de pe Instagram din 1 ianuarie 2027",
+          "url": "https://www.instagram.com/p/DhqLkpgq0u7/",
+          "tier": "T1"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea — programul competițional la handbal",
+          "url": "https://scmrmvalcea.ro/scm/program-competitional/",
+          "tier": "T1"
+        },
+        {
+          "name": "Federația Europeană de Handbal (EHF) — pagina SCM Râmnicu Vâlcea, sezonul 2026/27",
+          "url": "https://ehfel.eurohandball.com/women/2026-27/clubs/details/I9k9YV-Ce7RS-yH0Q-WRng/SCMRamnicuValcea",
+          "tier": "T1"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea — programul echipei de fotbal",
+          "url": "https://scmramnicuvalcea.ro/program/",
+          "tier": "T1"
+        },
+        {
+          "name": "Federația Română de Handbal — pagina meciului cu CSM Iași",
+          "url": "https://frh.ro/meci.php?id=111676",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000184,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/ramnicu-valcea-meciuri-acasa-baschet-handbal-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:51:07+02:00",
+      "image_cautat": "2027-01-02"
+    },
+    {
+      "id": "voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027",
+      "section": "MOBILITATE",
+      "headline": "Voineasa: zăpadă pe DN 7A spre Obârșia Lotrului, în dimineața de 2 ianuarie",
+      "dek": "Stratul are cel mult un centimetru, potrivit CNAIR. De la Obârșia Lotrului spre Curpăt se circulă doar între 9:00 și 17:00, iar spre Rânca drumul este închis.",
+      "paragraphs": [
+        "Pe DN 7A, între Voineasa și Obârșia Lotrului, era zăpadă frământată pe carosabil sâmbătă, 2 ianuarie, la ora 5:42, arată situația drumurilor publicată de CNAIR. Stratul avea cel mult un centimetru. Este drumul pe care se ajunge dinspre Voineasa la Transalpina.",
+        "Aceeași situație era la 5:43 pe DN 67C, între Obârșia Lotrului și Curpăt. Aici se circulă doar între 9:00 și 17:00, cu cel mult 30 km/h. Mașinile de peste 3,5 tone nu au voie. Regula este valabilă până pe 31 martie.",
+        "Spre Rânca nu se poate trece. DN 67C este închis pentru toate mașinile între Rânca și Obârșia Lotrului, tot până pe 31 martie, din cauza vremii.",
+        "Starea drumului se poate schimba de la o oră la alta. Înainte de plecare, ea se poate verifica pe pagina dispeceratului CNAIR, unde fiecare sector are ora ultimei actualizări."
+      ],
+      "sources": [
+        {
+          "name": "CNAIR — situația drumurilor naționale, dispeceratul, 2 ianuarie 2027",
+          "url": "https://dispecerat.andnet.ro/",
+          "tier": "T1"
+        }
+      ],
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000183,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:50:03+02:00",
+      "image": "vc-voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027.jpg",
+      "image_caption": "Foto de context: Râul Lotru, 2011; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Lotru%20river%202011.3.jpg?width=1920",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RO%20VL%20Lotru%20river%202011.3.jpg?width=1920",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:RO_VL_Lotru_river_2011.3.jpg",
+      "image_credit": "Țetcu Mircea Rareș / Wikimedia Commons, CC BY-SA 3.0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "dragasani-pod-olt-dn67b-restrictie-7-5-tone-ianuarie-2027",
+      "section": "MOBILITATE",
+      "headline": "Drăgășani: podul peste Olt, nesigur pentru mașinile de peste 7,5 tone, arată CNAIR",
+      "dek": "Pe DN 67B, spre Poganu, se circulă pe o jumătate de drum, cu semafoare. Restricția este trecută până pe 31 ianuarie, iar camioanele au rută ocolitoare.",
+      "paragraphs": [
+        "Podul peste Olt de la Drăgășani „nu prezintă siguranță” pentru vehiculele cu masa maximă autorizată de peste 7,5 tone, arată lista de restricții a CNAIR. Podul este pe DN 67B, la kilometrul 119+236, între Drăgășani și Poganu, în județul Olt.",
+        "Pe pod se circulă pe o jumătate de drum, dirijat prin semafoare. În lista CNAIR, restricția are ca perioadă 30 decembrie 2026 – 31 ianuarie 2027.",
+        "Pentru vehiculele de peste 7,5 tone, ruta ocolitoare este DN 64 – DJ 678C – DJ 678 – DN 67B.",
+        "Tot pe DN 67B, la Oveselu, se circulă pe o jumătate de drum, cu cel mult 30 km/h, din cauza unei alunecări de teren care a afectat drumul. Sectorul este între kilometrii 91+788 și 91+828, iar restricția este trecută tot până pe 31 ianuarie."
+      ],
+      "sources": [
+        {
+          "name": "CNAIR — situația drumurilor naționale, dispeceratul, 2 ianuarie 2027",
+          "url": "https://dispecerat.andnet.ro/",
+          "tier": "T1"
+        }
+      ],
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000182,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/dragasani-pod-olt-dn67b-restrictie-7-5-tone-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:50:03+02:00",
+      "image": "vc-dragasani-pod-olt-dn67b-restrictie-7-5-tone-ianuarie-2027.jpg",
+      "image_caption": "Foto de context: Drăgășani, 2020; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dragasani%20Wine%20Museum.jpeg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dragasani_Wine_Museum.jpeg",
+      "image_credit": "Biruitorul / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "dragasani-pod-olt-dn67b-restrictie-7-5-tone-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "brezoi-iluminat-public-proiect-led-decembrie-2026",
+      "section": "BANI PUBLICI",
+      "headline": "Brezoi cere bani pentru iluminatul public: de la 200 de lămpi la 331",
+      "dek": "Proiectul costă 2,54 milioane de lei. Aproape 1,77 milioane ar veni de la Fondul pentru Mediu, iar restul, circa 779.000 de lei, de la oraș.",
+      "paragraphs": [
+        "Primăria Brezoi vrea să schimbe iluminatul public și să pună lămpi pe stâlpii care nu au. Orașul are acum 200 de corpuri de iluminat. După lucrări ar avea 331, potrivit proiectului de hotărâre nr. 104, trecut pe ordinea de zi a ședinței de consiliu local convocate pentru 22 decembrie 2026.",
+        "Lămpile noi ar fi cu LED: 322 pe stâlpii existenți și 9 pe stâlpi noi, cu panouri solare, pe circa 620 de metri de stradă fără iluminat. Lămpile ar avea senzori și ar putea fi reglate de la distanță.",
+        "Costul total este de 2.543.936,85 lei, cu TVA. Orașul cere 1.765.397,47 lei de la Administrația Fondului pentru Mediu, prin programul pentru eficiența energetică a iluminatului public. Orașul ar plăti 778.539,38 lei: 588.465,82 lei cofinanțare și 190.073,56 lei cheltuieli pe care programul nu le acoperă.",
+        "Banii nu sunt încă aprobați. Documentul privește depunerea cererii de finanțare, iar lucrările depind de răspunsul Fondului pentru Mediu."
+      ],
+      "sources": [
+        {
+          "name": "Primăria Brezoi — proiectul de hotărâre nr. 104, modernizarea iluminatului public (PDF)",
+          "url": "https://primariabrezoi.ro/images/documente/inline/6b2addacd6d2e_Proiect_de_HCL_nr.104_privitor_la_Aprobarea_depunerii_proiectului_Modernizarea_sistemului_de_iluminat.pdf",
+          "tier": "T1"
+        },
+        {
+          "name": "Primăria Brezoi — convocarea ședinței din 22 decembrie 2026",
+          "url": "https://primariabrezoi.ro/consiliul-local/convocari-sedinte/2859-convocare-sedinta-extraordinara-de-indata-a-consiliului-local-al-orasului-brezoi-in-data-de-22-12-2026.html",
+          "tier": "T1"
+        }
+      ],
+      "grafic": {
+        "titlu": "Cine ar plăti iluminatul public din Brezoi",
+        "total": 2543936.85,
+        "unitate": "lei",
+        "parti": [
+          [
+            "Orașul Brezoi",
+            778539.38
+          ],
+          [
+            "Fondul pentru Mediu",
+            1765397.47
+          ]
+        ],
+        "nota": "Sursa: proiectul de hotărâre nr. 104 al Primăriei Brezoi. Sume cu TVA.",
+        "dupa": 3
+      },
+      "editorial_product": "VÂLCEA AZI",
+      "priority": 2000181,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/brezoi-iluminat-public-proiect-led-decembrie-2026/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:50:03+02:00",
+      "image": "vc-brezoi-iluminat-public-proiect-led-decembrie-2026.jpg",
+      "image_caption": "Foto de context: Orașul Brezoi, 2017; imaginea nu surprinde evenimentul din știre.",
+      "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_fetch_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ora%C8%99ul_Brezoi.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ora%C8%99ul_Brezoi.jpg",
+      "image_credit": "Claudiupt / Wikimedia Commons, CC0",
+      "image_rights_basis": "creative_commons",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": true,
+      "image_story_id": "brezoi-iluminat-public-proiect-led-decembrie-2026",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
+    {
+      "id": "valcea-azi-2-ianuarie-2027",
+      "section": "UTIL",
+      "headline": "Vâlcea azi, sâmbătă, 2 ianuarie: zi liberă, cel mult 11 grade și ploaie de mâine",
+      "dek": "Ce e bine de știut despre ziua de azi: vremea, sărbătorile din calendar, unde se poate ieși și ce urmează săptămâna viitoare.",
+      "paragraphs": [
+        "Vremea azi: la Râmnicu Vâlcea, Administrația Națională de Meteorologie anunță cer variabil, temporar noros, și o maximă de 11 grade. La ora 8:00 erau 0,3 grade la Râmnicu Vâlcea, 1,5 la Drăgășani și -2,7 la Voineasa. La ora 9:00 nu era în vigoare nicio avertizare meteo pentru județ.",
+        "Vremea mâine: plouă moderat, cu temperaturi între 3 și 9 grade. Luni plouă din nou, cu maxime de 10 grade, iar marți se răcește, până la 5 grade.",
+        "Zi liberă: 2 ianuarie este sărbătoare legală. Luni și marți, 4 și 5 ianuarie, sunt zile lucrătoare. Următoarele zile libere sunt miercuri și joi, 6 și 7 ianuarie, de Bobotează și de Sfântul Ioan. Vineri, 8 ianuarie, este zi liberă doar la stat și se recuperează.",
+        "În calendarul ortodox: înainte-prăznuirea Botezului Domnului, Sfântul Ierarh Silvestru, episcopul Romei, și Sfântul Cuvios Serafim de Sarov. Marți, 5 ianuarie, în Ajunul Bobotezei, este zi de post.",
+        "În calendarul romano-catolic: Sfinții Vasile cel Mare și Grigore din Nazianz. În calendarul evreiesc este Șabat, ziua de odihnă de sâmbătă. Următoarea sărbătoare este Tu Bișvat, Anul Nou al Pomilor, pe 23 ianuarie.",
+        "Unde ieșim: la Transalpina, programul anunțat al instalațiilor este 9:00–16:30. Administratorul recomandă verificarea camerelor live înainte de plecare, pentru că instalațiile depind de vântul de pe creastă. Diseară, la 22:00, este o petrecere retro la Aby Stage Bar, în Râmnicu Vâlcea, cu intrare pe bază de bilet.",
+        "De notat: miercuri, 6 ianuarie, la 18:00, SCM Râmnicu Vâlcea joacă handbal cu CSM Iași, la Sala Sporturilor Traian. Elevii se întorc la școală luni, 11 ianuarie. În aceeași seară, la 19:00, Filarmonica dă Concertul de Anul Nou, în Sala Lahovari."
+      ],
+      "sources": [
+        {
+          "name": "Administrația Națională de Meteorologie — prognoza pe orașe, starea vremii la ora 8:00 și avertizările, 2 ianuarie 2027",
+          "url": "https://www.meteoromania.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "Patriarhia Română — calendarul creștin ortodox",
+          "url": "https://calendar.patriarhia.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "Dieceza Romano-Catolică de Iași — calendarul liturgic, ianuarie 2027",
+          "url": "https://ercis.ro/liturgie/calendar/2027/1",
+          "tier": "T1"
+        },
+        {
+          "name": "Hebcal.com — calendarul evreiesc 2027 (licență CC BY 4.0)",
+          "url": "https://www.hebcal.com/",
+          "tier": "T1"
+        },
+        {
+          "name": "Codul muncii — articolul 139, sărbătorile legale",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/128647",
+          "tier": "T1"
+        },
+        {
+          "name": "Hotărârea Guvernului nr. 1.060/2026 — ziua liberă de 8 ianuarie la stat",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/317368",
+          "tier": "T1"
+        },
+        {
+          "name": "Ordinul nr. 3.194/2026 — structura anului școlar 2026–2027",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/307408",
+          "tier": "T1"
+        },
+        {
+          "name": "Domeniul schiabil Transalpina — programul instalațiilor",
+          "url": "https://transalpinaski.ro/",
+          "tier": "T1"
+        },
+        {
+          "name": "iaBilet — petrecerea retro din 2 ianuarie",
+          "url": "https://m.iabilet.ro/bilete-ramnicu-valcea-retro-party-dj-catalinescu-ocKsbJo7-150304/",
+          "tier": "T1"
+        },
+        {
+          "name": "SCM Râmnicu Vâlcea — programul competițional",
+          "url": "https://scmrmvalcea.ro/scm/program-competitional/",
+          "tier": "T1"
+        }
+      ],
+      "editorial_product": "PE SCURT",
+      "foto": {
+        "fisier": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "https://valceaclar.ro/",
+        "legenda": "Foto de context: platanii din centrul municipiului Râmnicu Vâlcea, 30 decembrie 2026."
+      },
+      "priority": 2000180,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-azi-2-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:44:11+02:00",
+      "image": "vc-valcea-azi-2-ianuarie-2027.jpg",
+      "image_caption": "Foto de context: platanii din centrul municipiului Râmnicu Vâlcea, 30 decembrie 2026.",
+      "image_origin_url": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/scuar-platani-centru-2026-12-30.jpg",
+      "image_source_url": "https://valceaclar.ro/",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-azi-2-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "zile-libere-2027-sarbatori-legale-punti-bugetari",
       "section": "UTIL",
@@ -793,9 +1081,9 @@
       "priority": 2000172,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-buget-sport-club-municipal-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T11:58:31+02:00",
       "image_caption": "Foto de context: Bradul de Crăciun din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/brad-centru-2026-12-27.jpg",
@@ -857,9 +1145,9 @@
       "priority": 2000171,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/transalpina-program-partie-revelion-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T09:32:42+02:00",
       "image_caption": "Foto de context: Drum de munte lângă Curmătura Vidruței, 2009; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/L%C3%A2ng%C4%83%20Curm%C4%83tura%20Vidru%C5%A3ei%20-%20panoramio.jpg?width=1920",
@@ -974,9 +1262,9 @@
       "priority": 2000170,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-buget-2027-toti-banii-din-tva/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T09:02:22+02:00",
       "image_caption": "Foto de context: Finanțele Publice Vâlcea, decembrie 2026.",
       "image_origin_url": "editorial/foto/finantele-publice-valcea-2026-12-30.jpg",
@@ -1055,9 +1343,9 @@
       "priority": 2000168,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T08:10:45+02:00",
       "image_caption": "Foto de context: Parcarea subterană din centrul Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/parcare-subterana-centru-2026-12-30.jpg",
@@ -1135,9 +1423,9 @@
       "priority": 2000166,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T08:00:24+02:00",
       "image_caption": "Foto de context: Raz Tower, Râmnicu Vâlcea, 2026; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "editorial/foto/raz-tower-2026-12-30.jpg",
@@ -7873,20 +8161,25 @@
     }
   ],
   "current_story_ids": [
+    "ramnicu-valcea-meciuri-acasa-baschet-handbal-ianuarie-2027",
+    "voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027",
+    "dragasani-pod-olt-dn67b-restrictie-7-5-tone-ianuarie-2027",
+    "brezoi-iluminat-public-proiect-led-decembrie-2026",
+    "valcea-azi-2-ianuarie-2027",
     "zile-libere-2027-sarbatori-legale-punti-bugetari",
     "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
     "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
     "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
     "valcea-buget-2027-milion-spital-pucioasa",
     "valcea-buget-2027-lista-lucrari-cu-nume",
-    "autostrada-sibiu-pitesti-buget-2027",
+    "autostrada-sibiu-pitesti-buget-2027"
+  ],
+  "archive_story_ids": [
     "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
     "transalpina-program-partie-revelion-decembrie-2026",
     "valcea-buget-2027-toti-banii-din-tva",
     "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
-    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026"
-  ],
-  "archive_story_ids": [
+    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
     "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
     "valcea-buget-2027-handicap-grav-asistenti-personali",
     "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
