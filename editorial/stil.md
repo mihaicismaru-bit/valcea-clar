@@ -69,6 +69,8 @@ Verifică lista asta înainte de a preda articolul:
 
 Titlul și numele părților sunt neutre: fără „doar”, „uriaș” sau alte aprecieri. Graficul apare după paragraful `dupa`. Când articolul are nevoie de mai multe, primul stă în `grafic`, iar celelalte în lista `grafice`, fiecare cu `dupa` al lui. Videoclipul aceluiași grafic: `python3 scripts/grafic_video.py <id> <ieșire.mp4>`.
 
+**Eticheta „Verificat de VC”.** Când articolul verifică o afirmație publică, câmpul `verdict` pune eticheta deasupra textului (scripts/verdict.py): `{"cine": "…", "afirmatie": "citatul exact", "rezultat": "nu-se-confirma", "motiv": "…", "surse": ["link din sursele articolului"], "data": "2 ianuarie 2027"}`. Rezultatul este unul dintre `se-confirma`, `partial`, `nu-se-confirma`, `nu-se-poate-verifica`. O pune doar redactorul, niciodată fluxul automat. Verificăm fapte, nu opinii sau promisiuni, și eticheta este despre afirmație, nu despre om.
+
 ## 4b. Știrile imobiliare
 
 Știrile despre clădiri, terenuri, prețuri, vânzări și autorizații de construire apar pe pagina „Imobiliare”. În fluxul principal (prima pagină, Facebook, Instagram, TikTok) intră numai dacă trec clar unul dintre aceste criterii:

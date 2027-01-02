@@ -1258,3 +1258,16 @@ body.theme-editorial-2026{
   .scrie-ne{align-items:stretch;flex-direction:column}
   .scrie-ne-cai{flex-direction:column}
 }
+
+/* Eticheta „Verificat de VC” (scripts/verdict.py) */
+.verdict{max-width:var(--measure);margin:26px 0 30px;padding:20px;border:2px solid var(--verdict);font-family:var(--ui);font-size:16px;line-height:1.5}
+.verdict h2{margin:0 0 12px;font:700 13px/1.3 var(--ui);color:var(--muted)}
+.verdict p{margin:0 0 10px}
+.verdict .verdict-cine{margin:0;color:var(--muted);font-size:15px}
+.verdict blockquote{margin:4px 0 16px;padding:0;border:0;font:700 21px/1.35 Georgia,'Times New Roman',serif}
+.verdict .verdict-eticheta{display:inline-flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 16px 8px 10px;background:var(--verdict);color:#fff;font-weight:800;font-size:20px;line-height:1.2}
+.verdict-eticheta span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;color:var(--verdict);font-size:17px}
+.verdict summary{cursor:pointer;padding:6px 0;font-weight:700}
+.verdict ul{margin:6px 0 10px;padding-left:20px;font-size:14px}
+.verdict .verdict-nota{margin:6px 0 0;font-size:13px;color:var(--muted)}
+@media print{.verdict-eticheta{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
