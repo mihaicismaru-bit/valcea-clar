@@ -66,6 +66,30 @@ class AnmTests(unittest.TestCase):
         self.assertIn('cod galben în județul Vâlcea', a['text'])
         self.assertIn('cod pentru zona de munte a județului Vâlcea: portocaliu', a['text_sursa'])
 
+    def test_la_munte_raman_doar_fenomenele_de_la_noi(self):
+        # forma mesajelor ANM din 2 ianuarie 2027
+        def p(*randuri):
+            return ''.join(f'&lt;p&gt;&lt;strong&gt;{r}&lt;/strong&gt;&lt;/p&gt;' for r in randuri)
+        mesaj = p('MESAJ 1/2', 'Interval de valabilitate: 2 ianuarie, ora 10', 'COD GALBEN', 'Fenomene vizate și zone afectate: ploi în Arad și Bihor',
+                  'În aceste județe se vor acumula 20...25 l/mp.', 'COD GALBEN',
+                  'Fenomene vizate și zone afectate: intensificări ale v&amp;acirc;ntului și ninsori viscolite în zona montană',
+                  'La munte vântul va avea rafale de 70...90 km/h, iar la peste 1700 m se vor depăși 100...120 km/h. '
+                  'În Munții Apuseni și în nordul Carpaților Orientali va ninge viscolit, 10...15 cm. '
+                  'Duminică va ninge slab și pe crestele Carpaților Meridionali.', 'Notă: în Banat, la munte, va ploua 10...15 l/mp.')
+        xml = generala('0', '<zona cod="VL_munte" culoare="1"/>').replace(
+            'mesaj="Ninsori la munte.&lt;br&gt;Vânt puternic."', f'fenomeneVizate="conform textelor;" zonaAfectata="conform textelor și hărții;" catre="Guvern" mesaj="{mesaj}"')
+        a, = alerte.avertizari_anm(xml, ANM, ACUM)
+        text = a['text_sursa']
+        for bun in ('ale vântului și ninsori viscolite', '70...90 km/h', '100...120 km/h', 'Carpaților Meridionali'):
+            self.assertIn(bun, text)
+        for strain in ('conform text', 'Arad', '20...25', 'Apuseni', '10...15', 'Guvern'):
+            self.assertNotIn(strain, text)
+        # codul pe tot județul păstrează mesajul întreg, cu avertismentul despre alte regiuni
+        b, = alerte.avertizari_anm(xml.replace('cod="VL" culoare="0"', 'cod="VL" culoare="1"'), ANM, ACUM)
+        self.assertIn('20...25 l/mp', b['text_sursa'])
+        self.assertIn('nu se atribuie Vâlcii', b['text_sursa'])
+        self.assertNotIn('conform text', b['text_sursa'])
+
 
 class InfpTests(unittest.TestCase):
     def test_pragurile_pe_zone_si_vechimea(self):
