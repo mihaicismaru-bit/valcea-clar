@@ -1,49 +1,5 @@
 [
  {
-  "id": "2bcf6fb2e28d",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/foto-cupa-i-g-duca-la-tenis-de-masa-editia-a-xvi-a-competitia-a-reunit-participanti-de-toate-varstele-la-ramnicu-valcea/",
-  "text": "FOTO: Cupa „I.G. Duca” la tenis de masă, ediția a XVI-a. Competiția a reunit participanți de toate vârstele, la Râmnicu Vâlcea",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "2bcf6fb2e28d",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "altul",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Reportaj foto despre un turneu de tenis de masă deja încheiat, fără informație utilă pentru cititori; sursă doar de presă."
-  }
- },
- {
-  "id": "7b4180b854fe",
-  "sursa": "gazeta-valceana",
-  "sursa_nume": "Gazeta Vâlceană",
-  "url": "https://www.gazeta-valceana.ro/fapt-divers/tot-la-bunesti-tot-pe-dn-67-tineri-teribilisti-cu-masini-puternice-isi-risca-vietile-politia-mai-prinde-cate-unul/",
-  "text": "Tot la Bunești, tot pe DN 67… tineri teribiliști cu mașini puternice își riscă viețile. POLIȚIA mai prinde câte unul",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "7b4180b854fe",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Semnal de presă despre tineri care conduc periculos pe DN 67 la Bunești; fără comunicat oficial al Poliției, deci de urmărit la sursă."
-  }
- },
- {
   "id": "b2dac00ef9bc",
   "sursa": "gazeta-valceana",
   "sursa_nume": "Gazeta Vâlceană",
@@ -9137,5 +9093,29 @@
   "surse_de_baza": [],
   "baza_citita": [],
   "motiv": "doar în presă, fără pagină oficială"
+ },
+ {
+  "id": "17dff1a6195b",
+  "sursa": "cronica-valcii",
+  "sursa_nume": "Cronica Vâlcii",
+  "url": "https://www.cronica-valcii.ro/dn7a-voineasa-obarsia-lotrului-zapada-2-ianuarie-2027/",
+  "text": "DN7A Voineasa–Obârșia Lotrului: zăpadă frământată pe carosabil, pe 2 ianuarie",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T05:53:23+00:00",
+  "stare": "nou"
+ },
+ {
+  "id": "0ea0120b6be2",
+  "sursa": "gazeta-valceana",
+  "sursa_nume": "Gazeta Vâlceană",
+  "url": "https://www.gazeta-valceana.ro/administratie/angajare-la-mihaesti-post-de-incasator-cititor-scos-la-concurs-de-apavil-sa/",
+  "text": "ANGAJARE la Mihăești! Post de încasator-cititor, scos la concurs de Apavil SA",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "județ",
+  "gasit": "2027-01-02T05:53:23+00:00",
+  "stare": "nou"
  }
 ]
