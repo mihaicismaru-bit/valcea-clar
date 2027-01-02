@@ -75,7 +75,7 @@ ROL = (
     'de_povestit = se spune într-o propoziție cu o cifră, o dată sau o listă pe care o trimiți cuiva. '
     'subiect: faptul, pe scurt, în română. unghi: ce înseamnă pentru un om din Vâlcea, numai din ce spun titlurile, fără '
     'să inventezi efecte. sursa_oficiala: instituția sau organizatorul la care s-ar găsi documentul ori comunicatul. '
-    'deja_acoperit=true dacă faptul e în titlurile noastre sau în subiectele semnalate deja și nu s-a schimbat nimic important. '
+    'deja_acoperit=true dacă faptul e în articolele noastre, oriunde în text, sau în subiectele semnalate deja și nu s-a schimbat nimic important. '
     'nepotrivit=true pentru crime, accidente și decese fără legătură cu Vâlcea, bârfe, minori, viața privată a cuiva, '
     'zvonuri, horoscop, pariuri, reclame și imagine politică.'
 )
@@ -145,7 +145,10 @@ def claseaza(raspuns: dict, titluri: list[dict]) -> list[dict]:
     for s in raspuns['subiecte']:
         ale_lui = [titluri[i] for i in dict.fromkeys(s['titluri']) if 0 <= i < len(titluri)]
         presa = [t for t in ale_lui if t['fel'] != 'cautari' and t['url'].startswith('http')]
-        if not presa or s['nepotrivit'] or s['deja_acoperit']:
+        motive = [m for m, da in (('fără presă', not presa), ('nepotrivit', s['nepotrivit']),
+                                  ('deja acoperit', s['deja_acoperit'])) if da]
+        if motive:
+            print(f'lăsat afară ({", ".join(motive)}): {s["subiect"]} — {s["motiv"]}')
             continue
         total, parti = scor(s, ale_lui)
         # un ziar românesc întâi: redacția caută de la el sursa oficială
@@ -156,13 +159,19 @@ def claseaza(raspuns: dict, titluri: list[dict]) -> list[dict]:
     return sorted(rezultat, key=lambda s: -s['scor'])
 
 
+def articolele_noastre(cate: int = 40) -> list[str]:
+    """Cu tot cu text: o scumpire poate fi în articol fără să fie în titlu."""
+    lista = redactie.citeste_json(redactie.ROOT / 'content' / 'articles.json', {}).get('articles', [])[:cate]
+    return [f'{a["headline"]}: ' + ' '.join([a.get('dek', ''), *a.get('paragraphs', [])])[:2000] for a in lista]
+
+
 def intreaba(client, cost, titluri: list[dict], semnalate: list[str]) -> dict:
     lista = '\n'.join(f'{i} | {t["sursa"]} | {t["titlu"]}' + (f' | căutări: {t["trafic"]}' if t['trafic'] else '')
                       for i, t in enumerate(titluri))
     resp = client.messages.create(
         model=MODEL, max_tokens=16000, system=ROL,
         messages=[{'role': 'user', 'content': (
-            'Titlurile noastre recente:\n' + '\n'.join(f'- {t}' for t in redactie.titluri_recente())
+            'Articolele noastre recente:\n' + '\n'.join(f'- {t}' for t in articolele_noastre())
             + '\n\nSubiecte semnalate deja:\n' + ('\n'.join(f'- {s}' for s in semnalate) or '- niciunul')
             + f'\n\n<titluri>\n{lista}\n</titluri>')}],
         output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': SCHEMA}})
@@ -205,7 +214,9 @@ def ruleaza(stare: Path, client=None) -> int:
     coada = redactie.citeste_json(stare / 'coada.json', [])
     cunoscute = {redactie._norm_url(e.get('url')) for e in coada} | redactie.urluri_publicate()
     azi = (acum - timedelta(hours=24)).isoformat()
-    locuri = config['max_pe_zi'] - sum(s['cand'] >= azi for s in istoric) if config['activ'] else 0
+    # o pistă fără sursă oficială nu a dat articol, deci nu ocupă locul alteia
+    ocupate = sum(bool(e.get('viral')) and e['gasit'] >= azi and e['stare'] in ('de_scris', 'propus') for e in coada)
+    locuri = config['max_pe_zi'] - ocupate if config['activ'] else 0
     for s in clasament:
         s['in_coada'] = s['scor'] >= config['prag'] and locuri > 0 and redactie._norm_url(s['url']) not in cunoscute
         if s['in_coada']:

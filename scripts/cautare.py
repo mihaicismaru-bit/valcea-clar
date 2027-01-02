@@ -182,7 +182,7 @@ def legaturi_oficiale(legaturi: list[tuple[str, str]], surse: list[dict]) -> lis
 
 
 def sursa_de_baza(client, cost, surse: list[dict], titlu: str, text: str, azi: str,
-                  documente: list[dict] = ()) -> list[str]:
+                  documente: list[dict] = (), institutie: str = '') -> list[str]:
     """Adresele oficiale de la care a pornit știrea.
 
     Acceptă doar pagini din `documente` (coada T1) sau care chiar au apărut la căutare.
@@ -190,7 +190,9 @@ def sursa_de_baza(client, cost, surse: list[dict], titlu: str, text: str, azi: s
     t1, t2 = gazde_surse(surse)
     rezultate, raspuns = cauta(client, cost, CERERE_SURSA.format(
         documente='\n'.join(f"{d['url']} | {d['text'][:160]}" for d in documente) or 'niciunul',
-        azi=azi, titlu=titlu, text=text[:3000], maxim=MAX_SURSE_DE_BAZA), CAUTARI_SURSA)
+        azi=azi, titlu=titlu, text=text[:3000], maxim=MAX_SURSE_DE_BAZA)
+        + (f'\n\nDocumentul ar putea fi la: {institutie}. Caută cu numele instituției și cu numărul sau data actului.'
+           if institutie else ''), CAUTARI_SURSA)
     vazute = {r['url'] for r in rezultate}
     adunate = {d['url'] for d in documente}
     alese = []

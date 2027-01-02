@@ -1049,13 +1049,18 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
             blocat, text = err, ''
             if e['tier'] != 'T2':
                 raise
+        except Exception as err:  # la un subiect din scanare ne trebuie doar sursa oficială, nu pagina ziarului
+            if not e.get('viral'):
+                raise
+            print(f'pagina din presă nu s-a citit ({type(err).__name__}: {err}), caut direct sursa oficială: {e["url"]}'[:300])
     if e['tier'] == 'T2' and e.get('sursa') != 'email' and not e.get('text_sursa'):
         parti, citite = [], []
         if 'surse_de_baza' not in e:  # la reîncercare folosim ce am găsit deja
             try:
                 e['surse_de_baza'] = cautare.sursa_de_baza(
                     redactie.client, redactie.cost, surse, e['text'], text, azi,
-                    cautare.legaturi_oficiale(LEGATURI.get(e['url'], []), surse) + list(documente))
+                    cautare.legaturi_oficiale(LEGATURI.get(e['url'], []), surse) + list(documente),
+                    (e.get('viral') or {}).get('sursa_oficiala', ''))
             except Exception as err:  # căutarea e un ajutor: fără ea scriem ca înainte
                 print(f'căutarea sursei de bază a eșuat: {type(err).__name__}: {err}'[:200])
         for url in e.get('surse_de_baza', []):

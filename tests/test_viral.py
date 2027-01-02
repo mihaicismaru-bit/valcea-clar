@@ -62,6 +62,21 @@ class ViralTests(unittest.TestCase):
         e, = self._ruleaza(True)
         self.assertEqual((e['tier'], e['stare'], e['sursa']), ('T2', 'de_scris', 'viral'))
 
+    def test_ziarul_care_nu_raspunde_nu_opreste_cautarea_sursei_oficiale(self):
+        e = {'url': 'https://ziar.ro/1', 'text': 'Scumpire', 'tier': 'T2', 'sursa': 'viral', 'viral': {'sursa_oficiala': 'ANRE'}}
+        oficial = 'Textul oficial al ordinului. ' * 20
+
+        def citeste(url):
+            if 'ziar.ro' in url:
+                raise OSError('429')
+            return oficial
+        red = SimpleNamespace(citeste=citeste, client=None, cost=None)
+        with patch.object(redactie.cautare, 'sursa_de_baza', return_value=['https://anre.ro/ordin']) as cauta:
+            self.assertIn(oficial.strip(), redactie.text_de_lucru(red, [], e, 'azi'))
+        self.assertEqual(cauta.call_args.args[-1], 'ANRE')
+        with self.assertRaises(OSError):
+            redactie.text_de_lucru(red, [], {**e, 'viral': None, 'sursa': 'ziar'}, 'azi')
+
     def test_articolul_din_scanare_iese_ca_ciorna(self):
         for viralul in ({'scor': 80}, None):
             p = {'articol': {'id': 'x', 'headline': 'T'}, 'redactie': {'viral': viralul}}
