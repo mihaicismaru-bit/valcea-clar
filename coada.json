@@ -9104,7 +9104,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T05:53:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "17dff1a6195b",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "Informație utilă pentru șoferii de pe DN7A Voineasa–Obârșia Lotrului pe 2 ianuarie 2027 (zăpadă pe carosabil). Nu e deja acoperită. Sursă doar T2: de verificat cu o sursă oficială (DRDP, ANAR sau poliție) înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "0ea0120b6be2",
@@ -9116,6 +9129,19 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T05:53:23+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "0ea0120b6be2",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Anunț de concurs la Apavil SA pentru un post de încasator-cititor la Mihăești, util pentru cei care caută de lucru, dar fără grabă. Nu e deja acoperit. Sursă doar T2: de luat anunțul oficial de la Apavil înainte de publicare."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
