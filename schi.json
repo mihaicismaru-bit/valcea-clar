@@ -1,42 +1,75 @@
 {
  "telefoane": {
-  "0740040481": "2027-01-02T07:13:05+00:00",
-  "0744700180": "2027-01-02T09:55:34+00:00",
-  "0753335577": "2027-01-02T09:55:34+00:00",
-  "0720133333": "2027-01-02T09:55:34+00:00",
-  "0743475398": "2027-01-02T09:55:34+00:00",
-  "0745632032": "2027-01-02T09:55:34+00:00",
-  "0728588439": "2027-01-02T09:55:34+00:00"
+  "0740040481": "2027-01-02T10:13:56+00:00",
+  "0744700180": "2027-01-02T10:13:56+00:00",
+  "0753335577": "2027-01-02T10:13:56+00:00",
+  "0720133333": "2027-01-02T10:13:56+00:00",
+  "0743475398": "2027-01-02T10:13:56+00:00",
+  "0745632032": "2027-01-02T10:13:56+00:00",
+  "0728588439": "2027-01-02T10:13:56+00:00"
  },
  "statii": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "PARANG": {
-    "la": "2027-01-02T11:00:00+02:00",
-    "temperatura": -0.4,
-    "vant": 18,
+    "la": "2027-01-02T12:00:00+02:00",
+    "temperatura": -0.3,
+    "vant": 9,
     "zapada": ""
    },
    "VOINEASA": {
-    "la": "2027-01-02T11:00:00+02:00",
-    "temperatura": -0.5,
-    "vant": 2,
+    "la": "2027-01-02T12:00:00+02:00",
+    "temperatura": 1.1,
+    "vant": 3,
     "zapada": ""
    },
    "RANCA": {
-    "la": "2027-01-02T11:00:00+02:00",
-    "temperatura": -0.8,
-    "vant": 35,
+    "la": "2027-01-02T12:00:00+02:00",
+    "temperatura": -1.0,
+    "vant": 31,
     "zapada": ""
    }
   }
  },
  "avertizari": {
-  "la": "2027-01-02T09:55:34+00:00",
-  "date": []
+  "la": "2027-01-02T10:13:56+00:00",
+  "date": [
+   {
+    "fel": "avertizare",
+    "culoare": "galben",
+    "judete": [
+     "GJ",
+     "VL"
+    ],
+    "munte": true,
+    "coduri": {
+     "GJ_munte": "galben",
+     "VL_munte": "galben"
+    },
+    "text": "intensificări ale vântului și ninsori viscolite în zona montană",
+    "interval": "2 ianuarie, ora 10 – 3 ianuarie, ora 10;",
+    "pana": "2027-01-03T10:00"
+   },
+   {
+    "fel": "avertizare",
+    "culoare": "galben",
+    "judete": [
+     "GJ",
+     "VL"
+    ],
+    "munte": true,
+    "coduri": {
+     "VL_munte": "galben",
+     "GJ_munte": "galben"
+    },
+    "text": "intensificări ale vântului în cea mai mare parte a zonei montane și ninsori viscolite",
+    "interval": "3 ianuarie, ora 10 – 3 ianuarie, ora 20;",
+    "pana": "2027-01-03T20:00"
+   }
+  ]
  },
  "avalanse": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "riscuri": [
     {
@@ -52,7 +85,7 @@
   }
  },
  "drumuri": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": [
    {
     "drum": "DN67C",
@@ -111,7 +144,7 @@
   ]
  },
  "prognoza_transalpina_sus": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": [
    {
     "zi": "2027-01-02",
@@ -168,7 +201,7 @@
   ]
  },
  "prognoza_transalpina_jos": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": [
    {
     "zi": "2027-01-02",
@@ -228,7 +261,7 @@
   ]
  },
  "prognoza_ranca_sus": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": [
    {
     "zi": "2027-01-02",
@@ -285,7 +318,7 @@
   ]
  },
  "prognoza_ranca_jos": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": [
    {
     "zi": "2027-01-02",
@@ -342,9 +375,9 @@
    }
   ]
  },
- "actualizat": "2027-01-02T09:55:34+00:00",
+ "actualizat": "2027-01-02T10:13:56+00:00",
  "transalpina": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "actualizat": "2026-12-19",
    "sezon": "Sezon 2026–2027",
@@ -546,7 +579,7 @@
   }
  },
  "ranca_tarife": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "modificat": "2026-03-24",
    "abonamente": [
@@ -584,7 +617,7 @@
   }
  },
  "ranca_echipament": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "modificat": "2026-03-24",
    "preturi": [
@@ -608,7 +641,7 @@
   }
  },
  "transalpina_echipament": {
-  "la": "2027-01-02T07:03:15+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "modificat": "",
    "preturi": [
@@ -636,7 +669,7 @@
   }
  },
  "camere": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "https://webcamromania.ro/embed/webcam-partia-transalpina/": true,
    "https://webcamromania.ro/embed/webcam-ski-resort-transalpina/": true,
@@ -645,7 +678,7 @@
   }
  },
  "camere_linkuri": {
-  "la": "2027-01-02T09:55:34+00:00",
+  "la": "2027-01-02T10:13:56+00:00",
   "date": {
    "https://camere-live.ro/webcam-ranca-m1/": true,
    "https://camere-live.ro/camera-live-ranca-telescaun-m3/": true,
