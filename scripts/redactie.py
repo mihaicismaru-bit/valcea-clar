@@ -985,6 +985,15 @@ def titluri_recente(cate: int = 40) -> list[str]:
     return [a.get('headline', '') for a in lista[:cate] if a.get('headline')]
 
 
+def cu_atasament(redactie: Redactie, surse: list[dict], e: dict, text: str) -> str:
+    """Pagina și documentul atașat, la sursele unde pagina are doar titlul (`atasament` în surse.json)."""
+    sablon = next((s.get('atasament') for s in surse if s['id'] == e.get('sursa')), None)
+    url = next((u for u, _ in LEGATURI.get(e['url'], []) if sablon and re.search(sablon, u)), None)
+    if not url:
+        return text
+    return f'[DOCUMENTUL ATAȘAT — {url}]\n{redactie.citeste(url)}\n\n[PAGINA]\n{text}'[:MAX_TEXT_SURSA]
+
+
 def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
                   documente: list[dict] = ()) -> str:
     """Textul din care se scrie articolul. La o pistă din presă, întâi pagina oficială de la care a pornit.
@@ -998,6 +1007,7 @@ def text_de_lucru(redactie: Redactie, surse: list[dict], e: dict, azi: str,
             text = redactie.citeste(e['url'])
             if e_verificare_antirobot(text):
                 raise SursaBlocata('verificare anti-robot')
+            text = cu_atasament(redactie, surse, e, text)
         except (SursaBlocata, SursaInterzisa) as err:
             blocat, text = err, ''
             if e['tier'] != 'T2':
@@ -1106,7 +1116,7 @@ def ruleaza(stare: Path, fara_pr: bool, client=None, doar_alerte: bool = False) 
 
     # ce e deja publicat (inclusiv scris de mână) nu se mai scrie o dată
     for e in coada:
-        if e.get('stare') in ('nou', 'de_scris') and not (e.get('alerta') or e.get('periodic')) and _norm_url(e.get('url')) in publicate:
+        if e.get('stare') in ('nou', 'de_scris') and not (e.get('alerta') or e.get('periodic') or e.get('din_tabel')) and _norm_url(e.get('url')) in publicate:
             e['stare'] = 'deja_publicat'
 
     # subiectele propuse în ultimele 3 zile contează ca acoperite, chiar dacă PR-ul nu are încă merge

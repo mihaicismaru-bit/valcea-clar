@@ -32,6 +32,7 @@ from urllib.parse import quote, urldefrag, urljoin, urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import alerte  # noqa: E402
 import autorizatii  # noqa: E402
+import restrictii  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SURSE = ROOT / 'editorial' / 'surse.json'
@@ -282,6 +283,10 @@ def element(sursa: dict, link: dict, acum: str) -> dict:
                 'text_sursa': link.get('text_sursa', ''), 'periodic': True, 'stare': 'de_scris',
                 'triere': {'e_stire': True, 'din_valcea': True, 'risc': 'serviciu', 'fapt_divers': False,
                            'imagine_politica': False, 'prioritate': '2', 'motiv': 'registrul autorizațiilor'}}
+    if link.get('din_tabel'):  # rând dintr-un tabel oficial (scripts/restrictii.py): textul e deja aici, dar trece prin triere
+        return {**element(sursa, {'url': link['url'], 'text': link['text']}, acum),
+                'url': urldefrag(link['url'])[0], 'text_sursa': link['text_sursa'], 'din_tabel': True,
+                **({'expira': link['expira']} if link.get('expira') else {})}
     if link.get('text_sursa'):  # alertă citită chiar din pagină (scripts/alerte.py): e deja filtrată, nu se mai triază
         return {**element(sursa, {'url': link['url'], 'text': link['text']}, acum),
                 'url': urldefrag(link['url'])[0], 'text_sursa': link['text_sursa'], 'alerta': True, 'stare': 'de_scris',
@@ -339,7 +344,7 @@ def proceseaza_sursa(sursa: dict, linkuri: list[dict], vazute: dict, acum: str, 
                 continue
         cunoscute.append(link['url'])
         set_cunoscute.add(link['url'])
-        if link.get('sarit') or prima_data and not (link.get('text_sursa') or link.get('periodic')):
+        if link.get('sarit') or prima_data and (link.get('din_tabel') or not (link.get('text_sursa') or link.get('periodic'))):
             continue
         noi.append(element(sursa, link, acum))
     if len(cunoscute) > MAX_VAZUTE_PE_SURSA:
@@ -383,6 +388,8 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
                     linkuri += linkuri_domino(html, v['url'])
                 elif v.get('canal') == 'autorizatii':
                     linkuri += autorizatii.elemente(html, v, azi)
+                elif v.get('canal') == 'restrictii':
+                    linkuri += restrictii.elemente(html, v, azi)
                 elif v.get('canal') in alerte.CANALE:
                     linkuri += alerte.CANALE[v['canal']](html, v, azi)
                 else:
@@ -391,7 +398,7 @@ def ruleaza(stare: Path | None, proba: bool, doar: set[str] | None = None, amors
             exemple += [(sursa['id'], l['text']) for l in linkuri if l.get('din_rand')][:3]
             # Cu filtru, o pagină care merge poate să nu aibă azi nimic despre Vâlcea; asta nu e o defecțiune.
             # La fel paginile de alerte: de obicei nu e niciuna în vigoare.
-            if not linkuri and sursa.get('canal') not in {*alerte.CANALE, 'autorizatii'} and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
+            if not linkuri and sursa.get('canal') not in {*alerte.CANALE, 'autorizatii', 'restrictii'} and not (sursa.get('include') and extrage_linkuri(html, sursa['url'])):
                 raise RuntimeError(f'niciun link găsit: {descrie_pagina(html)}')
             noi = proceseaza_sursa(sursa, linkuri, vazute, acum, None if proba else descarca_cu_pauza)
             noi = [e for e in noi if e['id'] not in ids_coada]

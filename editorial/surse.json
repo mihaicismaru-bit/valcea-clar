@@ -150,6 +150,27 @@
       "area": "Brezoi"
     },
     {
+      "id": "brezoi-proiecte-hcl",
+      "name": "Primăria Brezoi — proiecte de hotărâri",
+      "url": "https://primariabrezoi.ro/consiliul-local/proiecte-hotarari.html",
+      "tier": "T1",
+      "whitelist": false,
+      "area": "Brezoi",
+      "include": "(?i)/proiecte-hotarari/\\d+-",
+      "atasament": "(?i)/images/documente/inline/.*\\.pdf",
+      "nota": "Pagina are doar titlul; proiectul e în PDF-ul atașat. Un proiect nu e o hotărâre adoptată."
+    },
+    {
+      "id": "cnair-restrictii",
+      "name": "CNAIR — drumuri închise și restricții în județ",
+      "url": "https://dispecerat.andnet.ro/index.php",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "județ",
+      "canal": "restrictii",
+      "nota": "Doar rândurile cu o localitate din Vâlcea."
+    },
+    {
       "id": "calimanesti",
       "name": "Primăria Călimănești",
       "url": "https://primaria-calimanesti.ro/",
