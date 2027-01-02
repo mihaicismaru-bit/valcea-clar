@@ -1,9 +1,49 @@
 {
-  "updated_local": "2027-01-02T09:17:05+02:00",
+  "updated_local": "2027-01-02T12:02:25+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027",
+      "section": "UTIL",
+      "headline": "Cod galben de vânt la munte, inclusiv în Vâlcea, până duminică seara, anunță ANM",
+      "dek": "Pe 2 și 3 ianuarie, rafalele ajung la 70–90 km/h la munte și pot depăși 100–120 km/h peste 1.700 de metri. Duminică ninge viscolit în Carpații Meridionali.",
+      "paragraphs": [
+        "Administrația Națională de Meteorologie (ANM) a emis sâmbătă, 2 ianuarie, la ora 10:00, două mesaje de cod galben. Pe harta primului mesaj, zona de munte a județului Vâlcea este colorată în galben. Restul județului nu este.",
+        "De sâmbătă, ora 10:00, până duminică, 3 ianuarie, ora 10:00, la munte sunt anunțate rafale de 70–90 km/h. La peste 1.700 de metri, vântul poate depăși temporar 100–120 km/h. Spre dimineața de duminică va ninge slab și viscolit și pe crestele Carpaților Meridionali.",
+        "Duminică, între 10:00 și 20:00, vântul rămâne la fel de puternic în cea mai mare parte a zonei de munte. În Carpații Meridionali, la peste 1.700 de metri, ANM anunță ninsoare viscolită, un strat de zăpadă de 10 centimetri în medie și vizibilitate sub 100 de metri.",
+        "Informația este valabilă la ora emiterii, 10:00. Avertizările în vigoare se văd pe meteoromania.ro."
+      ],
+      "sources": [
+        {
+          "name": "Administrația Națională de Meteorologie: avertizările din 2 ianuarie 2027, ora 10:00",
+          "url": "https://www.meteoromania.ro/avertizari/",
+          "tier": "T1"
+        }
+      ],
+      "image": "vc-valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027.png",
+      "editorial_product": "PE SCURT",
+      "priority": 2000186,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T12:02:25+02:00",
+      "image_caption": "Fotografie publicată de Administrația Națională de Meteorologie: avertizările din 2 ianuarie 2027, ora 10:00 odată cu comunicatul.",
+      "image_origin_url": "https://www.meteoromania.ro/images/clima/temperatura_orara.png",
+      "image_fetch_url": "https://www.meteoromania.ro/images/clima/temperatura_orara.png",
+      "image_source_url": "https://www.meteoromania.ro/avertizari/",
+      "image_credit": "Administrația Națională de Meteorologie: avertizările din 2 ianuarie 2027, ora 10:00",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027",
       "section": "UTIL",
@@ -1011,9 +1051,9 @@
       "priority": 2000174,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-buget-2027-lista-lucrari-cu-nume/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-31T15:01:42+02:00",
       "image_caption": "Foto de context: Școala „Take Ionescu”, Râmnicu Vâlcea, decembrie 2026.",
       "image_origin_url": "editorial/foto/scoala-take-ionescu-2026-12-30.jpg",
@@ -8214,6 +8254,7 @@
     }
   ],
   "current_story_ids": [
+    "valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027",
     "salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027",
     "ramnicu-valcea-meciuri-acasa-baschet-handbal-ianuarie-2027",
     "voineasa-dn7a-zapada-obarsia-lotrului-ianuarie-2027",
@@ -8224,10 +8265,10 @@
     "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
     "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
     "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
-    "valcea-buget-2027-milion-spital-pucioasa",
-    "valcea-buget-2027-lista-lucrari-cu-nume"
+    "valcea-buget-2027-milion-spital-pucioasa"
   ],
   "archive_story_ids": [
+    "valcea-buget-2027-lista-lucrari-cu-nume",
     "autostrada-sibiu-pitesti-buget-2027",
     "ramnicu-valcea-buget-sport-club-municipal-decembrie-2026",
     "transalpina-program-partie-revelion-decembrie-2026",
