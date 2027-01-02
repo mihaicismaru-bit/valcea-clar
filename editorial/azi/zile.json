@@ -1,0 +1,333 @@
+{
+ "nota": "Datele fixe ale articolului zilnic „Vâlcea azi” (scripts/azi.py). O zi fără rând în „ortodox” nu se publică: se completează aici, din calendarul Patriarhiei, înainte de începutul lunii. „sfinti” = cele două rânduri de pe fila de calendar.",
+ "activ": true,
+ "de_la": "2027-01-04",
+ "pana_la": "2027-01-17",
+ "libere": {
+  "2027-01-01": "Anul Nou",
+  "2027-01-02": "a doua zi de Anul Nou",
+  "2027-01-06": "Boboteaza",
+  "2027-01-07": "Sfântul Ioan",
+  "2027-01-24": "Ziua Unirii",
+  "2027-04-30": "Vinerea Mare",
+  "2027-05-01": "Ziua Muncii",
+  "2027-05-02": "Paștele",
+  "2027-05-03": "a doua zi de Paște",
+  "2027-06-01": "Ziua Copilului",
+  "2027-06-20": "Rusaliile",
+  "2027-06-21": "a doua zi de Rusalii",
+  "2027-08-15": "Adormirea Maicii Domnului",
+  "2027-11-30": "Sfântul Andrei",
+  "2027-12-01": "Ziua Națională",
+  "2027-12-25": "Crăciunul",
+  "2027-12-26": "a doua zi de Crăciun"
+ },
+ "doar_stat": [
+  "2027-01-08",
+  "2027-05-31",
+  "2027-11-29"
+ ],
+ "ortodox": {
+  "2027-01-01": {
+   "sfinti": [
+    "Anul Nou",
+    "Sf. Vasile cel Mare"
+   ],
+   "text": "Tăierea-împrejur a Domnului și Sfântul Ierarh Vasile cel Mare"
+  },
+  "2027-01-02": {
+   "sfinti": [
+    "Sf. Ierarh Silvestru",
+    "Sf. Cuv. Serafim de Sarov"
+   ],
+   "text": "Sfântul Ierarh Silvestru, episcopul Romei, și Sfântul Cuvios Serafim de Sarov"
+  },
+  "2027-01-03": {
+   "sfinti": [
+    "Duminica dinaintea",
+    "Botezului Domnului"
+   ],
+   "text": "Duminica dinaintea Botezului Domnului, Sfântul Proroc Maleahi și Sfântul Mucenic Gordie"
+  },
+  "2027-01-04": {
+   "sfinti": [
+    "Soborul Sfinților",
+    "70 de Apostoli"
+   ],
+   "text": "Soborul Sfinților 70 de Apostoli și Sfântul Cuvios Teoctist din Sicilia"
+  },
+  "2027-01-05": {
+   "sfinti": [
+    "Ajunul Bobotezei",
+    "zi de post"
+   ],
+   "text": "Ajunul Botezului Domnului, zi de post, și Sfinții Mucenici Teopempt și Teonas"
+  },
+  "2027-01-06": {
+   "sfinti": [
+    "Botezul Domnului",
+    "Boboteaza"
+   ],
+   "text": "Botezul Domnului, adică Boboteaza, cu cruce roșie"
+  },
+  "2027-01-07": {
+   "sfinti": [
+    "Soborul Sf. Proroc",
+    "Ioan Botezătorul"
+   ],
+   "text": "Soborul Sfântului Proroc Ioan Botezătorul, cu cruce roșie"
+  },
+  "2027-01-08": {
+   "sfinti": [
+    "Sf. Cuv. Gheorghe Hozevitul",
+    "Sf. Cuv. Domnica"
+   ],
+   "text": "Sfântul Cuvios Gheorghe Hozevitul și Sfânta Cuvioasă Domnica"
+  },
+  "2027-01-09": {
+   "sfinti": [
+    "Sf. Mc. Polieuct",
+    "Sf. Ier. Petru al Sevastiei"
+   ],
+   "text": "Sfântul Mucenic Polieuct și Sfântul Ierarh Petru, episcopul Sevastiei"
+  },
+  "2027-01-10": {
+   "sfinti": [
+    "Duminica după Botezul Domnului",
+    "Sf. Antipa de la Calapodești"
+   ],
+   "text": "Duminica după Botezul Domnului, Sfântul Ierarh Grigorie, episcopul Nyssei, și Sfântul Cuvios Antipa de la Calapodești"
+  },
+  "2027-01-11": {
+   "sfinti": [
+    "Sf. Cuv. Teodosie cel Mare",
+    "Sf. Cuv. Vitalie"
+   ],
+   "text": "Sfântul Cuvios Teodosie, începătorul vieții călugărești de obște din Palestina, și Sfântul Cuvios Vitalie"
+  },
+  "2027-01-12": {
+   "sfinti": [
+    "Sf. Mc. Tatiana",
+    "Sf. Mc. Eutasia"
+   ],
+   "text": "Sfintele Mucenițe Tatiana diaconița și Eutasia"
+  },
+  "2027-01-13": {
+   "sfinti": [
+    "Sf. Mc. Ermil și Stratonic",
+    "Sf. Ier. Iacob de Nisibe"
+   ],
+   "text": "Sfinții Mucenici Ermil și Stratonic și Sfântul Ierarh Iacob, episcop de Nisibe"
+  },
+  "2027-01-14": {
+   "sfinti": [
+    "Odovania Bobotezei",
+    "Sf. Nina"
+   ],
+   "text": "odovania praznicului Botezului Domnului, Sfinții Cuvioși Mucenici din Sinai și Rait și Sfânta Nina, luminătoarea Georgiei"
+  },
+  "2027-01-15": {
+   "sfinti": [
+    "Sf. Cuv. Pavel Tebeul",
+    "Sf. Cuv. Ioan Colibașul"
+   ],
+   "text": "Sfinții Cuvioși Pavel Tebeul și Ioan Colibașul"
+  },
+  "2027-01-16": {
+   "sfinti": [
+    "Cinstirea lanțului",
+    "Sf. Ap. Petru"
+   ],
+   "text": "Cinstirea lanțului Sfântului Apostol Petru și Sfântul Mucenic Danact citețul"
+  },
+  "2027-01-17": {
+   "sfinti": [
+    "Sf. Cuv. Antonie cel Mare",
+    "Sf. Cuv. Antonie cel Nou"
+   ],
+   "text": "Sfântul Cuvios Antonie cel Mare și Sfântul Cuvios Antonie cel Nou din Veria"
+  },
+  "2027-01-18": {
+   "sfinti": [
+    "Sf. Ier. Atanasie și Chiril",
+    "ai Alexandriei"
+   ],
+   "text": "Sfinții Ierarhi Atanasie și Chiril, arhiepiscopii Alexandriei"
+  },
+  "2027-01-19": {
+   "sfinti": [
+    "Sf. Cuv. Macarie cel Mare",
+    "Sf. Ier. Marcu al Efesului"
+   ],
+   "text": "Sfinții Cuvioși Macarie cel Mare și Macarie Alexandrinul și Sfântul Ierarh Marcu, mitropolitul Efesului"
+  },
+  "2027-01-20": {
+   "sfinti": [
+    "Sf. Cuv. Eftimie cel Mare",
+    "Sf. Mc. Eusebiu"
+   ],
+   "text": "Sfântul Cuvios Eftimie cel Mare și Sfântul Mucenic Eusebiu"
+  },
+  "2027-01-21": {
+   "sfinti": [
+    "Sf. Cuv. Maxim Mărturisitorul",
+    "Sf. Mc. Neofit"
+   ],
+   "text": "Sfântul Cuvios Maxim Mărturisitorul și Sfântul Mucenic Neofit"
+  },
+  "2027-01-22": {
+   "sfinti": [
+    "Sf. Ap. Timotei",
+    "Sf. Anastasie Persul"
+   ],
+   "text": "Sfântul Apostol Timotei și Sfântul Cuvios Mucenic Anastasie Persul"
+  },
+  "2027-01-23": {
+   "sfinti": [
+    "Sf. Sfințit Mc. Clement",
+    "Sf. Mc. Agatanghel"
+   ],
+   "text": "Sfântul Sfințit Mucenic Clement, episcopul Ancirei, și Sfântul Mucenic Agatanghel"
+  },
+  "2027-01-24": {
+   "sfinti": [
+    "Ziua Unirii Principatelor",
+    "Sf. Cuv. Xenia din Roma"
+   ],
+   "text": "Sfânta Cuvioasă Xenia din Roma și Sfânta Xenia din Petersburg"
+  },
+  "2027-01-25": {
+   "sfinti": [
+    "Sf. Ier. Grigorie Teologul",
+    "Sf. Ier. Bretanion"
+   ],
+   "text": "Sfântul Ierarh Grigorie Teologul și Sfântul Ierarh Bretanion, episcopul Tomisului"
+  },
+  "2027-01-26": {
+   "sfinti": [
+    "Sf. Ier. Iosif cel Milostiv",
+    "Sf. Cuv. Xenofont și Maria"
+   ],
+   "text": "Sfântul Ierarh Iosif cel Milostiv, mitropolitul Moldovei, și Sfinții Cuvioși Xenofont, Maria, Arcadie și Ioan"
+  },
+  "2027-01-27": {
+   "sfinti": [
+    "Aducerea moaștelor",
+    "Sf. Ioan Gură de Aur"
+   ],
+   "text": "Aducerea moaștelor Sfântului Ierarh Ioan Gură de Aur"
+  },
+  "2027-01-28": {
+   "sfinti": [
+    "Sf. Cuv. Efrem Sirul",
+    "Sf. Cuv. Isaac Sirul"
+   ],
+   "text": "Sfinții Cuvioși Efrem Sirul, Isaac Sirul, Paladie și Iacob Sihastrul"
+  },
+  "2027-01-29": {
+   "sfinti": [
+    "Aducerea moaștelor",
+    "Sf. Ignatie Teoforul"
+   ],
+   "text": "Aducerea moaștelor Sfântului Sfințit Mucenic Ignatie Teoforul și Sfântul Mucenic Filotei"
+  },
+  "2027-01-30": {
+   "sfinti": [
+    "Sfinții Trei Ierarhi",
+    "Vasile, Grigorie și Ioan"
+   ],
+   "text": "Sfinții Trei Ierarhi: Vasile cel Mare, Grigorie Teologul și Ioan Gură de Aur"
+  },
+  "2027-01-31": {
+   "sfinti": [
+    "Sf. Mc. doctori",
+    "Chir și Ioan"
+   ],
+   "text": "Sfinții Mucenici doctori fără de arginți Chir și Ioan"
+  }
+ },
+ "catolic": {
+  "2027-01-04": "Sfânta Angela din Foligno",
+  "2027-01-05": "Sfântul Eduard Mărturisitorul",
+  "2027-01-06": "Epifania Domnului",
+  "2027-01-07": "Sfântul Raimund de Penyafort",
+  "2027-01-08": "Sfântul Severin",
+  "2027-01-09": "Fericita Alexia Le Clerc",
+  "2027-01-10": "Botezul Domnului",
+  "2027-01-11": "Sfântul Teodosie",
+  "2027-01-12": "Sfinții Arcadie și Tatiana",
+  "2027-01-13": "Sfântul Ilarie",
+  "2027-01-14": "Sfântul Felix de Nola",
+  "2027-01-15": "Sfântul Arnold Janssen",
+  "2027-01-16": "Sfântul Marcel I, papă",
+  "2027-01-17": "Duminica a II-a de peste an, Sfântul Anton",
+  "2027-01-18": "Sfânta Prisca",
+  "2027-01-19": "Sfinții Marius și Marta",
+  "2027-01-20": "Sfinții Fabian și Sebastian",
+  "2027-01-21": "Sfânta Agneza",
+  "2027-01-22": "Sfântul Vincențiu",
+  "2027-01-23": "Sfânta Emerențiana",
+  "2027-01-24": "Duminica a III-a de peste an, Sfântul Francisc de Sales",
+  "2027-01-25": "Convertirea Sfântului Paul",
+  "2027-01-26": "Sfinții Timotei și Tit",
+  "2027-01-27": "Sfânta Angela Merici",
+  "2027-01-28": "Sfântul Toma de Aquino",
+  "2027-01-29": "Sfântul Valeriu",
+  "2027-01-30": "Sfânta Martina",
+  "2027-01-31": "Duminica a IV-a de peste an, Sfântul Ioan Bosco"
+ },
+ "evreiesc": {
+  "2027-01-23": "Tu Bișvat, Anul Nou al Pomilor"
+ },
+ "de_notat": [
+  {
+   "zi": "2027-01-11",
+   "de_la": "2027-01-04",
+   "text": "elevii se întorc la școală",
+   "sursa": "scoala"
+  },
+  {
+   "zi": "2027-01-15",
+   "de_la": "2027-01-08",
+   "text": "este Ziua Culturii Naționale",
+   "sursa": "ortodox"
+  }
+ ],
+ "surse": {
+  "anm": {
+   "name": "Administrația Națională de Meteorologie — prognoza pe orașe, starea vremii și avertizările",
+   "url": "https://www.meteoromania.ro/",
+   "tier": "T1"
+  },
+  "ortodox": {
+   "name": "Patriarhia Română — calendarul creștin ortodox",
+   "url": "https://calendar.patriarhia.ro/",
+   "tier": "T1"
+  },
+  "catolic": {
+   "name": "Dieceza Romano-Catolică de Iași — calendarul liturgic, ianuarie 2027",
+   "url": "https://ercis.ro/liturgie/calendar/2027/1",
+   "tier": "T1"
+  },
+  "evreiesc": {
+   "name": "Hebcal.com — calendarul evreiesc 2027 (licență CC BY 4.0)",
+   "url": "https://www.hebcal.com/",
+   "tier": "T1"
+  },
+  "munca": {
+   "name": "Codul muncii — articolul 139, sărbătorile legale",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/128647",
+   "tier": "T1"
+  },
+  "stat": {
+   "name": "Hotărârea Guvernului nr. 1.060/2026 — zilele libere la stat",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/317368",
+   "tier": "T1"
+  },
+  "scoala": {
+   "name": "Ordinul nr. 3.194/2026 — structura anului școlar 2026–2027",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307408",
+   "tier": "T1"
+  }
+ }
+}

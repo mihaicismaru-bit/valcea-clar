@@ -128,6 +128,14 @@ Scanarea presei (`scripts/viral.py`) ne arată ce se discută în țară și în
 - **Ora contează:** scriem data și ora informației, pentru că se schimbă repede.
 - Fără crime, bârfe, viața privată a vedetelor sau zvonuri, oricât de căutate ar fi.
 
+## 6d. „Vâlcea azi”
+
+Articolul zilnic de dimineață (`scripts/azi.py`, `azi.yml`) se compune din date oficiale, fără AI: ANM, calendarul Patriarhiei, zilele libere din lege, agenda site-ului. Dacă lipsește vremea sau calendarul zilei, nu iese.
+
+- Cardul și Reel-ul arată fila de calendar. Omul cu mustață apare doar la ocazii: începutul unei sărbători legale, ultima zi de lucru înaintea a cel puțin trei zile libere, avertizare meteo pentru Vâlcea.
+- Perioada și oprirea: `editorial/azi/zile.json` (`activ`, `de_la`, `pana_la`). Tot acolo se completează calendarul lunii următoare și „De notat”.
+- Spunem „următoarea sărbătoare liberă”, nu „următoarea zi liberă”, când până atunci mai e un weekend.
+
 ## 6b. Sport
 
 - Urmărim toate cluburile și toate sporturile din județ, nu doar o echipă: baschet, handbal, fotbal, volei, judo, atletism, copii și juniori. Sursele sunt cluburile, federațiile și AJF Vâlcea. Programul, scorul final, convocările la lotul național, medaliile și transferurile sunt știri.

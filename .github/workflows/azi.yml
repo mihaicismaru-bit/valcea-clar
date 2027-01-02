@@ -1,0 +1,74 @@
+name: Redacție — „Vâlcea azi”
+
+# Articolul zilnic de dimineață: vremea, sărbătorile, zilele libere, unde ieșim. Textul se compune din date oficiale
+# (scripts/azi.py), fără AI, iar cardul și Reel-ul se desenează în social.yml și reels.yml.
+# Pornit/oprit și perioada: editorial/azi/zile.json ("activ", "de_la", "pana_la"). Oprire totală: un fișier sync/pauza.
+# A doua pornire din aceeași zi nu face nimic. GitHub sare des peste ore, de aceea îl pornește și o sarcină programată.
+
+on:
+  schedule:
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/azi.py'
+      - 'scripts/azi_video.py'
+      - 'scripts/azi/**'
+      - 'editorial/azi/**'
+      - '.github/workflows/azi.yml'
+
+concurrency:
+  group: valcea-clar-azi-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  azi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probă (nu publică nimic)
+        if: github.event_name == 'pull_request'
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install --quiet 'numpy>=2' playwright
+          mkdir proba
+          python3 scripts/azi.py > proba/azi.json
+          cat proba/azi.json
+          python3 scripts/azi_video.py proba/azi.json proba/card.jpg
+          python3 scripts/azi_video.py proba/azi.json proba/reel.mp4
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: valcea-azi-proba
+          path: proba/
+          retention-days: 7
+      - name: Scrie articolul și pornește publicarea
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -f sync/pauza ]; then echo 'Pauză.'; exit 0; fi
+          python3 scripts/azi.py --scrie
+          git config user.name 'valcea-clar-bot'
+          git config user.email 'valcea-clar-bot@users.noreply.github.com'
+          git add -A editorial/propuneri
+          if git diff --cached --quiet; then echo 'Nimic de publicat.'; exit 0; fi
+          git commit -q -m "Vâlcea azi: articolul zilei"
+          for i in 1 2 3; do
+            git push origin HEAD:main && break
+            [ "$i" = 3 ] && exit 1
+            git pull -q --rebase origin main
+          done
+          gh workflow run integrare.yml --ref main

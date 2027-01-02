@@ -51,7 +51,7 @@ jobs:
           fi
       - name: Instalează Pillow
         if: steps.verif.outputs.are == 'da'
-        run: pip install --quiet 'pillow>=11'
+        run: pip install --quiet 'pillow>=11' playwright
       - name: Deschide ramura de stare
         if: steps.verif.outputs.are == 'da'
         run: |

@@ -243,7 +243,7 @@ def eticheta_tiktok(art: dict) -> bool:
 
     Un videoclip pregătit spune singur ce este, prin "video_ai"; dacă nu spune, primește eticheta.
     Celelalte sunt fotografii reale sau grafice desenate din cifre."""
-    return bool(art.get('video_ai', (PREGATITE / f'{art["id"]}.mp4').is_file()))
+    return bool(art.get('video_ai', (PREGATITE / f'{art["id"]}.mp4').is_file() or bool(art.get('azi'))))
 
 
 def legenda_tiktok(art: dict, credit: str) -> str:
@@ -345,6 +345,15 @@ def fa_video(art: dict, iesire: Path, foto=None, evitate: set[str] = frozenset()
     if pregatit.is_file():
         print(f'Video pregătit: {pregatit.name}')
         return pregatit, {'credit': art.get('reel_credit', 'Foto: Vâlcea Clar')}
+    if art.get('azi'):  # „Vâlcea azi”: fila de calendar sau omul zilei
+        import azi_video
+        iesire.mkdir(parents=True, exist_ok=True)
+        cale = iesire / f'{art["id"]}.mp4'
+        try:
+            print(f'Video „Vâlcea azi”: {cale.name}, {azi_video.randeaza(art["azi"], cale)["durata"]} s')
+            return cale, {'credit': ''}
+        except Exception as err:
+            print(f'::warning::Desenul „Vâlcea azi” nu a ieșit, fac Reel-ul obișnuit: {err}')
     if config().get('grafice') and (art.get('grafic') or {}).get('parti'):  # „Din 100 de lei” în loc de fotografie
         import grafic_video
         iesire.mkdir(parents=True, exist_ok=True)
