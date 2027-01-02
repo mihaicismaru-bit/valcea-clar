@@ -16,7 +16,6 @@
   {"id": "antena3", "name": "Antena 3 CNN", "url": "https://www.antena3.ro/rss", "fel": "national"},
   {"id": "economica", "name": "Economica.net", "url": "https://www.economica.net/feed", "fel": "national"},
   {"id": "biziday", "name": "Biziday", "url": "https://www.biziday.ro/feed/", "fel": "national"},
-  {"id": "cinemagia", "name": "Cinemagia", "url": "https://www.cinemagia.ro/rss/", "fel": "national"},
   {"id": "bbc", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "fel": "mondial"},
   {"id": "guardian", "name": "The Guardian", "url": "https://www.theguardian.com/world/rss", "fel": "mondial"},
   {"id": "guardian-film", "name": "The Guardian, film", "url": "https://www.theguardian.com/film/rss", "fel": "mondial"},
