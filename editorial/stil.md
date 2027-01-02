@@ -118,9 +118,21 @@ Hotărârile și lucrările administrației se distribuie mult, deci contează c
 - **Punem și costul, termenul și cine plătește**, când sunt în document. Dacă documentul arată o întârziere, o scumpire sau un deficit, le scriem la fel de vizibil ca realizarea.
 - **Aceeași măsură pentru orice instituție și orice partid:** o știre incomodă se scrie și se publică după aceleași reguli ca una bună.
 
+## 6c. Subiecte naționale și internaționale
+
+Scanarea presei (`scripts/viral.py`) ne arată ce se discută în țară și în lume. Scriem rar despre asta, doar când subiectul îi privește și pe cititorii noștri: o scumpire, o regulă nouă, o zi liberă, un conflict care poate schimba prețul carburanților sau zborurile, un film așteptat care ajunge în cinematografele de aici.
+
+- **Regula sursei oficiale rămâne:** act normativ, comunicat de guvern sau de instituție, organizator, distribuitor. Presa, și cea internațională, e doar semnal.
+- **Spunem ce înseamnă pentru noi numai dacă sursa o spune.** Nu bănuim scumpiri, pericole sau efecte. Dacă nu reiese nimic pentru cititorii de aici, nu scriem.
+- **În război, ce anunță o parte e afirmația acelei părți:** o atribuim, spunem ce anunță și cealaltă parte dacă avem documentul, nu dăm bilanțuri ca fapte și nu folosim cuvinte de propagandă.
+- **Ora contează:** scriem data și ora informației, pentru că se schimbă repede.
+- Fără crime, bârfe, viața privată a vedetelor sau zvonuri, oricât de căutate ar fi.
+
 ## 6b. Sport
 
-- Sursa principală pentru sport este **CS Vâlcea 1924 („Lupii Negri”)**, clubul multisport al orașului: pagina oficială de Facebook a clubului și paginile secțiilor (volei, fotbal feminin, judo), listate în `editorial/surse.json`. Pentru handbal, programul SCM Râmnicu Vâlcea.
+- Urmărim toate cluburile și toate sporturile din județ, nu doar o echipă: baschet, handbal, fotbal, volei, judo, atletism, copii și juniori. Sursele sunt cluburile, federațiile și AJF Vâlcea. Programul, scorul final, convocările la lotul național, medaliile și transferurile sunt știri.
+- Programul și scorul sunt adesea doar pe imaginea postării. Dacă imaginea și textul se contrazic, nu alegem: nu publicăm până nu e clar.
+- Sursa principală pentru baschet este **CS Vâlcea 1924 („Lupii Negri”)**, clubul multisport al orașului: pagina oficială de Facebook a clubului și paginile secțiilor (volei, fotbal feminin, judo), listate în `editorial/surse.json`. Pentru handbal, programul SCM Râmnicu Vâlcea.
 - Scriem din postarea clubului: rezultatul, adversarul, competiția, data și locul, cine a marcat sau a fost decisiv, dacă postarea o spune. Declarațiile sunt atribuite („spune antrenorul…, citat de club”).
 - Clubul pune pozele la dispoziție. Poza de meci se salvează în `editorial/foto/` și se trece în câmpul `foto` al articolului: `{"fisier": "editorial/foto/…jpg", "credit": "CS Vâlcea 1924", "sursa": "<linkul postării>", "legenda": "…"}`. Pe site și pe rețele apare cu creditul „Foto: CS Vâlcea 1924”.
 - Ton: corect și cald cu echipa orașului, dar fără „umilință”, „dezastru” sau superlative goale. Un rezultat slab se spune simplu.

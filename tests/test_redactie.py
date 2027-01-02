@@ -145,6 +145,22 @@ class RedactieTests(unittest.TestCase):
         self.assertEqual([coada['a1']['stare'], coada['b2']['stare']], ['propus', 'respins'])
         self.assertIn('deja propus', coada['b2']['motiv'])
 
+    def test_subiectul_din_scanare_nu_ia_locul_stirii_locale(self):
+        coada = json.loads((self.stare / 'coada.json').read_text())
+        triere = {'e_stire': True, 'din_valcea': True, 'risc': 'altul', 'fapt_divers': False, 'imagine_politica': False,
+                  'prioritate': '1', 'motiv': ''}
+        for i in '12':
+            coada.append({**coada[0], 'id': f'v{i}', 'url': f'https://gov.ro/{i}', 'sursa': 'viral', 'stare': 'de_scris',
+                          'viral': {'scor': 80, 'unghi': 'unghi', 'sursa_oficiala': 'x'}, 'triere': triere})
+        (self.stare / 'coada.json').write_text(json.dumps(coada))
+        slug = iter('abc')
+        client = ClientFals(self._triere, ARTICOL, VERIFICARE)
+        with patch.object(redactie, 'MAX_ARTICOLE_PE_RULARE', 1), \
+                patch.object(redactie, 'slugifica', side_effect=lambda *a: f'articol-{next(slug)}'):
+            redactie.ruleaza(self.stare, fara_pr=True, client=client)
+        stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual(stari, {'a1': 'propus', 'b2': 'respins', 'v1': 'propus', 'v2': 'de_scris'})
+
     def test_verificarea_care_respinge_nu_creeaza_propunere(self):
         client = ClientFals(self._triere, ARTICOL, dict(VERIFICARE, ok=False, recomandare='respinge', motiv='ora greșită'))
         redactie.ruleaza(self.stare, fara_pr=True, client=client)
@@ -361,6 +377,46 @@ class RedactieTests(unittest.TestCase):
         self.assertIn('numărul 2', cereri[0])
         stari = {e['id']: e['stare'] for e in json.loads((self.stare / 'coada.json').read_text())}
         self.assertEqual(stari, {'a1': 'de_scris', 'b2': 'de_scris', 'c3': 'de_scris'})
+
+    def test_programul_de_pe_afisul_clubului_ajunge_la_triere_si_la_redactor(self):
+        baza = json.loads((self.stare / 'coada.json').read_text())[0]
+        (self.stare / 'vedete').mkdir()
+        for n in ('a1', 'b2', 'c3'):
+            (self.stare / 'vedete' / f'{n}.jpg').write_bytes(b'\xff\xd8\xff' + n.encode())
+        coada = [dict(baza, id=n, sursa='instagram', tier='T2', url=f'https://www.instagram.com/p/{n}/', text='Ianuarie aduce meciuri',
+                      text_sursa='Ianuarie aduce meciuri importante. ' * 8, foto={
+                          'fisier_stare': f'vedete/{n}.jpg', 'credit': 'Club', 'sursa': 'x', 'legenda': 'y'},
+                      **({'club': True} if n != 'c3' else {})) for n in ('a1', 'b2', 'c3')]
+        (self.stare / 'coada.json').write_text(json.dumps(coada))
+        citite = []
+
+        def citeste(_self, date):
+            citite.append(date[-2:])
+            return '16 IANUARIE: CS VÂLCEA 1924 – CSM PLOIEȘTI, ACASĂ' if date.endswith(b'a1') else ''
+
+        d = {'din_valcea': True, 'risc': 'serviciu', 'fapt_divers': False, 'imagine_politica': False, 'motiv': '', 'prioritate': '2'}
+        client = ClientFals(lambda kw: {'elemente': [{**d, 'id': n, 'e_stire': n == 'a1'} for n in ('a1', 'b2', 'c3')]},
+                            ARTICOL, VERIFICARE)
+        with patch.object(redactie.Redactie, 'citeste_afis', citeste):
+            redactie.ruleaza(self.stare, True, client)
+        self.assertEqual(citite, [b'a1', b'b2'])  # contul care nu e club nu se citește
+        cereri = [json.dumps(kw['messages'], ensure_ascii=False) for kw in client.apeluri]
+        self.assertTrue(any('Linkuri noi' in c and '16 IANUARIE' in c for c in cereri))
+        self.assertTrue(any('<sursa>' in c and '16 IANUARIE' in c for c in cereri))
+        propunere = json.loads(next(self.propuneri.glob('*.json')).read_text())
+        self.assertNotIn('foto', propunere['articol'])  # afișul nu ține loc de fotografie
+        coada = {e['id']: e for e in json.loads((self.stare / 'coada.json').read_text())}
+        self.assertEqual([coada[n]['foto'].get('afis') for n in ('a1', 'b2', 'c3')], [True, False, None])
+
+    def test_imaginea_necitita_nu_opreste_redactia(self):
+        (self.stare / 'x.jpg').write_bytes(b'x')
+        e = {'url': 'u', 'club': True, 'text_sursa': 'text', 'foto': {'fisier_stare': 'x.jpg'}}
+
+        class Cazut:
+            def citeste_afis(self, date):
+                raise RuntimeError('refuz')
+        redactie.citeste_afisele(Cazut(), [e], self.stare)
+        self.assertEqual(e['text_sursa'], 'text')
 
     def test_titluri_generice(self):
         for text, asteptat in (('ȘTIRE DE PRESĂ', True), ('Comunicat de presă - Primăria Municipiului Râmnicu Vâlcea', True),
