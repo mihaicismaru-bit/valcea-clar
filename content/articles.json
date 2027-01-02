@@ -1,9 +1,37 @@
 {
-  "updated_local": "2027-01-02T12:59:16+02:00",
+  "updated_local": "2027-01-02T16:01:58+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
+      "section": "SPORT",
+      "headline": "CS Vâlcea 1924 joacă marți, 5 ianuarie, la Rapid București, în Liga Națională",
+      "dek": "Meciul de la ora 17:00 este, potrivit clubului, primul din 2027 și ultimul din tur. Clubul îi așteaptă la sală pe vâlcenii aflați în București.",
+      "paragraphs": [
+        "CS Vâlcea 1924 joacă marți, 5 ianuarie 2027, de la ora 17:00, în deplasare cu CS Rapid București, în BCR Liga Națională de Baschet Masculin 2026-2027. Partida are loc la Sala Polivalentă Rapid, din Giulești, și este transmisă la Prima Sport 2.",
+        "Potrivit clubului, este primul meci din 2027 și ultimul din tur. Clubul spune că își dorește să înceapă anul cu un rezultat pozitiv, care să țină echipa în partea de sus a clasamentului.",
+        "Clubul îi invită pe vâlcenii care locuiesc în București să vină la sală și îi roagă să se îmbrace în negru."
+      ],
+      "sources": [
+        {
+          "name": "CS Vâlcea 1924 — postarea de pe Instagram din 2 ianuarie 2027",
+          "url": "https://www.instagram.com/p/DhsK4lNqmnm/",
+          "tier": "T1"
+        }
+      ],
+      "image": null,
+      "editorial_product": "PE SCURT",
+      "priority": 2000188,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T16:01:58+02:00",
+      "image_cautat": "2027-01-02"
+    },
     {
       "id": "ramnicu-valcea-pret-gigacalorie-subventie-ianuarie-2027",
       "section": "BANI PUBLICI",
@@ -1100,9 +1128,9 @@
       "priority": 2000176,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2027-01-01T13:09:24+02:00",
       "image_caption": "Foto de context: centrul municipiului Râmnicu Vâlcea, decembrie 2026.",
       "image_origin_url": "editorial/foto/bulevard-centru-iarna-2026-12.jpg",
@@ -8454,6 +8482,7 @@
     }
   ],
   "current_story_ids": [
+    "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
     "ramnicu-valcea-pret-gigacalorie-subventie-ianuarie-2027",
     "valcea-munte-cod-galben-vant-viscol-3-ianuarie-2027",
     "salariul-minim-vouchere-vacanta-ordonanta-72-ce-se-schimba-2027",
@@ -8464,10 +8493,10 @@
     "valcea-azi-2-ianuarie-2027",
     "zile-libere-2027-sarbatori-legale-punti-bugetari",
     "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
-    "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
-    "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta"
+    "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027"
   ],
   "archive_story_ids": [
+    "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
     "valcea-buget-2027-milion-spital-pucioasa",
     "valcea-buget-2027-lista-lucrari-cu-nume",
     "autostrada-sibiu-pitesti-buget-2027",

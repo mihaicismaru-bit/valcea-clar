@@ -1,8 +1,29 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2027-01-02T12:59:16+02:00",
+  "updated_at": "2027-01-02T16:01:58+02:00",
   "note": "Agenda „Unde ieșim”. Se completează automat la integrarea articolelor care anunță un eveniment (câmpul eveniment din propunere); evenimentele trecute ies la fiecare integrare și nu se mai afișează după ultima zi.",
   "events": [
+    {
+      "id": "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
+      "event_id": "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
+      "story_id": "cs-valcea-1924-rapid-bucuresti-baschet-ianuarie-2027",
+      "title": "CS Rapid București – CS Vâlcea 1924",
+      "category": "Sport",
+      "start": "2027-01-05T17:00:00+02:00",
+      "event_start": "2027-01-05",
+      "event_end": "2027-01-05",
+      "start_time": "17:00",
+      "venue": "Sala Polivalentă Rapid, Giulești",
+      "locality": "București",
+      "price_status": "unknown",
+      "price": null,
+      "ticket_url": null,
+      "organiser": "CS Vâlcea 1924",
+      "source_url": "https://www.instagram.com/p/DhsK4lNqmnm/",
+      "checked_at": "2027-01-02T16:01:58+02:00",
+      "status": "scheduled",
+      "canonical_source": "VÂLCEA CLAR"
+    },
     {
       "id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
       "event_id": "ramnicu-valcea-scm-handbal-meci-iasi-ianuarie-2027-2026",
