@@ -1,9 +1,105 @@
 {
-  "updated_local": "2027-01-02T07:51:17+02:00",
+  "updated_local": "2027-01-02T08:31:47+02:00",
   "canonical_source": "content/articles.json",
   "canonical_schema_version": "2.3",
   "presentation_order": "freshness_first_then_source_priority",
   "articles": [
+    {
+      "id": "zile-libere-2027-sarbatori-legale-punti-bugetari",
+      "section": "UTIL",
+      "headline": "Zile libere 2027: opt din cele 17 sărbători legale pică sâmbăta sau duminica",
+      "dek": "Cu o singură zi de concediu, Boboteaza și Sfântul Andrei aduc câte cinci zile la rând. Angajații la stat au trei zile libere în plus, pe care le recuperează.",
+      "paragraphs": [
+        "Codul muncii prevede 17 zile de sărbătoare legală în 2027. Opt dintre ele pică sâmbăta sau duminica, așa că rămân nouă în timpul săptămânii, pentru cine lucrează de luni până vineri. În 2026 au fost 11.",
+        "Următoarele zile libere sunt miercuri, 6 ianuarie (Boboteaza), și joi, 7 ianuarie (Sfântul Ioan). Urmează Vinerea Mare, 30 aprilie, a doua zi de Paște, luni, 3 mai, și Ziua Copilului, marți, 1 iunie. A doua zi de Rusalii este luni, 21 iunie. Sfântul Andrei și Ziua Națională sunt marți și miercuri, 30 noiembrie și 1 decembrie.",
+        "În weekend pică 2 și 24 ianuarie, 1 mai, prima zi de Paște (2 mai), prima zi de Rusalii (20 iunie), Sfânta Maria (15 august) și ambele zile de Crăciun, 25 și 26 decembrie.",
+        "Cine lucrează la privat poate lega mai multe zile cu câte o zi de concediu. Vineri, 8 ianuarie, duce la cinci zile libere, între 6 și 10 ianuarie. Luni, 31 mai, duce la patru, între 29 mai și 1 iunie. Luni, 29 noiembrie, duce la cinci, între 27 noiembrie și 1 decembrie. De Paște sunt patru zile la rând fără concediu, iar de Rusalii trei.",
+        "La stat, 8 ianuarie, 31 mai și 29 noiembrie sunt deja libere, prin Hotărârea Guvernului nr. 1.060 din 18 decembrie 2026. Ele se recuperează: fiecare instituție își prelungește programul după o planificare proprie. Înainte de un drum la ghișeu în aceste zile, verificați programul instituției.",
+        "Hotărârea nu se aplică acolo unde activitatea nu poate fi întreruptă, unor angajați din Ministerul Finanțelor și unitățile subordonate și nici personalului din instanțe care are procese în acele zile.",
+        "Cine lucrează de sărbătoarea legală, acolo unde activitatea nu se poate opri, primește timp liber în următoarele 30 de zile. Dacă, din motive justificate, nu îl primește, are dreptul la un spor de cel puțin 100% din salariul de bază pentru munca din acea zi.",
+        "Pentru salariații de alt cult creștin, Vinerea Mare, Paștele și Rusaliile se acordă la datele la care le sărbătorește cultul lor."
+      ],
+      "sources": [
+        {
+          "name": "Hotărârea Guvernului nr. 1.060/2026 — zilele libere din 2027 pentru personalul bugetar (Monitorul Oficial nr. 1043 din 21 decembrie 2026)",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/317368",
+          "tier": "T1"
+        },
+        {
+          "name": "Codul muncii — articolele 139–142, sărbătorile legale și compensarea muncii din aceste zile",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/128647",
+          "tier": "T1"
+        },
+        {
+          "name": "Patriarhia Română — zilele și sărbătorile legale din 2027, cu datele Paștelui și Rusaliilor",
+          "url": "https://calendar.patriarhia.ro/zile-si-sarbatori-legale-in-care-nu-se-lucreaza/",
+          "tier": "T1"
+        }
+      ],
+      "editorial_product": "CLARIFICĂM",
+      "grafic": {
+        "titlu": "Câte zile libere la rând se pot lega în 2027",
+        "dupa": 4,
+        "nota": "Cu * = cu o zi de concediu; la stat, acea zi este deja liberă și se recuperează. Calcul Vâlcea Clar pentru programul de luni până vineri.",
+        "randuri": [
+          [
+            "Boboteaza, 6–10 ianuarie *",
+            5,
+            "5 zile"
+          ],
+          [
+            "Paștele, 30 aprilie – 3 mai",
+            4,
+            "4 zile"
+          ],
+          [
+            "Ziua Copilului, 29 mai – 1 iunie *",
+            4,
+            "4 zile"
+          ],
+          [
+            "Rusaliile, 19–21 iunie",
+            3,
+            "3 zile"
+          ],
+          [
+            "Sfântul Andrei și 1 Decembrie, 27 noiembrie – 1 decembrie *",
+            5,
+            "5 zile"
+          ]
+        ]
+      },
+      "video": {
+        "fisier": "editorial/reels/zile-libere-2027-sarbatori-legale-punti-bugetari.mp4",
+        "legenda": "Zilele libere din 2027, pe scurt. Desen animat făcut de Vâlcea Clar cu ajutorul AI."
+      },
+      "foto": {
+        "fisier": "editorial/foto/parc-mircea-statuie-2026-12-30.jpg",
+        "credit": "Vâlcea Clar",
+        "sursa": "https://valceaclar.ro/",
+        "legenda": "Foto de context: Parcul Mircea cel Bătrân din Râmnicu Vâlcea, decembrie 2026."
+      },
+      "priority": 2000179,
+      "canonical_source": "VÂLCEA CLAR",
+      "canonical_path": "/stiri/zile-libere-2027-sarbatori-legale-punti-bugetari/",
+      "archive_only": false,
+      "active_now": true,
+      "archive_status": "active",
+      "published": "2027-01-02T08:31:47+02:00",
+      "image": "vc-zile-libere-2027-sarbatori-legale-punti-bugetari.jpg",
+      "image_caption": "Foto de context: Parcul Mircea cel Bătrân din Râmnicu Vâlcea, decembrie 2026.",
+      "image_origin_url": "editorial/foto/parc-mircea-statuie-2026-12-30.jpg",
+      "image_fetch_url": "editorial/foto/parc-mircea-statuie-2026-12-30.jpg",
+      "image_source_url": "https://valceaclar.ro/",
+      "image_credit": "Vâlcea Clar",
+      "image_rights_basis": "official_press_material",
+      "image_provenance_status": "VERIFIED",
+      "image_contextual_archive": false,
+      "image_story_id": "zile-libere-2027-sarbatori-legale-punti-bugetari",
+      "image_site_eligible": true,
+      "image_synthetic": false,
+      "image_asset_role": "site_visual"
+    },
     {
       "id": "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
       "section": "ADMINISTRAȚIE",
@@ -1079,9 +1175,9 @@
       "priority": 2000165,
       "canonical_source": "VÂLCEA CLAR",
       "canonical_path": "/stiri/ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026/",
-      "archive_only": false,
-      "active_now": true,
-      "archive_status": "active",
+      "archive_only": true,
+      "active_now": false,
+      "archive_status": "archived",
       "published": "2026-12-30T19:59:21+02:00",
       "image_caption": "Foto de context: Statuia lui Mircea cel Bătrân, Râmnicu Vâlcea, 2020; imaginea nu surprinde evenimentul din știre.",
       "image_origin_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rm.Valcea%202020%20%281%29.jpg?width=1920",
@@ -7777,6 +7873,7 @@
     }
   ],
   "current_story_ids": [
+    "zile-libere-2027-sarbatori-legale-punti-bugetari",
     "valcea-deputati-absente-vot-initiative-2026-raportul-fara-poza",
     "ramnicu-valcea-camin-persoane-varstnice-zece-posturi-ianuarie-2027",
     "valcea-scumpiri-1-ianuarie-2027-apa-curent-rovinieta",
@@ -7787,10 +7884,10 @@
     "transalpina-program-partie-revelion-decembrie-2026",
     "valcea-buget-2027-toti-banii-din-tva",
     "ramnicu-valcea-piete-prest-salarii-posturi-decembrie-2026",
-    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026",
-    "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026"
+    "ramnicu-valcea-apavil-strategie-redeventa-mandat-decembrie-2026"
   ],
   "archive_story_ids": [
+    "ramnicu-valcea-martisor-2027-amplasamente-licitatie-decembrie-2026",
     "valcea-buget-2027-handicap-grav-asistenti-personali",
     "ramnicu-valcea-centrul-cultural-buget-rectificat-decembrie-2026",
     "ramnicu-valcea-camin-batrani-cost-mediu-lunar-2027-decembrie-2026",
