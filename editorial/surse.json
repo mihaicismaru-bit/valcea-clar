@@ -994,6 +994,66 @@
       "area": "Județ",
       "activ": true,
       "include": "(?i)/sedinta-"
+    },
+    {
+      "id": "frf-liga-2",
+      "name": "FRF — Liga 2 (joacă SCM Râmnicu Vâlcea)",
+      "url": "https://www.frf.ro/cat/competitii/competitii-masculin/liga-2-casa-pariurilor/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "sectiune": "SPORT",
+      "activ": true,
+      "include": "(?i)/cronica-etapa|v[aâ]lc[ei]",
+      "nota": "Cronicile etapelor, cu meciul echipei SCM Râmnicu Vâlcea."
+    },
+    {
+      "id": "frbaschet",
+      "name": "Federația Română de Baschet",
+      "url": "https://baschetromania.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "sectiune": "SPORT",
+      "activ": true,
+      "include": "(?i)v[aâ]lc[ei]",
+      "nota": "Doar știrile în care apare Vâlcea."
+    },
+    {
+      "id": "frvolei",
+      "name": "Federația Română de Volei",
+      "url": "https://www.frvolei.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "sectiune": "SPORT",
+      "activ": true,
+      "include": "(?i)v[aâ]lc[ei]",
+      "nota": "Doar știrile în care apare Vâlcea."
+    },
+    {
+      "id": "frjudo",
+      "name": "Federația Română de Judo",
+      "url": "https://www.frjudo.ro/",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "sectiune": "SPORT",
+      "activ": true,
+      "include": "(?i)v[aâ]lc[ei]",
+      "nota": "Doar știrile în care apare Vâlcea."
+    },
+    {
+      "id": "fra-atletism",
+      "name": "Federația Română de Atletism",
+      "url": "https://www.fra.ro/info/stiri",
+      "tier": "T1",
+      "whitelist": true,
+      "area": "Național",
+      "sectiune": "SPORT",
+      "activ": true,
+      "include": "(?i)v[aâ]lc[ei]",
+      "nota": "Doar știrile în care apare Vâlcea."
     }
   ]
 }

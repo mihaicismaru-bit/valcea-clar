@@ -38,6 +38,7 @@ ORE_IN_URMA = 48
 MIN_TEXT = 120
 MAX_PE_CONT = 3
 MAX_COADA = 400
+CLUBURI = ('club sportiv', 'echipa de handbal feminin')  # pun programul și scorul doar în imagine
 CAMPURI = ('username,name,biography,followers_count,'
            'media.limit(10){caption,media_type,media_url,permalink,timestamp,children{media_url,media_type}}')
 
@@ -83,6 +84,7 @@ def element(cont: dict, postare: dict, acum: str) -> dict:
         'zona': cont.get('zona', ''),
         'gasit': acum,
         'stare': 'nou',
+        **({'club': True} if cont.get('functie') in CLUBURI else {}),
     }
 
 
