@@ -19,10 +19,10 @@ def nowcasting(culoare, zona, sfarsit='2026-12-28T11:00'):
             f'culoare="1" numeCuloare="{culoare}"/></avertizariNowcasting>')
 
 
-def generala(cod_vl):
+def generala(cod_vl, munte=''):
     return ('<?xml version="1.0"?><avertizari><avertizare numeTipMesaj="Avertizare" dataAparitiei="2026-12-28T08:00" '
             'dataExpirarii="2026-12-29T08:00" mesaj="Ninsori la munte.&lt;br&gt;Vânt puternic.">'
-            f'<judet cod="AG" culoare="2"/><judet cod="VL" culoare="{cod_vl}"/></avertizare></avertizari>')
+            f'<judet cod="AG" culoare="2"/><judet cod="VL" culoare="{cod_vl}"/>{munte}</avertizare></avertizari>')
 
 
 def rand(data, mag, loc):
@@ -52,6 +52,19 @@ class AnmTests(unittest.TestCase):
         a, = alerte.avertizari_anm(generala('1'), ANM, ACUM)
         self.assertIn('cod pentru județul Vâlcea: galben', a['text_sursa'])
         self.assertIn('Ninsori la munte. Vânt puternic.', a['text_sursa'])
+
+    def test_codul_dat_doar_pentru_munte_nu_se_pierde(self):
+        munte = '<zona cod="AG_munte" culoare="3"/><zona cod="VL_munte_1" culoare="1"/><zona cod="VL_munte_2" culoare="2"/>'
+        a, = alerte.avertizari_anm(generala('0', munte), ANM, ACUM)
+        self.assertIn('ANM: cod portocaliu în zona de munte a județului Vâlcea', a['text'])
+        self.assertIn('cod pentru județul Vâlcea: niciunul', a['text_sursa'])
+        for zone in ('<zona cod="VL_munte" culoare="0"/>', '<zona cod="AG_munte" culoare="2"/>'):
+            self.assertEqual(alerte.avertizari_anm(generala('0', zone), ANM, ACUM), [])
+
+    def test_codul_judetului_are_intaietate_fata_de_munte(self):
+        a, = alerte.avertizari_anm(generala('1', '<zona cod="VL_munte" culoare="2"/>'), ANM, ACUM)
+        self.assertIn('cod galben în județul Vâlcea', a['text'])
+        self.assertIn('cod pentru zona de munte a județului Vâlcea: portocaliu', a['text_sursa'])
 
 
 class InfpTests(unittest.TestCase):

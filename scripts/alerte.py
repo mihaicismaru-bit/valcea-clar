@@ -42,14 +42,15 @@ def _alerta(sursa: dict, cheie: str, titlu: str, text: str, expira: datetime | N
 def avertizari_anm(xml: str, sursa: dict, acum: datetime) -> list[dict]:
     """Avertizările în vigoare pentru județul Vâlcea.
 
-    Generale: orice cod, dacă județul VL e colorat. Nowcasting: doar portocaliu și roșu, altfel
-    ceața de dimineață ar face câte o știre pe zi.
+    Generale: orice cod, dacă e colorat județul VL sau doar zona lui de munte (elementele `zona`, cod
+    VL_munte). Nowcasting: doar portocaliu și roșu, altfel ceața de dimineață ar face câte o știre pe zi.
     """
     radacina = ET.fromstring(xml)
     nowcasting = 'nowcasting' in radacina.tag.lower()
     rezultat = []
     for a in radacina.iter('avertizare'):
         date = {k: _curat(v) for k, v in a.attrib.items() if v.strip()}
+        unde = 'județul Vâlcea'
         if nowcasting:
             zona = [z for z in re.split(r'(?i)<br\s*/?>|(?=jude[tțţ]ul )', unescape(a.get('zona', ''))) if VALCEA.search(z)]
             culoare = date.get('numeCuloare', '').lower()
@@ -59,9 +60,15 @@ def avertizari_anm(xml: str, sursa: dict, acum: datetime) -> list[dict]:
         else:
             coduri = [j.get('culoare', '') for j in a.iter('judet') if j.get('cod', '').upper() == 'VL']
             culoare = next((CULORI[c] for c in coduri if c in CULORI), None)
-            if not culoare:
+            munte = [z.get('culoare', '') for z in a.iter('zona') if re.match(r'(?i)VL_munte', z.get('cod', ''))]
+            munte = CULORI.get(max((c for c in munte if c in CULORI), default=''))
+            if not culoare and not munte:
                 continue
-            date['cod pentru județul Vâlcea'] = culoare
+            date['cod pentru județul Vâlcea'] = culoare or 'niciunul, doar pentru zona de munte'
+            if munte:
+                date['cod pentru zona de munte a județului Vâlcea'] = munte
+            if not culoare:
+                culoare, unde = munte, 'zona de munte a județului Vâlcea'
         for k in ('culoare', 'tipMesaj'):  # numere fără înțeles pentru cititor, contrazic numele culorii
             date.pop(k, None)
         sfarsit = _ora(a.get('dataSfarsit') or a.get('dataExpirarii') or '')
@@ -69,9 +76,9 @@ def avertizari_anm(xml: str, sursa: dict, acum: datetime) -> list[dict]:
             continue
         inceput = a.get('dataInceput') or a.get('dataAparitiei') or ''
         cheie = re.sub(r'[^0-9a-z]+', '-', f'{"now" if nowcasting else "gen"}-{inceput}-{a.get("dataSfarsit") or a.get("dataExpirarii") or ""}-{culoare}'.lower())
-        text = '\n'.join(['ALERTĂ OFICIALĂ. Administrația Națională de Meteorologie, avertizare în vigoare pentru județul Vâlcea.',
+        text = '\n'.join([f'ALERTĂ OFICIALĂ. Administrația Națională de Meteorologie, avertizare în vigoare pentru {unde}.',
                           *(f'{k}: {v}' for k, v in date.items())])
-        rezultat.append(_alerta(sursa, cheie, f'ANM: cod {culoare} în județul Vâlcea, de la {inceput}', text, sfarsit))
+        rezultat.append(_alerta(sursa, cheie, f'ANM: cod {culoare} în {unde}, de la {inceput}', text, sfarsit))
     return rezultat
 
 
