@@ -1,27 +1,5 @@
 [
  {
-  "id": "cad83c77cc00",
-  "sursa": "se-intampla-in-valcea",
-  "sursa_nume": "Se întâmplă în Vâlcea",
-  "url": "https://seintamplainvalcea.ro/2026/12/27/acum-accident-pe-valea-oltului-trafic-ingreunat-pe-dn-7/",
-  "text": "FOTO/UPDATE – ACCIDENT pe VALEA OLTULUI. Vâlcean implicat! Trafic îngreunat pe DN 7",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T05:53:30+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "cad83c77cc00",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "persoane",
-   "fapt_divers": true,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "deja acoperit: FOTO/VIDEO. Accident pe DN 7 – Valea Oltului, în această dimineață. Circulație blocată!"
-  }
- },
- {
   "id": "2bcf6fb2e28d",
   "sursa": "eveniment-valcean",
   "sursa_nume": "Eveniment Vâlcean",
