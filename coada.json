@@ -1,27 +1,5 @@
 [
  {
-  "id": "bcfe74c03aff",
-  "sursa": "eveniment-valcean",
-  "sursa_nume": "Eveniment Vâlcean",
-  "url": "https://evenimentvalcean.ro/revelion-2027-in-centrul-ramnicului-lora-va-canta-la-trecerea-dintre-ani-iar-spectacolul-se-incheie-cu-un-foc-de-artificii/",
-  "text": "Revelion 2027 în centrul Râmnicului! Lora va cânta la trecerea dintre ani, iar spectacolul se încheie cu un foc de artificii",
-  "tier": "T2",
-  "whitelist": false,
-  "zona": "județ",
-  "gasit": "2026-12-28T09:53:10+00:00",
-  "stare": "respins",
-  "triere": {
-   "id": "bcfe74c03aff",
-   "e_stire": false,
-   "din_valcea": true,
-   "risc": "serviciu",
-   "fapt_divers": false,
-   "imagine_politica": false,
-   "prioritate": "3",
-   "motiv": "Același eveniment ca Revelionul din postarea oficială a Primăriei; sursă T2."
-  }
- },
- {
   "id": "46a3f4cf1811",
   "sursa": "eveniment-valcean",
   "sursa_nume": "Eveniment Vâlcean",
