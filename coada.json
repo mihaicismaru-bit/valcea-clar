@@ -9154,18 +9154,31 @@
   "sursa_nume": "CS Vâlcea 1924 (Instagram)",
   "url": "https://www.instagram.com/p/DhsK4lNqmnm/",
   "text": "LUPII NU PLEACĂ SINGURI! Primul meci din 2027 e și ultimul din tur. Jucăm pe terenul Rapidului și ne dorim să începem anul cu un rezultat pozitiv. Unul care să ne păstreze în partea de sus a clasamentului. Echipa are nevoie de noi în Capitală! Aducem energia Sălii Traian până la București și îi aște",
-  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2027-01-02\n\nLUPII NU PLEACĂ SINGURI!\n\nPrimul meci din 2027 e și ultimul din tur. Jucăm pe terenul Rapidului și ne dorim să începem anul cu un rezultat pozitiv. Unul care să ne păstreze în partea de sus a clasamentului.\n\nEchipa are nevoie de noi în Capitală! Aducem energia Sălii Traian până la București și îi așteptăm pe vâlcenii de acolo să ni se alăture. Băieții trebuie să simtă că joacă acasă, chiar și în deplasare.\n\nÎmpreună putem face diferența!\n\n🏀 CS Rapid București – CS Vâlcea 1924\n🗓️ Marți, 5 ianuarie | 🕔 Ora 17:00\n📍 Sala Rapid, Giulești\n📺 Prima Sport 2\n🚗 Partener de mobilitate: Chery\n\nToți la sală! Toți în negru!\n\nPuterea Haitei! 🖤\n\n#CSValcea1924 #CheryRomania #ConsiliulJudeteanValcea #RomaniaBasketball #LNBMBCR\n",
+  "text_sursa": "Postare publică pe Instagram a contului @csvalcea1924\nTitular: CS Vâlcea 1924, club sportiv\nData postării: 2027-01-02\n\nLUPII NU PLEACĂ SINGURI!\n\nPrimul meci din 2027 e și ultimul din tur. Jucăm pe terenul Rapidului și ne dorim să începem anul cu un rezultat pozitiv. Unul care să ne păstreze în partea de sus a clasamentului.\n\nEchipa are nevoie de noi în Capitală! Aducem energia Sălii Traian până la București și îi așteptăm pe vâlcenii de acolo să ni se alăture. Băieții trebuie să simtă că joacă acasă, chiar și în deplasare.\n\nÎmpreună putem face diferența!\n\n🏀 CS Rapid București – CS Vâlcea 1924\n🗓️ Marți, 5 ianuarie | 🕔 Ora 17:00\n📍 Sala Rapid, Giulești\n📺 Prima Sport 2\n🚗 Partener de mobilitate: Chery\n\nToți la sală! Toți în negru!\n\nPuterea Haitei! 🖤\n\n#CSValcea1924 #CheryRomania #ConsiliulJudeteanValcea #RomaniaBasketball #LNBMBCR\n\n[TEXTUL DE PE IMAGINEA POSTĂRII]\nLiga Națională de Baschet\nConsiliul Județean Vâlcea\n\n5 Ianuarie, ora 17:00\n\nClubul Sportiv Rapid București – Clubul Sportiv Vâlcea 1924 (deplasare pentru Vâlcea)\n\nSala Polivalentă Rapid • București\n\nBCR Liga Națională de Baschet Masculin LNBM 2026 | 2027\n\nCHERY\n",
   "tier": "T2",
   "whitelist": false,
   "zona": "Râmnicu Vâlcea",
   "gasit": "2027-01-02T11:32:15+00:00",
-  "stare": "nou",
+  "stare": "propus",
   "club": true,
   "foto": {
    "fisier_stare": "vedete/ig-f41394b117.jpg",
    "credit": "CS Vâlcea 1924",
    "sursa": "https://www.instagram.com/p/DhsK4lNqmnm/",
-   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram."
-  }
+   "legenda": "Imagine publicată de CS Vâlcea 1924 pe Instagram.",
+   "afis": true
+  },
+  "inceput": "Liga Națională de Baschet Consiliul Județean Vâlcea 5 Ianuarie, ora 17:00 Clubul Sportiv Rapid București – Clubul Sportiv Vâlcea 1924 (deplasare pentru Vâlcea) Sala Polivalentă Rapid • București BCR Liga Națională de Baschet Masculin LNBM 2026 | 2027 CHERY",
+  "triere": {
+   "id": "ig-f41394b117",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Program nou la baschet: CS Vâlcea 1924 joacă deplasare la Rapid București, pe 5 ianuarie, ora 17:00, din postarea oficială a clubului. Nu e deja acoperit de titlurile publicate. Partea de mobilizare din postare nu se publică."
+  },
+  "pr": "https://github.com/mihaicismaru-bit/valcea-clar/pull/432"
  }
 ]
