@@ -9143,5 +9143,57 @@
   "surse_de_baza": [],
   "baza_citita": [],
   "motiv": "doar în presă, fără pagină oficială"
+ },
+ {
+  "id": "49b82a0d19cb",
+  "sursa": "viral",
+  "sursa_nume": "Scanarea presei",
+  "url": "https://www.libertatea.ro/stiri/motorina-s-a-scumpit-sambata-2-ianuarie-2027-dupa-reducerea-accizei-cat-costa-un-litru-carburant-in-bucuresti-cluj-napoca-timisoara-iasi-si-constanta-jwln308",
+  "text": "Motorina și benzina se scumpesc după reducerea accizei, de la 2 ianuarie 2027, și alte scumpiri de la 1 ianuarie (energie, rate)",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "național",
+  "gasit": "2027-01-02T06:56:23+00:00",
+  "stare": "de_scris",
+  "viral": {
+   "scor": 73,
+   "unghi": "Fiecare plin și fiecare drum cu mașina costă mai mult de la începutul anului.",
+   "sursa_oficiala": "Ministerul Finanțelor / ANAF (accize) și Guvernul"
+  },
+  "triere": {
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "scanare, scor 73"
+  }
+ },
+ {
+  "id": "a2d56214dc7b",
+  "sursa": "viral",
+  "sursa_nume": "Scanarea presei",
+  "url": "https://hotnews.ro/interviu-medic-un-specialist-primeste-68-de-lei-pentru-o-consultatie-de-la-stat-iar-cresterea-la-84-de-lei-s-a-amanat-iar-eu-in-conditiile-acestea-nu-mai-pot-2447222",
+  "text": "Medicii de familie și specialiștii primesc 68 de lei pentru o consultație de la stat, iar creșterea la 84 de lei a fost amânată din nou",
+  "tier": "T2",
+  "whitelist": false,
+  "zona": "național",
+  "gasit": "2027-01-02T06:56:23+00:00",
+  "stare": "de_scris",
+  "viral": {
+   "scor": 66,
+   "unghi": "Consultațiile din sistemul public rămân plătite sub nivelul anunțat, ceea ce afectează accesul la medic al cititorilor de peste 45 de ani.",
+   "sursa_oficiala": "Casa Națională de Asigurări de Sănătate / Ministerul Sănătății"
+  },
+  "triere": {
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "2",
+   "motiv": "scanare, scor 66"
+  }
  }
 ]

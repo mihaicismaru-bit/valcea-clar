@@ -1,0 +1,209 @@
+{
+ "cand": "2027-01-02T06:56:23+00:00",
+ "fluxuri": [
+  "Google Trends România: 10 titluri proaspete",
+  "HotNews: 20 titluri proaspete",
+  "G4Media: 25 titluri proaspete",
+  "Digi24: 25 titluri proaspete",
+  "Libertatea: 25 titluri proaspete",
+  "Știrile ProTV: 25 titluri proaspete",
+  "Mediafax: 25 titluri proaspete",
+  "News.ro: 10 titluri proaspete",
+  "Adevărul: 25 titluri proaspete",
+  "Antena 3 CNN: 25 titluri proaspete",
+  "Economica.net: 10 titluri proaspete",
+  "Biziday: 5 titluri proaspete",
+  "BBC News: 13 titluri proaspete",
+  "The Guardian: 25 titluri proaspete",
+  "The Guardian, film: 1 titluri proaspete",
+  "Al Jazeera: 25 titluri proaspete",
+  "Deutsche Welle: 10 titluri proaspete",
+  "Euronews: 17 titluri proaspete"
+ ],
+ "clasament": [
+  {
+   "subiect": "Motorina și benzina se scumpesc după reducerea accizei, de la 2 ianuarie 2027, și alte scumpiri de la 1 ianuarie (energie, rate)",
+   "scor": 73,
+   "parti": {
+    "folos": 30,
+    "apropiere": 20,
+    "emotie": 7,
+    "de_povestit": 10,
+    "ecou": 6
+   },
+   "unghi": "Fiecare plin și fiecare drum cu mașina costă mai mult de la începutul anului.",
+   "sursa_oficiala": "Ministerul Finanțelor / ANAF (accize) și Guvernul",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "libertatea",
+    "protv"
+   ],
+   "url": "https://www.libertatea.ro/stiri/motorina-s-a-scumpit-sambata-2-ianuarie-2027-dupa-reducerea-accizei-cat-costa-un-litru-carburant-in-bucuresti-cluj-napoca-timisoara-iasi-si-constanta-jwln308",
+   "in_coada": true
+  },
+  {
+   "subiect": "Medicii de familie și specialiștii primesc 68 de lei pentru o consultație de la stat, iar creșterea la 84 de lei a fost amânată din nou",
+   "scor": 66,
+   "parti": {
+    "folos": 24,
+    "apropiere": 20,
+    "emotie": 10,
+    "de_povestit": 10,
+    "ecou": 2
+   },
+   "unghi": "Consultațiile din sistemul public rămân plătite sub nivelul anunțat, ceea ce afectează accesul la medic al cititorilor de peste 45 de ani.",
+   "sursa_oficiala": "Casa Națională de Asigurări de Sănătate / Ministerul Sănătății",
+   "motiv": "",
+   "publicatii": [
+    "hotnews"
+   ],
+   "url": "https://hotnews.ro/interviu-medic-un-specialist-primeste-68-de-lei-pentru-o-consultatie-de-la-stat-iar-cresterea-la-84-de-lei-s-a-amanat-iar-eu-in-conditiile-acestea-nu-mai-pot-2447222",
+   "in_coada": true
+  },
+  {
+   "subiect": "Guvernul a adoptat 37 de măsuri care schimbă regulile pentru angajați și firme în 2027",
+   "scor": 62,
+   "parti": {
+    "folos": 30,
+    "apropiere": 15,
+    "emotie": 5,
+    "de_povestit": 10,
+    "ecou": 2
+   },
+   "unghi": "Angajații și patronii din Vâlcea vor simți schimbările din salarii, taxe și obligații de la firmă.",
+   "sursa_oficiala": "Guvernul României / Monitorul Oficial",
+   "motiv": "",
+   "publicatii": [
+    "hotnews"
+   ],
+   "url": "https://hotnews.ro/guvernul-a-inchis-anul-cu-37-de-masuri-ce-se-schimba-pentru-angajati-si-firme-in-2027-2447209",
+   "in_coada": false
+  },
+  {
+   "subiect": "Pensionarii care primesc pensia pe card trebuie să știe în ce situație depun o nouă cerere",
+   "scor": 54,
+   "parti": {
+    "folos": 24,
+    "apropiere": 15,
+    "emotie": 5,
+    "de_povestit": 8,
+    "ecou": 2
+   },
+   "unghi": "Cine primește pensia pe card poate avea de depus o cerere nouă, cu termen și obligații concrete.",
+   "sursa_oficiala": "Casa Națională de Pensii Publice",
+   "motiv": "",
+   "publicatii": [
+    "digi24"
+   ],
+   "url": "https://www.digi24.ro/stiri/actualitate/social/ce-trebuie-sa-stie-romanii-care-primesc-pensia-pe-card-in-ce-situatie-trebuie-depusa-o-noua-cerere-4102307",
+   "in_coada": false
+  },
+  {
+   "subiect": "Ceață densă și risc de polei pe drumurile din 27 de județe, cu vizibilitate sub 50 de metri",
+   "scor": 54,
+   "parti": {
+    "folos": 18,
+    "apropiere": 15,
+    "emotie": 5,
+    "de_povestit": 8,
+    "ecou": 8
+   },
+   "unghi": "Șoferii din județ, dacă traseul lor trece prin zonele afectate, trebuie să circule cu atenție; titlurile nu spun dacă Vâlcea este printre cele 27 de județe.",
+   "sursa_oficiala": "Centrul Infotrafic al Poliției Române / ANM",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "mediafax",
+    "news-ro",
+    "protv"
+   ],
+   "url": "https://stirileprotv.ro/stiri/actualitate/ceata-densa-pe-drumurile-din-27-de-judete-vizibilitatea-este-sub-50-de-metri-avertisment-pentru-soferi.html",
+   "in_coada": false
+  },
+  {
+   "subiect": "Zboruri anulate sau întârziate din Orientul Mijlociu spre România, după noile atacuri asupra Iranului",
+   "scor": 44,
+   "parti": {
+    "folos": 12,
+    "apropiere": 10,
+    "emotie": 7,
+    "de_povestit": 5,
+    "ecou": 10
+   },
+   "unghi": "Vâlcenii care au rude sau călătorii plănuite prin Orientul Mijlociu pot avea zboruri modificate.",
+   "sursa_oficiala": "Autoritatea Aeronautică Civilă Română și companiile aeriene",
+   "motiv": "",
+   "publicatii": [
+    "antena3",
+    "digi24",
+    "mediafax",
+    "news-ro",
+    "protv"
+   ],
+   "url": "https://www.digi24.ro/stiri/actualitate/zboruri-anulate-sau-intarziate-in-urma-atacului-asupra-iranului-cursele-care-ii-afecteaza-pe-pasagerii-romani-4102865",
+   "in_coada": false
+  },
+  {
+   "subiect": "Incendii puternice la restaurante din București, cu mesaje RO-Alert către locuitori",
+   "scor": 35,
+   "parti": {
+    "folos": 6,
+    "apropiere": 0,
+    "emotie": 10,
+    "de_povestit": 5,
+    "ecou": 14
+   },
+   "unghi": "Pentru vâlceni e un incident din Capitală, fără efect direct asupra lor.",
+   "sursa_oficiala": "Inspectoratul General pentru Situații de Urgență (ISU)",
+   "motiv": "",
+   "publicatii": [
+    "antena3",
+    "digi24",
+    "economica",
+    "g4media",
+    "hotnews",
+    "libertatea",
+    "mediafax",
+    "protv"
+   ],
+   "url": "https://hotnews.ro/incendiu-puternic-la-un-restaurant-din-bucuresti-degajari-mari-de-fum-a-fost-emis-mesaj-ro-alert-2447382",
+   "in_coada": false
+  },
+  {
+   "subiect": "Alerte RO-Alert pentru posibile incursiuni de drone în județul Tulcea, cu peste 150 de alerte în 2026",
+   "scor": 28,
+   "parti": {
+    "folos": 6,
+    "apropiere": 0,
+    "emotie": 7,
+    "de_povestit": 5,
+    "ecou": 10
+   },
+   "unghi": "Pentru vâlceni este o alertă dintr-un alt județ, fără efect direct.",
+   "sursa_oficiala": "Inspectoratul General pentru Situații de Urgență (ISU) / Ministerul Afacerilor Interne",
+   "motiv": "",
+   "publicatii": [
+    "adevarul",
+    "digi24",
+    "g4media",
+    "mediafax",
+    "news-ro"
+   ],
+   "url": "https://www.g4media.ro/tulcea-incepe-anul-cu-o-noua-alerta-de-drone-au-fost-peste-150-de-alerte-in-2026-in-judet.html",
+   "in_coada": false
+  }
+ ],
+ "istoric": [
+  {
+   "subiect": "Motorina și benzina se scumpesc după reducerea accizei, de la 2 ianuarie 2027, și alte scumpiri de la 1 ianuarie (energie, rate)",
+   "cand": "2027-01-02T06:56:23+00:00",
+   "scor": 73
+  },
+  {
+   "subiect": "Medicii de familie și specialiștii primesc 68 de lei pentru o consultație de la stat, iar creșterea la 84 de lei a fost amânată din nou",
+   "cand": "2027-01-02T06:56:23+00:00",
+   "scor": 66
+  }
+ ]
+}
