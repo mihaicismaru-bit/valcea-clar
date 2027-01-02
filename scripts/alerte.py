@@ -39,6 +39,27 @@ def _alerta(sursa: dict, cheie: str, titlu: str, text: str, expira: datetime | N
     return rezultat
 
 
+MUNTE = re.compile(r'(?i)\bmunte\b|\bmun[tțţ]i|\bmontan|\bcarpa[tțţ]i|\bcreste')
+ALTI_MUNTI = re.compile(r'(?i)apuseni|oriental|occidental|banat|curbur')
+SECTIUNE = re.compile(r'(?i)(?=\bCOD\s+(?:GALBEN|PORTOCALIU|RO[SȘŞ]U)\s+Fenomene vizate|(?<!GALBEN )(?<!PORTOCALIU )(?<!RO[SȘŞ]U )\bFenomene vizate)')
+
+
+def mesaj_munte(mesaj: str) -> str:
+    """Din mesajul ANM, doar ce privește munții noștri: secțiunile despre munte, fără propozițiile despre alți munți și fără note."""
+    alese = []
+    for sectiune in SECTIUNE.split(_curat(mesaj))[1:]:
+        propozitii = re.split(r'(?<=[.!])\s+(?=[A-ZĂÂÎȘŞȚŢ])', sectiune)
+        bune = []
+        for p in propozitii:
+            if re.match(r'(?i)not[aă]\s*:', p):
+                break
+            if MUNTE.search(p) and (re.search(r'(?i)meridional', p) or not ALTI_MUNTI.search(p)):
+                bune.append(p)
+        if bune:
+            alese.append(' '.join(bune))
+    return ' '.join(alese)
+
+
 def avertizari_anm(xml: str, sursa: dict, acum: datetime) -> list[dict]:
     """Avertizările în vigoare pentru județul Vâlcea.
 
@@ -69,8 +90,14 @@ def avertizari_anm(xml: str, sursa: dict, acum: datetime) -> list[dict]:
                 date['cod pentru zona de munte a județului Vâlcea'] = munte
             if not culoare:
                 culoare, unde = munte, 'zona de munte a județului Vâlcea'
-        for k in ('culoare', 'tipMesaj'):  # numere fără înțeles pentru cititor, contrazic numele culorii
+            if unde != 'județul Vâlcea':
+                date['mesaj'] = mesaj_munte(a.get('mesaj', '')) or date.get('mesaj', '')
+            date['de reținut'] = (f'mesajul poate descrie și alte regiuni. Scrie doar fenomenele anunțate pentru {unde}; cantitățile și rafalele '
+                                  'date pentru alte județe sau alți munți nu se atribuie Vâlcii. Dacă nu e clar, trimite cititorul la harta ANM.')
+        for k in ('culoare', 'tipMesaj', 'catre'):  # numere fără înțeles pentru cititor, contrazic numele culorii; lista destinatarilor
             date.pop(k, None)
+        # „conform textelor și hărții” nu spune nimic; fenomenele sunt în mesaj
+        date = {k: v for k, v in date.items() if v and not v.lower().startswith('conform text')}
         sfarsit = _ora(a.get('dataSfarsit') or a.get('dataExpirarii') or '')
         if sfarsit and sfarsit <= acum:
             continue
