@@ -9034,7 +9034,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "5283c36c27b9",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "serviciu",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "1",
+   "motiv": "Avertizare meteo oficială pentru nordul județului: cod galben de vânt, rafale de până la 120 km/h la munte. Util pentru cititori și neacoperit de titlurile publicate."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "9dffd0b9c607",
@@ -9046,7 +9059,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "9dffd0b9c607",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Intenție generală de promovare turistică, fără termen, sumă sau decizie concretă care să schimbe ceva pentru cititori."
+  }
  },
  {
   "id": "1f48e2117f9e",
@@ -9058,7 +9081,20 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
-  "stare": "nou"
+  "stare": "asteapta_oficial",
+  "triere": {
+   "id": "1f48e2117f9e",
+   "e_stire": true,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Lucrări locale concrete la două parcuri de joacă din comunele vâlcene Șirineasa și Ciorăști, neacoperite de titlurile publicate. Util, fără grabă."
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  },
  {
   "id": "d7119b4438ad",
@@ -9070,7 +9106,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "d7119b4438ad",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "deja acoperit: Baschet și handbal: cinci meciuri acasă la Râmnicu Vâlcea, în ianuarie"
+  }
  },
  {
   "id": "ab5befc1ca7d",
@@ -9082,7 +9128,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "ab5befc1ca7d",
+   "e_stire": false,
+   "din_valcea": true,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Material istoric de fond despre un domnitor ucis la Râmnicu Vâlcea, fără știre nouă sau anunț util pentru cititori."
+  }
  },
  {
   "id": "0959f4b67918",
@@ -9094,7 +9150,17 @@
   "whitelist": false,
   "zona": "județ",
   "gasit": "2027-01-02T09:53:25+00:00",
-  "stare": "nou"
+  "stare": "respins",
+  "triere": {
+   "id": "0959f4b67918",
+   "e_stire": false,
+   "din_valcea": false,
+   "risc": "altul",
+   "fapt_divers": false,
+   "imagine_politica": false,
+   "prioritate": "3",
+   "motiv": "Titlu senzaționalist despre scumpiri la nivel național, fără sursă oficială și fără efect concret demonstrat pentru Vâlcea; parțial acoperit de știrea despre tarifele de la 1 ianuarie."
+  }
  },
  {
   "id": "a8322a07af9f",
@@ -9106,7 +9172,7 @@
   "whitelist": false,
   "zona": "național",
   "gasit": "2027-01-02T09:55:36+00:00",
-  "stare": "de_scris",
+  "stare": "asteapta_oficial",
   "viral": {
    "scor": 68,
    "unghi": "Vâlcenii care merg la munte sau pe drumurile din zonă trebuie să ia în calcul viscolul și gheața.",
@@ -9120,6 +9186,9 @@
    "imagine_politica": false,
    "prioritate": "2",
    "motiv": "scanare, scor 68"
-  }
+  },
+  "surse_de_baza": [],
+  "baza_citita": [],
+  "motiv": "doar în presă, fără pagină oficială"
  }
 ]
