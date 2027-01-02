@@ -1,11 +1,9 @@
 {
- "cand": "2027-01-02T09:57:11+00:00",
- "cost_rulare_usd": 0.1258,
- "cost_luna_usd": 1.0014,
+ "cand": "2027-01-02T10:23:04+00:00",
+ "cost_rulare_usd": 0.1135,
+ "cost_luna_usd": 1.1149,
  "jurnal": [
-  "căutare: 0 piste noi",
-  "nu o scriem (doar în presă, fără pagină oficială): Cod galben de vânt puternic în nordul județului Vâlcea. Rafale de până la 120 km/h la munte — https://seintamplainvalcea.ro/2027/01/02/cod-galben-de-vant-puternic-in-nordul-judetului-valcea-rafale-de-pana-la-120-km-h-la-munte/",
-  "nu o scriem (doar în presă, fără pagină oficială): Cod galben de ninsori, viscol și vânt puternic, avertizări ANM — https://hotnews.ro/alerta-de-la-anm-cod-galben-de-ninsori-viscolite-si-vant-puternic-ce-judete-sunt-vizate-2447561",
-  "nu o scriem (doar în presă, fără pagină oficială): Două parcuri de joacă vor fi amenajate la Șirineasa și Ciorăști. Primăria se pregătește să înceapă lucrările — https://evenimentvalcean.ro/doua-parcuri-de-joaca-vor-fi-amenajate-la-sirineasa-si-ciorasti-primaria-se-pregateste-sa-inceapa-lucrarile/"
+  "propus: Cod galben de vânt și viscol în zona de munte a județului Vâlcea → https://github.com/mihaicismaru-bit/valcea-clar/pull/429",
+  "respins ca dublură: Cod galben de vânt și viscol în zona de munte a județului Vâlcea, pe 3 ianuarie"
  ]
 }
