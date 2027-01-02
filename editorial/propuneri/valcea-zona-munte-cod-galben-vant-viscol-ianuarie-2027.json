@@ -1,0 +1,48 @@
+{
+ "articol": {
+  "id": "valcea-zona-munte-cod-galben-vant-viscol-ianuarie-2027",
+  "section": "URGENȚE",
+  "headline": "Cod galben de vânt și viscol în zona de munte a județului Vâlcea",
+  "dek": "ANM a emis avertizare cod galben pentru zona montană a județului Vâlcea, de sâmbătă, 2 ianuarie, ora 10:00, până duminică, 3 ianuarie, ora 10:00.",
+  "paragraphs": [
+   "Administrația Națională de Meteorologie a emis cod galben pentru zona de munte a județului Vâlcea. Avertizarea este în vigoare de sâmbătă, 2 ianuarie, ora 10:00, până duminică, 3 ianuarie, ora 10:00. Pentru restul județului Vâlcea nu este anunțat niciun cod.",
+   "Potrivit ANM, la munte vântul va avea intensificări cu rafale de 70...90 km/h. La altitudini de peste 1700 m se vor depăși temporar 100...120 km/h.",
+   "Spre dimineața zilei de duminică, 3 ianuarie, va ninge slab și viscolit și pe crestele Carpaților Meridionali."
+  ],
+  "sources": [
+   {
+    "name": "ANM — avertizare meteo cod galben pentru zona de munte a județului Vâlcea, 2 ianuarie 2027",
+    "url": "https://www.meteoromania.ro/avertizari/",
+    "tier": "T1"
+   }
+  ],
+  "image": null,
+  "editorial_product": "PE SCURT"
+ },
+ "social": {
+  "facebook": "Cod galben în zona de munte a județului Vâlcea: rafale de 70...90 km/h, până duminică, 3 ianuarie, ora 10:00. Peste 1700 m, vântul depășește temporar 100...120 km/h, potrivit ANM.",
+  "instagram": "Cod galben de vânt și ninsori viscolite în zona de munte a județului Vâlcea, de sâmbătă, 2 ianuarie, ora 10:00, până duminică, 3 ianuarie, ora 10:00. La munte sunt rafale de 70...90 km/h, iar peste 1700 m vântul depășește temporar 100...120 km/h. Link în bio. #valcea #ramnicuvalcea #munte"
+ },
+ "redactie": {
+  "element_id": "defd7a06c767",
+  "sursa": "anm-avertizari",
+  "sursa_url": "https://www.meteoromania.ro/avertizari/",
+  "tier": "T1",
+  "whitelist": true,
+  "risc": "altul",
+  "verificare": {
+   "ok": true,
+   "probleme": [],
+   "recomandare": "publica",
+   "motiv": "Cifrele, intervalul orar, zona și atribuirea către ANM se potrivesc cu avertizarea. Precizarea că pentru restul județului nu e anunțat niciun cod reiese din sursă. Datele nu poartă anul, iar sâmbătă, 2 ianuarie 2027, se potrivește cu calendarul. Titlul rămâne în limitele sursei."
+  },
+  "probleme_prima_ciorna": 0,
+  "titlu": null,
+  "scris": "2027-01-02T10:23:04+00:00",
+  "model": "claude-sonnet-5-5",
+  "relevanta": "",
+  "persoane_publice": [],
+  "surse_de_baza": []
+ },
+ "eveniment": null
+}
