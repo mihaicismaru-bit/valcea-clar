@@ -311,9 +311,9 @@ def compune(z: date, acum: datetime, zile: dict, meteo: dict, statii: dict, aver
     stare = nume if nume else 'weekend' if cal.liber(z) else 'zi de lucru'
     alerta = f'cod {ale_noastre[0]["culoare"]}, ' if ale_noastre and ale_noastre[0]['culoare'] else ''
     zi_lunga = f'{ZI[z.weekday()]}, {data_ro(z)}'
-    titlu = f'Vâlcea azi, {zi_lunga}: {stare}, {alerta}{m["text"]} și cel mult {grade(m["max"])}'
+    titlu = f'Vâlcea azi, {zi_lunga}: {stare}, {alerta}{m["text"]}, cel mult {grade(m["max"])}'
     liber_text = f'Azi e sărbătoare liberă, {nume}' if nume else 'Azi e weekend' if cal.liber(z) else 'Azi se lucrează'
-    scurt = f'{liber_text}. La Râmnicu Vâlcea: {m["text"]} și cel mult {grade(m["max"])}. Mâine: {m1["text"]}, cu maxima de {grade(m1["max"])}.'
+    scurt = f'{liber_text}. La Râmnicu Vâlcea: {m["text"]}, cel mult {grade(m["max"])}. Mâine: {m1["text"]}, cu maxima de {grade(m1["max"])}.'
     if ale_noastre:
         scurt += f' Atenție, {ale_noastre[0]["fel"]}' + (f' cod {ale_noastre[0]["culoare"]}' if ale_noastre[0]['culoare'] else '') + ' pentru Vâlcea.'
     if urm and (urm - z).days <= ORIZONT:

@@ -36,7 +36,7 @@ class Text(unittest.TestCase):
     def test_luni(self):
         p = articol()
         text = ' '.join(p['articol']['paragraphs'])
-        self.assertEqual(p['articol']['headline'], 'Vâlcea azi, luni, 4 ianuarie: zi de lucru, ploaie și cel mult 10 grade')
+        self.assertEqual(p['articol']['headline'], 'Vâlcea azi, luni, 4 ianuarie: zi de lucru, ploaie, cel mult 10 grade')
         self.assertIn('cer noros, cu ploaie moderată. Minima este de 6 grade, iar maxima, de 10 grade.', text)
         self.assertIn('La ora 6:00 erau 6 grade la Râmnicu Vâlcea, 7,1 la Drăgășani și -1 la Voineasa.', text)
         self.assertIn('miercuri, 6 ianuarie (Boboteaza) și joi, 7 ianuarie (Sfântul Ioan)', text)
