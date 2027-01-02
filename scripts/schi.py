@@ -237,23 +237,50 @@ def lista(valoare) -> list:
     return valoare if isinstance(valoare, list) else [valoare] if valoare else []
 
 
-def avertizari(generale, imediate) -> list[dict]:
-    """Avertizările ANM pentru Vâlcea și Gorj. Ce nu înțelegem trimite cititorul la ANM, nu dispare."""
+CULORI = {'1': 'galben', '2': 'portocaliu', '3': 'roșu'}
+
+
+def fenomene(date: dict, munte: bool) -> str:
+    """Fenomenele din avertizare. Când ANM scrie doar „conform textelor”, le ia din mesaj: la un cod numai pentru munte,
+    din secțiunile despre munte; la un cod pe județ, doar dacă mesajul are o singură secțiune, altfel nu ghicim."""
+    text = text_simplu(str(date.get('fenomeneVizate') or '')).rstrip('; ')
+    if text and not text.lower().startswith('conform'):
+        return text
+    blocuri = [text_simplu(p) for p in re.findall(r'(?is)<p\b.*?</p>', str(date.get('mesaj') or ''))]
+    sectiuni = [b.split(':', 1)[1].strip().rstrip('.;') for b in blocuri if re.match(r'(?i)fenomene vizate[^:]*:', b)]
+    if munte:
+        sectiuni = [s for s in sectiuni if re.search(r'(?i)munte|munți|montan', s)]
+    return '; '.join(sectiuni) if munte or len(sectiuni) == 1 else ''
+
+
+def avertizari(generale, imediate, zone_nowcasting=ZONE) -> list[dict]:
+    """Avertizările ANM pentru Vâlcea și Gorj. Ce nu înțelegem trimite cititorul la ANM, nu dispare.
+
+    ANM colorează separat județul (`judet`, cod VL) și zona lui de munte (`zona`, cod VL_munte); „munte” e adevărat când
+    e colorată doar aceasta din urmă. `zone_nowcasting` = None păstrează avertizările imediate pentru orice loc din județ.
+    """
     rezultat = []
     for a in lista(generale.get('avertizare')) if isinstance(generale, dict) else []:
         date = a.get('@attributes') or {}
         judete = {j.get('@attributes', {}).get('cod'): str(j.get('@attributes', {}).get('culoare')) for j in lista(a.get('judet'))}
         atinse = {c: v for c, v in judete.items() if c in ('VL', 'GJ') and v not in ('0', 'None', '')}
-        if judete and not atinse:
+        la_munte = {}
+        for zona in lista(a.get('zona')):
+            z = zona.get('@attributes', {})
+            if (m := re.match(r'(VL|GJ)_munte', str(z.get('cod')))) and z.get('culoare') not in ('0', None, ''):
+                la_munte[m[1]] = max(la_munte.get(m[1], ''), str(z['culoare']))
+        if judete and not atinse and not la_munte:
             continue
-        culoare = {'1': 'galben', '2': 'portocaliu', '3': 'roșu'}.get(max(atinse.values(), default=''), '')
-        rezultat.append({'fel': 'avertizare', 'culoare': culoare, 'judete': sorted(atinse),
-                         'text': text_simplu(str(date.get('fenomeneVizate') or '')),
+        culoare = CULORI.get(max([*atinse.values(), *la_munte.values()], default=''), '')
+        munte = bool(la_munte) and not atinse
+        rezultat.append({'fel': 'avertizare', 'culoare': culoare, 'judete': sorted({*atinse, *la_munte}), 'munte': munte,
+                         'coduri': {**{c: CULORI.get(v, '') for c, v in atinse.items()}, **{f'{c}_munte': CULORI.get(v, '') for c, v in la_munte.items()}},
+                         'text': fenomene(date, munte),
                          'interval': text_simplu(str(date.get('intervalul') or '')),
                          'pana': str(date.get('dataExpirarii') or '')[:16]})
     for a in lista(imediate.get('avertizare')) if isinstance(imediate, dict) else []:
         date = a.get('@attributes') or {}
-        zone = [z for z in html.unescape(str(date.get('zona') or '')).split('<br>') if re.search(r'V[âa]lcea|Gorj', z.split(':')[0]) and ZONE.search(z)]
+        zone = [z for z in html.unescape(str(date.get('zona') or '')).split('<br>') if re.search(r'V[âa]lcea|Gorj', z.split(':')[0]) and (not zone_nowcasting or zone_nowcasting.search(z))]
         if not zone:
             continue
         rezultat.append({'fel': 'atenționare imediată', 'culoare': str(date.get('numeCuloare') or '').lower(),

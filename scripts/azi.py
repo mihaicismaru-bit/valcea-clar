@@ -103,10 +103,34 @@ class Calendar:
         return self.doc['ortodox'][z.isoformat()]
 
 
+def pentru_valcea(avertizari: list[dict], acum: datetime) -> list[dict]:
+    """Avertizările pentru Vâlcea, încă valabile, cu codul județului sau, dacă lipsește, al zonei de munte.
+
+    „azi” = a început deja sau începe azi; „grav” = merită titlul și desenul: orice avertizare generală, dar la cele imediate
+    doar portocaliu și roșu, altfel ceața de dimineață ar apărea ca alarmă în fiecare zi."""
+    rezultat = []
+    for a in avertizari:
+        if 'VL' not in a['judete'] or (a['pana'] and a['pana'] <= acum.strftime('%Y-%m-%dT%H:%M')):
+            continue
+        coduri = a.get('coduri') or {}
+        munte = 'VL_munte' in coduri and 'VL' not in coduri
+        culoare = coduri.get('VL') or coduri.get('VL_munte') or a['culoare']
+        incepe = re.match(r'(\d{1,2})\s+(' + '|'.join(LUNA) + ')', a['interval'].lower())
+        # un interval din altă lună decât azi: ianuarie văzut din decembrie e viitor, decembrie văzut din ianuarie e trecut
+        departe = ((LUNA.index(incepe[2]) + 1 - acum.month + 6) % 12 - 6, int(incepe[1]) - acum.day) if incepe else (0, 0)
+        azi = departe <= (0, 0)
+        rezultat.append({**a, 'culoare': culoare, 'munte': munte, 'azi': azi, 'grav': azi and (a['fel'] == 'avertizare' or culoare in ('portocaliu', 'roșu'))})
+    return rezultat
+
+
+def cod(a: dict) -> str:
+    return (f'cod {a["culoare"]}' if a['culoare'] else 'avertizare meteo') + (' la munte' if a['munte'] else '')
+
+
 def e_ocazie(cal: Calendar, z: date, avertizari: list[dict]) -> bool:
     """Omul zilei apare doar la ocazii: prima zi dintr-o sărbătoare legală, ultima zi de lucru înaintea a cel puțin trei zile
-    libere sau o avertizare meteo pentru Vâlcea. În rest, fila de calendar."""
-    if any('VL' in a['judete'] for a in avertizari):
+    libere sau o avertizare meteo pentru tot județul, nu doar pentru munte. În rest, fila de calendar."""
+    if any(a['grav'] and not a['munte'] for a in avertizari):
         return True
     if cal.sarbatoare(z) and not cal.sarbatoare(z - timedelta(days=1)):
         return True
@@ -152,6 +176,10 @@ def desen(cal: Calendar, z: date, meteo: dict[str, dict], avertizari: list[dict]
     bara = f'Următoarea sărbătoare liberă: {ZI[urm.weekday()]}, {data_ro(urm)}' if urm else 'Ce e bine de știut despre ziua de azi'
     if urm == z + timedelta(days=1):
         bara = f'Și mâine e liber: {cal.sarbatoare(urm)}' if cal.liber(z) else f'Mâine e liber: {cal.sarbatoare(urm)}'
+    la_munte = [a for a in avertizari if a['grav'] and a['munte']]
+    if la_munte:  # codul numai pentru munte se vede pe filă, în locul sărbătorii următoare
+        bara = f'{mare(cod(la_munte[0]))}: {la_munte[0]["text"]}' if la_munte[0]['text'] and len(la_munte[0]['text']) < 45 else f'Azi, {cod(la_munte[0])}, în județul Vâlcea'
+        titluri[0][0] = f'Azi: {cod(la_munte[0])}'
     rezultat = {'zi': z.isoformat(), 'fel': 'om' if e_ocazie(cal, z, avertizari) else 'fila', 'bara': bara, 'tinta': n + 1,
                 'titluri': titluri, 'stampila': {'sarbatoare': 'liber!', 'weekend': 'weekend!'}.get(fel, 'zi liberă'),
                 'zile': [fila(z + timedelta(days=i)) for i in range(-1, max(n, 2) + 1)]}
@@ -175,7 +203,7 @@ def om(cal: Calendar, z: date, meteo: dict[str, dict], avertizari: list[dict]) -
         return {'cap': cap, 'eticheta': e, 'culoare': c, 'scena': s, **{k: m[k] for k in ('max', 'vreme', 'text') if k in m}}
 
     zile = [scena(z, 'AZI'), scena(z + timedelta(days=1), 'MÂINE'), scena(z + timedelta(days=2), ZI[(z + timedelta(days=2)).weekday()].upper())]
-    culori = [a['culoare'] for a in avertizari if 'VL' in a['judete'] and a['culoare']]
+    culori = [a['culoare'] for a in avertizari if a['grav'] and not a['munte'] and a['culoare']]
     if culori:
         cea_mai_grava = max(culori, key=lambda c: ['galben', 'portocaliu', 'roșu'].index(c) if c in ('galben', 'portocaliu', 'roșu') else -1)
         zile[0].update(eticheta=f'COD {cea_mai_grava.upper()}', culoare=cea_mai_grava.replace('ș', 's'))
@@ -242,11 +270,12 @@ def compune(z: date, acum: datetime, zile: dict, meteo: dict, statii: dict, aver
         ora = citiri[0][1]['la'][11:16].lstrip('0')
         citiri = [(loc, s) for loc, s in citiri if s['la'] == citiri[0][1]['la']]
         text += f' La ora {ora if ora[0] != ":" else "0" + ora} erau ' + si([(grade(s['temperatura']) if i == 0 else grade(s['temperatura']).split()[0]) + f' {loc}' for i, (loc, s) in enumerate(citiri)]) + '.'
-    ale_noastre = [a for a in avertizari if 'VL' in a['judete']]
-    if ale_noastre:
-        for a in ale_noastre:
-            bucati = [mare(a['fel']) + (f' cod {a["culoare"]}' if a['culoare'] else '') + ' pentru Vâlcea', a['text'].rstrip('.')]
-            text += ' ' + ': '.join(x for x in bucati if x) + (f' ({a["interval"]})' if a['interval'] else '') + '.'
+    avertizari = pentru_valcea(avertizari, acum)
+    ale_noastre = [a for a in avertizari if a['grav']]
+    if avertizari:
+        for a in avertizari:
+            bucati = [mare(a['fel']) + (f' cod {a["culoare"]}' if a['culoare'] else '') + (' doar pentru zona de munte a județului Vâlcea' if a['munte'] else ' pentru județul Vâlcea'), a['text'].rstrip('.;')]
+            text += ' ' + ': '.join(x for x in bucati if x) + (f' ({a["interval"].rstrip("; ")})' if a['interval'] else '') + '.'
     else:
         text += f' La ora {acum.hour}:{acum:%M} nu era în vigoare nicio avertizare meteo pentru județ.'
     p.append(text)
@@ -309,13 +338,14 @@ def compune(z: date, acum: datetime, zile: dict, meteo: dict, statii: dict, aver
         if e['sursa'] not in {s['url'] for s in surse}:
             surse.append({'name': (e['nume_sursa'] or 'Organizatorul') + ' — ' + ('programul' if e['nume_sursa'] and e['titlu'].startswith(e['nume_sursa']) else e['titlu']), 'url': e['sursa'], 'tier': 'T1'})
     stare = nume if nume else 'weekend' if cal.liber(z) else 'zi de lucru'
-    alerta = f'cod {ale_noastre[0]["culoare"]}, ' if ale_noastre and ale_noastre[0]['culoare'] else ''
+    ale_noastre.sort(key=lambda a: a['munte'])  # codul pe tot județul are întâietate
+    alerta = f'{cod(ale_noastre[0])}, ' if ale_noastre else ''
     zi_lunga = f'{ZI[z.weekday()]}, {data_ro(z)}'
     titlu = f'Vâlcea azi, {zi_lunga}: {stare}, {alerta}{m["text"]}, cel mult {grade(m["max"])}'
     liber_text = f'Azi e sărbătoare liberă, {nume}' if nume else 'Azi e weekend' if cal.liber(z) else 'Azi se lucrează'
     scurt = f'{liber_text}. La Râmnicu Vâlcea: {m["text"]}, cel mult {grade(m["max"])}. Mâine: {m1["text"]}, cu maxima de {grade(m1["max"])}.'
     if ale_noastre:
-        scurt += f' Atenție, {ale_noastre[0]["fel"]}' + (f' cod {ale_noastre[0]["culoare"]}' if ale_noastre[0]['culoare'] else '') + ' pentru Vâlcea.'
+        scurt += f' Atenție, {cod(ale_noastre[0])}, în județul Vâlcea.'
     if urm and (urm - z).days <= ORIZONT:
         scurt += f' Următoarea sărbătoare liberă: {ZI[urm.weekday()]}, {data_ro(urm)}, {cal.sarbatoare(urm)}.'
     return {
@@ -350,7 +380,7 @@ def main(argv=None) -> int:
         print(f'::warning::Fără citirile stațiilor ANM: {err}')
         statii = {}
     propunere = compune(z, acum, zile, prognoza(schi.citeste_json(schi.ANM + 'prognoza-orase')), statii,
-                        schi.avertizari(schi.citeste_json(schi.ANM + 'avertizari-generale'), schi.citeste_json(schi.ANM + 'avertizari-nowcasting')),
+                        schi.avertizari(schi.citeste_json(schi.ANM + 'avertizari-generale'), schi.citeste_json(schi.ANM + 'avertizari-nowcasting'), None),
                         evenimente(content('events.json'), content('program_cultural.json')))
     text = json.dumps(propunere, ensure_ascii=False, indent=1) + '\n'
     if args.scrie:
